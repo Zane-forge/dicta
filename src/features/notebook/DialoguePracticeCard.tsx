@@ -134,9 +134,12 @@ export function DialoguePracticeCard() {
     <>
       <GlassPopover padding="none">
         <section className={styles.card} aria-label={copy.dialoguePracticeTitle}>
-          {/* 1. 头部：标题 + 多套题切换下拉 */}
+          {/* 1. 头部：标题与说明 + 多套题切换下拉 */}
           <div className={styles.head}>
-            <h2 className={styles.title}>{copy.dialoguePracticeTitle}</h2>
+            <div className={styles.titleBlock}>
+              <h2 className={styles.title}>{copy.dialoguePracticeTitle}</h2>
+              <p className={styles.subtitle}>{copy.dialoguePracticeSubtitle}</p>
+            </div>
             {offer.jobs.length > 0 && offer.jobId ? (
               <GlassDropdownMenu
                 ariaLabel={copy.dialogueSetSwitcherLabel}

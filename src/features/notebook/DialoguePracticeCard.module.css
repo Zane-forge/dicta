@@ -16,7 +16,15 @@
   min-width: 0;
 }
 
+.titleBlock {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
 .title,
+.subtitle,
 .partName,
 .pending,
 .note,
@@ -29,6 +37,12 @@
   color: var(--text-primary);
   font-size: var(--font-ui);
   font-weight: 600;
+}
+
+.subtitle {
+  color: var(--text-secondary);
+  font-size: var(--font-meta);
+  line-height: 1.4;
 }
 
 .types {
