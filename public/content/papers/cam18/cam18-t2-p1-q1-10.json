@@ -1,0 +1,197 @@
+{
+  "id": "cam18-t2-p1-q1-10",
+  "bookId": "cam18",
+  "bookNumber": 18,
+  "test": 2,
+  "part": 1,
+  "firstQuestion": 1,
+  "lastQuestion": 10,
+  "audio": "cam18/audio/cam18-t2-p1.mp3",
+  "durationSec": 468.76,
+  "blocks": [
+    {
+      "kind": "completion",
+      "firstQuestion": 1,
+      "lastQuestion": 10,
+      "instruction": "ONE WORD AND/OR A NUMBER",
+      "sections": [
+        {
+          "heading": "Benefits",
+          "questions": [
+            {
+              "number": 1,
+              "before": "",
+              "after": " provided for all staff",
+              "answer": "training",
+              "accepted": [],
+              "clipStart": 341.86,
+              "clipEnd": 360.4,
+              "transcript": "all employees get training - even temporary staff",
+              "trapDetail": "'all employees get training' = 'training provided for all staff'.",
+              "distractors": [
+                "uniforms"
+              ]
+            },
+            {
+              "number": 2,
+              "before": "",
+              "after": " during weekdays at all Milo's Restaurants",
+              "answer": "discount",
+              "accepted": [],
+              "clipStart": 386.6,
+              "clipEnd": 394.9,
+              "transcript": "you can get a discount at any of their restaurants",
+              "trapDetail": "'get a discount at any restaurant'.",
+              "distractors": [
+                "weekends"
+              ]
+            },
+            {
+              "number": 3,
+              "before": "",
+              "after": " provided after midnight",
+              "answer": "taxi",
+              "accepted": [],
+              "clipStart": 384.74,
+              "clipEnd": 394.9,
+              "transcript": "finish work after midnight, the company will pay for you to get a taxi home",
+              "trapDetail": "'pay for a taxi home' = 'taxi provided after midnight'.",
+              "distractors": [
+                "bus",
+                "bike"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Person specification",
+          "questions": [
+            {
+              "number": 4,
+              "before": "must care about maintaining a high standard of ",
+              "after": "",
+              "answer": "service",
+              "accepted": [],
+              "clipStart": 386.6,
+              "clipEnd": 390.7,
+              "transcript": "make sure we gave a really high level of service",
+              "trapDetail": "'high level of service' = 'high standard of service'.",
+              "distractors": [
+                "team"
+              ]
+            },
+            {
+              "number": 5,
+              "before": "must have a qualification in ",
+              "after": "",
+              "answer": "English",
+              "accepted": [],
+              "clipStart": 404.62,
+              "clipEnd": 408.84,
+              "transcript": "you'll need to have a certificate in English",
+              "trapDetail": "'certificate in English' = 'qualification in English'.",
+              "distractors": [
+                "communication"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": null,
+          "questions": [
+            {
+              "number": 6,
+              "before": "Location: ",
+              "after": " Street, Breakfast supervisor",
+              "answer": "Wivenhoe",
+              "accepted": [],
+              "clipStart": 401.61,
+              "clipEnd": 404.09,
+              "transcript": "The first one is in Wivenhoe Street",
+              "trapDetail": "Street name: 'Wivenhoe Street'.",
+              "distractors": [
+                "City Road"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Responsibilities",
+          "questions": [
+            {
+              "number": 7,
+              "before": "Making sure ",
+              "after": " is clean",
+              "answer": "equipment",
+              "accepted": [],
+              "clipStart": 265.07,
+              "clipEnd": 275.85,
+              "transcript": "checking all the procedures for cleaning the equipment are being followed",
+              "trapDetail": "'cleaning the equipment' = 'making sure equipment is clean'.",
+              "distractors": [
+                "portions"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Pay",
+          "questions": [
+            {
+              "number": 8,
+              "before": "Starting salary £ ",
+              "after": " per hour",
+              "answer": "9.75",
+              "accepted": [],
+              "clipStart": 395.26,
+              "clipEnd": 404.09,
+              "transcript": "to begin with, you'd be getting £9.75 but that goes up to £11.25 after three months",
+              "trapDetail": "£11.25 is after 3 months (distractor); starting salary is '£9.75'.",
+              "distractors": [
+                "11.25"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Junior chef",
+          "questions": [
+            {
+              "number": 9,
+              "before": "Maintaining stock and organising ",
+              "after": "",
+              "answer": "deliveries",
+              "accepted": [],
+              "clipStart": 314.85,
+              "clipEnd": 338.13,
+              "transcript": "responsible for making sure there's enough stock each week – and sorting out all the deliveries",
+              "trapDetail": "'sorting out all the deliveries' = 'organising deliveries'.",
+              "distractors": [
+                "stock"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Conditions",
+          "questions": [
+            {
+              "number": 10,
+              "before": "No work on a ",
+              "after": " once a month",
+              "answer": "Sunday",
+              "accepted": [],
+              "clipStart": 395.26,
+              "clipEnd": 404.09,
+              "transcript": "you do get one Sunday off every four weeks",
+              "trapDetail": "'one Sunday off every four weeks' = 'No work on a Sunday once a month'.",
+              "distractors": [
+                "four weeks"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

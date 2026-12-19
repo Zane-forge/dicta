@@ -1,0 +1,365 @@
+{
+  "id": "t1s2",
+  "test": 1,
+  "section": 2,
+  "title": "Section B · 听力篇章",
+  "sentences": [
+    {
+      "index": 0,
+      "audio": "audio/t1s2/000.mp3",
+      "start": 1.47,
+      "end": 9.41,
+      "text": "Makeup can do more than just change your appearance—it can also alter others' perceptions of you, for better or for worse.",
+      "blanks": [
+        {
+          "id": "t1s2-b001",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 41,
+          "charEnd": 51,
+          "answer": "appearance",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "audio": "audio/t1s2/001.mp3",
+      "start": 10.61,
+      "end": 30.33,
+      "text": "According to new research from the University of Stirling in Scotland, although both men and women perceive women who wear makeup as being of a higher status, men associate makeup with prestigious, positive qualities, while women view other women wearing makeup as being dominant and a potential threat.",
+      "blanks": [
+        {
+          "id": "t1s2-b002",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 198,
+          "charEnd": 216,
+          "answer": "positive qualities",
+          "accepted": []
+        },
+        {
+          "id": "t1s2-b003",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 286,
+          "charEnd": 302,
+          "answer": "potential threat",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "audio": "audio/t1s2/002.mp3",
+      "start": 31.07,
+      "end": 47.71,
+      "text": "The research showed that men and women both rated the faces with cosmetics as being more attractive, but only women rated made-up faces as being more dominant, while only men rated made-up faces as being higher in prestige.",
+      "blanks": []
+    },
+    {
+      "index": 3,
+      "audio": "audio/t1s2/003.mp3",
+      "start": 48.47,
+      "end": 60.87,
+      "text": "A follow-up study investigated the root cause behind these differences in perception, and found that female-on-female jealousy seemed to be the main cause of the differences in perception.",
+      "blanks": [
+        {
+          "id": "t1s2-b004",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 35,
+          "charEnd": 45,
+          "answer": "root cause",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "audio": "audio/t1s2/004.mp3",
+      "start": 62.09,
+      "end": 71.65,
+      "text": "Women rating women with makeup said they would be more jealous of them and thought they would be more attractive to men than their non-makeup wearing counterparts.",
+      "blanks": []
+    },
+    {
+      "index": 5,
+      "audio": "audio/t1s2/005.mp3",
+      "start": 72.85,
+      "end": 76.39,
+      "text": "Cosmetic products are good for more than just giving you a pretty face.",
+      "blanks": []
+    },
+    {
+      "index": 6,
+      "audio": "audio/t1s2/006.mp3",
+      "start": 77.05,
+      "end": 88.73,
+      "text": "It can be particularly useful for women to understand how wearing makeup alters others' perceptions of them in situations where they are trying to gain others' trust and admiration.",
+      "blanks": [
+        {
+          "id": "t1s2-b005",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 160,
+          "charEnd": 180,
+          "answer": "trust and admiration",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "audio": "audio/t1s2/007.mp3",
+      "start": 89.81,
+      "end": 99.23,
+      "text": "At a job interview, knowing whether the hiring committee will consist of men or women might influence a female candidate's decision about wearing makeup.",
+      "blanks": [
+        {
+          "id": "t1s2-b006",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 5,
+          "charEnd": 18,
+          "answer": "job interview",
+          "accepted": []
+        },
+        {
+          "id": "t1s2-b007",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 40,
+          "charEnd": 56,
+          "answer": "hiring committee",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "audio": "audio/t1s2/008.mp3",
+      "start": 100.21,
+      "end": 110.17,
+      "text": "Whether the interviewers will view her as attractive, dominant and prestigious can affect the interviewers' actions and perhaps the outcome of the interview itself.",
+      "blanks": []
+    },
+    {
+      "index": 9,
+      "audio": "audio/t1s2/009.mp3",
+      "start": 176.87,
+      "end": 184.41,
+      "text": "You may have seen advertisements trumpeting methods of changing a habit that require absolutely no willpower whatsoever.",
+      "blanks": [
+        {
+          "id": "t1s2-b008",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 55,
+          "charEnd": 71,
+          "answer": "changing a habit",
+          "accepted": []
+        },
+        {
+          "id": "t1s2-b009",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 99,
+          "charEnd": 108,
+          "answer": "willpower",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "audio": "audio/t1s2/010.mp3",
+      "start": 185.19,
+      "end": 189.31,
+      "text": "But can you really change a bad habit or create a good one without willpower?",
+      "blanks": []
+    },
+    {
+      "index": 11,
+      "audio": "audio/t1s2/011.mp3",
+      "start": 190.39,
+      "end": 200.99,
+      "text": "To answer this question, we first have to ask: \"What is willpower?\" Most people, sadly, think of it only as the ability to clench their teeth and resist attractive temptations.",
+      "blanks": [
+        {
+          "id": "t1s2-b010",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 146,
+          "charEnd": 175,
+          "answer": "resist attractive temptations",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "audio": "audio/t1s2/012.mp3",
+      "start": 201.89,
+      "end": 205.73,
+      "text": "In this view, willpower means self-denial and no fun.",
+      "blanks": []
+    },
+    {
+      "index": 13,
+      "audio": "audio/t1s2/013.mp3",
+      "start": 206.59,
+      "end": 209.37,
+      "text": "No wonder people hope to make changes without it.",
+      "blanks": []
+    },
+    {
+      "index": 14,
+      "audio": "audio/t1s2/014.mp3",
+      "start": 210.01,
+      "end": 221.27,
+      "text": "I define willpower as \"using only the thought of your motivators to control your actions.\" Let's say your motivators are \"prevent diabetes\" and \"reach a healthy weight\".",
+      "blanks": [
+        {
+          "id": "t1s2-b011",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 68,
+          "charEnd": 88,
+          "answer": "control your actions",
+          "accepted": []
+        },
+        {
+          "id": "t1s2-b012",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 153,
+          "charEnd": 167,
+          "answer": "healthy weight",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "audio": "audio/t1s2/015.mp3",
+      "start": 221.71,
+      "end": 232.31,
+      "text": "So if you are at the all-you-can-eat buffet, you think about your motivator—avoid diabetes through weight loss—and you take small portions and avoid the dessert table.",
+      "blanks": [
+        {
+          "id": "t1s2-b013",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 124,
+          "charEnd": 138,
+          "answer": "small portions",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "audio": "audio/t1s2/016.mp3",
+      "start": 233.23,
+      "end": 241.55,
+      "text": "So, amazingly enough, willpower begins with a thought—a bright idea—some way to improve your life or contribute to others.",
+      "blanks": [
+        {
+          "id": "t1s2-b014",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 80,
+          "charEnd": 97,
+          "answer": "improve your life",
+          "accepted": []
+        },
+        {
+          "id": "t1s2-b015",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 101,
+          "charEnd": 121,
+          "answer": "contribute to others",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "audio": "audio/t1s2/017.mp3",
+      "start": 242.07,
+      "end": 244.21,
+      "text": "This bright idea is your motivator.",
+      "blanks": []
+    },
+    {
+      "index": 18,
+      "audio": "audio/t1s2/018.mp3",
+      "start": 245.51,
+      "end": 251.73,
+      "text": "Doctor Walter Mischel, an expert on willpower skills, uses the expressive term \"a burning goal\".",
+      "blanks": []
+    },
+    {
+      "index": 19,
+      "audio": "audio/t1s2/019.mp3",
+      "start": 252.37,
+      "end": 259.13,
+      "text": "Whether you call it a motivator, a burning goal, or a bright idea, this idea is the force behind your willpower.",
+      "blanks": []
+    },
+    {
+      "index": 20,
+      "audio": "audio/t1s2/020.mp3",
+      "start": 260.65,
+      "end": 264.95,
+      "text": "What sort of bright ideas—motivators—make for effective willpower?",
+      "blanks": []
+    },
+    {
+      "index": 21,
+      "audio": "audio/t1s2/021.mp3",
+      "start": 265.57,
+      "end": 268.93,
+      "text": "In fact, any goal that you value strongly counts.",
+      "blanks": [
+        {
+          "id": "t1s2-b016",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 27,
+          "charEnd": 41,
+          "answer": "value strongly",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "audio": "audio/t1s2/022.mp3",
+      "start": 269.51,
+      "end": 277.59,
+      "text": "The list may include good health, self-respect, a better future for your family, a personal mission and being a role model for your child.",
+      "blanks": [
+        {
+          "id": "t1s2-b017",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 112,
+          "charEnd": 122,
+          "answer": "role model",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "audio": "audio/t1s2/023.mp3",
+      "start": 278.21,
+      "end": 281.15,
+      "text": "All these can certainly drive a positive change.",
+      "blanks": []
+    }
+  ]
+}

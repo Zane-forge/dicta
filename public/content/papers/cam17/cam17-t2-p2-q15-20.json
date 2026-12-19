@@ -1,0 +1,119 @@
+{
+  "id": "cam17-t2-p2-q15-20",
+  "bookId": "cam17",
+  "bookNumber": 17,
+  "test": 2,
+  "part": 2,
+  "firstQuestion": 15,
+  "lastQuestion": 20,
+  "audio": "cam17/audio/cam17-t2-p2.mp3",
+  "durationSec": 445.1,
+  "blocks": [
+    {
+      "kind": "matching",
+      "firstQuestion": 15,
+      "lastQuestion": 20,
+      "instruction": "Choose SIX answers from the box and write the correct letter, A–H, next to Questions 15–20.",
+      "boxTitle": "Activities",
+      "allowReuse": false,
+      "options": [
+        {
+          "key": "A",
+          "text": "shopping"
+        },
+        {
+          "key": "B",
+          "text": "watching cows being milked"
+        },
+        {
+          "key": "C",
+          "text": "seeing old farming equipment"
+        },
+        {
+          "key": "D",
+          "text": "eating and drinking"
+        },
+        {
+          "key": "E",
+          "text": "starting a trip"
+        },
+        {
+          "key": "F",
+          "text": "seeing rare breeds of animals"
+        },
+        {
+          "key": "G",
+          "text": "helping to look after animals"
+        },
+        {
+          "key": "H",
+          "text": "using farming tools"
+        }
+      ],
+      "questions": [
+        {
+          "number": 15,
+          "prompt": "dairy",
+          "answer": "D",
+          "clipStart": 301.92,
+          "clipEnd": 310.64,
+          "transcript": "place to go for lunch, or afternoon tea, or just a cup of coffee and a slice of homemade cake",
+          "trapDetail": "'lunch, tea, coffee, cake' = 'eating and drinking' (D).",
+          "distractors": []
+        },
+        {
+          "number": 16,
+          "prompt": "large barn",
+          "answer": "C",
+          "clipStart": 311.49,
+          "clipEnd": 321.19,
+          "transcript": "collection of agricultural tools",
+          "trapDetail": "'collection of agricultural tools' = 'seeing old farming equipment' (C).",
+          "distractors": []
+        },
+        {
+          "number": 17,
+          "prompt": "small barn",
+          "answer": "G",
+          "clipStart": 330.37,
+          "clipEnd": 338.57,
+          "transcript": "groom the donkeys and horses, to keep their coats clean",
+          "trapDetail": "'groom donkeys and horses' = 'helping to look after animals' (G).",
+          "distractors": []
+        },
+        {
+          "number": 18,
+          "prompt": "stables",
+          "answer": "A",
+          "clipStart": 345.38,
+          "clipEnd": 360.02,
+          "transcript": "place to go to buy gifts, books, our own jams and pickles",
+          "trapDetail": "'buy gifts, books, jams' = 'shopping' (A).",
+          "distractors": []
+        },
+        {
+          "number": 19,
+          "prompt": "shed",
+          "answer": "E",
+          "clipStart": 360.79,
+          "clipEnd": 372.11,
+          "transcript": "climb into a horse-drawn carriage for a lovely, relaxing tour",
+          "trapDetail": "'climb into carriage for a tour' = 'starting a trip' (E).",
+          "distractors": []
+        },
+        {
+          "number": 20,
+          "prompt": "parkland",
+          "answer": "F",
+          "clipStart": 387.75,
+          "clipEnd": 393.77,
+          "transcript": "types of cattle and sheep that are hardly ever found on farms these days",
+          "trapDetail": "'cattle and sheep hardly ever found' = 'seeing rare breeds of animals' (F).",
+          "distractors": []
+        }
+      ],
+      "leadPrompt": "Which activity is offered at each of the following locations on the farm?"
+    }
+  ],
+  "audioStartSec": 268.97
+}

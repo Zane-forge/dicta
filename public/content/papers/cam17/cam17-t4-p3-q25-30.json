@@ -1,0 +1,119 @@
+{
+  "id": "cam17-t4-p3-q25-30",
+  "bookId": "cam17",
+  "bookNumber": 17,
+  "test": 4,
+  "part": 3,
+  "firstQuestion": 25,
+  "lastQuestion": 30,
+  "audio": "cam17/audio/cam17-t4-p3.mp3",
+  "durationSec": 411.61,
+  "blocks": [
+    {
+      "kind": "matching",
+      "firstQuestion": 25,
+      "lastQuestion": 30,
+      "instruction": "Choose SIX answers from the box and write the correct letter, A–H, next to Questions 25–30.",
+      "boxTitle": "Comments about the development of the equipment",
+      "allowReuse": false,
+      "options": [
+        {
+          "key": "A",
+          "text": "It could cause excessive sweating."
+        },
+        {
+          "key": "B",
+          "text": "The material was being mass produced for another purpose."
+        },
+        {
+          "key": "C",
+          "text": "People often needed to make their own."
+        },
+        {
+          "key": "D",
+          "text": "It often had to be replaced."
+        },
+        {
+          "key": "E",
+          "text": "The material was expensive."
+        },
+        {
+          "key": "F",
+          "text": "It was unpopular among spectators."
+        },
+        {
+          "key": "G",
+          "text": "It caused injuries."
+        },
+        {
+          "key": "H",
+          "text": "No one using it liked it at first."
+        }
+      ],
+      "questions": [
+        {
+          "number": 25,
+          "prompt": "table tennis bat",
+          "answer": "B",
+          "clipStart": 216.65,
+          "clipEnd": 224.25,
+          "transcript": "factory was making rolls of the rubber in bulk for something like horse harnesses",
+          "trapDetail": "'rubber in bulk for horse harnesses' = 'material mass produced for another purpose' (B).",
+          "distractors": []
+        },
+        {
+          "number": 26,
+          "prompt": "cricket helmet",
+          "answer": "F",
+          "clipStart": 242.66,
+          "clipEnd": 256.38,
+          "transcript": "batsman who first wore it was booed and jeered by people watching",
+          "trapDetail": "'booed and jeered by people watching' = 'unpopular among spectators' (F).",
+          "distractors": []
+        },
+        {
+          "number": 27,
+          "prompt": "cycle helmet",
+          "answer": "A",
+          "clipStart": 284.06,
+          "clipEnd": 289.8,
+          "transcript": "cyclists ended up with wet hair from all the hard exercise",
+          "trapDetail": "'wet hair from exercise' = 'cause excessive sweating' (A).",
+          "distractors": []
+        },
+        {
+          "number": 28,
+          "prompt": "golf club",
+          "answer": "D",
+          "clipStart": 306.52,
+          "clipEnd": 315.66,
+          "transcript": "made entirely of wood, it would easily break and players had to get another",
+          "trapDetail": "'easily break / get another' = 'often had to be replaced' (D).",
+          "distractors": []
+        },
+        {
+          "number": 29,
+          "prompt": "hockey stick",
+          "answer": "C",
+          "clipStart": 329.78,
+          "clipEnd": 336.02,
+          "transcript": "when the game started you had to produce a stick yourself",
+          "trapDetail": "'produce a stick yourself' = 'needed to make their own' (C).",
+          "distractors": []
+        },
+        {
+          "number": 30,
+          "prompt": "football",
+          "answer": "G",
+          "clipStart": 359.16,
+          "clipEnd": 364.36,
+          "transcript": "damage to player's necks when the ball was headed",
+          "trapDetail": "'damage to player's necks' = 'caused injuries' (G).",
+          "distractors": []
+        }
+      ],
+      "leadPrompt": "What comment do the students make about the development of each of the following items of sporting equipment?"
+    }
+  ],
+  "audioStartSec": 175.1
+}

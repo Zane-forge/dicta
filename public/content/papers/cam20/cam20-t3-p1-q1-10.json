@@ -1,0 +1,183 @@
+{
+  "id": "cam20-t3-p1-q1-10",
+  "bookId": "cam20",
+  "bookNumber": 20,
+  "test": 3,
+  "part": 1,
+  "firstQuestion": 1,
+  "lastQuestion": 10,
+  "audio": "cam20/audio/cam20-t3-p1.mp3",
+  "durationSec": 439.65,
+  "blocks": [
+    {
+      "kind": "completion",
+      "firstQuestion": 1,
+      "lastQuestion": 10,
+      "instruction": "ONE WORD AND/OR A NUMBER",
+      "sections": [
+        {
+          "heading": "Peak Rentals",
+          "questions": [
+            {
+              "number": 1,
+              "before": "Prices range from $105 to $ ",
+              "after": " per room per month",
+              "answer": "239",
+              "accepted": [],
+              "clipStart": 147.33,
+              "clipEnd": 154.79,
+              "transcript": "monthly price per room starts at $105 and goes up to $239",
+              "trapDetail": "Must extract the upper limit '239' matching 'to $ [1]'.",
+              "distractors": [
+                "105"
+              ]
+            },
+            {
+              "number": 2,
+              "before": "The furniture is very ",
+              "after": "",
+              "answer": "modern",
+              "accepted": [],
+              "clipStart": 170.23,
+              "clipEnd": 176.35,
+              "transcript": "the furniture from Peak Rentals is more modern than any of the other companies",
+              "trapDetail": "'more modern than any of the other companies' -> 'very modern'.",
+              "distractors": [
+                "Peak"
+              ]
+            },
+            {
+              "number": 3,
+              "before": "Special offer: free ",
+              "after": " with every living room set",
+              "answer": "lamp",
+              "accepted": [],
+              "clipStart": 190.82,
+              "clipEnd": 200.64,
+              "transcript": "if you rent living room furniture, I believe that's a set of chairs and a TV table, you'll also get a lamp at no extra cost",
+              "trapDetail": "Chairs and TV table are the living room set; the free item 'at no extra cost' is a 'lamp'.",
+              "distractors": [
+                "chairs",
+                "TV table",
+                "table"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": null,
+          "questions": [
+            {
+              "number": 4,
+              "before": "Company name: ",
+              "after": " and Oliver",
+              "answer": "Aaron",
+              "accepted": [],
+              "clipStart": 206.78,
+              "clipEnd": 209.94,
+              "transcript": "Then you could try Aaron and Oliver",
+              "trapDetail": "Name 'Aaron' paired with 'and Oliver'.",
+              "distractors": [
+                "Oliver"
+              ]
+            },
+            {
+              "number": 5,
+              "before": "12% monthly fee for ",
+              "after": "",
+              "answer": "damage",
+              "accepted": [],
+              "clipStart": 222.57,
+              "clipEnd": 229.47,
+              "transcript": "they charge an extra 12% every month in case of damage",
+              "trapDetail": "'charge an extra 12% every month in case of damage' -> 'fee for damage'.",
+              "distractors": [
+                "cleaning"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Larch Furniture",
+          "questions": [
+            {
+              "number": 6,
+              "before": "Offers cheapest prices for renting furniture and ",
+              "after": " items",
+              "answer": "electronic",
+              "accepted": [],
+              "clipStart": 304.22,
+              "clipEnd": 308.26,
+              "transcript": "That's for both furniture and also electronic equipment",
+              "trapDetail": "'furniture and also electronic equipment' -> 'furniture and electronic items'.",
+              "distractors": [
+                "furniture"
+              ]
+            },
+            {
+              "number": 7,
+              "before": "Must have own ",
+              "after": "",
+              "answer": "insurance",
+              "accepted": [],
+              "clipStart": 321.74,
+              "clipEnd": 327.54,
+              "transcript": "you have to take out insurance on the furniture and you need to organize that yourself",
+              "trapDetail": "'organize that yourself' = 'Must have own insurance'.",
+              "distractors": [
+                "contract"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": null,
+          "questions": [
+            {
+              "number": 8,
+              "before": "Company name: ",
+              "after": " Rentals",
+              "answer": "Space",
+              "accepted": [],
+              "clipStart": 348.25,
+              "clipEnd": 353.37,
+              "transcript": "It's called Space Rentals, and it's located very near to the house",
+              "trapDetail": "Company name 'Space Rentals'.",
+              "distractors": [
+                "house"
+              ]
+            },
+            {
+              "number": 9,
+              "before": "See the ",
+              "after": " for the most up-to-date prices",
+              "answer": "app",
+              "accepted": [],
+              "clipStart": 354.43,
+              "clipEnd": 363.31,
+              "transcript": "so it's best to use their app to find out what it would cost you to use them",
+              "trapDetail": "'use their app to find out what it would cost' -> 'See the app'.",
+              "distractors": [
+                "charges"
+              ]
+            },
+            {
+              "number": 10,
+              "before": "",
+              "after": " are allowed within 7 days of delivery",
+              "answer": "exchanges",
+              "accepted": [],
+              "clipStart": 365.52,
+              "clipEnd": 376.28,
+              "transcript": "if you don't like the furniture once it's delivered, you can request exchanges, as long as you do that within a week",
+              "trapDetail": "'within a week' = 'within 7 days'; action allowed is 'exchanges'.",
+              "distractors": [
+                "furniture"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

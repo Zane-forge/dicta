@@ -1,0 +1,137 @@
+{
+  "id": "cam17-t4-p2-q11-14",
+  "bookId": "cam17",
+  "bookNumber": 17,
+  "test": 4,
+  "part": 2,
+  "firstQuestion": 11,
+  "lastQuestion": 14,
+  "audio": "cam17/audio/cam17-t4-p2.mp3",
+  "durationSec": 472.63,
+  "blocks": [
+    {
+      "kind": "choice",
+      "firstQuestion": 11,
+      "lastQuestion": 14,
+      "instruction": "Choose the correct letter, A, B or C.",
+      "questions": [
+        {
+          "numbers": [
+            11
+          ],
+          "selectCount": 1,
+          "prompt": "Many hotel managers are unaware that their staff often leave because of",
+          "options": [
+            {
+              "key": "A",
+              "text": "a lack of training."
+            },
+            {
+              "key": "B",
+              "text": "long hours."
+            },
+            {
+              "key": "C",
+              "text": "low pay."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 102.11,
+          "clipEnd": 109.91,
+          "transcript": "what they don't realise is that it's the lack of training in many hotel jobs which is a huge factor",
+          "trapDetail": "'what they don't realise' = 'unaware'; 'lack of training' (A).",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            12
+          ],
+          "selectCount": 1,
+          "prompt": "What is the impact of high staff turnover on managers?",
+          "options": [
+            {
+              "key": "A",
+              "text": "an increased workload"
+            },
+            {
+              "key": "B",
+              "text": "low morale"
+            },
+            {
+              "key": "C",
+              "text": "an inability to meet targets"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 116.38,
+          "clipEnd": 128.36,
+          "transcript": "very time-consuming, and managers may have to cover some duties while waiting for new staff",
+          "trapDetail": "'cover duties / time-consuming' = 'increased workload' (A).",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            13
+          ],
+          "selectCount": 1,
+          "prompt": "What mistake should managers always avoid?",
+          "options": [
+            {
+              "key": "A",
+              "text": "failing to treat staff equally"
+            },
+            {
+              "key": "B",
+              "text": "reorganising shifts without warning"
+            },
+            {
+              "key": "C",
+              "text": "neglecting to have enough staff during busy periods"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 163.69,
+          "clipEnd": 180.09,
+          "transcript": "make sure you never give certain staff preferential treatment. All staff should be given some choice",
+          "trapDetail": "'never give preferential treatment' = 'avoid failing to treat staff equally' (A).",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            14
+          ],
+          "selectCount": 1,
+          "prompt": "What unexpected benefit did Dunwich Hotel notice after improving staff retention rates?",
+          "options": [
+            {
+              "key": "A",
+              "text": "a fall in customer complaints"
+            },
+            {
+              "key": "B",
+              "text": "an increase in loyalty club membership"
+            },
+            {
+              "key": "C",
+              "text": "a rise in spending per customer"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 209.73,
+          "clipEnd": 220.01,
+          "transcript": "noticed a significant increase in the amount each customer spent during their stay",
+          "trapDetail": "'increase in amount each customer spent' = 'rise in spending per customer' (C).",
+          "distractors": []
+        }
+      ]
+    }
+  ]
+}

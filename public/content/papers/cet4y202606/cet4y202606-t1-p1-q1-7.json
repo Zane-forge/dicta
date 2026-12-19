@@ -1,0 +1,386 @@
+{
+  "id": "cet4y202606-t1-p1-q1-7",
+  "bookId": "cet4y202606",
+  "bookNumber": 202606,
+  "exam": "cet4",
+  "year": 2026,
+  "month": 6,
+  "variant": 1,
+  "materialType": "news",
+  "test": 1,
+  "part": 1,
+  "firstQuestion": 1,
+  "lastQuestion": 7,
+  "audio": "cet4y202606/audio/cet4y202606-t1-p1.mp3",
+  "durationSec": 391.88,
+  "blocks": [
+    {
+      "kind": "choice",
+      "firstQuestion": 1,
+      "lastQuestion": 2,
+      "instruction": "News Report 1 · Questions 1–2",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 0,
+        "end": 115.64
+      },
+      "questions": [
+        {
+          "numbers": [
+            1
+          ],
+          "selectCount": 1,
+          "prompt": "Why was Keith Stonehouse left with a $1,000 bill?",
+          "options": [
+            {
+              "key": "A",
+              "text": "He had bought meals with his online food ordering account."
+            },
+            {
+              "key": "B",
+              "text": "His son had used his cell phone to pay for playing a game."
+            },
+            {
+              "key": "C",
+              "text": "His son had ordered food from several restaurants."
+            },
+            {
+              "key": "D",
+              "text": "He had dined out at a famous five-star restaurant."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 2.18,
+          "clipEnd": 11.31,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 2.18,
+              "end": 11.31
+            }
+          ],
+          "transcript": "A man was left with a $1,000 bill, after his 6-year-old son ordered a virtual buffet of food from several restaurants last weekend.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202606",
+              "sectionId": "t1s1",
+              "sentenceIndex": 0
+            }
+          ]
+        },
+        {
+          "numbers": [
+            2
+          ],
+          "selectCount": 1,
+          "prompt": "What does the news report say Keith Stonehouse is planning to do?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Teach his son a lesson."
+            },
+            {
+              "key": "B",
+              "text": "Change his password."
+            },
+            {
+              "key": "C",
+              "text": "Ask his neighbors for help."
+            },
+            {
+              "key": "D",
+              "text": "Buy a bigger refrigerator."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 61.26,
+          "clipEnd": 67.83,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 61.26,
+              "end": 67.83
+            }
+          ],
+          "transcript": "The father is planning to change his password.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202606",
+              "sectionId": "t1s1",
+              "sentenceIndex": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "firstQuestion": 3,
+      "lastQuestion": 4,
+      "instruction": "News Report 2 · Questions 3–4",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 115.64,
+        "end": 232.88
+      },
+      "questions": [
+        {
+          "numbers": [
+            3
+          ],
+          "selectCount": 1,
+          "prompt": "What did animal behaviour experts do according to the news report?",
+          "options": [
+            {
+              "key": "A",
+              "text": "They examined how visitors affected animal behaviour in zoos."
+            },
+            {
+              "key": "B",
+              "text": "They studied when the best time to feed animals in public was."
+            },
+            {
+              "key": "C",
+              "text": "They studied how animals adapted themselves to life in zoos."
+            },
+            {
+              "key": "D",
+              "text": "They examined what behaviours indicated animal boredom."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 117.72,
+          "clipEnd": 129.03,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 117.72,
+              "end": 129.03
+            }
+          ],
+          "transcript": "They examined how visitors affected the behaviour of more than 250 species in zoos.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202606",
+              "sectionId": "t1s1",
+              "sentenceIndex": 10
+            }
+          ]
+        },
+        {
+          "numbers": [
+            4
+          ],
+          "selectCount": 1,
+          "prompt": "Why have some animal species likely become used to the presence of humans?",
+          "options": [
+            {
+              "key": "A",
+              "text": "They socialise with zookeepers as well as with each other."
+            },
+            {
+              "key": "B",
+              "text": "They show good adaptability to living with humans."
+            },
+            {
+              "key": "C",
+              "text": "They have been kept as pets by humans."
+            },
+            {
+              "key": "D",
+              "text": "They have been born and raised in zoos."
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "clipStart": 149.44,
+          "clipEnd": 167.73,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 149.44,
+              "end": 167.73
+            }
+          ],
+          "transcript": "Some animal species have been born and raised in zoos, and so have likely become used to the presence of humans.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202606",
+              "sectionId": "t1s1",
+              "sentenceIndex": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "firstQuestion": 5,
+      "lastQuestion": 7,
+      "instruction": "News Report 3 · Questions 5–7",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 232.88,
+        "end": 391.88
+      },
+      "questions": [
+        {
+          "numbers": [
+            5
+          ],
+          "selectCount": 1,
+          "prompt": "What is Denver doing with its popular electric bike incentive program?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Adjusting it."
+            },
+            {
+              "key": "B",
+              "text": "Suspending it."
+            },
+            {
+              "key": "C",
+              "text": "Reevaluating it."
+            },
+            {
+              "key": "D",
+              "text": "Expanding it."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 235.46,
+          "clipEnd": 239.67,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 235.46,
+              "end": 239.67
+            }
+          ],
+          "transcript": "Denver is suspending its popular electric bike incentive program.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202606",
+              "sectionId": "t1s1",
+              "sentenceIndex": 17
+            }
+          ]
+        },
+        {
+          "numbers": [
+            6
+          ],
+          "selectCount": 1,
+          "prompt": "How did the electric bike incentive program benefit residents?",
+          "options": [
+            {
+              "key": "A",
+              "text": "They could buy an electric bike for $400 in April."
+            },
+            {
+              "key": "B",
+              "text": "They could buy their first electric bike at a discount."
+            },
+            {
+              "key": "C",
+              "text": "They could enjoy free after-sale service for their purchase."
+            },
+            {
+              "key": "D",
+              "text": "They could get $1,200 from government funds if they qualified."
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "clipStart": 240.32,
+          "clipEnd": 259.55,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 240.32,
+              "end": 259.55
+            }
+          ],
+          "transcript": "Residents who met certain income qualifications could qualify for $1,200.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202606",
+              "sectionId": "t1s1",
+              "sentenceIndex": 20
+            }
+          ]
+        },
+        {
+          "numbers": [
+            7
+          ],
+          "selectCount": 1,
+          "prompt": "What does the city of Denver expect to do early next year?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Put 400 more electric bikes on its streets."
+            },
+            {
+              "key": "B",
+              "text": "Increase the program funding by 8 percent."
+            },
+            {
+              "key": "C",
+              "text": "Resume its electric bike incentive program."
+            },
+            {
+              "key": "D",
+              "text": "Invest millions of dollars into the local economy."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 300.78,
+          "clipEnd": 314.99,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 300.78,
+              "end": 314.99
+            }
+          ],
+          "transcript": "The city expects to resume the program early next year.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202606",
+              "sectionId": "t1s1",
+              "sentenceIndex": 28
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

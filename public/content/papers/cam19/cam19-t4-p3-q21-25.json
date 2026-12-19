@@ -1,0 +1,166 @@
+{
+  "id": "cam19-t4-p3-q21-25",
+  "bookId": "cam19",
+  "bookNumber": 19,
+  "test": 4,
+  "part": 3,
+  "firstQuestion": 21,
+  "lastQuestion": 25,
+  "audio": "cam19/audio/cam19-t4-p3.mp3",
+  "durationSec": 429.37,
+  "blocks": [
+    {
+      "kind": "choice",
+      "firstQuestion": 21,
+      "lastQuestion": 25,
+      "instruction": "Choose the correct letter, A, B or C.",
+      "questions": [
+        {
+          "numbers": [
+            21
+          ],
+          "selectCount": 1,
+          "prompt": "Kieran thinks the packing advice given by Jane's grandfather is",
+          "options": [
+            {
+              "key": "A",
+              "text": "common sense."
+            },
+            {
+              "key": "B",
+              "text": "hard to follow."
+            },
+            {
+              "key": "C",
+              "text": "over-protective."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 75.56,
+          "clipEnd": 82.98,
+          "transcript": "support the spine otherwise the paper can come away from the cover... That just seems like common sense",
+          "trapDetail": "'just seems like common sense' -> A.",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            22
+          ],
+          "selectCount": 1,
+          "prompt": "How does Jane feel about the books her grandfather has given her?",
+          "options": [
+            {
+              "key": "A",
+              "text": "They are not worth keeping."
+            },
+            {
+              "key": "B",
+              "text": "They should go to a collector."
+            },
+            {
+              "key": "C",
+              "text": "They have sentimental value for her."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 122.1,
+          "clipEnd": 130.4,
+          "transcript": "I should dump them really... but I'd feel bad. They'll always remind me of him",
+          "trapDetail": "'They'll always remind me of him' = 'sentimental value' (C).",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            23
+          ],
+          "selectCount": 1,
+          "prompt": "Jane and Kieran agree that hardback books should be",
+          "options": [
+            {
+              "key": "A",
+              "text": "put out on display."
+            },
+            {
+              "key": "B",
+              "text": "given as gifts to visitors."
+            },
+            {
+              "key": "C",
+              "text": "more attractively designed."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 184.16,
+          "clipEnd": 193.68,
+          "transcript": "book covers can be a work of art in themselves. Some are really eye-catching... deserve to be seen",
+          "trapDetail": "'deserve to be seen / eye catching' = 'put out on display' (A).",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            24
+          ],
+          "selectCount": 1,
+          "prompt": "While talking about taking a book from a shelf, Jane",
+          "options": [
+            {
+              "key": "A",
+              "text": "describes the mistakes other people make doing it."
+            },
+            {
+              "key": "B",
+              "text": "reflects on a significant childhood experience."
+            },
+            {
+              "key": "C",
+              "text": "explains why some books are easier to remove than others."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 213.64,
+          "clipEnd": 220.94,
+          "transcript": "He watched me pull a heavy book off the shelf when I was small, and it fell on the floor and broke apart",
+          "trapDetail": "'when I was small, it fell and broke' = 'reflects on a significant childhood experience' (B).",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            25
+          ],
+          "selectCount": 1,
+          "prompt": "What do Jane and Kieran suggest about new books?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Their parents liked buying them as presents."
+            },
+            {
+              "key": "B",
+              "text": "They would like to buy more of them."
+            },
+            {
+              "key": "C",
+              "text": "Not everyone can afford them."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 235.98,
+          "clipEnd": 240.9,
+          "transcript": "I guess we're lucky we can buy them... they're so expensive",
+          "trapDetail": "'lucky we can buy them / expensive' = 'Not everyone can afford them' (C).",
+          "distractors": []
+        }
+      ]
+    }
+  ]
+}

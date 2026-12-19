@@ -1,0 +1,167 @@
+{
+  "id": "cam20-t2-p3-q26-30",
+  "bookId": "cam20",
+  "bookNumber": 20,
+  "test": 2,
+  "part": 3,
+  "firstQuestion": 26,
+  "lastQuestion": 30,
+  "audio": "cam20/audio/cam20-t2-p3.mp3",
+  "durationSec": 422.39,
+  "blocks": [
+    {
+      "kind": "choice",
+      "firstQuestion": 26,
+      "lastQuestion": 30,
+      "instruction": "Choose the correct letter, A, B or C.",
+      "questions": [
+        {
+          "numbers": [
+            26
+          ],
+          "selectCount": 1,
+          "prompt": "Rosie says that in her own city the main problem is",
+          "options": [
+            {
+              "key": "A",
+              "text": "Crime"
+            },
+            {
+              "key": "B",
+              "text": "Housing"
+            },
+            {
+              "key": "C",
+              "text": "Unemployment"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 221.16,
+          "clipEnd": 228.1,
+          "transcript": "that's linked to another more serious issue, which is that a lot of people don't have jobs",
+          "trapDetail": "Speaker mentions housing/crime as background, but identifies 'more serious issue' as 'people don't have jobs' (C).",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            27
+          ],
+          "selectCount": 1,
+          "prompt": "What recent additions to the outskirts of their cities are both students happy about?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Conference centres"
+            },
+            {
+              "key": "B",
+              "text": "Sports centres"
+            },
+            {
+              "key": "C",
+              "text": "Retail centres"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 253.0,
+          "clipEnd": 260.88,
+          "transcript": "the outskirts are ideal for buildings that need a lot of space, like for conferences. They've opened a couple of big ones",
+          "trapDetail": "'for conferences... opened a couple of big ones' = 'Conference centres' (A).",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            28
+          ],
+          "selectCount": 1,
+          "prompt": "The students agree that developing disused industrial sites may",
+          "options": [
+            {
+              "key": "A",
+              "text": "Have unexpected costs"
+            },
+            {
+              "key": "B",
+              "text": "Damage the urban environment"
+            },
+            {
+              "key": "C",
+              "text": "Destroy valuable historical buildings"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 294.1,
+          "clipEnd": 298.4,
+          "transcript": "that can't be cheap. And I bet it's often not budgeted for",
+          "trapDetail": "'often not budgeted for' = 'Have unexpected costs' (A).",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            29
+          ],
+          "selectCount": 1,
+          "prompt": "The students will mention Masdar City as an example of an attempt to achieve",
+          "options": [
+            {
+              "key": "A",
+              "text": "Daily collections for waste recycling"
+            },
+            {
+              "key": "B",
+              "text": "Sustainable energy use"
+            },
+            {
+              "key": "C",
+              "text": "Free transport for everyone"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 306.2,
+          "clipEnd": 311.68,
+          "transcript": "city which set out to depend entirely on renewable energy",
+          "trapDetail": "'depend entirely on renewable energy' = 'Sustainable energy use' (B).",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            30
+          ],
+          "selectCount": 1,
+          "prompt": "When discussing the ecotown of Greenhill Abbots, Colin is uncertain about",
+          "options": [
+            {
+              "key": "A",
+              "text": "What its objectives were"
+            },
+            {
+              "key": "B",
+              "text": "Why there was opposition to it"
+            },
+            {
+              "key": "C",
+              "text": "How much of it has actually been built"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 344.1,
+          "clipEnd": 348.48,
+          "transcript": "I'm not sure how far they've got with it",
+          "trapDetail": "'not sure how far they've got with it' = uncertain about 'How much of it has actually been built' (C).",
+          "distractors": []
+        }
+      ]
+    }
+  ],
+  "audioStartSec": 192.41
+}

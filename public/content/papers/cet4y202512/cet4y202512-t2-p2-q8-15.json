@@ -1,0 +1,420 @@
+{
+  "id": "cet4y202512-t2-p2-q8-15",
+  "bookId": "cet4y202512",
+  "bookNumber": 202512,
+  "exam": "cet4",
+  "year": 2025,
+  "month": 12,
+  "variant": 2,
+  "materialType": "conversation",
+  "test": 2,
+  "part": 2,
+  "firstQuestion": 8,
+  "lastQuestion": 15,
+  "audio": "cet4y202512/audio/cet4y202512-t2-p2.mp3",
+  "durationSec": 369.05,
+  "blocks": [
+    {
+      "kind": "choice",
+      "firstQuestion": 8,
+      "lastQuestion": 11,
+      "instruction": "Conversation 1 · Questions 8–11",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 0,
+        "end": 188.46
+      },
+      "questions": [
+        {
+          "numbers": [
+            8
+          ],
+          "selectCount": 1,
+          "prompt": "Why does the woman say she swears it?",
+          "options": [
+            {
+              "key": "A",
+              "text": "The man doesn't agree Hannah is poor."
+            },
+            {
+              "key": "B",
+              "text": "The man doesn't believe what she says."
+            },
+            {
+              "key": "C",
+              "text": "The man doesn't think she can be a millionaire."
+            },
+            {
+              "key": "D",
+              "text": "The man doesn't consider her to be trustworthy."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 26.61,
+          "clipEnd": 37.9,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 26.61,
+              "end": 37.9
+            }
+          ],
+          "transcript": "You're really not joking, are you?",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202512",
+              "sectionId": "t2s2",
+              "sentenceIndex": 16
+            }
+          ]
+        },
+        {
+          "numbers": [
+            9
+          ],
+          "selectCount": 1,
+          "prompt": "What do we learn about Hannah from the conversation?",
+          "options": [
+            {
+              "key": "A",
+              "text": "She no longer has any money left."
+            },
+            {
+              "key": "B",
+              "text": "She has been betrayed by her family."
+            },
+            {
+              "key": "C",
+              "text": "She can no longer hold on to her job."
+            },
+            {
+              "key": "D",
+              "text": "She has been robbed of 5 million Euros."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 44.03,
+          "clipEnd": 50.38,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 44.03,
+              "end": 50.38
+            }
+          ],
+          "transcript": "Well, it turns out that she's spent it all already.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202512",
+              "sectionId": "t2s2",
+              "sentenceIndex": 21
+            }
+          ]
+        },
+        {
+          "numbers": [
+            10
+          ],
+          "selectCount": 1,
+          "prompt": "What does the man think really matters to people?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Fortune."
+            },
+            {
+              "key": "B",
+              "text": "Family."
+            },
+            {
+              "key": "C",
+              "text": "Harmony."
+            },
+            {
+              "key": "D",
+              "text": "Happiness."
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "clipStart": 66.93,
+          "clipEnd": 72.1,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 66.93,
+              "end": 72.1
+            }
+          ],
+          "transcript": "Because that's what matters, isn't it?",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202512",
+              "sectionId": "t2s2",
+              "sentenceIndex": 28
+            }
+          ]
+        },
+        {
+          "numbers": [
+            11
+          ],
+          "selectCount": 1,
+          "prompt": "What does Hannah's husband say he'll do if she sells the new car?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Divorce her."
+            },
+            {
+              "key": "B",
+              "text": "Leave home."
+            },
+            {
+              "key": "C",
+              "text": "Buy her a more expensive model."
+            },
+            {
+              "key": "D",
+              "text": "Let the best thing happen to them."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 90.15,
+          "clipEnd": 102.78,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 90.15,
+              "end": 102.78
+            }
+          ],
+          "transcript": "He says the car is the best thing that has ever happened to him, and if she sells it, he will divorce her.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202512",
+              "sectionId": "t2s2",
+              "sentenceIndex": 35
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "firstQuestion": 12,
+      "lastQuestion": 15,
+      "instruction": "Conversation 2 · Questions 12–15",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 188.46,
+        "end": 369.05
+      },
+      "questions": [
+        {
+          "numbers": [
+            12
+          ],
+          "selectCount": 1,
+          "prompt": "What does the man say about Jake?",
+          "options": [
+            {
+              "key": "A",
+              "text": "He is not outstanding in Science and Math."
+            },
+            {
+              "key": "B",
+              "text": "He does not have a strong academic record."
+            },
+            {
+              "key": "C",
+              "text": "He is not yet mature enough to live on his own."
+            },
+            {
+              "key": "D",
+              "text": "He does not like Westwood Elementary School."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 206.31,
+          "clipEnd": 220.32,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 206.31,
+              "end": 220.32
+            }
+          ],
+          "transcript": "I admit that their academic record is very strong with many outstanding awards for achievements in Science and Math, but he is just not mature enough to live on his own at this point.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202512",
+              "sectionId": "t2s2",
+              "sentenceIndex": 40
+            }
+          ]
+        },
+        {
+          "numbers": [
+            13
+          ],
+          "selectCount": 1,
+          "prompt": "Why does the woman feel uncomfortable about sending Jake to Lakeview School?",
+          "options": [
+            {
+              "key": "A",
+              "text": "It is too far away."
+            },
+            {
+              "key": "B",
+              "text": "It is newly opened."
+            },
+            {
+              "key": "C",
+              "text": "It lacks outdoor sports facilities."
+            },
+            {
+              "key": "D",
+              "text": "It has too few first-class teachers."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 231.87,
+          "clipEnd": 246.08,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 231.87,
+              "end": 246.08
+            }
+          ],
+          "transcript": "They did just open, though, so I don't think I feel comfortable having our son in the first class of a brand-new school.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202512",
+              "sectionId": "t2s2",
+              "sentenceIndex": 44
+            }
+          ]
+        },
+        {
+          "numbers": [
+            14
+          ],
+          "selectCount": 1,
+          "prompt": "What does the man say about their local school?",
+          "options": [
+            {
+              "key": "A",
+              "text": "It has a beautiful campus."
+            },
+            {
+              "key": "B",
+              "text": "It is within walking distance."
+            },
+            {
+              "key": "C",
+              "text": "It has a wonderful arts program."
+            },
+            {
+              "key": "D",
+              "text": "It is helpful to Jake's breathing problems."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 246.45,
+          "clipEnd": 260.82,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 246.45,
+              "end": 260.82
+            }
+          ],
+          "transcript": "They have a wonderful arts program that would really challenge Jake in terms of creativity and imagination.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202512",
+              "sectionId": "t2s2",
+              "sentenceIndex": 47
+            }
+          ]
+        },
+        {
+          "numbers": [
+            15
+          ],
+          "selectCount": 1,
+          "prompt": "What does the woman suggest at the end of the conversation?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Asking Jake which school he himself prefers to enroll in."
+            },
+            {
+              "key": "B",
+              "text": "Thinking twice about what is best for Jake's education next year."
+            },
+            {
+              "key": "C",
+              "text": "Consulting her mother about which school Jake is to attend."
+            },
+            {
+              "key": "D",
+              "text": "Sending Jake to the school near the home of the man's mother."
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "clipStart": 268.35,
+          "clipEnd": 282.7,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 268.35,
+              "end": 282.7
+            }
+          ],
+          "transcript": "What if we send him to the place near your mother's house?",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202512",
+              "sectionId": "t2s2",
+              "sentenceIndex": 51
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,190 @@
+{
+  "id": "cam18-t4-p4-q31-40",
+  "bookId": "cam18",
+  "bookNumber": 18,
+  "test": 4,
+  "part": 4,
+  "firstQuestion": 31,
+  "lastQuestion": 40,
+  "audio": "cam18/audio/cam18-t4-p4.mp3",
+  "durationSec": 497.39,
+  "blocks": [
+    {
+      "kind": "completion",
+      "firstQuestion": 31,
+      "lastQuestion": 40,
+      "instruction": "ONE WORD ONLY",
+      "sections": [
+        {
+          "heading": null,
+          "questions": [
+            {
+              "number": 31,
+              "before": "We know more about its overall ",
+              "after": " than about its author",
+              "answer": "plot",
+              "accepted": [],
+              "clipStart": 95.75,
+              "clipEnd": 103.55,
+              "transcript": "general idea of the plot, but we know much less about the author",
+              "trapDetail": "'idea of the plot' -> 'overall plot'.",
+              "distractors": [
+                "author"
+              ]
+            },
+            {
+              "number": 32,
+              "before": "Spoke publicly about social issues, such as ",
+              "after": " and education",
+              "answer": "poverty",
+              "accepted": [],
+              "clipStart": 139.18,
+              "clipEnd": 145.08,
+              "transcript": "speeches about issues like the level of poverty in his society",
+              "trapDetail": "'level of poverty' -> 'poverty and education'.",
+              "distractors": [
+                "education"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Exile",
+          "questions": [
+            {
+              "number": 33,
+              "before": "Victor Hugo had to live elsewhere in ",
+              "after": "",
+              "answer": "Europe",
+              "accepted": [],
+              "clipStart": 172.53,
+              "clipEnd": 177.39,
+              "transcript": "forced to reside in other parts of Europe",
+              "trapDetail": "'reside in other parts of Europe' = 'live elsewhere in Europe'.",
+              "distractors": [
+                "France",
+                "Paris"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": null,
+          "questions": [
+            {
+              "number": 34,
+              "before": "Sale of some ",
+              "after": " he had written to buy house",
+              "answer": "poetry",
+              "accepted": [],
+              "clipStart": 196.68,
+              "clipEnd": 203.78,
+              "transcript": "publication of a collection of his poetry",
+              "trapDetail": "'collection of poetry' = 'some poetry he had written'.",
+              "distractors": [
+                "France"
+              ]
+            },
+            {
+              "number": 35,
+              "before": "Ground floor contains portraits, ",
+              "after": " and tapestries",
+              "answer": "drawings",
+              "accepted": [],
+              "clipStart": 251.23,
+              "clipEnd": 264.79,
+              "transcript": "along with drawings that he did during his travels",
+              "trapDetail": "'portraits... along with drawings... tapestries'.",
+              "distractors": [
+                "portraits",
+                "tapestries"
+              ]
+            },
+            {
+              "number": 36,
+              "before": "Bought cheap ",
+              "after": " made of wood and turned into wall carvings",
+              "answer": "furniture",
+              "accepted": [],
+              "clipStart": 272.92,
+              "clipEnd": 282.06,
+              "transcript": "using wooden furniture that he bought in the market",
+              "trapDetail": "'wooden furniture that he bought' -> 'cheap furniture made of wood'.",
+              "distractors": [
+                "wood"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "First floor",
+          "questions": [
+            {
+              "number": 37,
+              "before": "furnished with wallpaper and ",
+              "after": " Chinese design",
+              "answer": "lamps",
+              "accepted": [],
+              "clipStart": 313.4,
+              "clipEnd": 325.12,
+              "transcript": "wallpaper pattern and the lamps – which he would have made himself",
+              "trapDetail": "'wallpaper and lamps'.",
+              "distractors": [
+                "wallpaper"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": null,
+          "questions": [
+            {
+              "number": 38,
+              "before": "Wrote in room at top of house that had a view of the ",
+              "after": "",
+              "answer": "harbour",
+              "accepted": [
+                "harbor"
+              ],
+              "clipStart": 339.74,
+              "clipEnd": 348.84,
+              "transcript": "called the Lookout – called that because it looks out over the harbour",
+              "trapDetail": "'looks out over the harbour' = 'view of the harbour'.",
+              "distractors": [
+                "Lookout"
+              ]
+            },
+            {
+              "number": 39,
+              "before": "Entertained writers as well as poor ",
+              "after": " in his house",
+              "answer": "children",
+              "accepted": [],
+              "clipStart": 375.52,
+              "clipEnd": 383.7,
+              "transcript": "large group of local children from the deprived areas of the island",
+              "trapDetail": "'children from deprived areas' = 'poor children'.",
+              "distractors": [
+                "writers"
+              ]
+            },
+            {
+              "number": 40,
+              "before": "Victor Hugo's ",
+              "after": " gave ownership to city of Paris",
+              "answer": "relatives",
+              "accepted": [],
+              "clipStart": 392.33,
+              "clipEnd": 400.89,
+              "transcript": "house was owned by his relatives, and they decided to donate it to the city of Paris",
+              "trapDetail": "'owned by his relatives, and they donated it'.",
+              "distractors": [
+                "Paris"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

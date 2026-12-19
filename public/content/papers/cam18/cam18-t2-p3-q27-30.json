@@ -1,0 +1,91 @@
+{
+  "id": "cam18-t2-p3-q27-30",
+  "bookId": "cam18",
+  "bookNumber": 18,
+  "test": 2,
+  "part": 3,
+  "firstQuestion": 27,
+  "lastQuestion": 30,
+  "audio": "cam18/audio/cam18-t2-p3.mp3",
+  "durationSec": 427.99,
+  "blocks": [
+    {
+      "kind": "matching",
+      "firstQuestion": 27,
+      "lastQuestion": 30,
+      "instruction": "Choose FOUR answers from the box and write the correct letter, A–F, next to Questions 27–30.",
+      "boxTitle": "Comments",
+      "allowReuse": false,
+      "options": [
+        {
+          "key": "A",
+          "text": "This country suffered the most severe loss of life."
+        },
+        {
+          "key": "B",
+          "text": "The impact on agriculture was predictable."
+        },
+        {
+          "key": "C",
+          "text": "There was a significant increase in deaths of young people."
+        },
+        {
+          "key": "D",
+          "text": "Animals suffered from a sickness."
+        },
+        {
+          "key": "E",
+          "text": "This country saw the highest rise in food prices in the world."
+        },
+        {
+          "key": "F",
+          "text": "It caused a particularly harsh winter."
+        }
+      ],
+      "questions": [
+        {
+          "number": 27,
+          "prompt": "Iceland",
+          "answer": "D",
+          "clipStart": 306.63,
+          "clipEnd": 320.31,
+          "transcript": "effect on livestock as they grazed in the fields. They were poisoned because they ate vegetation contaminated with fluorine",
+          "trapDetail": "'livestock poisoned' = 'Animals suffered from a sickness' (D).",
+          "distractors": []
+        },
+        {
+          "number": 28,
+          "prompt": "Egypt",
+          "answer": "A",
+          "clipStart": 335.29,
+          "clipEnd": 340.31,
+          "transcript": "famine there led to more people dying than any other country",
+          "trapDetail": "'more people dying than any other country' = 'suffered the most severe loss of life' (A).",
+          "distractors": []
+        },
+        {
+          "number": 29,
+          "prompt": "UK",
+          "answer": "C",
+          "clipStart": 350.45,
+          "clipEnd": 359.03,
+          "transcript": "unusually high percentage of people under the age of 25",
+          "trapDetail": "'people under 25 dying' = 'increase in deaths of young people' (C).",
+          "distractors": []
+        },
+        {
+          "number": 30,
+          "prompt": "USA",
+          "answer": "F",
+          "clipStart": 378.12,
+          "clipEnd": 382.42,
+          "transcript": "there was ice floating down the Mississippi, which was unprecedented",
+          "trapDetail": "'ice down Mississippi' = 'caused a particularly harsh winter' (F).",
+          "distractors": []
+        }
+      ],
+      "leadPrompt": "What comment do the students make about the impact of the Laki eruption on the following countries?"
+    }
+  ],
+  "audioStartSec": 284.64
+}

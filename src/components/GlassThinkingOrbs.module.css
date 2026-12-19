@@ -1,0 +1,81 @@
+.orbs {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45em;
+  max-width: 100%;
+  padding: 0.2em 0.9em 0.2em 0.35em;
+  border-radius: var(--radius-pill);
+  color: var(--text-primary);
+  font-size: var(--font-ui);
+  font-weight: 600;
+  line-height: 1.4;
+  letter-spacing: -0.015em;
+  animation: orb-in var(--motion-normal) var(--ease-out);
+}
+
+.fullWidth {
+  display: flex;
+  width: 100%;
+  min-height: var(--btn-height-md);
+  padding: 0.25em 1em 0.25em 0.45em;
+  box-sizing: border-box;
+}
+
+.fullWidth .label {
+  flex: 1 1 auto;
+  text-align: left;
+}
+
+.plain {
+  background: var(--btn-frost-fill);
+  border: var(--glass-border-width) solid var(--glass-stroke);
+  box-shadow: var(--glass-shadow);
+}
+
+.particles {
+  flex: none;
+  width: var(--btn-height-sm);
+  height: var(--btn-height-sm);
+  color: inherit;
+}
+
+.label {
+  min-width: 0;
+}
+
+@media (prefers-reduced-motion: no-preference) and (forced-colors: none) {
+  @supports (background-clip: text) and (-webkit-text-fill-color: transparent) {
+    .shimmer {
+      --orb-base: color-mix(in srgb, currentColor 86%, transparent);
+      --orb-light: color-mix(in srgb, currentColor 43%, white);
+      background: linear-gradient(108deg, var(--orb-base) 38%, var(--orb-light) 50%, var(--orb-base) 62%) 100% 50% / 300% 100% no-repeat;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    :global([data-glass-tone="dark"]) .shimmer,
+    :global(html[data-theme="dark"]) .orbs:not(:global([data-glass-tone])) .shimmer {
+      --orb-base: color-mix(in srgb, currentColor 58%, transparent);
+      --orb-light: white;
+    }
+  }
+}
+
+@keyframes orb-in {
+  from {
+    opacity: 0;
+    transform: scale(0.92);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .orbs {
+    animation: none;
+  }
+}

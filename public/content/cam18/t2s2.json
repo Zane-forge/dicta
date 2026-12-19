@@ -1,0 +1,562 @@
+{
+  "id": "t2s2",
+  "test": 2,
+  "section": 2,
+  "title": "What are the TWO main reasons why this site has been chos...",
+  "sentences": [
+    {
+      "index": 0,
+      "audio": "audio/t2s2/000.mp3",
+      "start": 42.6,
+      "end": 54.24,
+      "text": "Hello everyone. It's good to see that so many members of the public have shown up for our presentation on the new housing development planned on the outskirts of Nunston.",
+      "blanks": [
+        {
+          "id": "t2s2-b001",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 114,
+          "charEnd": 133,
+          "answer": "housing development",
+          "accepted": []
+        },
+        {
+          "id": "t2s2-b002",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 149,
+          "charEnd": 158,
+          "answer": "outskirts",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "audio": "audio/t2s2/001.mp3",
+      "start": 54.24,
+      "end": 60.25,
+      "text": "I'm Mark Reynolds and I'm Communications Manager at the development.",
+      "blanks": []
+    },
+    {
+      "index": 2,
+      "audio": "audio/t2s2/002.mp3",
+      "start": 60.25,
+      "end": 66.08,
+      "text": "I'll start by giving you a brief overview of our plans for the development.",
+      "blanks": [
+        {
+          "id": "t2s2-b003",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 27,
+          "charEnd": 41,
+          "answer": "brief overview",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "audio": "audio/t2s2/003.mp3",
+      "start": 66.08,
+      "end": 75.25,
+      "text": "So one thing I'm sure you'll want to know is why we've selected this particular site for a housing development.",
+      "blanks": []
+    },
+    {
+      "index": 4,
+      "audio": "audio/t2s2/004.mp3",
+      "start": 75.25,
+      "end": 82.68,
+      "text": "At present it's being used for farming, like much of the land around Nunston.",
+      "blanks": []
+    },
+    {
+      "index": 5,
+      "audio": "audio/t2s2/005.mp3",
+      "start": 82.68,
+      "end": 96.76,
+      "text": "But because of the new industrial centre in Nunston, there's a lot of demand for housing for employees in the region, as many employees are having to commute long distances at present.",
+      "blanks": [
+        {
+          "id": "t2s2-b004",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 23,
+          "charEnd": 40,
+          "answer": "industrial centre",
+          "accepted": []
+        },
+        {
+          "id": "t2s2-b005",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 70,
+          "charEnd": 88,
+          "answer": "demand for housing",
+          "accepted": []
+        },
+        {
+          "id": "t2s2-b006",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 150,
+          "charEnd": 172,
+          "answer": "commute long distances",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "audio": "audio/t2s2/006.mp3",
+      "start": 96.76,
+      "end": 112.5,
+      "text": "Of course, there's also the fact that we have an international airport just 20 minutes' drive away, but although that's certainly convenient, it wasn't one of our major criteria for choosing the site.",
+      "blanks": [
+        {
+          "id": "t2s2-b007",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 49,
+          "charEnd": 70,
+          "answer": "international airport",
+          "accepted": []
+        },
+        {
+          "id": "t2s2-b008",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 163,
+          "charEnd": 177,
+          "answer": "major criteria",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "audio": "audio/t2s2/007.mp3",
+      "start": 112.5,
+      "end": 124.64,
+      "text": "We were more interested in the fact that there's an excellent hospital just 15 kilometres away, and a large secondary school even closer than that.",
+      "blanks": [
+        {
+          "id": "t2s2-b009",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 108,
+          "charEnd": 124,
+          "answer": "secondary school",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "audio": "audio/t2s2/008.mp3",
+      "start": 124.64,
+      "end": 138.47,
+      "text": "One drawback to the site is that it's on quite a steep slope, but we've taken account of that in our planning so it shouldn't be a major problem.",
+      "blanks": [
+        {
+          "id": "t2s2-b010",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 49,
+          "charEnd": 60,
+          "answer": "steep slope",
+          "accepted": []
+        },
+        {
+          "id": "t2s2-b011",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 72,
+          "charEnd": 88,
+          "answer": "taken account of",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "audio": "audio/t2s2/009.mp3",
+      "start": 138.47,
+      "end": 142.71,
+      "text": "We've had a lot of positive feedback about the plans.",
+      "blanks": [
+        {
+          "id": "t2s2-b012",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 19,
+          "charEnd": 36,
+          "answer": "positive feedback",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "audio": "audio/t2s2/010.mp3",
+      "start": 142.71,
+      "end": 154.53,
+      "text": "People like the wide variety of accommodation types and prices, and the fact that it's only a short drive to get out into the countryside from the development.",
+      "blanks": [
+        {
+          "id": "t2s2-b013",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 32,
+          "charEnd": 51,
+          "answer": "accommodation types",
+          "accepted": []
+        },
+        {
+          "id": "t2s2-b014",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 94,
+          "charEnd": 105,
+          "answer": "short drive",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "audio": "audio/t2s2/011.mp3",
+      "start": 154.53,
+      "end": 178.16,
+      "text": "We were particularly pleased that so many people liked the designs for the layout of the development, with the majority of people saying it generally made a good impression and blended in well with the natural features of the landscape, with provision made for protecting trees and wildlife on the site.",
+      "blanks": [
+        {
+          "id": "t2s2-b015",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 75,
+          "charEnd": 81,
+          "answer": "layout",
+          "accepted": []
+        },
+        {
+          "id": "t2s2-b016",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 177,
+          "charEnd": 187,
+          "answer": "blended in",
+          "accepted": []
+        },
+        {
+          "id": "t2s2-b017",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 202,
+          "charEnd": 218,
+          "answer": "natural features",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "audio": "audio/t2s2/012.mp3",
+      "start": 178.16,
+      "end": 197.16,
+      "text": "Some people have mentioned that they'd like to see more facilities for cyclists, and we'll look at that, but the overall feedback has been that the design and facilities of the development make it seem a place where people of all ages can live together happily.",
+      "blanks": []
+    },
+    {
+      "index": 13,
+      "audio": "audio/t2s2/013.mp3",
+      "start": 250.48,
+      "end": 256.7,
+      "text": "So I'll put a map of the proposed development up on the screen.",
+      "blanks": [
+        {
+          "id": "t2s2-b018",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 25,
+          "charEnd": 45,
+          "answer": "proposed development",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "audio": "audio/t2s2/014.mp3",
+      "start": 256.7,
+      "end": 264.88,
+      "text": "You'll see it's bounded on the south side by the main road, which then goes on to Nunston.",
+      "blanks": [
+        {
+          "id": "t2s2-b019",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 49,
+          "charEnd": 58,
+          "answer": "main road",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "audio": "audio/t2s2/015.mp3",
+      "start": 264.88,
+      "end": 271.64,
+      "text": "Another boundary is formed by London Road, on the western side of the development.",
+      "blanks": [
+        {
+          "id": "t2s2-b020",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 8,
+          "charEnd": 16,
+          "answer": "boundary",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "audio": "audio/t2s2/016.mp3",
+      "start": 271.64,
+      "end": 279.42,
+      "text": "Inside the development there'll be about 400 houses and 3 apartment blocks.",
+      "blanks": [
+        {
+          "id": "t2s2-b021",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 58,
+          "charEnd": 74,
+          "answer": "apartment blocks",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "audio": "audio/t2s2/017.mp3",
+      "start": 279.42,
+      "end": 285.19,
+      "text": "There'll also be a school for children up to 11 years old.",
+      "blanks": []
+    },
+    {
+      "index": 18,
+      "audio": "audio/t2s2/018.mp3",
+      "start": 285.19,
+      "end": 294.31,
+      "text": "If you look at the South Entrance at the bottom of the map, there's a road from there that goes right up through the development.",
+      "blanks": [
+        {
+          "id": "t2s2-b022",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 19,
+          "charEnd": 33,
+          "answer": "South Entrance",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "audio": "audio/t2s2/019.mp3",
+      "start": 294.31,
+      "end": 301.39,
+      "text": "The school will be on that road, at the corner of the second turning to the left.",
+      "blanks": [
+        {
+          "id": "t2s2-b023",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 54,
+          "charEnd": 68,
+          "answer": "second turning",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "audio": "audio/t2s2/020.mp3",
+      "start": 301.39,
+      "end": 308.35,
+      "text": "A large sports centre is planned with facilities for indoor and outdoor activities.",
+      "blanks": [
+        {
+          "id": "t2s2-b024",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 8,
+          "charEnd": 21,
+          "answer": "sports centre",
+          "accepted": []
+        },
+        {
+          "id": "t2s2-b025",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 64,
+          "charEnd": 82,
+          "answer": "outdoor activities",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "audio": "audio/t2s2/021.mp3",
+      "start": 308.35,
+      "end": 318.12,
+      "text": "This will be on the western side of the development, just below the road that branches off from London Road.",
+      "blanks": [
+        {
+          "id": "t2s2-b026",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 78,
+          "charEnd": 90,
+          "answer": "branches off",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "audio": "audio/t2s2/022.mp3",
+      "start": 318.12,
+      "end": 324.35,
+      "text": "There'll be a clinic where residents can go if they have any health problems.",
+      "blanks": [
+        {
+          "id": "t2s2-b027",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 14,
+          "charEnd": 20,
+          "answer": "clinic",
+          "accepted": []
+        },
+        {
+          "id": "t2s2-b028",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 61,
+          "charEnd": 76,
+          "answer": "health problems",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "audio": "audio/t2s2/023.mp3",
+      "start": 324.35,
+      "end": 328.35,
+      "text": "Can you see the lake towards the top of the map?",
+      "blanks": []
+    },
+    {
+      "index": 24,
+      "audio": "audio/t2s2/024.mp3",
+      "start": 328.35,
+      "end": 334.8,
+      "text": "The clinic will be just below this, to the right of a street of houses.",
+      "blanks": []
+    },
+    {
+      "index": 25,
+      "audio": "audio/t2s2/025.mp3",
+      "start": 334.8,
+      "end": 340.14,
+      "text": "There'll also be a community centre for people of all ages.",
+      "blanks": [
+        {
+          "id": "t2s2-b029",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 19,
+          "charEnd": 35,
+          "answer": "community centre",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "audio": "audio/t2s2/026.mp3",
+      "start": 340.14,
+      "end": 354.36,
+      "text": "On the northeast side of the development, there'll be a row of specially designed houses specifically for residents over 65, and the community centre will be adjoining this.",
+      "blanks": []
+    },
+    {
+      "index": 27,
+      "audio": "audio/t2s2/027.mp3",
+      "start": 354.36,
+      "end": 357.96,
+      "text": "We haven't forgotten about shopping.",
+      "blanks": []
+    },
+    {
+      "index": 28,
+      "audio": "audio/t2s2/028.mp3",
+      "start": 357.96,
+      "end": 363.23,
+      "text": "There'll be a supermarket between the two entrances to the development.",
+      "blanks": []
+    },
+    {
+      "index": 29,
+      "audio": "audio/t2s2/029.mp3",
+      "start": 363.23,
+      "end": 372.25,
+      "text": "We're planning to leave the three large trees near London Road, and it'll be just to the south of these.",
+      "blanks": []
+    },
+    {
+      "index": 30,
+      "audio": "audio/t2s2/030.mp3",
+      "start": 372.25,
+      "end": 376.73,
+      "text": "It's planned to have a playground for younger children.",
+      "blanks": [
+        {
+          "id": "t2s2-b030",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 23,
+          "charEnd": 33,
+          "answer": "playground",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "audio": "audio/t2s2/031.mp3",
+      "start": 376.73,
+      "end": 391.34,
+      "text": "If you look at the road that goes up from the South Entrance, you'll see it curves round to the left at the top, and the playground will be in that curve, with nice views of the lake.",
+      "blanks": []
+    },
+    {
+      "index": 32,
+      "audio": "audio/t2s2/032.mp3",
+      "start": 391.34,
+      "end": 396.04,
+      "text": "OK, so now does anyone...",
+      "blanks": []
+    }
+  ]
+}

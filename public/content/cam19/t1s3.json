@@ -1,0 +1,647 @@
+{
+  "id": "t1s3",
+  "test": 1,
+  "section": 3,
+  "title": "Which TWO things did Colin find most satisfying about his...",
+  "sentences": [
+    {
+      "index": 0,
+      "audio": "audio/t1s3/000.mp3",
+      "start": 45.33,
+      "end": 47.19,
+      "text": "I haven't seen you for a bit, Marie.",
+      "blanks": []
+    },
+    {
+      "index": 1,
+      "audio": "audio/t1s3/001.mp3",
+      "start": 47.71,
+      "end": 50.33,
+      "text": "No. I've been busy with my project.",
+      "blanks": []
+    },
+    {
+      "index": 2,
+      "audio": "audio/t1s3/002.mp3",
+      "start": 50.33,
+      "end": 57.13,
+      "text": "You're making a vegan alternative to eggs, aren't you? Something that doesn't use animal products?",
+      "blanks": [
+        {
+          "id": "t1s3-b001",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 16,
+          "charEnd": 33,
+          "answer": "vegan alternative",
+          "accepted": []
+        },
+        {
+          "id": "t1s3-b002",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 82,
+          "charEnd": 97,
+          "answer": "animal products",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "audio": "audio/t1s3/003.mp3",
+      "start": 57.13,
+      "end": 69.35,
+      "text": "Yes. I'm using chickpeas. I had two main aims when I first started looking for an alternative to eggs, but actually I've found chickpeas have got more advantages.",
+      "blanks": [
+        {
+          "id": "t1s3-b003",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 36,
+          "charEnd": 45,
+          "answer": "main aims",
+          "accepted": []
+        },
+        {
+          "id": "t1s3-b004",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 151,
+          "charEnd": 161,
+          "answer": "advantages",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "audio": "audio/t1s3/004.mp3",
+      "start": 69.85,
+      "end": 70.94,
+      "text": "Right.",
+      "blanks": []
+    },
+    {
+      "index": 5,
+      "audio": "audio/t1s3/005.mp3",
+      "start": 70.94,
+      "end": 78.23,
+      "text": "But how about your project on reusing waste food – you were looking at bread, weren't you?",
+      "blanks": [
+        {
+          "id": "t1s3-b005",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 38,
+          "charEnd": 48,
+          "answer": "waste food",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "audio": "audio/t1s3/006.mp3",
+      "start": 78.61,
+      "end": 90.37,
+      "text": "Yes. It's been hard work, but I've enjoyed it. The basic process was quite straightforward – breaking the stale bread down to a paste then reforming it.",
+      "blanks": [
+        {
+          "id": "t1s3-b006",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 75,
+          "charEnd": 90,
+          "answer": "straightforward",
+          "accepted": []
+        },
+        {
+          "id": "t1s3-b007",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 106,
+          "charEnd": 117,
+          "answer": "stale bread",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "audio": "audio/t1s3/007.mp3",
+      "start": 90.85,
+      "end": 95.72,
+      "text": "But you were using 3-D printing, weren't you, to make the paste into biscuits?",
+      "blanks": []
+    },
+    {
+      "index": 8,
+      "audio": "audio/t1s3/008.mp3",
+      "start": 95.72,
+      "end": 113.19,
+      "text": "Yeah, I'd used that before, but in this project, I had time to play around with different patterns for the biscuits and finding how I could add fruit and vegetables to make them a more appetising colour, and I was really pleased with what I managed to produce.",
+      "blanks": [
+        {
+          "id": "t1s3-b008",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 63,
+          "charEnd": 79,
+          "answer": "play around with",
+          "accepted": []
+        },
+        {
+          "id": "t1s3-b009",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 185,
+          "charEnd": 195,
+          "answer": "appetising",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "audio": "audio/t1s3/009.mp3",
+      "start": 113.95,
+      "end": 121.95,
+      "text": "It must've been a great feeling to make something appetising out of bits of old bread that would've been thrown away otherwise.",
+      "blanks": [
+        {
+          "id": "t1s3-b010",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 105,
+          "charEnd": 116,
+          "answer": "thrown away",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "audio": "audio/t1s3/010.mp3",
+      "start": 122.49,
+      "end": 131.43,
+      "text": "It was. And I'm hoping that some of the restaurants in town will be interested in the biscuits. I'm going to send them some samples.",
+      "blanks": [
+        {
+          "id": "t1s3-b011",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 124,
+          "charEnd": 131,
+          "answer": "samples",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "audio": "audio/t1s3/011.mp3",
+      "start": 131.43,
+      "end": 141.55,
+      "text": "I came across something on the internet yesterday that might interest you. It was a company that's developed touch-sensitive sensors for food labels.",
+      "blanks": [
+        {
+          "id": "t1s3-b012",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 2,
+          "charEnd": 13,
+          "answer": "came across",
+          "accepted": []
+        },
+        {
+          "id": "t1s3-b013",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 137,
+          "charEnd": 148,
+          "answer": "food labels",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "audio": "audio/t1s3/012.mp3",
+      "start": 141.55,
+      "end": 142.87,
+      "text": "Mmm?",
+      "blanks": []
+    },
+    {
+      "index": 13,
+      "audio": "audio/t1s3/013.mp3",
+      "start": 142.87,
+      "end": 156.33,
+      "text": "It's a special sort of label on the food package. When the label's smooth, the food is fresh and then when you can feel bumps on the label, that means the food's gone bad.",
+      "blanks": [
+        {
+          "id": "t1s3-b014",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 162,
+          "charEnd": 170,
+          "answer": "gone bad",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "audio": "audio/t1s3/014.mp3",
+      "start": 156.33,
+      "end": 162.91,
+      "text": "It started off as a project to help visually impaired people know whether food was fit to eat or not.",
+      "blanks": [
+        {
+          "id": "t1s3-b015",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 36,
+          "charEnd": 53,
+          "answer": "visually impaired",
+          "accepted": []
+        },
+        {
+          "id": "t1s3-b016",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 83,
+          "charEnd": 93,
+          "answer": "fit to eat",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "audio": "audio/t1s3/015.mp3",
+      "start": 163.13,
+      "end": 166.53,
+      "text": "Interesting. So just solid food?",
+      "blanks": []
+    },
+    {
+      "index": 16,
+      "audio": "audio/t1s3/016.mp3",
+      "start": 167.01,
+      "end": 177.07,
+      "text": "No, things like milk and juice as well. But actually, I thought it might be really good for drug storage in hospitals and pharmacies.",
+      "blanks": [
+        {
+          "id": "t1s3-b017",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 92,
+          "charEnd": 104,
+          "answer": "drug storage",
+          "accepted": []
+        },
+        {
+          "id": "t1s3-b018",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 122,
+          "charEnd": 132,
+          "answer": "pharmacies",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "audio": "audio/t1s3/017.mp3",
+      "start": 177.57,
+      "end": 189.23,
+      "text": "Right. And coming back to food, maybe it'd be possible to use it for other things besides freshness. Like how many kilograms a joint of meat is. for example.",
+      "blanks": []
+    },
+    {
+      "index": 18,
+      "audio": "audio/t1s3/018.mp3",
+      "start": 189.75,
+      "end": 192.29,
+      "text": "Yes, there's all sorts of possibilities.",
+      "blanks": []
+    },
+    {
+      "index": 19,
+      "audio": "audio/t1s3/019.mp3",
+      "start": 241.37,
+      "end": 248.55,
+      "text": "I was reading an article about food trends predicting how eating habits might change in the next few years.",
+      "blanks": [
+        {
+          "id": "t1s3-b019",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 31,
+          "charEnd": 42,
+          "answer": "food trends",
+          "accepted": []
+        },
+        {
+          "id": "t1s3-b020",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 58,
+          "charEnd": 71,
+          "answer": "eating habits",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "audio": "audio/t1s3/020.mp3",
+      "start": 249.03,
+      "end": 258.21,
+      "text": "Oh – things like more focus on local products? That seems so obvious, but the shops are still full of imported foods.",
+      "blanks": [
+        {
+          "id": "t1s3-b021",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 31,
+          "charEnd": 45,
+          "answer": "local products",
+          "accepted": []
+        },
+        {
+          "id": "t1s3-b022",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 102,
+          "charEnd": 116,
+          "answer": "imported foods",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "audio": "audio/t1s3/021.mp3",
+      "start": 258.67,
+      "end": 262.06,
+      "text": "Yes, they need to be more proactive to address that.",
+      "blanks": [
+        {
+          "id": "t1s3-b023",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 26,
+          "charEnd": 35,
+          "answer": "proactive",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "audio": "audio/t1s3/022.mp3",
+      "start": 262.06,
+      "end": 265.69,
+      "text": "And somehow motivate consumers to change, yes.",
+      "blanks": []
+    },
+    {
+      "index": 23,
+      "audio": "audio/t1s3/023.mp3",
+      "start": 266.23,
+      "end": 280.65,
+      "text": "One thing everyone's aware of is the need for a reduction in unnecessary packaging – but just about everything you buy in supermarkets is still covered in plastic. The government needs to do something about it.",
+      "blanks": [
+        {
+          "id": "t1s3-b024",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 61,
+          "charEnd": 82,
+          "answer": "unnecessary packaging",
+          "accepted": []
+        },
+        {
+          "id": "t1s3-b025",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 144,
+          "charEnd": 162,
+          "answer": "covered in plastic",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "audio": "audio/t1s3/024.mp3",
+      "start": 281.05,
+      "end": 284.07,
+      "text": "Absolutely. It's got to change.",
+      "blanks": []
+    },
+    {
+      "index": 25,
+      "audio": "audio/t1s3/025.mp3",
+      "start": 284.07,
+      "end": 289.91,
+      "text": "Do you think there'll be more interest in gluten – and lactose-free food?",
+      "blanks": []
+    },
+    {
+      "index": 26,
+      "audio": "audio/t1s3/026.mp3",
+      "start": 289.91,
+      "end": 300.31,
+      "text": "For people with allergies or food intolerances? I don't know. Lots of people I know have been buying that type of food for years now.",
+      "blanks": [
+        {
+          "id": "t1s3-b026",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 29,
+          "charEnd": 46,
+          "answer": "food intolerances",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "audio": "audio/t1s3/027.mp3",
+      "start": 300.59,
+      "end": 303.79,
+      "text": "Yes, even if they haven't been diagnosed with an allergy.",
+      "blanks": [
+        {
+          "id": "t1s3-b027",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 31,
+          "charEnd": 45,
+          "answer": "diagnosed with",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "audio": "audio/t1s3/028.mp3",
+      "start": 304.21,
+      "end": 321.24,
+      "text": "That's right. One thing I 've noticed is the number of branded products related to celebrity chefs – people watch them cooking on TV and then buy things like spice mixes or frozen foods with the chef's name on...",
+      "blanks": [
+        {
+          "id": "t1s3-b028",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 55,
+          "charEnd": 71,
+          "answer": "branded products",
+          "accepted": []
+        },
+        {
+          "id": "t1s3-b029",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 83,
+          "charEnd": 98,
+          "answer": "celebrity chefs",
+          "accepted": []
+        },
+        {
+          "id": "t1s3-b030",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 158,
+          "charEnd": 169,
+          "answer": "spice mixes",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "audio": "audio/t1s3/029.mp3",
+      "start": 321.24,
+      "end": 324.67,
+      "text": "I bought something like that once, but I won't again.",
+      "blanks": []
+    },
+    {
+      "index": 30,
+      "audio": "audio/t1s3/030.mp3",
+      "start": 325.15,
+      "end": 337.27,
+      "text": "Yeah – I bought a ready-made spice mix for chicken which was supposed to be used by a chef I'd seen on television, and it didn't actually taste of anything.",
+      "blanks": []
+    },
+    {
+      "index": 31,
+      "audio": "audio/t1s3/031.mp3",
+      "start": 337.27,
+      "end": 342.54,
+      "text": "Mm. Did the article mention 'ghost kitchens' used to produce takeaway food?",
+      "blanks": [
+        {
+          "id": "t1s3-b031",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 61,
+          "charEnd": 74,
+          "answer": "takeaway food",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "audio": "audio/t1s3/032.mp3",
+      "start": 342.86,
+      "end": 344.22,
+      "text": "No. What are they?",
+      "blanks": []
+    },
+    {
+      "index": 33,
+      "audio": "audio/t1s3/033.mp3",
+      "start": 344.64,
+      "end": 358.52,
+      "text": "Well, they might have the name of a restaurant, but actually they're a cooking facility just for delivery meals – the public don't ever go there. But people aren't aware of that – it's all kept very quiet.",
+      "blanks": [
+        {
+          "id": "t1s3-b032",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 71,
+          "charEnd": 87,
+          "answer": "cooking facility",
+          "accepted": []
+        },
+        {
+          "id": "t1s3-b033",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 97,
+          "charEnd": 111,
+          "answer": "delivery meals",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 34,
+      "audio": "audio/t1s3/034.mp3",
+      "start": 358.98,
+      "end": 363.69,
+      "text": "So people don't realise the food's not actually from the restaurant?",
+      "blanks": []
+    },
+    {
+      "index": 35,
+      "audio": "audio/t1s3/035.mp3",
+      "start": 363.69,
+      "end": 365.16,
+      "text": "Right.",
+      "blanks": []
+    },
+    {
+      "index": 36,
+      "audio": "audio/t1s3/036.mp3",
+      "start": 365.16,
+      "end": 375.87,
+      "text": "Did you know more and more people are using all sorts of different mushrooms now, to treat different health concerns? Things like heart problems?",
+      "blanks": [
+        {
+          "id": "t1s3-b034",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 101,
+          "charEnd": 116,
+          "answer": "health concerns",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 37,
+      "audio": "audio/t1s3/037.mp3",
+      "start": 375.87,
+      "end": 379.51,
+      "text": "Hmm. They might be taking a big risk there.",
+      "blanks": []
+    },
+    {
+      "index": 38,
+      "audio": "audio/t1s3/038.mp3",
+      "start": 379.83,
+      "end": 393.93,
+      "text": "Yes, it's hard to know which varieties are safe to eat. Anyway maybe now…",
+      "blanks": []
+    }
+  ]
+}

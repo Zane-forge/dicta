@@ -1,0 +1,91 @@
+{
+  "id": "cam17-t1-p3-q27-30",
+  "bookId": "cam17",
+  "bookNumber": 17,
+  "test": 1,
+  "part": 3,
+  "firstQuestion": 27,
+  "lastQuestion": 30,
+  "audio": "cam17/audio/cam17-t1-p3.mp3",
+  "durationSec": 444.26,
+  "blocks": [
+    {
+      "kind": "matching",
+      "firstQuestion": 27,
+      "lastQuestion": 30,
+      "instruction": "Choose FOUR answers from the box and write the correct letter, A–F, next to Questions 27–30.",
+      "boxTitle": "Opinions",
+      "allowReuse": false,
+      "options": [
+        {
+          "key": "A",
+          "text": "Tim found this easier than expected."
+        },
+        {
+          "key": "B",
+          "text": "Tim thought this was not very clearly organised."
+        },
+        {
+          "key": "C",
+          "text": "Diana may do some further study on this."
+        },
+        {
+          "key": "D",
+          "text": "They both found the reading required for this was difficult."
+        },
+        {
+          "key": "E",
+          "text": "Tim was shocked at something he learned on this module."
+        },
+        {
+          "key": "F",
+          "text": "They were both surprised how little is known about some aspects of this."
+        }
+      ],
+      "questions": [
+        {
+          "number": 27,
+          "prompt": "Medical terminology",
+          "answer": "A",
+          "clipStart": 333.52,
+          "clipEnd": 338.78,
+          "transcript": "I'd thought it'd be hard, but actually I found it all quite straightforward",
+          "trapDetail": "'found it quite straightforward vs thought hard' = 'easier than expected' (A).",
+          "distractors": []
+        },
+        {
+          "number": 28,
+          "prompt": "Diet and nutrition",
+          "answer": "E",
+          "clipStart": 343.56,
+          "clipEnd": 356.26,
+          "transcript": "limited checking into whether pet food is contaminated... I thought that was terrible",
+          "trapDetail": "'thought that was terrible' = 'Tim was shocked at something he learned' (E).",
+          "distractors": []
+        },
+        {
+          "number": 29,
+          "prompt": "Animal disease",
+          "answer": "F",
+          "clipStart": 370.07,
+          "clipEnd": 385.47,
+          "transcript": "scientists don't know much about the diseases that affect them. Yes, I thought they'd know a lot... but that's not the case",
+          "trapDetail": "'both thought they would know, but scientists know so little' = 'surprised how little is known' (F).",
+          "distractors": []
+        },
+        {
+          "number": 30,
+          "prompt": "Wildlife medication",
+          "answer": "C",
+          "clipStart": 394.95,
+          "clipEnd": 399.97,
+          "transcript": "thought I might write my dissertation on something connected with that",
+          "trapDetail": "'write dissertation on it' = 'Diana may do some further study on this' (C).",
+          "distractors": []
+        }
+      ],
+      "leadPrompt": "What opinion do the students give about each of the following modules on their veterinary science course?"
+    }
+  ],
+  "audioStartSec": 305.77
+}

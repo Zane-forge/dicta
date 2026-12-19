@@ -1,0 +1,18 @@
+.toggle {
+  flex: none;
+  width: var(--appearance-toggle-size) !important;
+  height: var(--appearance-toggle-size) !important;
+  min-width: var(--appearance-toggle-size) !important;
+  min-height: var(--appearance-toggle-size) !important;
+  max-width: var(--appearance-toggle-size) !important;
+  max-height: var(--appearance-toggle-size) !important;
+  padding: 0 !important;
+  aspect-ratio: 1 !important;
+  border-radius: var(--appearance-toggle-radius) !important;
+  color: var(--appearance-toggle-icon) !important;
+}
+
+.toggle svg {
+  width: var(--appearance-toggle-icon-size) !important;
+  height: var(--appearance-toggle-icon-size) !important;
+}

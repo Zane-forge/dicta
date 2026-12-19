@@ -1,0 +1,116 @@
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+  min-width: 0;
+  min-height: 0;
+  height: 100%;
+  padding: var(--home-pad);
+  border-radius: var(--radius-lg);
+  background: var(--home-sidebar-bg);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: var(--home-brand-gap);
+  min-width: 0;
+}
+
+.logo {
+  flex: none;
+  display: block;
+  width: var(--home-logo-size);
+  height: var(--home-logo-size);
+  /* Logo 原图已含磨砂玻璃与圆角，不再叠加边框/阴影/二次圆角。 */
+}
+
+.logoImg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+  user-select: none;
+  pointer-events: none;
+}
+
+.brandText {
+  display: flex;
+  flex-direction: column;
+  gap: var(--home-brand-text-gap);
+  min-width: 0;
+}
+
+.brandTitle {
+  color: var(--text-primary);
+  font-size: var(--home-brand-title-size);
+  font-weight: var(--home-brand-title-weight);
+  line-height: var(--home-brand-title-leading);
+  letter-spacing: var(--home-brand-title-tracking);
+}
+
+.brandTagline {
+  color: var(--text-secondary);
+  font-size: var(--home-brand-tagline-size);
+  font-weight: var(--home-brand-tagline-weight);
+  line-height: var(--home-brand-tagline-leading);
+  white-space: nowrap;
+}
+
+.nav {
+  display: flex;
+  flex-direction: column;
+  gap: var(--home-nav-gap);
+  min-height: 0;
+}
+
+.examSwitch {
+  width: 100%;
+  min-width: 0;
+}
+
+.navItem {
+  width: 100% !important;
+  justify-content: flex-start !important;
+  color: var(--text-primary) !important;
+  font-weight: 500 !important;
+}
+
+.footer {
+  margin-top: auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+  width: 100%;
+  min-width: 0;
+  position: relative;
+  z-index: 1;
+  overflow: visible;
+}
+
+/* 铺满这一段，角标才能贴在右上沿，而不是压在「琉璃」两个字上。 */
+.richLabel {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.modeBadge {
+  position: absolute;
+  top: 0;
+  right: var(--space-xs);
+  z-index: 1;
+  transform: translateY(-58%);
+}
+
+.footer :global([role="radio"]) {
+  overflow: visible;
+}
+
+:global(html[data-visual="minimal"]) .sidebar {
+  background: var(--neu-surface);
+  box-shadow: var(--shadow-raised-lg);
+}

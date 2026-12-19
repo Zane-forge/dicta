@@ -1,0 +1,553 @@
+{
+  "id": "t4s1",
+  "test": 4,
+  "section": 1,
+  "title": "Basic cleaning",
+  "sentences": [
+    {
+      "index": 0,
+      "audio": "audio/t4s1/000.mp3",
+      "start": 81.14,
+      "end": 85.16,
+      "text": "Hello, Easy Life Cleaning Services, Jacinta speaking.",
+      "blanks": []
+    },
+    {
+      "index": 1,
+      "audio": "audio/t4s1/001.mp3",
+      "start": 85.16,
+      "end": 90.68,
+      "text": "Oh hello. I'm looking for a cleaning service for my apartment – do you do domestic cleaning?",
+      "blanks": [
+        {
+          "id": "t4s1-b001",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 74,
+          "charEnd": 91,
+          "answer": "domestic cleaning",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "audio": "audio/t4s1/002.mp3",
+      "start": 91.1,
+      "end": 91.44,
+      "text": "Sure.",
+      "blanks": []
+    },
+    {
+      "index": 3,
+      "audio": "audio/t4s1/003.mp3",
+      "start": 91.98,
+      "end": 96.98,
+      "text": "Well, it's just a one-bedroom flat. Do you have a basic cleaning package?",
+      "blanks": [
+        {
+          "id": "t4s1-b002",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 50,
+          "charEnd": 72,
+          "answer": "basic cleaning package",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "audio": "audio/t4s1/004.mp3",
+      "start": 97.48,
+      "end": 111.06,
+      "text": "Yes. For a one-bedroom flat we're probably looking at about two hours for a clean. So we'd do a thorough clean of all surfaces in each room, and polish them where necessary. Does your apartment have carpets?",
+      "blanks": [
+        {
+          "id": "t4s1-b003",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 96,
+          "charEnd": 110,
+          "answer": "thorough clean",
+          "accepted": []
+        },
+        {
+          "id": "t4s1-b004",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 118,
+          "charEnd": 126,
+          "answer": "surfaces",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "audio": "audio/t4s1/005.mp3",
+      "start": 111.52,
+      "end": 114.68,
+      "text": "No, I don't have any, but the floor would need cleaning.",
+      "blanks": [
+        {
+          "id": "t4s1-b005",
+          "kind": "keypoint",
+          "questionNo": 1,
+          "charStart": 30,
+          "charEnd": 35,
+          "answer": "floor",
+          "accepted": [
+            "floors"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "audio": "audio/t4s1/006.mp3",
+      "start": 115.22,
+      "end": 121.31,
+      "text": "Of course – we'd do that in every room. And we'd do a thorough clean of the kitchen and bathroom.",
+      "blanks": []
+    },
+    {
+      "index": 7,
+      "audio": "audio/t4s1/007.mp3",
+      "start": 121.31,
+      "end": 121.74,
+      "text": "OK.",
+      "blanks": []
+    },
+    {
+      "index": 8,
+      "audio": "audio/t4s1/008.mp3",
+      "start": 122.1,
+      "end": 130.18,
+      "text": "Then we have some additional services which you can request if you want – so for example, we can clean your oven for you every week.",
+      "blanks": [
+        {
+          "id": "t4s1-b006",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 18,
+          "charEnd": 37,
+          "answer": "additional services",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "audio": "audio/t4s1/009.mp3",
+      "start": 130.78,
+      "end": 135.03,
+      "text": "Actually, I hardly ever use that, but can you do the fridge?",
+      "blanks": [
+        {
+          "id": "t4s1-b007",
+          "kind": "keypoint",
+          "questionNo": 2,
+          "charStart": 53,
+          "charEnd": 59,
+          "answer": "fridge",
+          "accepted": [
+            "refrigerator"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "audio": "audio/t4s1/010.mp3",
+      "start": 135.03,
+      "end": 137.68,
+      "text": "Sure. Would you like that done every week?",
+      "blanks": []
+    },
+    {
+      "index": 11,
+      "audio": "audio/t4s1/011.mp3",
+      "start": 138.0,
+      "end": 143.46,
+      "text": "Yes, definitely. And would ironing clothes be an additional service you can do?",
+      "blanks": []
+    },
+    {
+      "index": 12,
+      "audio": "audio/t4s1/012.mp3",
+      "start": 143.78,
+      "end": 144.54,
+      "text": "Yes, of course.",
+      "blanks": []
+    },
+    {
+      "index": 13,
+      "audio": "audio/t4s1/013.mp3",
+      "start": 145.1,
+      "end": 148.24,
+      "text": "It wouldn't be much, just my shirts for work that week.",
+      "blanks": [
+        {
+          "id": "t4s1-b008",
+          "kind": "keypoint",
+          "questionNo": 3,
+          "charStart": 29,
+          "charEnd": 35,
+          "answer": "shirts",
+          "accepted": [
+            "shirt"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "audio": "audio/t4s1/014.mp3",
+      "start": 148.58,
+      "end": 152.42,
+      "text": "That's fine. And we could also clean your microwave if you want.",
+      "blanks": [
+        {
+          "id": "t4s1-b009",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 42,
+          "charEnd": 51,
+          "answer": "microwave",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "audio": "audio/t4s1/015.mp3",
+      "start": 152.86,
+      "end": 157.03,
+      "text": "No, I wipe that out pretty regularly so there's no need for that.",
+      "blanks": []
+    },
+    {
+      "index": 16,
+      "audio": "audio/t4s1/016.mp3",
+      "start": 157.03,
+      "end": 167.7,
+      "text": "We also offer additional services that you might want a bit less often, say every month. So for example, if the inside of your windows need cleaning, we could do that.",
+      "blanks": [
+        {
+          "id": "t4s1-b010",
+          "kind": "keypoint",
+          "questionNo": 4,
+          "charStart": 127,
+          "charEnd": 134,
+          "answer": "windows",
+          "accepted": [
+            "window"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "audio": "audio/t4s1/017.mp3",
+      "start": 168.12,
+      "end": 177.43,
+      "text": "Yes, that'd be good. I'm on the fifteenth floor, so the outside gets done regularly by specialists, but the inside does get a bit grubby.",
+      "blanks": [
+        {
+          "id": "t4s1-b011",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 87,
+          "charEnd": 98,
+          "answer": "specialists",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "audio": "audio/t4s1/018.mp3",
+      "start": 177.43,
+      "end": 180.58,
+      "text": "And we could arrange for your curtains to get cleaned if necessary.",
+      "blanks": [
+        {
+          "id": "t4s1-b012",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 30,
+          "charEnd": 38,
+          "answer": "curtains",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "audio": "audio/t4s1/019.mp3",
+      "start": 181.0,
+      "end": 191.44,
+      "text": "No, they're OK. But would you be able to do something about the balcony? It's quite small and I don't use it much, but it could do with a wash every month or so.",
+      "blanks": [
+        {
+          "id": "t4s1-b013",
+          "kind": "keypoint",
+          "questionNo": 5,
+          "charStart": 64,
+          "charEnd": 71,
+          "answer": "balcony",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "audio": "audio/t4s1/020.mp3",
+      "start": 191.74,
+      "end": 194.08,
+      "text": "Yes, we can get the pressure washer onto that.",
+      "blanks": [
+        {
+          "id": "t4s1-b014",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 20,
+          "charEnd": 35,
+          "answer": "pressure washer",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "audio": "audio/t4s1/021.mp3",
+      "start": 235.47,
+      "end": 241.35,
+      "text": "Now if you're interested, we do offer some other possibilities to do with general maintenance.",
+      "blanks": [
+        {
+          "id": "t4s1-b015",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 74,
+          "charEnd": 93,
+          "answer": "general maintenance",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "audio": "audio/t4s1/022.mp3",
+      "start": 241.35,
+      "end": 253.35,
+      "text": "For example, if you have a problem with water and you need a plumber in a hurry, we can put you in touch with a reliable one who can come out straightaway. And the same thing if you need an electrician.",
+      "blanks": [
+        {
+          "id": "t4s1-b016",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 61,
+          "charEnd": 68,
+          "answer": "plumber",
+          "accepted": []
+        },
+        {
+          "id": "t4s1-b017",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 133,
+          "charEnd": 141,
+          "answer": "come out",
+          "accepted": []
+        },
+        {
+          "id": "t4s1-b018",
+          "kind": "keypoint",
+          "questionNo": 6,
+          "charStart": 190,
+          "charEnd": 201,
+          "answer": "electrician",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "audio": "audio/t4s1/023.mp3",
+      "start": 253.71,
+      "end": 260.69,
+      "text": "Right. That's good to know. I've only just moved here so I don't have any of those sorts of contacts.",
+      "blanks": []
+    },
+    {
+      "index": 24,
+      "audio": "audio/t4s1/024.mp3",
+      "start": 260.69,
+      "end": 273.9,
+      "text": "And I don't know if this is of interest to you, but we also offer a special vacuum cleaning system which can improve the indoor air quality of your home by capturing up to 99% of all the dust in the air.",
+      "blanks": [
+        {
+          "id": "t4s1-b019",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 76,
+          "charEnd": 98,
+          "answer": "vacuum cleaning system",
+          "accepted": []
+        },
+        {
+          "id": "t4s1-b020",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 121,
+          "charEnd": 139,
+          "answer": "indoor air quality",
+          "accepted": []
+        },
+        {
+          "id": "t4s1-b021",
+          "kind": "keypoint",
+          "questionNo": 7,
+          "charStart": 187,
+          "charEnd": 191,
+          "answer": "dust",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "audio": "audio/t4s1/025.mp3",
+      "start": 274.44,
+      "end": 278.11,
+      "text": "So if you're troubled by allergies, this can make a big difference.",
+      "blanks": [
+        {
+          "id": "t4s1-b022",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 25,
+          "charEnd": 34,
+          "answer": "allergies",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "audio": "audio/t4s1/026.mp3",
+      "start": 278.11,
+      "end": 286.28,
+      "text": "Right. In fact, I don't have that sort of problem, but I'll bear it in mind. Now can you tell me a bit about your cleaning staff?",
+      "blanks": [
+        {
+          "id": "t4s1-b023",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 114,
+          "charEnd": 128,
+          "answer": "cleaning staff",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "audio": "audio/t4s1/027.mp3",
+      "start": 286.28,
+      "end": 306.54,
+      "text": "Of course. So all our cleaners are very carefully selected. When they apply to us, they have to undergo a security check with the police to make sure they don't have any sort of criminal background, and, of course, they have to provide references as well. Then if we think they might be suitable for the job, we give them training for it.",
+      "blanks": [
+        {
+          "id": "t4s1-b024",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 106,
+          "charEnd": 120,
+          "answer": "security check",
+          "accepted": []
+        },
+        {
+          "id": "t4s1-b025",
+          "kind": "keypoint",
+          "questionNo": 8,
+          "charStart": 130,
+          "charEnd": 136,
+          "answer": "police",
+          "accepted": []
+        },
+        {
+          "id": "t4s1-b026",
+          "kind": "keypoint",
+          "questionNo": 9,
+          "charStart": 322,
+          "charEnd": 330,
+          "answer": "training",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "audio": "audio/t4s1/028.mp3",
+      "start": 306.94,
+      "end": 327.06,
+      "text": "That lasts for two weeks so it's very thorough, and at the end of it, they have a test. If they pass that, we take them on, but we monitor them very carefully – we ask all our clients to complete a review of their performance after every visit and to email it to us. So we can pick up any problems straightaway and deal with them.",
+      "blanks": [
+        {
+          "id": "t4s1-b027",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 110,
+          "charEnd": 122,
+          "answer": "take them on",
+          "accepted": []
+        },
+        {
+          "id": "t4s1-b028",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 131,
+          "charEnd": 138,
+          "answer": "monitor",
+          "accepted": []
+        },
+        {
+          "id": "t4s1-b029",
+          "kind": "keypoint",
+          "questionNo": 10,
+          "charStart": 198,
+          "charEnd": 204,
+          "answer": "review",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "audio": "audio/t4s1/029.mp3",
+      "start": 327.48,
+      "end": 332.86,
+      "text": "OK, well that all sounds good. And will I always have the same cleaner?",
+      "blanks": []
+    },
+    {
+      "index": 30,
+      "audio": "audio/t4s1/030.mp3",
+      "start": 333.32,
+      "end": 337.9,
+      "text": "Yes, we do our best to organise it that way, and we usually manage it.",
+      "blanks": []
+    },
+    {
+      "index": 31,
+      "audio": "audio/t4s1/031.mp3",
+      "start": 338.18,
+      "end": 342.7,
+      "text": "Good. That's fine. Right, so I'd like to go ahead and …",
+      "blanks": []
+    }
+  ]
+}

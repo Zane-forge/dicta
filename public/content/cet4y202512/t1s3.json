@@ -1,0 +1,629 @@
+{
+  "id": "t1s3",
+  "test": 1,
+  "section": 3,
+  "title": "Section C · 听力篇章",
+  "sentences": [
+    {
+      "index": 0,
+      "audio": "audio/t1s3/000.mp3",
+      "start": 1.67,
+      "end": 14.09,
+      "text": "The most common question I'm asked always centers around how to get started in user experience design, to which my response is always that nothing can substitute real-world experience.",
+      "blanks": [
+        {
+          "id": "t1s3-b001",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 64,
+          "charEnd": 75,
+          "answer": "get started",
+          "accepted": []
+        },
+        {
+          "id": "t1s3-b002",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 162,
+          "charEnd": 183,
+          "answer": "real-world experience",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "audio": "audio/t1s3/001.mp3",
+      "start": 15.41,
+      "end": 21.69,
+      "text": "Building the skills required of a user experience designer takes time, patience, and commitment.",
+      "blanks": [
+        {
+          "id": "t1s3-b003",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 71,
+          "charEnd": 79,
+          "answer": "patience",
+          "accepted": []
+        },
+        {
+          "id": "t1s3-b004",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 85,
+          "charEnd": 95,
+          "answer": "commitment",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "audio": "audio/t1s3/002.mp3",
+      "start": 22.97,
+      "end": 31.95,
+      "text": "Higher education is a great way to equip yourself with some core skills, but it will not prepare you for actual challenges you'll face with clients' work.",
+      "blanks": [
+        {
+          "id": "t1s3-b005",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 60,
+          "charEnd": 71,
+          "answer": "core skills",
+          "accepted": []
+        },
+        {
+          "id": "t1s3-b006",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 105,
+          "charEnd": 122,
+          "answer": "actual challenges",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "audio": "audio/t1s3/003.mp3",
+      "start": 32.99,
+      "end": 40.97,
+      "text": "In other words, being proficient with a design tool and a few methods doesn't make you a user experience designer.",
+      "blanks": []
+    },
+    {
+      "index": 4,
+      "audio": "audio/t1s3/004.mp3",
+      "start": 41.91,
+      "end": 44.71,
+      "text": "There simply isn't a one-size-fits-all process.",
+      "blanks": []
+    },
+    {
+      "index": 5,
+      "audio": "audio/t1s3/005.mp3",
+      "start": 45.75,
+      "end": 54.71,
+      "text": "Being effective requires adaptability — something you don't really learn in school, much less in a 6-month training camp.",
+      "blanks": [
+        {
+          "id": "t1s3-b007",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 25,
+          "charEnd": 37,
+          "answer": "adaptability",
+          "accepted": []
+        },
+        {
+          "id": "t1s3-b008",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 84,
+          "charEnd": 93,
+          "answer": "much less",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "audio": "audio/t1s3/006.mp3",
+      "start": 55.71,
+      "end": 61.47,
+      "text": "It's gained through experience on the job and learning what's appropriate given the needs of the project.",
+      "blanks": [
+        {
+          "id": "t1s3-b009",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 31,
+          "charEnd": 41,
+          "answer": "on the job",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "audio": "audio/t1s3/007.mp3",
+      "start": 62.55,
+      "end": 70.35,
+      "text": "I found my way to user experience through graphic design and slowly over many different roles and experiences.",
+      "blanks": []
+    },
+    {
+      "index": 8,
+      "audio": "audio/t1s3/008.mp3",
+      "start": 70.35,
+      "end": 74.13,
+      "text": "That led me to become a user experience designer.",
+      "blanks": []
+    },
+    {
+      "index": 9,
+      "audio": "audio/t1s3/009.mp3",
+      "start": 74.89,
+      "end": 82.71,
+      "text": "It took time and commitment to continue to pursue roles within teams that I knew could teach and challenge me.",
+      "blanks": [
+        {
+          "id": "t1s3-b010",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 43,
+          "charEnd": 55,
+          "answer": "pursue roles",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "audio": "audio/t1s3/010.mp3",
+      "start": 83.33,
+      "end": 86.55,
+      "text": "That's not to say that I think my path is the only one.",
+      "blanks": []
+    },
+    {
+      "index": 11,
+      "audio": "audio/t1s3/011.mp3",
+      "start": 87.29,
+      "end": 90.89,
+      "text": "But once again, nothing can substitute real-world experience.",
+      "blanks": []
+    },
+    {
+      "index": 12,
+      "audio": "audio/t1s3/012.mp3",
+      "start": 91.89,
+      "end": 101.31,
+      "text": "You can start anywhere as long as you know your end goal and you commit to actively pursuing opportunities to learn and grow along the way.",
+      "blanks": [
+        {
+          "id": "t1s3-b011",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 48,
+          "charEnd": 56,
+          "answer": "end goal",
+          "accepted": []
+        },
+        {
+          "id": "t1s3-b012",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 84,
+          "charEnd": 106,
+          "answer": "pursuing opportunities",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "audio": "audio/t1s3/013.mp3",
+      "start": 172.89,
+      "end": 180.69,
+      "text": "When planning for this year, our principal asked what needed to change to engage students more in their learning.",
+      "blanks": [
+        {
+          "id": "t1s3-b013",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 74,
+          "charEnd": 89,
+          "answer": "engage students",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "audio": "audio/t1s3/014.mp3",
+      "start": 180.91,
+      "end": 187.85,
+      "text": "I responded in a whisper \"flexible seating\", thinking about our then-current classroom.",
+      "blanks": []
+    },
+    {
+      "index": 15,
+      "audio": "audio/t1s3/015.mp3",
+      "start": 189.05,
+      "end": 195.61,
+      "text": "It had rows of desks with blue chairs and nameplates reminding each student where they should be sitting.",
+      "blanks": []
+    },
+    {
+      "index": 16,
+      "audio": "audio/t1s3/016.mp3",
+      "start": 196.79,
+      "end": 207.53,
+      "text": "This began a journey to transform our practice and challenge the ways of learning for a group of Year 6 students used to sitting in desks and rows for years.",
+      "blanks": []
+    },
+    {
+      "index": 17,
+      "audio": "audio/t1s3/017.mp3",
+      "start": 208.55,
+      "end": 215.55,
+      "text": "Flexible seating has been defined as movable furniture to create an engaging learning environment.",
+      "blanks": [
+        {
+          "id": "t1s3-b014",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 37,
+          "charEnd": 54,
+          "answer": "movable furniture",
+          "accepted": []
+        },
+        {
+          "id": "t1s3-b015",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 77,
+          "charEnd": 97,
+          "answer": "learning environment",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "audio": "audio/t1s3/018.mp3",
+      "start": 216.93,
+      "end": 222.13,
+      "text": "It is a shift in practice from being teacher-focused to student-focused learning.",
+      "blanks": []
+    },
+    {
+      "index": 19,
+      "audio": "audio/t1s3/019.mp3",
+      "start": 223.49,
+      "end": 234.07,
+      "text": "For us, flexible seating has meant removing most of the traditional chairs and desks and introducing a variety of different seating options to promote student engagement.",
+      "blanks": [
+        {
+          "id": "t1s3-b016",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 101,
+          "charEnd": 113,
+          "answer": "a variety of",
+          "accepted": []
+        },
+        {
+          "id": "t1s3-b017",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 151,
+          "charEnd": 169,
+          "answer": "student engagement",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "audio": "audio/t1s3/020.mp3",
+      "start": 234.77,
+      "end": 245.73,
+      "text": "The use of rows and their minimal adaptations to \"U\" shape were traditionally intended to maximize on-task behavior and reduce distraction from the teacher.",
+      "blanks": [
+        {
+          "id": "t1s3-b018",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 120,
+          "charEnd": 138,
+          "answer": "reduce distraction",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "audio": "audio/t1s3/021.mp3",
+      "start": 247.29,
+      "end": 256.17,
+      "text": "Teachers tend to still use this format because of either the need to control students or the belief that the teacher is the most important person in the room.",
+      "blanks": []
+    },
+    {
+      "index": 22,
+      "audio": "audio/t1s3/022.mp3",
+      "start": 256.97,
+      "end": 268.17,
+      "text": "Now our students have a range of different seating options, including a floor desk, couches, stools, bean bags, and the traditional desk-and-chair.",
+      "blanks": []
+    },
+    {
+      "index": 23,
+      "audio": "audio/t1s3/023.mp3",
+      "start": 269.55,
+      "end": 281.83,
+      "text": "From our experience so far, flexible seating enhances student ownership of space and engagement in learning, while reducing rates of student disengagement and disciplinary actions.",
+      "blanks": [
+        {
+          "id": "t1s3-b019",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 159,
+          "charEnd": 179,
+          "answer": "disciplinary actions",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "audio": "audio/t1s3/024.mp3",
+      "start": 282.59,
+      "end": 284.19,
+      "text": "It is a win for all concerned.",
+      "blanks": [
+        {
+          "id": "t1s3-b020",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 16,
+          "charEnd": 29,
+          "answer": "all concerned",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "audio": "audio/t1s3/025.mp3",
+      "start": 353.95,
+      "end": 360.15,
+      "text": "Dozens of British students arriving for their first day of school on Tuesday were sent home over their shoes.",
+      "blanks": []
+    },
+    {
+      "index": 26,
+      "audio": "audio/t1s3/026.mp3",
+      "start": 361.99,
+      "end": 365.71,
+      "text": "About 30 students were turned away from Taverham High School in Norfolk, England.",
+      "blanks": []
+    },
+    {
+      "index": 27,
+      "audio": "audio/t1s3/027.mp3",
+      "start": 367.45,
+      "end": 373.19,
+      "text": "Headteacher, Dr Roger Harris, confirmed that this was due to a change in the school's uniform policy.",
+      "blanks": [
+        {
+          "id": "t1s3-b021",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 54,
+          "charEnd": 60,
+          "answer": "due to",
+          "accepted": []
+        },
+        {
+          "id": "t1s3-b022",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 86,
+          "charEnd": 100,
+          "answer": "uniform policy",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "audio": "audio/t1s3/028.mp3",
+      "start": 374.43,
+      "end": 381.31,
+      "text": "Harris, who became headteacher this year, said he notified parents of the updated rules in an email in June.",
+      "blanks": [
+        {
+          "id": "t1s3-b023",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 50,
+          "charEnd": 66,
+          "answer": "notified parents",
+          "accepted": []
+        },
+        {
+          "id": "t1s3-b024",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 74,
+          "charEnd": 87,
+          "answer": "updated rules",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "audio": "audio/t1s3/029.mp3",
+      "start": 382.39,
+      "end": 387.39,
+      "text": "The price of school uniforms can spark panic among families struggling with the high cost of living.",
+      "blanks": [
+        {
+          "id": "t1s3-b025",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 33,
+          "charEnd": 44,
+          "answer": "spark panic",
+          "accepted": []
+        },
+        {
+          "id": "t1s3-b026",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 85,
+          "charEnd": 99,
+          "answer": "cost of living",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "audio": "audio/t1s3/030.mp3",
+      "start": 388.65,
+      "end": 390.61,
+      "text": "Nearly all British schools have uniforms.",
+      "blanks": []
+    },
+    {
+      "index": 31,
+      "audio": "audio/t1s3/031.mp3",
+      "start": 391.99,
+      "end": 398.31,
+      "text": "They cost parents an average of £337 per year for each secondary school child.",
+      "blanks": []
+    },
+    {
+      "index": 32,
+      "audio": "audio/t1s3/032.mp3",
+      "start": 399.65,
+      "end": 413.51,
+      "text": "According to the new rules, students of Taverham are required to wear smart black shoes appropriate for the workplace, Harris held that strengthened rules around school uniforms improved student outcomes and behavior.",
+      "blanks": [
+        {
+          "id": "t1s3-b027",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 88,
+          "charEnd": 99,
+          "answer": "appropriate",
+          "accepted": []
+        },
+        {
+          "id": "t1s3-b028",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 187,
+          "charEnd": 203,
+          "answer": "student outcomes",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 33,
+      "audio": "audio/t1s3/033.mp3",
+      "start": 414.99,
+      "end": 419.35,
+      "text": "But for some parents, the school's restrictions are an unnecessary burden.",
+      "blanks": [
+        {
+          "id": "t1s3-b029",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 55,
+          "charEnd": 73,
+          "answer": "unnecessary burden",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 34,
+      "audio": "audio/t1s3/034.mp3",
+      "start": 422.17,
+      "end": 425.83,
+      "text": "As annual inflation climbs over 10%, many households are on tight budgets.",
+      "blanks": [
+        {
+          "id": "t1s3-b030",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 60,
+          "charEnd": 73,
+          "answer": "tight budgets",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 35,
+      "audio": "audio/t1s3/035.mp3",
+      "start": 426.95,
+      "end": 437.19,
+      "text": "Private rental prices in Britain rose 3.2% over the 12 months to July 2022, the largest jump since 2016.",
+      "blanks": []
+    },
+    {
+      "index": 36,
+      "audio": "audio/t1s3/036.mp3",
+      "start": 438.67,
+      "end": 440.97,
+      "text": "Soaring energy bills have made things worse.",
+      "blanks": [
+        {
+          "id": "t1s3-b031",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 8,
+          "charEnd": 20,
+          "answer": "energy bills",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 37,
+      "audio": "audio/t1s3/037.mp3",
+      "start": 442.29,
+      "end": 451.35,
+      "text": "Lucinda May, mum of a Taverham student, said that she had to ask her parents for £65 to buy her child the correct pair of shoes.",
+      "blanks": [
+        {
+          "id": "t1s3-b032",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 114,
+          "charEnd": 127,
+          "answer": "pair of shoes",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 38,
+      "audio": "audio/t1s3/038.mp3",
+      "start": 452.75,
+      "end": 458.75,
+      "text": "May said that the school's uniform policy showed the lack of regard for parents dealing with the high cost of living.",
+      "blanks": []
+    }
+  ]
+}

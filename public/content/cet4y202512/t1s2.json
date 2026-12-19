@@ -1,0 +1,628 @@
+{
+  "id": "t1s2",
+  "test": 1,
+  "section": 2,
+  "title": "Section B · 长对话",
+  "sentences": [
+    {
+      "index": 0,
+      "audio": "audio/t1s2/000.mp3",
+      "start": 2.77,
+      "end": 5.29,
+      "text": "Can you please hand me that book over there?",
+      "blanks": [
+        {
+          "id": "t1s2-b001",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 28,
+          "charEnd": 32,
+          "answer": "book",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "audio": "audio/t1s2/001.mp3",
+      "start": 5.71,
+      "end": 8.47,
+      "text": "It has instructions for making a winter bean salad.",
+      "blanks": [
+        {
+          "id": "t1s2-b002",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 7,
+          "charEnd": 19,
+          "answer": "instructions",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "audio": "audio/t1s2/002.mp3",
+      "start": 9.05,
+      "end": 11.13,
+      "text": "My sister's boyfriend is coming over for dinner.",
+      "blanks": []
+    },
+    {
+      "index": 3,
+      "audio": "audio/t1s2/003.mp3",
+      "start": 12.35,
+      "end": 14.89,
+      "text": "He's vegetarian, so I need to make a lot of vegetable dishes.",
+      "blanks": [
+        {
+          "id": "t1s2-b003",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 44,
+          "charEnd": 60,
+          "answer": "vegetable dishes",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "audio": "audio/t1s2/004.mp3",
+      "start": 15.47,
+      "end": 17.79,
+      "text": "He only eats vegetables, no meat?",
+      "blanks": []
+    },
+    {
+      "index": 5,
+      "audio": "audio/t1s2/005.mp3",
+      "start": 18.23,
+      "end": 20.55,
+      "text": "That doesn't sound like a very balanced diet.",
+      "blanks": [
+        {
+          "id": "t1s2-b004",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 31,
+          "charEnd": 44,
+          "answer": "balanced diet",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "audio": "audio/t1s2/006.mp3",
+      "start": 21.13,
+      "end": 22.53,
+      "text": "How can he get enough protein?",
+      "blanks": [
+        {
+          "id": "t1s2-b005",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 22,
+          "charEnd": 29,
+          "answer": "protein",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "audio": "audio/t1s2/007.mp3",
+      "start": 23.09,
+      "end": 25.79,
+      "text": "What does he do to strengthen his muscles and all that?",
+      "blanks": [
+        {
+          "id": "t1s2-b006",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 19,
+          "charEnd": 41,
+          "answer": "strengthen his muscles",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "audio": "audio/t1s2/008.mp3",
+      "start": 26.59,
+      "end": 28.11,
+      "text": "Apparently that's no problem.",
+      "blanks": []
+    },
+    {
+      "index": 9,
+      "audio": "audio/t1s2/009.mp3",
+      "start": 28.71,
+      "end": 30.83,
+      "text": "He's explained this to me when we first met.",
+      "blanks": []
+    },
+    {
+      "index": 10,
+      "audio": "audio/t1s2/010.mp3",
+      "start": 31.45,
+      "end": 36.81,
+      "text": "He eats a variety of different vegetables and nuts, especially those with high amounts of protein.",
+      "blanks": [
+        {
+          "id": "t1s2-b007",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 8,
+          "charEnd": 20,
+          "answer": "a variety of",
+          "accepted": []
+        },
+        {
+          "id": "t1s2-b008",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 31,
+          "charEnd": 50,
+          "answer": "vegetables and nuts",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "audio": "audio/t1s2/011.mp3",
+      "start": 36.81,
+      "end": 41.07,
+      "text": "It sounds a bit difficult, but he's done his research I suppose.",
+      "blanks": []
+    },
+    {
+      "index": 12,
+      "audio": "audio/t1s2/012.mp3",
+      "start": 41.85,
+      "end": 43.53,
+      "text": "What's his reasoning for being vegetarian?",
+      "blanks": []
+    },
+    {
+      "index": 13,
+      "audio": "audio/t1s2/013.mp3",
+      "start": 44.35,
+      "end": 47.67,
+      "text": "Is it his religion, health condition, or lifestyle?",
+      "blanks": [
+        {
+          "id": "t1s2-b009",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 20,
+          "charEnd": 36,
+          "answer": "health condition",
+          "accepted": []
+        },
+        {
+          "id": "t1s2-b010",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 41,
+          "charEnd": 50,
+          "answer": "lifestyle",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "audio": "audio/t1s2/014.mp3",
+      "start": 48.49,
+      "end": 49.65,
+      "text": "He's an animal activist.",
+      "blanks": []
+    },
+    {
+      "index": 15,
+      "audio": "audio/t1s2/015.mp3",
+      "start": 50.23,
+      "end": 53.31,
+      "text": "He's always been very sensitive and sympathizes with animals.",
+      "blanks": [
+        {
+          "id": "t1s2-b011",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 22,
+          "charEnd": 31,
+          "answer": "sensitive",
+          "accepted": []
+        },
+        {
+          "id": "t1s2-b012",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 36,
+          "charEnd": 52,
+          "answer": "sympathizes with",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "audio": "audio/t1s2/016.mp3",
+      "start": 53.95,
+      "end": 58.15,
+      "text": "He's even written to his state senator about the torture of dolphins in sea parks.",
+      "blanks": []
+    },
+    {
+      "index": 17,
+      "audio": "audio/t1s2/017.mp3",
+      "start": 58.73,
+      "end": 62.81,
+      "text": "He says that keeping animals in zoos and parks causes them great distress.",
+      "blanks": [
+        {
+          "id": "t1s2-b013",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 59,
+          "charEnd": 73,
+          "answer": "great distress",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "audio": "audio/t1s2/018.mp3",
+      "start": 63.43,
+      "end": 67.27,
+      "text": "That's a little gloomy, but I can understand that to a point.",
+      "blanks": []
+    },
+    {
+      "index": 19,
+      "audio": "audio/t1s2/019.mp3",
+      "start": 68.11,
+      "end": 77.09,
+      "text": "Not all zoos and animal parks have the most favorable conditions, but without them it just wouldn't be feasible to learn about animals and their environments.",
+      "blanks": [
+        {
+          "id": "t1s2-b014",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 44,
+          "charEnd": 64,
+          "answer": "favorable conditions",
+          "accepted": []
+        },
+        {
+          "id": "t1s2-b015",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 103,
+          "charEnd": 111,
+          "answer": "feasible",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "audio": "audio/t1s2/020.mp3",
+      "start": 78.21,
+      "end": 82.37,
+      "text": "Besides, I don't think I could ever give up a good hot dog at a baseball game.",
+      "blanks": [
+        {
+          "id": "t1s2-b016",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 36,
+          "charEnd": 43,
+          "answer": "give up",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "audio": "audio/t1s2/021.mp3",
+      "start": 82.91,
+      "end": 86.55,
+      "text": "Honestly, I agree, but just don't let him hear you say that.",
+      "blanks": []
+    },
+    {
+      "index": 22,
+      "audio": "audio/t1s2/022.mp3",
+      "start": 87.01,
+      "end": 89.85,
+      "text": "He's the spokesperson for his local animal rights group.",
+      "blanks": [
+        {
+          "id": "t1s2-b017",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 36,
+          "charEnd": 55,
+          "answer": "animal rights group",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "audio": "audio/t1s2/023.mp3",
+      "start": 178.47,
+      "end": 182.29,
+      "text": "Did you see that television program on air travel last night?",
+      "blanks": [
+        {
+          "id": "t1s2-b018",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 39,
+          "charEnd": 49,
+          "answer": "air travel",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "audio": "audio/t1s2/024.mp3",
+      "start": 182.95,
+      "end": 183.03,
+      "text": "Yes.",
+      "blanks": []
+    },
+    {
+      "index": 25,
+      "audio": "audio/t1s2/025.mp3",
+      "start": 183.55,
+      "end": 186.09,
+      "text": "The part about overcoming jetlag was interesting.",
+      "blanks": [
+        {
+          "id": "t1s2-b019",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 15,
+          "charEnd": 32,
+          "answer": "overcoming jetlag",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "audio": "audio/t1s2/026.mp3",
+      "start": 186.73,
+      "end": 192.79,
+      "text": "I was surprised that the expert recommended not eating for the entire journey and avoiding sleeping on the plane.",
+      "blanks": [
+        {
+          "id": "t1s2-b020",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 63,
+          "charEnd": 77,
+          "answer": "entire journey",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "audio": "audio/t1s2/027.mp3",
+      "start": 193.71,
+      "end": 198.89,
+      "text": "I was too, as I read an article on the subject in the past that suggested the opposite.",
+      "blanks": []
+    },
+    {
+      "index": 28,
+      "audio": "audio/t1s2/028.mp3",
+      "start": 199.97,
+      "end": 207.15,
+      "text": "It claimed that it was important not to miss meals and that taking a nap on the plane was the best way to adjust to a new time zone.",
+      "blanks": [
+        {
+          "id": "t1s2-b021",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 60,
+          "charEnd": 72,
+          "answer": "taking a nap",
+          "accepted": []
+        },
+        {
+          "id": "t1s2-b022",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 118,
+          "charEnd": 131,
+          "answer": "new time zone",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "audio": "audio/t1s2/029.mp3",
+      "start": 208.27,
+      "end": 216.17,
+      "text": "Well, the expert on the show did cite research supporting her recommendations, so I guess I'll give it a try next time I fly a long distance.",
+      "blanks": [
+        {
+          "id": "t1s2-b023",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 33,
+          "charEnd": 46,
+          "answer": "cite research",
+          "accepted": []
+        },
+        {
+          "id": "t1s2-b024",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 127,
+          "charEnd": 140,
+          "answer": "long distance",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "audio": "audio/t1s2/030.mp3",
+      "start": 217.35,
+      "end": 223.37,
+      "text": "Jetlag is a big problem for me and has been for the last few years, even though I never suffered from it before.",
+      "blanks": []
+    },
+    {
+      "index": 31,
+      "audio": "audio/t1s2/031.mp3",
+      "start": 223.37,
+      "end": 233.65,
+      "text": "Well, she did say that jetlag often becomes more of a problem after 40, so I guess I'm lucky that I can still adjust to different time zones well.",
+      "blanks": [
+        {
+          "id": "t1s2-b025",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 120,
+          "charEnd": 140,
+          "answer": "different time zones",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "audio": "audio/t1s2/032.mp3",
+      "start": 234.29,
+      "end": 236.51,
+      "text": "My problem is I'm afraid to fly.",
+      "blanks": []
+    },
+    {
+      "index": 33,
+      "audio": "audio/t1s2/033.mp3",
+      "start": 236.85,
+      "end": 238.47,
+      "text": "Oh, I didn't know that.",
+      "blanks": []
+    },
+    {
+      "index": 34,
+      "audio": "audio/t1s2/034.mp3",
+      "start": 239.11,
+      "end": 247.25,
+      "text": "Actually, my mother is terrified of airplanes to the point where she can't even fly, so our family vacations were always by car or train.",
+      "blanks": [
+        {
+          "id": "t1s2-b026",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 23,
+          "charEnd": 35,
+          "answer": "terrified of",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 35,
+      "audio": "audio/t1s2/035.mp3",
+      "start": 247.63,
+      "end": 249.03,
+      "text": "I'm not as bad as that.",
+      "blanks": []
+    },
+    {
+      "index": 36,
+      "audio": "audio/t1s2/036.mp3",
+      "start": 249.03,
+      "end": 259.31,
+      "text": "I just get anxious before I fly and feel nervous the whole time we're in the air, which is why I was hoping the television program would cover that topic more than it did.",
+      "blanks": [
+        {
+          "id": "t1s2-b027",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 7,
+          "charEnd": 18,
+          "answer": "get anxious",
+          "accepted": []
+        },
+        {
+          "id": "t1s2-b028",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 36,
+          "charEnd": 48,
+          "answer": "feel nervous",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 37,
+      "audio": "audio/t1s2/037.mp3",
+      "start": 259.31,
+      "end": 259.75,
+      "text": "Yeah.",
+      "blanks": []
+    },
+    {
+      "index": 38,
+      "audio": "audio/t1s2/038.mp3",
+      "start": 260.15,
+      "end": 264.57,
+      "text": "That segment was too brief, especially as so many people have that problem.",
+      "blanks": []
+    },
+    {
+      "index": 39,
+      "audio": "audio/t1s2/039.mp3",
+      "start": 265.09,
+      "end": 267.93,
+      "text": "She said 20% of people are afraid to fly.",
+      "blanks": []
+    },
+    {
+      "index": 40,
+      "audio": "audio/t1s2/040.mp3",
+      "start": 268.53,
+      "end": 274.51,
+      "text": "Actually, it was a quarter of people, so the problem really is widespread and deserves attention.",
+      "blanks": [
+        {
+          "id": "t1s2-b029",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 63,
+          "charEnd": 73,
+          "answer": "widespread",
+          "accepted": []
+        },
+        {
+          "id": "t1s2-b030",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 78,
+          "charEnd": 96,
+          "answer": "deserves attention",
+          "accepted": []
+        }
+      ]
+    }
+  ]
+}

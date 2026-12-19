@@ -1,0 +1,734 @@
+{
+  "id": "t3s3",
+  "test": 3,
+  "section": 3,
+  "title": "How does Clare feel about the students in her Year 12 sci...",
+  "sentences": [
+    {
+      "index": 0,
+      "audio": "audio/t3s3/000.mp3",
+      "start": 60.9,
+      "end": 64.48,
+      "text": "Hi Jake. How are you getting on with the practical teaching?",
+      "blanks": [
+        {
+          "id": "t3s3-b001",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 21,
+          "charEnd": 36,
+          "answer": "getting on with",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "audio": "audio/t3s3/001.mp3",
+      "start": 65.02,
+      "end": 69.6,
+      "text": "It's harder than I expected, but I've got some great classes. How about you?",
+      "blanks": []
+    },
+    {
+      "index": 2,
+      "audio": "audio/t3s3/002.mp3",
+      "start": 69.86,
+      "end": 74.64,
+      "text": "Not brilliant. I'm really struggling with my Year 12 science class.",
+      "blanks": [
+        {
+          "id": "t3s3-b002",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 26,
+          "charEnd": 41,
+          "answer": "struggling with",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "audio": "audio/t3s3/003.mp3",
+      "start": 75.12,
+      "end": 76.34,
+      "text": "Are they hard to control?",
+      "blanks": []
+    },
+    {
+      "index": 4,
+      "audio": "audio/t3s3/004.mp3",
+      "start": 76.82,
+      "end": 84.37,
+      "text": "Well, I don't have discipline problems as such. It's just that they don't seem to think that science has anything to do with their lives.",
+      "blanks": [
+        {
+          "id": "t3s3-b003",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 19,
+          "charEnd": 38,
+          "answer": "discipline problems",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "audio": "audio/t3s3/005.mp3",
+      "start": 84.37,
+      "end": 93.58,
+      "text": "It's depressing. They listen to what I say, and I gave them a test last week and the results weren't too bad, but there's no real engagement.",
+      "blanks": [
+        {
+          "id": "t3s3-b004",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 130,
+          "charEnd": 140,
+          "answer": "engagement",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "audio": "audio/t3s3/006.mp3",
+      "start": 94.1,
+      "end": 94.38,
+      "text": "Right.",
+      "blanks": []
+    },
+    {
+      "index": 7,
+      "audio": "audio/t3s3/007.mp3",
+      "start": 94.96,
+      "end": 100.38,
+      "text": "And as part of my teaching practice, I have to design an experiment for them to do.",
+      "blanks": [
+        {
+          "id": "t3s3-b005",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 18,
+          "charEnd": 35,
+          "answer": "teaching practice",
+          "accepted": []
+        },
+        {
+          "id": "t3s3-b006",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 47,
+          "charEnd": 67,
+          "answer": "design an experiment",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "audio": "audio/t3s3/008.mp3",
+      "start": 100.38,
+      "end": 108.46,
+      "text": "I was wondering about something on the children's diets… you know, asking them to record what they eat and maybe linking it to their state of health.",
+      "blanks": [
+        {
+          "id": "t3s3-b007",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 133,
+          "charEnd": 148,
+          "answer": "state of health",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "audio": "audio/t3s3/009.mp3",
+      "start": 108.46,
+      "end": 126.61,
+      "text": "Mmm. Let's think. So your methodology would involve the children recording what they eat. OK, but you'd also need to have access to the children's medical records and I don't think people would be happy about that; confidentiality would be an issue.",
+      "blanks": [
+        {
+          "id": "t3s3-b008",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 26,
+          "charEnd": 37,
+          "answer": "methodology",
+          "accepted": []
+        },
+        {
+          "id": "t3s3-b009",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 117,
+          "charEnd": 131,
+          "answer": "have access to",
+          "accepted": []
+        },
+        {
+          "id": "t3s3-b010",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 147,
+          "charEnd": 162,
+          "answer": "medical records",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "audio": "audio/t3s3/010.mp3",
+      "start": 126.61,
+      "end": 134.24,
+      "text": "If you could get the right data, the conclusions might be significant, but I suspect it's just not going to be easy.",
+      "blanks": [
+        {
+          "id": "t3s3-b011",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 58,
+          "charEnd": 69,
+          "answer": "significant",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "audio": "audio/t3s3/011.mp3",
+      "start": 134.62,
+      "end": 135.55,
+      "text": "Right.",
+      "blanks": []
+    },
+    {
+      "index": 12,
+      "audio": "audio/t3s3/012.mp3",
+      "start": 135.55,
+      "end": 138.3,
+      "text": "Have you thought about doing an experiment using animals?",
+      "blanks": []
+    },
+    {
+      "index": 13,
+      "audio": "audio/t3s3/013.mp3",
+      "start": 138.78,
+      "end": 141.11,
+      "text": "Wouldn't that be upsetting for the children?",
+      "blanks": []
+    },
+    {
+      "index": 14,
+      "audio": "audio/t3s3/014.mp3",
+      "start": 141.11,
+      "end": 150.89,
+      "text": "Well, the animals don't have to be harmed in any way. It could just be an experiment where they're given a certain diet and the effects are observed.",
+      "blanks": []
+    },
+    {
+      "index": 15,
+      "audio": "audio/t3s3/015.mp3",
+      "start": 150.89,
+      "end": 153.34,
+      "text": "Would I have to get permission to use animals?",
+      "blanks": [
+        {
+          "id": "t3s3-b012",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 16,
+          "charEnd": 30,
+          "answer": "get permission",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "audio": "audio/t3s3/016.mp3",
+      "start": 153.9,
+      "end": 161.7,
+      "text": "Yes, you'd have to submit an outline of the experiment and fill in a form, but it's quite straightforward.",
+      "blanks": [
+        {
+          "id": "t3s3-b013",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 19,
+          "charEnd": 36,
+          "answer": "submit an outline",
+          "accepted": []
+        },
+        {
+          "id": "t3s3-b014",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 59,
+          "charEnd": 66,
+          "answer": "fill in",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "audio": "audio/t3s3/017.mp3",
+      "start": 161.7,
+      "end": 170.16,
+      "text": "But if we found out that, say, a particular diet affects the health of animals, the same thing wouldn't necessarily be true for people, would it?",
+      "blanks": []
+    },
+    {
+      "index": 18,
+      "audio": "audio/t3s3/018.mp3",
+      "start": 170.16,
+      "end": 176.16,
+      "text": "No that's true, but the findings for any experiment are going to be limited. It's inevitable.",
+      "blanks": [
+        {
+          "id": "t3s3-b015",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 24,
+          "charEnd": 32,
+          "answer": "findings",
+          "accepted": []
+        },
+        {
+          "id": "t3s3-b016",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 82,
+          "charEnd": 92,
+          "answer": "inevitable",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "audio": "audio/t3s3/019.mp3",
+      "start": 176.76,
+      "end": 184.15,
+      "text": "I suppose so. So what animals could I use to investigate the effects of diet? Mice?",
+      "blanks": [
+        {
+          "id": "t3s3-b017",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 45,
+          "charEnd": 68,
+          "answer": "investigate the effects",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "audio": "audio/t3s3/020.mp3",
+      "start": 184.15,
+      "end": 196.42,
+      "text": "Yes. You'd need experimental mice – ones that have been specially bred for experiments. OK, so what will your experiment be investigating exactly?",
+      "blanks": [
+        {
+          "id": "t3s3-b018",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 56,
+          "charEnd": 70,
+          "answer": "specially bred",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "audio": "audio/t3s3/021.mp3",
+      "start": 196.42,
+      "end": 206.69,
+      "text": "Well, something to do with nutrition. So maybe we could look at food supplements… things like extra iron and extra protein, and their impact on health.",
+      "blanks": [
+        {
+          "id": "t3s3-b019",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 64,
+          "charEnd": 80,
+          "answer": "food supplements",
+          "accepted": []
+        },
+        {
+          "id": "t3s3-b020",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 134,
+          "charEnd": 150,
+          "answer": "impact on health",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "audio": "audio/t3s3/022.mp3",
+      "start": 206.69,
+      "end": 215.9,
+      "text": "Mmm. That might be rather broad. Maybe just look at the effects of one supplement, like sugar, on the health of the mice?",
+      "blanks": []
+    },
+    {
+      "index": 23,
+      "audio": "audio/t3s3/023.mp3",
+      "start": 215.9,
+      "end": 221.14,
+      "text": "In fact, maybe the focus could be on whether mice can control their own diet.",
+      "blanks": []
+    },
+    {
+      "index": 24,
+      "audio": "audio/t3s3/024.mp3",
+      "start": 221.64,
+      "end": 225.88,
+      "text": "So, what happens when they have access to more sugar, that they don't really need?",
+      "blanks": []
+    },
+    {
+      "index": 25,
+      "audio": "audio/t3s3/025.mp3",
+      "start": 226.24,
+      "end": 230.04,
+      "text": "Exactly. Do they eat it or do they decide to leave it?",
+      "blanks": []
+    },
+    {
+      "index": 26,
+      "audio": "audio/t3s3/026.mp3",
+      "start": 230.36,
+      "end": 236.47,
+      "text": "Great. Then later on, you could do a follow-up experiment adding another variable.",
+      "blanks": [
+        {
+          "id": "t3s3-b021",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 73,
+          "charEnd": 81,
+          "answer": "variable",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "audio": "audio/t3s3/027.mp3",
+      "start": 236.47,
+      "end": 245.96,
+      "text": "Like, you could give some of the mice the chance to be more active, running on a wheel or something, and the others just sit around and don't do much.",
+      "blanks": []
+    },
+    {
+      "index": 28,
+      "audio": "audio/t3s3/028.mp3",
+      "start": 246.44,
+      "end": 260.16,
+      "text": "Or I could repeat the experiment but change the type of food I provided... or use mice with a different genetic structure. But I think your idea would be more interesting, I might think about that some more.",
+      "blanks": [
+        {
+          "id": "t3s3-b022",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 11,
+          "charEnd": 32,
+          "answer": "repeat the experiment",
+          "accepted": []
+        },
+        {
+          "id": "t3s3-b023",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 104,
+          "charEnd": 121,
+          "answer": "genetic structure",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "audio": "audio/t3s3/029.mp3",
+      "start": 303.09,
+      "end": 308.76,
+      "text": "So can I talk through a possible procedure for the experiment where mice are given a sugar supplement?",
+      "blanks": [
+        {
+          "id": "t3s3-b024",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 9,
+          "charEnd": 21,
+          "answer": "talk through",
+          "accepted": []
+        },
+        {
+          "id": "t3s3-b025",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 33,
+          "charEnd": 42,
+          "answer": "procedure",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "audio": "audio/t3s3/030.mp3",
+      "start": 308.76,
+      "end": 312.09,
+      "text": "Sure. I did a similar experiment in college actually.",
+      "blanks": []
+    },
+    {
+      "index": 31,
+      "audio": "audio/t3s3/031.mp3",
+      "start": 312.09,
+      "end": 315.75,
+      "text": "Great. So how many mice would I need?",
+      "blanks": []
+    },
+    {
+      "index": 32,
+      "audio": "audio/t3s3/032.mp3",
+      "start": 315.75,
+      "end": 321.57,
+      "text": "I'd say about 12. And all young ones, not a mixture of old and young.",
+      "blanks": []
+    },
+    {
+      "index": 33,
+      "audio": "audio/t3s3/033.mp3",
+      "start": 321.87,
+      "end": 337.23,
+      "text": "OK. And I'd need two groups of equal sizes, so six in each group. And how would I tell them apart? I suppose I could put some sort of tag on one group… or just mark them in some way?",
+      "blanks": [
+        {
+          "id": "t3s3-b026",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 31,
+          "charEnd": 42,
+          "answer": "equal sizes",
+          "accepted": []
+        },
+        {
+          "id": "t3s3-b027",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 82,
+          "charEnd": 97,
+          "answer": "tell them apart",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 34,
+      "audio": "audio/t3s3/034.mp3",
+      "start": 337.55,
+      "end": 340.21,
+      "text": "You could use food colouring, that wouldn't hurt them.",
+      "blanks": [
+        {
+          "id": "t3s3-b028",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 14,
+          "charEnd": 28,
+          "answer": "food colouring",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 35,
+      "audio": "audio/t3s3/035.mp3",
+      "start": 340.21,
+      "end": 353.91,
+      "text": "Perfect. Then each group would go into a separate cage, and one group, let's call them group A, would be the control group. So they'd just have ordinary mouse food. I suppose you can buy that?",
+      "blanks": [
+        {
+          "id": "t3s3-b029",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 109,
+          "charEnd": 122,
+          "answer": "control group",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 36,
+      "audio": "audio/t3s3/036.mp3",
+      "start": 354.19,
+      "end": 355.91,
+      "text": "Yes, it comes in dry pellets.",
+      "blanks": []
+    },
+    {
+      "index": 37,
+      "audio": "audio/t3s3/037.mp3",
+      "start": 356.43,
+      "end": 361.29,
+      "text": "And the other group would have the same as the first group, but they'd also have the extra sugar.",
+      "blanks": []
+    },
+    {
+      "index": 38,
+      "audio": "audio/t3s3/038.mp3",
+      "start": 361.85,
+      "end": 364.02,
+      "text": "Would you just give them straight sugar?",
+      "blanks": []
+    },
+    {
+      "index": 39,
+      "audio": "audio/t3s3/039.mp3",
+      "start": 364.02,
+      "end": 367.29,
+      "text": "I might be better to give them something like cereal with it.",
+      "blanks": [
+        {
+          "id": "t3s3-b030",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 46,
+          "charEnd": 52,
+          "answer": "cereal",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 40,
+      "audio": "audio/t3s3/040.mp3",
+      "start": 367.59,
+      "end": 375.17,
+      "text": "Hmm. Then you'd need to weigh the mice, I should think once a week. And you'd need an electronic balance.",
+      "blanks": [
+        {
+          "id": "t3s3-b031",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 24,
+          "charEnd": 29,
+          "answer": "weigh",
+          "accepted": []
+        },
+        {
+          "id": "t3s3-b032",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 86,
+          "charEnd": 104,
+          "answer": "electronic balance",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 41,
+      "audio": "audio/t3s3/041.mp3",
+      "start": 375.17,
+      "end": 378.79,
+      "text": "But we can't hold them on the balance, or it'd affect the reading.",
+      "blanks": [
+        {
+          "id": "t3s3-b033",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 47,
+          "charEnd": 65,
+          "answer": "affect the reading",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 42,
+      "audio": "audio/t3s3/042.mp3",
+      "start": 379.37,
+      "end": 391.55,
+      "text": "Exactly. So you need something called a weighing chamber to stop the mice from running away. It sounds complicated, but actually you can just use a plastic box with holes in the top.",
+      "blanks": [
+        {
+          "id": "t3s3-b034",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 79,
+          "charEnd": 91,
+          "answer": "running away",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 43,
+      "audio": "audio/t3s3/043.mp3",
+      "start": 391.55,
+      "end": 401.35,
+      "text": "OK. So once we've measured the weight gain of each mouse we can work out the average for each group, as well as the standard deviation.",
+      "blanks": [
+        {
+          "id": "t3s3-b035",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 31,
+          "charEnd": 42,
+          "answer": "weight gain",
+          "accepted": []
+        },
+        {
+          "id": "t3s3-b036",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 64,
+          "charEnd": 72,
+          "answer": "work out",
+          "accepted": []
+        },
+        {
+          "id": "t3s3-b037",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 116,
+          "charEnd": 134,
+          "answer": "standard deviation",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 44,
+      "audio": "audio/t3s3/044.mp3",
+      "start": 401.35,
+      "end": 407.58,
+      "text": "And then see where we go from there. That sounds cool, I think the students will enjoy it.",
+      "blanks": []
+    },
+    {
+      "index": 45,
+      "audio": "audio/t3s3/045.mp3",
+      "start": 407.84,
+      "end": 417.6,
+      "text": "Yes. One thing…",
+      "blanks": []
+    }
+  ]
+}

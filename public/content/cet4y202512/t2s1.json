@@ -1,0 +1,558 @@
+{
+  "id": "t2s1",
+  "test": 2,
+  "section": 1,
+  "title": "Section A · 短篇新闻",
+  "sentences": [
+    {
+      "index": 0,
+      "audio": "audio/t2s1/000.mp3",
+      "start": 3.07,
+      "end": 11.87,
+      "text": "Customs and Border Protection officials are seeing a rise in people illegally bringing eggs from Mexico into border states, such as Texas.",
+      "blanks": [
+        {
+          "id": "t2s1-b001",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 109,
+          "charEnd": 122,
+          "answer": "border states",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "audio": "audio/t2s1/001.mp3",
+      "start": 13.25,
+      "end": 19.31,
+      "text": "The U.S. average price for a dozen large eggs last month hit $4.25.",
+      "blanks": []
+    },
+    {
+      "index": 2,
+      "audio": "audio/t2s1/002.mp3",
+      "start": 19.99,
+      "end": 26.37,
+      "text": "That's more than double their $1.78 price in December, 2023.",
+      "blanks": [
+        {
+          "id": "t2s1-b002",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 7,
+          "charEnd": 23,
+          "answer": "more than double",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "audio": "audio/t2s1/003.mp3",
+      "start": 27.79,
+      "end": 31.63,
+      "text": "Meanwhile, 30 eggs in Mexico sell for just $3.4.",
+      "blanks": []
+    },
+    {
+      "index": 4,
+      "audio": "audio/t2s1/004.mp3",
+      "start": 33.57,
+      "end": 38.79,
+      "text": "Those bringing eggs into the U.S. risk fines of up to $10,000.",
+      "blanks": [
+        {
+          "id": "t2s1-b003",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 34,
+          "charEnd": 44,
+          "answer": "risk fines",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "audio": "audio/t2s1/005.mp3",
+      "start": 38.79,
+      "end": 43.13,
+      "text": "But officials say they usually seize and destroy the eggs.",
+      "blanks": [
+        {
+          "id": "t2s1-b004",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 31,
+          "charEnd": 48,
+          "answer": "seize and destroy",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "audio": "audio/t2s1/006.mp3",
+      "start": 44.27,
+      "end": 47.15,
+      "text": "They also impose a $300 penalty.",
+      "blanks": []
+    },
+    {
+      "index": 7,
+      "audio": "audio/t2s1/007.mp3",
+      "start": 48.35,
+      "end": 51.98,
+      "text": "The Department of Agriculture banned eggs from Mexico in 2012.",
+      "blanks": []
+    },
+    {
+      "index": 8,
+      "audio": "audio/t2s1/008.mp3",
+      "start": 53.35,
+      "end": 55.61,
+      "text": "This was due to the risk of bird flu.",
+      "blanks": [
+        {
+          "id": "t2s1-b005",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 28,
+          "charEnd": 36,
+          "answer": "bird flu",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "audio": "audio/t2s1/009.mp3",
+      "start": 57.35,
+      "end": 63.23,
+      "text": "Officials said most people arriving at international borders with eggs are truthful about their purchases.",
+      "blanks": [
+        {
+          "id": "t2s1-b006",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 39,
+          "charEnd": 60,
+          "answer": "international borders",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b007",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 96,
+          "charEnd": 105,
+          "answer": "purchases",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "audio": "audio/t2s1/010.mp3",
+      "start": 64.17,
+      "end": 67.51,
+      "text": "They simply don't know bringing eggs is not allowed.",
+      "blanks": [
+        {
+          "id": "t2s1-b008",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 40,
+          "charEnd": 51,
+          "answer": "not allowed",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "audio": "audio/t2s1/011.mp3",
+      "start": 68.79,
+      "end": 72.09,
+      "text": "\"Generally, the items are declared during the first inspection.",
+      "blanks": []
+    },
+    {
+      "index": 12,
+      "audio": "audio/t2s1/012.mp3",
+      "start": 72.81,
+      "end": 79.45,
+      "text": "Then the person can abandon the eggs without consequence,\" a Customs and Border Protection spokesperson said.",
+      "blanks": [
+        {
+          "id": "t2s1-b009",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 37,
+          "charEnd": 56,
+          "answer": "without consequence",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "audio": "audio/t2s1/013.mp3",
+      "start": 80.59,
+      "end": 88.69,
+      "text": "Even so, there have been a very small number of cases recently when authorities discovered eggs during further inspections.",
+      "blanks": []
+    },
+    {
+      "index": 14,
+      "audio": "audio/t2s1/014.mp3",
+      "start": 143.21,
+      "end": 152.61,
+      "text": "Nettie's House, a restaurant in America, has been hit with criticism after announcing on the website that children under the age of 10 are no longer welcome.",
+      "blanks": [
+        {
+          "id": "t2s1-b010",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 50,
+          "charEnd": 68,
+          "answer": "hit with criticism",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "audio": "audio/t2s1/015.mp3",
+      "start": 154.33,
+      "end": 165.35,
+      "text": "Among the reasons given for the decision, the restaurant cited \"noise levels, lack of space for high chairs, cleaning up crazy messes, and the liability of kids running around the restaurant\".",
+      "blanks": [
+        {
+          "id": "t2s1-b011",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 78,
+          "charEnd": 91,
+          "answer": "lack of space",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b012",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 161,
+          "charEnd": 175,
+          "answer": "running around",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "audio": "audio/t2s1/016.mp3",
+      "start": 166.35,
+      "end": 169.11,
+      "text": "They decided that it was time to take control.",
+      "blanks": [
+        {
+          "id": "t2s1-b013",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 33,
+          "charEnd": 45,
+          "answer": "take control",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "audio": "audio/t2s1/017.mp3",
+      "start": 169.77,
+      "end": 175.19,
+      "text": "The decision wasn't made lightly, but some recent events pushed them to implement this new policy.",
+      "blanks": [
+        {
+          "id": "t2s1-b014",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 87,
+          "charEnd": 97,
+          "answer": "new policy",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "audio": "audio/t2s1/018.mp3",
+      "start": 176.37,
+      "end": 181.57,
+      "text": "Responding to the post, one person commented that \"It is messed up beyond another level.",
+      "blanks": []
+    },
+    {
+      "index": 19,
+      "audio": "audio/t2s1/019.mp3",
+      "start": 182.27,
+      "end": 183.33,
+      "text": "Children are children.",
+      "blanks": []
+    },
+    {
+      "index": 20,
+      "audio": "audio/t2s1/020.mp3",
+      "start": 184.31,
+      "end": 186.53,
+      "text": "Mums are tired and don't have time to cook.",
+      "blanks": []
+    },
+    {
+      "index": 21,
+      "audio": "audio/t2s1/021.mp3",
+      "start": 187.31,
+      "end": 191.75,
+      "text": "Not welcoming children under 10 is a complete slap in the face to families.",
+      "blanks": []
+    },
+    {
+      "index": 22,
+      "audio": "audio/t2s1/022.mp3",
+      "start": 192.49,
+      "end": 194.77,
+      "text": "He felt so disappointed in the establishment.",
+      "blanks": []
+    },
+    {
+      "index": 23,
+      "audio": "audio/t2s1/023.mp3",
+      "start": 195.65,
+      "end": 198.03,
+      "text": "There are others, however, who showed support for the restaurant's decision.",
+      "blanks": [
+        {
+          "id": "t2s1-b015",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 31,
+          "charEnd": 45,
+          "answer": "showed support",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "audio": "audio/t2s1/024.mp3",
+      "start": 199.45,
+      "end": 202.51,
+      "text": "They said it has the right to implement any rules it wants.",
+      "blanks": [
+        {
+          "id": "t2s1-b016",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 13,
+          "charEnd": 26,
+          "answer": "has the right",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b017",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 30,
+          "charEnd": 39,
+          "answer": "implement",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "audio": "audio/t2s1/025.mp3",
+      "start": 254.41,
+      "end": 265.07,
+      "text": "Security officers were searching a suburb in Australia where an adult snake was believed to be wandering after the discovery of a huge, \"freshly shed\" snake skin.",
+      "blanks": [
+        {
+          "id": "t2s1-b018",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 115,
+          "charEnd": 124,
+          "answer": "discovery",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b019",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 137,
+          "charEnd": 149,
+          "answer": "freshly shed",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b020",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 151,
+          "charEnd": 161,
+          "answer": "snake skin",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "audio": "audio/t2s1/026.mp3",
+      "start": 266.03,
+      "end": 271.57,
+      "text": "The skin was found at a construction site, and the government wrote to residents to warn them.",
+      "blanks": [
+        {
+          "id": "t2s1-b021",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 24,
+          "charEnd": 41,
+          "answer": "construction site",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b022",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 71,
+          "charEnd": 80,
+          "answer": "residents",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "audio": "audio/t2s1/027.mp3",
+      "start": 272.35,
+      "end": 276.17,
+      "text": "They were told to observe and, if possible, photograph the animal.",
+      "blanks": []
+    },
+    {
+      "index": 28,
+      "audio": "audio/t2s1/028.mp3",
+      "start": 276.81,
+      "end": 278.91,
+      "text": "If it was moving, watch where it went.",
+      "blanks": []
+    },
+    {
+      "index": 29,
+      "audio": "audio/t2s1/029.mp3",
+      "start": 279.59,
+      "end": 282.85,
+      "text": "It was recommended not to make contact with the animal.",
+      "blanks": [
+        {
+          "id": "t2s1-b023",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 26,
+          "charEnd": 43,
+          "answer": "make contact with",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "audio": "audio/t2s1/030.mp3",
+      "start": 283.79,
+      "end": 288.87,
+      "text": "The type of snake was determined to be one of the world's largest snake species.",
+      "blanks": []
+    },
+    {
+      "index": 31,
+      "audio": "audio/t2s1/031.mp3",
+      "start": 289.79,
+      "end": 293.55,
+      "text": "It is not poisonous, but can still attack and kill its victims.",
+      "blanks": []
+    },
+    {
+      "index": 32,
+      "audio": "audio/t2s1/032.mp3",
+      "start": 294.89,
+      "end": 301.27,
+      "text": "This type of snake is classified as a threat to humans, especially small children, as well as pets.",
+      "blanks": []
+    },
+    {
+      "index": 33,
+      "audio": "audio/t2s1/033.mp3",
+      "start": 302.25,
+      "end": 307.05,
+      "text": "They may carry viruses that are fatal to native snakes, which do not have resistance.",
+      "blanks": [
+        {
+          "id": "t2s1-b024",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 9,
+          "charEnd": 22,
+          "answer": "carry viruses",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b025",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 74,
+          "charEnd": 84,
+          "answer": "resistance",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 34,
+      "audio": "audio/t2s1/034.mp3",
+      "start": 307.69,
+      "end": 317.29,
+      "text": "If officers found the snake, they would employ a licensed snake catcher to catch it and transport it to a specialist animal doctor, the government said.",
+      "blanks": []
+    },
+    {
+      "index": 35,
+      "audio": "audio/t2s1/035.mp3",
+      "start": 318.21,
+      "end": 332.45,
+      "text": "If caught, the snake would be examined to determine where it came from, how long it had been in the area, what it had been eating, whether it was carrying any diseases of concern and whether it had produced babies.",
+      "blanks": [
+        {
+          "id": "t2s1-b026",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 30,
+          "charEnd": 38,
+          "answer": "examined",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b027",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 159,
+          "charEnd": 178,
+          "answer": "diseases of concern",
+          "accepted": []
+        }
+      ]
+    }
+  ]
+}

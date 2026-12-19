@@ -1,0 +1,201 @@
+{
+  "id": "cam19-t3-p1-q1-10",
+  "bookId": "cam19",
+  "bookNumber": 19,
+  "test": 3,
+  "part": 1,
+  "firstQuestion": 1,
+  "lastQuestion": 10,
+  "audio": "cam19/audio/cam19-t3-p1.mp3",
+  "durationSec": 396.17,
+  "blocks": [
+    {
+      "kind": "completion",
+      "firstQuestion": 1,
+      "lastQuestion": 10,
+      "instruction": "ONE WORD AND/OR A NUMBER",
+      "sections": [
+        {
+          "heading": "Where to go",
+          "questions": [
+            {
+              "number": 1,
+              "before": "Kite Place - near the ",
+              "after": "",
+              "answer": "harbour",
+              "accepted": [
+                "harbor"
+              ],
+              "clipStart": 106.74,
+              "clipEnd": 113.92,
+              "transcript": "Kite Place- it's the area by the harbour",
+              "trapDetail": "'area by the harbour' = 'near the harbour'.",
+              "distractors": [
+                "Kite Place"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Fish market",
+          "questions": [
+            {
+              "number": 2,
+              "before": "cross the ",
+              "after": " and turn right",
+              "answer": "bridge",
+              "accepted": [],
+              "clipStart": 134.56,
+              "clipEnd": 139.1,
+              "transcript": "you have to go over the bridge and then it's on the right",
+              "trapDetail": "'go over the bridge' = 'cross the bridge'.",
+              "distractors": [
+                "Kite Place"
+              ]
+            },
+            {
+              "number": 3,
+              "before": "best to go before ",
+              "after": " pm, earlier than closing time",
+              "answer": "3.30",
+              "accepted": [
+                "3:30"
+              ],
+              "clipStart": 152.07,
+              "clipEnd": 158.59,
+              "transcript": "As long as you get there by 3.30. you should be fine. It's only 11 now",
+              "trapDetail": "11 is current time (distractor); deadline is '3.30'.",
+              "distractors": [
+                "11"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Organic shop",
+          "questions": [
+            {
+              "number": 4,
+              "before": "called ",
+              "after": "",
+              "answer": "Rose",
+              "accepted": [],
+              "clipStart": 174.43,
+              "clipEnd": 178.51,
+              "transcript": "it's the name of a flower. I know, it's 'Rose'",
+              "trapDetail": "Name of flower / shop: 'Rose'.",
+              "distractors": [
+                "flower"
+              ]
+            },
+            {
+              "number": 5,
+              "before": "look for the large ",
+              "after": " outside",
+              "answer": "sign",
+              "accepted": [],
+              "clipStart": 205.87,
+              "clipEnd": 211.19,
+              "transcript": "there's also a big sign on the pavement so you can look for that",
+              "trapDetail": "'big sign on the pavement' = 'large sign outside'.",
+              "distractors": [
+                "building",
+                "pavement"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Supermarket",
+          "questions": [
+            {
+              "number": 6,
+              "before": "take a ",
+              "after": " minibus, number 289",
+              "answer": "purple",
+              "accepted": [],
+              "clipStart": 220.93,
+              "clipEnd": 229.13,
+              "transcript": "minibus that goes to the supermarket... It's purple and the number is 289",
+              "trapDetail": "Minibus color is 'purple'.",
+              "distractors": [
+                "289"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Fish market",
+          "questions": [
+            {
+              "number": 7,
+              "before": "a handful of ",
+              "after": " (type of seaweed)",
+              "answer": "samphire",
+              "accepted": [],
+              "clipStart": 299.78,
+              "clipEnd": 309.47,
+              "transcript": "It's S-A-M-P-H-I-R-E",
+              "trapDetail": "Spelling of unusual plant name 'samphire' (S-A-M-P-H-I-R-E).",
+              "distractors": [
+                "prawns"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Organic shop",
+          "questions": [
+            {
+              "number": 8,
+              "before": "beans and a ",
+              "after": " for dessert",
+              "answer": "melon",
+              "accepted": [],
+              "clipStart": 324.71,
+              "clipEnd": 330.03,
+              "transcript": "they're not always ripe. I'd prefer a melon- it's bigger too",
+              "trapDetail": "Peaches rejected ('not always ripe'); chooses 'melon'.",
+              "distractors": [
+                "peaches"
+              ]
+            },
+            {
+              "number": 9,
+              "before": "spices and ",
+              "after": "",
+              "answer": "coconut",
+              "accepted": [],
+              "clipStart": 331.51,
+              "clipEnd": 339.31,
+              "transcript": "sells a lot of spices there that you can put in a curry, and things like coconut",
+              "trapDetail": "'spices... and things like coconut' -> 'spices and coconut'.",
+              "distractors": [
+                "curry"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Bakery",
+          "questions": [
+            {
+              "number": 10,
+              "before": "a brown loaf a ",
+              "after": " tart",
+              "answer": "strawberry",
+              "accepted": [],
+              "clipStart": 365.47,
+              "clipEnd": 374.15,
+              "transcript": "whole range of tarts and the best are the strawberry ones",
+              "trapDetail": "'the best are the strawberry ones' -> 'a strawberry tart'.",
+              "distractors": [
+                "tarts"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,734 @@
+{
+  "id": "t2s4",
+  "test": 2,
+  "section": 4,
+  "title": "Known as water 'bears' (due to how they [31]...)",
+  "sentences": [
+    {
+      "index": 0,
+      "audio": "audio/t2s4/000.mp3",
+      "start": 71.95,
+      "end": 76.54,
+      "text": "For my project on invertebrates, I chose to study tardigrades.",
+      "blanks": []
+    },
+    {
+      "index": 1,
+      "audio": "audio/t2s4/001.mp3",
+      "start": 76.54,
+      "end": 81.7,
+      "text": "These are microscopic — or to be more precise — near-microscopic animals.",
+      "blanks": []
+    },
+    {
+      "index": 2,
+      "audio": "audio/t2s4/002.mp3",
+      "start": 81.7,
+      "end": 89.2,
+      "text": "There are well over a thousand known species of these tiny animals, which belong to the phylum Tardigrada.",
+      "blanks": [
+        {
+          "id": "t2s4-b001",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 31,
+          "charEnd": 44,
+          "answer": "known species",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "audio": "audio/t2s4/003.mp3",
+      "start": 89.2,
+      "end": 107.65,
+      "text": "Most tardigrades range in length from 0.05 to 1 millimetre, though the largest species can grow to be 1.2 millimetres in length.",
+      "blanks": [
+        {
+          "id": "t2s4-b002",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 17,
+          "charEnd": 32,
+          "answer": "range in length",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "audio": "audio/t2s4/004.mp3",
+      "start": 107.65,
+      "end": 110.53,
+      "text": "They are also sometimes called 'water bears': 'water' because that's where they thrive best, and 'bear' because of the way they move.",
+      "blanks": [
+        {
+          "id": "t2s4-b003",
+          "kind": "keypoint",
+          "questionNo": 31,
+          "charStart": 128,
+          "charEnd": 132,
+          "answer": "move",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "audio": "audio/t2s4/005.mp3",
+      "start": 110.53,
+      "end": 117.71,
+      "text": "'Moss piglet' is another name for tardigrades because of the way they look when viewed from the front.",
+      "blanks": []
+    },
+    {
+      "index": 6,
+      "audio": "audio/t2s4/006.mp3",
+      "start": 117.71,
+      "end": 127.12,
+      "text": "They were first discovered in Germany in 1773 by Johann Goeze, who coined the name Tardigrada.",
+      "blanks": [
+        {
+          "id": "t2s4-b004",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 10,
+          "charEnd": 26,
+          "answer": "first discovered",
+          "accepted": []
+        },
+        {
+          "id": "t2s4-b005",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 67,
+          "charEnd": 82,
+          "answer": "coined the name",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "audio": "audio/t2s4/007.mp3",
+      "start": 127.12,
+      "end": 139.31,
+      "text": "As I say, there are many different species of tardigrade — too many to describe here — but, generally speaking, the different species share similar physical traits.",
+      "blanks": [
+        {
+          "id": "t2s4-b006",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 92,
+          "charEnd": 110,
+          "answer": "generally speaking",
+          "accepted": []
+        },
+        {
+          "id": "t2s4-b007",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 148,
+          "charEnd": 163,
+          "answer": "physical traits",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "audio": "audio/t2s4/008.mp3",
+      "start": 139.31,
+      "end": 148.69,
+      "text": "They have a body which is short,, and also rounded — a bit like a barrel — and the body comprises four segments.",
+      "blanks": [
+        {
+          "id": "t2s4-b008",
+          "kind": "keypoint",
+          "questionNo": 32,
+          "charStart": 26,
+          "charEnd": 31,
+          "answer": "short",
+          "accepted": []
+        },
+        {
+          "id": "t2s4-b009",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 43,
+          "charEnd": 50,
+          "answer": "rounded",
+          "accepted": []
+        },
+        {
+          "id": "t2s4-b010",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 88,
+          "charEnd": 97,
+          "answer": "comprises",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "audio": "audio/t2s4/009.mp3",
+      "start": 148.69,
+      "end": 155.86,
+      "text": "Each segment has a pair of legs, at the end of which are between four and eight sharp claws.",
+      "blanks": [
+        {
+          "id": "t2s4-b011",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 80,
+          "charEnd": 91,
+          "answer": "sharp claws",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "audio": "audio/t2s4/010.mp3",
+      "start": 155.86,
+      "end": 165.52,
+      "text": "I should also say that some species don't have any claws: what they have are discs,, and these work by means of suction.",
+      "blanks": [
+        {
+          "id": "t2s4-b012",
+          "kind": "keypoint",
+          "questionNo": 33,
+          "charStart": 77,
+          "charEnd": 82,
+          "answer": "discs",
+          "accepted": [
+            "disks",
+            "disc",
+            "disk"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "audio": "audio/t2s4/011.mp3",
+      "start": 166.12,
+      "end": 171.67,
+      "text": "They enable the tardigrade to cling to surfaces or to grip its prey.",
+      "blanks": []
+    },
+    {
+      "index": 12,
+      "audio": "audio/t2s4/012.mp3",
+      "start": 171.67,
+      "end": 176.85,
+      "text": "Within the body, there are no lungs, or any organs for breathing at all.",
+      "blanks": [
+        {
+          "id": "t2s4-b013",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 44,
+          "charEnd": 50,
+          "answer": "organs",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "audio": "audio/t2s4/013.mp3",
+      "start": 176.85,
+      "end": 184.88,
+      "text": "Instead, oxygen and also blood are transported in a fluid that fills the cavity of the body.",
+      "blanks": [
+        {
+          "id": "t2s4-b014",
+          "kind": "keypoint",
+          "questionNo": 34,
+          "charStart": 9,
+          "charEnd": 15,
+          "answer": "oxygen",
+          "accepted": []
+        },
+        {
+          "id": "t2s4-b015",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 35,
+          "charEnd": 46,
+          "answer": "transported",
+          "accepted": []
+        },
+        {
+          "id": "t2s4-b016",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 52,
+          "charEnd": 57,
+          "answer": "fluid",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "audio": "audio/t2s4/014.mp3",
+      "start": 184.88,
+      "end": 202.44,
+      "text": "As far as the tardigrade's head is concerned, the best way I can describe this is that it looks rather strange — a bit squashed even — though many of the websites I looked at described its appearance as cute, which isn't exactly very scientific.",
+      "blanks": [
+        {
+          "id": "t2s4-b017",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 189,
+          "charEnd": 199,
+          "answer": "appearance",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "audio": "audio/t2s4/015.mp3",
+      "start": 202.44,
+      "end": 211.29,
+      "text": "The tardigrade's mouth is a kind of tube that can open outwards to reveal teeth-like structures known as 'stylets'.",
+      "blanks": [
+        {
+          "id": "t2s4-b018",
+          "kind": "keypoint",
+          "questionNo": 35,
+          "charStart": 36,
+          "charEnd": 40,
+          "answer": "tube",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "audio": "audio/t2s4/016.mp3",
+      "start": 211.29,
+      "end": 215.68,
+      "text": "These are sharp enough to pierce plant or animal cells.",
+      "blanks": [
+        {
+          "id": "t2s4-b019",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 42,
+          "charEnd": 54,
+          "answer": "animal cells",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "audio": "audio/t2s4/017.mp3",
+      "start": 215.68,
+      "end": 218.69,
+      "text": "So, where are tardigrades found?",
+      "blanks": []
+    },
+    {
+      "index": 18,
+      "audio": "audio/t2s4/018.mp3",
+      "start": 219.29,
+      "end": 232.38,
+      "text": "Well, they live in every part of the world, in a variety of habitats: most commonly, on the bed of a lake, or on many kinds of plants or in very wet environments.",
+      "blanks": [
+        {
+          "id": "t2s4-b020",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 49,
+          "charEnd": 68,
+          "answer": "variety of habitats",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "audio": "audio/t2s4/019.mp3",
+      "start": 232.38,
+      "end": 257.46,
+      "text": "There's been some interesting research which has found that tardigrades are capable of surviving radiation and very high pressure, and they're also able to withstand temperatures as low as minus –200 degrees centigrade, or highs of more than 148 degrees centigrade,, which is incredibly hot.",
+      "blanks": [
+        {
+          "id": "t2s4-b021",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 76,
+          "charEnd": 86,
+          "answer": "capable of",
+          "accepted": []
+        },
+        {
+          "id": "t2s4-b022",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 116,
+          "charEnd": 129,
+          "answer": "high pressure",
+          "accepted": []
+        },
+        {
+          "id": "t2s4-b023",
+          "kind": "keypoint",
+          "questionNo": 36,
+          "charStart": 166,
+          "charEnd": 178,
+          "answer": "temperatures",
+          "accepted": [
+            "temperature"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "audio": "audio/t2s4/020.mp3",
+      "start": 257.46,
+      "end": 269.55,
+      "text": "It has been said that tardigrades could survive long after human beings have been wiped out, even in the event of an asteroid hitting the earth.",
+      "blanks": [
+        {
+          "id": "t2s4-b024",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 82,
+          "charEnd": 91,
+          "answer": "wiped out",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "audio": "audio/t2s4/021.mp3",
+      "start": 269.55,
+      "end": 278.46,
+      "text": "If conditions become too extreme and tardigrades are at risk of drying out, they enter a state called cryptobiosis.",
+      "blanks": [
+        {
+          "id": "t2s4-b025",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 64,
+          "charEnd": 74,
+          "answer": "drying out",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "audio": "audio/t2s4/022.mp3",
+      "start": 278.46,
+      "end": 291.0,
+      "text": "They form a little ball, called a tun — that's T-U-N — by retracting their head and legs, and their metabolism drops to less than one percent of normal levels.",
+      "blanks": [
+        {
+          "id": "t2s4-b026",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 100,
+          "charEnd": 110,
+          "answer": "metabolism",
+          "accepted": []
+        },
+        {
+          "id": "t2s4-b027",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 145,
+          "charEnd": 158,
+          "answer": "normal levels",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "audio": "audio/t2s4/023.mp3",
+      "start": 291.0,
+      "end": 298.88,
+      "text": "They can stay in this state for decades, and if re-introduced to water, when they will come back to life in a matter of a few hours.",
+      "blanks": []
+    },
+    {
+      "index": 24,
+      "audio": "audio/t2s4/024.mp3",
+      "start": 298.88,
+      "end": 306.63,
+      "text": "While in this state of cryptobiosis, tardigrades produce a protein that protects their DNA.",
+      "blanks": [
+        {
+          "id": "t2s4-b028",
+          "kind": "keypoint",
+          "questionNo": 37,
+          "charStart": 59,
+          "charEnd": 66,
+          "answer": "protein",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "audio": "audio/t2s4/025.mp3",
+      "start": 306.63,
+      "end": 314.6,
+      "text": "In 2016, scientists revived two tardigrades that had been tuns for more than 30 years.",
+      "blanks": [
+        {
+          "id": "t2s4-b029",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 20,
+          "charEnd": 27,
+          "answer": "revived",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "audio": "audio/t2s4/026.mp3",
+      "start": 314.6,
+      "end": 325.05,
+      "text": "There was a report that,in 1948, a 120-year-old tun was revived, but this experiment has never been repeated.",
+      "blanks": [
+        {
+          "id": "t2s4-b030",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 74,
+          "charEnd": 84,
+          "answer": "experiment",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "audio": "audio/t2s4/027.mp3",
+      "start": 325.05,
+      "end": 334.2,
+      "text": "There are currently several tests taking place in space, to determine how long tardigrades might be able to survive there.",
+      "blanks": [
+        {
+          "id": "t2s4-b031",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 34,
+          "charEnd": 46,
+          "answer": "taking place",
+          "accepted": []
+        },
+        {
+          "id": "t2s4-b032",
+          "kind": "keypoint",
+          "questionNo": 38,
+          "charStart": 50,
+          "charEnd": 55,
+          "answer": "space",
+          "accepted": []
+        },
+        {
+          "id": "t2s4-b033",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 60,
+          "charEnd": 69,
+          "answer": "determine",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "audio": "audio/t2s4/028.mp3",
+      "start": 334.2,
+      "end": 337.9,
+      "text": "I believe the record so far is 10 day.",
+      "blanks": []
+    },
+    {
+      "index": 29,
+      "audio": "audio/t2s4/029.mp3",
+      "start": 337.9,
+      "end": 346.9,
+      "text": "So, erm, moving on. In terms of their diet, tardigrades consume liquids in order to survive.",
+      "blanks": [
+        {
+          "id": "t2s4-b034",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 56,
+          "charEnd": 71,
+          "answer": "consume liquids",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "audio": "audio/t2s4/030.mp3",
+      "start": 346.9,
+      "end": 351.01,
+      "text": "Although they have teeth, they don't use these for chewing.",
+      "blanks": []
+    },
+    {
+      "index": 31,
+      "audio": "audio/t2s4/031.mp3",
+      "start": 351.01,
+      "end": 363.12,
+      "text": "They suck the juices from moss, or extract fluid from seaweed,, but some species prey on other tardigrades, from other species or within their own.",
+      "blanks": [
+        {
+          "id": "t2s4-b035",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 35,
+          "charEnd": 48,
+          "answer": "extract fluid",
+          "accepted": []
+        },
+        {
+          "id": "t2s4-b036",
+          "kind": "keypoint",
+          "questionNo": 39,
+          "charStart": 54,
+          "charEnd": 61,
+          "answer": "seaweed",
+          "accepted": []
+        },
+        {
+          "id": "t2s4-b037",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 81,
+          "charEnd": 88,
+          "answer": "prey on",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "audio": "audio/t2s4/032.mp3",
+      "start": 363.12,
+      "end": 371.71,
+      "text": "I suppose this isn't surprising, given that tardigrades are mainly comprised of liquid and are coated with a type of gel.",
+      "blanks": [
+        {
+          "id": "t2s4-b038",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 95,
+          "charEnd": 106,
+          "answer": "coated with",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 33,
+      "audio": "audio/t2s4/033.mp3",
+      "start": 371.71,
+      "end": 376.87,
+      "text": "Finally, I'd like to mention the conservation status of tardigrades.",
+      "blanks": [
+        {
+          "id": "t2s4-b039",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 33,
+          "charEnd": 52,
+          "answer": "conservation status",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 34,
+      "audio": "audio/t2s4/034.mp3",
+      "start": 376.87,
+      "end": 387.89,
+      "text": "It is estimated that they have been in existence for approximately half a billion years and, in that time, they have survived five mass extinctions.",
+      "blanks": [
+        {
+          "id": "t2s4-b040",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 53,
+          "charEnd": 66,
+          "answer": "approximately",
+          "accepted": []
+        },
+        {
+          "id": "t2s4-b041",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 131,
+          "charEnd": 147,
+          "answer": "mass extinctions",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 35,
+      "audio": "audio/t2s4/035.mp3",
+      "start": 387.89,
+      "end": 400.98,
+      "text": "So, it will probably come as no surprise to you, that tardigrades have not been evaluated by the International Union for Conservation of Nature and are not on any endangered list.",
+      "blanks": [
+        {
+          "id": "t2s4-b042",
+          "kind": "keypoint",
+          "questionNo": 40,
+          "charStart": 163,
+          "charEnd": 173,
+          "answer": "endangered",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 36,
+      "audio": "audio/t2s4/036.mp3",
+      "start": 400.98,
+      "end": 405.46,
+      "text": "Some researchers have described them as thriving.",
+      "blanks": [
+        {
+          "id": "t2s4-b043",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 40,
+          "charEnd": 48,
+          "answer": "thriving",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 37,
+      "audio": "audio/t2s4/037.mp3",
+      "start": 405.46,
+      "end": 409.2,
+      "text": "Does anyone have any questions they'd like to ask?",
+      "blanks": []
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "id": "cam20-t4-p2-q15-20",
+  "bookId": "cam20",
+  "bookNumber": 20,
+  "test": 4,
+  "part": 2,
+  "firstQuestion": 15,
+  "lastQuestion": 20,
+  "audio": "cam20/audio/cam20-t4-p2.mp3",
+  "durationSec": 508.45,
+  "blocks": [
+    {
+      "kind": "matching",
+      "firstQuestion": 15,
+      "lastQuestion": 20,
+      "instruction": "Choose SIX answers from the box and write the correct letter, A–H, next to Questions 15–20.",
+      "boxTitle": "Events in the history of football",
+      "allowReuse": false,
+      "options": [
+        {
+          "key": "A",
+          "text": "the introduction of pay for the players"
+        },
+        {
+          "key": "B",
+          "text": "a change to the design of the goal"
+        },
+        {
+          "key": "C",
+          "text": "the first use of lights for matches"
+        },
+        {
+          "key": "D",
+          "text": "the introduction of goalkeepers"
+        },
+        {
+          "key": "E",
+          "text": "the first international match"
+        },
+        {
+          "key": "F",
+          "text": "two changes to the rules of the game"
+        },
+        {
+          "key": "G",
+          "text": "the introduction of fee for spectators"
+        },
+        {
+          "key": "H",
+          "text": "an agreement on the length of a game"
+        }
+      ],
+      "questions": [
+        {
+          "number": 15,
+          "prompt": "1870",
+          "answer": "D",
+          "clipStart": 293.17,
+          "clipEnd": 303.87,
+          "transcript": "1870 was also the year that football teams started to include a player whose role it was to guard the goal",
+          "trapDetail": "'guard the goal' = 'the introduction of goalkeepers' (D).",
+          "distractors": []
+        },
+        {
+          "number": 16,
+          "prompt": "1874",
+          "answer": "F",
+          "clipStart": 320.12,
+          "clipEnd": 335.78,
+          "transcript": "In 1874, referees were allowed to send players off... And also in that year, teams started having to swap ends at half-time",
+          "trapDetail": "Sending off + swapping ends = 'two changes to the rules of the game' (F).",
+          "distractors": []
+        },
+        {
+          "number": 17,
+          "prompt": "1875",
+          "answer": "B",
+          "clipStart": 353.61,
+          "clipEnd": 367.17,
+          "transcript": "In 1875, that tape was replaced with the solid crossbar that we're familiar with today",
+          "trapDetail": "'tape replaced with solid crossbar' = 'a change to the design of the goal' (B).",
+          "distractors": []
+        },
+        {
+          "number": 18,
+          "prompt": "1877",
+          "answer": "H",
+          "clipStart": 366.57,
+          "clipEnd": 376.91,
+          "transcript": "all the clubs decided to set a limit of 90 minutes for each match",
+          "trapDetail": "'limit of 90 minutes' = 'an agreement on the length of a game' (H).",
+          "distractors": []
+        },
+        {
+          "number": 19,
+          "prompt": "1878",
+          "answer": "C",
+          "clipStart": 403.63,
+          "clipEnd": 411.41,
+          "transcript": "referees started using whistles and electric lamps were installed on certain pitches",
+          "trapDetail": "'electric lamps installed' = 'the first use of lights for matches' (C).",
+          "distractors": []
+        },
+        {
+          "number": 20,
+          "prompt": "1880",
+          "answer": "G",
+          "clipStart": 418.86,
+          "clipEnd": 431.55,
+          "transcript": "In 1880, clubs began to charge fans for admission to games",
+          "trapDetail": "'charge fans for admission' = 'the introduction of a fee for spectators' (G).",
+          "distractors": []
+        }
+      ],
+      "leadPrompt": "Which event in the history of football in the UK took place in each of the following years?"
+    }
+  ],
+  "audioStartSec": 253.78
+}

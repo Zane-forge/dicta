@@ -1,0 +1,218 @@
+{
+  "id": "cam20-t1-p4-q31-40",
+  "bookId": "cam20",
+  "bookNumber": 20,
+  "test": 1,
+  "part": 4,
+  "firstQuestion": 31,
+  "lastQuestion": 40,
+  "audio": "cam20/audio/cam20-t1-p4.mp3",
+  "durationSec": 472.52,
+  "blocks": [
+    {
+      "kind": "completion",
+      "firstQuestion": 31,
+      "lastQuestion": 40,
+      "instruction": "ONE WORD ONLY",
+      "sections": [
+        {
+          "heading": "History of city rivers",
+          "questions": [
+            {
+              "number": 31,
+              "before": "Other types of pollution increased as ",
+              "after": " were built",
+              "answer": "factories",
+              "accepted": [],
+              "clipStart": 144.15,
+              "clipEnd": 153.37,
+              "transcript": "other types of pollution increased, as factories were built beside the river",
+              "trapDetail": "Grammar requires plural noun 'factories'. Preceded by mention of sewage/population increase.",
+              "distractors": [
+                "sewage",
+                "cities",
+                "inhabitants"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": null,
+          "questions": [
+            {
+              "number": 32,
+              "before": "River Thames declared biologically ",
+              "after": " in 1957",
+              "answer": "dead",
+              "accepted": [],
+              "clipStart": 155.95,
+              "clipEnd": 169.57,
+              "transcript": "scientists at London's Natural History Museum declared that the River Thames was dead in biological terms",
+              "trapDetail": "Prompt: 'declared biologically dead'; Audio: 'declared that the River Thames was dead in biological terms'.",
+              "distractors": [
+                "filthy",
+                "clean"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Recent wildlife",
+          "questions": [
+            {
+              "number": 33,
+              "before": "Attempt to rescue a ",
+              "after": " that had lost its way",
+              "answer": "whale",
+              "accepted": [],
+              "clipStart": 185.68,
+              "clipEnd": 196.56,
+              "transcript": "you can see seals swimming in the water, and recently people had to try to rescue a whale, which had got lost",
+              "trapDetail": "'Seals' are mentioned first as swimming regularly; the specific rescue event was for a 'whale'.",
+              "distractors": [
+                "seals"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": null,
+          "questions": [
+            {
+              "number": 34,
+              "before": "Old warehouses converted into restaurants and ",
+              "after": "",
+              "answer": "apartments",
+              "accepted": [],
+              "clipStart": 211.01,
+              "clipEnd": 224.29,
+              "transcript": "converted into expensive restaurants and also into apartments with river views",
+              "trapDetail": "Parallel structure: 'restaurants and also into apartments'.",
+              "distractors": [
+                "views",
+                "prices"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Los Angeles plans",
+          "questions": [
+            {
+              "number": 35,
+              "before": "Creation of a ",
+              "after": " along the banks",
+              "answer": "park",
+              "accepted": [],
+              "clipStart": 225.05,
+              "clipEnd": 239.25,
+              "transcript": "an architect has plans to revitalise the banks of the river and to make a park there",
+              "trapDetail": "'make a park' = 'creation of a park'.",
+              "distractors": [
+                "sports",
+                "natural environment"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": null,
+          "questions": [
+            {
+              "number": 36,
+              "before": "Space for displaying local ",
+              "after": "",
+              "answer": "art",
+              "accepted": [],
+              "clipStart": 244.07,
+              "clipEnd": 254.67,
+              "transcript": "facilities could be provided for displaying projects related to various kinds of art that have been produced by local people",
+              "trapDetail": "The head noun in the relative clause is 'art' produced by local people.",
+              "distractors": [
+                "projects",
+                "people"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Paris in summer",
+          "questions": [
+            {
+              "number": 37,
+              "before": "Riverbanks transformed into ",
+              "after": "",
+              "answer": "beaches",
+              "accepted": [],
+              "clipStart": 255.36,
+              "clipEnd": 274.7,
+              "transcript": "all the traffic is banned from the roads by the sides of the river, and the banks are transformed into beaches",
+              "trapDetail": "'transformed into beaches'.",
+              "distractors": [
+                "deck chairs",
+                "palm trees",
+                "roads"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": null,
+          "questions": [
+            {
+              "number": 38,
+              "before": "Over 2 billion people travel by ",
+              "after": " worldwide",
+              "answer": "ferry",
+              "accepted": [],
+              "clipStart": 303.49,
+              "clipEnd": 316.19,
+              "transcript": "Already, more than two billion passengers use the ferry to travel in cities around the world",
+              "trapDetail": "'use the ferry to travel' = 'travel by ferry'.",
+              "distractors": [
+                "cars",
+                "lorries",
+                "passengers"
+              ]
+            },
+            {
+              "number": 39,
+              "before": "Deliveries from barges could be completed using cargo ",
+              "after": "",
+              "answer": "bikes",
+              "accepted": [],
+              "clipStart": 359.23,
+              "clipEnd": 369.33,
+              "transcript": "the parcels could be taken the last few kilometres to their final destination on cargo bikes, electric ones of course",
+              "trapDetail": "'cargo bikes' satisfies the prompt 'cargo [bikes]'.",
+              "distractors": [
+                "trucks",
+                "vans",
+                "parcels"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Future delivery option",
+          "questions": [
+            {
+              "number": 40,
+              "before": "Using a ",
+              "after": " (currently restricted)",
+              "answer": "drone",
+              "accepted": [],
+              "clipStart": 369.79,
+              "clipEnd": 380.19,
+              "transcript": "in future the final stage could even be carried out by drone, although at present this isn't allowed",
+              "trapDetail": "'at present this isn't allowed' = 'currently restricted'.",
+              "distractors": [
+                "Amsterdam"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

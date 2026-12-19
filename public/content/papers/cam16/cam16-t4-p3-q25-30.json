@@ -1,0 +1,115 @@
+{
+  "id": "cam16-t4-p3-q25-30",
+  "bookId": "cam16",
+  "bookNumber": 16,
+  "test": 4,
+  "part": 3,
+  "firstQuestion": 25,
+  "lastQuestion": 30,
+  "audio": "cam16/audio/cam16-t4-p3.mp3",
+  "durationSec": 408.35,
+  "blocks": [
+    {
+      "kind": "matching",
+      "firstQuestion": 25,
+      "lastQuestion": 30,
+      "instruction": "Choose SIX answers from the box and write the correct letter, A–G, next to Questions 25–30.",
+      "boxTitle": "Opinion of bike-sharing scheme",
+      "allowReuse": false,
+      "options": [
+        {
+          "key": "A",
+          "text": "They agree it has been disappointing."
+        },
+        {
+          "key": "B",
+          "text": "They think it should be cheaper."
+        },
+        {
+          "key": "C",
+          "text": "They are surprised it has been so successful."
+        },
+        {
+          "key": "D",
+          "text": "They agree that more investment is required."
+        },
+        {
+          "key": "E",
+          "text": "They think the system has been well designed."
+        },
+        {
+          "key": "F",
+          "text": "They disagree about the reasons for its success."
+        },
+        {
+          "key": "G",
+          "text": "They think it has expanded too quickly."
+        }
+      ],
+      "questions": [
+        {
+          "number": 25,
+          "prompt": "Amsterdam",
+          "answer": "C",
+          "clipStart": 255.09,
+          "clipEnd": 263.19,
+          "transcript": "strange that there was such a demand for bike-sharing because you'd have thought most people would have used their own bikes",
+          "trapDetail": "'strange high demand despite own bikes' = 'surprised it has been so successful' (C).",
+          "distractors": []
+        },
+        {
+          "number": 26,
+          "prompt": "Dublin",
+          "answer": "F",
+          "clipStart": 269.03,
+          "clipEnd": 277.63,
+          "transcript": "It must be because the public transport system's quite limited... No, I think it's because",
+          "trapDetail": "Disagree on causes (transport vs bike lanes) = 'disagree about reasons for success' (F).",
+          "distractors": []
+        },
+        {
+          "number": 27,
+          "prompt": "London",
+          "answer": "D",
+          "clipStart": 303.47,
+          "clipEnd": 307.55,
+          "transcript": "not enough's been spent on increasing the number of cycle lanes",
+          "trapDetail": "'not enough spent on cycle lanes' = 'agree that more investment is required' (D).",
+          "distractors": []
+        },
+        {
+          "number": 28,
+          "prompt": "Buenos Aires",
+          "answer": "E",
+          "clipStart": 328.35,
+          "clipEnd": 330.33,
+          "transcript": "An example of good planning",
+          "trapDetail": "'good planning' = 'system has been well designed' (E).",
+          "distractors": []
+        },
+        {
+          "number": 29,
+          "prompt": "New York",
+          "answer": "B",
+          "clipStart": 340.95,
+          "clipEnd": 343.99,
+          "transcript": "More than it costs to take a taxi, Crazy",
+          "trapDetail": "'costs more than a taxi' = 'think it should be cheaper' (B).",
+          "distractors": []
+        },
+        {
+          "number": 30,
+          "prompt": "Sydney",
+          "answer": "A",
+          "clipStart": 352.54,
+          "clipEnd": 361.88,
+          "transcript": "I would have expected it to have grown pretty quickly here... but it hasn't",
+          "trapDetail": "'expected growth but failed' = 'agree it has been disappointing' (A).",
+          "distractors": []
+        }
+      ],
+      "leadPrompt": "What is the speakers’ opinion of the bike-sharing schemes in each of the following cities?"
+    }
+  ],
+  "audioStartSec": 231.89
+}

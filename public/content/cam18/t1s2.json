@@ -1,0 +1,563 @@
+{
+  "id": "t1s2",
+  "test": 1,
+  "section": 2,
+  "title": "Why does the speaker apologise about the seats?",
+  "sentences": [
+    {
+      "index": 0,
+      "audio": "audio/t1s2/000.mp3",
+      "start": 57.02,
+      "end": 68.62,
+      "text": "Good evening, everyone. Let me start by welcoming you all to this talk and thanking you for taking the time to consider joining ACE voluntary organisation.",
+      "blanks": [
+        {
+          "id": "t1s2-b001",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 92,
+          "charEnd": 107,
+          "answer": "taking the time",
+          "accepted": []
+        },
+        {
+          "id": "t1s2-b002",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 132,
+          "charEnd": 154,
+          "answer": "voluntary organisation",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "audio": "audio/t1s2/001.mp3",
+      "start": 68.62,
+      "end": 78.05,
+      "text": "ACE offers support to people and services in the local area and we're now looking for more volunteers to help us do this.",
+      "blanks": [
+        {
+          "id": "t1s2-b003",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 4,
+          "charEnd": 18,
+          "answer": "offers support",
+          "accepted": []
+        },
+        {
+          "id": "t1s2-b004",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 49,
+          "charEnd": 59,
+          "answer": "local area",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "audio": "audio/t1s2/002.mp3",
+      "start": 78.05,
+      "end": 94.02,
+      "text": "By the way, I hope you're all comfortable – we have brought in extra seats so that no one has to stand, but it does mean that the people at the back of the room may be a bit squashed.",
+      "blanks": []
+    },
+    {
+      "index": 3,
+      "audio": "audio/t1s2/003.mp3",
+      "start": 94.02,
+      "end": 94.73,
+      "text": "We'll only be here for about half an hour so, hopefully, that's OK.",
+      "blanks": []
+    },
+    {
+      "index": 4,
+      "audio": "audio/t1s2/004.mp3",
+      "start": 94.73,
+      "end": 101.14,
+      "text": "One of the first questions we're often asked is how old you need to be to volunteer.",
+      "blanks": []
+    },
+    {
+      "index": 5,
+      "audio": "audio/t1s2/005.mp3",
+      "start": 101.14,
+      "end": 110.77,
+      "text": "Well, you can be as young as 16 or you can be 60 or over; it all depends on what type of voluntary work you want to do.",
+      "blanks": [
+        {
+          "id": "t1s2-b005",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 89,
+          "charEnd": 103,
+          "answer": "voluntary work",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "audio": "audio/t1s2/006.mp3",
+      "start": 110.77,
+      "end": 120.73,
+      "text": "Other considerations, such as reliability, are crucial in voluntary work and age isn't related to these, in our experience.",
+      "blanks": [
+        {
+          "id": "t1s2-b006",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 30,
+          "charEnd": 41,
+          "answer": "reliability",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "audio": "audio/t1s2/007.mp3",
+      "start": 120.73,
+      "end": 125.11,
+      "text": "Another question we get asked relates to training.",
+      "blanks": []
+    },
+    {
+      "index": 8,
+      "audio": "audio/t1s2/008.mp3",
+      "start": 125.11,
+      "end": 129.98,
+      "text": "Well, there's plenty of that and it's all face-to-face.",
+      "blanks": []
+    },
+    {
+      "index": 9,
+      "audio": "audio/t1s2/009.mp3",
+      "start": 129.98,
+      "end": 139.06,
+      "text": "What's more, training doesn't end when you start working for us – it takes place before, during and after periods of work.",
+      "blanks": [
+        {
+          "id": "t1s2-b007",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 69,
+          "charEnd": 80,
+          "answer": "takes place",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "audio": "audio/t1s2/010.mp3",
+      "start": 139.06,
+      "end": 146.52,
+      "text": "Often, it's run by other experienced volunteers as managers tend to prefer to get on with other things.",
+      "blanks": []
+    },
+    {
+      "index": 11,
+      "audio": "audio/t1s2/011.mp3",
+      "start": 146.52,
+      "end": 154.88,
+      "text": "Now, I would ask you to consider a couple of important issues before you decide to apply for voluntary work.",
+      "blanks": [
+        {
+          "id": "t1s2-b008",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 83,
+          "charEnd": 92,
+          "answer": "apply for",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "audio": "audio/t1s2/012.mp3",
+      "start": 154.88,
+      "end": 167.51,
+      "text": "We don't worry about why you want to be a volunteer- people have many different reasons that range from getting work experience to just doing something they've always wanted to do.",
+      "blanks": [
+        {
+          "id": "t1s2-b009",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 93,
+          "charEnd": 103,
+          "answer": "range from",
+          "accepted": []
+        },
+        {
+          "id": "t1s2-b010",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 112,
+          "charEnd": 127,
+          "answer": "work experience",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "audio": "audio/t1s2/013.mp3",
+      "start": 167.51,
+      "end": 180.82,
+      "text": "But it is critical that you have enough hours in the day for whatever role we agree is suitable for you- if being a volunteer becomes stressful then it's best not to do it at all.",
+      "blanks": [
+        {
+          "id": "t1s2-b011",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 134,
+          "charEnd": 143,
+          "answer": "stressful",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "audio": "audio/t1s2/014.mp3",
+      "start": 180.82,
+      "end": 185.97,
+      "text": "You may think that your income is important, but we don't ask about that.",
+      "blanks": [
+        {
+          "id": "t1s2-b012",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 24,
+          "charEnd": 30,
+          "answer": "income",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "audio": "audio/t1s2/015.mp3",
+      "start": 185.97,
+      "end": 190.15,
+      "text": "It's up to you to decide if you can work without earning money.",
+      "blanks": []
+    },
+    {
+      "index": 16,
+      "audio": "audio/t1s2/016.mp3",
+      "start": 190.15,
+      "end": 193.17,
+      "text": "What we value is dedication.",
+      "blanks": [
+        {
+          "id": "t1s2-b013",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 17,
+          "charEnd": 27,
+          "answer": "dedication",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "audio": "audio/t1s2/017.mp3",
+      "start": 193.17,
+      "end": 201.0,
+      "text": "Some of our most loyal volunteers earn very little themselves but still give their full energy to the work they do with us.",
+      "blanks": []
+    },
+    {
+      "index": 18,
+      "audio": "audio/t1s2/018.mp3",
+      "start": 242.3,
+      "end": 250.64,
+      "text": "OK, so let's take a look at some of the work areas that we need volunteers for and the sort of things that would help you in those.",
+      "blanks": []
+    },
+    {
+      "index": 19,
+      "audio": "audio/t1s2/019.mp3",
+      "start": 250.64,
+      "end": 254.08,
+      "text": "You may wish simply to help us raise money.",
+      "blanks": [
+        {
+          "id": "t1s2-b014",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 31,
+          "charEnd": 42,
+          "answer": "raise money",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "audio": "audio/t1s2/020.mp3",
+      "start": 254.08,
+      "end": 268.74,
+      "text": "If you have the creativity to come up with an imaginative or novel way of fundraising, we'd be delighted, as standing in the local streets or shops with a collection box can be rather boring!",
+      "blanks": [
+        {
+          "id": "t1s2-b015",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 30,
+          "charEnd": 42,
+          "answer": "come up with",
+          "accepted": []
+        },
+        {
+          "id": "t1s2-b016",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 74,
+          "charEnd": 85,
+          "answer": "fundraising",
+          "accepted": []
+        },
+        {
+          "id": "t1s2-b017",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 155,
+          "charEnd": 169,
+          "answer": "collection box",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "audio": "audio/t1s2/021.mp3",
+      "start": 268.74,
+      "end": 280.91,
+      "text": "One outdoor activity that we need volunteers for is litter collection and for this it's useful if you can walk for long periods, sometimes uphill.",
+      "blanks": [
+        {
+          "id": "t1s2-b018",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 52,
+          "charEnd": 69,
+          "answer": "litter collection",
+          "accepted": []
+        },
+        {
+          "id": "t1s2-b019",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 139,
+          "charEnd": 145,
+          "answer": "uphill",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "audio": "audio/t1s2/022.mp3",
+      "start": 280.91,
+      "end": 288.49,
+      "text": "Some of our regular collectors are quite elderly, but very active and keen to protect the environment.",
+      "blanks": [
+        {
+          "id": "t1s2-b020",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 41,
+          "charEnd": 48,
+          "answer": "elderly",
+          "accepted": []
+        },
+        {
+          "id": "t1s2-b021",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 78,
+          "charEnd": 101,
+          "answer": "protect the environment",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "audio": "audio/t1s2/023.mp3",
+      "start": 288.49,
+      "end": 295.63,
+      "text": "If you enjoy working with children, we have three vacancies for what are called 'playmates'.",
+      "blanks": [
+        {
+          "id": "t1s2-b022",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 50,
+          "charEnd": 59,
+          "answer": "vacancies",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "audio": "audio/t1s2/024.mp3",
+      "start": 295.63,
+      "end": 302.79,
+      "text": "These volunteers help children learn about staying healthy through a range of out-of-school activities.",
+      "blanks": []
+    },
+    {
+      "index": 25,
+      "audio": "audio/t1s2/025.mp3",
+      "start": 302.79,
+      "end": 311.96,
+      "text": "You don't need to have children yourself, but it's good if you know something about nutrition and can give clear instructions.",
+      "blanks": [
+        {
+          "id": "t1s2-b023",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 84,
+          "charEnd": 93,
+          "answer": "nutrition",
+          "accepted": []
+        },
+        {
+          "id": "t1s2-b024",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 102,
+          "charEnd": 125,
+          "answer": "give clear instructions",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "audio": "audio/t1s2/026.mp3",
+      "start": 311.96,
+      "end": 323.19,
+      "text": "If that doesn't appeal to you, maybe you would be interested in helping out at our story club for disabled children, especially if you have done some acting.",
+      "blanks": [
+        {
+          "id": "t1s2-b025",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 64,
+          "charEnd": 75,
+          "answer": "helping out",
+          "accepted": []
+        },
+        {
+          "id": "t1s2-b026",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 98,
+          "charEnd": 115,
+          "answer": "disabled children",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "audio": "audio/t1s2/027.mp3",
+      "start": 323.19,
+      "end": 332.82,
+      "text": "We put on three performances a year based on books they have read and we're always looking for support with the theatrical side of this.",
+      "blanks": [
+        {
+          "id": "t1s2-b027",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 3,
+          "charEnd": 9,
+          "answer": "put on",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "audio": "audio/t1s2/028.mp3",
+      "start": 332.82,
+      "end": 337.43,
+      "text": "The last area I'll mention today is first aid.",
+      "blanks": []
+    },
+    {
+      "index": 29,
+      "audio": "audio/t1s2/029.mp3",
+      "start": 337.43,
+      "end": 344.61,
+      "text": "Volunteers who join this group can end up teaching others in vulnerable groups who may be at risk of injury.",
+      "blanks": [
+        {
+          "id": "t1s2-b028",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 61,
+          "charEnd": 78,
+          "answer": "vulnerable groups",
+          "accepted": []
+        },
+        {
+          "id": "t1s2-b029",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 90,
+          "charEnd": 100,
+          "answer": "at risk of",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "audio": "audio/t1s2/030.mp3",
+      "start": 344.61,
+      "end": 353.95,
+      "text": "Initially, though, your priority will be to take in a lot of information and not forget any important steps or details.",
+      "blanks": [
+        {
+          "id": "t1s2-b030",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 24,
+          "charEnd": 32,
+          "answer": "priority",
+          "accepted": []
+        },
+        {
+          "id": "t1s2-b031",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 44,
+          "charEnd": 51,
+          "answer": "take in",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "audio": "audio/t1s2/031.mp3",
+      "start": 353.95,
+      "end": 357.31,
+      "text": "Right, so does anyone have any questions...",
+      "blanks": []
+    }
+  ]
+}

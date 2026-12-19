@@ -1,0 +1,75 @@
+.ticket {
+  flex: none;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--glass-shadow);
+  /* Punch through the material so the page shows at both ends of the perforation. */
+  mask: radial-gradient(circle at calc(100% - var(--ticket-stub)) top, transparent var(--ticket-notch), black calc(var(--ticket-notch) + 1px)),
+        radial-gradient(circle at calc(100% - var(--ticket-stub)) bottom, transparent var(--ticket-notch), black calc(var(--ticket-notch) + 1px));
+  mask-composite: intersect;
+}
+.face {
+  position: relative;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) var(--ticket-stub);
+  align-items: center;
+  padding-left: var(--space-lg);
+  color: var(--text-primary);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--glass-inset);
+}
+:global(html[data-visual="minimal"]) .face { box-shadow: var(--shadow-inset-thin); }
+.date {
+  padding-right: var(--space-md);
+  border-right: var(--glass-rule) solid var(--ticket-line);
+  font: 600 var(--ticket-date)/1 Georgia, serif;
+  font-variant-numeric: tabular-nums;
+}
+.meta { min-width: 0; padding-inline: var(--space-md); }
+.meta h2 { margin: 0; font-size: var(--font-body); font-weight: 600; }
+.meta p {
+  overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+  margin: 0; color: var(--text-secondary); font-size: var(--font-meta);
+}
+.stub {
+  display: grid;
+  place-items: center;
+  align-self: stretch;
+  padding-block: var(--space-xs);
+  min-height: calc(var(--ticket-seal) + var(--space-md));
+  border-left: var(--glass-rule) dashed var(--ticket-line);
+}
+.stub .target, .seal {
+  display: grid;
+  place-content: center;
+  width: var(--ticket-seal);
+  height: var(--ticket-seal);
+  padding: 0;
+  border-radius: 50%;
+  font-size: var(--font-meta);
+  text-align: center;
+}
+.stub .target[data-plain-surface] {
+  border: var(--glass-rule) dashed var(--ticket-line);
+  background: transparent;
+  color: var(--text-primary);
+  box-shadow: var(--glass-inset);
+  cursor: pointer;
+}
+:global(html[data-visual="minimal"]) .stub .target { box-shadow: var(--shadow-raised-sm); }
+.stub .target:active { box-shadow: var(--shadow-inset); }
+.seal {
+  border: 3px double currentColor;
+  color: var(--text-primary);
+  transform: rotate(-9deg);
+  line-height: 1;
+}
+.seal strong { border-top: var(--glass-rule) solid currentColor; padding-top: .12em; }
+@media (prefers-reduced-motion: no-preference) {
+  .stub .target:active { transform: translateY(1px) scale(.92); }
+  .seal[data-land="true"] { animation: land var(--motion-normal) var(--ease-out) both; }
+}
+@keyframes land {
+  0% { opacity: .3; transform: rotate(-5deg) scale(1.16); }
+  55% { opacity: 1; transform: rotate(-9deg) scale(.94); }
+  100% { transform: rotate(-9deg) scale(1); }
+}

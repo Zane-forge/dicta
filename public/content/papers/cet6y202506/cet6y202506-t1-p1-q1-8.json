@@ -1,0 +1,425 @@
+{
+  "id": "cet6y202506-t1-p1-q1-8",
+  "bookId": "cet6y202506",
+  "bookNumber": 202506,
+  "exam": "cet6",
+  "year": 2025,
+  "month": 6,
+  "variant": 1,
+  "materialType": "conversation",
+  "test": 1,
+  "part": 1,
+  "firstQuestion": 1,
+  "lastQuestion": 8,
+  "audio": "cet6y202506/audio/cet6y202506-t1-p1.mp3",
+  "durationSec": 381.65,
+  "blocks": [
+    {
+      "kind": "choice",
+      "firstQuestion": 1,
+      "lastQuestion": 4,
+      "instruction": "Conversation 1 · Questions 1–4",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 0,
+        "end": 184.51
+      },
+      "questions": [
+        {
+          "numbers": [
+            1
+          ],
+          "selectCount": 1,
+          "prompt": "What did the woman do last Tuesday?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Met the computer technician."
+            },
+            {
+              "key": "B",
+              "text": "Told the man about her trouble."
+            },
+            {
+              "key": "C",
+              "text": "Called the man's company."
+            },
+            {
+              "key": "D",
+              "text": "Visited Alpha Maintenance."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 11.94,
+          "clipEnd": 27.79,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 11.94,
+              "end": 27.79
+            }
+          ],
+          "transcript": "Yeah, I spoke to a lady there last Tuesday, which is now 10 days ago.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202506",
+              "sectionId": "t1s1",
+              "sentenceIndex": 7
+            }
+          ]
+        },
+        {
+          "numbers": [
+            2
+          ],
+          "selectCount": 1,
+          "prompt": "What does the man say he did when he got the call?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Consulted someone in charge."
+            },
+            {
+              "key": "B",
+              "text": "Came as soon as possible."
+            },
+            {
+              "key": "C",
+              "text": "Informed the central office at once."
+            },
+            {
+              "key": "D",
+              "text": "Designated an engineer to the case."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 28.6,
+          "clipEnd": 40.39,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 28.6,
+              "end": 40.39
+            }
+          ],
+          "transcript": "All I can tell you is I got the call this week and came as soon as I could.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202506",
+              "sectionId": "t1s1",
+              "sentenceIndex": 12
+            }
+          ]
+        },
+        {
+          "numbers": [
+            3
+          ],
+          "selectCount": 1,
+          "prompt": "What is the feeling about the problem around the woman's workplace?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Frustration."
+            },
+            {
+              "key": "B",
+              "text": "Intimidation."
+            },
+            {
+              "key": "C",
+              "text": "Desperation."
+            },
+            {
+              "key": "D",
+              "text": "Indignation."
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "clipStart": 40.74,
+          "clipEnd": 46.95,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 40.74,
+              "end": 46.95
+            }
+          ],
+          "transcript": "Well, I'll have you know, my manager is rather indignant that it's taken you this long to come.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202506",
+              "sectionId": "t1s1",
+              "sentenceIndex": 14
+            }
+          ]
+        },
+        {
+          "numbers": [
+            4
+          ],
+          "selectCount": 1,
+          "prompt": "What does the woman say her manager would know?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Whether the contents have been backed up."
+            },
+            {
+              "key": "B",
+              "text": "Whether they can find help somewhere else."
+            },
+            {
+              "key": "C",
+              "text": "Whether all data stored on the hard drive has got lost."
+            },
+            {
+              "key": "D",
+              "text": "Whether they need to wipe the system directories clean."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 75.83,
+          "clipEnd": 106.47,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 75.83,
+              "end": 106.47
+            }
+          ],
+          "transcript": "My manager would know.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202506",
+              "sectionId": "t1s1",
+              "sentenceIndex": 30
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "firstQuestion": 5,
+      "lastQuestion": 8,
+      "instruction": "Conversation 2 · Questions 5–8",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 184.51,
+        "end": 381.65
+      },
+      "questions": [
+        {
+          "numbers": [
+            5
+          ],
+          "selectCount": 1,
+          "prompt": "What will many people say about a career in law?",
+          "options": [
+            {
+              "key": "A",
+              "text": "It's boring."
+            },
+            {
+              "key": "B",
+              "text": "It's challenging."
+            },
+            {
+              "key": "C",
+              "text": "It's a beautiful thing."
+            },
+            {
+              "key": "D",
+              "text": "It's unlike most jobs."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 195.24,
+          "clipEnd": 204.45,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 195.24,
+              "end": 204.45
+            }
+          ],
+          "transcript": "A career in law is a beautiful thing in my opinion. Many people will say it's a boring field, but I disagree.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202506",
+              "sectionId": "t1s1",
+              "sentenceIndex": 36
+            },
+            {
+              "bookId": "cet6y202506",
+              "sectionId": "t1s1",
+              "sentenceIndex": 37
+            }
+          ]
+        },
+        {
+          "numbers": [
+            6
+          ],
+          "selectCount": 1,
+          "prompt": "What does the man say most of his work involves?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Arbitrating between disagreeing solicitors."
+            },
+            {
+              "key": "B",
+              "text": "Preventing disputes from escalating."
+            },
+            {
+              "key": "C",
+              "text": "Buying and selling property."
+            },
+            {
+              "key": "D",
+              "text": "Mediating land disputes."
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "clipStart": 213.2,
+          "clipEnd": 220.03,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 213.2,
+              "end": 220.03
+            }
+          ],
+          "transcript": "Most of my work involves mediating land disputes.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202506",
+              "sectionId": "t1s1",
+              "sentenceIndex": 42
+            }
+          ]
+        },
+        {
+          "numbers": [
+            7
+          ],
+          "selectCount": 1,
+          "prompt": "Why does the man say it's usually better to resolve problems outside of court whenever possible?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Courts are intended for fixing major legal disputes."
+            },
+            {
+              "key": "B",
+              "text": "Courts are getting too bureaucratic to function."
+            },
+            {
+              "key": "C",
+              "text": "Courts can be frustrating and expensive."
+            },
+            {
+              "key": "D",
+              "text": "Courts can be frightening and arbitrary."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 258.38,
+          "clipEnd": 271.49,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 258.38,
+              "end": 271.49
+            }
+          ],
+          "transcript": "For this reason, it's usually better to resolve problems outside of court whenever possible.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202506",
+              "sectionId": "t1s1",
+              "sentenceIndex": 52
+            }
+          ]
+        },
+        {
+          "numbers": [
+            8
+          ],
+          "selectCount": 1,
+          "prompt": "What does the man think is required of any law professional?",
+          "options": [
+            {
+              "key": "A",
+              "text": "The ability to make arguments in a unique way."
+            },
+            {
+              "key": "B",
+              "text": "The skill of preventing conflicts between parties concerned."
+            },
+            {
+              "key": "C",
+              "text": "The skill of foreseeing any potential stakes in their work."
+            },
+            {
+              "key": "D",
+              "text": "The ability to express themselves clearly and forcefully."
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "clipStart": 277.5,
+          "clipEnd": 287.09,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 277.5,
+              "end": 287.09
+            }
+          ],
+          "transcript": "Any job that involves people requires good interpersonal skills, and any law professional needs to be very eloquent at articulating that argument.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202506",
+              "sectionId": "t1s1",
+              "sentenceIndex": 56
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

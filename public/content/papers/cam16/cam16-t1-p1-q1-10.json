@@ -1,0 +1,170 @@
+{
+  "id": "cam16-t1-p1-q1-10",
+  "bookId": "cam16",
+  "bookNumber": 16,
+  "test": 1,
+  "part": 1,
+  "firstQuestion": 1,
+  "lastQuestion": 10,
+  "audio": "cam16/audio/cam16-t1-p1.mp3",
+  "durationSec": 422.5,
+  "blocks": [
+    {
+      "kind": "completion",
+      "firstQuestion": 1,
+      "lastQuestion": 10,
+      "instruction": "ONE WORD AND/OR A NUMBER",
+      "sections": [
+        {
+          "heading": "Tiny Engineers",
+          "questions": [
+            {
+              "number": 1,
+              "before": "Create a cover for an ",
+              "after": " to drop from height",
+              "answer": "egg",
+              "accepted": [],
+              "clipStart": 113.97,
+              "clipEnd": 125.23,
+              "transcript": "cover that goes round an egg, so that when it's inside they can drop it from a height",
+              "trapDetail": "'cover for an egg'.",
+              "distractors": []
+            },
+            {
+              "number": 2,
+              "before": "Competition to build the tallest ",
+              "after": "",
+              "answer": "tower",
+              "accepted": [],
+              "clipStart": 133.7,
+              "clipEnd": 141.2,
+              "transcript": "competition to see who can make the highest tower",
+              "trapDetail": "'highest tower' = 'tallest tower'.",
+              "distractors": []
+            },
+            {
+              "number": 3,
+              "before": "Make a ",
+              "after": " powered by a balloon",
+              "answer": "car",
+              "accepted": [],
+              "clipStart": 149.24,
+              "clipEnd": 161.24,
+              "transcript": "build a car that's attached to a balloon, and the force of the air in that actually powers the car",
+              "trapDetail": "'car powered by a balloon'.",
+              "distractors": [
+                "balloon"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Junior Engineers",
+          "questions": [
+            {
+              "number": 4,
+              "before": "Build model cars, trucks and ",
+              "after": "",
+              "answer": "animals",
+              "accepted": [],
+              "clipStart": 236.15,
+              "clipEnd": 248.61,
+              "transcript": "also how to construct animals using the same sorts of material",
+              "trapDetail": "'cars, trucks and animals'.",
+              "distractors": [
+                "cars",
+                "trucks"
+              ]
+            },
+            {
+              "number": 5,
+              "before": "Competition to build the longest ",
+              "after": " using card and wood",
+              "answer": "bridge",
+              "accepted": [],
+              "clipStart": 267.91,
+              "clipEnd": 278.29,
+              "transcript": "card and wood to build a bridge, and the longest one gets a prize",
+              "trapDetail": "'build a bridge, longest one'.",
+              "distractors": [
+                "card",
+                "wood"
+              ]
+            },
+            {
+              "number": 6,
+              "before": "Create a short ",
+              "after": " with special software",
+              "answer": "movie",
+              "accepted": [],
+              "clipStart": 281.49,
+              "clipEnd": 292.53,
+              "transcript": "idea for a five-minute movie and then film it, using special animation software",
+              "trapDetail": "'five-minute movie' = 'short movie/film'.",
+              "distractors": []
+            },
+            {
+              "number": 7,
+              "before": "Build, ",
+              "after": " and program a humanoid robot",
+              "answer": "decorate",
+              "accepted": [],
+              "clipStart": 302.03,
+              "clipEnd": 311.85,
+              "transcript": "build a robot in the shape of a human, and they decorate it and program it",
+              "trapDetail": "'build, decorate and program'.",
+              "distractors": [
+                "program"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": null,
+          "questions": [
+            {
+              "number": 8,
+              "before": "Held on ",
+              "after": " from 10 am to 11 am",
+              "answer": "Wednesdays",
+              "accepted": [],
+              "clipStart": 323.07,
+              "clipEnd": 332.83,
+              "transcript": "staff enough time to clear up after the first workshop, so we moved them to Wednesdays",
+              "trapDetail": "Previous day moved (distractor); now held on 'Wednesdays'.",
+              "distractors": [
+                "Mondays"
+              ]
+            },
+            {
+              "number": 9,
+              "before": "Location: Building 10A, ",
+              "after": " Industrial Estate, Grasford",
+              "answer": "Fradstone",
+              "accepted": [],
+              "clipStart": 344.74,
+              "clipEnd": 349.36,
+              "transcript": "building 10A – there's a big sign on the door... in Fradstone Industrial Estate",
+              "trapDetail": "Estate name: 'Fradstone'.",
+              "distractors": [
+                "Grasford"
+              ]
+            },
+            {
+              "number": 10,
+              "before": "Plenty of ",
+              "after": " is available",
+              "answer": "parking",
+              "accepted": [],
+              "clipStart": 369.87,
+              "clipEnd": 375.27,
+              "transcript": "And will I have any parking problems there? No, there's plenty",
+              "trapDetail": "'plenty of parking'.",
+              "distractors": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

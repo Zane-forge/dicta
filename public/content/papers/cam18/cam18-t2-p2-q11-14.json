@@ -1,0 +1,123 @@
+{
+  "id": "cam18-t2-p2-q11-14",
+  "bookId": "cam18",
+  "bookNumber": 18,
+  "test": 2,
+  "part": 2,
+  "firstQuestion": 11,
+  "lastQuestion": 14,
+  "audio": "cam18/audio/cam18-t2-p2.mp3",
+  "durationSec": 437.18,
+  "blocks": [
+    {
+      "kind": "choice",
+      "firstQuestion": 11,
+      "lastQuestion": 14,
+      "instruction": "Choose TWO letters, A–E.",
+      "questions": [
+        {
+          "numbers": [
+            11,
+            12
+          ],
+          "selectCount": 2,
+          "prompt": "What are the TWO main reasons why this site has been chosen for the housing development?",
+          "options": [
+            {
+              "key": "A",
+              "text": "It has suitable geographical features."
+            },
+            {
+              "key": "B",
+              "text": "There is easy access to local facilities."
+            },
+            {
+              "key": "C",
+              "text": "It has good connections with the airport."
+            },
+            {
+              "key": "D",
+              "text": "The land is of little agricultural value."
+            },
+            {
+              "key": "E",
+              "text": "It will be convenient for workers."
+            }
+          ],
+          "answers": [
+            "B",
+            "E"
+          ],
+          "clipStart": 82.76,
+          "clipEnd": 124.38,
+          "transcript": "demand for housing for employees in the region, as many employees are having to commute long distances [E] ... hospital just 15 kilometres away, and a large secondary school even closer [B]",
+          "trapDetail": "'housing for commuting employees' = convenient for workers (E); 'hospital and secondary school close' = easy access to local facilities (B).",
+          "distractors": [],
+          "clips": [
+            {
+              "label": "答案 E",
+              "start": 82.76,
+              "end": 96.32
+            },
+            {
+              "label": "答案 B",
+              "start": 112.67,
+              "end": 124.38
+            }
+          ]
+        },
+        {
+          "numbers": [
+            13,
+            14
+          ],
+          "selectCount": 2,
+          "prompt": "Which TWO aspects of the planned housing development have people given positive feedback about?",
+          "options": [
+            {
+              "key": "A",
+              "text": "the facilities for cyclists"
+            },
+            {
+              "key": "B",
+              "text": "the impact on the environment"
+            },
+            {
+              "key": "C",
+              "text": "the encouragement of good relations between residents"
+            },
+            {
+              "key": "D",
+              "text": "the low cost of all the accommodation"
+            },
+            {
+              "key": "E",
+              "text": "the rural location"
+            }
+          ],
+          "answers": [
+            "B",
+            "C"
+          ],
+          "clipStart": 154.28,
+          "clipEnd": 197.51,
+          "transcript": "blended in well with the natural features of the landscape, with provision made for protecting trees and wildlife [B] ... people of all ages can live together happily [C]",
+          "trapDetail": "'protecting trees and wildlife' = impact on environment (B); 'people of all ages live happily together' = relations between residents (C).",
+          "distractors": [],
+          "clips": [
+            {
+              "label": "答案 B",
+              "start": 154.28,
+              "end": 177.78
+            },
+            {
+              "label": "答案 C",
+              "start": 178.49,
+              "end": 197.51
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

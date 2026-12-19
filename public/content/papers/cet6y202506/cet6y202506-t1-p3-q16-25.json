@@ -1,0 +1,532 @@
+{
+  "id": "cet6y202506-t1-p3-q16-25",
+  "bookId": "cet6y202506",
+  "bookNumber": 202506,
+  "exam": "cet6",
+  "year": 2025,
+  "month": 6,
+  "variant": 1,
+  "materialType": "lecture",
+  "test": 1,
+  "part": 3,
+  "firstQuestion": 16,
+  "lastQuestion": 25,
+  "audio": "cet6y202506/audio/cet6y202506-t1-p3.mp3",
+  "durationSec": 708.38,
+  "blocks": [
+    {
+      "kind": "choice",
+      "firstQuestion": 16,
+      "lastQuestion": 18,
+      "instruction": "Recording 1 · Questions 16–18",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 0,
+        "end": 243.5
+      },
+      "questions": [
+        {
+          "numbers": [
+            16
+          ],
+          "selectCount": 1,
+          "prompt": "What does the speaker say even our personal beliefs about effort can do?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Affect our attitude to novel tasks."
+            },
+            {
+              "key": "B",
+              "text": "Distinguish us in the social world."
+            },
+            {
+              "key": "C",
+              "text": "Outweigh IQ in importance."
+            },
+            {
+              "key": "D",
+              "text": "Impact academic achievements."
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "clipStart": 2.25,
+          "clipEnd": 13.58,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 2.25,
+              "end": 13.58
+            }
+          ],
+          "transcript": "Even our personal beliefs about efforts can affect academic outcomes.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202506",
+              "sectionId": "t1s3",
+              "sentenceIndex": 1
+            }
+          ]
+        },
+        {
+          "numbers": [
+            17
+          ],
+          "selectCount": 1,
+          "prompt": "How did the researchers turn on the music toy in their experiment?",
+          "options": [
+            {
+              "key": "A",
+              "text": "By pressing a hidden button."
+            },
+            {
+              "key": "B",
+              "text": "By pushing a big button on top."
+            },
+            {
+              "key": "C",
+              "text": "By pressing two buttons at the same time."
+            },
+            {
+              "key": "D",
+              "text": "By helping the babies push the right button."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 101.57,
+          "clipEnd": 113.9,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 101.57,
+              "end": 113.9
+            }
+          ],
+          "transcript": "Out of sight of the babies, we turned on the music toy with a hidden button so that they heard the toy making music.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202506",
+              "sectionId": "t1s3",
+              "sentenceIndex": 14
+            }
+          ]
+        },
+        {
+          "numbers": [
+            18
+          ],
+          "selectCount": 1,
+          "prompt": "What could the infants do in the experiment according to the speaker?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Perform difficult tasks successfully just by observing how adults acted."
+            },
+            {
+              "key": "B",
+              "text": "Make generalizable inferences about persistence from a few examples."
+            },
+            {
+              "key": "C",
+              "text": "Adapt themselves to different social contexts."
+            },
+            {
+              "key": "D",
+              "text": "Work hard to interact with experimenters."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 131.76,
+          "clipEnd": 165.92,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 131.76,
+              "end": 165.92
+            }
+          ],
+          "transcript": "Instead, they generalized the value of effort to a novel task.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202506",
+              "sectionId": "t1s3",
+              "sentenceIndex": 20
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "firstQuestion": 19,
+      "lastQuestion": 21,
+      "instruction": "Recording 2 · Questions 19–21",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 243.5,
+        "end": 462.61
+      },
+      "questions": [
+        {
+          "numbers": [
+            19
+          ],
+          "selectCount": 1,
+          "prompt": "What is the speaker's purpose of giving this talk?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Offering advice on overcoming habitual lateness."
+            },
+            {
+              "key": "B",
+              "text": "Exemplifying various recreational opportunities."
+            },
+            {
+              "key": "C",
+              "text": "Scrutinizing individuals' defining traits."
+            },
+            {
+              "key": "D",
+              "text": "Suggesting ways for setting priorities."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 243.73,
+          "clipEnd": 274.62,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 243.73,
+              "end": 274.62
+            }
+          ],
+          "transcript": "When you have to be somewhere, try to arrive 15 to 30 minutes before you need to.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202506",
+              "sectionId": "t1s3",
+              "sentenceIndex": 25
+            }
+          ]
+        },
+        {
+          "numbers": [
+            20
+          ],
+          "selectCount": 1,
+          "prompt": "What should you do if mornings are a struggle for you?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Make the breakfast simpler."
+            },
+            {
+              "key": "B",
+              "text": "Take the alarms seriously."
+            },
+            {
+              "key": "C",
+              "text": "Ready yourself in the early dawn."
+            },
+            {
+              "key": "D",
+              "text": "Get prepared the night before."
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "clipStart": 329.92,
+          "clipEnd": 361.46,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 329.92,
+              "end": 361.46
+            }
+          ],
+          "transcript": "This will only work if you take the alarms seriously, so make sure you react as soon as you hear them. If mornings are a struggle for you, do as much as you can to ready yourself the night before.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202506",
+              "sectionId": "t1s3",
+              "sentenceIndex": 37
+            },
+            {
+              "bookId": "cet6y202506",
+              "sectionId": "t1s3",
+              "sentenceIndex": 40
+            }
+          ]
+        },
+        {
+          "numbers": [
+            21
+          ],
+          "selectCount": 1,
+          "prompt": "According to the speaker, what can we do to combat unexpected delays?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Finish the prior task 30 minutes earlier."
+            },
+            {
+              "key": "B",
+              "text": "Keep ourselves from hitting a bump."
+            },
+            {
+              "key": "C",
+              "text": "Leave time in between activities."
+            },
+            {
+              "key": "D",
+              "text": "Try to avoid possible hold-ups."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 356.77,
+          "clipEnd": 399.66,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 356.77,
+              "end": 399.66
+            }
+          ],
+          "transcript": "Calculate transit time between activities and then add 10 to 30 minutes for unexpected delays.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202506",
+              "sectionId": "t1s3",
+              "sentenceIndex": 46
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "firstQuestion": 22,
+      "lastQuestion": 25,
+      "instruction": "Recording 3 · Questions 22–25",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 462.61,
+        "end": 708.38
+      },
+      "questions": [
+        {
+          "numbers": [
+            22
+          ],
+          "selectCount": 1,
+          "prompt": "What do visitors find about the cities they've been to?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Their lifestyles vary."
+            },
+            {
+              "key": "B",
+              "text": "Their traits vary."
+            },
+            {
+              "key": "C",
+              "text": "They have different customs."
+            },
+            {
+              "key": "D",
+              "text": "They have different feels."
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "clipStart": 468.19,
+          "clipEnd": 474.76,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 468.19,
+              "end": 474.76
+            }
+          ],
+          "transcript": "Different cities have different feels for visitors.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202506",
+              "sectionId": "t1s3",
+              "sentenceIndex": 49
+            }
+          ]
+        },
+        {
+          "numbers": [
+            23
+          ],
+          "selectCount": 1,
+          "prompt": "What did one study find about Bostonians compared with residents of other U.S. cities?",
+          "options": [
+            {
+              "key": "A",
+              "text": "They are not as willing to help strangers."
+            },
+            {
+              "key": "B",
+              "text": "They are not as patient with one another."
+            },
+            {
+              "key": "C",
+              "text": "They violate traffic rules more frequently."
+            },
+            {
+              "key": "D",
+              "text": "They become more easily irritated in public."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 484.57,
+          "clipEnd": 495.28,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 484.57,
+              "end": 495.28
+            }
+          ],
+          "transcript": "One study found that people here are less willing to volunteer to help strangers than those residents of other U.S. cities.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202506",
+              "sectionId": "t1s3",
+              "sentenceIndex": 53
+            }
+          ]
+        },
+        {
+          "numbers": [
+            24
+          ],
+          "selectCount": 1,
+          "prompt": "What does Thomas O'Connor say about the idea of strangers greeting one another?",
+          "options": [
+            {
+              "key": "A",
+              "text": "It was practiced by Boston's founding fathers."
+            },
+            {
+              "key": "B",
+              "text": "It is not deemed exotic by Proper Bostonians."
+            },
+            {
+              "key": "C",
+              "text": "It was adopted by Boston's upper class."
+            },
+            {
+              "key": "D",
+              "text": "It is not part of Boston's local culture."
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "clipStart": 563.49,
+          "clipEnd": 573.96,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 563.49,
+              "end": 573.96
+            }
+          ],
+          "transcript": "The idea of a stranger greeting another stranger is simply not part of the local culture, he says.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202506",
+              "sectionId": "t1s3",
+              "sentenceIndex": 62
+            }
+          ]
+        },
+        {
+          "numbers": [
+            25
+          ],
+          "selectCount": 1,
+          "prompt": "What does the speaker think Boston should do?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Stick to its own way of showing courtesy to strangers."
+            },
+            {
+              "key": "B",
+              "text": "Follow the examples set by Paris and New York City."
+            },
+            {
+              "key": "C",
+              "text": "Learn from the world's major cities in promoting tourism."
+            },
+            {
+              "key": "D",
+              "text": "Take pride in its history and adhere to its cultural tradition."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 603.87,
+          "clipEnd": 625.12,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 603.87,
+              "end": 625.12
+            }
+          ],
+          "transcript": "If those cities can make the effort, maybe Boston should as well.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202506",
+              "sectionId": "t1s3",
+              "sentenceIndex": 71
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

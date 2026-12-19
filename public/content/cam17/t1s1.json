@@ -1,0 +1,676 @@
+{
+  "id": "t1s1",
+  "test": 1,
+  "section": 1,
+  "title": "Beach",
+  "sentences": [
+    {
+      "index": 0,
+      "audio": "audio/t1s1/000.mp3",
+      "start": 0.0,
+      "end": 82.31,
+      "text": "Hello?",
+      "blanks": []
+    },
+    {
+      "index": 1,
+      "audio": "audio/t1s1/001.mp3",
+      "start": 82.31,
+      "end": 90.7,
+      "text": "Oh hello. My name's Jan. Are you the right person to talk to about the Buckworth Conservation Group?",
+      "blanks": []
+    },
+    {
+      "index": 2,
+      "audio": "audio/t1s1/002.mp3",
+      "start": 91.04,
+      "end": 93.0,
+      "text": "Yes, I'm Peter. I'm the secretary.",
+      "blanks": [
+        {
+          "id": "t1s1-b001",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 24,
+          "charEnd": 33,
+          "answer": "secretary",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "audio": "audio/t1s1/003.mp3",
+      "start": 93.54,
+      "end": 105.38,
+      "text": "Good. I've just moved to this area, and I'm interested in getting involved. I was in a similar group where I used to live. Could you tell me something about your activities, please?",
+      "blanks": [
+        {
+          "id": "t1s1-b002",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 58,
+          "charEnd": 74,
+          "answer": "getting involved",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "audio": "audio/t1s1/004.mp3",
+      "start": 105.86,
+      "end": 115.15,
+      "text": "Of course. Well, we have a mixture of regular activities and special events. One of the regular ones is trying to keep the beach free of litter.",
+      "blanks": [
+        {
+          "id": "t1s1-b003",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 38,
+          "charEnd": 56,
+          "answer": "regular activities",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b004",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 61,
+          "charEnd": 75,
+          "answer": "special events",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b005",
+          "kind": "keypoint",
+          "questionNo": 1,
+          "charStart": 137,
+          "charEnd": 143,
+          "answer": "litter",
+          "accepted": [
+            "rubbish"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "audio": "audio/t1s1/005.mp3",
+      "start": 115.15,
+      "end": 123.74,
+      "text": "A few of us spend a couple of hours a month on it, and it's awful how much there is so clear. I wish people would be more responsible and take it home with them.",
+      "blanks": [
+        {
+          "id": "t1s1-b006",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 122,
+          "charEnd": 133,
+          "answer": "responsible",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "audio": "audio/t1s1/006.mp3",
+      "start": 124.08,
+      "end": 130.01,
+      "text": "I totally agree. I'd be happy to help with that. Is it OK to take dogs?",
+      "blanks": [
+        {
+          "id": "t1s1-b007",
+          "kind": "keypoint",
+          "questionNo": 2,
+          "charStart": 66,
+          "charEnd": 70,
+          "answer": "dogs",
+          "accepted": [
+            "dog"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "audio": "audio/t1s1/007.mp3",
+      "start": 130.01,
+      "end": 137.24,
+      "text": "I'm afraid not, as they're banned from the beach itself. You can take them along the cliffs, though. And children are welcome.",
+      "blanks": [
+        {
+          "id": "t1s1-b008",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 27,
+          "charEnd": 38,
+          "answer": "banned from",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b009",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 85,
+          "charEnd": 91,
+          "answer": "cliffs",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "audio": "audio/t1s1/008.mp3",
+      "start": 137.72,
+      "end": 138.5,
+      "text": "Right.",
+      "blanks": []
+    },
+    {
+      "index": 9,
+      "audio": "audio/t1s1/009.mp3",
+      "start": 138.5,
+      "end": 142.8,
+      "text": "We also manage a nature reserve, and there's a lot to do there all year round.",
+      "blanks": [
+        {
+          "id": "t1s1-b010",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 17,
+          "charEnd": 31,
+          "answer": "nature reserve",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b011",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 63,
+          "charEnd": 77,
+          "answer": "all year round",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "audio": "audio/t1s1/010.mp3",
+      "start": 143.38,
+      "end": 152.04,
+      "text": "For example, because it's a popular place to visit, we spend a lot of time looking after the paths and making sure they're in good condition for walking.",
+      "blanks": [
+        {
+          "id": "t1s1-b012",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 123,
+          "charEnd": 140,
+          "answer": "in good condition",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "audio": "audio/t1s1/011.mp3",
+      "start": 152.04,
+      "end": 154.14,
+      "text": "I could certainly help with that.",
+      "blanks": []
+    },
+    {
+      "index": 12,
+      "audio": "audio/t1s1/012.mp3",
+      "start": 154.62,
+      "end": 170.1,
+      "text": "Good. And we have a programme of creating new habitats there. We're just finished making and installing nesting boxes for birds to use, and next we're going to work on encouraging insects – they're important for the biodiversity of the reserve.",
+      "blanks": [
+        {
+          "id": "t1s1-b013",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 104,
+          "charEnd": 117,
+          "answer": "nesting boxes",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b014",
+          "kind": "keypoint",
+          "questionNo": 3,
+          "charStart": 180,
+          "charEnd": 187,
+          "answer": "insects",
+          "accepted": [
+            "insect"
+          ]
+        },
+        {
+          "id": "t1s1-b015",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 216,
+          "charEnd": 228,
+          "answer": "biodiversity",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "audio": "audio/t1s1/013.mp3",
+      "start": 170.54,
+      "end": 171.58,
+      "text": "They certainly are.",
+      "blanks": []
+    },
+    {
+      "index": 14,
+      "audio": "audio/t1s1/014.mp3",
+      "start": 172.02,
+      "end": 181.04,
+      "text": "Oh, and we're also running a project to identify the different species of butterflies that visit the reserve. You might be interested in taking part in that.",
+      "blanks": [
+        {
+          "id": "t1s1-b016",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 19,
+          "charEnd": 36,
+          "answer": "running a project",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b017",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 63,
+          "charEnd": 70,
+          "answer": "species",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b018",
+          "kind": "keypoint",
+          "questionNo": 4,
+          "charStart": 74,
+          "charEnd": 85,
+          "answer": "butterflies",
+          "accepted": [
+            "butterfly"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "audio": "audio/t1s1/015.mp3",
+      "start": 181.38,
+      "end": 189.56,
+      "text": "Sure. I was involved in something similar where I used to live, counting all the species of months. I'd enjoy that.",
+      "blanks": []
+    },
+    {
+      "index": 16,
+      "audio": "audio/t1s1/016.mp3",
+      "start": 190.12,
+      "end": 200.2,
+      "text": "Another job we're doing at the reserve is replacing the wall on the southern side, between the parking area and our woodshed. It was badly damaged in a storm last month.",
+      "blanks": [
+        {
+          "id": "t1s1-b019",
+          "kind": "keypoint",
+          "questionNo": 5,
+          "charStart": 56,
+          "charEnd": 60,
+          "answer": "wall",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b020",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 95,
+          "charEnd": 107,
+          "answer": "parking area",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b021",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 133,
+          "charEnd": 146,
+          "answer": "badly damaged",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "audio": "audio/t1s1/017.mp3",
+      "start": 200.62,
+      "end": 201.0,
+      "text": "OK.",
+      "blanks": []
+    },
+    {
+      "index": 18,
+      "audio": "audio/t1s1/018.mp3",
+      "start": 242.6,
+      "end": 248.02,
+      "text": "Then as I said, we have a programme of events as well, both at the weekend, and during the week.",
+      "blanks": []
+    },
+    {
+      "index": 19,
+      "audio": "audio/t1s1/019.mp3",
+      "start": 248.5,
+      "end": 256.99,
+      "text": "Right. I presume you have guided walks? I'd like to get to know the local countryside, as I'm new to the area.",
+      "blanks": [
+        {
+          "id": "t1s1-b022",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 26,
+          "charEnd": 38,
+          "answer": "guided walks",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b023",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 68,
+          "charEnd": 85,
+          "answer": "local countryside",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "audio": "audio/t1s1/020.mp3",
+      "start": 257.37,
+      "end": 262.32,
+      "text": "Yes, we do. The next walk is to Ruston Island, a week on Saturday.",
+      "blanks": []
+    },
+    {
+      "index": 21,
+      "audio": "audio/t1s1/021.mp3",
+      "start": 262.32,
+      "end": 270.61,
+      "text": "We'll be meeting in the car park at Dunsmore Beach at low tide – that's when the sands are dry enough for us to walk to the island without getting wet.",
+      "blanks": [
+        {
+          "id": "t1s1-b024",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 24,
+          "charEnd": 32,
+          "answer": "car park",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b025",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 54,
+          "charEnd": 62,
+          "answer": "low tide",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b026",
+          "kind": "keypoint",
+          "questionNo": 6,
+          "charStart": 124,
+          "charEnd": 130,
+          "answer": "island",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "audio": "audio/t1s1/022.mp3",
+      "start": 271.07,
+      "end": 272.31,
+      "text": "Sounds good.",
+      "blanks": []
+    },
+    {
+      "index": 23,
+      "audio": "audio/t1s1/023.mp3",
+      "start": 272.31,
+      "end": 283.61,
+      "text": "The island's a great place to explore. It's quite small, and it's got a range of habitats. It's also an ideal location for seeing seals just off the coast, or even on the beach.",
+      "blanks": [
+        {
+          "id": "t1s1-b027",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 72,
+          "charEnd": 89,
+          "answer": "range of habitats",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b028",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 141,
+          "charEnd": 154,
+          "answer": "off the coast",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "audio": "audio/t1s1/024.mp3",
+      "start": 284.07,
+      "end": 290.26,
+      "text": "OK. And is there anything we should bring, like a picnic, for instance?",
+      "blanks": []
+    },
+    {
+      "index": 25,
+      "audio": "audio/t1s1/025.mp3",
+      "start": 290.26,
+      "end": 300.19,
+      "text": "Yes, do bring one, as it's a full-day walk. And of course it'll be wet walking across and back, so make sure your boots are waterproof.",
+      "blanks": [
+        {
+          "id": "t1s1-b029",
+          "kind": "keypoint",
+          "questionNo": 7,
+          "charStart": 114,
+          "charEnd": 119,
+          "answer": "boots",
+          "accepted": [
+            "boot"
+          ]
+        },
+        {
+          "id": "t1s1-b030",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 124,
+          "charEnd": 134,
+          "answer": "waterproof",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "audio": "audio/t1s1/026.mp3",
+      "start": 300.19,
+      "end": 308.17,
+      "text": "I must buy a new pair – there's a hole in one of my current ones! Well, I'd definitely like to come on the walk.",
+      "blanks": []
+    },
+    {
+      "index": 27,
+      "audio": "audio/t1s1/027.mp3",
+      "start": 308.61,
+      "end": 314.29,
+      "text": "Great. Then later this month we're having a one-day woodwork session in Hopton Wood.",
+      "blanks": [
+        {
+          "id": "t1s1-b031",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 52,
+          "charEnd": 68,
+          "answer": "woodwork session",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "audio": "audio/t1s1/028.mp3",
+      "start": 314.87,
+      "end": 319.53,
+      "text": "I've never tried that before. Is it OK for beginners to take part?",
+      "blanks": [
+        {
+          "id": "t1s1-b032",
+          "kind": "keypoint",
+          "questionNo": 8,
+          "charStart": 43,
+          "charEnd": 52,
+          "answer": "beginners",
+          "accepted": [
+            "beginner"
+          ]
+        },
+        {
+          "id": "t1s1-b033",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 56,
+          "charEnd": 65,
+          "answer": "take part",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "audio": "audio/t1s1/029.mp3",
+      "start": 319.97,
+      "end": 328.01,
+      "text": "Definitely. There'll be a couple of experts leading the session, and we keep the number of participants down, so you'll get as much help as you need.",
+      "blanks": [
+        {
+          "id": "t1s1-b034",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 91,
+          "charEnd": 103,
+          "answer": "participants",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "audio": "audio/t1s1/030.mp3",
+      "start": 328.47,
+      "end": 332.26,
+      "text": "Excellent! I'd love to be able to make chairs.",
+      "blanks": []
+    },
+    {
+      "index": 31,
+      "audio": "audio/t1s1/031.mp3",
+      "start": 332.26,
+      "end": 343.69,
+      "text": "That's probably too ambitious for one day! You'll be starting with wooden spoons, and of course learning how to use the tools. And anything you make is yours to take home with you.",
+      "blanks": [
+        {
+          "id": "t1s1-b035",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 20,
+          "charEnd": 29,
+          "answer": "ambitious",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b036",
+          "kind": "keypoint",
+          "questionNo": 9,
+          "charStart": 74,
+          "charEnd": 80,
+          "answer": "spoons",
+          "accepted": [
+            "spoon"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "audio": "audio/t1s1/032.mp3",
+      "start": 344.09,
+      "end": 346.89,
+      "text": "That sounds like fun. When is it?",
+      "blanks": []
+    },
+    {
+      "index": 33,
+      "audio": "audio/t1s1/033.mp3",
+      "start": 347.47,
+      "end": 358.47,
+      "text": "It's on the 17th, from 10 a.m. until 3. There's a charge of £ 35, including lunch, or £40 if you want to camp in the wood.",
+      "blanks": [
+        {
+          "id": "t1s1-b037",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 50,
+          "charEnd": 56,
+          "answer": "charge",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b038",
+          "kind": "keypoint",
+          "questionNo": 10,
+          "charStart": 62,
+          "charEnd": 64,
+          "answer": "35",
+          "accepted": [
+            "thirty five",
+            "thirty-five"
+          ]
+        },
+        {
+          "id": "t1s1-b039",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 66,
+          "charEnd": 81,
+          "answer": "including lunch",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 34,
+      "audio": "audio/t1s1/034.mp3",
+      "start": 358.95,
+      "end": 364.55,
+      "text": "I should think I'll come home the same day. Well, I'd certainly like to join the group.",
+      "blanks": []
+    }
+  ]
+}

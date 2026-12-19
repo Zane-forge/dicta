@@ -1,0 +1,473 @@
+{
+  "id": "t1s1",
+  "test": 1,
+  "section": 1,
+  "title": "Section A · 短篇新闻",
+  "sentences": [
+    {
+      "index": 0,
+      "audio": "audio/t1s1/000.mp3",
+      "start": 1.88,
+      "end": 9.06,
+      "text": "A terrified cat has survived a five-mile round trip under the engine cover of a car on a school run.",
+      "blanks": [
+        {
+          "id": "t1s1-b001",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 41,
+          "charEnd": 51,
+          "answer": "round trip",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "audio": "audio/t1s1/001.mp3",
+      "start": 9.96,
+      "end": 21.0,
+      "text": "The black cat was found curled up under the engine cover of David King's car when he decided to do an oil check after dropping his grandson off at school in Kent.",
+      "blanks": [
+        {
+          "id": "t1s1-b002",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 24,
+          "charEnd": 33,
+          "answer": "curled up",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b003",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 44,
+          "charEnd": 56,
+          "answer": "engine cover",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b004",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 102,
+          "charEnd": 111,
+          "answer": "oil check",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "audio": "audio/t1s1/002.mp3",
+      "start": 21.0,
+      "end": 28.48,
+      "text": "Mr King's wife said her husband had come \"running in\" and was \"shouting for me to come have a look\".",
+      "blanks": []
+    },
+    {
+      "index": 3,
+      "audio": "audio/t1s1/003.mp3",
+      "start": 29.42,
+      "end": 38.26,
+      "text": "\"We weren't even sure it was alive, so I gently pushed it with a stick to check it was breathing and saw it was a terrified little cat.",
+      "blanks": [
+        {
+          "id": "t1s1-b005",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 41,
+          "charEnd": 54,
+          "answer": "gently pushed",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b006",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 87,
+          "charEnd": 96,
+          "answer": "breathing",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "audio": "audio/t1s1/004.mp3",
+      "start": 39.2,
+      "end": 42.68,
+      "text": "It reversed even further into the engine and was stuck.",
+      "blanks": []
+    },
+    {
+      "index": 5,
+      "audio": "audio/t1s1/005.mp3",
+      "start": 43.72,
+      "end": 48.36,
+      "text": "I tried to reach it, but it was too far down and there wasn't any way I could get it out.\"",
+      "blanks": []
+    },
+    {
+      "index": 6,
+      "audio": "audio/t1s1/006.mp3",
+      "start": 51.36,
+      "end": 60.16,
+      "text": "Following a rescue by UK charity Cats Protection, the four-year-old cat was later reunited with its owner, Mr King's neighbour.",
+      "blanks": [
+        {
+          "id": "t1s1-b007",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 12,
+          "charEnd": 18,
+          "answer": "rescue",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b008",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 82,
+          "charEnd": 95,
+          "answer": "reunited with",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "audio": "audio/t1s1/007.mp3",
+      "start": 106.8,
+      "end": 111.84,
+      "text": "In less than a month, the Special Olympics Spring Games will make a return to Fayetteville.",
+      "blanks": [
+        {
+          "id": "t1s1-b009",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 61,
+          "charEnd": 74,
+          "answer": "make a return",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "audio": "audio/t1s1/008.mp3",
+      "start": 113.1,
+      "end": 116.02,
+      "text": "The Games are coming back for the first time in five years.",
+      "blanks": []
+    },
+    {
+      "index": 9,
+      "audio": "audio/t1s1/009.mp3",
+      "start": 116.94,
+      "end": 119.9,
+      "text": "The event will take place at Methodist University.",
+      "blanks": []
+    },
+    {
+      "index": 10,
+      "audio": "audio/t1s1/010.mp3",
+      "start": 121.16,
+      "end": 128.96,
+      "text": "Event organizer Benjamin Kowalczyk says he's excited that athletes will get a chance to come back and demonstrate their abilities.",
+      "blanks": [
+        {
+          "id": "t1s1-b010",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 102,
+          "charEnd": 129,
+          "answer": "demonstrate their abilities",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "audio": "audio/t1s1/011.mp3",
+      "start": 130.68,
+      "end": 134.76,
+      "text": "Organizers expect about 100 athletes will come out to compete in Fayetteville.",
+      "blanks": []
+    },
+    {
+      "index": 12,
+      "audio": "audio/t1s1/012.mp3",
+      "start": 135.54,
+      "end": 140.92,
+      "text": "They will have a variety of events to choose from, including running, throwing, and jumping.",
+      "blanks": [
+        {
+          "id": "t1s1-b011",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 15,
+          "charEnd": 27,
+          "answer": "a variety of",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "audio": "audio/t1s1/013.mp3",
+      "start": 141.7,
+      "end": 144.12,
+      "text": "There will also be a fun tent for children.",
+      "blanks": []
+    },
+    {
+      "index": 14,
+      "audio": "audio/t1s1/014.mp3",
+      "start": 145.72,
+      "end": 150.1,
+      "text": "Kowalczyk said it's rewarding to see athletes with special needs triumph in the Games.",
+      "blanks": [
+        {
+          "id": "t1s1-b012",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 20,
+          "charEnd": 29,
+          "answer": "rewarding",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b013",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 51,
+          "charEnd": 64,
+          "answer": "special needs",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b014",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 65,
+          "charEnd": 72,
+          "answer": "triumph",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "audio": "audio/t1s1/015.mp3",
+      "start": 150.98,
+      "end": 160.08,
+      "text": "For anyone who wants to help make this year's Games a massive success, there are still opportunities to volunteer for Fayetteville's Special Olympics.",
+      "blanks": [
+        {
+          "id": "t1s1-b015",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 54,
+          "charEnd": 69,
+          "answer": "massive success",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b016",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 87,
+          "charEnd": 113,
+          "answer": "opportunities to volunteer",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "audio": "audio/t1s1/016.mp3",
+      "start": 161.68,
+      "end": 165.34,
+      "text": "Organizers encourage them to visit the Games' website to sign up.",
+      "blanks": [
+        {
+          "id": "t1s1-b017",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 57,
+          "charEnd": 64,
+          "answer": "sign up",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "audio": "audio/t1s1/017.mp3",
+      "start": 214.24,
+      "end": 222.54,
+      "text": "A German supermarket has been ordered to destroy its chocolate rabbits after it lost a court battle with a Swiss chocolate manufacturer.",
+      "blanks": [
+        {
+          "id": "t1s1-b018",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 87,
+          "charEnd": 99,
+          "answer": "court battle",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b019",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 123,
+          "charEnd": 135,
+          "answer": "manufacturer",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "audio": "audio/t1s1/018.mp3",
+      "start": 222.54,
+      "end": 232.68,
+      "text": "The Swiss firm had argued its gold-wrapped chocolate rabbit deserved copyright protection from a similar product sold by the budget supermarket.",
+      "blanks": [
+        {
+          "id": "t1s1-b020",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 69,
+          "charEnd": 89,
+          "answer": "copyright protection",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b021",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 97,
+          "charEnd": 112,
+          "answer": "similar product",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "audio": "audio/t1s1/019.mp3",
+      "start": 234.24,
+      "end": 242.6,
+      "text": "Switzerland's highest court agreed and overturned a ruling last year by the country's commercial court that had sided with the supermarket.",
+      "blanks": []
+    },
+    {
+      "index": 20,
+      "audio": "audio/t1s1/020.mp3",
+      "start": 243.26,
+      "end": 250.28,
+      "text": "It ordered that all the imitation rabbits be destroyed, but suggested the chocolate needn't be wasted.",
+      "blanks": []
+    },
+    {
+      "index": 21,
+      "audio": "audio/t1s1/021.mp3",
+      "start": 250.84,
+      "end": 253.08,
+      "text": "It could be melted for use in other products.",
+      "blanks": [
+        {
+          "id": "t1s1-b022",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 12,
+          "charEnd": 18,
+          "answer": "melted",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "audio": "audio/t1s1/022.mp3",
+      "start": 253.98,
+      "end": 261.3,
+      "text": "It said even though there are some differences between the two products, there was still the possibility of confusion for consumers.",
+      "blanks": [
+        {
+          "id": "t1s1-b023",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 93,
+          "charEnd": 117,
+          "answer": "possibility of confusion",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b024",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 122,
+          "charEnd": 131,
+          "answer": "consumers",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "audio": "audio/t1s1/023.mp3",
+      "start": 262.64,
+      "end": 269.86,
+      "text": "The Swiss manufacturer's rabbit has a red bow and bell, while the German supermarket's has a green bow and bell.",
+      "blanks": []
+    },
+    {
+      "index": 24,
+      "audio": "audio/t1s1/024.mp3",
+      "start": 272.6,
+      "end": 275.08,
+      "text": "The colour of the wrapper is similar, as are the illustrations of the features.",
+      "blanks": [
+        {
+          "id": "t1s1-b025",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 18,
+          "charEnd": 25,
+          "answer": "wrapper",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b026",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 49,
+          "charEnd": 62,
+          "answer": "illustrations",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "audio": "audio/t1s1/025.mp3",
+      "start": 276.08,
+      "end": 280.66,
+      "text": "The chocolate company has been to court before to protect its popular chocolate treat.",
+      "blanks": []
+    },
+    {
+      "index": 26,
+      "audio": "audio/t1s1/026.mp3",
+      "start": 281.5,
+      "end": 287.42,
+      "text": "Last year, a German federal court said the shade of the gold wrapping was also protected.",
+      "blanks": []
+    }
+  ]
+}

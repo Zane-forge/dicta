@@ -1,0 +1,420 @@
+{
+  "id": "cet6y202412-t1-p1-q1-8",
+  "bookId": "cet6y202412",
+  "bookNumber": 202412,
+  "exam": "cet6",
+  "year": 2024,
+  "month": 12,
+  "variant": 1,
+  "materialType": "conversation",
+  "test": 1,
+  "part": 1,
+  "firstQuestion": 1,
+  "lastQuestion": 8,
+  "audio": "cet6y202412/audio/cet6y202412-t1-p1.mp3",
+  "durationSec": 413.28,
+  "blocks": [
+    {
+      "kind": "choice",
+      "firstQuestion": 1,
+      "lastQuestion": 4,
+      "instruction": "Conversation 1 · Questions 1–4",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 0,
+        "end": 212.96
+      },
+      "questions": [
+        {
+          "numbers": [
+            1
+          ],
+          "selectCount": 1,
+          "prompt": "What are the speakers most probably doing?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Preparing for a job interview."
+            },
+            {
+              "key": "B",
+              "text": "Writing a work report together."
+            },
+            {
+              "key": "C",
+              "text": "Going through a couple of issues the company faces."
+            },
+            {
+              "key": "D",
+              "text": "Discussing the woman's annual performance review."
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "clipStart": 1.84,
+          "clipEnd": 23.39,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 1.84,
+              "end": 23.39
+            }
+          ],
+          "transcript": "We'll go through the main points together now.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202412",
+              "sectionId": "t1s1",
+              "sentenceIndex": 5
+            }
+          ]
+        },
+        {
+          "numbers": [
+            2
+          ],
+          "selectCount": 1,
+          "prompt": "What does the woman say she appreciates?",
+          "options": [
+            {
+              "key": "A",
+              "text": "The overall culture of the company."
+            },
+            {
+              "key": "B",
+              "text": "The instruction from her supervisor."
+            },
+            {
+              "key": "C",
+              "text": "The honesty of the manager."
+            },
+            {
+              "key": "D",
+              "text": "The recognition of her merits."
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "clipStart": 44.48,
+          "clipEnd": 52.71,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 44.48,
+              "end": 52.71
+            }
+          ],
+          "transcript": "I appreciate the recognition.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202412",
+              "sectionId": "t1s1",
+              "sentenceIndex": 15
+            }
+          ]
+        },
+        {
+          "numbers": [
+            3
+          ],
+          "selectCount": 1,
+          "prompt": "What has given rise to some complaints about the woman?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Her inadequate language proficiency."
+            },
+            {
+              "key": "B",
+              "text": "Her inability to interact with colleagues properly."
+            },
+            {
+              "key": "C",
+              "text": "Her inappropriate behavior at company meetings."
+            },
+            {
+              "key": "D",
+              "text": "Her simplistic approach to dealing with others."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 77.2,
+          "clipEnd": 99.31,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 77.2,
+              "end": 99.31
+            }
+          ],
+          "transcript": "As you already know, over the last several months, there have been some complaints raised about your communication style.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202412",
+              "sectionId": "t1s1",
+              "sentenceIndex": 30
+            }
+          ]
+        },
+        {
+          "numbers": [
+            4
+          ],
+          "selectCount": 1,
+          "prompt": "Why doesn't the woman like to write long emails?",
+          "options": [
+            {
+              "key": "A",
+              "text": "To avoid offending the recipients."
+            },
+            {
+              "key": "B",
+              "text": "To show her unique writing style."
+            },
+            {
+              "key": "C",
+              "text": "To save time."
+            },
+            {
+              "key": "D",
+              "text": "To be frank."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 103.82,
+          "clipEnd": 117.62,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 103.82,
+              "end": 117.62
+            }
+          ],
+          "transcript": "Simply put, I don't like to write long emails, because, frankly, I think they're a waste of time.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202412",
+              "sectionId": "t1s1",
+              "sentenceIndex": 33
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "firstQuestion": 5,
+      "lastQuestion": 8,
+      "instruction": "Conversation 2 · Questions 5–8",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 212.96,
+        "end": 413.28
+      },
+      "questions": [
+        {
+          "numbers": [
+            5
+          ],
+          "selectCount": 1,
+          "prompt": "What does the woman say she has always wanted to do since childhood?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Provide medical service to the community."
+            },
+            {
+              "key": "B",
+              "text": "Make healthcare in her hometown the best."
+            },
+            {
+              "key": "C",
+              "text": "Obtain a doctoral degree in internal medicine."
+            },
+            {
+              "key": "D",
+              "text": "Have a profound impact on people around her."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 225.47,
+          "clipEnd": 233.83,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 225.47,
+              "end": 233.83
+            }
+          ],
+          "transcript": "As a child, I remember thinking how great it would be to serve the community and cure people!",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202412",
+              "sectionId": "t1s1",
+              "sentenceIndex": 42
+            }
+          ]
+        },
+        {
+          "numbers": [
+            6
+          ],
+          "selectCount": 1,
+          "prompt": "What do we learn about the woman's parents from the conversation?",
+          "options": [
+            {
+              "key": "A",
+              "text": "They have constantly urged her to study hard."
+            },
+            {
+              "key": "B",
+              "text": "They have worked hard to finance her education."
+            },
+            {
+              "key": "C",
+              "text": "They have tried to create a positive learning environment."
+            },
+            {
+              "key": "D",
+              "text": "They have pursued the family's dreams together with her."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 239.77,
+          "clipEnd": 247.31,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 239.77,
+              "end": 247.31
+            }
+          ],
+          "transcript": "They always pushed me to study hard.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202412",
+              "sectionId": "t1s1",
+              "sentenceIndex": 46
+            }
+          ]
+        },
+        {
+          "numbers": [
+            7
+          ],
+          "selectCount": 1,
+          "prompt": "Why does the woman say she wants to choose internal medicine as her specialty?",
+          "options": [
+            {
+              "key": "A",
+              "text": "It is a key medical branch conducive to realizing her dreams."
+            },
+            {
+              "key": "B",
+              "text": "It connects many other specialties with its broad coverage."
+            },
+            {
+              "key": "C",
+              "text": "It has a long history in the man's prestigious institution."
+            },
+            {
+              "key": "D",
+              "text": "It is a medical branch both of her parents specialize in."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 278.09,
+          "clipEnd": 285.93,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 278.09,
+              "end": 285.93
+            }
+          ],
+          "transcript": "But I find it the most intriguing, because it covers so much and ties together so many other specialties.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202412",
+              "sectionId": "t1s1",
+              "sentenceIndex": 56
+            }
+          ]
+        },
+        {
+          "numbers": [
+            8
+          ],
+          "selectCount": 1,
+          "prompt": "How does the man describe the woman's school grades?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Problematic."
+            },
+            {
+              "key": "B",
+              "text": "Competitive."
+            },
+            {
+              "key": "C",
+              "text": "Inconsistent."
+            },
+            {
+              "key": "D",
+              "text": "Trustworthy."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 314.69,
+          "clipEnd": 323.07,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 314.69,
+              "end": 323.07
+            }
+          ],
+          "transcript": "You do get top grades here and there, but you are not very… Shall we say \"consistent\"?",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202412",
+              "sectionId": "t1s1",
+              "sentenceIndex": 66
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

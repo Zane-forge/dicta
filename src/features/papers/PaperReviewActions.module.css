@@ -1,0 +1,20 @@
+.bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-xs);
+  padding-top: var(--space-xs);
+}
+
+.btn {
+  color: var(--text-secondary) !important;
+  font-size: var(--font-meta) !important;
+  padding-inline: var(--space-xs) !important;
+}
+
+.active {
+  color: var(--text-primary) !important;
+  font-size: var(--font-meta) !important;
+  font-weight: var(--notebook-label-weight) !important;
+  padding-inline: var(--space-xs) !important;
+}

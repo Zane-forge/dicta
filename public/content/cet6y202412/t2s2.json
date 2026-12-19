@@ -1,0 +1,455 @@
+{
+  "id": "t2s2",
+  "test": 2,
+  "section": 2,
+  "title": "Section B · 听力篇章",
+  "sentences": [
+    {
+      "index": 0,
+      "audio": "audio/t2s2/000.mp3",
+      "start": 2.06,
+      "end": 8.86,
+      "text": "Increased television time for young children has long been linked with poorer progress in some areas of development.",
+      "blanks": [
+        {
+          "id": "t2s2-b001",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 59,
+          "charEnd": 70,
+          "answer": "linked with",
+          "accepted": []
+        },
+        {
+          "id": "t2s2-b002",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 104,
+          "charEnd": 115,
+          "answer": "development",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "audio": "audio/t2s2/001.mp3",
+      "start": 10.12,
+      "end": 14.94,
+      "text": "One possible way to counter those negative effects is talking while watching the screen.",
+      "blanks": [
+        {
+          "id": "t2s2-b003",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 34,
+          "charEnd": 50,
+          "answer": "negative effects",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "audio": "audio/t2s2/002.mp3",
+      "start": 15.62,
+      "end": 28.14,
+      "text": "As a new study suggests, the more parents engaged in conversation with preschoolers during TV time, the more likely those children were to have higher curiosity levels when they reached kindergarten.",
+      "blanks": [
+        {
+          "id": "t2s2-b004",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 42,
+          "charEnd": 65,
+          "answer": "engaged in conversation",
+          "accepted": []
+        },
+        {
+          "id": "t2s2-b005",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 151,
+          "charEnd": 167,
+          "answer": "curiosity levels",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "audio": "audio/t2s2/003.mp3",
+      "start": 29.12,
+      "end": 33.8,
+      "text": "This was particularly true for children with socioeconomic disadvantages.",
+      "blanks": []
+    },
+    {
+      "index": 4,
+      "audio": "audio/t2s2/004.mp3",
+      "start": 35.72,
+      "end": 47.52,
+      "text": "\"Our findings reinforce the importance of parent conversation to promote early childhood development and curiosity,\" said lead author Prachi Shah at University of Michigan Health C.S.",
+      "blanks": []
+    },
+    {
+      "index": 5,
+      "audio": "audio/t2s2/005.mp3",
+      "start": 48.14,
+      "end": 49.74,
+      "text": "Mott Children's Hospital.",
+      "blanks": []
+    },
+    {
+      "index": 6,
+      "audio": "audio/t2s2/006.mp3",
+      "start": 50.98,
+      "end": 64.36,
+      "text": "Researchers assessed hours of daily television exposure and frequency of parent-screen-time conversation among 1,500 preschoolers, and then measured early childhood curiosity in kindergarten.",
+      "blanks": [
+        {
+          "id": "t2s2-b006",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 36,
+          "charEnd": 55,
+          "answer": "television exposure",
+          "accepted": []
+        },
+        {
+          "id": "t2s2-b007",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 60,
+          "charEnd": 69,
+          "answer": "frequency",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "audio": "audio/t2s2/007.mp3",
+      "start": 65.66,
+      "end": 83.4,
+      "text": "The study specifically focused on curiosity levels, which are associated with enhanced learning and higher academic achievement in reading and math at kindergarten, and behavioral-developmental benefits, especially for children from families with lower socioeconomic status.",
+      "blanks": [
+        {
+          "id": "t2s2-b008",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 107,
+          "charEnd": 127,
+          "answer": "academic achievement",
+          "accepted": []
+        },
+        {
+          "id": "t2s2-b009",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 253,
+          "charEnd": 273,
+          "answer": "socioeconomic status",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "audio": "audio/t2s2/008.mp3",
+      "start": 84.32,
+      "end": 98.76,
+      "text": "While many young children are now growing up with digital media exposure through mobile devices like tablets and phones, television remains a dominant screen activity, accounting for 72% of all screen time.",
+      "blanks": []
+    },
+    {
+      "index": 9,
+      "audio": "audio/t2s2/009.mp3",
+      "start": 99.86,
+      "end": 107.84,
+      "text": "TVs are in 98% of all homes, keeping television exposure a relevant developmental context in young children.",
+      "blanks": []
+    },
+    {
+      "index": 10,
+      "audio": "audio/t2s2/010.mp3",
+      "start": 109.1,
+      "end": 121.66,
+      "text": "Excessive media exposure, including television, can displace exploratory activities such as play and parent-child interactions, which are believed to be key to cultivating curiosity in kids.",
+      "blanks": [
+        {
+          "id": "t2s2-b010",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 10,
+          "charEnd": 24,
+          "answer": "media exposure",
+          "accepted": []
+        },
+        {
+          "id": "t2s2-b011",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 61,
+          "charEnd": 83,
+          "answer": "exploratory activities",
+          "accepted": []
+        },
+        {
+          "id": "t2s2-b012",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 160,
+          "charEnd": 181,
+          "answer": "cultivating curiosity",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "audio": "audio/t2s2/011.mp3",
+      "start": 123.0,
+      "end": 135.4,
+      "text": "\"Our findings suggest the importance of parents finding opportunities to foster conversational exchanges in daily routines with their young children—including while watching television,\" Shah said.",
+      "blanks": [
+        {
+          "id": "t2s2-b013",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 48,
+          "charEnd": 69,
+          "answer": "finding opportunities",
+          "accepted": []
+        },
+        {
+          "id": "t2s2-b014",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 108,
+          "charEnd": 122,
+          "answer": "daily routines",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "audio": "audio/t2s2/012.mp3",
+      "start": 201.4,
+      "end": 204.04,
+      "text": "Humans are aspirational goal-seeking beings.",
+      "blanks": []
+    },
+    {
+      "index": 13,
+      "audio": "audio/t2s2/013.mp3",
+      "start": 204.5,
+      "end": 208.2,
+      "text": "Each of us, according to research, has an inborn drive to acquire.",
+      "blanks": []
+    },
+    {
+      "index": 14,
+      "audio": "audio/t2s2/014.mp3",
+      "start": 208.86,
+      "end": 223.24,
+      "text": "The \"dark side\" of this drive to acquire is being mindlessly driven to possess more and more \"things\" and to socially compare our \"stuff\" with all the stuff other people have in their lives.",
+      "blanks": [
+        {
+          "id": "t2s2-b015",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 24,
+          "charEnd": 40,
+          "answer": "drive to acquire",
+          "accepted": []
+        },
+        {
+          "id": "t2s2-b016",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 109,
+          "charEnd": 125,
+          "answer": "socially compare",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "audio": "audio/t2s2/015.mp3",
+      "start": 223.14,
+      "end": 233.96,
+      "text": "So the question is, how do we ensure we tap into our drive to acquire in positive ways that will benefit our well-being?",
+      "blanks": []
+    },
+    {
+      "index": 16,
+      "audio": "audio/t2s2/016.mp3",
+      "start": 235.02,
+      "end": 238.88,
+      "text": "One way is to become more intentionally aspirational.",
+      "blanks": []
+    },
+    {
+      "index": 17,
+      "audio": "audio/t2s2/017.mp3",
+      "start": 239.78,
+      "end": 249.02,
+      "text": "To be intentionally aspirational includes consciously aspiring to be the person you need to be to succeed in your professional and personal life.",
+      "blanks": [
+        {
+          "id": "t2s2-b017",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 98,
+          "charEnd": 105,
+          "answer": "succeed",
+          "accepted": []
+        },
+        {
+          "id": "t2s2-b018",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 131,
+          "charEnd": 144,
+          "answer": "personal life",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "audio": "audio/t2s2/018.mp3",
+      "start": 249.02,
+      "end": 257.42,
+      "text": "It also includes consciously aspiring to acquire things in your life that will positively impact your sense of well-being.",
+      "blanks": []
+    },
+    {
+      "index": 19,
+      "audio": "audio/t2s2/019.mp3",
+      "start": 259.06,
+      "end": 272.04,
+      "text": "If you're not consciously, mindfully and intentionally harnessing this inborn drive to acquire, you might be mindlessly pursuing all the wrong things.",
+      "blanks": [
+        {
+          "id": "t2s2-b019",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 71,
+          "charEnd": 83,
+          "answer": "inborn drive",
+          "accepted": []
+        },
+        {
+          "id": "t2s2-b020",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 109,
+          "charEnd": 128,
+          "answer": "mindlessly pursuing",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "audio": "audio/t2s2/020.mp3",
+      "start": 272.88,
+      "end": 287.84,
+      "text": "While your intentional aspirational goals will include pursuit of acquiring things that will increase your sense of well-being, they ought to also include goals to help other people in your various life roles.",
+      "blanks": [
+        {
+          "id": "t2s2-b021",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 116,
+          "charEnd": 126,
+          "answer": "well-being",
+          "accepted": []
+        },
+        {
+          "id": "t2s2-b022",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 198,
+          "charEnd": 208,
+          "answer": "life roles",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "audio": "audio/t2s2/021.mp3",
+      "start": 288.96,
+      "end": 299.56,
+      "text": "Your intentional aspirational goals will also include striving to be your personal best—a person of \"good\" character, integrity, and trustworthiness.",
+      "blanks": [
+        {
+          "id": "t2s2-b023",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 54,
+          "charEnd": 62,
+          "answer": "striving",
+          "accepted": []
+        },
+        {
+          "id": "t2s2-b024",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 74,
+          "charEnd": 87,
+          "answer": "personal best",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "audio": "audio/t2s2/022.mp3",
+      "start": 301.94,
+      "end": 305.22,
+      "text": "Think about this from a practical, rather than theoretical viewpoint.",
+      "blanks": []
+    },
+    {
+      "index": 23,
+      "audio": "audio/t2s2/023.mp3",
+      "start": 306.56,
+      "end": 312.46,
+      "text": "If you're not pursuing intentional aspirational goals, you have nothing to strive for.",
+      "blanks": []
+    },
+    {
+      "index": 24,
+      "audio": "audio/t2s2/024.mp3",
+      "start": 313.16,
+      "end": 328.06,
+      "text": "If you have nothing to strive for, you're putting yourself in the dangerous position of simply drifting through life, and you will not be able to experience, live and enjoy all that life has to offer.",
+      "blanks": [
+        {
+          "id": "t2s2-b025",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 23,
+          "charEnd": 33,
+          "answer": "strive for",
+          "accepted": []
+        },
+        {
+          "id": "t2s2-b026",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 95,
+          "charEnd": 116,
+          "answer": "drifting through life",
+          "accepted": []
+        }
+      ]
+    }
+  ]
+}

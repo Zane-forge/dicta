@@ -1,0 +1,298 @@
+{
+  "id": "cam20-t1-p3-q21-30",
+  "bookId": "cam20",
+  "bookNumber": 20,
+  "test": 1,
+  "part": 3,
+  "firstQuestion": 21,
+  "lastQuestion": 30,
+  "audio": "cam20/audio/cam20-t1-p3.mp3",
+  "durationSec": 478.98,
+  "blocks": [
+    {
+      "kind": "choice",
+      "firstQuestion": 21,
+      "lastQuestion": 26,
+      "instruction": "Choose TWO letters, A–E.",
+      "questions": [
+        {
+          "numbers": [
+            21,
+            22
+          ],
+          "selectCount": 2,
+          "prompt": "Which TWO things do the students both believe are responsible for the increase in loneliness?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Social media"
+            },
+            {
+              "key": "B",
+              "text": "Smaller nuclear families"
+            },
+            {
+              "key": "C",
+              "text": "Urban design"
+            },
+            {
+              "key": "D",
+              "text": "Longer lifespans"
+            },
+            {
+              "key": "E",
+              "text": "A mobile workforce"
+            }
+          ],
+          "answers": [
+            "C",
+            "E"
+          ],
+          "clipStart": 111.11,
+          "clipEnd": 150.12,
+          "transcript": "I'd say loneliness has a lot to do with the way cities are designed [C] ... people are having to move around for work [E]",
+          "trapDetail": "Social media (A) is mentioned but dismissed as insufficient cause; consensus is reached on cities design (C) and moving for work (E).",
+          "distractors": [],
+          "clips": [
+            {
+              "label": "答案 C",
+              "start": 111.11,
+              "end": 115.28
+            },
+            {
+              "label": "答案 E",
+              "start": 140.06,
+              "end": 150.12
+            }
+          ]
+        },
+        {
+          "numbers": [
+            23,
+            24
+          ],
+          "selectCount": 2,
+          "prompt": "Which TWO health risks associated with loneliness do the students agree are based on solid evidence?",
+          "options": [
+            {
+              "key": "A",
+              "text": "A weakened immune system"
+            },
+            {
+              "key": "B",
+              "text": "Dementia"
+            },
+            {
+              "key": "C",
+              "text": "Cancer"
+            },
+            {
+              "key": "D",
+              "text": "Obesity"
+            },
+            {
+              "key": "E",
+              "text": "Cardiovascular disease"
+            }
+          ],
+          "answers": [
+            "A",
+            "C"
+          ],
+          "clipStart": 218.04,
+          "clipEnd": 254.9,
+          "transcript": "there's no doubt that loneliness contributes to a weakened immune system [A] ... study in Finland which showed loneliness increased the risk of cancer... supported by other studies [C]",
+          "trapDetail": "Cardiovascular/dementia may be mentioned in background, but the students explicitly agree on 'no doubt' (immune system) and 'supported by other studies' (cancer).",
+          "distractors": [],
+          "clips": [
+            {
+              "label": "答案 A",
+              "start": 218.04,
+              "end": 223.36
+            },
+            {
+              "label": "答案 C",
+              "start": 231.42,
+              "end": 254.9
+            }
+          ]
+        },
+        {
+          "numbers": [
+            25,
+            26
+          ],
+          "selectCount": 2,
+          "prompt": "Which TWO opinions do both the students express about the evolutionary theory of loneliness?",
+          "options": [
+            {
+              "key": "A",
+              "text": "It has little practical relevance."
+            },
+            {
+              "key": "B",
+              "text": "It needs further investigation."
+            },
+            {
+              "key": "C",
+              "text": "It is misleading."
+            },
+            {
+              "key": "D",
+              "text": "It should be more widely accepted."
+            },
+            {
+              "key": "E",
+              "text": "It is difficult to understand."
+            }
+          ],
+          "answers": [
+            "A",
+            "B"
+          ],
+          "clipStart": 261.28,
+          "clipEnd": 270.2,
+          "transcript": "More evidence is needed [B] ... And anyway, this theory's not really useful when it comes to solving the problem of loneliness today [A]",
+          "trapDetail": "'More evidence needed' = needs further investigation; 'not really useful to solve problem today' = little practical relevance.",
+          "distractors": [],
+          "clips": [
+            {
+              "label": "答案 B",
+              "start": 261.28,
+              "end": 263.12
+            },
+            {
+              "label": "答案 A",
+              "start": 262.52,
+              "end": 270.2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "firstQuestion": 27,
+      "lastQuestion": 30,
+      "instruction": "Choose the correct letter, A, B or C.",
+      "questions": [
+        {
+          "numbers": [
+            27
+          ],
+          "selectCount": 1,
+          "prompt": "When comparing loneliness to depression, the students",
+          "options": [
+            {
+              "key": "A",
+              "text": "Doubt that there will ever be a medical cure for loneliness."
+            },
+            {
+              "key": "B",
+              "text": "Claim that the link between loneliness and mental health is overstated."
+            },
+            {
+              "key": "C",
+              "text": "Suggest that treatment options for both conditions are similar."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 339.96,
+          "clipEnd": 346.12,
+          "transcript": "There's no available diagnosis or effective treatment and that's not likely to change",
+          "trapDetail": "'no effective treatment and that's not likely to change' = doubt there will ever be a medical cure.",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            28
+          ],
+          "selectCount": 1,
+          "prompt": "What do the students say about their questionnaire results?",
+          "options": [
+            {
+              "key": "A",
+              "text": "The sample size was too small."
+            },
+            {
+              "key": "B",
+              "text": "Some participants might have been dishonest."
+            },
+            {
+              "key": "C",
+              "text": "The questions were misinterpreted."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 364.24,
+          "clipEnd": 372.54,
+          "transcript": "a lot of students were probably too embarrassed to admit to it",
+          "trapDetail": "'too embarrassed to admit to it' means participants might have hidden the truth / been dishonest.",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            29
+          ],
+          "selectCount": 1,
+          "prompt": "What do the students think about communal gardens?",
+          "options": [
+            {
+              "key": "A",
+              "text": "They help strengthen social bonds."
+            },
+            {
+              "key": "B",
+              "text": "They are difficult to maintain."
+            },
+            {
+              "key": "C",
+              "text": "They appeal mainly to older residents."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 390.28,
+          "clipEnd": 396.58,
+          "transcript": "it must make people feel more connected with their community",
+          "trapDetail": "'feel more connected with community' = 'help strengthen social bonds'.",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            30
+          ],
+          "selectCount": 1,
+          "prompt": "The students conclude that individual differences in loneliness",
+          "options": [
+            {
+              "key": "A",
+              "text": "Are caused by childhood experiences."
+            },
+            {
+              "key": "B",
+              "text": "Can be easily changed."
+            },
+            {
+              "key": "C",
+              "text": "Are intriguing to observe."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 413.52,
+          "clipEnd": 419.5,
+          "transcript": "It's strange the way some people can't stand being by themselves while others love it",
+          "trapDetail": "'It's strange the way...' paraphrased as 'intriguing to observe'.",
+          "distractors": []
+        }
+      ]
+    }
+  ]
+}

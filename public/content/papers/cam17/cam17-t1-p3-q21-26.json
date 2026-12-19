@@ -1,0 +1,195 @@
+{
+  "id": "cam17-t1-p3-q21-26",
+  "bookId": "cam17",
+  "bookNumber": 17,
+  "test": 1,
+  "part": 3,
+  "firstQuestion": 21,
+  "lastQuestion": 26,
+  "audio": "cam17/audio/cam17-t1-p3.mp3",
+  "durationSec": 444.26,
+  "blocks": [
+    {
+      "kind": "choice",
+      "firstQuestion": 21,
+      "lastQuestion": 26,
+      "instruction": "Choose the correct letter, A, B or C.",
+      "questions": [
+        {
+          "numbers": [
+            21
+          ],
+          "selectCount": 1,
+          "prompt": "What problem did both Diana and Tim have when arranging their work experience?",
+          "options": [
+            {
+              "key": "A",
+              "text": "making initial contact with suitable farms"
+            },
+            {
+              "key": "B",
+              "text": "organising transport to and from the farm"
+            },
+            {
+              "key": "C",
+              "text": "finding a placement for the required length of time"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 74.86,
+          "clipEnd": 79.9,
+          "transcript": "My farm was great, but arranging the work experience was hard... getting in touch with farmers initially",
+          "trapDetail": "'getting in touch with farmers initially was hard' = 'making initial contact with suitable farms' (A).",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            22
+          ],
+          "selectCount": 1,
+          "prompt": "Tim was pleased to be able to help",
+          "options": [
+            {
+              "key": "A",
+              "text": "a lamb that had a broken leg."
+            },
+            {
+              "key": "B",
+              "text": "a sheep that was having difficulty giving birth."
+            },
+            {
+              "key": "C",
+              "text": "a newly born lamb that was having trouble feeding."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 115.35,
+          "clipEnd": 118.91,
+          "transcript": "up most of one night helping a sheep deliver a lamb",
+          "trapDetail": "'helping a sheep deliver a lamb' = 'sheep having difficulty giving birth' (B).",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            23
+          ],
+          "selectCount": 1,
+          "prompt": "Diana says the sheep on her farm",
+          "options": [
+            {
+              "key": "A",
+              "text": "were of various different varieties."
+            },
+            {
+              "key": "B",
+              "text": "were mainly reared for their meat."
+            },
+            {
+              "key": "C",
+              "text": "had better quality wool than sheep on the hills."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 157.83,
+          "clipEnd": 161.73,
+          "transcript": "So were they bred for their meat? Yes",
+          "trapDetail": "'bred for their meat' = 'reared for their meat' (B).",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            24
+          ],
+          "selectCount": 1,
+          "prompt": "What did the students learn about adding supplements to chicken feed?",
+          "options": [
+            {
+              "key": "A",
+              "text": "These should only be given if specially needed."
+            },
+            {
+              "key": "B",
+              "text": "It is worth paying extra for the most effective ones."
+            },
+            {
+              "key": "C",
+              "text": "The amount given at one time should be limited."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 191.19,
+          "clipEnd": 202.25,
+          "transcript": "didn't give them as a matter of routine, just at times when the chickens seemed to particularly require them",
+          "trapDetail": "'not routine, only when particularly required' = 'only given if specially needed' (A).",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            25
+          ],
+          "selectCount": 1,
+          "prompt": "What happened when Diana was working with dairy cows?",
+          "options": [
+            {
+              "key": "A",
+              "text": "She identified some cows incorrectly."
+            },
+            {
+              "key": "B",
+              "text": "She accidentally threw some milk away."
+            },
+            {
+              "key": "C",
+              "text": "She made a mistake when storing milk."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 225.05,
+          "clipEnd": 244.31,
+          "transcript": "poured some milk from the wrong cow in with the milk for humans, so the whole lot had to be thrown away",
+          "trapDetail": "'poured into wrong storage tank' = 'made a mistake when storing milk' (C).",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            26
+          ],
+          "selectCount": 1,
+          "prompt": "What did both farmers mention about vets and farming?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Vets are failing to cope with some aspects of animal health."
+            },
+            {
+              "key": "B",
+              "text": "There needs to be a fundamental change in the training of vets."
+            },
+            {
+              "key": "C",
+              "text": "Some jobs could be done by the farmer rather than by a vet."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 262.53,
+          "clipEnd": 269.87,
+          "transcript": "some of the stuff the vets do, like minor operations, he'd be quite capable of doing himself",
+          "trapDetail": "'farmer capable of doing operations himself' = 'jobs done by farmer rather than vet' (C).",
+          "distractors": []
+        }
+      ]
+    }
+  ]
+}

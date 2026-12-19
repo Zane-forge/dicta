@@ -1,0 +1,543 @@
+{
+  "id": "t2s4",
+  "test": 2,
+  "section": 4,
+  "title": "The Icelandic language",
+  "sentences": [
+    {
+      "index": 0,
+      "audio": "audio/t2s4/000.mp3",
+      "start": 74.8,
+      "end": 77.86,
+      "text": "Right, everyone, let's make a start.",
+      "blanks": []
+    },
+    {
+      "index": 1,
+      "audio": "audio/t2s4/001.mp3",
+      "start": 77.86,
+      "end": 96.04,
+      "text": "Over the past few sessions, we've been considering the reasons why some world languages are in decline, and today I'm going to introduce another factor that affects languages, and the speakers of those languages, and that's technology and, in particular, digital technology.",
+      "blanks": [
+        {
+          "id": "t2s4-b001",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 92,
+          "charEnd": 102,
+          "answer": "in decline",
+          "accepted": []
+        },
+        {
+          "id": "t2s4-b002",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 255,
+          "charEnd": 273,
+          "answer": "digital technology",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "audio": "audio/t2s4/002.mp3",
+      "start": 96.04,
+      "end": 110.8,
+      "text": "In order to illustrate its effect, I'm going to focus on the Icelandic language, which is spoken by around 321,000 people, most of whom live in Iceland – an island in the North Atlantic Ocean.",
+      "blanks": [
+        {
+          "id": "t2s4-b003",
+          "kind": "keypoint",
+          "questionNo": 31,
+          "charStart": 107,
+          "charEnd": 114,
+          "answer": "321,000",
+          "accepted": [
+            "321000",
+            "321 thousand"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "audio": "audio/t2s4/003.mp3",
+      "start": 110.8,
+      "end": 116.25,
+      "text": "The problem for this language is not the number of speakers – even though this number is small.",
+      "blanks": []
+    },
+    {
+      "index": 4,
+      "audio": "audio/t2s4/004.mp3",
+      "start": 116.25,
+      "end": 121.28,
+      "text": "Nor is it about losing words to other languages, such as English.",
+      "blanks": []
+    },
+    {
+      "index": 5,
+      "audio": "audio/t2s4/005.mp3",
+      "start": 121.28,
+      "end": 133.77,
+      "text": "In fact, the vocabulary of Icelandic is continually increasing because when speakers need a new word for something, they tend to create one, rather than borrowing from another language.",
+      "blanks": [
+        {
+          "id": "t2s4-b004",
+          "kind": "keypoint",
+          "questionNo": 32,
+          "charStart": 13,
+          "charEnd": 23,
+          "answer": "vocabulary",
+          "accepted": []
+        },
+        {
+          "id": "t2s4-b005",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 121,
+          "charEnd": 128,
+          "answer": "tend to",
+          "accepted": []
+        },
+        {
+          "id": "t2s4-b006",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 153,
+          "charEnd": 167,
+          "answer": "borrowing from",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "audio": "audio/t2s4/006.mp3",
+      "start": 133.77,
+      "end": 146.77,
+      "text": "All this makes Icelandic quite a special language – it's changed very little in the past millennium, yet it can handle twenty-first-century concepts related to the use of computers and digital technology.",
+      "blanks": []
+    },
+    {
+      "index": 7,
+      "audio": "audio/t2s4/007.mp3",
+      "start": 146.77,
+      "end": 155.54,
+      "text": "Take, for example, the word for web browser … this is vafri in Icelandic, which comes from the verb 'to wander'.",
+      "blanks": [
+        {
+          "id": "t2s4-b007",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 32,
+          "charEnd": 43,
+          "answer": "web browser",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "audio": "audio/t2s4/008.mp3",
+      "start": 155.54,
+      "end": 161.71,
+      "text": "I can't think of a more appropriate term because that's exactly what you do mentally when you browse the internet.",
+      "blanks": [
+        {
+          "id": "t2s4-b008",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 94,
+          "charEnd": 113,
+          "answer": "browse the internet",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "audio": "audio/t2s4/009.mp3",
+      "start": 161.71,
+      "end": 166.25,
+      "text": "Then there's an Icelandic word for podcast – which is too hard to pronounce!",
+      "blanks": [
+        {
+          "id": "t2s4-b009",
+          "kind": "keypoint",
+          "questionNo": 33,
+          "charStart": 35,
+          "charEnd": 42,
+          "answer": "podcast",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "audio": "audio/t2s4/010.mp3",
+      "start": 166.25,
+      "end": 179.77,
+      "text": "And so on. Icelandic, then, is alive and growing, but – and it's a big but – young Icelanders spend a great deal of time in the digital world and this world is predominantly English.",
+      "blanks": [
+        {
+          "id": "t2s4-b010",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 160,
+          "charEnd": 173,
+          "answer": "predominantly",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "audio": "audio/t2s4/011.mp3",
+      "start": 179.77,
+      "end": 194.83,
+      "text": "Think about smartphones. They didn't even exist until comparatively recently, but today young people use them all the time to read books, watch TV or films, play games, listen to music, and so on.",
+      "blanks": [
+        {
+          "id": "t2s4-b011",
+          "kind": "keypoint",
+          "questionNo": 34,
+          "charStart": 12,
+          "charEnd": 23,
+          "answer": "smartphones",
+          "accepted": [
+            "smartphone"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "audio": "audio/t2s4/012.mp3",
+      "start": 194.83,
+      "end": 208.07,
+      "text": "Obviously, this is a good thing in many respects because it promotes their bilingual skills, but the extent of the influence of English in the virtual world is staggering and it's all happening really fast.",
+      "blanks": [
+        {
+          "id": "t2s4-b012",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 32,
+          "charEnd": 48,
+          "answer": "in many respects",
+          "accepted": []
+        },
+        {
+          "id": "t2s4-b013",
+          "kind": "keypoint",
+          "questionNo": 35,
+          "charStart": 75,
+          "charEnd": 84,
+          "answer": "bilingual",
+          "accepted": []
+        },
+        {
+          "id": "t2s4-b014",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 143,
+          "charEnd": 156,
+          "answer": "virtual world",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "audio": "audio/t2s4/013.mp3",
+      "start": 208.07,
+      "end": 214.89,
+      "text": "For their parents and grandparents, the change is less concerning because they already have their native-speaker skills in Icelandic.",
+      "blanks": []
+    },
+    {
+      "index": 14,
+      "audio": "audio/t2s4/014.mp3",
+      "start": 214.89,
+      "end": 220.8,
+      "text": "But for young speakers – well, the outcome is a little troubling.",
+      "blanks": []
+    },
+    {
+      "index": 15,
+      "audio": "audio/t2s4/015.mp3",
+      "start": 220.8,
+      "end": 238.88,
+      "text": "For example, teachers have found that playground conversations in Icelandic secondary schools can be conducted entirely in English, while teachers of much younger children have reported situations where their classes find it easier to say what is in a picture using English, rather than Icelandic.",
+      "blanks": [
+        {
+          "id": "t2s4-b015",
+          "kind": "keypoint",
+          "questionNo": 36,
+          "charStart": 38,
+          "charEnd": 48,
+          "answer": "playground",
+          "accepted": []
+        },
+        {
+          "id": "t2s4-b016",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 76,
+          "charEnd": 93,
+          "answer": "secondary schools",
+          "accepted": []
+        },
+        {
+          "id": "t2s4-b017",
+          "kind": "keypoint",
+          "questionNo": 37,
+          "charStart": 252,
+          "charEnd": 259,
+          "answer": "picture",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "audio": "audio/t2s4/016.mp3",
+      "start": 238.88,
+      "end": 249.64,
+      "text": "The very real and worrying consequence of all this is that the young generation in Iceland is at risk of losing its mother tongue.",
+      "blanks": [
+        {
+          "id": "t2s4-b018",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 94,
+          "charEnd": 104,
+          "answer": "at risk of",
+          "accepted": []
+        },
+        {
+          "id": "t2s4-b019",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 116,
+          "charEnd": 129,
+          "answer": "mother tongue",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "audio": "audio/t2s4/017.mp3",
+      "start": 249.64,
+      "end": 270.66,
+      "text": "Of course, this is happening to other European languages too, but while internet companies might be willing to offer, say, French options in their systems, it's much harder for them to justify the expense of doing the same for a language that has a population the size of a French town, such as Nice.",
+      "blanks": [
+        {
+          "id": "t2s4-b020",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 185,
+          "charEnd": 204,
+          "answer": "justify the expense",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "audio": "audio/t2s4/018.mp3",
+      "start": 270.66,
+      "end": 277.76,
+      "text": "The other drawback of Icelandic is the grammar, which is significantly more complex than in most languages.",
+      "blanks": [
+        {
+          "id": "t2s4-b021",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 10,
+          "charEnd": 18,
+          "answer": "drawback",
+          "accepted": []
+        },
+        {
+          "id": "t2s4-b022",
+          "kind": "keypoint",
+          "questionNo": 38,
+          "charStart": 39,
+          "charEnd": 46,
+          "answer": "grammar",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "audio": "audio/t2s4/019.mp3",
+      "start": 277.76,
+      "end": 282.35,
+      "text": "At the moment, the tech giants are simply not interested in tackling this.",
+      "blanks": [
+        {
+          "id": "t2s4-b023",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 19,
+          "charEnd": 30,
+          "answer": "tech giants",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "audio": "audio/t2s4/020.mp3",
+      "start": 282.35,
+      "end": 287.28,
+      "text": "So, what is the Icelandic government doing about this?",
+      "blanks": []
+    },
+    {
+      "index": 21,
+      "audio": "audio/t2s4/021.mp3",
+      "start": 287.28,
+      "end": 302.59,
+      "text": "Well, large sums of money are being allocated to a language technology fund that it is hoped will lead to the development of Icelandic sourced apps and other social media and digital systems, but clearly this is going to be an uphill struggle.",
+      "blanks": [
+        {
+          "id": "t2s4-b024",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 36,
+          "charEnd": 48,
+          "answer": "allocated to",
+          "accepted": []
+        },
+        {
+          "id": "t2s4-b025",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 158,
+          "charEnd": 170,
+          "answer": "social media",
+          "accepted": []
+        },
+        {
+          "id": "t2s4-b026",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 227,
+          "charEnd": 242,
+          "answer": "uphill struggle",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "audio": "audio/t2s4/022.mp3",
+      "start": 302.59,
+      "end": 309.38,
+      "text": "On the positive side, they know that Icelandic is still the official language of education and government.",
+      "blanks": [
+        {
+          "id": "t2s4-b027",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 60,
+          "charEnd": 77,
+          "answer": "official language",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "audio": "audio/t2s4/023.mp3",
+      "start": 309.38,
+      "end": 319.22,
+      "text": "It has survived for well over a thousand years and the experts predict that its future in this nation state is sound and will continue to be so.",
+      "blanks": []
+    },
+    {
+      "index": 24,
+      "audio": "audio/t2s4/024.mp3",
+      "start": 319.22,
+      "end": 325.73,
+      "text": "However, there's no doubt that it's becoming an inevitable second choice in young people's lives.",
+      "blanks": []
+    },
+    {
+      "index": 25,
+      "audio": "audio/t2s4/025.mp3",
+      "start": 325.73,
+      "end": 336.52,
+      "text": "This raises important questions. When you consider how much of the past is tied up in a language, will young Icelanders lose their sense of their own identity?",
+      "blanks": [
+        {
+          "id": "t2s4-b028",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 5,
+          "charEnd": 31,
+          "answer": "raises important questions",
+          "accepted": []
+        },
+        {
+          "id": "t2s4-b029",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 75,
+          "charEnd": 85,
+          "answer": "tied up in",
+          "accepted": []
+        },
+        {
+          "id": "t2s4-b030",
+          "kind": "keypoint",
+          "questionNo": 39,
+          "charStart": 150,
+          "charEnd": 158,
+          "answer": "identity",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "audio": "audio/t2s4/026.mp3",
+      "start": 336.52,
+      "end": 340.36,
+      "text": "Another issue that concerns the government of Iceland is this.",
+      "blanks": []
+    },
+    {
+      "index": 27,
+      "audio": "audio/t2s4/027.mp3",
+      "start": 340.36,
+      "end": 349.68,
+      "text": "If children are learning two languages through different routes, neither of which they are fully fluent in, will they be able to express themselves properly?",
+      "blanks": [
+        {
+          "id": "t2s4-b031",
+          "kind": "keypoint",
+          "questionNo": 40,
+          "charStart": 97,
+          "charEnd": 103,
+          "answer": "fluent",
+          "accepted": []
+        },
+        {
+          "id": "t2s4-b032",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 129,
+          "charEnd": 147,
+          "answer": "express themselves",
+          "accepted": []
+        }
+      ]
+    }
+  ]
+}

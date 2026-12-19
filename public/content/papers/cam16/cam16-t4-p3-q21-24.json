@@ -1,0 +1,123 @@
+{
+  "id": "cam16-t4-p3-q21-24",
+  "bookId": "cam16",
+  "bookNumber": 16,
+  "test": 4,
+  "part": 3,
+  "firstQuestion": 21,
+  "lastQuestion": 24,
+  "audio": "cam16/audio/cam16-t4-p3.mp3",
+  "durationSec": 408.35,
+  "blocks": [
+    {
+      "kind": "choice",
+      "firstQuestion": 21,
+      "lastQuestion": 24,
+      "instruction": "Choose TWO letters, A–E.",
+      "questions": [
+        {
+          "numbers": [
+            21,
+            22
+          ],
+          "selectCount": 2,
+          "prompt": "Which TWO benefits of city bike-sharing schemes do the students agree are most important?",
+          "options": [
+            {
+              "key": "A",
+              "text": "reducing noise pollution"
+            },
+            {
+              "key": "B",
+              "text": "reducing traffic congestion"
+            },
+            {
+              "key": "C",
+              "text": "improving air quality"
+            },
+            {
+              "key": "D",
+              "text": "encouraging health and fitness"
+            },
+            {
+              "key": "E",
+              "text": "making cycling affordable"
+            }
+          ],
+          "answers": [
+            "B",
+            "C"
+          ],
+          "clipStart": 89.28,
+          "clipEnd": 105.34,
+          "transcript": "reduced emissions on air pollution [C] ... helped to cut the number of cars on the road significantly [B]",
+          "trapDetail": "'air pollution reduction' = improving air quality (C); 'cut cars on road' = reducing traffic congestion (B).",
+          "distractors": [],
+          "clips": [
+            {
+              "label": "答案 C",
+              "start": 89.28,
+              "end": 96.32
+            },
+            {
+              "label": "答案 B",
+              "start": 96.18,
+              "end": 105.34
+            }
+          ]
+        },
+        {
+          "numbers": [
+            23,
+            24
+          ],
+          "selectCount": 2,
+          "prompt": "Which TWO things do the students think are necessary for successful bike-sharing schemes?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Bikes should have a GPS system."
+            },
+            {
+              "key": "B",
+              "text": "The app should be easy to use."
+            },
+            {
+              "key": "C",
+              "text": "Public awareness should be raised."
+            },
+            {
+              "key": "D",
+              "text": "Only one scheme should be available."
+            },
+            {
+              "key": "E",
+              "text": "There should be a large network of cycle lanes."
+            }
+          ],
+          "answers": [
+            "B",
+            "C"
+          ],
+          "clipStart": 133.36,
+          "clipEnd": 182.44,
+          "transcript": "fully functional app – so people can make payments and book bikes easily [B] ... having a big publicity campaign [C]",
+          "trapDetail": "'easy to book via app' = app easy to use (B); 'publicity campaign' = public awareness raised (C).",
+          "distractors": [],
+          "clips": [
+            {
+              "label": "答案 B",
+              "start": 133.36,
+              "end": 142.76
+            },
+            {
+              "label": "答案 C",
+              "start": 178.18,
+              "end": 182.44
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

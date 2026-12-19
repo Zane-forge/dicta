@@ -1,0 +1,629 @@
+{
+  "id": "t1s3",
+  "test": 1,
+  "section": 3,
+  "title": "What problem did both Diana and Tim have when arranging t...",
+  "sentences": [
+    {
+      "index": 0,
+      "audio": "audio/t1s3/000.mp3",
+      "start": 68.45,
+      "end": 73.59,
+      "text": "So, Tim, we have to do a short summary of our work experience on a farm.",
+      "blanks": [
+        {
+          "id": "t1s3-b001",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 46,
+          "charEnd": 61,
+          "answer": "work experience",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "audio": "audio/t1s3/001.mp3",
+      "start": 73.59,
+      "end": 89.46,
+      "text": "Right. My farm was great, but arranging the work experience was hard. One problem was it was miles away and I don't drive. And also, I'd really wanted a placement for a month, but I could only get one for two weeks.",
+      "blanks": [
+        {
+          "id": "t1s3-b002",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 93,
+          "charEnd": 103,
+          "answer": "miles away",
+          "accepted": []
+        },
+        {
+          "id": "t1s3-b003",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 153,
+          "charEnd": 162,
+          "answer": "placement",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "audio": "audio/t1s3/002.mp3",
+      "start": 90.0,
+      "end": 100.04,
+      "text": "I was lucky, the farmer let me stay on the farm so I didn't have to travel. But finding the right sort of farm to apply to wasn't easy.",
+      "blanks": []
+    },
+    {
+      "index": 3,
+      "audio": "audio/t1s3/003.mp3",
+      "start": 100.62,
+      "end": 107.06,
+      "text": "No, they don't seem to have websites, do they. I found mine through a friend of my mother's, but it wasn't easy.",
+      "blanks": []
+    },
+    {
+      "index": 4,
+      "audio": "audio/t1s3/004.mp3",
+      "start": 107.46,
+      "end": 108.49,
+      "text": "No.",
+      "blanks": []
+    },
+    {
+      "index": 5,
+      "audio": "audio/t1s3/005.mp3",
+      "start": 108.49,
+      "end": 118.56,
+      "text": "My farm was mostly livestock, especially sheep. I really enjoyed helping out with them. I was up most of one night helping a sheep deliver a lamb …",
+      "blanks": [
+        {
+          "id": "t1s3-b004",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 19,
+          "charEnd": 28,
+          "answer": "livestock",
+          "accepted": []
+        },
+        {
+          "id": "t1s3-b005",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 65,
+          "charEnd": 76,
+          "answer": "helping out",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "audio": "audio/t1s3/006.mp3",
+      "start": 118.94,
+      "end": 119.74,
+      "text": "On your own?",
+      "blanks": []
+    },
+    {
+      "index": 7,
+      "audio": "audio/t1s3/007.mp3",
+      "start": 119.94,
+      "end": 127.41,
+      "text": "No, the farmer was there, and he told me what to do. It wasn't a straightforward birth, but I managed.",
+      "blanks": [
+        {
+          "id": "t1s3-b006",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 65,
+          "charEnd": 80,
+          "answer": "straightforward",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "audio": "audio/t1s3/008.mp3",
+      "start": 127.41,
+      "end": 135.3,
+      "text": "It was a great feeling to see the lamb stagger to its feet and start feeding almost straightaway, and to know that it was OK.",
+      "blanks": []
+    },
+    {
+      "index": 9,
+      "audio": "audio/t1s3/009.mp3",
+      "start": 135.3,
+      "end": 136.16,
+      "text": "Mm.",
+      "blanks": []
+    },
+    {
+      "index": 10,
+      "audio": "audio/t1s3/010.mp3",
+      "start": 136.16,
+      "end": 146.18,
+      "text": "Then another time a lamb had broken its leg, and they got the vet in to set it, and he talked me through what he was doing. That was really useful.",
+      "blanks": [
+        {
+          "id": "t1s3-b007",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 87,
+          "charEnd": 104,
+          "answer": "talked me through",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "audio": "audio/t1s3/011.mp3",
+      "start": 146.5,
+      "end": 157.5,
+      "text": "Yes, my farm had sheep too. The farm was in a valley and they had a lowland breed called Suffolks, although the farmer said they'd had other breeds in the past.",
+      "blanks": [
+        {
+          "id": "t1s3-b008",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 46,
+          "charEnd": 52,
+          "answer": "valley",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "audio": "audio/t1s3/012.mp3",
+      "start": 158.08,
+      "end": 159.94,
+      "text": "So were they bred for their meat?",
+      "blanks": []
+    },
+    {
+      "index": 13,
+      "audio": "audio/t1s3/013.mp3",
+      "start": 160.38,
+      "end": 164.16,
+      "text": "Mostly, yes. They're quite big and solid.",
+      "blanks": []
+    },
+    {
+      "index": 14,
+      "audio": "audio/t1s3/014.mp3",
+      "start": 164.16,
+      "end": 169.22,
+      "text": "My farm was up in the hills and they had a different breed of sheep, they were Cheviots.",
+      "blanks": [
+        {
+          "id": "t1s3-b009",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 53,
+          "charEnd": 67,
+          "answer": "breed of sheep",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "audio": "audio/t1s3/015.mp3",
+      "start": 169.62,
+      "end": 173.12,
+      "text": "Oh, I heard their wool's really sought after.",
+      "blanks": [
+        {
+          "id": "t1s3-b010",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 32,
+          "charEnd": 44,
+          "answer": "sought after",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "audio": "audio/t1s3/016.mp3",
+      "start": 173.36,
+      "end": 176.48,
+      "text": "Yes. It's very hardwearing and they use it for carpets.",
+      "blanks": []
+    },
+    {
+      "index": 17,
+      "audio": "audio/t1s3/017.mp3",
+      "start": 176.74,
+      "end": 177.46,
+      "text": "Right.",
+      "blanks": []
+    },
+    {
+      "index": 18,
+      "audio": "audio/t1s3/018.mp3",
+      "start": 177.46,
+      "end": 186.86,
+      "text": "I was interested in the amount of supplements they add to animals' feed nowadays. Like, even the chickens got extra vitamins and electrolytes in their feed.",
+      "blanks": [
+        {
+          "id": "t1s3-b011",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 34,
+          "charEnd": 45,
+          "answer": "supplements",
+          "accepted": []
+        },
+        {
+          "id": "t1s3-b012",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 110,
+          "charEnd": 124,
+          "answer": "extra vitamins",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "audio": "audio/t1s3/019.mp3",
+      "start": 187.16,
+      "end": 201.9,
+      "text": "Yes, I found that too. And they're not cheap. But my farmer said some are overpriced for what they are. And he didn't give them as a matter of routine, just at times when the chickens seemed to particularly require them.",
+      "blanks": [
+        {
+          "id": "t1s3-b013",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 74,
+          "charEnd": 84,
+          "answer": "overpriced",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "audio": "audio/t1s3/020.mp3",
+      "start": 202.12,
+      "end": 212.14,
+      "text": "Yes, mine said the same. He said certain breeds of chickens might need more supplements than the others, but the cheap and expensive ones are all basically the same.",
+      "blanks": []
+    },
+    {
+      "index": 21,
+      "audio": "audio/t1s3/021.mp3",
+      "start": 212.14,
+      "end": 213.08,
+      "text": "Mm.",
+      "blanks": []
+    },
+    {
+      "index": 22,
+      "audio": "audio/t1s3/022.mp3",
+      "start": 213.08,
+      "end": 216.46,
+      "text": "So did your farm have any other livestock, Diana?",
+      "blanks": []
+    },
+    {
+      "index": 23,
+      "audio": "audio/t1s3/023.mp3",
+      "start": 217.02,
+      "end": 239.58,
+      "text": "Yes, dairy cows. I made a really embarrassing mistake when I was working in the milk shed. Some cows had been treated with antibiotics, so their milk wasn't suitable for human consumption, and it had to be put in a separate container.",
+      "blanks": [
+        {
+          "id": "t1s3-b014",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 5,
+          "charEnd": 15,
+          "answer": "dairy cows",
+          "accepted": []
+        },
+        {
+          "id": "t1s3-b015",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 123,
+          "charEnd": 134,
+          "answer": "antibiotics",
+          "accepted": []
+        },
+        {
+          "id": "t1s3-b016",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 170,
+          "charEnd": 187,
+          "answer": "human consumption",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "audio": "audio/t1s3/024.mp3",
+      "start": 239.58,
+      "end": 247.04,
+      "text": "But I got mixed up, and I poured some milk from the wrong cow in with the milk for humans, so the whole lot had to be thrown away. The farmer wasn't too happy with me.",
+      "blanks": [
+        {
+          "id": "t1s3-b017",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 118,
+          "charEnd": 129,
+          "answer": "thrown away",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "audio": "audio/t1s3/025.mp3",
+      "start": 247.54,
+      "end": 260.17,
+      "text": "I asked my farmer how much he depended on the vet to deal with health problems. I'd read reports that the livestock's health is being affected as farmers are under pressure to increase production.",
+      "blanks": [
+        {
+          "id": "t1s3-b018",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 158,
+          "charEnd": 172,
+          "answer": "under pressure",
+          "accepted": []
+        },
+        {
+          "id": "t1s3-b019",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 176,
+          "charEnd": 195,
+          "answer": "increase production",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "audio": "audio/t1s3/026.mp3",
+      "start": 260.17,
+      "end": 269.52,
+      "text": "Well, he didn't agree with that, but he said that actually some of the stuff the vets do, like minor operations, he'd be quite capable of doing himself.",
+      "blanks": [
+        {
+          "id": "t1s3-b020",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 95,
+          "charEnd": 111,
+          "answer": "minor operations",
+          "accepted": []
+        },
+        {
+          "id": "t1s3-b021",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 127,
+          "charEnd": 137,
+          "answer": "capable of",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "audio": "audio/t1s3/027.mp3",
+      "start": 269.98,
+      "end": 275.76,
+      "text": "Yeah. My farmer said the same. But he reckons vets' skills are still needed.",
+      "blanks": []
+    },
+    {
+      "index": 28,
+      "audio": "audio/t1s3/028.mp3",
+      "start": 306.27,
+      "end": 321.57,
+      "text": "Now we've got to give a bit of feedback about last term's modules – just short comments, apparently. Shall we do that now?",
+      "blanks": [
+        {
+          "id": "t1s3-b022",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 31,
+          "charEnd": 39,
+          "answer": "feedback",
+          "accepted": []
+        },
+        {
+          "id": "t1s3-b023",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 58,
+          "charEnd": 65,
+          "answer": "modules",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "audio": "audio/t1s3/029.mp3",
+      "start": 321.87,
+      "end": 324.87,
+      "text": "OK. So medical terminology.",
+      "blanks": [
+        {
+          "id": "t1s3-b024",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 7,
+          "charEnd": 26,
+          "answer": "medical terminology",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "audio": "audio/t1s3/030.mp3",
+      "start": 324.87,
+      "end": 333.91,
+      "text": "Well, my heart sank when I saw that, especially right at the beginning of the course. And I did struggle with it.",
+      "blanks": [
+        {
+          "id": "t1s3-b025",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 9,
+          "charEnd": 19,
+          "answer": "heart sank",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "audio": "audio/t1s3/031.mp3",
+      "start": 333.91,
+      "end": 341.89,
+      "text": "I'd thought it'd be hard, but actually I found it all quite straightforward. What did you think about diet and nutrition?",
+      "blanks": [
+        {
+          "id": "t1s3-b026",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 102,
+          "charEnd": 120,
+          "answer": "diet and nutrition",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "audio": "audio/t1s3/032.mp3",
+      "start": 341.89,
+      "end": 343.66,
+      "text": "OK, I suppose.",
+      "blanks": []
+    },
+    {
+      "index": 33,
+      "audio": "audio/t1s3/033.mp3",
+      "start": 343.66,
+      "end": 356.22,
+      "text": "Do you remember what they told us about pet food and the fact that there's such limited checking into whether or not it's contaminated? I mean in comparison with the checks on food for humans – I thought that was terrible.",
+      "blanks": [
+        {
+          "id": "t1s3-b027",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 122,
+          "charEnd": 134,
+          "answer": "contaminated",
+          "accepted": []
+        },
+        {
+          "id": "t1s3-b028",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 143,
+          "charEnd": 161,
+          "answer": "in comparison with",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 34,
+      "audio": "audio/t1s3/034.mp3",
+      "start": 356.22,
+      "end": 369.8,
+      "text": "Mm. I think the module that really impressed me was the animal disease one, when we looked at domesticated animals in different parts of the world, like camels and water buffalo and alpaca.",
+      "blanks": [
+        {
+          "id": "t1s3-b029",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 94,
+          "charEnd": 114,
+          "answer": "domesticated animals",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 35,
+      "audio": "audio/t1s3/035.mp3",
+      "start": 370.32,
+      "end": 377.92,
+      "text": "The economies of so many countries depend on these, but scientists don't know much about the diseases that affect them.",
+      "blanks": []
+    },
+    {
+      "index": 36,
+      "audio": "audio/t1s3/036.mp3",
+      "start": 378.14,
+      "end": 385.57,
+      "text": "Yes, I thought they'd know a lot about ways of controlling and eradicating those diseases, but that's not the case at all.",
+      "blanks": []
+    },
+    {
+      "index": 37,
+      "audio": "audio/t1s3/037.mp3",
+      "start": 385.57,
+      "end": 394.92,
+      "text": "I loved the wildlife medication unit. Things like helping birds that have been caught in oil spills. That's something I hadn't thought about before.",
+      "blanks": [
+        {
+          "id": "t1s3-b030",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 89,
+          "charEnd": 99,
+          "answer": "oil spills",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 38,
+      "audio": "audio/t1s3/038.mp3",
+      "start": 395.2,
+      "end": 399.62,
+      "text": "Yeah, I thought I might write my dissertation on something connected with that.",
+      "blanks": [
+        {
+          "id": "t1s3-b031",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 33,
+          "charEnd": 45,
+          "answer": "dissertation",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 39,
+      "audio": "audio/t1s3/039.mp3",
+      "start": 400.02,
+      "end": 411.12,
+      "text": "Right. So …",
+      "blanks": []
+    }
+  ]
+}

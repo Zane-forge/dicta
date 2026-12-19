@@ -1,0 +1,698 @@
+{
+  "id": "t1s4",
+  "test": 1,
+  "section": 4,
+  "title": "Mazes are a type of [31]...",
+  "sentences": [
+    {
+      "index": 0,
+      "audio": "audio/t1s4/000.mp3",
+      "start": 72.58,
+      "end": 76.67,
+      "text": "Labyrinths have existed for well over 4,000 years.",
+      "blanks": []
+    },
+    {
+      "index": 1,
+      "audio": "audio/t1s4/001.mp3",
+      "start": 76.67,
+      "end": 86.73,
+      "text": "Labyrinths and labyrinthine symbols have been found in regions as diverse as modern-day Turkey, Ireland, Greece, and India.",
+      "blanks": []
+    },
+    {
+      "index": 2,
+      "audio": "audio/t1s4/002.mp3",
+      "start": 86.73,
+      "end": 95.91,
+      "text": "There are various designs of labyrinth but what they all have in common is a winding spiral path which leads to a central area.",
+      "blanks": [
+        {
+          "id": "t1s4-b001",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 57,
+          "charEnd": 71,
+          "answer": "have in common",
+          "accepted": []
+        },
+        {
+          "id": "t1s4-b002",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 77,
+          "charEnd": 96,
+          "answer": "winding spiral path",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "audio": "audio/t1s4/003.mp3",
+      "start": 95.91,
+      "end": 102.1,
+      "text": "There is one starting point at the entrance and the goal is to reach the central area.",
+      "blanks": [
+        {
+          "id": "t1s4-b003",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 13,
+          "charEnd": 27,
+          "answer": "starting point",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "audio": "audio/t1s4/004.mp3",
+      "start": 102.1,
+      "end": 112.5,
+      "text": "Finding your way through a labyrinth involves many twists and turns, but it's not possible to get lost as there is only one single path.",
+      "blanks": [
+        {
+          "id": "t1s4-b004",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 51,
+          "charEnd": 67,
+          "answer": "twists and turns",
+          "accepted": []
+        },
+        {
+          "id": "t1s4-b005",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 94,
+          "charEnd": 102,
+          "answer": "get lost",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "audio": "audio/t1s4/005.mp3",
+      "start": 112.5,
+      "end": 120.8,
+      "text": "In modern times, the word labyrinth has taken on a different meaning and is often used as a synonym for a maze.",
+      "blanks": [
+        {
+          "id": "t1s4-b006",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 40,
+          "charEnd": 48,
+          "answer": "taken on",
+          "accepted": []
+        },
+        {
+          "id": "t1s4-b007",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 92,
+          "charEnd": 99,
+          "answer": "synonym",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "audio": "audio/t1s4/006.mp3",
+      "start": 120.8,
+      "end": 128.26,
+      "text": "A maze is quite different as it is a kind of puzzle with an intricate network of paths.",
+      "blanks": [
+        {
+          "id": "t1s4-b008",
+          "kind": "keypoint",
+          "questionNo": 31,
+          "charStart": 45,
+          "charEnd": 51,
+          "answer": "puzzle",
+          "accepted": []
+        },
+        {
+          "id": "t1s4-b009",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 60,
+          "charEnd": 77,
+          "answer": "intricate network",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "audio": "audio/t1s4/007.mp3",
+      "start": 128.26,
+      "end": 137.31,
+      "text": "Mazes became fashionable in the 15th and 16th centuries in Europe, and can still be found in the gardens of great houses and palaces.",
+      "blanks": [
+        {
+          "id": "t1s4-b010",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 6,
+          "charEnd": 24,
+          "answer": "became fashionable",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "audio": "audio/t1s4/008.mp3",
+      "start": 137.31,
+      "end": 143.89,
+      "text": "The paths are usually surrounded by thick, high hedges so that it's not possible to see over them.",
+      "blanks": [
+        {
+          "id": "t1s4-b011",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 22,
+          "charEnd": 35,
+          "answer": "surrounded by",
+          "accepted": []
+        },
+        {
+          "id": "t1s4-b012",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 48,
+          "charEnd": 54,
+          "answer": "hedges",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "audio": "audio/t1s4/009.mp3",
+      "start": 143.89,
+      "end": 154.27,
+      "text": "Entering a maze usually involves getting lost a few times before using logic to work out the pattern and find your way to the centre and then out again.",
+      "blanks": [
+        {
+          "id": "t1s4-b013",
+          "kind": "keypoint",
+          "questionNo": 32,
+          "charStart": 71,
+          "charEnd": 76,
+          "answer": "logic",
+          "accepted": []
+        },
+        {
+          "id": "t1s4-b014",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 80,
+          "charEnd": 88,
+          "answer": "work out",
+          "accepted": []
+        },
+        {
+          "id": "t1s4-b015",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 105,
+          "charEnd": 118,
+          "answer": "find your way",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "audio": "audio/t1s4/010.mp3",
+      "start": 154.27,
+      "end": 165.67,
+      "text": "There are lots of dead ends and paths which lead you back to where you started.",
+      "blanks": [
+        {
+          "id": "t1s4-b016",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 18,
+          "charEnd": 27,
+          "answer": "dead ends",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "audio": "audio/t1s4/011.mp3",
+      "start": 165.67,
+      "end": 167.55,
+      "text": "The word 'maze' is believed to come from a Scandinavian word for a state of confusion.",
+      "blanks": [
+        {
+          "id": "t1s4-b017",
+          "kind": "keypoint",
+          "questionNo": 33,
+          "charStart": 76,
+          "charEnd": 85,
+          "answer": "confusion",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "audio": "audio/t1s4/012.mp3",
+      "start": 167.55,
+      "end": 169.97,
+      "text": "This is where the word 'amazing' comes from.",
+      "blanks": []
+    },
+    {
+      "index": 13,
+      "audio": "audio/t1s4/013.mp3",
+      "start": 169.97,
+      "end": 174.91,
+      "text": "Labyrinths, on the other hand, have a very different function.",
+      "blanks": []
+    },
+    {
+      "index": 14,
+      "audio": "audio/t1s4/014.mp3",
+      "start": 174.91,
+      "end": 190.84,
+      "text": "Although people now often refer to things they find complicated as labyrinths, this is not how they were seen in the past. the winding spiral of the labyrinth has been used for centuries as a metaphor for life's journey.",
+      "blanks": [
+        {
+          "id": "t1s4-b018",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 26,
+          "charEnd": 34,
+          "answer": "refer to",
+          "accepted": []
+        },
+        {
+          "id": "t1s4-b019",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 52,
+          "charEnd": 63,
+          "answer": "complicated",
+          "accepted": []
+        },
+        {
+          "id": "t1s4-b020",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 192,
+          "charEnd": 200,
+          "answer": "metaphor",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "audio": "audio/t1s4/015.mp3",
+      "start": 190.84,
+      "end": 199.56,
+      "text": "It served as a spiritual reminder that there is purpose and meaning to our lives and helped to give people a sense of direction.",
+      "blanks": [
+        {
+          "id": "t1s4-b021",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 109,
+          "charEnd": 127,
+          "answer": "sense of direction",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "audio": "audio/t1s4/016.mp3",
+      "start": 199.56,
+      "end": 209.61,
+      "text": "Labyrinths are thought to encourage a feeling of calm and have been used as a meditation and prayer tool in many cultures over many centuries.",
+      "blanks": [
+        {
+          "id": "t1s4-b022",
+          "kind": "keypoint",
+          "questionNo": 34,
+          "charStart": 78,
+          "charEnd": 88,
+          "answer": "meditation",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "audio": "audio/t1s4/017.mp3",
+      "start": 209.61,
+      "end": 220.88,
+      "text": "The earliest examples of the labyrinth spiral pattern have been found carved into stone, from Sardinia to Scandinavia, from Arizona to India to Africa.",
+      "blanks": [
+        {
+          "id": "t1s4-b023",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 70,
+          "charEnd": 81,
+          "answer": "carved into",
+          "accepted": []
+        },
+        {
+          "id": "t1s4-b024",
+          "kind": "keypoint",
+          "questionNo": 35,
+          "charStart": 82,
+          "charEnd": 87,
+          "answer": "stone",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "audio": "audio/t1s4/018.mp3",
+      "start": 220.88,
+      "end": 226.7,
+      "text": "In Europe, these spiral carvings date from the late Bronze Age.",
+      "blanks": []
+    },
+    {
+      "index": 19,
+      "audio": "audio/t1s4/019.mp3",
+      "start": 226.7,
+      "end": 235.43,
+      "text": "The Native American Pima tribe wove baskets with a circular labyrinth design that depicted their own cosmology.",
+      "blanks": []
+    },
+    {
+      "index": 20,
+      "audio": "audio/t1s4/020.mp3",
+      "start": 235.43,
+      "end": 242.63,
+      "text": "In Ancient Greece, the labyrinth spiral was used on coins around four thousand years ago.",
+      "blanks": [
+        {
+          "id": "t1s4-b025",
+          "kind": "keypoint",
+          "questionNo": 36,
+          "charStart": 52,
+          "charEnd": 57,
+          "answer": "coins",
+          "accepted": [
+            "coin"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "audio": "audio/t1s4/021.mp3",
+      "start": 242.63,
+      "end": 250.81,
+      "text": "Labyrinths made of mosaics were commonly found in bathhouses, villas and tombs throughout the Roman Empire.",
+      "blanks": []
+    },
+    {
+      "index": 22,
+      "audio": "audio/t1s4/022.mp3",
+      "start": 250.81,
+      "end": 256.95,
+      "text": "In Northern Europe, there were actual physical labyrinths designed for walking on.",
+      "blanks": []
+    },
+    {
+      "index": 23,
+      "audio": "audio/t1s4/023.mp3",
+      "start": 256.95,
+      "end": 262.08,
+      "text": "These were cut into the turf or grass, usually in a circular pattern.",
+      "blanks": [
+        {
+          "id": "t1s4-b026",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 52,
+          "charEnd": 68,
+          "answer": "circular pattern",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "audio": "audio/t1s4/024.mp3",
+      "start": 262.08,
+      "end": 271.5,
+      "text": "The origin of these walking labyrinths remains unclear, but they were probably used for fertility rites which may date back thousands of years.",
+      "blanks": [
+        {
+          "id": "t1s4-b027",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 39,
+          "charEnd": 54,
+          "answer": "remains unclear",
+          "accepted": []
+        },
+        {
+          "id": "t1s4-b028",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 114,
+          "charEnd": 123,
+          "answer": "date back",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "audio": "audio/t1s4/025.mp3",
+      "start": 271.5,
+      "end": 284.47,
+      "text": "Eleven examples of turf labyrinths survive today, including the largest one at Saffron Walden, England, which used to have a large tree in the middle of it.",
+      "blanks": [
+        {
+          "id": "t1s4-b029",
+          "kind": "keypoint",
+          "questionNo": 37,
+          "charStart": 131,
+          "charEnd": 135,
+          "answer": "tree",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "audio": "audio/t1s4/026.mp3",
+      "start": 284.47,
+      "end": 290.82,
+      "text": "More recently labyrinths have experienced something of a revival.",
+      "blanks": [
+        {
+          "id": "t1s4-b030",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 57,
+          "charEnd": 64,
+          "answer": "revival",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "audio": "audio/t1s4/027.mp3",
+      "start": 290.82,
+      "end": 304.29,
+      "text": "Some believe that walking a labyrinth promotes healing and mindfulness, and there are those who believe in its emotional and physical benefits, which include slower breathing and a restored sense of balance and perspective.",
+      "blanks": [
+        {
+          "id": "t1s4-b031",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 38,
+          "charEnd": 54,
+          "answer": "promotes healing",
+          "accepted": []
+        },
+        {
+          "id": "t1s4-b032",
+          "kind": "keypoint",
+          "questionNo": 38,
+          "charStart": 165,
+          "charEnd": 174,
+          "answer": "breathing",
+          "accepted": []
+        },
+        {
+          "id": "t1s4-b033",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 190,
+          "charEnd": 206,
+          "answer": "sense of balance",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "audio": "audio/t1s4/028.mp3",
+      "start": 304.29,
+      "end": 315.1,
+      "text": "This idea has become so popular that labyrinths have been laid into the floors of spas, wellness centres and even prisons in recent years.",
+      "blanks": []
+    },
+    {
+      "index": 29,
+      "audio": "audio/t1s4/029.mp3",
+      "start": 315.1,
+      "end": 325.34,
+      "text": "A pamphlet at Colorado Children's Hospital informs patients that 'walking a labyrinth can often calm people in the midst of a crisis'.",
+      "blanks": [
+        {
+          "id": "t1s4-b034",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 2,
+          "charEnd": 10,
+          "answer": "pamphlet",
+          "accepted": []
+        },
+        {
+          "id": "t1s4-b035",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 126,
+          "charEnd": 132,
+          "answer": "crisis",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "audio": "audio/t1s4/030.mp3",
+      "start": 325.34,
+      "end": 328.97,
+      "text": "And apparently, it's not only patients who benefit.",
+      "blanks": []
+    },
+    {
+      "index": 31,
+      "audio": "audio/t1s4/031.mp3",
+      "start": 328.97,
+      "end": 335.31,
+      "text": "Many visitors find walking a labyrinth less stressful than sitting in a corridor or waiting room.",
+      "blanks": [
+        {
+          "id": "t1s4-b036",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 44,
+          "charEnd": 53,
+          "answer": "stressful",
+          "accepted": []
+        },
+        {
+          "id": "t1s4-b037",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 84,
+          "charEnd": 96,
+          "answer": "waiting room",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "audio": "audio/t1s4/032.mp3",
+      "start": 335.31,
+      "end": 339.31,
+      "text": "Some doctors even walk the labyrinth during their breaks.",
+      "blanks": []
+    },
+    {
+      "index": 33,
+      "audio": "audio/t1s4/033.mp3",
+      "start": 339.31,
+      "end": 346.27,
+      "text": "In some hospitals, patients who can't walk can have a paper 'finger labyrinth' brought to their bed.",
+      "blanks": [
+        {
+          "id": "t1s4-b038",
+          "kind": "keypoint",
+          "questionNo": 39,
+          "charStart": 54,
+          "charEnd": 59,
+          "answer": "paper",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 34,
+      "audio": "audio/t1s4/034.mp3",
+      "start": 346.27,
+      "end": 354.73,
+      "text": "The science behind the theory is a little sketchy, but there are dozens of small-scale studies which support claims about the benefits of labyrinths.",
+      "blanks": []
+    },
+    {
+      "index": 35,
+      "audio": "audio/t1s4/035.mp3",
+      "start": 355.29,
+      "end": 364.29,
+      "text": "For example, one study found that walking a labyrinth provided 'short-term calming, relaxation, and relief from anxiety' for Alzheimer's patients.",
+      "blanks": [
+        {
+          "id": "t1s4-b039",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 84,
+          "charEnd": 94,
+          "answer": "relaxation",
+          "accepted": []
+        },
+        {
+          "id": "t1s4-b040",
+          "kind": "keypoint",
+          "questionNo": 40,
+          "charStart": 112,
+          "charEnd": 119,
+          "answer": "anxiety",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 36,
+      "audio": "audio/t1s4/036.mp3",
+      "start": 364.29,
+      "end": 369.2,
+      "text": "So, what is it about labyrinths that makes their appeal so universal?",
+      "blanks": []
+    },
+    {
+      "index": 37,
+      "audio": "audio/t1s4/037.mp3",
+      "start": 442.33,
+      "end": 443.01,
+      "text": "Well …",
+      "blanks": []
+    }
+  ]
+}

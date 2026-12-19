@@ -1,0 +1,138 @@
+{
+  "id": "cam20-t2-p2-q17-20",
+  "bookId": "cam20",
+  "bookNumber": 20,
+  "test": 2,
+  "part": 2,
+  "firstQuestion": 17,
+  "lastQuestion": 20,
+  "audio": "cam20/audio/cam20-t2-p2.mp3",
+  "durationSec": 428.85,
+  "blocks": [
+    {
+      "kind": "choice",
+      "firstQuestion": 17,
+      "lastQuestion": 20,
+      "instruction": "Choose the correct letter, A, B or C.",
+      "questions": [
+        {
+          "numbers": [
+            17
+          ],
+          "selectCount": 1,
+          "prompt": "Which event requires the largest number of volunteers?",
+          "options": [
+            {
+              "key": "A",
+              "text": "the music festival"
+            },
+            {
+              "key": "B",
+              "text": "the science festival"
+            },
+            {
+              "key": "C",
+              "text": "the book festival"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 287.72,
+          "clipEnd": 297.28,
+          "transcript": "More are needed for the music festival because that lasts a whole week, and even more help is required for the science festival",
+          "trapDetail": "Speaker uses 'More' for music festival (distractor A), but 'even more help' (largest) for science festival (B).",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            18
+          ],
+          "selectCount": 1,
+          "prompt": "What is the most important requirement for volunteers at the festivals?",
+          "options": [
+            {
+              "key": "A",
+              "text": "interpersonal skills"
+            },
+            {
+              "key": "B",
+              "text": "personal interest in the event"
+            },
+            {
+              "key": "C",
+              "text": "flexibility"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 323.31,
+          "clipEnd": 334.27,
+          "transcript": "What essential though is being able to get on well with other people",
+          "trapDetail": "'What is essential' = 'most important requirement'; 'get on well with other people' = 'interpersonal skills' (A).",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            19
+          ],
+          "selectCount": 1,
+          "prompt": "New volunteers will start working in the week beginning",
+          "options": [
+            {
+              "key": "A",
+              "text": "2 September"
+            },
+            {
+              "key": "B",
+              "text": "9 September"
+            },
+            {
+              "key": "C",
+              "text": "23 September"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 335.35,
+          "clipEnd": 347.25,
+          "transcript": "after a week's training starting on the 2nd, so we'll be timetabling you for duties the following week from the 9th onward",
+          "trapDetail": "2nd Sept is training (distractor A); working duties start the following week on the 9th (B).",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            20
+          ],
+          "selectCount": 1,
+          "prompt": "What is the next annual event for volunteers?",
+          "options": [
+            {
+              "key": "A",
+              "text": "a boat trip"
+            },
+            {
+              "key": "B",
+              "text": "a barbecue"
+            },
+            {
+              "key": "C",
+              "text": "a party"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 371.55,
+          "clipEnd": 376.77,
+          "transcript": "Our forthcoming event is a trip along the canal from here to Dewhurst and back",
+          "trapDetail": "'trip along the canal' = 'a boat trip' (A); 'forthcoming event' = 'next event'.",
+          "distractors": []
+        }
+      ]
+    }
+  ],
+  "audioStartSec": 257.24
+}

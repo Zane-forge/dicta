@@ -1,0 +1,527 @@
+{
+  "id": "cet4y202606-t2-p3-q16-25",
+  "bookId": "cet4y202606",
+  "bookNumber": 202606,
+  "exam": "cet4",
+  "year": 2026,
+  "month": 6,
+  "variant": 2,
+  "materialType": "passage",
+  "test": 2,
+  "part": 3,
+  "firstQuestion": 16,
+  "lastQuestion": 25,
+  "audio": "cet4y202606/audio/cet4y202606-t2-p3.mp3",
+  "durationSec": 569.69,
+  "blocks": [
+    {
+      "kind": "choice",
+      "firstQuestion": 16,
+      "lastQuestion": 18,
+      "instruction": "Passage 1 · Questions 16–18",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 0,
+        "end": 188.02
+      },
+      "questions": [
+        {
+          "numbers": [
+            16
+          ],
+          "selectCount": 1,
+          "prompt": "What does the passage say about the gap in wage gains between job switchers and those who stay in their jobs?",
+          "options": [
+            {
+              "key": "A",
+              "text": "It is now narrowing."
+            },
+            {
+              "key": "B",
+              "text": "It keeps increasing."
+            },
+            {
+              "key": "C",
+              "text": "It has remained huge."
+            },
+            {
+              "key": "D",
+              "text": "It will soon disappear."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 6.37,
+          "clipEnd": 15.56,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 6.37,
+              "end": 15.56
+            }
+          ],
+          "transcript": "But the gap is now closing.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202606",
+              "sectionId": "t2s3",
+              "sentenceIndex": 2
+            }
+          ]
+        },
+        {
+          "numbers": [
+            17
+          ],
+          "selectCount": 1,
+          "prompt": "What do we learn about wage growth now?",
+          "options": [
+            {
+              "key": "A",
+              "text": "It is fluctuating between 5-7%."
+            },
+            {
+              "key": "B",
+              "text": "It is slowing down for everyone."
+            },
+            {
+              "key": "C",
+              "text": "It is faster for those who stay in their jobs."
+            },
+            {
+              "key": "D",
+              "text": "It is inadequate for dealing with inflation."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 62.59,
+          "clipEnd": 75.86,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 62.59,
+              "end": 75.86
+            }
+          ],
+          "transcript": "But now wage growth is slowing down for everyone, and job switchers are getting smaller wage bumps in their new jobs.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202606",
+              "sectionId": "t2s3",
+              "sentenceIndex": 9
+            }
+          ]
+        },
+        {
+          "numbers": [
+            18
+          ],
+          "selectCount": 1,
+          "prompt": "What is the labor market likely doing according to the passage?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Booming."
+            },
+            {
+              "key": "B",
+              "text": "Stabilizing."
+            },
+            {
+              "key": "C",
+              "text": "Struggling."
+            },
+            {
+              "key": "D",
+              "text": "Cooling."
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "clipStart": 87.27,
+          "clipEnd": 106.26,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 87.27,
+              "end": 106.26
+            }
+          ],
+          "transcript": "The labor market is likely cooling, because even a shortage of workers isn't overcoming the historic imbalance between employers and employees in the U.S.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202606",
+              "sectionId": "t2s3",
+              "sentenceIndex": 12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "firstQuestion": 19,
+      "lastQuestion": 21,
+      "instruction": "Passage 2 · Questions 19–21",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 188.02,
+        "end": 361.3
+      },
+      "questions": [
+        {
+          "numbers": [
+            19
+          ],
+          "selectCount": 1,
+          "prompt": "What does a new study show about highly processed foods?",
+          "options": [
+            {
+              "key": "A",
+              "text": "They have smaller amounts of nutrients than unprocessed diets."
+            },
+            {
+              "key": "B",
+              "text": "Their contribution to calorie consumption is hard to determine."
+            },
+            {
+              "key": "C",
+              "text": "They account for nearly half of the average American diet."
+            },
+            {
+              "key": "D",
+              "text": "Their low price and convenience negatively impact health."
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "clipStart": 189.73,
+          "clipEnd": 206.28,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 189.73,
+              "end": 206.28
+            }
+          ],
+          "transcript": "But a new study shows that their low price and convenience come at a cost to health.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202606",
+              "sectionId": "t2s3",
+              "sentenceIndex": 15
+            }
+          ]
+        },
+        {
+          "numbers": [
+            20
+          ],
+          "selectCount": 1,
+          "prompt": "What are highly processed foods linked to, according to other research?",
+          "options": [
+            {
+              "key": "A",
+              "text": "A strong desire to overeat."
+            },
+            {
+              "key": "B",
+              "text": "A lack of nutrients like fiber."
+            },
+            {
+              "key": "C",
+              "text": "A higher risk of cancer and obesity."
+            },
+            {
+              "key": "D",
+              "text": "A greater intake of sugar and salt."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 219.63,
+          "clipEnd": 238.22,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 219.63,
+              "end": 238.22
+            }
+          ],
+          "transcript": "It wasn't a shock to find highly processed foods weren't healthy; other research has linked them to a higher risk of cancer and obesity.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202606",
+              "sectionId": "t2s3",
+              "sentenceIndex": 18
+            }
+          ]
+        },
+        {
+          "numbers": [
+            21
+          ],
+          "selectCount": 1,
+          "prompt": "What do people tend to do when eating highly processed foods?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Eat more quickly."
+            },
+            {
+              "key": "B",
+              "text": "Feel full sooner."
+            },
+            {
+              "key": "C",
+              "text": "Chew thoroughly."
+            },
+            {
+              "key": "D",
+              "text": "Swallow bit by bit."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 247.07,
+          "clipEnd": 263.22,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 247.07,
+              "end": 263.22
+            }
+          ],
+          "transcript": "The study also found that, when eating a highly processed diet, people ate faster.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202606",
+              "sectionId": "t2s3",
+              "sentenceIndex": 21
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "firstQuestion": 22,
+      "lastQuestion": 25,
+      "instruction": "Passage 3 · Questions 22–25",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 361.3,
+        "end": 569.69
+      },
+      "questions": [
+        {
+          "numbers": [
+            22
+          ],
+          "selectCount": 1,
+          "prompt": "How do people generally account for differences between men and women in the amount of time spent on housework?",
+          "options": [
+            {
+              "key": "A",
+              "text": "By attributing them to current cultural influences."
+            },
+            {
+              "key": "B",
+              "text": "By attributing them to conservative thinking."
+            },
+            {
+              "key": "C",
+              "text": "In terms of new genetic findings."
+            },
+            {
+              "key": "D",
+              "text": "In terms of personal preferences."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 363.75,
+          "clipEnd": 383.56,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 363.75,
+              "end": 383.56
+            }
+          ],
+          "transcript": "But new research shows that such differences could be linked to differences in the preferences of males and females.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202606",
+              "sectionId": "t2s3",
+              "sentenceIndex": 28
+            }
+          ]
+        },
+        {
+          "numbers": [
+            23
+          ],
+          "selectCount": 1,
+          "prompt": "What did men lean toward doing according to the new study?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Sharing with women the chores they see necessary."
+            },
+            {
+              "key": "B",
+              "text": "Dividing housework that is demanding for women."
+            },
+            {
+              "key": "C",
+              "text": "Performing household tasks that they enjoy."
+            },
+            {
+              "key": "D",
+              "text": "Doing tasks that are physically challenging."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 386.33,
+          "clipEnd": 407.9,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 386.33,
+              "end": 407.9
+            }
+          ],
+          "transcript": "They leaned toward wanting primary responsibility for such tasks.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202606",
+              "sectionId": "t2s3",
+              "sentenceIndex": 32
+            }
+          ]
+        },
+        {
+          "numbers": [
+            24
+          ],
+          "selectCount": 1,
+          "prompt": "What should we keep in mind as regards any research on group differences?",
+          "options": [
+            {
+              "key": "A",
+              "text": "The large within-group differences."
+            },
+            {
+              "key": "B",
+              "text": "The great similarities across groups."
+            },
+            {
+              "key": "C",
+              "text": "The researchers' subjective biases."
+            },
+            {
+              "key": "D",
+              "text": "The noticeable overgeneralizations."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 418.77,
+          "clipEnd": 432.62,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 418.77,
+              "end": 432.62
+            }
+          ],
+          "transcript": "Keep in mind, however, that, as with any research on group differences, there were large within-group differences.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202606",
+              "sectionId": "t2s3",
+              "sentenceIndex": 35
+            }
+          ]
+        },
+        {
+          "numbers": [
+            25
+          ],
+          "selectCount": 1,
+          "prompt": "What did previous research reveal about gender differences in attitudes toward family and career?",
+          "options": [
+            {
+              "key": "A",
+              "text": "They seem to be universal."
+            },
+            {
+              "key": "B",
+              "text": "They impact people's whole life."
+            },
+            {
+              "key": "C",
+              "text": "They shape one's role in society."
+            },
+            {
+              "key": "D",
+              "text": "They appear at an early age."
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "clipStart": 433.61,
+          "clipEnd": 456.2,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 433.61,
+              "end": 456.2
+            }
+          ],
+          "transcript": "These differences appear as early as six years old.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202606",
+              "sectionId": "t2s3",
+              "sentenceIndex": 38
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

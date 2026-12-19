@@ -1,0 +1,109 @@
+{
+  "id": "cam17-t2-p3-q28-30",
+  "bookId": "cam17",
+  "bookNumber": 17,
+  "test": 2,
+  "part": 3,
+  "firstQuestion": 28,
+  "lastQuestion": 30,
+  "audio": "cam17/audio/cam17-t2-p3.mp3",
+  "durationSec": 402.44,
+  "blocks": [
+    {
+      "kind": "choice",
+      "firstQuestion": 28,
+      "lastQuestion": 30,
+      "instruction": "Choose the correct letter, A, B or C.",
+      "questions": [
+        {
+          "numbers": [
+            28
+          ],
+          "selectCount": 1,
+          "prompt": "The students think the story of Romeo and Juliet is still relevant for young people today because",
+          "options": [
+            {
+              "key": "A",
+              "text": "it illustrates how easily conflict can start."
+            },
+            {
+              "key": "B",
+              "text": "it deals with problems that families experience."
+            },
+            {
+              "key": "C",
+              "text": "it teaches them about relationships."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 298.11,
+          "clipEnd": 302.89,
+          "transcript": "always disagreements and tension between teenagers and their parents",
+          "trapDetail": "'tension between teenagers and parents' = 'problems that families experience' (B).",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            29
+          ],
+          "selectCount": 1,
+          "prompt": "The students found watching Romeo and Juliet in another language",
+          "options": [
+            {
+              "key": "A",
+              "text": "frustrating."
+            },
+            {
+              "key": "B",
+              "text": "demanding."
+            },
+            {
+              "key": "C",
+              "text": "moving."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 326.28,
+          "clipEnd": 328.48,
+          "transcript": "The ending was pretty powerful",
+          "trapDetail": "'ending was powerful / emotional' = 'moving' (C).",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            30
+          ],
+          "selectCount": 1,
+          "prompt": "Why do the students think Shakespeare's plays have such international appeal?",
+          "options": [
+            {
+              "key": "A",
+              "text": "The stories are exciting."
+            },
+            {
+              "key": "B",
+              "text": "There are recognisable characters."
+            },
+            {
+              "key": "C",
+              "text": "They can be interpreted in many ways."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 349.98,
+          "clipEnd": 353.24,
+          "transcript": "they can also be understood on different levels",
+          "trapDetail": "'understood on different levels' = 'interpreted in many ways' (C).",
+          "distractors": []
+        }
+      ]
+    }
+  ],
+  "audioStartSec": 286.11
+}

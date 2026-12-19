@@ -1,0 +1,704 @@
+{
+  "id": "t4s4",
+  "test": 4,
+  "section": 4,
+  "title": "What is maple syrup",
+  "sentences": [
+    {
+      "index": 0,
+      "audio": "audio/t4s4/000.mp3",
+      "start": 70.71,
+      "end": 81.47,
+      "text": "Hello everyone. Today we're going to look at another natural food product and that's maple syrup. What is this exactly?",
+      "blanks": [
+        {
+          "id": "t4s4-b001",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 53,
+          "charEnd": 73,
+          "answer": "natural food product",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "audio": "audio/t4s4/001.mp3",
+      "start": 81.47,
+      "end": 98.51,
+      "text": "Well, maple syrup looks rather like clear honey, but it's not made by bees; it's produced from the plant fluid – or sap – inside the maple tree and that makes maple syrup a very natural product.",
+      "blanks": []
+    },
+    {
+      "index": 2,
+      "audio": "audio/t4s4/002.mp3",
+      "start": 98.51,
+      "end": 114.05,
+      "text": "Maple syrup is a thick, golden, sweet-tasting liquid that can be bought in bottles or jars and poured onto food such as waffles and ice cream or used in the baking of cakes and pastries.",
+      "blanks": [
+        {
+          "id": "t4s4-b002",
+          "kind": "keypoint",
+          "questionNo": 31,
+          "charStart": 24,
+          "charEnd": 30,
+          "answer": "golden",
+          "accepted": [
+            "gold"
+          ]
+        },
+        {
+          "id": "t4s4-b003",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 177,
+          "charEnd": 185,
+          "answer": "pastries",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "audio": "audio/t4s4/003.mp3",
+      "start": 114.05,
+      "end": 122.91,
+      "text": "It contains no preservatives or added ingredients, and it provides a healthy alternative to refined sugar.",
+      "blanks": [
+        {
+          "id": "t4s4-b004",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 15,
+          "charEnd": 28,
+          "answer": "preservatives",
+          "accepted": []
+        },
+        {
+          "id": "t4s4-b005",
+          "kind": "keypoint",
+          "questionNo": 32,
+          "charStart": 69,
+          "charEnd": 76,
+          "answer": "healthy",
+          "accepted": []
+        },
+        {
+          "id": "t4s4-b006",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 92,
+          "charEnd": 105,
+          "answer": "refined sugar",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "audio": "audio/t4s4/004.mp3",
+      "start": 122.91,
+      "end": 129.96,
+      "text": "Let's just talk a bit about the maple tree itself, which is where maple syrup comes from.",
+      "blanks": []
+    },
+    {
+      "index": 5,
+      "audio": "audio/t4s4/005.mp3",
+      "start": 129.96,
+      "end": 140.6,
+      "text": "So, there are many species of maple tree, and they'll grow without fertilizer in areas where there's plenty of moisture in the soil.",
+      "blanks": [
+        {
+          "id": "t4s4-b007",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 67,
+          "charEnd": 77,
+          "answer": "fertilizer",
+          "accepted": []
+        },
+        {
+          "id": "t4s4-b008",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 111,
+          "charEnd": 119,
+          "answer": "moisture",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "audio": "audio/t4s4/006.mp3",
+      "start": 140.6,
+      "end": 157.42,
+      "text": "However, they'll only do this if another important criterion is fulfilled, which is that they must have full or partial sun exposure during the day and very cool nights – and I'll talk more about that in a minute.",
+      "blanks": [
+        {
+          "id": "t4s4-b009",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 51,
+          "charEnd": 60,
+          "answer": "criterion",
+          "accepted": []
+        },
+        {
+          "id": "t4s4-b010",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 120,
+          "charEnd": 132,
+          "answer": "sun exposure",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "audio": "audio/t4s4/007.mp3",
+      "start": 157.42,
+      "end": 172.73,
+      "text": "There are only certain parts of the world that provide all these conditions: one is Canada, and by that, I mean all parts of Canada, and the other is the north-eastern states of North America.",
+      "blanks": []
+    },
+    {
+      "index": 8,
+      "audio": "audio/t4s4/008.mp3",
+      "start": 172.73,
+      "end": 178.02,
+      "text": "In these areas, the climate suits the trees perfectly.",
+      "blanks": [
+        {
+          "id": "t4s4-b011",
+          "kind": "keypoint",
+          "questionNo": 33,
+          "charStart": 20,
+          "charEnd": 27,
+          "answer": "climate",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "audio": "audio/t4s4/009.mp3",
+      "start": 178.02,
+      "end": 192.46,
+      "text": "In fact, Canada produces over two-thirds of the world's maple syrup, which is why the five-pointed maple leaf is a Canadian symbol and has features on the flag since 1964.",
+      "blanks": []
+    },
+    {
+      "index": 10,
+      "audio": "audio/t4s4/010.mp3",
+      "start": 192.46,
+      "end": 196.61,
+      "text": "So how did maple syrup production begin?",
+      "blanks": []
+    },
+    {
+      "index": 11,
+      "audio": "audio/t4s4/011.mp3",
+      "start": 196.61,
+      "end": 206.14,
+      "text": "Well, long before Europeans settled in these parts of the world, the indigenous communities had started producing maple sugar.",
+      "blanks": [
+        {
+          "id": "t4s4-b012",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 28,
+          "charEnd": 35,
+          "answer": "settled",
+          "accepted": []
+        },
+        {
+          "id": "t4s4-b013",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 69,
+          "charEnd": 91,
+          "answer": "indigenous communities",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "audio": "audio/t4s4/012.mp3",
+      "start": 206.14,
+      "end": 216.51,
+      "text": "They bored holes in the trunks of maple trees and used containers made of tree bark to collect the liquid sap as it poured out.",
+      "blanks": [
+        {
+          "id": "t4s4-b014",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 55,
+          "charEnd": 65,
+          "answer": "containers",
+          "accepted": []
+        },
+        {
+          "id": "t4s4-b015",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 74,
+          "charEnd": 83,
+          "answer": "tree bark",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "audio": "audio/t4s4/013.mp3",
+      "start": 216.51,
+      "end": 232.46,
+      "text": "As they were unable to keep the liquid for any length of time – they didn't have storage facilities in those days – they boiled the liquid by placing pieces of rock that had become scorching hot from the sun into the sap.",
+      "blanks": [
+        {
+          "id": "t4s4-b016",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 81,
+          "charEnd": 99,
+          "answer": "storage facilities",
+          "accepted": []
+        },
+        {
+          "id": "t4s4-b017",
+          "kind": "keypoint",
+          "questionNo": 34,
+          "charStart": 160,
+          "charEnd": 164,
+          "answer": "rocks",
+          "accepted": [
+            "rock"
+          ]
+        },
+        {
+          "id": "t4s4-b018",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 181,
+          "charEnd": 194,
+          "answer": "scorching hot",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "audio": "audio/t4s4/014.mp3",
+      "start": 232.46,
+      "end": 240.48,
+      "text": "They did this until it turned into sugar, and they were then able to use this to sweeten their food and drinks.",
+      "blanks": [
+        {
+          "id": "t4s4-b019",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 23,
+          "charEnd": 34,
+          "answer": "turned into",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "audio": "audio/t4s4/015.mp3",
+      "start": 240.48,
+      "end": 251.64,
+      "text": "Since that time, improvements have been made to the process, but it has changed very little overall.",
+      "blanks": [
+        {
+          "id": "t4s4-b020",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 17,
+          "charEnd": 29,
+          "answer": "improvements",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "audio": "audio/t4s4/016.mp3",
+      "start": 251.64,
+      "end": 258.48,
+      "text": "So let's look at the production of maple syrup today.",
+      "blanks": []
+    },
+    {
+      "index": 17,
+      "audio": "audio/t4s4/017.mp3",
+      "start": 258.48,
+      "end": 265.92,
+      "text": "Clearly, the maple forests are a valuable resource in many Canadian and North American communities.",
+      "blanks": [
+        {
+          "id": "t4s4-b021",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 33,
+          "charEnd": 50,
+          "answer": "valuable resource",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "audio": "audio/t4s4/018.mp3",
+      "start": 265.92,
+      "end": 276.49,
+      "text": "The trees have to be well looked after and they cannot be used to make syrup until the trunks reach a diameter of around 25 centimetres.",
+      "blanks": [
+        {
+          "id": "t4s4-b022",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 26,
+          "charEnd": 38,
+          "answer": "looked after",
+          "accepted": []
+        },
+        {
+          "id": "t4s4-b023",
+          "kind": "keypoint",
+          "questionNo": 35,
+          "charStart": 102,
+          "charEnd": 110,
+          "answer": "diameter",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "audio": "audio/t4s4/019.mp3",
+      "start": 276.49,
+      "end": 280.35,
+      "text": "This can take anything up to 40 years.",
+      "blanks": []
+    },
+    {
+      "index": 20,
+      "audio": "audio/t4s4/020.mp3",
+      "start": 280.35,
+      "end": 288.6,
+      "text": "As I've already mentioned, maple trees need the right conditions to grow and also to produce sap.",
+      "blanks": []
+    },
+    {
+      "index": 21,
+      "audio": "audio/t4s4/021.mp3",
+      "start": 288.6,
+      "end": 300.99,
+      "text": "Why is this? Well, what happens is that during a cold night, the tree absorbs water from the soil, and that rises through the tree's vascular system.",
+      "blanks": [
+        {
+          "id": "t4s4-b024",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 70,
+          "charEnd": 83,
+          "answer": "absorbs water",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "audio": "audio/t4s4/022.mp3",
+      "start": 300.99,
+      "end": 309.55,
+      "text": "But then in the warmer daytime, the change in temperature causes the water to be pushed back down to the bottom of the tree.",
+      "blanks": [
+        {
+          "id": "t4s4-b025",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 36,
+          "charEnd": 57,
+          "answer": "change in temperature",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "audio": "audio/t4s4/023.mp3",
+      "start": 309.55,
+      "end": 319.18,
+      "text": "This continual movement – up and down – leads to the formation of the sap needed for maple syrup production.",
+      "blanks": []
+    },
+    {
+      "index": 24,
+      "audio": "audio/t4s4/024.mp3",
+      "start": 319.18,
+      "end": 331.38,
+      "text": "When the tree is ready, it can be tapped and this involves drilling a small hole into the trunk and inserting a tube into it that ends in a bucket.",
+      "blanks": [
+        {
+          "id": "t4s4-b026",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 59,
+          "charEnd": 67,
+          "answer": "drilling",
+          "accepted": []
+        },
+        {
+          "id": "t4s4-b027",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 100,
+          "charEnd": 109,
+          "answer": "inserting",
+          "accepted": []
+        },
+        {
+          "id": "t4s4-b028",
+          "kind": "keypoint",
+          "questionNo": 36,
+          "charStart": 112,
+          "charEnd": 116,
+          "answer": "tube",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "audio": "audio/t4s4/025.mp3",
+      "start": 331.38,
+      "end": 341.98,
+      "text": "The trees can often take several taps, though the workers take care not to cause any damage to the healthy growth of the tree itself.",
+      "blanks": [
+        {
+          "id": "t4s4-b029",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 58,
+          "charEnd": 67,
+          "answer": "take care",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "audio": "audio/t4s4/026.mp3",
+      "start": 341.98,
+      "end": 350.95,
+      "text": "The sap that comes out of the trees consists of 98 percent water and 2 percent sugar and other nutrients.",
+      "blanks": [
+        {
+          "id": "t4s4-b030",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 36,
+          "charEnd": 47,
+          "answer": "consists of",
+          "accepted": []
+        },
+        {
+          "id": "t4s4-b031",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 95,
+          "charEnd": 104,
+          "answer": "nutrients",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "audio": "audio/t4s4/027.mp3",
+      "start": 350.95,
+      "end": 362.04,
+      "text": "It has to be boiled so that much of that water evaporates, and this process has to take place immediately, using what are called evaporators.",
+      "blanks": [
+        {
+          "id": "t4s4-b032",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 47,
+          "charEnd": 57,
+          "answer": "evaporates",
+          "accepted": []
+        },
+        {
+          "id": "t4s4-b033",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 83,
+          "charEnd": 93,
+          "answer": "take place",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "audio": "audio/t4s4/028.mp3",
+      "start": 362.04,
+      "end": 374.72,
+      "text": "These are basically extremely large pans – the sap is poured into these, a fire is built and the pans are then heated until the sap boils.",
+      "blanks": [
+        {
+          "id": "t4s4-b034",
+          "kind": "keypoint",
+          "questionNo": 37,
+          "charStart": 75,
+          "charEnd": 79,
+          "answer": "fire",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "audio": "audio/t4s4/029.mp3",
+      "start": 374.72,
+      "end": 380.76,
+      "text": "As it does this, the water evaporates, and the syrup begins to form.",
+      "blanks": []
+    },
+    {
+      "index": 30,
+      "audio": "audio/t4s4/030.mp3",
+      "start": 380.76,
+      "end": 397.34,
+      "text": "The evaporation process creates large quantities of steam, and the sap becomes thicker and denser, and, at just the right moment, when the sap is thick enough to be called maple syrup, the worker removes it from the heat.",
+      "blanks": [
+        {
+          "id": "t4s4-b035",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 32,
+          "charEnd": 48,
+          "answer": "large quantities",
+          "accepted": []
+        },
+        {
+          "id": "t4s4-b036",
+          "kind": "keypoint",
+          "questionNo": 38,
+          "charStart": 52,
+          "charEnd": 57,
+          "answer": "steam",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "audio": "audio/t4s4/031.mp3",
+      "start": 397.34,
+      "end": 410.33,
+      "text": "After this process, something called 'sugar sand' has to be filtered out as this builds up during the boiling and gives the syrup a cloudy appearance and a slightly gritty taste.",
+      "blanks": [
+        {
+          "id": "t4s4-b037",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 60,
+          "charEnd": 72,
+          "answer": "filtered out",
+          "accepted": []
+        },
+        {
+          "id": "t4s4-b038",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 81,
+          "charEnd": 90,
+          "answer": "builds up",
+          "accepted": []
+        },
+        {
+          "id": "t4s4-b039",
+          "kind": "keypoint",
+          "questionNo": 39,
+          "charStart": 132,
+          "charEnd": 138,
+          "answer": "cloudy",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "audio": "audio/t4s4/032.mp3",
+      "start": 410.33,
+      "end": 418.64,
+      "text": "Once this has been done, the syrup is ready to be packaged so that it can be used for a whole variety of products.",
+      "blanks": [
+        {
+          "id": "t4s4-b040",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 50,
+          "charEnd": 58,
+          "answer": "packaged",
+          "accepted": []
+        },
+        {
+          "id": "t4s4-b041",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 94,
+          "charEnd": 113,
+          "answer": "variety of products",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 33,
+      "audio": "audio/t4s4/033.mp3",
+      "start": 418.64,
+      "end": 429.04,
+      "text": "It takes 40 litres of sap to produce one litre of maple syrup so you can get an idea of how much is needed!",
+      "blanks": [
+        {
+          "id": "t4s4-b042",
+          "kind": "keypoint",
+          "questionNo": 40,
+          "charStart": 41,
+          "charEnd": 46,
+          "answer": "litre",
+          "accepted": [
+            "liter"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 34,
+      "audio": "audio/t4s4/034.mp3",
+      "start": 429.04,
+      "end": 432.0,
+      "text": "So that's the basic process.",
+      "blanks": []
+    },
+    {
+      "index": 35,
+      "audio": "audio/t4s4/035.mp3",
+      "start": 432.0,
+      "end": 506.07,
+      "text": "In places like Quebec where …",
+      "blanks": []
+    }
+  ]
+}

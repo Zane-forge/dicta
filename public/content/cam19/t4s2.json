@@ -1,0 +1,591 @@
+{
+  "id": "t4s2",
+  "test": 4,
+  "section": 2,
+  "title": "Which TWO problems with some training programmes for new ...",
+  "sentences": [
+    {
+      "index": 0,
+      "audio": "audio/t4s2/000.mp3",
+      "start": 44.42,
+      "end": 49.36,
+      "text": "My name's Liz Fuller and I'm a running coach with Compton Park Runners Club.",
+      "blanks": [
+        {
+          "id": "t4s2-b001",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 31,
+          "charEnd": 44,
+          "answer": "running coach",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "audio": "audio/t4s2/001.mp3",
+      "start": 49.36,
+      "end": 55.32,
+      "text": "Welcome to my podcast. If you're thinking about taking up running – I'm here to help.",
+      "blanks": [
+        {
+          "id": "t4s2-b002",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 48,
+          "charEnd": 57,
+          "answer": "taking up",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "audio": "audio/t4s2/002.mp3",
+      "start": 55.32,
+      "end": 62.89,
+      "text": "There are many training programmes available online which aim to help people build up to running 5 kilometres.",
+      "blanks": [
+        {
+          "id": "t4s2-b003",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 77,
+          "charEnd": 88,
+          "answer": "build up to",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "audio": "audio/t4s2/003.mp3",
+      "start": 62.89,
+      "end": 72.96,
+      "text": "Some of them are great and thousands of people of all ages are taking part in 5-kilometre races across the country as a result.",
+      "blanks": [
+        {
+          "id": "t4s2-b004",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 63,
+          "charEnd": 77,
+          "answer": "taking part in",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "audio": "audio/t4s2/004.mp3",
+      "start": 72.96,
+      "end": 78.44,
+      "text": "People like them because they're easy to follow and don't push them too hard.",
+      "blanks": []
+    },
+    {
+      "index": 5,
+      "audio": "audio/t4s2/005.mp3",
+      "start": 78.44,
+      "end": 90.6,
+      "text": "However, they don't work for everyone – especially if you suffer from something like a heart condition or asthma, because they're aimed at people with average fitness and running ability.",
+      "blanks": [
+        {
+          "id": "t4s2-b005",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 58,
+          "charEnd": 69,
+          "answer": "suffer from",
+          "accepted": []
+        },
+        {
+          "id": "t4s2-b006",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 87,
+          "charEnd": 102,
+          "answer": "heart condition",
+          "accepted": []
+        },
+        {
+          "id": "t4s2-b007",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 151,
+          "charEnd": 166,
+          "answer": "average fitness",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "audio": "audio/t4s2/006.mp3",
+      "start": 90.6,
+      "end": 100.79,
+      "text": "Another thing is that everyone is different – and if you have any specific questions related to your needs, there's no one to provide any answers.",
+      "blanks": [
+        {
+          "id": "t4s2-b008",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 66,
+          "charEnd": 84,
+          "answer": "specific questions",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "audio": "audio/t4s2/007.mp3",
+      "start": 100.79,
+      "end": 106.46,
+      "text": "I have a couple of simple tips I always give to new runners.",
+      "blanks": []
+    },
+    {
+      "index": 8,
+      "audio": "audio/t4s2/008.mp3",
+      "start": 106.46,
+      "end": 115.93,
+      "text": "I expect you've been told to run very slowly until your fitness increases – well, I find that can prevent progress.",
+      "blanks": []
+    },
+    {
+      "index": 9,
+      "audio": "audio/t4s2/009.mp3",
+      "start": 115.93,
+      "end": 124.18,
+      "text": "You should run at a speed that feels comfortable, but time yourself and try to run a bit faster each time.",
+      "blanks": [
+        {
+          "id": "t4s2-b009",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 54,
+          "charEnd": 67,
+          "answer": "time yourself",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "audio": "audio/t4s2/010.mp3",
+      "start": 124.18,
+      "end": 132.1,
+      "text": "Listening to music can be very helpful – it takes your mind off things and helps your body get into a rhythm.",
+      "blanks": [
+        {
+          "id": "t4s2-b010",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 102,
+          "charEnd": 108,
+          "answer": "rhythm",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "audio": "audio/t4s2/011.mp3",
+      "start": 132.1,
+      "end": 141.75,
+      "text": "I'd say that is better than running with a friend – especially as most people are competitive and that's not what you want when you're just starting.",
+      "blanks": [
+        {
+          "id": "t4s2-b011",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 82,
+          "charEnd": 93,
+          "answer": "competitive",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "audio": "audio/t4s2/012.mp3",
+      "start": 141.75,
+      "end": 157.29,
+      "text": "I don't think the time of day is especially important – some people are better in the evening, while others are morning people – but you need to be consistent, so aim to train regularly -twice a week is enough to begin with.",
+      "blanks": [
+        {
+          "id": "t4s2-b012",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 148,
+          "charEnd": 158,
+          "answer": "consistent",
+          "accepted": []
+        },
+        {
+          "id": "t4s2-b013",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 170,
+          "charEnd": 185,
+          "answer": "train regularly",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "audio": "audio/t4s2/013.mp3",
+      "start": 205.21,
+      "end": 215.68,
+      "text": "New members often say to me that they've been put off running either because they lack confidence, or they don't have time, or they think they dislike running.",
+      "blanks": [
+        {
+          "id": "t4s2-b014",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 46,
+          "charEnd": 53,
+          "answer": "put off",
+          "accepted": []
+        },
+        {
+          "id": "t4s2-b015",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 82,
+          "charEnd": 97,
+          "answer": "lack confidence",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "audio": "audio/t4s2/014.mp3",
+      "start": 215.68,
+      "end": 220.68,
+      "text": "Ceri, for example, joined the club two years ago at the age of 40.",
+      "blanks": []
+    },
+    {
+      "index": 15,
+      "audio": "audio/t4s2/015.mp3",
+      "start": 220.68,
+      "end": 226.18,
+      "text": "She'd always enjoyed running at school but wasn't sure if she'd be able to do it.",
+      "blanks": []
+    },
+    {
+      "index": 16,
+      "audio": "audio/t4s2/016.mp3",
+      "start": 226.18,
+      "end": 230.85,
+      "text": "She was worried about being left behind and being the slowest runner.",
+      "blanks": [
+        {
+          "id": "t4s2-b016",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 28,
+          "charEnd": 39,
+          "answer": "left behind",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "audio": "audio/t4s2/017.mp3",
+      "start": 230.85,
+      "end": 237.46,
+      "text": "But she says she was made to feel so welcome she soon forgot all about that.",
+      "blanks": []
+    },
+    {
+      "index": 18,
+      "audio": "audio/t4s2/018.mp3",
+      "start": 237.46,
+      "end": 246.73,
+      "text": "James had always hated the idea of running but a friend encouraged him to come along for a taster session and he hasn't looked back.",
+      "blanks": [
+        {
+          "id": "t4s2-b017",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 113,
+          "charEnd": 131,
+          "answer": "hasn't looked back",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "audio": "audio/t4s2/019.mp3",
+      "start": 246.73,
+      "end": 252.41,
+      "text": "He never misses a training session despite having a really demanding job.",
+      "blanks": [
+        {
+          "id": "t4s2-b018",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 18,
+          "charEnd": 34,
+          "answer": "training session",
+          "accepted": []
+        },
+        {
+          "id": "t4s2-b019",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 59,
+          "charEnd": 72,
+          "answer": "demanding job",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "audio": "audio/t4s2/020.mp3",
+      "start": 252.41,
+      "end": 262.87,
+      "text": "Leo was worried about having to commit himself to training sessions every week and wasn't sure he'd be able to fit training into his busy schedule.",
+      "blanks": [
+        {
+          "id": "t4s2-b020",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 32,
+          "charEnd": 49,
+          "answer": "commit himself to",
+          "accepted": []
+        },
+        {
+          "id": "t4s2-b021",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 133,
+          "charEnd": 146,
+          "answer": "busy schedule",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "audio": "audio/t4s2/021.mp3",
+      "start": 262.87,
+      "end": 270.17,
+      "text": "But after experiencing a lot of stress at work he came along to us and gave it a go.",
+      "blanks": [
+        {
+          "id": "t4s2-b022",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 32,
+          "charEnd": 46,
+          "answer": "stress at work",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "audio": "audio/t4s2/022.mp3",
+      "start": 270.17,
+      "end": 276.33,
+      "text": "Now he says he feels much more relaxed and he looks forward to his weekly run.",
+      "blanks": [
+        {
+          "id": "t4s2-b023",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 46,
+          "charEnd": 62,
+          "answer": "looks forward to",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "audio": "audio/t4s2/023.mp3",
+      "start": 276.33,
+      "end": 280.48,
+      "text": "Mark is quite typical of our new members.",
+      "blanks": []
+    },
+    {
+      "index": 24,
+      "audio": "audio/t4s2/024.mp3",
+      "start": 280.48,
+      "end": 291.0,
+      "text": "He's never considered himself to be a sporty person and it was only when he retired that he decided to take up the challenge of trying to run 5 kilometres.",
+      "blanks": [
+        {
+          "id": "t4s2-b024",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 76,
+          "charEnd": 83,
+          "answer": "retired",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "audio": "audio/t4s2/025.mp3",
+      "start": 291.0,
+      "end": 303.81,
+      "text": "It took him months to find the courage to contact us but felt reassured immediately as there were other people his age who were only just taking up running for the first time.",
+      "blanks": [
+        {
+          "id": "t4s2-b025",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 22,
+          "charEnd": 38,
+          "answer": "find the courage",
+          "accepted": []
+        },
+        {
+          "id": "t4s2-b026",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 57,
+          "charEnd": 71,
+          "answer": "felt reassured",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "audio": "audio/t4s2/026.mp3",
+      "start": 303.81,
+      "end": 307.73,
+      "text": "My own journey hasn't been easy.",
+      "blanks": []
+    },
+    {
+      "index": 27,
+      "audio": "audio/t4s2/027.mp3",
+      "start": 307.73,
+      "end": 313.5,
+      "text": "I did my first marathon when I was 37, after having had two kids.",
+      "blanks": [
+        {
+          "id": "t4s2-b027",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 15,
+          "charEnd": 23,
+          "answer": "marathon",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "audio": "audio/t4s2/028.mp3",
+      "start": 313.5,
+      "end": 319.6,
+      "text": "My husband had been running marathons for years, but I never dreamed I 'd be doing one with him.",
+      "blanks": []
+    },
+    {
+      "index": 29,
+      "audio": "audio/t4s2/029.mp3",
+      "start": 320.14,
+      "end": 330.9,
+      "text": "I managed to complete it in four hours, but I felt like giving up halfway through -it was only the support of the spectators that kept me going.",
+      "blanks": [
+        {
+          "id": "t4s2-b028",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 56,
+          "charEnd": 65,
+          "answer": "giving up",
+          "accepted": []
+        },
+        {
+          "id": "t4s2-b029",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 114,
+          "charEnd": 124,
+          "answer": "spectators",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "audio": "audio/t4s2/030.mp3",
+      "start": 330.9,
+      "end": 344.31,
+      "text": "I do think signing up for a race of whatever length is motivating – whether it's 5K or 25K – because it's good to have something to work towards and it gives you a sense of achievement.",
+      "blanks": [
+        {
+          "id": "t4s2-b030",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 11,
+          "charEnd": 25,
+          "answer": "signing up for",
+          "accepted": []
+        },
+        {
+          "id": "t4s2-b031",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 164,
+          "charEnd": 184,
+          "answer": "sense of achievement",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "audio": "audio/t4s2/031.mp3",
+      "start": 344.31,
+      "end": 352.58,
+      "text": "I did my first 10K after only six months, which was certainly very challenging and not something I 'd necessarily recommend.",
+      "blanks": []
+    },
+    {
+      "index": 32,
+      "audio": "audio/t4s2/032.mp3",
+      "start": 352.58,
+      "end": 367.57,
+      "text": "But after you've been training for a few weeks, it's worth putting your name down for a 5K – some people find they only need a few practice runs before taking part in a race, but I'd give yourself a couple of months at least.",
+      "blanks": [
+        {
+          "id": "t4s2-b032",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 131,
+          "charEnd": 144,
+          "answer": "practice runs",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 33,
+      "audio": "audio/t4s2/033.mp3",
+      "start": 367.57,
+      "end": 369.5,
+      "text": "Well, I hope that's given...",
+      "blanks": []
+    }
+  ]
+}

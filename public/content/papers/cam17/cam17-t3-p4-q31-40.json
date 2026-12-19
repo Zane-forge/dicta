@@ -1,0 +1,182 @@
+{
+  "id": "cam17-t3-p4-q31-40",
+  "bookId": "cam17",
+  "bookNumber": 17,
+  "test": 3,
+  "part": 4,
+  "firstQuestion": 31,
+  "lastQuestion": 40,
+  "audio": "cam17/audio/cam17-t3-p4.mp3",
+  "durationSec": 486.82,
+  "blocks": [
+    {
+      "kind": "completion",
+      "firstQuestion": 31,
+      "lastQuestion": 40,
+      "instruction": "ONE WORD ONLY",
+      "sections": [
+        {
+          "heading": "Hibernation",
+          "questions": [
+            {
+              "number": 31,
+              "before": "birds hibernated underwater or buried themselves in ",
+              "after": "",
+              "answer": "mud",
+              "accepted": [],
+              "clipStart": 137.87,
+              "clipEnd": 149.61,
+              "transcript": "spend winter hidden in mud till the weather changed",
+              "trapDetail": "'hidden in mud' = 'buried themselves in mud'.",
+              "distractors": [
+                "underwater"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Transmutation",
+          "questions": [
+            {
+              "number": 32,
+              "before": "redstarts experience loss of ",
+              "after": "",
+              "answer": "feathers",
+              "accepted": [],
+              "clipStart": 189.55,
+              "clipEnd": 204.69,
+              "transcript": "redstarts' began to lose their feathers and thought they then turned into robins",
+              "trapDetail": "'lose their feathers' = 'loss of feathers'.",
+              "distractors": [
+                "robins"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Aristotle's assumptions logical",
+          "questions": [
+            {
+              "number": 33,
+              "before": "two species had similar ",
+              "after": "",
+              "answer": "shape",
+              "accepted": [],
+              "clipStart": 205.1,
+              "clipEnd": 218.22,
+              "transcript": "species are similar in shape",
+              "trapDetail": "'similar in shape'.",
+              "distractors": [
+                "size"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "17th century",
+          "questions": [
+            {
+              "number": 34,
+              "before": "Morton popularised idea birds fly to the ",
+              "after": " in winter",
+              "answer": "moon",
+              "accepted": [],
+              "clipStart": 472.06,
+              "clipEnd": 481.81,
+              "transcript": "claiming that birds migrate to the moon and back every year",
+              "trapDetail": "'migrate to the moon'.",
+              "distractors": []
+            }
+          ]
+        },
+        {
+          "heading": null,
+          "questions": [
+            {
+              "number": 35,
+              "before": "In 1822, stork had African spear in its ",
+              "after": "",
+              "answer": "neck",
+              "accepted": [],
+              "clipStart": 472.06,
+              "clipEnd": 481.81,
+              "transcript": "because of the long spear in its neck which incredibly had not killed it",
+              "trapDetail": "'spear in its neck'.",
+              "distractors": [
+                "spear"
+              ]
+            },
+            {
+              "number": 36,
+              "before": "Previously no ",
+              "after": " that storks migrate to Africa",
+              "answer": "evidence",
+              "accepted": [],
+              "clipStart": 472.06,
+              "clipEnd": 481.81,
+              "transcript": "it was the first evidence that storks spend their winters in sub-Saharan Africa",
+              "trapDetail": "'first evidence' = 'previously no evidence'.",
+              "distractors": [
+                "theory"
+              ]
+            },
+            {
+              "number": 37,
+              "before": "Little known about ",
+              "after": " and journeys until ringing",
+              "answer": "destinations",
+              "accepted": [],
+              "clipStart": 472.06,
+              "clipEnd": 474.5,
+              "transcript": "information was available about the actual destinations of particular species",
+              "trapDetail": "'destinations and journeys'.",
+              "distractors": [
+                "journeys"
+              ]
+            },
+            {
+              "number": 38,
+              "before": "Incapable of travelling across huge ",
+              "after": "",
+              "answer": "oceans",
+              "accepted": [],
+              "clipStart": 325.56,
+              "clipEnd": 343.38,
+              "transcript": "impossible that small birds weighing only a few grams could fly over vast oceans",
+              "trapDetail": "'fly over vast oceans' = 'travelling across huge oceans'.",
+              "distractors": []
+            },
+            {
+              "number": 39,
+              "before": "Ringing depended on what is called the '",
+              "after": "' of dead birds",
+              "answer": "recovery",
+              "accepted": [],
+              "clipStart": 344.38,
+              "clipEnd": 369.87,
+              "transcript": "relies upon what is known as 'recovery'",
+              "trapDetail": "'what is known as recovery'.",
+              "distractors": [
+                "ringing"
+              ]
+            },
+            {
+              "number": 40,
+              "before": "In 1931, the first ",
+              "after": " to show migration was printed",
+              "answer": "atlas",
+              "accepted": [],
+              "clipStart": 475.61,
+              "clipEnd": 481.81,
+              "transcript": "In 1931, an atlas was published showing where the most common species migrated",
+              "trapDetail": "'an atlas was published' = 'first atlas was printed'.",
+              "distractors": [
+                "map"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

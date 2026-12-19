@@ -1,0 +1,658 @@
+{
+  "id": "t4s1",
+  "test": 4,
+  "section": 1,
+  "title": "Granary Cottage",
+  "sentences": [
+    {
+      "index": 0,
+      "audio": "audio/t4s1/000.mp3",
+      "start": 88.34,
+      "end": 89.43,
+      "text": "Hello?",
+      "blanks": []
+    },
+    {
+      "index": 1,
+      "audio": "audio/t4s1/001.mp3",
+      "start": 89.43,
+      "end": 94.86,
+      "text": "Oh hello. I was hoping to speak to Jack Fitzgerald about renting a cottage.",
+      "blanks": [
+        {
+          "id": "t4s1-b001",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 57,
+          "charEnd": 74,
+          "answer": "renting a cottage",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "audio": "audio/t4s1/002.mp3",
+      "start": 95.44,
+      "end": 100.58,
+      "text": "I'm his wife, Shirley, and we own the cottages together, so I'm sure I can help you.",
+      "blanks": []
+    },
+    {
+      "index": 3,
+      "audio": "audio/t4s1/003.mp3",
+      "start": 101.08,
+      "end": 112.78,
+      "text": "Great. My name's Tom. Some friends of ours rented Granary Cottage from you last year, and they thought it was great. So my wife and I are hoping to come in May for a week.",
+      "blanks": []
+    },
+    {
+      "index": 4,
+      "audio": "audio/t4s1/004.mp3",
+      "start": 112.78,
+      "end": 115.36,
+      "text": "What date did you have in mind?",
+      "blanks": [
+        {
+          "id": "t4s1-b002",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 18,
+          "charEnd": 30,
+          "answer": "have in mind",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "audio": "audio/t4s1/005.mp3",
+      "start": 115.36,
+      "end": 118.64,
+      "text": "The week beginning the 14th, if possible.",
+      "blanks": []
+    },
+    {
+      "index": 6,
+      "audio": "audio/t4s1/006.mp3",
+      "start": 118.64,
+      "end": 133.55,
+      "text": "I'll just check … I'm sorry, Tom, it's already booked that week. It's free the week beginning the 28th, though, for seven nights. In fact, that's the only time you could have it in May.",
+      "blanks": [
+        {
+          "id": "t4s1-b003",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 39,
+          "charEnd": 53,
+          "answer": "already booked",
+          "accepted": []
+        },
+        {
+          "id": "t4s1-b004",
+          "kind": "keypoint",
+          "questionNo": 1,
+          "charStart": 98,
+          "charEnd": 102,
+          "answer": "28th",
+          "accepted": [
+            "28",
+            "twenty-eighth",
+            "twenty eighth"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "audio": "audio/t4s1/007.mp3",
+      "start": 134.03,
+      "end": 143.22,
+      "text": "Oh. Well, we could manage that, I think. We'd just need to change a couple of things. How much would it cost?",
+      "blanks": []
+    },
+    {
+      "index": 8,
+      "audio": "audio/t4s1/008.mp3",
+      "start": 143.22,
+      "end": 149.29,
+      "text": "That's the beginning of high season, so it'd be £550 for the week.",
+      "blanks": [
+        {
+          "id": "t4s1-b005",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 24,
+          "charEnd": 35,
+          "answer": "high season",
+          "accepted": []
+        },
+        {
+          "id": "t4s1-b006",
+          "kind": "keypoint",
+          "questionNo": 2,
+          "charStart": 49,
+          "charEnd": 52,
+          "answer": "550",
+          "accepted": [
+            "five hundred and fifty",
+            "five hundred fifty"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "audio": "audio/t4s1/009.mp3",
+      "start": 149.87,
+      "end": 158.43,
+      "text": "Ah. That's a bit more than we wanted to pay, I'm afraid. We've budgeted up to £500 for accommodation.",
+      "blanks": [
+        {
+          "id": "t4s1-b007",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 63,
+          "charEnd": 71,
+          "answer": "budgeted",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "audio": "audio/t4s1/010.mp3",
+      "start": 158.43,
+      "end": 166.19,
+      "text": "Well, we've just finished converting another building into a cottage, which we're calling Chervil Cottage.",
+      "blanks": [
+        {
+          "id": "t4s1-b008",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 26,
+          "charEnd": 36,
+          "answer": "converting",
+          "accepted": []
+        },
+        {
+          "id": "t4s1-b009",
+          "kind": "keypoint",
+          "questionNo": 3,
+          "charStart": 90,
+          "charEnd": 97,
+          "answer": "Chervil",
+          "accepted": [
+            "chervil"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "audio": "audio/t4s1/011.mp3",
+      "start": 166.63,
+      "end": 168.75,
+      "text": "Sorry? What was that again?",
+      "blanks": []
+    },
+    {
+      "index": 12,
+      "audio": "audio/t4s1/012.mp3",
+      "start": 168.75,
+      "end": 177.26,
+      "text": "Chervil. C-H-E-R-V for Victor I-L.",
+      "blanks": []
+    },
+    {
+      "index": 13,
+      "audio": "audio/t4s1/013.mp3",
+      "start": 177.26,
+      "end": 179.13,
+      "text": "Oh, that's a herb, isn't it?",
+      "blanks": []
+    },
+    {
+      "index": 14,
+      "audio": "audio/t4s1/014.mp3",
+      "start": 179.53,
+      "end": 188.04,
+      "text": "That's right. It grows fairly wild around here. You could have that for the week you want for £480.",
+      "blanks": []
+    },
+    {
+      "index": 15,
+      "audio": "audio/t4s1/015.mp3",
+      "start": 188.04,
+      "end": 191.71,
+      "text": "OK. So could you tell me something about it, please?",
+      "blanks": []
+    },
+    {
+      "index": 16,
+      "audio": "audio/t4s1/016.mp3",
+      "start": 192.11,
+      "end": 199.66,
+      "text": "Of course. The building was built as a garage. It's a little smaller than Granary Cottage.",
+      "blanks": [
+        {
+          "id": "t4s1-b010",
+          "kind": "keypoint",
+          "questionNo": 4,
+          "charStart": 39,
+          "charEnd": 45,
+          "answer": "garage",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "audio": "audio/t4s1/017.mp3",
+      "start": 199.66,
+      "end": 201.89,
+      "text": "So that must sleep two people, as well?",
+      "blanks": []
+    },
+    {
+      "index": 18,
+      "audio": "audio/t4s1/018.mp3",
+      "start": 202.45,
+      "end": 205.03,
+      "text": "That's right. There's a double bedroom.",
+      "blanks": [
+        {
+          "id": "t4s1-b011",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 24,
+          "charEnd": 38,
+          "answer": "double bedroom",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "audio": "audio/t4s1/019.mp3",
+      "start": 205.03,
+      "end": 206.07,
+      "text": "Does it have a garden?",
+      "blanks": [
+        {
+          "id": "t4s1-b012",
+          "kind": "keypoint",
+          "questionNo": 5,
+          "charStart": 15,
+          "charEnd": 21,
+          "answer": "garden",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "audio": "audio/t4s1/020.mp3",
+      "start": 206.55,
+      "end": 219.91,
+      "text": "Yes, you get to it from the living room through French doors, and we provide two deckchairs. We hope to build a patio in the near future, but I wouldn't like to guarantee it'll be finished by May.",
+      "blanks": [
+        {
+          "id": "t4s1-b013",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 48,
+          "charEnd": 60,
+          "answer": "French doors",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "audio": "audio/t4s1/021.mp3",
+      "start": 220.27,
+      "end": 221.23,
+      "text": "OK.",
+      "blanks": []
+    },
+    {
+      "index": 22,
+      "audio": "audio/t4s1/022.mp3",
+      "start": 221.23,
+      "end": 232.95,
+      "text": "The front door opens onto the old farmyard, and parking isn't a problem - there's plenty of room at the front for that. There are some trees and potted plants there.",
+      "blanks": [
+        {
+          "id": "t4s1-b014",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 15,
+          "charEnd": 25,
+          "answer": "opens onto",
+          "accepted": []
+        },
+        {
+          "id": "t4s1-b015",
+          "kind": "keypoint",
+          "questionNo": 6,
+          "charStart": 48,
+          "charEnd": 55,
+          "answer": "parking",
+          "accepted": []
+        },
+        {
+          "id": "t4s1-b016",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 145,
+          "charEnd": 158,
+          "answer": "potted plants",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "audio": "audio/t4s1/023.mp3",
+      "start": 268.91,
+      "end": 276.06,
+      "text": "What about facilities in the cottage? It has standard things like a cooker and fridge, I presume.",
+      "blanks": [
+        {
+          "id": "t4s1-b017",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 11,
+          "charEnd": 21,
+          "answer": "facilities",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "audio": "audio/t4s1/024.mp3",
+      "start": 276.06,
+      "end": 282.92,
+      "text": "In the kitchen area there's a fridge-freezer and we've just put in an electric cooker.",
+      "blanks": [
+        {
+          "id": "t4s1-b018",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 70,
+          "charEnd": 85,
+          "answer": "electric cooker",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "audio": "audio/t4s1/025.mp3",
+      "start": 282.92,
+      "end": 284.64,
+      "text": "Is there a washing machine?",
+      "blanks": [
+        {
+          "id": "t4s1-b019",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 11,
+          "charEnd": 26,
+          "answer": "washing machine",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "audio": "audio/t4s1/026.mp3",
+      "start": 285.14,
+      "end": 299.98,
+      "text": "Yes. There's also a TV in the living room, which plays DVDs too. The bathroom is too small for a bath, so there's a shower instead. I think a lot of people prefer that nowadays, anyway.",
+      "blanks": [
+        {
+          "id": "t4s1-b020",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 116,
+          "charEnd": 122,
+          "answer": "shower",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "audio": "audio/t4s1/027.mp3",
+      "start": 299.98,
+      "end": 304.72,
+      "text": "It's more environmentally friendly, isn't it? Unless you spend half the day in it!",
+      "blanks": [
+        {
+          "id": "t4s1-b021",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 10,
+          "charEnd": 34,
+          "answer": "environmentally friendly",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "audio": "audio/t4s1/028.mp3",
+      "start": 304.98,
+      "end": 305.85,
+      "text": "Exactly.",
+      "blanks": []
+    },
+    {
+      "index": 29,
+      "audio": "audio/t4s1/029.mp3",
+      "start": 305.85,
+      "end": 310.92,
+      "text": "What about heating? It sometimes gets quite cool at that time of year.",
+      "blanks": []
+    },
+    {
+      "index": 30,
+      "audio": "audio/t4s1/030.mp3",
+      "start": 310.92,
+      "end": 319.4,
+      "text": "There's central heating, and if you want to light a fire, there's a stove. We can provide all the wood you need for it.",
+      "blanks": [
+        {
+          "id": "t4s1-b022",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 8,
+          "charEnd": 23,
+          "answer": "central heating",
+          "accepted": []
+        },
+        {
+          "id": "t4s1-b023",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 44,
+          "charEnd": 56,
+          "answer": "light a fire",
+          "accepted": []
+        },
+        {
+          "id": "t4s1-b024",
+          "kind": "keypoint",
+          "questionNo": 7,
+          "charStart": 98,
+          "charEnd": 102,
+          "answer": "wood",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "audio": "audio/t4s1/031.mp3",
+      "start": 319.4,
+      "end": 326.44,
+      "text": "It smells so much nicer than coal, and it makes the room very cosy - we've got one in our own house.",
+      "blanks": []
+    },
+    {
+      "index": 32,
+      "audio": "audio/t4s1/032.mp3",
+      "start": 326.44,
+      "end": 331.54,
+      "text": "That sounds very pleasant. Perhaps we should come in the winter, to make the most of it!",
+      "blanks": []
+    },
+    {
+      "index": 33,
+      "audio": "audio/t4s1/033.mp3",
+      "start": 331.8,
+      "end": 341.06,
+      "text": "Yes, we find we don't want to go out when we've got the fire burning. There are some attractive views from the cottage, which I haven't mentioned.",
+      "blanks": [
+        {
+          "id": "t4s1-b025",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 85,
+          "charEnd": 101,
+          "answer": "attractive views",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 34,
+      "audio": "audio/t4s1/034.mp3",
+      "start": 341.06,
+      "end": 358.04,
+      "text": "There's a famous stone bridge - it's one of the oldest in the region, and you can see it from the living room. It isn't far away. The bedroom window looks in the opposite direction, and has a lovely view of the hills and the monument at the top.",
+      "blanks": [
+        {
+          "id": "t4s1-b026",
+          "kind": "keypoint",
+          "questionNo": 8,
+          "charStart": 23,
+          "charEnd": 29,
+          "answer": "bridge",
+          "accepted": []
+        },
+        {
+          "id": "t4s1-b027",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 162,
+          "charEnd": 180,
+          "answer": "opposite direction",
+          "accepted": []
+        },
+        {
+          "id": "t4s1-b028",
+          "kind": "keypoint",
+          "questionNo": 9,
+          "charStart": 225,
+          "charEnd": 233,
+          "answer": "monument",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 35,
+      "audio": "audio/t4s1/035.mp3",
+      "start": 358.58,
+      "end": 364.45,
+      "text": "Well, that all sounds perfect. I'd like to book it, please. Would you want a deposit?",
+      "blanks": [
+        {
+          "id": "t4s1-b029",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 77,
+          "charEnd": 84,
+          "answer": "deposit",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 36,
+      "audio": "audio/t4s1/036.mp3",
+      "start": 364.45,
+      "end": 373.52,
+      "text": "Yes, we ask for thirty percent to secure your booking, so that'll be, um, £144.",
+      "blanks": [
+        {
+          "id": "t4s1-b030",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 34,
+          "charEnd": 53,
+          "answer": "secure your booking",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 37,
+      "audio": "audio/t4s1/037.mp3",
+      "start": 373.52,
+      "end": 376.24,
+      "text": "And when would you like the rest of the money?",
+      "blanks": []
+    },
+    {
+      "index": 38,
+      "audio": "audio/t4s1/038.mp3",
+      "start": 376.24,
+      "end": 381.16,
+      "text": "You're coming in May, so the last day of March, please.",
+      "blanks": [
+        {
+          "id": "t4s1-b031",
+          "kind": "keypoint",
+          "questionNo": 10,
+          "charStart": 41,
+          "charEnd": 46,
+          "answer": "March",
+          "accepted": [
+            "march"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 39,
+      "audio": "audio/t4s1/039.mp3",
+      "start": 381.16,
+      "end": 382.08,
+      "text": "Fine.",
+      "blanks": []
+    },
+    {
+      "index": 40,
+      "audio": "audio/t4s1/040.mp3",
+      "start": 382.08,
+      "end": 385.21,
+      "text": "Excellent. Could I just take your details …",
+      "blanks": [
+        {
+          "id": "t4s1-b032",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 24,
+          "charEnd": 41,
+          "answer": "take your details",
+          "accepted": []
+        }
+      ]
+    }
+  ]
+}

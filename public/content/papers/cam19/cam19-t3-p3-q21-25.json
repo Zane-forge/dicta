@@ -1,0 +1,166 @@
+{
+  "id": "cam19-t3-p3-q21-25",
+  "bookId": "cam19",
+  "bookNumber": 19,
+  "test": 3,
+  "part": 3,
+  "firstQuestion": 21,
+  "lastQuestion": 25,
+  "audio": "cam19/audio/cam19-t3-p3.mp3",
+  "durationSec": 422.14,
+  "blocks": [
+    {
+      "kind": "choice",
+      "firstQuestion": 21,
+      "lastQuestion": 25,
+      "instruction": "Choose the correct letter, A, B or C.",
+      "questions": [
+        {
+          "numbers": [
+            21
+          ],
+          "selectCount": 1,
+          "prompt": "How does Clare feel about the students in her Year 12 science class?",
+          "options": [
+            {
+              "key": "A",
+              "text": "worried that they are not making progress"
+            },
+            {
+              "key": "B",
+              "text": "challenged by their poor behaviour in class"
+            },
+            {
+              "key": "C",
+              "text": "frustrated at their lack of interest in the subject"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 69.61,
+          "clipEnd": 74.99,
+          "transcript": "Not brilliant. I'm really struggling with my Year 12 science class... totally unmotivated",
+          "trapDetail": "'unmotivated / struggling to engage' = 'frustrated at their lack of interest' (C).",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            22
+          ],
+          "selectCount": 1,
+          "prompt": "How does Jake react to Clare's suggestion about an experiment based on children's diet?",
+          "options": [
+            {
+              "key": "A",
+              "text": "He is concerned that the results might not be meaningful."
+            },
+            {
+              "key": "B",
+              "text": "He feels some of the data might be difficult to obtain."
+            },
+            {
+              "key": "C",
+              "text": "He suspects that the conclusions might be upsetting."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 100.45,
+          "clipEnd": 108.57,
+          "transcript": "I was wondering about something on the children's diets... parents might not report accurately",
+          "trapDetail": "'hard to get accurate parent reports' = 'data might be difficult to obtain' (B).",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            23
+          ],
+          "selectCount": 1,
+          "prompt": "What problem do they agree may be involved in an experiment involving animals?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Any results may not apply to humans."
+            },
+            {
+              "key": "B",
+              "text": "It may be complicated to get permission."
+            },
+            {
+              "key": "C",
+              "text": "Students may not be happy about animal experiments."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 161.67,
+          "clipEnd": 170.51,
+          "transcript": "if we found out that, say, a particular diet affects the health of animals, the same thing wouldn't necessarily be true for people",
+          "trapDetail": "'wouldn't necessarily be true for people' = 'results may not apply to humans' (A).",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            24
+          ],
+          "selectCount": 1,
+          "prompt": "What question do they decide the experiment should address?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Are mice capable of controlling their food intake?"
+            },
+            {
+              "key": "B",
+              "text": "Does an increase in sugar lead to health problems?"
+            },
+            {
+              "key": "C",
+              "text": "How much do supplements of different kinds affect health?"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 215.91,
+          "clipEnd": 221.49,
+          "transcript": "focus could be on whether mice can control their own diet",
+          "trapDetail": "'control their own diet' = 'controlling their food intake' (A).",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            25
+          ],
+          "selectCount": 1,
+          "prompt": "Clare might also consider doing another experiment involving",
+          "options": [
+            {
+              "key": "A",
+              "text": "other types of food supplement."
+            },
+            {
+              "key": "B",
+              "text": "different genetic strains of mice."
+            },
+            {
+              "key": "C",
+              "text": "varying amounts of exercise."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 236.49,
+          "clipEnd": 246.31,
+          "transcript": "give some of the mice the chance to be more active, running on a wheel or something, and the others just sit around",
+          "trapDetail": "'more active running on a wheel vs sitting around' = 'varying amounts of exercise' (C).",
+          "distractors": []
+        }
+      ]
+    }
+  ]
+}

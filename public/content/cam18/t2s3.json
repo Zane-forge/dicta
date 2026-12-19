@@ -1,0 +1,508 @@
+{
+  "id": "t2s3",
+  "test": 2,
+  "section": 3,
+  "title": "Why do the students think the Laki eruption of 1783 is so...",
+  "sentences": [
+    {
+      "index": 0,
+      "audio": "audio/t2s3/000.mp3",
+      "start": 65.61,
+      "end": 71.49,
+      "text": "So, Michelle, shall we make a start on our presentation? We haven't got that much time left.",
+      "blanks": [
+        {
+          "id": "t2s3-b001",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 23,
+          "charEnd": 35,
+          "answer": "make a start",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "audio": "audio/t2s3/001.mp3",
+      "start": 71.85,
+      "end": 81.31,
+      "text": "No, Adam. But at least we've done all the background reading. I found it really interesting - I'd never even heard of the Laki eruption before this.",
+      "blanks": [
+        {
+          "id": "t2s3-b002",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 42,
+          "charEnd": 60,
+          "answer": "background reading",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "audio": "audio/t2s3/002.mp3",
+      "start": 81.57,
+      "end": 85.71,
+      "text": "Me neither. I suppose 1783 is a long time ago.",
+      "blanks": []
+    },
+    {
+      "index": 3,
+      "audio": "audio/t2s3/003.mp3",
+      "start": 86.13,
+      "end": 90.47,
+      "text": "But it was a huge eruption and it had such devastating consequences.",
+      "blanks": [
+        {
+          "id": "t2s3-b003",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 43,
+          "charEnd": 67,
+          "answer": "devastating consequences",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "audio": "audio/t2s3/004.mp3",
+      "start": 91.17,
+      "end": 104.85,
+      "text": "I know. It was great there were so many primary sources to look at. It really gives you a sense of how catastrophic the volcano was. People were really trying to make sense of the science for the first time.",
+      "blanks": [
+        {
+          "id": "t2s3-b004",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 40,
+          "charEnd": 55,
+          "answer": "primary sources",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b005",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 162,
+          "charEnd": 175,
+          "answer": "make sense of",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "audio": "audio/t2s3/005.mp3",
+      "start": 105.23,
+      "end": 116.51,
+      "text": "That's right. But what I found more significant was how it impacted directly and indirectly on political events, as well as having massive social and economic consequences.",
+      "blanks": [
+        {
+          "id": "t2s3-b006",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 36,
+          "charEnd": 47,
+          "answer": "significant",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b007",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 95,
+          "charEnd": 111,
+          "answer": "political events",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "audio": "audio/t2s3/006.mp3",
+      "start": 116.99,
+      "end": 121.12,
+      "text": "I know. That should be the main focus of our presentation.",
+      "blanks": []
+    },
+    {
+      "index": 7,
+      "audio": "audio/t2s3/007.mp3",
+      "start": 121.12,
+      "end": 133.61,
+      "text": "The observations made by people at the time were interesting, weren't they? I mean, they all gave a pretty consistent account of what happened, even if they didn't always use the same terminology.",
+      "blanks": [
+        {
+          "id": "t2s3-b008",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 107,
+          "charEnd": 125,
+          "answer": "consistent account",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b009",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 184,
+          "charEnd": 195,
+          "answer": "terminology",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "audio": "audio/t2s3/008.mp3",
+      "start": 134.15,
+      "end": 143.45,
+      "text": "Yeah. I was surprised there were so many weather stations established by that time – so, you know, you can see how the weather changed, often by the hour.",
+      "blanks": [
+        {
+          "id": "t2s3-b010",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 41,
+          "charEnd": 57,
+          "answer": "weather stations",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "audio": "audio/t2s3/009.mp3",
+      "start": 143.87,
+      "end": 151.83,
+      "text": "Right. Writers at the time talked about the Laki haze to describe the volcanic fog that spread across Europe.",
+      "blanks": []
+    },
+    {
+      "index": 10,
+      "audio": "audio/t2s3/010.mp3",
+      "start": 151.83,
+      "end": 162.73,
+      "text": "They all realised that this wasn't the sort of fog they were used to – and of course this was in pre-industrial times- so they hadn't experienced sulphur-smelling fog before.",
+      "blanks": []
+    },
+    {
+      "index": 11,
+      "audio": "audio/t2s3/011.mp3",
+      "start": 163.01,
+      "end": 163.93,
+      "text": "No, that's true.",
+      "blanks": []
+    },
+    {
+      "index": 12,
+      "audio": "audio/t2s3/012.mp3",
+      "start": 164.39,
+      "end": 177.41,
+      "text": "Reports from the period blamed the haze for an increase in headaches, respiratory issues and asthma attacks. And they all describe how it covered the sun and made it look a strange red colour.",
+      "blanks": [
+        {
+          "id": "t2s3-b011",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 70,
+          "charEnd": 88,
+          "answer": "respiratory issues",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "audio": "audio/t2s3/013.mp3",
+      "start": 177.41,
+      "end": 179.32,
+      "text": "Must have been very weird.",
+      "blanks": []
+    },
+    {
+      "index": 14,
+      "audio": "audio/t2s3/014.mp3",
+      "start": 179.32,
+      "end": 188.83,
+      "text": "It's interesting that Benjamin Franklin wrote about the haze. Did you read that? He was the American ambassador in Paris at the time.",
+      "blanks": []
+    },
+    {
+      "index": 15,
+      "audio": "audio/t2s3/015.mp3",
+      "start": 189.15,
+      "end": 195.28,
+      "text": "Yeah. At first no one realised that the haze was caused by the volcanic eruption in Iceland.",
+      "blanks": [
+        {
+          "id": "t2s3-b012",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 63,
+          "charEnd": 80,
+          "answer": "volcanic eruption",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "audio": "audio/t2s3/016.mp3",
+      "start": 195.28,
+      "end": 198.95,
+      "text": "It was Benjamin Franklin who realised that before anyone else.",
+      "blanks": []
+    },
+    {
+      "index": 17,
+      "audio": "audio/t2s3/017.mp3",
+      "start": 199.53,
+      "end": 212.87,
+      "text": "He's often credited with that, apparently. But a French naturalist beat him to it – I can't remember his name. I'd have to look it up. Then other naturalists had the same idea – all independently of each other.",
+      "blanks": [
+        {
+          "id": "t2s3-b013",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 11,
+          "charEnd": 24,
+          "answer": "credited with",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b014",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 123,
+          "charEnd": 133,
+          "answer": "look it up",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "audio": "audio/t2s3/018.mp3",
+      "start": 213.25,
+      "end": 224.93,
+      "text": "Oh right. We should talk about the immediate impact of the eruption, which was obviously enormous- especially in Iceland, where so many people died.",
+      "blanks": [
+        {
+          "id": "t2s3-b015",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 35,
+          "charEnd": 51,
+          "answer": "immediate impact",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "audio": "audio/t2s3/019.mp3",
+      "start": 224.93,
+      "end": 234.3,
+      "text": "Mmm. You'd expect that- and the fact that the volcanic ash drifted so swiftly – but not that the effects would go on for so long.",
+      "blanks": [
+        {
+          "id": "t2s3-b016",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 46,
+          "charEnd": 58,
+          "answer": "volcanic ash",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b017",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 111,
+          "charEnd": 116,
+          "answer": "go on",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "audio": "audio/t2s3/020.mp3",
+      "start": 234.3,
+      "end": 241.63,
+      "text": "Or that two years after the eruption, strange weather events were being reported as far away as North America and North Africa.",
+      "blanks": []
+    },
+    {
+      "index": 21,
+      "audio": "audio/t2s3/021.mp3",
+      "start": 242.07,
+      "end": 255.25,
+      "text": "No. I found all that hard to believe too. It must have been terrible- and there was nothing anyone could do about it, even if they knew the ash cloud was coming in their direction.",
+      "blanks": []
+    },
+    {
+      "index": 22,
+      "audio": "audio/t2s3/022.mp3",
+      "start": 292.3,
+      "end": 300.52,
+      "text": "We should run through some of the terrible consequences of the eruption experienced in different countries. There's quite a varied range.",
+      "blanks": [
+        {
+          "id": "t2s3-b018",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 10,
+          "charEnd": 21,
+          "answer": "run through",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "audio": "audio/t2s3/023.mp3",
+      "start": 300.96,
+      "end": 305.76,
+      "text": "Starting with Iceland, where the impact on farming was devastating.",
+      "blanks": []
+    },
+    {
+      "index": 24,
+      "audio": "audio/t2s3/024.mp3",
+      "start": 305.76,
+      "end": 320.47,
+      "text": "Mmm. One of the most dramatic things there was the effect on livestock as they grazed in the fields. They were poisoned because they ate vegetation that had been contaminated with fluorine as a result of the volcanic fallout.",
+      "blanks": [
+        {
+          "id": "t2s3-b019",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 61,
+          "charEnd": 70,
+          "answer": "livestock",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b020",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 162,
+          "charEnd": 179,
+          "answer": "contaminated with",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "audio": "audio/t2s3/025.mp3",
+      "start": 320.47,
+      "end": 332.0,
+      "text": "That was horrible. In Egypt, the bizarre weather patterns led to a severe drought and as a result the Nile didn't flood, which meant the crops all failed.",
+      "blanks": [
+        {
+          "id": "t2s3-b021",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 41,
+          "charEnd": 57,
+          "answer": "weather patterns",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b022",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 67,
+          "charEnd": 81,
+          "answer": "severe drought",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "audio": "audio/t2s3/026.mp3",
+      "start": 332.0,
+      "end": 342.64,
+      "text": "It's so far from where the eruption happened and yet the famine there led to more people dying than any other country. It was worse than the plague.",
+      "blanks": [
+        {
+          "id": "t2s3-b023",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 57,
+          "charEnd": 63,
+          "answer": "famine",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "audio": "audio/t2s3/027.mp3",
+      "start": 342.64,
+      "end": 359.49,
+      "text": "OK. Then in the UK the mortality rate went up a lot- presumably from respiratory illnesses. According to one report it was about double the usual number and included an unusually high percentage of people under the age of 25.",
+      "blanks": [
+        {
+          "id": "t2s3-b024",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 23,
+          "charEnd": 37,
+          "answer": "mortality rate",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b025",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 179,
+          "charEnd": 194,
+          "answer": "high percentage",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "audio": "audio/t2s3/028.mp3",
+      "start": 359.49,
+      "end": 377.03,
+      "text": "Mmm. I think people will be surprised to hear that the weather in the USA was badly affected too. George Washington even makes a note in his diary that they were snowbound until March in Virginia. That was before he became president.",
+      "blanks": []
+    },
+    {
+      "index": 29,
+      "audio": "audio/t2s3/029.mp3",
+      "start": 377.43,
+      "end": 382.62,
+      "text": "Yes, and there was ice floating down the Mississippi, which was unprecedented.",
+      "blanks": [
+        {
+          "id": "t2s3-b026",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 64,
+          "charEnd": 77,
+          "answer": "unprecedented",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "audio": "audio/t2s3/030.mp3",
+      "start": 382.62,
+      "end": 394.7,
+      "text": "Astonishing, really. Anyway, what do you think...",
+      "blanks": []
+    }
+  ]
+}

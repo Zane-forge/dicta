@@ -1,0 +1,606 @@
+{
+  "id": "t1s2",
+  "test": 1,
+  "section": 2,
+  "title": "Stevenson's was founded in",
+  "sentences": [
+    {
+      "index": 0,
+      "audio": "audio/t1s2/000.mp3",
+      "start": 51.3,
+      "end": 58.18,
+      "text": "Good morning, everyone, and welcome to Stevenson's, one of the country's major manufacturers of metal goods.",
+      "blanks": [
+        {
+          "id": "t1s2-b001",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 73,
+          "charEnd": 92,
+          "answer": "major manufacturers",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "audio": "audio/t1s2/001.mp3",
+      "start": 58.18,
+      "end": 62.26,
+      "text": "Thank you for choosing us for your two weeks of work experience.",
+      "blanks": [
+        {
+          "id": "t1s2-b002",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 48,
+          "charEnd": 63,
+          "answer": "work experience",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "audio": "audio/t1s2/002.mp3",
+      "start": 62.26,
+      "end": 69.46,
+      "text": "My name is Julia Simmons, and since the beginning of this year I've been the managing director.",
+      "blanks": [
+        {
+          "id": "t1s2-b003",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 77,
+          "charEnd": 94,
+          "answer": "managing director",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "audio": "audio/t1s2/003.mp3",
+      "start": 69.46,
+      "end": 72.79,
+      "text": "Stevenson's is quite an old company.",
+      "blanks": []
+    },
+    {
+      "index": 4,
+      "audio": "audio/t1s2/004.mp3",
+      "start": 72.79,
+      "end": 81.29,
+      "text": "Like me, the founder, Ronald Stevenson, went into the steel industry when he left school - that was in 1923.",
+      "blanks": [
+        {
+          "id": "t1s2-b004",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 54,
+          "charEnd": 68,
+          "answer": "steel industry",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "audio": "audio/t1s2/005.mp3",
+      "start": 81.29,
+      "end": 92.04,
+      "text": "He set up this company when he finished his apprenticeship, in 1926, although he actually started making plans two years earlier, in 1924.",
+      "blanks": [
+        {
+          "id": "t1s2-b005",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 3,
+          "charEnd": 9,
+          "answer": "set up",
+          "accepted": []
+        },
+        {
+          "id": "t1s2-b006",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 44,
+          "charEnd": 58,
+          "answer": "apprenticeship",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "audio": "audio/t1s2/006.mp3",
+      "start": 92.04,
+      "end": 95.9,
+      "text": "He was a very determined young man!",
+      "blanks": []
+    },
+    {
+      "index": 7,
+      "audio": "audio/t1s2/007.mp3",
+      "start": 95.9,
+      "end": 108.92,
+      "text": "Stevenson's long-term plan was to manufacture components for the machine tools industry - although in fact that never came about - and for the automotive industry, that is, cars and lorries.",
+      "blanks": [
+        {
+          "id": "t1s2-b007",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 34,
+          "charEnd": 56,
+          "answer": "manufacture components",
+          "accepted": []
+        },
+        {
+          "id": "t1s2-b008",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 118,
+          "charEnd": 128,
+          "answer": "came about",
+          "accepted": []
+        },
+        {
+          "id": "t1s2-b009",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 143,
+          "charEnd": 162,
+          "answer": "automotive industry",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "audio": "audio/t1s2/008.mp3",
+      "start": 109.26,
+      "end": 128.82,
+      "text": "However, there was a delay of five years before that happened, because shortly before the company went into production, Stevenson was given the opportunity to make goods for hospitals and other players in the healthcare industry, so that's what we did for the first five years.",
+      "blanks": [
+        {
+          "id": "t1s2-b010",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 98,
+          "charEnd": 118,
+          "answer": "went into production",
+          "accepted": []
+        },
+        {
+          "id": "t1s2-b011",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 209,
+          "charEnd": 228,
+          "answer": "healthcare industry",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "audio": "audio/t1s2/009.mp3",
+      "start": 128.82,
+      "end": 140.66,
+      "text": "Over the years, we've expanded the premises considerably - we were lucky that the site is big enough, so moving to a new location has never been necessary.",
+      "blanks": [
+        {
+          "id": "t1s2-b012",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 35,
+          "charEnd": 43,
+          "answer": "premises",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "audio": "audio/t1s2/010.mp3",
+      "start": 140.66,
+      "end": 153.06,
+      "text": "However, the layout is far from ideal for modern machinery and production methods, so we intend to carry out major refurbishment of this site over the next five years.",
+      "blanks": [
+        {
+          "id": "t1s2-b013",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 13,
+          "charEnd": 19,
+          "answer": "layout",
+          "accepted": []
+        },
+        {
+          "id": "t1s2-b014",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 63,
+          "charEnd": 81,
+          "answer": "production methods",
+          "accepted": []
+        },
+        {
+          "id": "t1s2-b015",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 109,
+          "charEnd": 128,
+          "answer": "major refurbishment",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "audio": "audio/t1s2/011.mp3",
+      "start": 153.06,
+      "end": 161.46,
+      "text": "I'd better give you some idea of what you'll be doing during your two weeks with us, so you know what to expect.",
+      "blanks": []
+    },
+    {
+      "index": 12,
+      "audio": "audio/t1s2/012.mp3",
+      "start": 161.46,
+      "end": 171.58,
+      "text": "Most mornings you'll have a presentation from one of the managers, to learn about their department, starting this morning with research and development.",
+      "blanks": [
+        {
+          "id": "t1s2-b016",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 28,
+          "charEnd": 40,
+          "answer": "presentation",
+          "accepted": []
+        },
+        {
+          "id": "t1s2-b017",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 127,
+          "charEnd": 151,
+          "answer": "research and development",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "audio": "audio/t1s2/013.mp3",
+      "start": 171.58,
+      "end": 183.0,
+      "text": "And you'll all spend some time in each department, observing what's going on and talking to people - as long as you don't stop them from doing their work altogether!",
+      "blanks": []
+    },
+    {
+      "index": 14,
+      "audio": "audio/t1s2/014.mp3",
+      "start": 183.0,
+      "end": 194.52,
+      "text": "In the past, a teacher from your school has come in at the end of each week to find out how the group were getting on, but your school isn't able to arrange that this year.",
+      "blanks": [
+        {
+          "id": "t1s2-b018",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 107,
+          "charEnd": 117,
+          "answer": "getting on",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "audio": "audio/t1s2/015.mp3",
+      "start": 241.38,
+      "end": 247.01,
+      "text": "OK, now I'll briefly help you to orientate yourselves around the site.",
+      "blanks": []
+    },
+    {
+      "index": 16,
+      "audio": "audio/t1s2/016.mp3",
+      "start": 247.01,
+      "end": 254.51,
+      "text": "As you can see, we're in the reception area, which we try to make attractive and welcoming to visitors.",
+      "blanks": [
+        {
+          "id": "t1s2-b019",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 29,
+          "charEnd": 43,
+          "answer": "reception area",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "audio": "audio/t1s2/017.mp3",
+      "start": 254.51,
+      "end": 263.91,
+      "text": "There's a corridor running left from here, and if you go along that, the door facing you at the end is the entrance to the coffee room.",
+      "blanks": [
+        {
+          "id": "t1s2-b020",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 10,
+          "charEnd": 18,
+          "answer": "corridor",
+          "accepted": []
+        },
+        {
+          "id": "t1s2-b021",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 107,
+          "charEnd": 115,
+          "answer": "entrance",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "audio": "audio/t1s2/018.mp3",
+      "start": 263.91,
+      "end": 272.7,
+      "text": "This looks out onto the main road on one side, and some trees on the other, and that'll be where you meet each morning.",
+      "blanks": [
+        {
+          "id": "t1s2-b022",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 5,
+          "charEnd": 19,
+          "answer": "looks out onto",
+          "accepted": []
+        },
+        {
+          "id": "t1s2-b023",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 24,
+          "charEnd": 33,
+          "answer": "main road",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "audio": "audio/t1s2/019.mp3",
+      "start": 272.7,
+      "end": 278.02,
+      "text": "The factory is the very big room on the far side of the site.",
+      "blanks": [
+        {
+          "id": "t1s2-b024",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 40,
+          "charEnd": 48,
+          "answer": "far side",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "audio": "audio/t1s2/020.mp3",
+      "start": 278.02,
+      "end": 285.82,
+      "text": "Next to it is the warehouse, which can be accessed by lorries going up the road to the turning area at the end.",
+      "blanks": [
+        {
+          "id": "t1s2-b025",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 18,
+          "charEnd": 27,
+          "answer": "warehouse",
+          "accepted": []
+        },
+        {
+          "id": "t1s2-b026",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 87,
+          "charEnd": 99,
+          "answer": "turning area",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "audio": "audio/t1s2/021.mp3",
+      "start": 285.82,
+      "end": 293.37,
+      "text": "You can get to the warehouse by crossing to the far side of the courtyard, and then the door is on your right.",
+      "blanks": [
+        {
+          "id": "t1s2-b027",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 64,
+          "charEnd": 73,
+          "answer": "courtyard",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "audio": "audio/t1s2/022.mp3",
+      "start": 293.37,
+      "end": 297.68,
+      "text": "Somewhere you'll be keen to find is the staff canteen.",
+      "blanks": [
+        {
+          "id": "t1s2-b028",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 40,
+          "charEnd": 53,
+          "answer": "staff canteen",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "audio": "audio/t1s2/023.mp3",
+      "start": 297.68,
+      "end": 300.29,
+      "text": "This is right next to reception.",
+      "blanks": []
+    },
+    {
+      "index": 24,
+      "audio": "audio/t1s2/024.mp3",
+      "start": 300.29,
+      "end": 305.31,
+      "text": "I can confidently say that the food's very good, but the view isn't.",
+      "blanks": []
+    },
+    {
+      "index": 25,
+      "audio": "audio/t1s2/025.mp3",
+      "start": 305.59,
+      "end": 317.22,
+      "text": "The windows on one side look onto a corridor and courtyard, which aren't very attractive at all, and on the other onto the access road, which isn't much better.",
+      "blanks": [
+        {
+          "id": "t1s2-b029",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 123,
+          "charEnd": 134,
+          "answer": "access road",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "audio": "audio/t1s2/026.mp3",
+      "start": 317.22,
+      "end": 329.76,
+      "text": "You'll be using the meeting room quite often, and you'll find it by walking along the corridor to the left of the courtyard, and continuing along it to the end.",
+      "blanks": [
+        {
+          "id": "t1s2-b030",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 20,
+          "charEnd": 32,
+          "answer": "meeting room",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "audio": "audio/t1s2/027.mp3",
+      "start": 329.76,
+      "end": 337.8,
+      "text": "The meeting room is the last one on the right, and I'm afraid there's no natural daylight in the room.",
+      "blanks": [
+        {
+          "id": "t1s2-b031",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 73,
+          "charEnd": 89,
+          "answer": "natural daylight",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "audio": "audio/t1s2/028.mp3",
+      "start": 337.8,
+      "end": 341.88,
+      "text": "Then you'll need to know where some of the offices are.",
+      "blanks": []
+    },
+    {
+      "index": 29,
+      "audio": "audio/t1s2/029.mp3",
+      "start": 341.88,
+      "end": 352.56,
+      "text": "The human resources department is all the front of this building, so you head to the left along the corridor from reception, and it's the second room you come to.",
+      "blanks": [
+        {
+          "id": "t1s2-b032",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 4,
+          "charEnd": 30,
+          "answer": "human resources department",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "audio": "audio/t1s2/030.mp3",
+      "start": 353.16,
+      "end": 355.06,
+      "text": "It looks out onto the main road.",
+      "blanks": []
+    },
+    {
+      "index": 31,
+      "audio": "audio/t1s2/031.mp3",
+      "start": 355.06,
+      "end": 360.36,
+      "text": "And finally, the boardroom, where you'll be meeting sometimes.",
+      "blanks": []
+    },
+    {
+      "index": 32,
+      "audio": "audio/t1s2/032.mp3",
+      "start": 360.36,
+      "end": 364.75,
+      "text": "That has quite a pleasant view, as it looks out on to the trees.",
+      "blanks": []
+    },
+    {
+      "index": 33,
+      "audio": "audio/t1s2/033.mp3",
+      "start": 364.75,
+      "end": 369.18,
+      "text": "Go along the corridor past the courtyard, right to the end.",
+      "blanks": []
+    },
+    {
+      "index": 34,
+      "audio": "audio/t1s2/034.mp3",
+      "start": 369.18,
+      "end": 373.05,
+      "text": "The boardroom is on the left, next to the factory.",
+      "blanks": []
+    },
+    {
+      "index": 35,
+      "audio": "audio/t1s2/035.mp3",
+      "start": 373.05,
+      "end": 376.5,
+      "text": "OK, now are there any questions before we …",
+      "blanks": []
+    }
+  ]
+}

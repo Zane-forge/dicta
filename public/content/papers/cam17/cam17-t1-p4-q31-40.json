@@ -1,0 +1,172 @@
+{
+  "id": "cam17-t1-p4-q31-40",
+  "bookId": "cam17",
+  "bookNumber": 17,
+  "test": 1,
+  "part": 4,
+  "firstQuestion": 31,
+  "lastQuestion": 40,
+  "audio": "cam17/audio/cam17-t1-p4.mp3",
+  "durationSec": 455.71,
+  "blocks": [
+    {
+      "kind": "completion",
+      "firstQuestion": 31,
+      "lastQuestion": 40,
+      "instruction": "ONE WORD ONLY",
+      "sections": [
+        {
+          "heading": null,
+          "questions": [
+            {
+              "number": 31,
+              "before": "Mazes are a type of ",
+              "after": "",
+              "answer": "puzzle",
+              "accepted": [],
+              "clipStart": 120.9,
+              "clipEnd": 127.54,
+              "transcript": "A maze is quite different as it is a kind of puzzle",
+              "trapDetail": "'kind of puzzle' = 'type of puzzle'.",
+              "distractors": [
+                "labyrinths"
+              ]
+            },
+            {
+              "number": 32,
+              "before": "",
+              "after": " is needed to navigate through a maze",
+              "answer": "logic",
+              "accepted": [],
+              "clipStart": 144.08,
+              "clipEnd": 153.92,
+              "transcript": "before using logic to work out the pattern and find your way",
+              "trapDetail": "'using logic to find your way'.",
+              "distractors": [
+                "pattern"
+              ]
+            },
+            {
+              "number": 33,
+              "before": "'maze' is derived from a word meaning a feeling of ",
+              "after": "",
+              "answer": "confusion",
+              "accepted": [],
+              "clipStart": 183.76,
+              "clipEnd": 190.44,
+              "transcript": "Scandinavian word for a state of confusion",
+              "trapDetail": "'state of confusion' = 'feeling of confusion'.",
+              "distractors": [
+                "Scandinavian"
+              ]
+            },
+            {
+              "number": 34,
+              "before": "Frequently been used in ",
+              "after": " and prayer",
+              "answer": "meditation",
+              "accepted": [],
+              "clipStart": 199.81,
+              "clipEnd": 209.07,
+              "transcript": "used as a meditation and prayer tool in many cultures",
+              "trapDetail": "'meditation and prayer'.",
+              "distractors": [
+                "prayer"
+              ]
+            },
+            {
+              "number": 35,
+              "before": "Ancient carvings on ",
+              "after": " found across cultures",
+              "answer": "stone",
+              "accepted": [],
+              "clipStart": 209.99,
+              "clipEnd": 221.23,
+              "transcript": "found carved into stone, from Sardinia to Scandinavia",
+              "trapDetail": "'carved into stone'.",
+              "distractors": [
+                "baskets"
+              ]
+            },
+            {
+              "number": 36,
+              "before": "Ancient Greeks used the symbol on ",
+              "after": "",
+              "answer": "coins",
+              "accepted": [],
+              "clipStart": 235.71,
+              "clipEnd": 242.35,
+              "transcript": "In Ancient Greece, the labyrinth spiral was used on coins",
+              "trapDetail": "'used on coins'.",
+              "distractors": [
+                "baskets"
+              ]
+            },
+            {
+              "number": 37,
+              "before": "Surviving turf labyrinth once had a big ",
+              "after": " at its centre",
+              "answer": "tree",
+              "accepted": [],
+              "clipStart": 271.66,
+              "clipEnd": 282.18,
+              "transcript": "largest one at Saffron Walden, England, which used to have a large tree in the middle of it",
+              "trapDetail": "'large tree in the middle of it' = 'big tree at its centre'.",
+              "distractors": [
+                "middle"
+              ]
+            },
+            {
+              "number": 38,
+              "before": "Walking a maze can reduce a person's ",
+              "after": " rate",
+              "answer": "breathing",
+              "accepted": [],
+              "clipStart": 290.9,
+              "clipEnd": 303.84,
+              "transcript": "which include slower breathing and a restored sense of balance",
+              "trapDetail": "'slower breathing' = 'reduce a person's breathing rate'.",
+              "distractors": [
+                "balance"
+              ]
+            },
+            {
+              "number": 39,
+              "before": "'finger labyrinths' made from ",
+              "after": "",
+              "answer": "paper",
+              "accepted": [],
+              "clipStart": 339.56,
+              "clipEnd": 346.02,
+              "transcript": "can have a paper 'finger labyrinth' brought to their bed",
+              "trapDetail": "'paper finger labyrinth' = 'made from paper'.",
+              "distractors": [
+                "finger"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Research",
+          "questions": [
+            {
+              "number": 40,
+              "before": "Alzheimer's sufferers experience less ",
+              "after": "",
+              "answer": "anxiety",
+              "accepted": [],
+              "clipStart": 355.04,
+              "clipEnd": 364.64,
+              "transcript": "provided 'short-term calming, relaxation, and relief from anxiety' for Alzheimer's patients",
+              "trapDetail": "'relief from anxiety' = 'experience less anxiety'.",
+              "distractors": [
+                "calming",
+                "relaxation"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

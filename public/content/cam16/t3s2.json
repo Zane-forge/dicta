@@ -1,0 +1,555 @@
+{
+  "id": "t3s2",
+  "test": 3,
+  "section": 2,
+  "title": "According to Megan, what are the TWO main advantages of w...",
+  "sentences": [
+    {
+      "index": 0,
+      "audio": "audio/t3s2/000.mp3",
+      "start": 44.82,
+      "end": 53.0,
+      "text": "Hello everyone. My name's Megan Baker and I'm a recruitment consultant at AVT Recruitment specialists.",
+      "blanks": [
+        {
+          "id": "t3s2-b001",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 48,
+          "charEnd": 70,
+          "answer": "recruitment consultant",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "audio": "audio/t3s2/001.mp3",
+      "start": 53.0,
+      "end": 66.38,
+      "text": "Now, our company specialises in positions that involve working in the agriculture and horticulture sectors, so that's fresh food production, garden and park maintenance and so on.",
+      "blanks": [
+        {
+          "id": "t3s2-b002",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 17,
+          "charEnd": 31,
+          "answer": "specialises in",
+          "accepted": []
+        },
+        {
+          "id": "t3s2-b003",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 118,
+          "charEnd": 139,
+          "answer": "fresh food production",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "audio": "audio/t3s2/002.mp3",
+      "start": 66.38,
+      "end": 71.28,
+      "text": "And these sectors do provide some very special career opportunities.",
+      "blanks": [
+        {
+          "id": "t3s2-b004",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 47,
+          "charEnd": 67,
+          "answer": "career opportunities",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "audio": "audio/t3s2/003.mp3",
+      "start": 71.28,
+      "end": 87.0,
+      "text": "For a start, they often offer opportunities for those who don't want to be stuck with a 40-hour week, but need to juggle work with other responsibilities such as child care - and this is very important for many of our recruits.",
+      "blanks": [
+        {
+          "id": "t3s2-b005",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 114,
+          "charEnd": 120,
+          "answer": "juggle",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "audio": "audio/t3s2/004.mp3",
+      "start": 87.0,
+      "end": 96.58,
+      "text": "Some people like working in a rural setting, surrounded by plants and trees instead of buildings, although we can't guarantee that.",
+      "blanks": [
+        {
+          "id": "t3s2-b006",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 30,
+          "charEnd": 43,
+          "answer": "rural setting",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "audio": "audio/t3s2/005.mp3",
+      "start": 96.58,
+      "end": 106.7,
+      "text": "But there are certainly health benefits, especially in jobs where you're not sitting all day looking at a screen - a big plus for many people.",
+      "blanks": [
+        {
+          "id": "t3s2-b007",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 24,
+          "charEnd": 39,
+          "answer": "health benefits",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "audio": "audio/t3s2/006.mp3",
+      "start": 106.7,
+      "end": 112.57,
+      "text": "Salaries can sometimes be good too, although there's a lot of variety here.",
+      "blanks": []
+    },
+    {
+      "index": 7,
+      "audio": "audio/t3s2/007.mp3",
+      "start": 112.57,
+      "end": 123.91,
+      "text": "And you may have the opportunity in some types of jobs for travel overseas, although that obviously depends on the job, and not everyone is keen to do it.",
+      "blanks": [
+        {
+          "id": "t3s2-b008",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 59,
+          "charEnd": 74,
+          "answer": "travel overseas",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "audio": "audio/t3s2/008.mp3",
+      "start": 123.91,
+      "end": 128.5,
+      "text": "Of course, working outdoors does have its challenges.",
+      "blanks": [
+        {
+          "id": "t3s2-b009",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 11,
+          "charEnd": 27,
+          "answer": "working outdoors",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "audio": "audio/t3s2/009.mp3",
+      "start": 128.5,
+      "end": 134.03,
+      "text": "It's fine in summer, but can be extremely unpleasant when it's cold and windy.",
+      "blanks": []
+    },
+    {
+      "index": 10,
+      "audio": "audio/t3s2/010.mp3",
+      "start": 134.57,
+      "end": 142.47,
+      "text": "You may need to be pretty fit for some jobs, though with modern technology that's not as important as it once was.",
+      "blanks": []
+    },
+    {
+      "index": 11,
+      "audio": "audio/t3s2/011.mp3",
+      "start": 142.47,
+      "end": 150.7,
+      "text": "And standards of health and safety are much higher now than they used to be, so there are fewer work-related accidents.",
+      "blanks": [
+        {
+          "id": "t3s2-b010",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 17,
+          "charEnd": 34,
+          "answer": "health and safety",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "audio": "audio/t3s2/012.mp3",
+      "start": 150.7,
+      "end": 162.21,
+      "text": "But if you like a lively city environment surrounded by lots of people, these jobs are probably not for you - they're often in pretty remote areas.",
+      "blanks": [
+        {
+          "id": "t3s2-b011",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 134,
+          "charEnd": 146,
+          "answer": "remote areas",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "audio": "audio/t3s2/013.mp3",
+      "start": 162.21,
+      "end": 169.87,
+      "text": "And some people worry about finding a suitable place to live, but in our experience, this usually turns out fine.",
+      "blanks": []
+    },
+    {
+      "index": 14,
+      "audio": "audio/t3s2/014.mp3",
+      "start": 216.74,
+      "end": 223.16,
+      "text": "Now let me tell you about some of the exciting jobs that we have on our books right now.",
+      "blanks": []
+    },
+    {
+      "index": 15,
+      "audio": "audio/t3s2/015.mp3",
+      "start": 223.16,
+      "end": 227.13,
+      "text": "One is for a fresh food commercial manager.",
+      "blanks": []
+    },
+    {
+      "index": 16,
+      "audio": "audio/t3s2/016.mp3",
+      "start": 227.13,
+      "end": 234.34,
+      "text": "Our client here is a very large fresh food producer supplying a range of top supermarkets.",
+      "blanks": []
+    },
+    {
+      "index": 17,
+      "audio": "audio/t3s2/017.mp3",
+      "start": 234.34,
+      "end": 248.07,
+      "text": "They operate in a very fast-paced environment with low profit margins - the staff there work hard, but they play hard as well, so if you've a sociable personality this may be for you.",
+      "blanks": [
+        {
+          "id": "t3s2-b012",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 142,
+          "charEnd": 162,
+          "answer": "sociable personality",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "audio": "audio/t3s2/018.mp3",
+      "start": 248.07,
+      "end": 262.21,
+      "text": "We have an exciting post as an agronomist advising farmers on issues such as crop nutrition, protection against pests, and the latest legislation on farming and agricultural practices.",
+      "blanks": [
+        {
+          "id": "t3s2-b013",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 134,
+          "charEnd": 145,
+          "answer": "legislation",
+          "accepted": []
+        },
+        {
+          "id": "t3s2-b014",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 161,
+          "charEnd": 183,
+          "answer": "agricultural practices",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "audio": "audio/t3s2/019.mp3",
+      "start": 262.21,
+      "end": 274.29,
+      "text": "There are good opportunities for the right person to quickly make their way up the career ladder, but a deep knowledge of the agricultural sector is expected of applicants.",
+      "blanks": [
+        {
+          "id": "t3s2-b015",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 83,
+          "charEnd": 96,
+          "answer": "career ladder",
+          "accepted": []
+        },
+        {
+          "id": "t3s2-b016",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 161,
+          "charEnd": 171,
+          "answer": "applicants",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "audio": "audio/t3s2/020.mp3",
+      "start": 274.29,
+      "end": 283.11,
+      "text": "A leading supermarket is looking for a fresh produce buyer who is available for a 12-month maternity cover contract.",
+      "blanks": [
+        {
+          "id": "t3s2-b017",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 39,
+          "charEnd": 52,
+          "answer": "fresh produce",
+          "accepted": []
+        },
+        {
+          "id": "t3s2-b018",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 91,
+          "charEnd": 115,
+          "answer": "maternity cover contract",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "audio": "audio/t3s2/021.mp3",
+      "start": 283.11,
+      "end": 295.52,
+      "text": "You need to have experience in administration, planning and buying in the fresh produce industry, and in return will receive a very competitive salary.",
+      "blanks": [
+        {
+          "id": "t3s2-b019",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 31,
+          "charEnd": 45,
+          "answer": "administration",
+          "accepted": []
+        },
+        {
+          "id": "t3s2-b020",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 132,
+          "charEnd": 150,
+          "answer": "competitive salary",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "audio": "audio/t3s2/022.mp3",
+      "start": 295.52,
+      "end": 301.62,
+      "text": "We have also received a request for a sales manager for a chain of garden centres.",
+      "blanks": [
+        {
+          "id": "t3s2-b021",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 38,
+          "charEnd": 51,
+          "answer": "sales manager",
+          "accepted": []
+        },
+        {
+          "id": "t3s2-b022",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 67,
+          "charEnd": 81,
+          "answer": "garden centres",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "audio": "audio/t3s2/023.mp3",
+      "start": 301.62,
+      "end": 308.84,
+      "text": "You will be visiting centres in the region to ensure their high levels of customer service are maintained.",
+      "blanks": [
+        {
+          "id": "t3s2-b023",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 74,
+          "charEnd": 90,
+          "answer": "customer service",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "audio": "audio/t3s2/024.mp3",
+      "start": 308.84,
+      "end": 314.63,
+      "text": "This post is only suitable for someone who is prepared to live in the region.",
+      "blanks": []
+    },
+    {
+      "index": 25,
+      "audio": "audio/t3s2/025.mp3",
+      "start": 314.63,
+      "end": 323.07,
+      "text": "There is also a vacancy for a tree technician to carry out tree cutting, forestry and conservation work.",
+      "blanks": [
+        {
+          "id": "t3s2-b024",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 16,
+          "charEnd": 23,
+          "answer": "vacancy",
+          "accepted": []
+        },
+        {
+          "id": "t3s2-b025",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 86,
+          "charEnd": 103,
+          "answer": "conservation work",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "audio": "audio/t3s2/026.mp3",
+      "start": 323.07,
+      "end": 330.05,
+      "text": "Candidates must have a clean driving licence and have training in safety procedures.",
+      "blanks": [
+        {
+          "id": "t3s2-b026",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 23,
+          "charEnd": 44,
+          "answer": "clean driving licence",
+          "accepted": []
+        },
+        {
+          "id": "t3s2-b027",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 66,
+          "charEnd": 83,
+          "answer": "safety procedures",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "audio": "audio/t3s2/027.mp3",
+      "start": 330.05,
+      "end": 339.77,
+      "text": "A year's experience would be preferred but the company might be prepared to consider someone who has just completed an appropriate training course.",
+      "blanks": [
+        {
+          "id": "t3s2-b028",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 131,
+          "charEnd": 146,
+          "answer": "training course",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "audio": "audio/t3s2/028.mp3",
+      "start": 339.77,
+      "end": 343.93,
+      "text": "Finally, we have a position for a farm worker.",
+      "blanks": []
+    },
+    {
+      "index": 29,
+      "audio": "audio/t3s2/029.mp3",
+      "start": 343.93,
+      "end": 353.83,
+      "text": "This will involve a wide range of farm duties including crop sowing and harvesting, machine maintenance and animal care.",
+      "blanks": [
+        {
+          "id": "t3s2-b029",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 84,
+          "charEnd": 103,
+          "answer": "machine maintenance",
+          "accepted": []
+        },
+        {
+          "id": "t3s2-b030",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 108,
+          "charEnd": 119,
+          "answer": "animal care",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "audio": "audio/t3s2/030.mp3",
+      "start": 353.83,
+      "end": 363.0,
+      "text": "Perks of the job include the possibility of renting a small cottage on the estate, and the chance to earn a competitive salary.",
+      "blanks": []
+    },
+    {
+      "index": 31,
+      "audio": "audio/t3s2/031.mp3",
+      "start": 363.0,
+      "end": 367.65,
+      "text": "A driving licence and tractor driving experience are essential.",
+      "blanks": []
+    }
+  ]
+}

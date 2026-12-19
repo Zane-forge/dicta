@@ -1,0 +1,1052 @@
+{
+  "id": "t1s3",
+  "test": 1,
+  "section": 3,
+  "title": "Section C · 讲座与报道",
+  "sentences": [
+    {
+      "index": 0,
+      "audio": "audio/t1s3/000.mp3",
+      "start": 2.32,
+      "end": 8.76,
+      "text": "Recent studies show that self-control and persistence increase academic outcomes, independence of IQ.",
+      "blanks": [
+        {
+          "id": "t1s3-b001",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 25,
+          "charEnd": 37,
+          "answer": "self-control",
+          "accepted": []
+        },
+        {
+          "id": "t1s3-b002",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 63,
+          "charEnd": 80,
+          "answer": "academic outcomes",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "audio": "audio/t1s3/001.mp3",
+      "start": 9.58,
+      "end": 13.56,
+      "text": "Even our personal beliefs about efforts can affect academic outcomes.",
+      "blanks": [
+        {
+          "id": "t1s3-b003",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 9,
+          "charEnd": 25,
+          "answer": "personal beliefs",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "audio": "audio/t1s3/002.mp3",
+      "start": 14.5,
+      "end": 20.36,
+      "text": "Children who think effort leads to achievement outperform those who believe ability is a fixed trait.",
+      "blanks": [
+        {
+          "id": "t1s3-b004",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 35,
+          "charEnd": 46,
+          "answer": "achievement",
+          "accepted": []
+        },
+        {
+          "id": "t1s3-b005",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 89,
+          "charEnd": 100,
+          "answer": "fixed trait",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "audio": "audio/t1s3/003.mp3",
+      "start": 21.56,
+      "end": 29.12,
+      "text": "Given the link between persistence and academic success, decisions about efforts are particularly important in childhood.",
+      "blanks": [
+        {
+          "id": "t1s3-b006",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 39,
+          "charEnd": 55,
+          "answer": "academic success",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "audio": "audio/t1s3/004.mp3",
+      "start": 29.6,
+      "end": 35.66,
+      "text": "Yet, relatively little research has explored how young children learn what's worth the effort.",
+      "blanks": [
+        {
+          "id": "t1s3-b007",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 77,
+          "charEnd": 93,
+          "answer": "worth the effort",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "audio": "audio/t1s3/005.mp3",
+      "start": 36.82,
+      "end": 45.44,
+      "text": "We all know that infants are keen observers of the social world, but they're not just idly watching; they are tiny learning machines.",
+      "blanks": [
+        {
+          "id": "t1s3-b008",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 29,
+          "charEnd": 43,
+          "answer": "keen observers",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "audio": "audio/t1s3/006.mp3",
+      "start": 46.2,
+      "end": 53.42,
+      "text": "They can generalize such abstract concepts as causal relationships and social roles from just a few examples.",
+      "blanks": [
+        {
+          "id": "t1s3-b009",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 25,
+          "charEnd": 42,
+          "answer": "abstract concepts",
+          "accepted": []
+        },
+        {
+          "id": "t1s3-b010",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 46,
+          "charEnd": 66,
+          "answer": "causal relationships",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "audio": "audio/t1s3/007.mp3",
+      "start": 53.42,
+      "end": 59.74,
+      "text": "Even a 15-month-old infant can outperform a high level computer in such tasks.",
+      "blanks": []
+    },
+    {
+      "index": 8,
+      "audio": "audio/t1s3/008.mp3",
+      "start": 61.04,
+      "end": 66.72,
+      "text": "Could infants also make broad generalizable inferences from a few examples when it comes to effort?",
+      "blanks": [
+        {
+          "id": "t1s3-b011",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 44,
+          "charEnd": 54,
+          "answer": "inferences",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "audio": "audio/t1s3/009.mp3",
+      "start": 67.2,
+      "end": 71.38,
+      "text": "If so, then maybe persistence isn't simply a character trait.",
+      "blanks": [
+        {
+          "id": "t1s3-b012",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 45,
+          "charEnd": 60,
+          "answer": "character trait",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "audio": "audio/t1s3/010.mp3",
+      "start": 72.6,
+      "end": 76.96,
+      "text": "Maybe it's flexible and adaptable based on social context.",
+      "blanks": [
+        {
+          "id": "t1s3-b013",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 11,
+          "charEnd": 33,
+          "answer": "flexible and adaptable",
+          "accepted": []
+        },
+        {
+          "id": "t1s3-b014",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 43,
+          "charEnd": 57,
+          "answer": "social context",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "audio": "audio/t1s3/011.mp3",
+      "start": 78.1,
+      "end": 91.82,
+      "text": "To explore this question, we showed 15-month-old babies one of two things—an experimenter working hard to achieve two different goals, or an experimenter who effortlessly reached each goal.",
+      "blanks": [
+        {
+          "id": "t1s3-b015",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 90,
+          "charEnd": 102,
+          "answer": "working hard",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "audio": "audio/t1s3/012.mp3",
+      "start": 92.98,
+      "end": 100.76,
+      "text": "Then we introduced the baby to a novel music toy that seemed as if it could be activated by pushing a big button on top.",
+      "blanks": [
+        {
+          "id": "t1s3-b016",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 79,
+          "charEnd": 88,
+          "answer": "activated",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "audio": "audio/t1s3/013.mp3",
+      "start": 101.64,
+      "end": 105.9,
+      "text": "The button could be pressed down, but didn't actually activate anything.",
+      "blanks": []
+    },
+    {
+      "index": 14,
+      "audio": "audio/t1s3/014.mp3",
+      "start": 106.72,
+      "end": 113.9,
+      "text": "Out of sight of the babies, we turned on the music toy with a hidden button so that they heard the toy making music.",
+      "blanks": [
+        {
+          "id": "t1s3-b017",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 62,
+          "charEnd": 75,
+          "answer": "hidden button",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "audio": "audio/t1s3/015.mp3",
+      "start": 114.52,
+      "end": 117.68,
+      "text": "We gave the babies the music toy and left the room.",
+      "blanks": []
+    },
+    {
+      "index": 16,
+      "audio": "audio/t1s3/016.mp3",
+      "start": 118.44,
+      "end": 130.36,
+      "text": "Then analysts who didn't know which condition each baby was in, watched video tapes of the experiment and counted how many times babies tried to activate the toy by pressing the button.",
+      "blanks": [
+        {
+          "id": "t1s3-b018",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 145,
+          "charEnd": 161,
+          "answer": "activate the toy",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "audio": "audio/t1s3/017.mp3",
+      "start": 131.82,
+      "end": 144.76,
+      "text": "Across one study and a pre-registered duplication, babies who had seen an adult persist and succeed push the button about twice as many times as those who saw an adult effortlessly succeed.",
+      "blanks": []
+    },
+    {
+      "index": 18,
+      "audio": "audio/t1s3/018.mp3",
+      "start": 145.44,
+      "end": 154.2,
+      "text": "In other words, babies learned that effort was valuable after watching just two examples of an adult working hard and succeeding.",
+      "blanks": [
+        {
+          "id": "t1s3-b019",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 47,
+          "charEnd": 55,
+          "answer": "valuable",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "audio": "audio/t1s3/019.mp3",
+      "start": 155.66,
+      "end": 161.2,
+      "text": "Part of what's exciting about this finding is that the babies didn't just imitate the adult's actions.",
+      "blanks": []
+    },
+    {
+      "index": 20,
+      "audio": "audio/t1s3/020.mp3",
+      "start": 161.84,
+      "end": 165.92,
+      "text": "Instead, they generalized the value of effort to a novel task.",
+      "blanks": [
+        {
+          "id": "t1s3-b020",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 14,
+          "charEnd": 25,
+          "answer": "generalized",
+          "accepted": []
+        },
+        {
+          "id": "t1s3-b021",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 51,
+          "charEnd": 61,
+          "answer": "novel task",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "audio": "audio/t1s3/021.mp3",
+      "start": 166.58,
+      "end": 171.02,
+      "text": "The experimenter never demonstrated pushing a button or trying to make music.",
+      "blanks": []
+    },
+    {
+      "index": 22,
+      "audio": "audio/t1s3/022.mp3",
+      "start": 171.6,
+      "end": 179.78,
+      "text": "Instead, the babies learned from different examples of effortful actions that the new toy probably also required persistence.",
+      "blanks": [
+        {
+          "id": "t1s3-b022",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 104,
+          "charEnd": 124,
+          "answer": "required persistence",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "audio": "audio/t1s3/023.mp3",
+      "start": 246.5,
+      "end": 259.3,
+      "text": "If chronic lateness has taken over your life and turned into a defining trait of who you are, it's likely that you're losing out on job offers, recreational opportunities, friendships, and more.",
+      "blanks": [
+        {
+          "id": "t1s3-b023",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 3,
+          "charEnd": 19,
+          "answer": "chronic lateness",
+          "accepted": []
+        },
+        {
+          "id": "t1s3-b024",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 132,
+          "charEnd": 142,
+          "answer": "job offers",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "audio": "audio/t1s3/024.mp3",
+      "start": 260.06,
+      "end": 268.26,
+      "text": "If you are showing up late to your own life, get organized, prioritize punctuality, and address any underlying causes.",
+      "blanks": [
+        {
+          "id": "t1s3-b025",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 45,
+          "charEnd": 58,
+          "answer": "get organized",
+          "accepted": []
+        },
+        {
+          "id": "t1s3-b026",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 100,
+          "charEnd": 117,
+          "answer": "underlying causes",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "audio": "audio/t1s3/025.mp3",
+      "start": 269.22,
+      "end": 274.62,
+      "text": "When you have to be somewhere, try to arrive 15 to 30 minutes before you need to.",
+      "blanks": [
+        {
+          "id": "t1s3-b027",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 31,
+          "charEnd": 44,
+          "answer": "try to arrive",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "audio": "audio/t1s3/026.mp3",
+      "start": 275.28,
+      "end": 280.82,
+      "text": "If you always run late, that means you must be failing to account for something you always do.",
+      "blanks": [
+        {
+          "id": "t1s3-b028",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 58,
+          "charEnd": 69,
+          "answer": "account for",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "audio": "audio/t1s3/027.mp3",
+      "start": 281.8,
+      "end": 285.38,
+      "text": "Anticipate that by giving yourself extra time to arrive.",
+      "blanks": []
+    },
+    {
+      "index": 28,
+      "audio": "audio/t1s3/028.mp3",
+      "start": 286.36,
+      "end": 289.62,
+      "text": "Keep track of whether or not you actually do arrive early.",
+      "blanks": [
+        {
+          "id": "t1s3-b029",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 45,
+          "charEnd": 57,
+          "answer": "arrive early",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "audio": "audio/t1s3/029.mp3",
+      "start": 290.42,
+      "end": 295.22,
+      "text": "You might find that leaving early gets you to places exactly on time.",
+      "blanks": [
+        {
+          "id": "t1s3-b030",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 61,
+          "charEnd": 68,
+          "answer": "on time",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "audio": "audio/t1s3/030.mp3",
+      "start": 296.66,
+      "end": 297.52,
+      "text": "Set two alarms.",
+      "blanks": []
+    },
+    {
+      "index": 31,
+      "audio": "audio/t1s3/031.mp3",
+      "start": 298.54,
+      "end": 305.62,
+      "text": "Set one alarm that lets you know it's time to drop what you're doing and a second alarm that means you need to walk out the door.",
+      "blanks": []
+    },
+    {
+      "index": 32,
+      "audio": "audio/t1s3/032.mp3",
+      "start": 306.66,
+      "end": 307.74,
+      "text": "Obey the alarms.",
+      "blanks": []
+    },
+    {
+      "index": 33,
+      "audio": "audio/t1s3/033.mp3",
+      "start": 308.44,
+      "end": 311.82,
+      "text": "As soon as the first alarm goes off, stop what you're doing.",
+      "blanks": [
+        {
+          "id": "t1s3-b031",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 27,
+          "charEnd": 35,
+          "answer": "goes off",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 34,
+      "audio": "audio/t1s3/034.mp3",
+      "start": 312.42,
+      "end": 318.72,
+      "text": "If it's something you'll be coming back to, like a project for work, make a note to remind yourself where you left off.",
+      "blanks": [
+        {
+          "id": "t1s3-b032",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 69,
+          "charEnd": 80,
+          "answer": "make a note",
+          "accepted": []
+        },
+        {
+          "id": "t1s3-b033",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 110,
+          "charEnd": 118,
+          "answer": "left off",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 35,
+      "audio": "audio/t1s3/035.mp3",
+      "start": 318.72,
+      "end": 323.72,
+      "text": "Grab everything you need and make sure you know how to get where you're going.",
+      "blanks": []
+    },
+    {
+      "index": 36,
+      "audio": "audio/t1s3/036.mp3",
+      "start": 324.84,
+      "end": 329.12,
+      "text": "Aim to be out the door and on your way before the second alarm rings.",
+      "blanks": []
+    },
+    {
+      "index": 37,
+      "audio": "audio/t1s3/037.mp3",
+      "start": 329.92,
+      "end": 336.78,
+      "text": "This will only work if you take the alarms seriously, so make sure you react as soon as you hear them.",
+      "blanks": [
+        {
+          "id": "t1s3-b034",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 71,
+          "charEnd": 76,
+          "answer": "react",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 38,
+      "audio": "audio/t1s3/038.mp3",
+      "start": 338.06,
+      "end": 339.38,
+      "text": "Prepare for the day ahead.",
+      "blanks": []
+    },
+    {
+      "index": 39,
+      "audio": "audio/t1s3/039.mp3",
+      "start": 340.0,
+      "end": 349.4,
+      "text": "Have all of your notes and materials organized well in advance of each event, so that all you have to do is grab them and go when it's the actual day.",
+      "blanks": [
+        {
+          "id": "t1s3-b035",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 52,
+          "charEnd": 62,
+          "answer": "in advance",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 40,
+      "audio": "audio/t1s3/040.mp3",
+      "start": 350.58,
+      "end": 356.06,
+      "text": "If mornings are a struggle for you, do as much as you can to ready yourself the night before.",
+      "blanks": [
+        {
+          "id": "t1s3-b036",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 16,
+          "charEnd": 26,
+          "answer": "a struggle",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 41,
+      "audio": "audio/t1s3/041.mp3",
+      "start": 356.78,
+      "end": 361.44,
+      "text": "Before you go to bed, lay out your clothes and pack your bag for the next day.",
+      "blanks": [
+        {
+          "id": "t1s3-b037",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 22,
+          "charEnd": 29,
+          "answer": "lay out",
+          "accepted": []
+        },
+        {
+          "id": "t1s3-b038",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 47,
+          "charEnd": 60,
+          "answer": "pack your bag",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 42,
+      "audio": "audio/t1s3/042.mp3",
+      "start": 362.58,
+      "end": 365.73,
+      "text": "Learn to leave time in between tasks and meetings.",
+      "blanks": []
+    },
+    {
+      "index": 43,
+      "audio": "audio/t1s3/043.mp3",
+      "start": 366.35,
+      "end": 372.49,
+      "text": "It soon becomes unbearable to shift between one meeting and another without space in between.",
+      "blanks": []
+    },
+    {
+      "index": 44,
+      "audio": "audio/t1s3/044.mp3",
+      "start": 373.53,
+      "end": 378.41,
+      "text": "If you overschedule yourself, however, you'll arrive late as soon as you hit a bump.",
+      "blanks": []
+    },
+    {
+      "index": 45,
+      "audio": "audio/t1s3/045.mp3",
+      "start": 379.39,
+      "end": 391.83,
+      "text": "As well as giving you space, this time also acts as a buffer between events, which can be borrowed from, should you be held up in a prior meeting, allowing you to still get to the next one on time.",
+      "blanks": [
+        {
+          "id": "t1s3-b039",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 44,
+          "charEnd": 51,
+          "answer": "acts as",
+          "accepted": []
+        },
+        {
+          "id": "t1s3-b040",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 119,
+          "charEnd": 126,
+          "answer": "held up",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 46,
+      "audio": "audio/t1s3/046.mp3",
+      "start": 393.58,
+      "end": 399.66,
+      "text": "Calculate transit time between activities and then add 10 to 30 minutes for unexpected delays.",
+      "blanks": [
+        {
+          "id": "t1s3-b041",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 10,
+          "charEnd": 22,
+          "answer": "transit time",
+          "accepted": []
+        },
+        {
+          "id": "t1s3-b042",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 76,
+          "charEnd": 93,
+          "answer": "unexpected delays",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 47,
+      "audio": "audio/t1s3/047.mp3",
+      "start": 464.52,
+      "end": 467.52,
+      "text": "Do you think Bostonians put out the welcome mat?",
+      "blanks": []
+    },
+    {
+      "index": 48,
+      "audio": "audio/t1s3/048.mp3",
+      "start": 468.26,
+      "end": 470.82,
+      "text": "Do you find other cities to be more or less polite?",
+      "blanks": []
+    },
+    {
+      "index": 49,
+      "audio": "audio/t1s3/049.mp3",
+      "start": 471.87,
+      "end": 474.74,
+      "text": "Different cities have different feels for visitors.",
+      "blanks": [
+        {
+          "id": "t1s3-b043",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 42,
+          "charEnd": 50,
+          "answer": "visitors",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 50,
+      "audio": "audio/t1s3/050.mp3",
+      "start": 475.56,
+      "end": 479.36,
+      "text": "Some are friendly and open; some are formal and distant.",
+      "blanks": []
+    },
+    {
+      "index": 51,
+      "audio": "audio/t1s3/051.mp3",
+      "start": 480.78,
+      "end": 484.02,
+      "text": "Boston tends to seem hurried and sometimes a little rude.",
+      "blanks": []
+    },
+    {
+      "index": 52,
+      "audio": "audio/t1s3/052.mp3",
+      "start": 484.64,
+      "end": 486.56,
+      "text": "That's what some tourists have said.",
+      "blanks": []
+    },
+    {
+      "index": 53,
+      "audio": "audio/t1s3/053.mp3",
+      "start": 487.38,
+      "end": 495.26,
+      "text": "One study found that people here are less willing to volunteer to help strangers than those residents of other U.S. cities.",
+      "blanks": [
+        {
+          "id": "t1s3-b044",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 53,
+          "charEnd": 62,
+          "answer": "volunteer",
+          "accepted": []
+        },
+        {
+          "id": "t1s3-b045",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 66,
+          "charEnd": 80,
+          "answer": "help strangers",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 54,
+      "audio": "audio/t1s3/054.mp3",
+      "start": 496.32,
+      "end": 519.78,
+      "text": "Take a close look next time you're in Boston, and here are some of the things you'll probably see: people smoking in the subway stations despite the frequent reminders not to do so; pedestrians walking when the crosswalk lights say not to do so, ignoring the cars; car drivers speeding, making a loud noise with the horn and occasionally cursing at each other.",
+      "blanks": []
+    },
+    {
+      "index": 55,
+      "audio": "audio/t1s3/055.mp3",
+      "start": 521.06,
+      "end": 527.78,
+      "text": "Drivers who can't be bothered to find a place to park, but instead simply turn on their blinker and stop in the middle of the street.",
+      "blanks": []
+    },
+    {
+      "index": 56,
+      "audio": "audio/t1s3/056.mp3",
+      "start": 529.44,
+      "end": 533.02,
+      "text": "Sometimes Bostonians seem like they're just too busy to be polite.",
+      "blanks": []
+    },
+    {
+      "index": 57,
+      "audio": "audio/t1s3/057.mp3",
+      "start": 533.78,
+      "end": 535.22,
+      "text": "Why is their city like that?",
+      "blanks": []
+    },
+    {
+      "index": 58,
+      "audio": "audio/t1s3/058.mp3",
+      "start": 536.46,
+      "end": 545.9,
+      "text": "Former U.S. representative Chester Atkins says it's because the Puritan founding fathers were themselves impatient and bad-tempered, and had little time for courtesy.",
+      "blanks": []
+    },
+    {
+      "index": 59,
+      "audio": "audio/t1s3/059.mp3",
+      "start": 546.96,
+      "end": 549.74,
+      "text": "That culture has carried down to the present day, he believes.",
+      "blanks": []
+    },
+    {
+      "index": 60,
+      "audio": "audio/t1s3/060.mp3",
+      "start": 551.02,
+      "end": 562.24,
+      "text": "Boston College professor Thomas O'Connor thinks a contributing factor is Boston's history as a city where each new group of immigrants was treated with suspicion and exclusion.",
+      "blanks": []
+    },
+    {
+      "index": 61,
+      "audio": "audio/t1s3/061.mp3",
+      "start": 563.56,
+      "end": 567.56,
+      "text": "That's given Boston a sense of clannishness and reserve, he thinks.",
+      "blanks": []
+    },
+    {
+      "index": 62,
+      "audio": "audio/t1s3/062.mp3",
+      "start": 568.3,
+      "end": 573.94,
+      "text": "The idea of a stranger greeting another stranger is simply not part of the local culture, he says.",
+      "blanks": [
+        {
+          "id": "t1s3-b046",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 75,
+          "charEnd": 88,
+          "answer": "local culture",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 63,
+      "audio": "audio/t1s3/063.mp3",
+      "start": 574.74,
+      "end": 578.7,
+      "text": "People will begin a conversation with someone they know, but not with a stranger.",
+      "blanks": []
+    },
+    {
+      "index": 64,
+      "audio": "audio/t1s3/064.mp3",
+      "start": 580.14,
+      "end": 590.42,
+      "text": "Ralph Whitehead, a professor of journalism at the University of Massachusetts at Amherst, thinks it's because Boston's upper class used manners to make class distinctions.",
+      "blanks": []
+    },
+    {
+      "index": 65,
+      "audio": "audio/t1s3/065.mp3",
+      "start": 591.52,
+      "end": 597.74,
+      "text": "By being snobbish about manners, Proper Bostonians made other people scornful of courtesy, he says.",
+      "blanks": []
+    },
+    {
+      "index": 66,
+      "audio": "audio/t1s3/066.mp3",
+      "start": 598.76,
+      "end": 603.14,
+      "text": "Some say that's just the way Boston is and that the city will never change.",
+      "blanks": []
+    },
+    {
+      "index": 67,
+      "audio": "audio/t1s3/067.mp3",
+      "start": 603.94,
+      "end": 609.22,
+      "text": "Still, other cities with reputations for worse rudeness are trying hard to change their images.",
+      "blanks": [
+        {
+          "id": "t1s3-b047",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 25,
+          "charEnd": 36,
+          "answer": "reputations",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 68,
+      "audio": "audio/t1s3/068.mp3",
+      "start": 610.26,
+      "end": 613.48,
+      "text": "Paris is one example where people are trying to be friendly.",
+      "blanks": []
+    },
+    {
+      "index": 69,
+      "audio": "audio/t1s3/069.mp3",
+      "start": 614.0,
+      "end": 615.64,
+      "text": "New York City is another.",
+      "blanks": []
+    },
+    {
+      "index": 70,
+      "audio": "audio/t1s3/070.mp3",
+      "start": 616.16,
+      "end": 620.82,
+      "text": "There, the city is trying to persuade subway riders to be more considerate.",
+      "blanks": []
+    },
+    {
+      "index": 71,
+      "audio": "audio/t1s3/071.mp3",
+      "start": 621.34,
+      "end": 625.1,
+      "text": "If those cities can make the effort, maybe Boston should as well.",
+      "blanks": [
+        {
+          "id": "t1s3-b048",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 20,
+          "charEnd": 35,
+          "answer": "make the effort",
+          "accepted": []
+        }
+      ]
+    }
+  ]
+}

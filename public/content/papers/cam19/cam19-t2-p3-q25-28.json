@@ -1,0 +1,91 @@
+{
+  "id": "cam19-t2-p3-q25-28",
+  "bookId": "cam19",
+  "bookNumber": 19,
+  "test": 2,
+  "part": 3,
+  "firstQuestion": 25,
+  "lastQuestion": 28,
+  "audio": "cam19/audio/cam19-t2-p3.mp3",
+  "durationSec": 410.78,
+  "blocks": [
+    {
+      "kind": "matching",
+      "firstQuestion": 25,
+      "lastQuestion": 28,
+      "instruction": "Choose FOUR answers from the box and write the correct letter, A–F, next to Questions 25–28.",
+      "boxTitle": "Reasons",
+      "allowReuse": false,
+      "options": [
+        {
+          "key": "A",
+          "text": "one shoe was missing"
+        },
+        {
+          "key": "B",
+          "text": "the colour of one shoe had faded"
+        },
+        {
+          "key": "C",
+          "text": "one shoe had a hole in it"
+        },
+        {
+          "key": "D",
+          "text": "the shoes were brand new"
+        },
+        {
+          "key": "E",
+          "text": "the shoes were too dirty"
+        },
+        {
+          "key": "F",
+          "text": "the stitching on the shoes was broken"
+        }
+      ],
+      "questions": [
+        {
+          "number": 25,
+          "prompt": "the high-heeled shoes",
+          "answer": "E",
+          "clipStart": 257.07,
+          "clipEnd": 261.37,
+          "transcript": "heels were too stained with mud and grass to re-sell them",
+          "trapDetail": "'stained with mud and grass' = 'the shoes were too dirty' (E).",
+          "distractors": []
+        },
+        {
+          "number": 26,
+          "prompt": "the ankle boots",
+          "answer": "B",
+          "clipStart": 272.09,
+          "clipEnd": 275.79,
+          "transcript": "One of the shoes was a much lighter shade than the other one",
+          "trapDetail": "'much lighter shade' = 'the colour of one shoe had faded' (B).",
+          "distractors": []
+        },
+        {
+          "number": 27,
+          "prompt": "the baby shoes",
+          "answer": "A",
+          "clipStart": 294.58,
+          "clipEnd": 299.8,
+          "transcript": "You'd think it would have been easy to find the other, but it wasn't",
+          "trapDetail": "'couldn't find the other' = 'one shoe was missing' (A).",
+          "distractors": []
+        },
+        {
+          "number": 28,
+          "prompt": "the trainers",
+          "answer": "C",
+          "clipStart": 314.6,
+          "clipEnd": 320.16,
+          "transcript": "One of the soles was so worn under the foot that you could put your finger through it",
+          "trapDetail": "'put your finger through the sole' = 'one shoe had a hole in it' (C).",
+          "distractors": []
+        }
+      ],
+      "leadPrompt": "What reasons did the recycling manager give for rejecting footwear, according to the students?"
+    }
+  ],
+  "audioStartSec": 212.98
+}

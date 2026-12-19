@@ -1,0 +1,577 @@
+{
+  "id": "t1s4",
+  "test": 1,
+  "section": 4,
+  "title": "History of city rivers",
+  "sentences": [
+    {
+      "index": 0,
+      "audio": "audio/t1s4/000.mp3",
+      "start": 75.87,
+      "end": 80.11,
+      "text": "It's quite hard to think of a city that doesn't have a big river running through it.",
+      "blanks": []
+    },
+    {
+      "index": 1,
+      "audio": "audio/t1s4/001.mp3",
+      "start": 80.67,
+      "end": 88.37,
+      "text": "If you think about the major cities in the world, Shanghai, New York, Mumbai, London, they're nearly all built on rivers.",
+      "blanks": []
+    },
+    {
+      "index": 2,
+      "audio": "audio/t1s4/002.mp3",
+      "start": 88.37,
+      "end": 96.38,
+      "text": "When these cities were established hundreds or even thousands of years ago, the rivers were a big part of people's lives.",
+      "blanks": [
+        {
+          "id": "t1s4-b001",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 23,
+          "charEnd": 34,
+          "answer": "established",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "audio": "audio/t1s4/003.mp3",
+      "start": 96.38,
+      "end": 102.9,
+      "text": "In 16th century London, the quickest way to get from one part of the city to another was by river.",
+      "blanks": []
+    },
+    {
+      "index": 4,
+      "audio": "audio/t1s4/004.mp3",
+      "start": 102.9,
+      "end": 129.18,
+      "text": "But people also used the river for fishing, as the water then was relatively clean, and they would also go on boat trips up and down the river just for pleasure, as a relaxing escape from the noise and bustle of the city streets But as industries developed and populations increased city rivers suffered The rising number of people meant there was a huge increase in the amount of sewage discharged into the rivers.",
+      "blanks": [
+        {
+          "id": "t1s4-b002",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 66,
+          "charEnd": 82,
+          "answer": "relatively clean",
+          "accepted": []
+        },
+        {
+          "id": "t1s4-b003",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 110,
+          "charEnd": 120,
+          "answer": "boat trips",
+          "accepted": []
+        },
+        {
+          "id": "t1s4-b004",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 192,
+          "charEnd": 208,
+          "answer": "noise and bustle",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "audio": "audio/t1s4/005.mp3",
+      "start": 129.18,
+      "end": 136.96,
+      "text": "Rivers had always been used for this purpose, but when the number of inhabitants was so small, that wasn't such a problem.",
+      "blanks": []
+    },
+    {
+      "index": 6,
+      "audio": "audio/t1s4/006.mp3",
+      "start": 136.96,
+      "end": 144.0,
+      "text": "However, as cities grew to over a million inhabitants, the impact on the rivers became more serious.",
+      "blanks": []
+    },
+    {
+      "index": 7,
+      "audio": "audio/t1s4/007.mp3",
+      "start": 144.0,
+      "end": 153.57,
+      "text": "In addition, other types of pollution increased, as factories were built beside the river and discharged their waste materials into the water.",
+      "blanks": [
+        {
+          "id": "t1s4-b005",
+          "kind": "keypoint",
+          "questionNo": 31,
+          "charStart": 52,
+          "charEnd": 61,
+          "answer": "factories",
+          "accepted": [
+            "factory"
+          ]
+        },
+        {
+          "id": "t1s4-b006",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 94,
+          "charEnd": 104,
+          "answer": "discharged",
+          "accepted": []
+        },
+        {
+          "id": "t1s4-b007",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 111,
+          "charEnd": 126,
+          "answer": "waste materials",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "audio": "audio/t1s4/008.mp3",
+      "start": 153.57,
+      "end": 155.85,
+      "text": "This got worse over time.",
+      "blanks": []
+    },
+    {
+      "index": 9,
+      "audio": "audio/t1s4/009.mp3",
+      "start": 155.85,
+      "end": 170.03,
+      "text": "As recently as 1957, scientists at London's Natural History Museum declared that the River Thames was dead in biological terms, as the water was too filthy to support any kind of life.",
+      "blanks": [
+        {
+          "id": "t1s4-b008",
+          "kind": "keypoint",
+          "questionNo": 32,
+          "charStart": 102,
+          "charEnd": 106,
+          "answer": "dead",
+          "accepted": []
+        },
+        {
+          "id": "t1s4-b009",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 110,
+          "charEnd": 126,
+          "answer": "biological terms",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "audio": "audio/t1s4/010.mp3",
+      "start": 170.03,
+      "end": 180.11,
+      "text": "But in recent years, as rivers lost their industrial function, cities have begun to recognise their true value and to take steps to clean them up.",
+      "blanks": [
+        {
+          "id": "t1s4-b010",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 42,
+          "charEnd": 61,
+          "answer": "industrial function",
+          "accepted": []
+        },
+        {
+          "id": "t1s4-b011",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 118,
+          "charEnd": 128,
+          "answer": "take steps",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "audio": "audio/t1s4/011.mp3",
+      "start": 180.11,
+      "end": 185.67,
+      "text": "For example, the River Thames is now cleaner than it's been for 150 years.",
+      "blanks": []
+    },
+    {
+      "index": 12,
+      "audio": "audio/t1s4/012.mp3",
+      "start": 185.67,
+      "end": 196.84,
+      "text": "These days you can see seals swimming in the water, and recently people had to try to rescue a whale, which had got lost and swam up the river from the sea by mistake.",
+      "blanks": [
+        {
+          "id": "t1s4-b012",
+          "kind": "keypoint",
+          "questionNo": 33,
+          "charStart": 95,
+          "charEnd": 100,
+          "answer": "whale",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "audio": "audio/t1s4/013.mp3",
+      "start": 196.84,
+      "end": 204.22,
+      "text": "Unfortunately, they didn't succeed, but the problem was disorientation rather than the quality of the water.",
+      "blanks": []
+    },
+    {
+      "index": 14,
+      "audio": "audio/t1s4/014.mp3",
+      "start": 204.22,
+      "end": 211.0,
+      "text": "Then, all around the world, riverside areas are now seen as prime sites for development.",
+      "blanks": [
+        {
+          "id": "t1s4-b013",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 28,
+          "charEnd": 43,
+          "answer": "riverside areas",
+          "accepted": []
+        },
+        {
+          "id": "t1s4-b014",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 60,
+          "charEnd": 71,
+          "answer": "prime sites",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "audio": "audio/t1s4/015.mp3",
+      "start": 211.0,
+      "end": 224.76,
+      "text": "Warehouses that were once used for storing goods are now being converted into expensive restaurants and also into apartments with river views, which are in great demand and sell for astronomical prices.",
+      "blanks": [
+        {
+          "id": "t1s4-b015",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 35,
+          "charEnd": 48,
+          "answer": "storing goods",
+          "accepted": []
+        },
+        {
+          "id": "t1s4-b016",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 63,
+          "charEnd": 77,
+          "answer": "converted into",
+          "accepted": []
+        },
+        {
+          "id": "t1s4-b017",
+          "kind": "keypoint",
+          "questionNo": 34,
+          "charStart": 114,
+          "charEnd": 124,
+          "answer": "apartments",
+          "accepted": [
+            "apartment"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "audio": "audio/t1s4/016.mp3",
+      "start": 224.76,
+      "end": 255.08,
+      "text": "In Los Angeles, on the west coast of the USA, an architect has plans to revitalise the banks of the river and to make a park there which can provide facilities for sports as well as a natural environment for relaxing in It also hoped that the riverside can be used for other purposes It's been proposed that facilities could be provided for displaying projects related to various kinds of art that have been produced by local people, for example.",
+      "blanks": [
+        {
+          "id": "t1s4-b018",
+          "kind": "keypoint",
+          "questionNo": 35,
+          "charStart": 120,
+          "charEnd": 124,
+          "answer": "park",
+          "accepted": []
+        },
+        {
+          "id": "t1s4-b019",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 184,
+          "charEnd": 203,
+          "answer": "natural environment",
+          "accepted": []
+        },
+        {
+          "id": "t1s4-b020",
+          "kind": "keypoint",
+          "questionNo": 36,
+          "charStart": 389,
+          "charEnd": 392,
+          "answer": "art",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "audio": "audio/t1s4/017.mp3",
+      "start": 255.08,
+      "end": 277.1,
+      "text": "In the city of Paris, During the summer months of July and August, all the traffic is banned from the roads by the sides of the river, and the banks are transformed into beaches, where people can relax in deck chairs under potted palm trees, sunbathe or buy a drink or a snack while enjoying the view.",
+      "blanks": [
+        {
+          "id": "t1s4-b021",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 153,
+          "charEnd": 169,
+          "answer": "transformed into",
+          "accepted": []
+        },
+        {
+          "id": "t1s4-b022",
+          "kind": "keypoint",
+          "questionNo": 37,
+          "charStart": 170,
+          "charEnd": 177,
+          "answer": "beaches",
+          "accepted": [
+            "beach"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "audio": "audio/t1s4/018.mp3",
+      "start": 277.1,
+      "end": 292.54,
+      "text": "But to make the most of our rivers in our increasingly crowded cities, we need to allow them to regain their original purpose and be used as a means of transport, reclaiming our streets from cars and lorries.",
+      "blanks": [
+        {
+          "id": "t1s4-b023",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 143,
+          "charEnd": 161,
+          "answer": "means of transport",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "audio": "audio/t1s4/019.mp3",
+      "start": 292.54,
+      "end": 303.33,
+      "text": "To do this, we'll have to shift more traffic back to the river, but this time cleanly and silently, making the most of modern technology.",
+      "blanks": [
+        {
+          "id": "t1s4-b024",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 119,
+          "charEnd": 136,
+          "answer": "modern technology",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "audio": "audio/t1s4/020.mp3",
+      "start": 303.33,
+      "end": 316.23,
+      "text": "Already, more than two billion passengers use the ferry to travel in cities around the world, like Istanbul, San Francisco and New York, and these numbers are set to rise further.",
+      "blanks": [
+        {
+          "id": "t1s4-b025",
+          "kind": "keypoint",
+          "questionNo": 38,
+          "charStart": 50,
+          "charEnd": 55,
+          "answer": "ferry",
+          "accepted": [
+            "ferries"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "audio": "audio/t1s4/021.mp3",
+      "start": 316.23,
+      "end": 322.31,
+      "text": "Admittedly, it's not a fast way of travelling, but neither is a car when it's stuck in traffic.",
+      "blanks": [
+        {
+          "id": "t1s4-b026",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 78,
+          "charEnd": 94,
+          "answer": "stuck in traffic",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "audio": "audio/t1s4/022.mp3",
+      "start": 322.31,
+      "end": 338.72,
+      "text": "Of course, passenger traffic on roads might decrease as more people start working from home, but another recent development, the huge rise in online shopping, has meant that another form of urban traffic just keeps on growing, and that's deliveries.",
+      "blanks": [
+        {
+          "id": "t1s4-b027",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 74,
+          "charEnd": 91,
+          "answer": "working from home",
+          "accepted": []
+        },
+        {
+          "id": "t1s4-b028",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 142,
+          "charEnd": 157,
+          "answer": "online shopping",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "audio": "audio/t1s4/023.mp3",
+      "start": 338.82,
+      "end": 344.73,
+      "text": "Trucks and vans in the city pollute and double-park while dropping off parcels.",
+      "blanks": [
+        {
+          "id": "t1s4-b029",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 58,
+          "charEnd": 78,
+          "answer": "dropping off parcels",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "audio": "audio/t1s4/024.mp3",
+      "start": 344.73,
+      "end": 350.73,
+      "text": "Imagine using the immense capacity of shipping to take these trucks off the road.",
+      "blanks": []
+    },
+    {
+      "index": 25,
+      "audio": "audio/t1s4/025.mp3",
+      "start": 350.73,
+      "end": 369.64,
+      "text": "One freight barge can replace 44 large trucks, uses far less energy and causes less pollution When the barge docks at the riverside the parcels could be taken the last few kilometres to their final destination on cargo bikes, electric ones of course.",
+      "blanks": [
+        {
+          "id": "t1s4-b030",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 4,
+          "charEnd": 17,
+          "answer": "freight barge",
+          "accepted": []
+        },
+        {
+          "id": "t1s4-b031",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 84,
+          "charEnd": 93,
+          "answer": "pollution",
+          "accepted": []
+        },
+        {
+          "id": "t1s4-b032",
+          "kind": "keypoint",
+          "questionNo": 39,
+          "charStart": 219,
+          "charEnd": 224,
+          "answer": "bikes",
+          "accepted": [
+            "bike",
+            "bicycles"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "audio": "audio/t1s4/026.mp3",
+      "start": 369.64,
+      "end": 380.41,
+      "text": "This is already happening in the Dutch city of Amsterdam, and in future the final stage could even be carried out by drone, although at present this isn't allowed.",
+      "blanks": [
+        {
+          "id": "t1s4-b033",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 102,
+          "charEnd": 113,
+          "answer": "carried out",
+          "accepted": []
+        },
+        {
+          "id": "t1s4-b034",
+          "kind": "keypoint",
+          "questionNo": 40,
+          "charStart": 117,
+          "charEnd": 122,
+          "answer": "drone",
+          "accepted": [
+            "drones"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "audio": "audio/t1s4/027.mp3",
+      "start": 380.41,
+      "end": 384.55,
+      "text": "Wouldn't it be great to unblock our city centres in this way?",
+      "blanks": []
+    },
+    {
+      "index": 28,
+      "audio": "audio/t1s4/028.mp3",
+      "start": 384.55,
+      "end": 465.4,
+      "text": "Looking further ahead...",
+      "blanks": []
+    }
+  ]
+}

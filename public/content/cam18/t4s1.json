@@ -1,0 +1,674 @@
+{
+  "id": "t4s1",
+  "test": 4,
+  "section": 1,
+  "title": "Job details",
+  "sentences": [
+    {
+      "index": 0,
+      "audio": "audio/t4s1/000.mp3",
+      "start": 81.8,
+      "end": 82.4,
+      "text": "Hello?",
+      "blanks": []
+    },
+    {
+      "index": 1,
+      "audio": "audio/t4s1/001.mp3",
+      "start": 82.94,
+      "end": 84.88,
+      "text": "Oh, hello. Is that Julie Davison?",
+      "blanks": []
+    },
+    {
+      "index": 2,
+      "audio": "audio/t4s1/002.mp3",
+      "start": 85.28,
+      "end": 86.3,
+      "text": "Yes.",
+      "blanks": []
+    },
+    {
+      "index": 3,
+      "audio": "audio/t4s1/003.mp3",
+      "start": 86.3,
+      "end": 93.94,
+      "text": "This is Greg Preston from the Employment Agency. We met last week when you came in to enquire about office work.",
+      "blanks": [
+        {
+          "id": "t4s1-b001",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 30,
+          "charEnd": 47,
+          "answer": "Employment Agency",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "audio": "audio/t4s1/004.mp3",
+      "start": 94.3,
+      "end": 95.51,
+      "text": "Oh, that's right.",
+      "blanks": []
+    },
+    {
+      "index": 5,
+      "audio": "audio/t4s1/005.mp3",
+      "start": 95.51,
+      "end": 100.6,
+      "text": "Now we've just had some details come in of a job which might interest you.",
+      "blanks": []
+    },
+    {
+      "index": 6,
+      "audio": "audio/t4s1/006.mp3",
+      "start": 101.02,
+      "end": 101.91,
+      "text": "OK.",
+      "blanks": []
+    },
+    {
+      "index": 7,
+      "audio": "audio/t4s1/007.mp3",
+      "start": 101.91,
+      "end": 109.18,
+      "text": "So this is a position for a receptionist – I believe you've done that sort of work before?",
+      "blanks": [
+        {
+          "id": "t4s1-b002",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 13,
+          "charEnd": 21,
+          "answer": "position",
+          "accepted": []
+        },
+        {
+          "id": "t4s1-b003",
+          "kind": "keypoint",
+          "questionNo": 1,
+          "charStart": 28,
+          "charEnd": 40,
+          "answer": "receptionist",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "audio": "audio/t4s1/008.mp3",
+      "start": 109.6,
+      "end": 115.48,
+      "text": "Yes, I have, I worked in a sports centre for a couple of years before I got married and had the children.",
+      "blanks": [
+        {
+          "id": "t4s1-b004",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 27,
+          "charEnd": 40,
+          "answer": "sports centre",
+          "accepted": []
+        },
+        {
+          "id": "t4s1-b005",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 72,
+          "charEnd": 83,
+          "answer": "got married",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "audio": "audio/t4s1/009.mp3",
+      "start": 116.04,
+      "end": 123.98,
+      "text": "Right. Well, this job's in Fordham, so not too far away for you, and it's at the medical centre there.",
+      "blanks": [
+        {
+          "id": "t4s1-b006",
+          "kind": "keypoint",
+          "questionNo": 2,
+          "charStart": 81,
+          "charEnd": 88,
+          "answer": "Medical",
+          "accepted": [
+            "medical"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "audio": "audio/t4s1/010.mp3",
+      "start": 124.36,
+      "end": 126.84,
+      "text": "OK. So where exactly is that?",
+      "blanks": []
+    },
+    {
+      "index": 11,
+      "audio": "audio/t4s1/011.mp3",
+      "start": 127.3,
+      "end": 130.9,
+      "text": "It's quite near the station, on Chastons Road.",
+      "blanks": [
+        {
+          "id": "t4s1-b007",
+          "kind": "keypoint",
+          "questionNo": 3,
+          "charStart": 32,
+          "charEnd": 40,
+          "answer": "Chastons",
+          "accepted": [
+            "chastons"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "audio": "audio/t4s1/012.mp3",
+      "start": 131.14,
+      "end": 132.11,
+      "text": "Sorry?",
+      "blanks": []
+    },
+    {
+      "index": 13,
+      "audio": "audio/t4s1/013.mp3",
+      "start": 132.11,
+      "end": 142.79,
+      "text": "Chastons Road- that's C-H-A-S-T-O-N-S.",
+      "blanks": []
+    },
+    {
+      "index": 14,
+      "audio": "audio/t4s1/014.mp3",
+      "start": 143.31,
+      "end": 148.71,
+      "text": "OK, thanks. So what would the work involve? Dealing with enquiries from patients?",
+      "blanks": [
+        {
+          "id": "t4s1-b008",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 72,
+          "charEnd": 80,
+          "answer": "patients",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "audio": "audio/t4s1/015.mp3",
+      "start": 149.25,
+      "end": 159.61,
+      "text": "Yes, and you'd also be involved in making appointments, whether face to face or on the phone. And rescheduling them if necessary.",
+      "blanks": [
+        {
+          "id": "t4s1-b009",
+          "kind": "keypoint",
+          "questionNo": 4,
+          "charStart": 42,
+          "charEnd": 54,
+          "answer": "appointments",
+          "accepted": [
+            "appointment"
+          ]
+        },
+        {
+          "id": "t4s1-b010",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 64,
+          "charEnd": 76,
+          "answer": "face to face",
+          "accepted": []
+        },
+        {
+          "id": "t4s1-b011",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 98,
+          "charEnd": 110,
+          "answer": "rescheduling",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "audio": "audio/t4s1/016.mp3",
+      "start": 159.89,
+      "end": 162.06,
+      "text": "Fine, that shouldn't be a problem.",
+      "blanks": []
+    },
+    {
+      "index": 17,
+      "audio": "audio/t4s1/017.mp3",
+      "start": 162.06,
+      "end": 175.44,
+      "text": "And another of your duties would be keeping the centre's database up-to-date. Then you might have other general administrative duties as well, but those would be the main ones.",
+      "blanks": [
+        {
+          "id": "t4s1-b012",
+          "kind": "keypoint",
+          "questionNo": 5,
+          "charStart": 57,
+          "charEnd": 65,
+          "answer": "database",
+          "accepted": []
+        },
+        {
+          "id": "t4s1-b013",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 112,
+          "charEnd": 133,
+          "answer": "administrative duties",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "audio": "audio/t4s1/018.mp3",
+      "start": 175.44,
+      "end": 175.96,
+      "text": "OK.",
+      "blanks": []
+    },
+    {
+      "index": 19,
+      "audio": "audio/t4s1/019.mp3",
+      "start": 232.58,
+      "end": 247.0,
+      "text": "Now when the details came in, I immediately thought of you because one thing they do require is someone with experience, and you did mention your work at the sports centre when you came in to see us.",
+      "blanks": [
+        {
+          "id": "t4s1-b014",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 85,
+          "charEnd": 92,
+          "answer": "require",
+          "accepted": []
+        },
+        {
+          "id": "t4s1-b015",
+          "kind": "keypoint",
+          "questionNo": 6,
+          "charStart": 109,
+          "charEnd": 119,
+          "answer": "experience",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "audio": "audio/t4s1/020.mp3",
+      "start": 247.2,
+      "end": 252.04,
+      "text": "Yes, in fact I enjoyed that job. Is there anything else they're looking for?",
+      "blanks": []
+    },
+    {
+      "index": 21,
+      "audio": "audio/t4s1/021.mp3",
+      "start": 252.64,
+      "end": 272.14,
+      "text": "Well, they say it's quite a high-pressure environment, they're always very busy, and patients are often under stress, so they want someone who can cope with that and stay calm, and at the same time be confident when interacting with the public.",
+      "blanks": [
+        {
+          "id": "t4s1-b016",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 104,
+          "charEnd": 116,
+          "answer": "under stress",
+          "accepted": []
+        },
+        {
+          "id": "t4s1-b017",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 166,
+          "charEnd": 175,
+          "answer": "stay calm",
+          "accepted": []
+        },
+        {
+          "id": "t4s1-b018",
+          "kind": "keypoint",
+          "questionNo": 7,
+          "charStart": 201,
+          "charEnd": 210,
+          "answer": "confident",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "audio": "audio/t4s1/022.mp3",
+      "start": 272.6,
+      "end": 277.58,
+      "text": "Well, after dealing with three children all under five, I reckon I can cope with that.",
+      "blanks": [
+        {
+          "id": "t4s1-b019",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 71,
+          "charEnd": 80,
+          "answer": "cope with",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "audio": "audio/t4s1/023.mp3",
+      "start": 277.9,
+      "end": 279.42,
+      "text": "I'm sure you can.",
+      "blanks": []
+    },
+    {
+      "index": 24,
+      "audio": "audio/t4s1/024.mp3",
+      "start": 279.42,
+      "end": 287.12,
+      "text": "And then another thing they mention is that they're looking for someone with good IT skills...",
+      "blanks": [
+        {
+          "id": "t4s1-b020",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 82,
+          "charEnd": 91,
+          "answer": "IT skills",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "audio": "audio/t4s1/025.mp3",
+      "start": 287.12,
+      "end": 288.27,
+      "text": "Not a problem.",
+      "blanks": []
+    },
+    {
+      "index": 26,
+      "audio": "audio/t4s1/026.mp3",
+      "start": 288.27,
+      "end": 291.1,
+      "text": "So you'd be interested in following this up?",
+      "blanks": [
+        {
+          "id": "t4s1-b021",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 26,
+          "charEnd": 43,
+          "answer": "following this up",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "audio": "audio/t4s1/027.mp3",
+      "start": 291.42,
+      "end": 293.87,
+      "text": "Sure. When would it start?",
+      "blanks": []
+    },
+    {
+      "index": 28,
+      "audio": "audio/t4s1/028.mp3",
+      "start": 293.87,
+      "end": 307.23,
+      "text": "Well, they're looking for someone from the beginning of next month, but I should tell you that this isn't a permanent job, it's temporary, so the contract would be just to the end of September.",
+      "blanks": [
+        {
+          "id": "t4s1-b022",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 108,
+          "charEnd": 121,
+          "answer": "permanent job",
+          "accepted": []
+        },
+        {
+          "id": "t4s1-b023",
+          "kind": "keypoint",
+          "questionNo": 8,
+          "charStart": 128,
+          "charEnd": 137,
+          "answer": "temporary",
+          "accepted": []
+        },
+        {
+          "id": "t4s1-b024",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 146,
+          "charEnd": 154,
+          "answer": "contract",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "audio": "audio/t4s1/029.mp3",
+      "start": 307.23,
+      "end": 311.58,
+      "text": "But they do say that there could be further opportunities after that.",
+      "blanks": [
+        {
+          "id": "t4s1-b025",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 36,
+          "charEnd": 57,
+          "answer": "further opportunities",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "audio": "audio/t4s1/030.mp3",
+      "start": 311.58,
+      "end": 314.36,
+      "text": "OK. And what would the hours be?",
+      "blanks": []
+    },
+    {
+      "index": 31,
+      "audio": "audio/t4s1/031.mp3",
+      "start": 314.76,
+      "end": 320.56,
+      "text": "Well, they want someone who can start at a quarter to eight in the morning could you manage that?",
+      "blanks": [
+        {
+          "id": "t4s1-b026",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 43,
+          "charEnd": 59,
+          "answer": "quarter to eight",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "audio": "audio/t4s1/032.mp3",
+      "start": 321.06,
+      "end": 330.22,
+      "text": "Yes, my husband would have to get the kids up and off to my mother's – she's going to be looking after them while I'm at work. What time would I finish?",
+      "blanks": [
+        {
+          "id": "t4s1-b027",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 89,
+          "charEnd": 102,
+          "answer": "looking after",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 33,
+      "audio": "audio/t4s1/033.mp3",
+      "start": 330.22,
+      "end": 331.96,
+      "text": "One fifteen.",
+      "blanks": [
+        {
+          "id": "t4s1-b028",
+          "kind": "keypoint",
+          "questionNo": 9,
+          "charStart": 0,
+          "charEnd": 11,
+          "answer": "1.15",
+          "accepted": [
+            "1:15",
+            "one fifteen",
+            "quarter past one",
+            "One fifteen"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 34,
+      "audio": "audio/t4s1/034.mp3",
+      "start": 331.96,
+      "end": 343.2,
+      "text": "That should work out all right. I can pick the kids up on my way home, and then I'll have the afternoon with them. Oh, one thing... is there parking available for staff at the centre?",
+      "blanks": [
+        {
+          "id": "t4s1-b029",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 12,
+          "charEnd": 20,
+          "answer": "work out",
+          "accepted": []
+        },
+        {
+          "id": "t4s1-b030",
+          "kind": "keypoint",
+          "questionNo": 10,
+          "charStart": 141,
+          "charEnd": 148,
+          "answer": "parking",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 35,
+      "audio": "audio/t4s1/035.mp3",
+      "start": 343.54,
+      "end": 346.76,
+      "text": "Yes, there is. and it's also on a bus route.",
+      "blanks": [
+        {
+          "id": "t4s1-b031",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 34,
+          "charEnd": 43,
+          "answer": "bus route",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 36,
+      "audio": "audio/t4s1/036.mp3",
+      "start": 347.2,
+      "end": 354.67,
+      "text": "Right. Well, I expect I'll have the car but it's good to know that. OK, so where do I go from here?",
+      "blanks": []
+    },
+    {
+      "index": 37,
+      "audio": "audio/t4s1/037.mp3",
+      "start": 354.67,
+      "end": 367.76,
+      "text": "Well, if you're happy for me to do so, I'll forward your CV and references, and then the best thing would probably be for you to phone them so they can arrange for an interview.",
+      "blanks": [
+        {
+          "id": "t4s1-b032",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 44,
+          "charEnd": 51,
+          "answer": "forward",
+          "accepted": []
+        },
+        {
+          "id": "t4s1-b033",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 64,
+          "charEnd": 74,
+          "answer": "references",
+          "accepted": []
+        },
+        {
+          "id": "t4s1-b034",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 167,
+          "charEnd": 176,
+          "answer": "interview",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 38,
+      "audio": "audio/t4s1/038.mp3",
+      "start": 368.2,
+      "end": 370.14,
+      "text": "Great. Well thank you very much.",
+      "blanks": []
+    },
+    {
+      "index": 39,
+      "audio": "audio/t4s1/039.mp3",
+      "start": 370.58,
+      "end": 372.14,
+      "text": "You're welcome. Bye now.",
+      "blanks": []
+    },
+    {
+      "index": 40,
+      "audio": "audio/t4s1/040.mp3",
+      "start": 372.52,
+      "end": 372.77,
+      "text": "Bye.",
+      "blanks": []
+    }
+  ]
+}

@@ -1,0 +1,527 @@
+{
+  "id": "cet6y202412-t2-p3-q16-25",
+  "bookId": "cet6y202412",
+  "bookNumber": 202412,
+  "exam": "cet6",
+  "year": 2024,
+  "month": 12,
+  "variant": 2,
+  "materialType": "lecture",
+  "test": 2,
+  "part": 3,
+  "firstQuestion": 16,
+  "lastQuestion": 25,
+  "audio": "cet6y202412/audio/cet6y202412-t2-p3.mp3",
+  "durationSec": 740.45,
+  "blocks": [
+    {
+      "kind": "choice",
+      "firstQuestion": 16,
+      "lastQuestion": 18,
+      "instruction": "Recording 1 · Questions 16–18",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 0,
+        "end": 236.63
+      },
+      "questions": [
+        {
+          "numbers": [
+            16
+          ],
+          "selectCount": 1,
+          "prompt": "What does the speaker recommend in this talk?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Grade-raising ways and means."
+            },
+            {
+              "key": "B",
+              "text": "Pressure-alleviating exercise."
+            },
+            {
+              "key": "C",
+              "text": "Revision-conducting approaches."
+            },
+            {
+              "key": "D",
+              "text": "Brain-boosting food and drink."
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "clipStart": 6.08,
+          "clipEnd": 23.95,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 6.08,
+              "end": 23.95
+            }
+          ],
+          "transcript": "As a nutrition expert, I want to say that eating well can make a real difference to your revision regime—so what brain-boosting food and drink would I recommend?",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202412",
+              "sectionId": "t2s3",
+              "sentenceIndex": 2
+            }
+          ]
+        },
+        {
+          "numbers": [
+            17
+          ],
+          "selectCount": 1,
+          "prompt": "What does the speaker warn against coffee?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Buying it from coffee shops."
+            },
+            {
+              "key": "B",
+              "text": "Building up a tolerance of it."
+            },
+            {
+              "key": "C",
+              "text": "Drinking it after 2 pm."
+            },
+            {
+              "key": "D",
+              "text": "Consuming it with sugar."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 55.0,
+          "clipEnd": 70.99,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 55.0,
+              "end": 70.99
+            }
+          ],
+          "transcript": "So stop drinking coffee by 2 pm and have a maximum of 2 cups of coffee a day, but be aware of your own reaction to it.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202412",
+              "sectionId": "t2s3",
+              "sentenceIndex": 9
+            }
+          ]
+        },
+        {
+          "numbers": [
+            18
+          ],
+          "selectCount": 1,
+          "prompt": "How can we get sufficient nutrients according to the speaker?",
+          "options": [
+            {
+              "key": "A",
+              "text": "By taking varied vitamin supplements."
+            },
+            {
+              "key": "B",
+              "text": "By consuming a rich variety of foods."
+            },
+            {
+              "key": "C",
+              "text": "By eating both oranges and frozen berries."
+            },
+            {
+              "key": "D",
+              "text": "By getting components packaged in tablets."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 119.69,
+          "clipEnd": 138.29,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 119.69,
+              "end": 138.29
+            }
+          ],
+          "transcript": "But I would say food should always come before supplements and the key to getting as many nutrients as possible is to eat a varied diet with lots of different colors such as frozen berries and dark green vegetables.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202412",
+              "sectionId": "t2s3",
+              "sentenceIndex": 19
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "firstQuestion": 19,
+      "lastQuestion": 21,
+      "instruction": "Recording 2 · Questions 19–21",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 236.63,
+        "end": 483.41
+      },
+      "questions": [
+        {
+          "numbers": [
+            19
+          ],
+          "selectCount": 1,
+          "prompt": "What is the worrying trend the late Swedish academic has identified?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Many people across advanced economies think the world is going from bad to worse."
+            },
+            {
+              "key": "B",
+              "text": "The news focuses on reporting catastrophes that occur across the world."
+            },
+            {
+              "key": "C",
+              "text": "A significant part of the world is experiencing another great recession."
+            },
+            {
+              "key": "D",
+              "text": "Many people have no idea of those living under miserable conditions."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 237.38,
+          "clipEnd": 265.09,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 237.38,
+              "end": 265.09
+            }
+          ],
+          "transcript": "This is no wonder, when the news focuses on reporting catastrophes, terrorist attacks, wars, and famines.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202412",
+              "sectionId": "t2s3",
+              "sentenceIndex": 26
+            }
+          ]
+        },
+        {
+          "numbers": [
+            20
+          ],
+          "selectCount": 1,
+          "prompt": "What does the speaker say about globalization?",
+          "options": [
+            {
+              "key": "A",
+              "text": "It has experienced ups and downs like any other historical trend."
+            },
+            {
+              "key": "B",
+              "text": "It is hailed as a miracle by both economists and ordinary people."
+            },
+            {
+              "key": "C",
+              "text": "It is the only way for all countries to share economic prosperity."
+            },
+            {
+              "key": "D",
+              "text": "It has given more and more countries a rare chance to thrive."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 301.5,
+          "clipEnd": 333.17,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 301.5,
+              "end": 333.17
+            }
+          ],
+          "transcript": "If we really care about global welfare, globalization is the only way forward to ensure that economic prosperity is shared among all countries and not only a select few advanced economies.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202412",
+              "sectionId": "t2s3",
+              "sentenceIndex": 32
+            }
+          ]
+        },
+        {
+          "numbers": [
+            21
+          ],
+          "selectCount": 1,
+          "prompt": "What do we learn about half of the global population?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Their fortunes may take a downturn."
+            },
+            {
+              "key": "B",
+              "text": "They can be classified as middle class."
+            },
+            {
+              "key": "C",
+              "text": "Their living standards have been deteriorating."
+            },
+            {
+              "key": "D",
+              "text": "They are experiencing a radical transformation."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 404.64,
+          "clipEnd": 420.91,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 404.64,
+              "end": 420.91
+            }
+          ],
+          "transcript": "In fact, for the first time ever since the Industrial Revolution, about half of the global population can be considered middle class.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202412",
+              "sectionId": "t2s3",
+              "sentenceIndex": 40
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "firstQuestion": 22,
+      "lastQuestion": 25,
+      "instruction": "Recording 3 · Questions 22–25",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 483.41,
+        "end": 740.45
+      },
+      "questions": [
+        {
+          "numbers": [
+            22
+          ],
+          "selectCount": 1,
+          "prompt": "What question does the speaker try to answer in this talk?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Why smells can activate emotional memories."
+            },
+            {
+              "key": "B",
+              "text": "How powerful the sense of smell can become."
+            },
+            {
+              "key": "C",
+              "text": "How scent particles revive memories forgotten."
+            },
+            {
+              "key": "D",
+              "text": "Why the scent of bread has a strong mental impact."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 497.79,
+          "clipEnd": 516.27,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 497.79,
+              "end": 516.27
+            }
+          ],
+          "transcript": "But why do smells sometimes trigger powerful memories, especially emotional ones?",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202412",
+              "sectionId": "t2s3",
+              "sentenceIndex": 45
+            }
+          ]
+        },
+        {
+          "numbers": [
+            23
+          ],
+          "selectCount": 1,
+          "prompt": "What is said to result in an intimate connection between emotions, memories and scents?",
+          "options": [
+            {
+              "key": "A",
+              "text": "The brain cells' processing of memories experienced as strongly emotional."
+            },
+            {
+              "key": "B",
+              "text": "The activation of the brain's emotion processing area by chemical particles."
+            },
+            {
+              "key": "C",
+              "text": "The interaction between chemical particles and the brain cells responsible for smell."
+            },
+            {
+              "key": "D",
+              "text": "The sensations of scents going directly to the brain's emotional and memory centers."
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "clipStart": 529.74,
+          "clipEnd": 554.83,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 529.74,
+              "end": 554.83
+            }
+          ],
+          "transcript": "Scents are the only sensations that travel such a direct path to the emotional and memory centers of the brain.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202412",
+              "sectionId": "t2s3",
+              "sentenceIndex": 49
+            }
+          ]
+        },
+        {
+          "numbers": [
+            24
+          ],
+          "selectCount": 1,
+          "prompt": "What does the brain use to give meaning to information and find a memory?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Imagination."
+            },
+            {
+              "key": "B",
+              "text": "Association."
+            },
+            {
+              "key": "C",
+              "text": "Experience."
+            },
+            {
+              "key": "D",
+              "text": "Context."
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "clipStart": 598.08,
+          "clipEnd": 620.55,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 598.08,
+              "end": 620.55
+            }
+          ],
+          "transcript": "If the person had first come across that smell in a very different context, it will be much more difficult to recover the associated memory, because the brain uses the context to give meaning to the information and find that memory.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202412",
+              "sectionId": "t2s3",
+              "sentenceIndex": 58
+            }
+          ]
+        },
+        {
+          "numbers": [
+            25
+          ],
+          "selectCount": 1,
+          "prompt": "What drawback do memories of scents share with other memories?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Inaccuracy and alterability."
+            },
+            {
+              "key": "B",
+              "text": "Susceptibility to polar interpretations."
+            },
+            {
+              "key": "C",
+              "text": "Being personal and individualistic."
+            },
+            {
+              "key": "D",
+              "text": "Being dependent on relevant scenarios."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 606.9,
+          "clipEnd": 632.43,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 606.9,
+              "end": 632.43
+            }
+          ],
+          "transcript": "They aren't always accurate, and they can change over time.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202412",
+              "sectionId": "t2s3",
+              "sentenceIndex": 60
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "id": "cam18-t4-p1-q1-10",
+  "bookId": "cam18",
+  "bookNumber": 18,
+  "test": 4,
+  "part": 1,
+  "firstQuestion": 1,
+  "lastQuestion": 10,
+  "audio": "cam18/audio/cam18-t4-p1.mp3",
+  "durationSec": 442.85,
+  "blocks": [
+    {
+      "kind": "completion",
+      "firstQuestion": 1,
+      "lastQuestion": 10,
+      "instruction": "ONE WORD AND/OR A NUMBER",
+      "sections": [
+        {
+          "heading": "Job details",
+          "questions": [
+            {
+              "number": 1,
+              "before": "Role ",
+              "after": "",
+              "answer": "receptionist",
+              "accepted": [],
+              "clipStart": 101.85,
+              "clipEnd": 106.13,
+              "transcript": "this is a position for a receptionist",
+              "trapDetail": "Job role: 'receptionist'.",
+              "distractors": []
+            }
+          ]
+        },
+        {
+          "heading": "Location",
+          "questions": [
+            {
+              "number": 2,
+              "before": "Fordham ",
+              "after": " Centre",
+              "answer": "Medical",
+              "accepted": [],
+              "clipStart": 116.85,
+              "clipEnd": 124.33,
+              "transcript": "it's at the medical centre there",
+              "trapDetail": "Fordham 'Medical' Centre.",
+              "distractors": [
+                "Fordham"
+              ]
+            },
+            {
+              "number": 3,
+              "before": "",
+              "after": " Road, Fordham",
+              "answer": "Chastons",
+              "accepted": [],
+              "clipStart": 127.05,
+              "clipEnd": 131.25,
+              "transcript": "It's quite near the station, on Chastons Road",
+              "trapDetail": "Street name: 'Chastons Road'.",
+              "distractors": []
+            }
+          ]
+        },
+        {
+          "heading": "Work involves",
+          "questions": [
+            {
+              "number": 4,
+              "before": "making ",
+              "after": " and reorganising them",
+              "answer": "appointments",
+              "accepted": [],
+              "clipStart": 150.06,
+              "clipEnd": 159.96,
+              "transcript": "you'd also be involved in making appointments, whether face to face or on the phone",
+              "trapDetail": "'making appointments'.",
+              "distractors": [
+                "enquiries"
+              ]
+            },
+            {
+              "number": 5,
+              "before": "maintaining the internal ",
+              "after": "",
+              "answer": "database",
+              "accepted": [],
+              "clipStart": 162.12,
+              "clipEnd": 167.74,
+              "transcript": "keeping the centre's database up-to-date",
+              "trapDetail": "'keeping database up to date' = 'maintaining the internal database'.",
+              "distractors": [
+                "administration"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Requirements",
+          "questions": [
+            {
+              "number": 6,
+              "before": "",
+              "after": " (essential)",
+              "answer": "experience",
+              "accepted": [],
+              "clipStart": 232.33,
+              "clipEnd": 241.47,
+              "transcript": "one thing they do require is someone with experience",
+              "trapDetail": "'require someone with experience' = 'experience (essential)'.",
+              "distractors": [
+                "skills"
+              ]
+            },
+            {
+              "number": 7,
+              "before": "a calm and ",
+              "after": " manner",
+              "answer": "confident",
+              "accepted": [],
+              "clipStart": 252.39,
+              "clipEnd": 272.49,
+              "transcript": "stay calm, and at the same time be confident when interacting with the public",
+              "trapDetail": "'calm and confident manner'.",
+              "distractors": [
+                "calm"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Other info",
+          "questions": [
+            {
+              "number": 8,
+              "before": "a ",
+              "after": " job – further opportunities may be available",
+              "answer": "temporary",
+              "accepted": [],
+              "clipStart": 297.91,
+              "clipEnd": 306.87,
+              "transcript": "this isn't a permanent job, it's temporary, so the contract would be just to the end of September",
+              "trapDetail": "Not permanent (distractor); it is 'temporary'.",
+              "distractors": [
+                "permanent"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Hours",
+          "questions": [
+            {
+              "number": 9,
+              "before": "7.45 a.m. to ",
+              "after": " p.m. Monday to Friday",
+              "answer": "1.15",
+              "accepted": [
+                "1:15"
+              ],
+              "clipStart": 338.93,
+              "clipEnd": 340.13,
+              "transcript": "One fifteen",
+              "trapDetail": "Finish time: '1.15' pm.",
+              "distractors": [
+                "7.45"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Other info",
+          "questions": [
+            {
+              "number": 10,
+              "before": "",
+              "after": " is available onsite",
+              "answer": "parking",
+              "accepted": [],
+              "clipStart": 340.07,
+              "clipEnd": 344.95,
+              "transcript": "is there parking available for staff at the centre? Yes, there is",
+              "trapDetail": "'parking is available onsite'.",
+              "distractors": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

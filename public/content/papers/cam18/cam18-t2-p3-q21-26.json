@@ -1,0 +1,196 @@
+{
+  "id": "cam18-t2-p3-q21-26",
+  "bookId": "cam18",
+  "bookNumber": 18,
+  "test": 2,
+  "part": 3,
+  "firstQuestion": 21,
+  "lastQuestion": 26,
+  "audio": "cam18/audio/cam18-t2-p3.mp3",
+  "durationSec": 427.99,
+  "blocks": [
+    {
+      "kind": "choice",
+      "firstQuestion": 21,
+      "lastQuestion": 24,
+      "instruction": "Choose the correct letter, A, B or C.",
+      "questions": [
+        {
+          "numbers": [
+            21
+          ],
+          "selectCount": 1,
+          "prompt": "Why do the students think the Laki eruption of 1783 is so important?",
+          "options": [
+            {
+              "key": "A",
+              "text": "It was the most severe eruption in modern times."
+            },
+            {
+              "key": "B",
+              "text": "It led to the formal study of volcanoes."
+            },
+            {
+              "key": "C",
+              "text": "It had a profound effect on society."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 106.2,
+          "clipEnd": 116.86,
+          "transcript": "impacted directly and indirectly on political events, as well as having massive social and economic consequences",
+          "trapDetail": "'massive social and economic consequences' = 'profound effect on society' (C).",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            22
+          ],
+          "selectCount": 1,
+          "prompt": "What surprised Adam about observations made at the time?",
+          "options": [
+            {
+              "key": "A",
+              "text": "the number of places producing them"
+            },
+            {
+              "key": "B",
+              "text": "the contradictions in them"
+            },
+            {
+              "key": "C",
+              "text": "the lack of scientific data to support them"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 134.96,
+          "clipEnd": 139.66,
+          "transcript": "surprised there were so many weather stations established by that time",
+          "trapDetail": "'so many weather stations' = 'the number of places producing them' (A).",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            23
+          ],
+          "selectCount": 1,
+          "prompt": "According to Michelle, what did the contemporary sources say about the Laki haze?",
+          "options": [
+            {
+              "key": "A",
+              "text": "People thought it was similar to ordinary fog."
+            },
+            {
+              "key": "B",
+              "text": "It was associated with health issues."
+            },
+            {
+              "key": "C",
+              "text": "It completely blocked out the sun for weeks."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 164.14,
+          "clipEnd": 171.28,
+          "transcript": "Reports from the period blamed the haze for an increase in headaches, respiratory issues and asthma attacks",
+          "trapDetail": "'headaches, respiratory issues, asthma' = 'health issues' (B).",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            24
+          ],
+          "selectCount": 1,
+          "prompt": "Adam corrects Michelle when she claims that Benjamin Franklin",
+          "options": [
+            {
+              "key": "A",
+              "text": "came to the wrong conclusion about the cause of the haze."
+            },
+            {
+              "key": "B",
+              "text": "was the first to identify the reason for the haze."
+            },
+            {
+              "key": "C",
+              "text": "supported the opinions of other observers about the haze."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 195.16,
+          "clipEnd": 199.3,
+          "transcript": "It was Benjamin Franklin who realised that before anyone else",
+          "trapDetail": "'realised that before anyone else' = 'was the first to identify the reason' (B).",
+          "distractors": []
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "firstQuestion": 25,
+      "lastQuestion": 26,
+      "instruction": "Choose TWO letters, A–E.",
+      "questions": [
+        {
+          "numbers": [
+            25,
+            26
+          ],
+          "selectCount": 2,
+          "prompt": "Which TWO issues following the Laki eruption surprised the students?",
+          "options": [
+            {
+              "key": "A",
+              "text": "how widespread the effects were"
+            },
+            {
+              "key": "B",
+              "text": "how long-lasting the effects were"
+            },
+            {
+              "key": "C",
+              "text": "the number of deaths it caused"
+            },
+            {
+              "key": "D",
+              "text": "the speed at which the volcanic ash cloud spread"
+            },
+            {
+              "key": "E",
+              "text": "how people ignored the warning signs"
+            }
+          ],
+          "answers": [
+            "A",
+            "B"
+          ],
+          "clipStart": 227.4,
+          "clipEnd": 241.98,
+          "transcript": "not that the effects would go on for so long [B] ... Or that two years after the eruption, strange weather events were being reported as far away as North America and North Africa [A]",
+          "trapDetail": "'effects go on for so long' = long-lasting (B); 'reported as far away as North America and Africa' = widespread (A).",
+          "distractors": [],
+          "clips": [
+            {
+              "label": "答案 B",
+              "start": 227.4,
+              "end": 234.26
+            },
+            {
+              "label": "答案 A",
+              "start": 234.32,
+              "end": 241.98
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

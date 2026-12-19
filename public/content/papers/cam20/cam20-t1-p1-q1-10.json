@@ -1,0 +1,183 @@
+{
+  "id": "cam20-t1-p1-q1-10",
+  "bookId": "cam20",
+  "bookNumber": 20,
+  "test": 1,
+  "part": 1,
+  "firstQuestion": 1,
+  "lastQuestion": 10,
+  "audio": "cam20/audio/cam20-t1-p1.mp3",
+  "durationSec": 501.27,
+  "blocks": [
+    {
+      "kind": "completion",
+      "firstQuestion": 1,
+      "lastQuestion": 10,
+      "instruction": "ONE WORD AND/OR A NUMBER",
+      "sections": [
+        {
+          "heading": "The Junction",
+          "questions": [
+            {
+              "number": 1,
+              "before": "Good for people who are especially keen on ",
+              "after": "",
+              "answer": "fish",
+              "accepted": [],
+              "clipStart": 140.15,
+              "clipEnd": 145.69,
+              "transcript": "If you like fish, it's probably the best restaurant in town for that.",
+              "trapDetail": "Speaker mentions the location is perfect near the station, but immediately clarifies 'that's not necessarily why I'd recommend it' before giving 'fish'.",
+              "distractors": [
+                "location",
+                "station",
+                "special occasion"
+              ]
+            },
+            {
+              "number": 2,
+              "before": "The ",
+              "after": " is a good place for a drink",
+              "answer": "roof",
+              "accepted": [],
+              "clipStart": 161.67,
+              "clipEnd": 168.77,
+              "transcript": "before dinner you can go up on the roof and have a drink",
+              "trapDetail": "Must identify the specific area 'on the roof' used with article 'the [roof]'.",
+              "distractors": [
+                "dinner",
+                "town"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Paloma",
+          "questions": [
+            {
+              "number": 3,
+              "before": "",
+              "after": " food, good for sharing",
+              "answer": "Spanish",
+              "accepted": [],
+              "clipStart": 220.79,
+              "clipEnd": 231.11,
+              "transcript": "So is all the food they serve Spanish then? Yeah. You can get lots of small dishes to share",
+              "trapDetail": "The answer is asked by the inquirer ('Spanish then?') and confirmed by the respondent ('Yeah').",
+              "distractors": [
+                "Don Felipe's"
+              ]
+            },
+            {
+              "number": 4,
+              "before": "A limited selection of ",
+              "after": " food on the menu",
+              "answer": "vegetarian",
+              "accepted": [],
+              "clipStart": 256.07,
+              "clipEnd": 269.45,
+              "transcript": "I'd say the selection of those would be quite limited (referring to vegetarian dishes)",
+              "trapDetail": "Speaker 1 asks about 'vegetarian dishes', and Speaker 2 responds using pronoun reference 'selection of those would be quite limited'.",
+              "distractors": [
+                "meat"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": null,
+          "questions": [
+            {
+              "number": 5,
+              "before": "Name of restaurant: The ",
+              "after": "",
+              "answer": "Audley",
+              "accepted": [],
+              "clipStart": 308.85,
+              "clipEnd": 315.23,
+              "transcript": "Have you been to the Audley? No, don't think I've heard of it. How's it spelled? A-U-D-L-E-Y.",
+              "trapDetail": "Phonetic letter-by-letter spelling. Crucial distinction of vowel 'A-U' and 'E-Y'.",
+              "distractors": []
+            },
+            {
+              "number": 6,
+              "before": "Location: At the top of a ",
+              "after": "",
+              "answer": "hotel",
+              "accepted": [],
+              "clipStart": 330.59,
+              "clipEnd": 335.51,
+              "transcript": "It's in that hotel near Baxter Bridge on the top floor.",
+              "trapDetail": "Prompt asks 'At the top of a [hotel]'; audio says 'in that hotel... on the top floor'. Distractor 'Baxter Bridge' is nearby landmark.",
+              "distractors": [
+                "Baxter Bridge",
+                "bridge"
+              ]
+            },
+            {
+              "number": 7,
+              "before": "Reason for recommendation: All the ",
+              "after": " are very good",
+              "answer": "reviews",
+              "accepted": [],
+              "clipStart": 354.57,
+              "clipEnd": 358.75,
+              "transcript": "Anyway, it's had excellent reviews from all the newspapers.",
+              "trapDetail": "Audio uses 'excellent reviews' paraphrasing 'are very good'. Plural 's' must be preserved.",
+              "distractors": [
+                "newspapers",
+                "cookery books",
+                "TV show"
+              ]
+            },
+            {
+              "number": 8,
+              "before": "Other comments: Only uses ",
+              "after": " ingredients",
+              "answer": "local",
+              "accepted": [],
+              "clipStart": 370.55,
+              "clipEnd": 383.93,
+              "transcript": "She only likes cooking with local products, doesn't she? Yes. Everything at the restaurant has to be sourced within a short distance",
+              "trapDetail": "Audio uses 'local products' and reinforces with 'sourced within a short distance and absolutely nothing flown in from abroad'.",
+              "distractors": [
+                "abroad",
+                "short distance"
+              ]
+            },
+            {
+              "number": 9,
+              "before": "Set lunch costs £ ",
+              "after": " per person",
+              "answer": "30",
+              "accepted": [],
+              "clipStart": 390.09,
+              "clipEnd": 399.88,
+              "transcript": "Well, you could go for the set lunch... 30 pounds ahead. In the evening, I think it would be more like 50 pounds.",
+              "trapDetail": "Classic IELTS numbers trap: Set lunch is £30, but dinner/evening is £50. Also uses connected idiom 'a head' for 'per person'.",
+              "distractors": [
+                "50",
+                "fifty"
+              ]
+            },
+            {
+              "number": 10,
+              "before": "Portions probably of ",
+              "after": " size",
+              "answer": "average",
+              "accepted": [],
+              "clipStart": 409.25,
+              "clipEnd": 416.95,
+              "transcript": "With tiny portions? No, the reviews I've read didn't mention that. I imagine they'd be average.",
+              "trapDetail": "Inquirer suggests trap word 'tiny portions?', which respondent directly rejects ('No... I imagine they'd be average').",
+              "distractors": [
+                "tiny",
+                "hungry"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "id": "cam16-t2-p4-q31-40",
+  "bookId": "cam16",
+  "bookNumber": 16,
+  "test": 2,
+  "part": 4,
+  "firstQuestion": 31,
+  "lastQuestion": 40,
+  "audio": "cam16/audio/cam16-t2-p4.mp3",
+  "durationSec": 526.29,
+  "blocks": [
+    {
+      "kind": "completion",
+      "firstQuestion": 31,
+      "lastQuestion": 40,
+      "instruction": "ONE WORD ONLY",
+      "sections": [
+        {
+          "heading": "Experiment on uni students",
+          "questions": [
+            {
+              "number": 31,
+              "before": "dance increases ",
+              "after": "",
+              "answer": "creativity",
+              "accepted": [],
+              "clipStart": 162.61,
+              "clipEnd": 171.49,
+              "transcript": "chose to dance showed much more creativity when doing problem-solving",
+              "trapDetail": "'showed much more creativity' = 'increases creativity'.",
+              "distractors": [
+                "happiness"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": null,
+          "questions": [
+            {
+              "number": 32,
+              "before": "For mental illness, dance could be used as a form of ",
+              "after": "",
+              "answer": "therapy",
+              "accepted": [],
+              "clipStart": 183.33,
+              "clipEnd": 190.93,
+              "transcript": "dance should be prescribed as therapy to help people",
+              "trapDetail": "'prescribed as therapy'.",
+              "distractors": [
+                "depression"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Older people",
+          "questions": [
+            {
+              "number": 33,
+              "before": "accessible for people with low levels of ",
+              "after": "",
+              "answer": "fitness",
+              "accepted": [],
+              "clipStart": 220.24,
+              "clipEnd": 224.36,
+              "transcript": "even those whose standard of fitness is quite low",
+              "trapDetail": "'standard of fitness is low' = 'low levels of fitness'.",
+              "distractors": []
+            },
+            {
+              "number": 34,
+              "before": "better ",
+              "after": " reduces the risk of accidents",
+              "answer": "balance",
+              "accepted": [],
+              "clipStart": 245.09,
+              "clipEnd": 258.29,
+              "transcript": "lowers the risk of falls... by helping people to improve their balance",
+              "trapDetail": "'improve balance reduces risk of falls/accidents'.",
+              "distractors": [
+                "falls"
+              ]
+            },
+            {
+              "number": 35,
+              "before": "improves ",
+              "after": " function by making it work faster",
+              "answer": "brain",
+              "accepted": [],
+              "clipStart": 281.09,
+              "clipEnd": 293.53,
+              "transcript": "forces their brain to process things more quickly",
+              "trapDetail": "'brain to process things more quickly' = 'improves brain function'.",
+              "distractors": [
+                "heart"
+              ]
+            },
+            {
+              "number": 36,
+              "before": "gives people more ",
+              "after": " to take exercise",
+              "answer": "motivation",
+              "accepted": [],
+              "clipStart": 306.33,
+              "clipEnd": 319.61,
+              "transcript": "having greater motivation to be more active",
+              "trapDetail": "'greater motivation to be more active'.",
+              "distractors": [
+                "activities"
+              ]
+            },
+            {
+              "number": 37,
+              "before": "can lessen the feeling of ",
+              "after": "",
+              "answer": "isolation",
+              "accepted": [],
+              "clipStart": 337.69,
+              "clipEnd": 347.85,
+              "transcript": "reduce older people's sense of isolation, which is a huge problem",
+              "trapDetail": "'reduce sense of isolation' = 'lessen feeling of isolation'.",
+              "distractors": []
+            }
+          ]
+        },
+        {
+          "heading": "Zumba",
+          "questions": [
+            {
+              "number": 38,
+              "before": "40 minutes uses up as many ",
+              "after": " as intense exercise",
+              "answer": "calories",
+              "accepted": [],
+              "clipStart": 365.19,
+              "clipEnd": 383.35,
+              "transcript": "class lasting 40 minutes burns about 370 calories",
+              "trapDetail": "'burns 370 calories' = 'uses up calories'.",
+              "distractors": [
+                "aerobics"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Zumba study",
+          "questions": [
+            {
+              "number": 39,
+              "before": "women suffering from ",
+              "after": " benefited",
+              "answer": "obesity",
+              "accepted": [],
+              "clipStart": 392.05,
+              "clipEnd": 410.51,
+              "transcript": "showed that when women with obesity did Zumba three times a week",
+              "trapDetail": "'women with obesity'.",
+              "distractors": [
+                "body fat"
+              ]
+            },
+            {
+              "number": 40,
+              "before": "Zumba became a ",
+              "after": " for the participants",
+              "answer": "habit",
+              "accepted": [],
+              "clipStart": 409.91,
+              "clipEnd": 425.97,
+              "transcript": "enjoyed the class so much that they made it a habit",
+              "trapDetail": "'made it a habit' = 'became a habit'.",
+              "distractors": [
+                "programme"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

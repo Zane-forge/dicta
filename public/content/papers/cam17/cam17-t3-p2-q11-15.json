@@ -1,0 +1,167 @@
+{
+  "id": "cam17-t3-p2-q11-15",
+  "bookId": "cam17",
+  "bookNumber": 17,
+  "test": 3,
+  "part": 2,
+  "firstQuestion": 11,
+  "lastQuestion": 15,
+  "audio": "cam17/audio/cam17-t3-p2.mp3",
+  "durationSec": 450.38,
+  "blocks": [
+    {
+      "kind": "choice",
+      "firstQuestion": 11,
+      "lastQuestion": 12,
+      "instruction": "Choose TWO letters, A–E.",
+      "questions": [
+        {
+          "numbers": [
+            11,
+            12
+          ],
+          "selectCount": 2,
+          "prompt": "Which TWO facts are given about the school's extended hours childcare service?",
+          "options": [
+            {
+              "key": "A",
+              "text": "It started recently."
+            },
+            {
+              "key": "B",
+              "text": "More children attend after school than before school."
+            },
+            {
+              "key": "C",
+              "text": "An average of 50 children attend in the mornings."
+            },
+            {
+              "key": "D",
+              "text": "A child cannot attend both the before and after school sessions."
+            },
+            {
+              "key": "E",
+              "text": "The maximum number of children who can attend is 70."
+            }
+          ],
+          "answers": [
+            "B",
+            "E"
+          ],
+          "clipStart": 107.97,
+          "clipEnd": 126.37,
+          "transcript": "insured to provide care for up to 70 children [E] ... expect around 50-60 children for the afternoon sessions and about half that number for the breakfast sessions [B]",
+          "trapDetail": "'up to 70 children' = max number 70 (E); '50-60 afternoon vs half that breakfast' = more attend after school (B).",
+          "distractors": [],
+          "clips": [
+            {
+              "label": "答案 E",
+              "start": 107.97,
+              "end": 116.15
+            },
+            {
+              "label": "答案 B",
+              "start": 116.97,
+              "end": 126.37
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "firstQuestion": 13,
+      "lastQuestion": 15,
+      "instruction": "Choose the correct letter, A, B or C.",
+      "questions": [
+        {
+          "numbers": [
+            13
+          ],
+          "selectCount": 1,
+          "prompt": "How much does childcare cost for a complete afternoon session per child?",
+          "options": [
+            {
+              "key": "A",
+              "text": "£3.50"
+            },
+            {
+              "key": "B",
+              "text": "£5.70"
+            },
+            {
+              "key": "C",
+              "text": "£7.20"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 154.67,
+          "clipEnd": 170.93,
+          "transcript": "For the afternoon sessions, which run from 3.30 until 6 p.m., it's £7.20",
+          "trapDetail": "Afternoon complete session is '£7.20' (C).",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            14
+          ],
+          "selectCount": 1,
+          "prompt": "What does the manager say about food?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Children with allergies should bring their own food."
+            },
+            {
+              "key": "B",
+              "text": "Children may bring healthy snacks with them."
+            },
+            {
+              "key": "C",
+              "text": "Children are given a proper meal at 5 p.m."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 183.5,
+          "clipEnd": 190.08,
+          "transcript": "At 5 p.m. children are given something more substantial, such as pasta or a casserole",
+          "trapDetail": "'given something more substantial (pasta/casserole) at 5 p.m.' = 'proper meal at 5 p.m.' (C).",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            15
+          ],
+          "selectCount": 1,
+          "prompt": "What is different about arrangements in the school holidays?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Children from other schools can attend."
+            },
+            {
+              "key": "B",
+              "text": "Older children can attend."
+            },
+            {
+              "key": "C",
+              "text": "A greater number of children can attend."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 215.4,
+          "clipEnd": 228.8,
+          "transcript": "make new friends with children from other schools – spaces are available for them",
+          "trapDetail": "'children from other schools can attend' (A).",
+          "distractors": []
+        }
+      ]
+    }
+  ]
+}

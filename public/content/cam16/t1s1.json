@@ -1,0 +1,644 @@
+{
+  "id": "t1s1",
+  "test": 1,
+  "section": 1,
+  "title": "Tiny Engineers",
+  "sentences": [
+    {
+      "index": 0,
+      "audio": "audio/t1s1/000.mp3",
+      "start": 86.94,
+      "end": 89.78,
+      "text": "Hello. Children's Engineering Workshops.",
+      "blanks": []
+    },
+    {
+      "index": 1,
+      "audio": "audio/t1s1/001.mp3",
+      "start": 89.78,
+      "end": 95.6,
+      "text": "Oh hello. I wanted some information about the workshops in the school holidays.",
+      "blanks": [
+        {
+          "id": "t1s1-b001",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 63,
+          "charEnd": 78,
+          "answer": "school holidays",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "audio": "audio/t1s1/002.mp3",
+      "start": 95.6,
+      "end": 96.45,
+      "text": "Sure.",
+      "blanks": []
+    },
+    {
+      "index": 3,
+      "audio": "audio/t1s1/003.mp3",
+      "start": 96.45,
+      "end": 104.2,
+      "text": "I have two daughters who are interested. The younger one's Lydia, she's four - do you take children as young as that?",
+      "blanks": []
+    },
+    {
+      "index": 4,
+      "audio": "audio/t1s1/004.mp3",
+      "start": 104.52,
+      "end": 110.1,
+      "text": "Yes, our Tiny Engineers workshop is for four to five-year-olds.",
+      "blanks": []
+    },
+    {
+      "index": 5,
+      "audio": "audio/t1s1/005.mp3",
+      "start": 110.56,
+      "end": 112.48,
+      "text": "What sorts of activities do they do?",
+      "blanks": []
+    },
+    {
+      "index": 6,
+      "audio": "audio/t1s1/006.mp3",
+      "start": 112.92,
+      "end": 125.39,
+      "text": "All sorts. For example, they work together to design a special cover that goes round an egg, so that when it's inside they can drop it from a height and it doesn't break.",
+      "blanks": [
+        {
+          "id": "t1s1-b002",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 29,
+          "charEnd": 42,
+          "answer": "work together",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b003",
+          "kind": "keypoint",
+          "questionNo": 1,
+          "charStart": 88,
+          "charEnd": 91,
+          "answer": "egg",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "audio": "audio/t1s1/007.mp3",
+      "start": 125.39,
+      "end": 129.04,
+      "text": "Well, sometimes it does break but that's part of the fun!",
+      "blanks": []
+    },
+    {
+      "index": 8,
+      "audio": "audio/t1s1/008.mp3",
+      "start": 129.44,
+      "end": 137.67,
+      "text": "Right. And Lydia loves building things. Is there any opportunity for her to do that?",
+      "blanks": []
+    },
+    {
+      "index": 9,
+      "audio": "audio/t1s1/009.mp3",
+      "start": 137.67,
+      "end": 144.07,
+      "text": "Well, they have a competition to see who can make the highest tower. You'd be amazed how high they can go.",
+      "blanks": [
+        {
+          "id": "t1s1-b004",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 18,
+          "charEnd": 29,
+          "answer": "competition",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b005",
+          "kind": "keypoint",
+          "questionNo": 2,
+          "charStart": 62,
+          "charEnd": 67,
+          "answer": "tower",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "audio": "audio/t1s1/010.mp3",
+      "start": 144.41,
+      "end": 145.21,
+      "text": "Right.",
+      "blanks": []
+    },
+    {
+      "index": 11,
+      "audio": "audio/t1s1/011.mp3",
+      "start": 145.21,
+      "end": 149.23,
+      "text": "But they're learning all the time as well as having fun.",
+      "blanks": []
+    },
+    {
+      "index": 12,
+      "audio": "audio/t1s1/012.mp3",
+      "start": 149.23,
+      "end": 163.31,
+      "text": "For example, one thing they do is to design and build a car that's attached to a balloon, and the force of the air in that actually powers the car and makes it move along. They go really fast too.",
+      "blanks": [
+        {
+          "id": "t1s1-b006",
+          "kind": "keypoint",
+          "questionNo": 3,
+          "charStart": 56,
+          "charEnd": 59,
+          "answer": "car",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b007",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 67,
+          "charEnd": 78,
+          "answer": "attached to",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b008",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 132,
+          "charEnd": 138,
+          "answer": "powers",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "audio": "audio/t1s1/013.mp3",
+      "start": 163.75,
+      "end": 166.83,
+      "text": "OK, well, all this sounds perfect.",
+      "blanks": []
+    },
+    {
+      "index": 14,
+      "audio": "audio/t1s1/014.mp3",
+      "start": 207.48,
+      "end": 222.72,
+      "text": "Now Carly, that's my older daughter, has just had her seventh birthday, so presumably she'd be in a different group?",
+      "blanks": [
+        {
+          "id": "t1s1-b009",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 54,
+          "charEnd": 70,
+          "answer": "seventh birthday",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "audio": "audio/t1s1/015.mp3",
+      "start": 223.16,
+      "end": 229.24,
+      "text": "Yes, she'd be in the Junior Engineers. That's for children from six to eight.",
+      "blanks": []
+    },
+    {
+      "index": 16,
+      "audio": "audio/t1s1/016.mp3",
+      "start": 229.84,
+      "end": 232.67,
+      "text": "And do they do the same sorts of activities?",
+      "blanks": []
+    },
+    {
+      "index": 17,
+      "audio": "audio/t1s1/017.mp3",
+      "start": 232.67,
+      "end": 236.22,
+      "text": "Some are the same, but a bit more advanced.",
+      "blanks": [
+        {
+          "id": "t1s1-b010",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 34,
+          "charEnd": 42,
+          "answer": "advanced",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "audio": "audio/t1s1/018.mp3",
+      "start": 236.22,
+      "end": 252.9,
+      "text": "So they work out how to build model vehicles, things like cars and trucks, but also how to construct animals using the same sorts of material and technique, and then they learn how they can program them and make them move.",
+      "blanks": [
+        {
+          "id": "t1s1-b011",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 8,
+          "charEnd": 16,
+          "answer": "work out",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b012",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 30,
+          "charEnd": 44,
+          "answer": "model vehicles",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b013",
+          "kind": "keypoint",
+          "questionNo": 4,
+          "charStart": 101,
+          "charEnd": 108,
+          "answer": "animals",
+          "accepted": [
+            "animal"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "audio": "audio/t1s1/019.mp3",
+      "start": 253.3,
+      "end": 254.98,
+      "text": "So they learn a bit of coding?",
+      "blanks": [
+        {
+          "id": "t1s1-b014",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 23,
+          "charEnd": 29,
+          "answer": "coding",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "audio": "audio/t1s1/020.mp3",
+      "start": 255.3,
+      "end": 263.02,
+      "text": "They do. They pick it up really quickly. We're there to help if they need it, but they learn from one another too.",
+      "blanks": [
+        {
+          "id": "t1s1-b015",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 14,
+          "charEnd": 24,
+          "answer": "pick it up",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "audio": "audio/t1s1/021.mp3",
+      "start": 263.42,
+      "end": 266.94,
+      "text": "Right. And do they have competition too?",
+      "blanks": []
+    },
+    {
+      "index": 22,
+      "audio": "audio/t1s1/022.mp3",
+      "start": 267.26,
+      "end": 277.94,
+      "text": "Yes, with the Junior Engineers, it's to use recycled materials like card and wood to build a bridge, and the longest one gets a prize.",
+      "blanks": [
+        {
+          "id": "t1s1-b016",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 44,
+          "charEnd": 62,
+          "answer": "recycled materials",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b017",
+          "kind": "keypoint",
+          "questionNo": 5,
+          "charStart": 93,
+          "charEnd": 99,
+          "answer": "bridge",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "audio": "audio/t1s1/023.mp3",
+      "start": 278.34,
+      "end": 281.63,
+      "text": "That sounds fun. I wouldn't mind doing that myself!",
+      "blanks": []
+    },
+    {
+      "index": 24,
+      "audio": "audio/t1s1/024.mp3",
+      "start": 281.63,
+      "end": 295.18,
+      "text": "Then they have something a bit different, which is to think up an idea for a five-minute movie and then film it, using special animation software. You'd be amazed what they come up with.",
+      "blanks": [
+        {
+          "id": "t1s1-b018",
+          "kind": "keypoint",
+          "questionNo": 6,
+          "charStart": 89,
+          "charEnd": 94,
+          "answer": "movie",
+          "accepted": [
+            "film"
+          ]
+        },
+        {
+          "id": "t1s1-b019",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 127,
+          "charEnd": 145,
+          "answer": "animation software",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b020",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 173,
+          "charEnd": 185,
+          "answer": "come up with",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "audio": "audio/t1s1/025.mp3",
+      "start": 295.44,
+      "end": 300.72,
+      "text": "And of course, that's something they can put on their phone and take home to show all their friends.",
+      "blanks": [
+        {
+          "id": "t1s1-b021",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 64,
+          "charEnd": 73,
+          "answer": "take home",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "audio": "audio/t1s1/026.mp3",
+      "start": 301.06,
+      "end": 311.5,
+      "text": "Exactly. And then they also build a robot in the shape of a human, and they decorate it and program it so that it can move its arms and legs.",
+      "blanks": [
+        {
+          "id": "t1s1-b022",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 36,
+          "charEnd": 41,
+          "answer": "robot",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b023",
+          "kind": "keypoint",
+          "questionNo": 7,
+          "charStart": 76,
+          "charEnd": 84,
+          "answer": "decorate",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b024",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 92,
+          "charEnd": 99,
+          "answer": "program",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "audio": "audio/t1s1/027.mp3",
+      "start": 311.9,
+      "end": 316.69,
+      "text": "Perfect. So, is it the same price as the Tiny Engineers?",
+      "blanks": [
+        {
+          "id": "t1s1-b025",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 23,
+          "charEnd": 33,
+          "answer": "same price",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "audio": "audio/t1s1/028.mp3",
+      "start": 316.69,
+      "end": 320.52,
+      "text": "It's just a bit more: £50 for the five weeks.",
+      "blanks": []
+    },
+    {
+      "index": 29,
+      "audio": "audio/t1s1/029.mp3",
+      "start": 320.96,
+      "end": 323.33,
+      "text": "And are the classes on a Monday, too?",
+      "blanks": []
+    },
+    {
+      "index": 30,
+      "audio": "audio/t1s1/030.mp3",
+      "start": 323.33,
+      "end": 336.38,
+      "text": "They used to be, but we found it didn't give our staff enough time to clear up after the first workshop, so we moved them to Wednesdays. The classes are held in the morning from ten to eleven.",
+      "blanks": [
+        {
+          "id": "t1s1-b026",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 70,
+          "charEnd": 78,
+          "answer": "clear up",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b027",
+          "kind": "keypoint",
+          "questionNo": 8,
+          "charStart": 125,
+          "charEnd": 135,
+          "answer": "Wednesdays",
+          "accepted": [
+            "wednesdays",
+            "Wednesday",
+            "wednesday"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "audio": "audio/t1s1/031.mp3",
+      "start": 336.7,
+      "end": 344.49,
+      "text": "OK. That's better for me actually. And what about the location? Where exactly are the workshops held?",
+      "blanks": [
+        {
+          "id": "t1s1-b028",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 54,
+          "charEnd": 62,
+          "answer": "location",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "audio": "audio/t1s1/032.mp3",
+      "start": 344.99,
+      "end": 353.24,
+      "text": "They're in building 10A - there's a big sign on the door, you can't miss it, and that's in Fradstone Industrial Estate.",
+      "blanks": [
+        {
+          "id": "t1s1-b029",
+          "kind": "keypoint",
+          "questionNo": 9,
+          "charStart": 91,
+          "charEnd": 100,
+          "answer": "Fradstone",
+          "accepted": [
+            "fradstone"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 33,
+      "audio": "audio/t1s1/033.mp3",
+      "start": 353.24,
+      "end": 355.62,
+      "text": "Sorry?",
+      "blanks": []
+    },
+    {
+      "index": 34,
+      "audio": "audio/t1s1/034.mp3",
+      "start": 355.62,
+      "end": 364.92,
+      "text": "Fradstone - that's F-R-A-D-S-T-O-N-E.",
+      "blanks": []
+    },
+    {
+      "index": 35,
+      "audio": "audio/t1s1/035.mp3",
+      "start": 364.92,
+      "end": 367.46,
+      "text": "And that's in Grasford, isn't it?",
+      "blanks": []
+    },
+    {
+      "index": 36,
+      "audio": "audio/t1s1/036.mp3",
+      "start": 367.7,
+      "end": 369.58,
+      "text": "Yes, up past the station.",
+      "blanks": []
+    },
+    {
+      "index": 37,
+      "audio": "audio/t1s1/037.mp3",
+      "start": 370.12,
+      "end": 372.42,
+      "text": "And will I have any parking problems there?",
+      "blanks": [
+        {
+          "id": "t1s1-b030",
+          "kind": "keypoint",
+          "questionNo": 10,
+          "charStart": 20,
+          "charEnd": 27,
+          "answer": "parking",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 38,
+      "audio": "audio/t1s1/038.mp3",
+      "start": 372.74,
+      "end": 378.74,
+      "text": "No, there's always plenty available. So would you like to enrol Lydia and Carly now?",
+      "blanks": []
+    },
+    {
+      "index": 39,
+      "audio": "audio/t1s1/039.mp3",
+      "start": 379.12,
+      "end": 380.02,
+      "text": "OK.",
+      "blanks": []
+    },
+    {
+      "index": 40,
+      "audio": "audio/t1s1/040.mp3",
+      "start": 380.02,
+      "end": 381.86,
+      "text": "So can I have your full name …",
+      "blanks": [
+        {
+          "id": "t1s1-b031",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 19,
+          "charEnd": 28,
+          "answer": "full name",
+          "accepted": []
+        }
+      ]
+    }
+  ]
+}

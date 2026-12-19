@@ -1,0 +1,95 @@
+{
+  "id": "cam18-t2-p2-q15-20",
+  "bookId": "cam18",
+  "bookNumber": 18,
+  "test": 2,
+  "part": 2,
+  "firstQuestion": 15,
+  "lastQuestion": 20,
+  "audio": "cam18/audio/cam18-t2-p2.mp3",
+  "durationSec": 437.18,
+  "blocks": [
+    {
+      "kind": "map",
+      "firstQuestion": 15,
+      "lastQuestion": 20,
+      "instruction": "Label the map below. Write the correct letter, A–I, next to Questions 15–20.",
+      "mapTitle": null,
+      "image": "cam18/maps/cam18-t2-p2-q15-20.jpg",
+      "letterRange": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "I"
+      ],
+      "questions": [
+        {
+          "number": 15,
+          "prompt": "School",
+          "answer": "G",
+          "clipStart": 294.27,
+          "clipEnd": 300.59,
+          "transcript": "The school will be on that road, at the corner of the second turning to the left",
+          "trapDetail": "Corner of second turning to the left from south road -> G.",
+          "distractors": []
+        },
+        {
+          "number": 16,
+          "prompt": "Sports centre",
+          "answer": "C",
+          "clipStart": 308.1,
+          "clipEnd": 317.61,
+          "transcript": "western side of the development, just below the road that branches off from London Road",
+          "trapDetail": "Western side below branch of London Road -> C.",
+          "distractors": []
+        },
+        {
+          "number": 17,
+          "prompt": "Clinic",
+          "answer": "D",
+          "clipStart": 328.63,
+          "clipEnd": 334.33,
+          "transcript": "The clinic will be just below this, to the right of a street of houses",
+          "trapDetail": "Just below the lake, to the right of a street of houses -> D.",
+          "distractors": []
+        },
+        {
+          "number": 18,
+          "prompt": "Community centre",
+          "answer": "B",
+          "clipStart": 340.49,
+          "clipEnd": 354.03,
+          "transcript": "On the northeast side... houses for residents over 65, and the community centre will be adjoining this",
+          "trapDetail": "Northeast side adjoining senior housing -> B.",
+          "distractors": []
+        },
+        {
+          "number": 19,
+          "prompt": "Supermarket",
+          "answer": "H",
+          "clipStart": 357.95,
+          "clipEnd": 371.66,
+          "transcript": "supermarket between the two entrances... south of the three large trees",
+          "trapDetail": "Between entrances south of three trees -> H.",
+          "distractors": []
+        },
+        {
+          "number": 20,
+          "prompt": "Playground",
+          "answer": "A",
+          "clipStart": 376.73,
+          "clipEnd": 391.69,
+          "transcript": "curves round to the left at the top, and the playground will be in that curve, with nice views of the lake",
+          "trapDetail": "In the curve at top overlooking lake -> A.",
+          "distractors": []
+        }
+      ]
+    }
+  ],
+  "audioStartSec": 241.28
+}

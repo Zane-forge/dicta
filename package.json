@@ -1,0 +1,45 @@
+{
+  "name": "dicta",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22.16.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "dev:server": "node --watch server/index.ts",
+    "prepare:content": "python3 scripts/build_content/download.py --tests 1,2,3,4 && python3 scripts/build_content/build.py",
+    "prepare:cet": "python3 scripts/build_cet/build_cet.py",
+    "prebuild": "node scripts/verify_assets.mjs",
+    "build": "tsc -b && vite build",
+    "build:server": "node scripts/build_server.mjs",
+    "typecheck:server": "tsc -p tsconfig.server.json",
+    "test": "vitest run",
+    "test:server": "vitest run --config server/vitest.config.ts",
+    "db:migrate": "node dist-server/migrate.mjs",
+    "db:backup": "node scripts/backup_sqlite.mjs",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@alicloud/dypnsapi20170525": "^3.0.0",
+    "@alicloud/openapi-core": "^1.0.11",
+    "@darabonba/typescript": "^1.0.7",
+    "@ui-sdk/core": "0.1.0-beta.13",
+    "@ui-sdk/react": "0.1.0-beta.13",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.7"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/node": "^24.19.5",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2",
+    "vitest": "^5.1.2"
+  }
+}

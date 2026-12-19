@@ -1,0 +1,532 @@
+{
+  "id": "cet6y202506-t2-p3-q16-25",
+  "bookId": "cet6y202506",
+  "bookNumber": 202506,
+  "exam": "cet6",
+  "year": 2025,
+  "month": 6,
+  "variant": 2,
+  "materialType": "lecture",
+  "test": 2,
+  "part": 3,
+  "firstQuestion": 16,
+  "lastQuestion": 25,
+  "audio": "cet6y202506/audio/cet6y202506-t2-p3.mp3",
+  "durationSec": 691.31,
+  "blocks": [
+    {
+      "kind": "choice",
+      "firstQuestion": 16,
+      "lastQuestion": 18,
+      "instruction": "Recording 1 · Questions 16–18",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 0,
+        "end": 212.28
+      },
+      "questions": [
+        {
+          "numbers": [
+            16
+          ],
+          "selectCount": 1,
+          "prompt": "What does the speaker say is quite common among older people?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Chronic depression."
+            },
+            {
+              "key": "B",
+              "text": "Growing feebleness."
+            },
+            {
+              "key": "C",
+              "text": "Hip fracture."
+            },
+            {
+              "key": "D",
+              "text": "Fatal infections."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 8.75,
+          "clipEnd": 39.65,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 8.75,
+              "end": 39.65
+            }
+          ],
+          "transcript": "Often these infections lead to death.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202506",
+              "sectionId": "t2s3",
+              "sentenceIndex": 5
+            }
+          ]
+        },
+        {
+          "numbers": [
+            17
+          ],
+          "selectCount": 1,
+          "prompt": "What does the speaker think excites her most about her research?",
+          "options": [
+            {
+              "key": "A",
+              "text": "It feels real and relevant."
+            },
+            {
+              "key": "B",
+              "text": "It contributes to psychology."
+            },
+            {
+              "key": "C",
+              "text": "It outcompetes lots of academics' research."
+            },
+            {
+              "key": "D",
+              "text": "It wins recognition outside of Birmingham."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 85.63,
+          "clipEnd": 102.29,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 85.63,
+              "end": 102.29
+            }
+          ],
+          "transcript": "I think the thing that excites me most about my research is that it feels real and relevant.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202506",
+              "sectionId": "t2s3",
+              "sentenceIndex": 14
+            }
+          ]
+        },
+        {
+          "numbers": [
+            18
+          ],
+          "selectCount": 1,
+          "prompt": "How does the speaker approach her research project?",
+          "options": [
+            {
+              "key": "A",
+              "text": "By bringing together experts old and young."
+            },
+            {
+              "key": "B",
+              "text": "By counting on advanced modern technology."
+            },
+            {
+              "key": "C",
+              "text": "By making full use of her expertise."
+            },
+            {
+              "key": "D",
+              "text": "By combining multiple perspectives."
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "clipStart": 127.78,
+          "clipEnd": 151.49,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 127.78,
+              "end": 151.49
+            }
+          ],
+          "transcript": "One of the other things is, rather than just taking one perspective, so rather than looking at aging and health just from the perspective of the psychologist, we are now bringing together a lot of different techniques and a lot of different viewpoints to actually look at the sort of different factors affecting health.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202506",
+              "sectionId": "t2s3",
+              "sentenceIndex": 19
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "firstQuestion": 19,
+      "lastQuestion": 21,
+      "instruction": "Recording 2 · Questions 19–21",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 212.28,
+        "end": 444.92
+      },
+      "questions": [
+        {
+          "numbers": [
+            19
+          ],
+          "selectCount": 1,
+          "prompt": "What does the speaker say about most colleges and graduate schools in America?",
+          "options": [
+            {
+              "key": "A",
+              "text": "They don't teach basic organization."
+            },
+            {
+              "key": "B",
+              "text": "They don't focus on teaching techniques."
+            },
+            {
+              "key": "C",
+              "text": "They attach little importance to recipes."
+            },
+            {
+              "key": "D",
+              "text": "They hire very few distinguished chefs."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 226.58,
+          "clipEnd": 246.31,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 226.58,
+              "end": 246.31
+            }
+          ],
+          "transcript": "The market is huge, partly because most colleges and graduate schools don't teach basic organization, but cooking schools and professional kitchens do.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202506",
+              "sectionId": "t2s3",
+              "sentenceIndex": 24
+            }
+          ]
+        },
+        {
+          "numbers": [
+            20
+          ],
+          "selectCount": 1,
+          "prompt": "How do students of the culinary institute of America view \"mise-en-place\" or \"put in place\"?",
+          "options": [
+            {
+              "key": "A",
+              "text": "It's unique to celebrity chefs."
+            },
+            {
+              "key": "B",
+              "text": "It's a way of transformation."
+            },
+            {
+              "key": "C",
+              "text": "It's too demanding for them."
+            },
+            {
+              "key": "D",
+              "text": "It's a way of life to them."
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "clipStart": 274.02,
+          "clipEnd": 288.33,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 274.02,
+              "end": 288.33
+            }
+          ],
+          "transcript": "It helps them coordinate vast amounts of labor and material, and transforms the lives of its practitioners through focus and self-discipline. Students at the culinary institute of America view it as a way of life.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202506",
+              "sectionId": "t2s3",
+              "sentenceIndex": 30
+            },
+            {
+              "bookId": "cet6y202506",
+              "sectionId": "t2s3",
+              "sentenceIndex": 31
+            }
+          ]
+        },
+        {
+          "numbers": [
+            21
+          ],
+          "selectCount": 1,
+          "prompt": "What does the speaker advise us to do at the end of the talk?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Respect others so as to be respected."
+            },
+            {
+              "key": "B",
+              "text": "Use time and resources in a wise way."
+            },
+            {
+              "key": "C",
+              "text": "Cultivate a habit of self-discipline."
+            },
+            {
+              "key": "D",
+              "text": "Learn from philosophers earnestly."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 352.63,
+          "clipEnd": 375.63,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 352.63,
+              "end": 375.63
+            }
+          ],
+          "transcript": "Use them wisely.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202506",
+              "sectionId": "t2s3",
+              "sentenceIndex": 47
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "firstQuestion": 22,
+      "lastQuestion": 25,
+      "instruction": "Recording 3 · Questions 22–25",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 444.92,
+        "end": 691.31
+      },
+      "questions": [
+        {
+          "numbers": [
+            22
+          ],
+          "selectCount": 1,
+          "prompt": "What should self-acceptance be used as according to the speaker?",
+          "options": [
+            {
+              "key": "A",
+              "text": "The motive for hard work."
+            },
+            {
+              "key": "B",
+              "text": "The reason for stagnation."
+            },
+            {
+              "key": "C",
+              "text": "The basis for self-improvement."
+            },
+            {
+              "key": "D",
+              "text": "The justification for self-confidence."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 452.92,
+          "clipEnd": 467.89,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 452.92,
+              "end": 467.89
+            }
+          ],
+          "transcript": "The mistake we make with this is that whilst self-acceptance is imperative, it should actually be used as the basis for growth.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202506",
+              "sectionId": "t2s3",
+              "sentenceIndex": 51
+            }
+          ]
+        },
+        {
+          "numbers": [
+            23
+          ],
+          "selectCount": 1,
+          "prompt": "What do people tend to do when they have reached midlife?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Feel confidence, happiness and satisfaction."
+            },
+            {
+              "key": "B",
+              "text": "Believe they have achieved their life goals."
+            },
+            {
+              "key": "C",
+              "text": "Use a key tool for setting ambitious goals."
+            },
+            {
+              "key": "D",
+              "text": "Stop imagining further progress in life."
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "clipStart": 479.64,
+          "clipEnd": 519.15,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 479.64,
+              "end": 519.15
+            }
+          ],
+          "transcript": "We stop imagining the life we'd like to have or the person we'd like to be, quickly finding ourselves shattered by the pain of our reality.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202506",
+              "sectionId": "t2s3",
+              "sentenceIndex": 57
+            }
+          ]
+        },
+        {
+          "numbers": [
+            24
+          ],
+          "selectCount": 1,
+          "prompt": "Why do we find ourselves irritated for not achieving the goal?",
+          "options": [
+            {
+              "key": "A",
+              "text": "We feel we are always falling behind others."
+            },
+            {
+              "key": "B",
+              "text": "We have to adapt to the ever-changing goal."
+            },
+            {
+              "key": "C",
+              "text": "There are various misconceptions about goal setting."
+            },
+            {
+              "key": "D",
+              "text": "There are always problems with the goal originally set."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 534.1,
+          "clipEnd": 552.65,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 534.1,
+              "end": 552.65
+            }
+          ],
+          "transcript": "The problem with finding ourselves irritated for not achieving the goal is because the goal always changes and we're always adapting, whether we realize it or not.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202506",
+              "sectionId": "t2s3",
+              "sentenceIndex": 61
+            }
+          ]
+        },
+        {
+          "numbers": [
+            25
+          ],
+          "selectCount": 1,
+          "prompt": "What does the speaker say has an immediate positive impact on our thinking?",
+          "options": [
+            {
+              "key": "A",
+              "text": "A noticeable change in the number of goals to achieve."
+            },
+            {
+              "key": "B",
+              "text": "Measuring always against the gap rather than the gain."
+            },
+            {
+              "key": "C",
+              "text": "Measuring where we've come from instead of measuring against the goal."
+            },
+            {
+              "key": "D",
+              "text": "A proper conception of what we fail to notice in trying to achieve our goals."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 558.94,
+          "clipEnd": 608.83,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 558.94,
+              "end": 608.83
+            }
+          ],
+          "transcript": "It's so, so simple, yet has an immediate, positive impact on our thinking.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202506",
+              "sectionId": "t2s3",
+              "sentenceIndex": 70
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

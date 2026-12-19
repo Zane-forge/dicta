@@ -1,0 +1,788 @@
+{
+  "id": "t3s3",
+  "test": 3,
+  "section": 3,
+  "title": "Holly has chosen the Orion Stadium placement because",
+  "sentences": [
+    {
+      "index": 0,
+      "audio": "audio/t3s3/000.mp3",
+      "start": 53.5,
+      "end": 57.95,
+      "text": "Hello Dr Green – I'm here to talk to you about my work placement.",
+      "blanks": [
+        {
+          "id": "t3s3-b001",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 50,
+          "charEnd": 64,
+          "answer": "work placement",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "audio": "audio/t3s3/001.mp3",
+      "start": 57.95,
+      "end": 60.28,
+      "text": "Oh yes, it's Holly, isn't it?",
+      "blanks": []
+    },
+    {
+      "index": 2,
+      "audio": "audio/t3s3/002.mp3",
+      "start": 60.62,
+      "end": 61.0,
+      "text": "Yes.",
+      "blanks": []
+    },
+    {
+      "index": 3,
+      "audio": "audio/t3s3/003.mp3",
+      "start": 61.42,
+      "end": 64.19,
+      "text": "So, which work placement have you chosen?",
+      "blanks": []
+    },
+    {
+      "index": 4,
+      "audio": "audio/t3s3/004.mp3",
+      "start": 64.19,
+      "end": 75.29,
+      "text": "I decided to go for the Orion Stadium placement. The event I'll be managing is one where I'm helping to set up a sports competition for primary school children.",
+      "blanks": [
+        {
+          "id": "t3s3-b002",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 104,
+          "charEnd": 110,
+          "answer": "set up",
+          "accepted": []
+        },
+        {
+          "id": "t3s3-b003",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 113,
+          "charEnd": 131,
+          "answer": "sports competition",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "audio": "audio/t3s3/005.mp3",
+      "start": 75.29,
+      "end": 81.1,
+      "text": "Yup. That's always a popular placement – even though it can be tougher than you think working with children.",
+      "blanks": []
+    },
+    {
+      "index": 6,
+      "audio": "audio/t3s3/006.mp3",
+      "start": 81.46,
+      "end": 90.33,
+      "text": "I know, but it's the fresh air that attracts me – organising something indoors doesn't have the same appeal, even though it might be fun.",
+      "blanks": [
+        {
+          "id": "t3s3-b004",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 21,
+          "charEnd": 30,
+          "answer": "fresh air",
+          "accepted": []
+        },
+        {
+          "id": "t3s3-b005",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 101,
+          "charEnd": 107,
+          "answer": "appeal",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "audio": "audio/t3s3/007.mp3",
+      "start": 90.33,
+      "end": 95.86,
+      "text": "OK, so obviously safety's going to be one of your key concerns for this event.",
+      "blanks": [
+        {
+          "id": "t3s3-b006",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 50,
+          "charEnd": 62,
+          "answer": "key concerns",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "audio": "audio/t3s3/008.mp3",
+      "start": 96.3,
+      "end": 102.86,
+      "text": "Yes, I've already thought about that. I'll need to make sure none of the equipment's damaged.",
+      "blanks": [
+        {
+          "id": "t3s3-b007",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 73,
+          "charEnd": 82,
+          "answer": "equipment",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "audio": "audio/t3s3/009.mp3",
+      "start": 102.86,
+      "end": 112.36,
+      "text": "Ah well, you'll be working with schools, so the equipment will be their responsibility. However, the grounds and what goes on there will be yours.",
+      "blanks": [
+        {
+          "id": "t3s3-b008",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 72,
+          "charEnd": 86,
+          "answer": "responsibility",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "audio": "audio/t3s3/010.mp3",
+      "start": 112.78,
+      "end": 119.8,
+      "text": "Oh I see – that'll include keeping everyone within the boundary once they're in their kit and on the field?",
+      "blanks": [
+        {
+          "id": "t3s3-b009",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 55,
+          "charEnd": 63,
+          "answer": "boundary",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "audio": "audio/t3s3/011.mp3",
+      "start": 120.26,
+      "end": 130.5,
+      "text": "Exactly – you'll need to inspect areas like changing rooms as well for anything someone can trip over, but your main priority will be not to lose anyone!",
+      "blanks": [
+        {
+          "id": "t3s3-b010",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 44,
+          "charEnd": 58,
+          "answer": "changing rooms",
+          "accepted": []
+        },
+        {
+          "id": "t3s3-b011",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 92,
+          "charEnd": 101,
+          "answer": "trip over",
+          "accepted": []
+        },
+        {
+          "id": "t3s3-b012",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 112,
+          "charEnd": 125,
+          "answer": "main priority",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "audio": "audio/t3s3/012.mp3",
+      "start": 130.72,
+      "end": 134.69,
+      "text": "Right. I'll need staff to help with that.",
+      "blanks": []
+    },
+    {
+      "index": 13,
+      "audio": "audio/t3s3/013.mp3",
+      "start": 134.69,
+      "end": 137.18,
+      "text": "And don't forget about the spectators.",
+      "blanks": [
+        {
+          "id": "t3s3-b013",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 27,
+          "charEnd": 37,
+          "answer": "spectators",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "audio": "audio/t3s3/014.mp3",
+      "start": 137.18,
+      "end": 142.69,
+      "text": "Mmm. I was thinking that many of them will be parents, who could help run the event.",
+      "blanks": []
+    },
+    {
+      "index": 15,
+      "audio": "audio/t3s3/015.mp3",
+      "start": 142.69,
+      "end": 148.23,
+      "text": "I wouldn't rely on that. They'll be more interested in filming their children than volunteering.",
+      "blanks": [
+        {
+          "id": "t3s3-b014",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 11,
+          "charEnd": 18,
+          "answer": "rely on",
+          "accepted": []
+        },
+        {
+          "id": "t3s3-b015",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 83,
+          "charEnd": 95,
+          "answer": "volunteering",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "audio": "audio/t3s3/016.mp3",
+      "start": 148.23,
+      "end": 151.76,
+      "text": "I'll need to make sure they don't interfere with events doing that!",
+      "blanks": [
+        {
+          "id": "t3s3-b016",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 34,
+          "charEnd": 48,
+          "answer": "interfere with",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "audio": "audio/t3s3/017.mp3",
+      "start": 152.26,
+      "end": 160.1,
+      "text": "And that's not always easy, especially when a proud parent's trying to get a snap of their child and you want them to move elsewhere.",
+      "blanks": []
+    },
+    {
+      "index": 18,
+      "audio": "audio/t3s3/018.mp3",
+      "start": 160.8,
+      "end": 164.49,
+      "text": "OK. What about the scheduling?",
+      "blanks": [
+        {
+          "id": "t3s3-b017",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 19,
+          "charEnd": 29,
+          "answer": "scheduling",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "audio": "audio/t3s3/019.mp3",
+      "start": 164.49,
+      "end": 174.64,
+      "text": "With sporting events there are all sorts of things that can alter the timetable – like rain, for instance – though so far, we've always been lucky with that.",
+      "blanks": [
+        {
+          "id": "t3s3-b018",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 5,
+          "charEnd": 20,
+          "answer": "sporting events",
+          "accepted": []
+        },
+        {
+          "id": "t3s3-b019",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 60,
+          "charEnd": 79,
+          "answer": "alter the timetable",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "audio": "audio/t3s3/020.mp3",
+      "start": 175.08,
+      "end": 183.56,
+      "text": "Yeah, and I was thinking about what to do if someone got hurt as well. I know that last year that caused a terrible delay.",
+      "blanks": [
+        {
+          "id": "t3s3-b020",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 53,
+          "charEnd": 61,
+          "answer": "got hurt",
+          "accepted": []
+        },
+        {
+          "id": "t3s3-b021",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 116,
+          "charEnd": 121,
+          "answer": "delay",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "audio": "audio/t3s3/021.mp3",
+      "start": 184.12,
+      "end": 186.28,
+      "text": "You have to be prepared for such things.",
+      "blanks": []
+    },
+    {
+      "index": 22,
+      "audio": "audio/t3s3/022.mp3",
+      "start": 186.86,
+      "end": 193.75,
+      "text": "Oh. What if a match ends in a draw – do you let the teams keep going until someone wins?",
+      "blanks": []
+    },
+    {
+      "index": 23,
+      "audio": "audio/t3s3/023.mp3",
+      "start": 193.75,
+      "end": 197.84,
+      "text": "That'll be up to you – and again, you need to plan for it.",
+      "blanks": []
+    },
+    {
+      "index": 24,
+      "audio": "audio/t3s3/024.mp3",
+      "start": 198.16,
+      "end": 198.54,
+      "text": "Right.",
+      "blanks": []
+    },
+    {
+      "index": 25,
+      "audio": "audio/t3s3/025.mp3",
+      "start": 247.04,
+      "end": 257.22,
+      "text": "Now, the aim of your work placement is to give you the opportunity to develop the skills that an events manager needs. So, let's talk about those a bit.",
+      "blanks": [
+        {
+          "id": "t3s3-b022",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 70,
+          "charEnd": 88,
+          "answer": "develop the skills",
+          "accepted": []
+        },
+        {
+          "id": "t3s3-b023",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 97,
+          "charEnd": 111,
+          "answer": "events manager",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "audio": "audio/t3s3/026.mp3",
+      "start": 257.22,
+      "end": 266.28,
+      "text": "Well, I think my communication skills are pretty good. I can talk on the phone to people and book venues and that kind of thing.",
+      "blanks": [
+        {
+          "id": "t3s3-b024",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 17,
+          "charEnd": 37,
+          "answer": "communication skills",
+          "accepted": []
+        },
+        {
+          "id": "t3s3-b025",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 93,
+          "charEnd": 104,
+          "answer": "book venues",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "audio": "audio/t3s3/027.mp3",
+      "start": 266.28,
+      "end": 275.46,
+      "text": "Good – just remember it isn't only about what you say. If you meet someone face-to-face and want to persuade them to be a sponsor, for example …",
+      "blanks": [
+        {
+          "id": "t3s3-b026",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 122,
+          "charEnd": 129,
+          "answer": "sponsor",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "audio": "audio/t3s3/028.mp3",
+      "start": 275.84,
+      "end": 278.02,
+      "text": "Oh, I'll dress up for that! Sure.",
+      "blanks": []
+    },
+    {
+      "index": 29,
+      "audio": "audio/t3s3/029.mp3",
+      "start": 278.5,
+      "end": 289.52,
+      "text": "Good. Let's go on to think about your organisational skills. You're working in a very people-based industry and that means things won't always go to plan.",
+      "blanks": [
+        {
+          "id": "t3s3-b027",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 38,
+          "charEnd": 59,
+          "answer": "organisational skills",
+          "accepted": []
+        },
+        {
+          "id": "t3s3-b028",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 143,
+          "charEnd": 153,
+          "answer": "go to plan",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "audio": "audio/t3s3/030.mp3",
+      "start": 289.52,
+      "end": 293.25,
+      "text": "I guess it's being prepared to make changes that matters.",
+      "blanks": []
+    },
+    {
+      "index": 31,
+      "audio": "audio/t3s3/031.mp3",
+      "start": 293.25,
+      "end": 299.87,
+      "text": "That's right. You may have to make an on-the-spot change to a timetable because of a problem you hadn't anticipated …",
+      "blanks": [
+        {
+          "id": "t3s3-b029",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 104,
+          "charEnd": 115,
+          "answer": "anticipated",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "audio": "audio/t3s3/032.mp3",
+      "start": 300.31,
+      "end": 302.59,
+      "text": "… just do it! OK",
+      "blanks": []
+    },
+    {
+      "index": 33,
+      "audio": "audio/t3s3/033.mp3",
+      "start": 302.59,
+      "end": 305.07,
+      "text": "How's your time management these days?",
+      "blanks": [
+        {
+          "id": "t3s3-b030",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 11,
+          "charEnd": 26,
+          "answer": "time management",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 34,
+      "audio": "audio/t3s3/034.mp3",
+      "start": 305.45,
+      "end": 311.69,
+      "text": "I'm working on it – I'm certainly better when I have a deadline, which is why this work suits me.",
+      "blanks": [
+        {
+          "id": "t3s3-b031",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 55,
+          "charEnd": 63,
+          "answer": "deadline",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 35,
+      "audio": "audio/t3s3/035.mp3",
+      "start": 312.15,
+      "end": 315.94,
+      "text": "Yes, but it's how you respond as that deadline approaches!",
+      "blanks": []
+    },
+    {
+      "index": 36,
+      "audio": "audio/t3s3/036.mp3",
+      "start": 315.94,
+      "end": 319.78,
+      "text": "I know I've got to look calm even if I'm in a panic.",
+      "blanks": [
+        {
+          "id": "t3s3-b032",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 41,
+          "charEnd": 51,
+          "answer": "in a panic",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 37,
+      "audio": "audio/t3s3/037.mp3",
+      "start": 319.78,
+      "end": 323.67,
+      "text": "Just think to yourself – no one must know I'm under pressure.",
+      "blanks": [
+        {
+          "id": "t3s3-b033",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 46,
+          "charEnd": 60,
+          "answer": "under pressure",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 38,
+      "audio": "audio/t3s3/038.mp3",
+      "start": 323.95,
+      "end": 327.56,
+      "text": "Yeah – even though I'm multi-tasking like crazy!",
+      "blanks": []
+    },
+    {
+      "index": 39,
+      "audio": "audio/t3s3/039.mp3",
+      "start": 327.56,
+      "end": 341.31,
+      "text": "Another skill that events managers need is creativity. Often your client has what we call the 'big picture' idea, but it's up to the events manager to think of all the fine points that go to making it work.",
+      "blanks": [
+        {
+          "id": "t3s3-b034",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 43,
+          "charEnd": 53,
+          "answer": "creativity",
+          "accepted": []
+        },
+        {
+          "id": "t3s3-b035",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 95,
+          "charEnd": 106,
+          "answer": "big picture",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 40,
+      "audio": "audio/t3s3/040.mp3",
+      "start": 341.65,
+      "end": 347.76,
+      "text": "Right, so I need to listen carefully to that idea and then fill in all the gaps.",
+      "blanks": [
+        {
+          "id": "t3s3-b036",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 59,
+          "charEnd": 66,
+          "answer": "fill in",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 41,
+      "audio": "audio/t3s3/041.mp3",
+      "start": 347.76,
+      "end": 364.4,
+      "text": "That's right. And you'll have a team working under you, so another key skill is leadership. Your team may have lots of ideas too, but you've got to make the ultimate choices. Do we have refreshments inside or out, for example?",
+      "blanks": [
+        {
+          "id": "t3s3-b037",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 80,
+          "charEnd": 90,
+          "answer": "leadership",
+          "accepted": []
+        },
+        {
+          "id": "t3s3-b038",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 186,
+          "charEnd": 198,
+          "answer": "refreshments",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 42,
+      "audio": "audio/t3s3/042.mp3",
+      "start": 364.98,
+      "end": 367.6,
+      "text": "Isn't it better to be democratic?",
+      "blanks": []
+    },
+    {
+      "index": 43,
+      "audio": "audio/t3s3/043.mp3",
+      "start": 367.6,
+      "end": 380.46,
+      "text": "It's a nice idea, but you have the ultimate responsibility. So, believe in what you think best. Be prepared to say 'yes', that's a good idea but it won't work here.",
+      "blanks": []
+    },
+    {
+      "index": 44,
+      "audio": "audio/t3s3/044.mp3",
+      "start": 380.84,
+      "end": 393.0,
+      "text": "I see what you mean. What about the networking side of things? I know it's an area that a lot of students worry about because we don't have much experience to offer others.",
+      "blanks": [
+        {
+          "id": "t3s3-b039",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 36,
+          "charEnd": 46,
+          "answer": "networking",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 45,
+      "audio": "audio/t3s3/045.mp3",
+      "start": 393.0,
+      "end": 401.99,
+      "text": "But even without it – you can still be an interesting person with useful ideas. And the more people you impress, the better.",
+      "blanks": []
+    },
+    {
+      "index": 46,
+      "audio": "audio/t3s3/046.mp3",
+      "start": 401.99,
+      "end": 405.08,
+      "text": "I guess that will help me when I apply for a real job.",
+      "blanks": [
+        {
+          "id": "t3s3-b040",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 33,
+          "charEnd": 42,
+          "answer": "apply for",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 47,
+      "audio": "audio/t3s3/047.mp3",
+      "start": 405.6,
+      "end": 411.15,
+      "text": "Exactly – think ahead – remember what your ambitions are and keep them in mind.",
+      "blanks": []
+    },
+    {
+      "index": 48,
+      "audio": "audio/t3s3/048.mp3",
+      "start": 411.55,
+      "end": 419.61,
+      "text": "Definitely.",
+      "blanks": []
+    }
+  ]
+}

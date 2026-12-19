@@ -1,0 +1,105 @@
+{
+  "id": "cam18-t1-p2-q16-20",
+  "bookId": "cam18",
+  "bookNumber": 18,
+  "test": 1,
+  "part": 2,
+  "firstQuestion": 16,
+  "lastQuestion": 20,
+  "audio": "cam18/audio/cam18-t1-p2.mp3",
+  "durationSec": 398.05,
+  "blocks": [
+    {
+      "kind": "matching",
+      "firstQuestion": 16,
+      "lastQuestion": 20,
+      "instruction": "Choose FIVE answers from the box and write the correct letter, A–G, next to Questions 16–20.",
+      "boxTitle": "Helpful things volunteers might offer",
+      "allowReuse": false,
+      "options": [
+        {
+          "key": "A",
+          "text": "experience on stage"
+        },
+        {
+          "key": "B",
+          "text": "original, new ideas"
+        },
+        {
+          "key": "C",
+          "text": "parenting skills"
+        },
+        {
+          "key": "D",
+          "text": "an understanding of food and diet"
+        },
+        {
+          "key": "E",
+          "text": "retail experience"
+        },
+        {
+          "key": "F",
+          "text": "a good memory"
+        },
+        {
+          "key": "G",
+          "text": "a good level of fitness"
+        }
+      ],
+      "questions": [
+        {
+          "number": 16,
+          "prompt": "Fundraising",
+          "answer": "B",
+          "clipStart": 254.13,
+          "clipEnd": 267.95,
+          "transcript": "creativity to come up with an imaginative or novel way of fundraising",
+          "trapDetail": "'imaginative or novel way' = 'original, new ideas' (B).",
+          "distractors": []
+        },
+        {
+          "number": 17,
+          "prompt": "Litter collection",
+          "answer": "G",
+          "clipStart": 269.2,
+          "clipEnd": 280.6,
+          "transcript": "useful if you can walk for long periods, sometimes uphill",
+          "trapDetail": "'walk for long periods uphill' = 'a good level of fitness' (G).",
+          "distractors": []
+        },
+        {
+          "number": 18,
+          "prompt": "'Playmates'",
+          "answer": "D",
+          "clipStart": 302.75,
+          "clipEnd": 310.91,
+          "transcript": "good if you know something about nutrition and can give clear instructions",
+          "trapDetail": "'know something about nutrition' = 'an understanding of food and diet' (D).",
+          "distractors": []
+        },
+        {
+          "number": 19,
+          "prompt": "Story club",
+          "answer": "A",
+          "clipStart": 312.47,
+          "clipEnd": 322.79,
+          "transcript": "helping out at our story club for disabled children, especially if you have done some acting",
+          "trapDetail": "'done some acting' = 'experience on stage' (A).",
+          "distractors": []
+        },
+        {
+          "number": 20,
+          "prompt": "First aid",
+          "answer": "F",
+          "clipStart": 344.72,
+          "clipEnd": 353.16,
+          "transcript": "take in a lot of information and not forget any important steps or details",
+          "trapDetail": "'not forget any important steps' = 'a good memory' (F).",
+          "distractors": []
+        }
+      ],
+      "leadPrompt": "Helpful things volunteers might offer"
+    }
+  ],
+  "audioStartSec": 234.94
+}

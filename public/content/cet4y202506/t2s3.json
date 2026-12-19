@@ -1,0 +1,708 @@
+{
+  "id": "t2s3",
+  "test": 2,
+  "section": 3,
+  "title": "Section C · 听力篇章",
+  "sentences": [
+    {
+      "index": 0,
+      "audio": "audio/t2s3/000.mp3",
+      "start": 2.29,
+      "end": 8.73,
+      "text": "We assume that if we offer our customers more choices, then they'll be more likely to buy our products.",
+      "blanks": [
+        {
+          "id": "t2s3-b001",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 71,
+          "charEnd": 82,
+          "answer": "more likely",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b002",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 94,
+          "charEnd": 102,
+          "answer": "products",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "audio": "audio/t2s3/001.mp3",
+      "start": 9.55,
+      "end": 17.61,
+      "text": "But here's the paradox of choice: if a person is presented with too many choices, they are actually less likely to buy.",
+      "blanks": [
+        {
+          "id": "t2s3-b003",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 15,
+          "charEnd": 32,
+          "answer": "paradox of choice",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "audio": "audio/t2s3/002.mp3",
+      "start": 18.39,
+      "end": 22.45,
+      "text": "In 2012, psychologists published a study about jams.",
+      "blanks": []
+    },
+    {
+      "index": 3,
+      "audio": "audio/t2s3/003.mp3",
+      "start": 22.45,
+      "end": 30.79,
+      "text": "On a regular day at a local food market, people would find a display table with 24 different kinds of jams.",
+      "blanks": [
+        {
+          "id": "t2s3-b004",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 28,
+          "charEnd": 39,
+          "answer": "food market",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b005",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 61,
+          "charEnd": 74,
+          "answer": "display table",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "audio": "audio/t2s3/004.mp3",
+      "start": 31.43,
+      "end": 39.01,
+      "text": "Then on another day, at that same food market, people were given only 6 different types of jam choices.",
+      "blanks": []
+    },
+    {
+      "index": 5,
+      "audio": "audio/t2s3/005.mp3",
+      "start": 40.07,
+      "end": 42.79,
+      "text": "Guess which display table led to more sales?",
+      "blanks": [
+        {
+          "id": "t2s3-b006",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 26,
+          "charEnd": 32,
+          "answer": "led to",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b007",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 38,
+          "charEnd": 43,
+          "answer": "sales",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "audio": "audio/t2s3/006.mp3",
+      "start": 43.55,
+      "end": 55.09,
+      "text": "The study found that while the bigger display table created more interest, people were almost 10 times less likely to purchase a jar of jam than in the case of the smaller display.",
+      "blanks": [
+        {
+          "id": "t2s3-b008",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 52,
+          "charEnd": 73,
+          "answer": "created more interest",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b009",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 118,
+          "charEnd": 126,
+          "answer": "purchase",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "audio": "audio/t2s3/007.mp3",
+      "start": 56.45,
+      "end": 58.37,
+      "text": "Customer satisfaction takes a hit as well.",
+      "blanks": [
+        {
+          "id": "t2s3-b010",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 22,
+          "charEnd": 33,
+          "answer": "takes a hit",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "audio": "audio/t2s3/008.mp3",
+      "start": 59.07,
+      "end": 65.47,
+      "text": "In the study, the bigger display of jams leads to lower customer satisfaction than the smaller display.",
+      "blanks": []
+    },
+    {
+      "index": 9,
+      "audio": "audio/t2s3/009.mp3",
+      "start": 66.35,
+      "end": 80.05,
+      "text": "In an extensive study published in 2015, researchers analyzed a total of 99 choice studies and specifically looked at those cases in which reducing choices helped to boost sales.",
+      "blanks": [
+        {
+          "id": "t2s3-b011",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 6,
+          "charEnd": 21,
+          "answer": "extensive study",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b012",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 166,
+          "charEnd": 177,
+          "answer": "boost sales",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "audio": "audio/t2s3/010.mp3",
+      "start": 81.25,
+      "end": 96.25,
+      "text": "They found four rules that motivate consumers to buy: when people want to make a quick and easy choice, when the product is complex, when it's difficult to compare alternatives, and when consumers don't have clear preferences.",
+      "blanks": [
+        {
+          "id": "t2s3-b013",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 27,
+          "charEnd": 45,
+          "answer": "motivate consumers",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b014",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 156,
+          "charEnd": 176,
+          "answer": "compare alternatives",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b015",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 208,
+          "charEnd": 225,
+          "answer": "clear preferences",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "audio": "audio/t2s3/011.mp3",
+      "start": 97.09,
+      "end": 101.51,
+      "text": "So as you can see, when it comes to choices, less is more.",
+      "blanks": []
+    },
+    {
+      "index": 12,
+      "audio": "audio/t2s3/012.mp3",
+      "start": 171.19,
+      "end": 179.93,
+      "text": "The New Year has come and gone, and many may have already forgotten what they had resolved to do on January 1st.",
+      "blanks": []
+    },
+    {
+      "index": 13,
+      "audio": "audio/t2s3/013.mp3",
+      "start": 179.93,
+      "end": 185.27,
+      "text": "But if that resolution was to volunteer more, now is the best time to start.",
+      "blanks": [
+        {
+          "id": "t2s3-b016",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 30,
+          "charEnd": 39,
+          "answer": "volunteer",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "audio": "audio/t2s3/014.mp3",
+      "start": 186.77,
+      "end": 196.57,
+      "text": "Volunteering can drop after the holiday season, and by February, some organizations lack the volunteers they had in surplus just a month ago.",
+      "blanks": [
+        {
+          "id": "t2s3-b017",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 32,
+          "charEnd": 46,
+          "answer": "holiday season",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b018",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 113,
+          "charEnd": 123,
+          "answer": "in surplus",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "audio": "audio/t2s3/015.mp3",
+      "start": 197.37,
+      "end": 206.63,
+      "text": "According to one survey, only 26% of Americans volunteered, despite reports that many Americans view volunteering as worthwhile.",
+      "blanks": [
+        {
+          "id": "t2s3-b019",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 117,
+          "charEnd": 127,
+          "answer": "worthwhile",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "audio": "audio/t2s3/016.mp3",
+      "start": 206.63,
+      "end": 208.91,
+      "text": "Why such a disconnect?",
+      "blanks": []
+    },
+    {
+      "index": 17,
+      "audio": "audio/t2s3/017.mp3",
+      "start": 209.83,
+      "end": 221.87,
+      "text": "Most people cite time and conflicting work schedules as major barriers, but employees and employers would actually benefit if companies made employee volunteering part of the job.",
+      "blanks": [
+        {
+          "id": "t2s3-b020",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 26,
+          "charEnd": 52,
+          "answer": "conflicting work schedules",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b021",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 56,
+          "charEnd": 70,
+          "answer": "major barriers",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "audio": "audio/t2s3/018.mp3",
+      "start": 222.67,
+      "end": 231.77,
+      "text": "Researchers have found donating our time and talent to others can lower blood pressure, boost happiness and improve mental and physical health.",
+      "blanks": [
+        {
+          "id": "t2s3-b022",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 66,
+          "charEnd": 86,
+          "answer": "lower blood pressure",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b023",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 88,
+          "charEnd": 103,
+          "answer": "boost happiness",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "audio": "audio/t2s3/019.mp3",
+      "start": 231.77,
+      "end": 237.95,
+      "text": "Studies have also linked employee volunteer programs with more productive employees.",
+      "blanks": [
+        {
+          "id": "t2s3-b024",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 63,
+          "charEnd": 83,
+          "answer": "productive employees",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "audio": "audio/t2s3/020.mp3",
+      "start": 238.91,
+      "end": 247.47,
+      "text": "With so much emphasis on employee wellness these days, company volunteer programs could be the perfect 2025 resolution.",
+      "blanks": []
+    },
+    {
+      "index": 21,
+      "audio": "audio/t2s3/021.mp3",
+      "start": 248.59,
+      "end": 255.67,
+      "text": "But for volunteering to benefit employees and the workplace, the entire organization needs to be involved.",
+      "blanks": []
+    },
+    {
+      "index": 22,
+      "audio": "audio/t2s3/022.mp3",
+      "start": 255.67,
+      "end": 266.49,
+      "text": "By allowing employees to donate their time during work hours, the workplace becomes an outlet for personal fulfillment without affecting personal time.",
+      "blanks": [
+        {
+          "id": "t2s3-b025",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 98,
+          "charEnd": 118,
+          "answer": "personal fulfillment",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "audio": "audio/t2s3/023.mp3",
+      "start": 267.23,
+      "end": 281.61,
+      "text": "In one survey, 89% of employees perceived companies that sponsored volunteer activities as creating a better working environment, and 75% said volunteering was critical to their well-being.",
+      "blanks": [
+        {
+          "id": "t2s3-b026",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 57,
+          "charEnd": 87,
+          "answer": "sponsored volunteer activities",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b027",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 109,
+          "charEnd": 128,
+          "answer": "working environment",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "audio": "audio/t2s3/024.mp3",
+      "start": 352.01,
+      "end": 360.11,
+      "text": "The vast majority of the UK's 200,000 tonnes of retail sector's annual food waste comes from supermarkets.",
+      "blanks": [
+        {
+          "id": "t2s3-b028",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 4,
+          "charEnd": 17,
+          "answer": "vast majority",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b029",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 64,
+          "charEnd": 81,
+          "answer": "annual food waste",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "audio": "audio/t2s3/025.mp3",
+      "start": 361.29,
+      "end": 366.33,
+      "text": "But it's a problem that impacts independent luxury food suppliers too.",
+      "blanks": []
+    },
+    {
+      "index": 26,
+      "audio": "audio/t2s3/026.mp3",
+      "start": 367.01,
+      "end": 368.29,
+      "text": "The scale is small.",
+      "blanks": []
+    },
+    {
+      "index": 27,
+      "audio": "audio/t2s3/027.mp3",
+      "start": 368.95,
+      "end": 374.11,
+      "text": "It's estimated at less than one per cent of the UK's food waste total.",
+      "blanks": []
+    },
+    {
+      "index": 28,
+      "audio": "audio/t2s3/028.mp3",
+      "start": 374.79,
+      "end": 377.85,
+      "text": "But the quality from these suppliers is high.",
+      "blanks": []
+    },
+    {
+      "index": 29,
+      "audio": "audio/t2s3/029.mp3",
+      "start": 378.65,
+      "end": 386.55,
+      "text": "Everything from specialist cheeses to sought-after coffee beans gets thrown away every day in the current food system.",
+      "blanks": [
+        {
+          "id": "t2s3-b030",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 51,
+          "charEnd": 63,
+          "answer": "coffee beans",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b031",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 69,
+          "charEnd": 80,
+          "answer": "thrown away",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "audio": "audio/t2s3/030.mp3",
+      "start": 386.55,
+      "end": 391.53,
+      "text": "This is where French entrepreneur Sophie André comes in.",
+      "blanks": []
+    },
+    {
+      "index": 31,
+      "audio": "audio/t2s3/031.mp3",
+      "start": 392.09,
+      "end": 400.69,
+      "text": "In 2016 she moved to London and began by setting up a business delivering luxury hand-made food across the city.",
+      "blanks": [
+        {
+          "id": "t2s3-b032",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 41,
+          "charEnd": 51,
+          "answer": "setting up",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b033",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 63,
+          "charEnd": 73,
+          "answer": "delivering",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "audio": "audio/t2s3/032.mp3",
+      "start": 401.61,
+      "end": 404.83,
+      "text": "\"Food delivery seems to be a big thing here,\" she says.",
+      "blanks": []
+    },
+    {
+      "index": 33,
+      "audio": "audio/t2s3/033.mp3",
+      "start": 405.63,
+      "end": 408.47,
+      "text": "\"So I started delivering products by bicycle.",
+      "blanks": []
+    },
+    {
+      "index": 34,
+      "audio": "audio/t2s3/034.mp3",
+      "start": 409.15,
+      "end": 420.53,
+      "text": "Talking with local producers I learned that a small part of the production is sometimes wasted due to problems with size or shape, but the quality of the products remains unchanged.",
+      "blanks": [
+        {
+          "id": "t2s3-b034",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 13,
+          "charEnd": 28,
+          "answer": "local producers",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b035",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 163,
+          "charEnd": 180,
+          "answer": "remains unchanged",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 35,
+      "audio": "audio/t2s3/035.mp3",
+      "start": 421.81,
+      "end": 431.67,
+      "text": "Unlike many food waste projects that have sprung up in recent years, the idea is not simply to redistribute waste food, but to provide a high-quality product.",
+      "blanks": [
+        {
+          "id": "t2s3-b036",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 42,
+          "charEnd": 51,
+          "answer": "sprung up",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b037",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 95,
+          "charEnd": 107,
+          "answer": "redistribute",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 36,
+      "audio": "audio/t2s3/036.mp3",
+      "start": 432.89,
+      "end": 439.53,
+      "text": "André's company Elysia offers breakfasts and snacks specifically aimed at business meetings and events.",
+      "blanks": []
+    },
+    {
+      "index": 37,
+      "audio": "audio/t2s3/037.mp3",
+      "start": 439.53,
+      "end": 447.43,
+      "text": "Once sourced, Elysia uses waste products to create \"simple, natural, straightforward\" meals and snacks.",
+      "blanks": []
+    },
+    {
+      "index": 38,
+      "audio": "audio/t2s3/038.mp3",
+      "start": 448.41,
+      "end": 451.49,
+      "text": "Perhaps unlike other waste food, the supply is regular.",
+      "blanks": []
+    },
+    {
+      "index": 39,
+      "audio": "audio/t2s3/039.mp3",
+      "start": 452.45,
+      "end": 455.31,
+      "text": "Suppliers will always have a certain amount of surplus.",
+      "blanks": []
+    },
+    {
+      "index": 40,
+      "audio": "audio/t2s3/040.mp3",
+      "start": 456.21,
+      "end": 458.33,
+      "text": "So the menus remain regular too.",
+      "blanks": [
+        {
+          "id": "t2s3-b038",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 13,
+          "charEnd": 27,
+          "answer": "remain regular",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 41,
+      "audio": "audio/t2s3/041.mp3",
+      "start": 459.17,
+      "end": 462.65,
+      "text": "André believes this benefits both her business and her customers.",
+      "blanks": []
+    }
+  ]
+}

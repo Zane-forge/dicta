@@ -1,0 +1,119 @@
+{
+  "id": "cam16-t3-p2-q15-20",
+  "bookId": "cam16",
+  "bookNumber": 16,
+  "test": 3,
+  "part": 2,
+  "firstQuestion": 15,
+  "lastQuestion": 20,
+  "audio": "cam16/audio/cam16-t3-p2.mp3",
+  "durationSec": 408.45,
+  "blocks": [
+    {
+      "kind": "matching",
+      "firstQuestion": 15,
+      "lastQuestion": 20,
+      "instruction": "Choose SIX answers from the box and write the correct letter, A–H, next to Questions 15–20.",
+      "boxTitle": "Information",
+      "allowReuse": false,
+      "options": [
+        {
+          "key": "A",
+          "text": "not a permanent job"
+        },
+        {
+          "key": "B",
+          "text": "involves leading a team"
+        },
+        {
+          "key": "C",
+          "text": "experience not essential"
+        },
+        {
+          "key": "D",
+          "text": "intensive work but also fun"
+        },
+        {
+          "key": "E",
+          "text": "chance to earn more through overtime"
+        },
+        {
+          "key": "F",
+          "text": "chance for rapid promotion"
+        },
+        {
+          "key": "G",
+          "text": "accommodation available"
+        },
+        {
+          "key": "H",
+          "text": "local travel involved"
+        }
+      ],
+      "questions": [
+        {
+          "number": 15,
+          "prompt": "Fresh food commercial manager",
+          "answer": "D",
+          "clipStart": 239.49,
+          "clipEnd": 243.61,
+          "transcript": "staff there work hard, but they play hard as well",
+          "trapDetail": "'work hard, play hard' = 'intensive work but also fun' (D).",
+          "distractors": []
+        },
+        {
+          "number": 16,
+          "prompt": "Agronomist",
+          "answer": "F",
+          "clipStart": 262.33,
+          "clipEnd": 273.33,
+          "transcript": "opportunities for the right person to quickly make their way up the career ladder",
+          "trapDetail": "'quickly make way up career ladder' = 'chance for rapid promotion' (F).",
+          "distractors": []
+        },
+        {
+          "number": 17,
+          "prompt": "Fresh produce buyer",
+          "answer": "A",
+          "clipStart": 274.92,
+          "clipEnd": 282.86,
+          "transcript": "available for a 12-month maternity cover contract",
+          "trapDetail": "'12-month maternity cover contract' = 'not a permanent job' (A).",
+          "distractors": []
+        },
+        {
+          "number": 18,
+          "prompt": "Garden centre sales manager",
+          "answer": "H",
+          "clipStart": 301.65,
+          "clipEnd": 308.31,
+          "transcript": "visiting centres in the region to ensure their high levels of customer service",
+          "trapDetail": "'visiting centres in region' = 'local travel involved' (H).",
+          "distractors": []
+        },
+        {
+          "number": 19,
+          "prompt": "Tree technician",
+          "answer": "C",
+          "clipStart": 330.21,
+          "clipEnd": 339.33,
+          "transcript": "consider someone who has just completed an appropriate training course",
+          "trapDetail": "'consider someone just completed course' = 'experience not essential' (C).",
+          "distractors": []
+        },
+        {
+          "number": 20,
+          "prompt": "Farm worker",
+          "answer": "G",
+          "clipStart": 354.02,
+          "clipEnd": 362.52,
+          "transcript": "possibility of renting a small cottage on the estate",
+          "trapDetail": "'renting small cottage on estate' = 'accommodation available' (G).",
+          "distractors": []
+        }
+      ],
+      "leadPrompt": "What information does Megan give about each of the following job opportunities?"
+    }
+  ],
+  "audioStartSec": 208.98
+}

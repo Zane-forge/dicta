@@ -1,0 +1,527 @@
+{
+  "id": "cet4y202506-t1-p3-q16-25",
+  "bookId": "cet4y202506",
+  "bookNumber": 202506,
+  "exam": "cet4",
+  "year": 2025,
+  "month": 6,
+  "variant": 1,
+  "materialType": "passage",
+  "test": 1,
+  "part": 3,
+  "firstQuestion": 16,
+  "lastQuestion": 25,
+  "audio": "cet4y202506/audio/cet4y202506-t1-p3.mp3",
+  "durationSec": 549.06,
+  "blocks": [
+    {
+      "kind": "choice",
+      "firstQuestion": 16,
+      "lastQuestion": 18,
+      "instruction": "Passage 1 · Questions 16–18",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 0,
+        "end": 173.94
+      },
+      "questions": [
+        {
+          "numbers": [
+            16
+          ],
+          "selectCount": 1,
+          "prompt": "How did language come into being according to researchers?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Through deliberation."
+            },
+            {
+              "key": "B",
+              "text": "Through evolution."
+            },
+            {
+              "key": "C",
+              "text": "Through invention."
+            },
+            {
+              "key": "D",
+              "text": "Through collaboration."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 10.72,
+          "clipEnd": 21.11,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 10.72,
+              "end": 21.11
+            }
+          ],
+          "transcript": "Researchers don't think language was invented; instead, they think it evolved.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202506",
+              "sectionId": "t1s3",
+              "sentenceIndex": 3
+            }
+          ]
+        },
+        {
+          "numbers": [
+            17
+          ],
+          "selectCount": 1,
+          "prompt": "How did language start according to the first theory?",
+          "options": [
+            {
+              "key": "A",
+              "text": "With people imitating sounds around them."
+            },
+            {
+              "key": "B",
+              "text": "With people interacting with animals close by."
+            },
+            {
+              "key": "C",
+              "text": "With people showing each other things nearby."
+            },
+            {
+              "key": "D",
+              "text": "With people trying to string sounds together."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 23.8,
+          "clipEnd": 37.63,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 23.8,
+              "end": 37.63
+            }
+          ],
+          "transcript": "The first theory is that language started with people making different sounds, mostly imitating the things around them, like animal calls, nature sounds, and the sounds of tools.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202506",
+              "sectionId": "t1s3",
+              "sentenceIndex": 6
+            }
+          ]
+        },
+        {
+          "numbers": [
+            18
+          ],
+          "selectCount": 1,
+          "prompt": "Why did people switch from gesturing to making sounds according to the more recent theory?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Making sounds can free one's hands for doing other things."
+            },
+            {
+              "key": "B",
+              "text": "Making sounds proves markedly easier than sign languages."
+            },
+            {
+              "key": "C",
+              "text": "Making sounds enables one to express their ideas more explicitly."
+            },
+            {
+              "key": "D",
+              "text": "Making sounds helps one communicate with people they can't see."
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "clipStart": 87.1,
+          "clipEnd": 104.53,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 87.1,
+              "end": 104.53
+            }
+          ],
+          "transcript": "The reason they switched to making sounds, the theory goes, is that talking out loud lets you communicate with someone even when you can't see them.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202506",
+              "sectionId": "t1s3",
+              "sentenceIndex": 14
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "firstQuestion": 19,
+      "lastQuestion": 21,
+      "instruction": "Passage 2 · Questions 19–21",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 173.94,
+        "end": 351.75
+      },
+      "questions": [
+        {
+          "numbers": [
+            19
+          ],
+          "selectCount": 1,
+          "prompt": "How would people describe someone who shows off their social status according to new research?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Well disciplined."
+            },
+            {
+              "key": "B",
+              "text": "Quite confident."
+            },
+            {
+              "key": "C",
+              "text": "Somewhat selfish."
+            },
+            {
+              "key": "D",
+              "text": "Highly intelligent."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 184.36,
+          "clipEnd": 204.05,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 184.36,
+              "end": 204.05
+            }
+          ],
+          "transcript": "But new research found that people believe someone who shows off their social status cares more about benefiting themselves than helping others.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202506",
+              "sectionId": "t1s3",
+              "sentenceIndex": 18
+            }
+          ]
+        },
+        {
+          "numbers": [
+            20
+          ],
+          "selectCount": 1,
+          "prompt": "When were participants more likely to choose someone who signaled their wealth or status?",
+          "options": [
+            {
+              "key": "A",
+              "text": "When they wanted to have a competitive team member."
+            },
+            {
+              "key": "B",
+              "text": "When they were looking for a cooperative workmate."
+            },
+            {
+              "key": "C",
+              "text": "When they found collaboration essential to them."
+            },
+            {
+              "key": "D",
+              "text": "When they were seeking someone to help them."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 220.1,
+          "clipEnd": 236.17,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 220.1,
+              "end": 236.17
+            }
+          ],
+          "transcript": "But participants were more likely to choose that person when they're looking for a competitive team member.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202506",
+              "sectionId": "t1s3",
+              "sentenceIndex": 22
+            }
+          ]
+        },
+        {
+          "numbers": [
+            21
+          ],
+          "selectCount": 1,
+          "prompt": "What should people do when sharing their wealth and status online?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Avoid frightening competitors."
+            },
+            {
+              "key": "B",
+              "text": "Make clear their social goal."
+            },
+            {
+              "key": "C",
+              "text": "Adopt persuasive strategies."
+            },
+            {
+              "key": "D",
+              "text": "Consider the consequences."
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "clipStart": 244.16,
+          "clipEnd": 253.53,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 244.16,
+              "end": 253.53
+            }
+          ],
+          "transcript": "People can easily share their wealth and status to large audiences, but they need to consider the consequences.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202506",
+              "sectionId": "t1s3",
+              "sentenceIndex": 25
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "firstQuestion": 22,
+      "lastQuestion": 25,
+      "instruction": "Passage 3 · Questions 22–25",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 351.75,
+        "end": 549.06
+      },
+      "questions": [
+        {
+          "numbers": [
+            22
+          ],
+          "selectCount": 1,
+          "prompt": "What can we see in the oldest cave paintings?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Much evidence of humans capturing animals."
+            },
+            {
+              "key": "B",
+              "text": "More images of animals than humans."
+            },
+            {
+              "key": "C",
+              "text": "Fewer images of buildings than animals."
+            },
+            {
+              "key": "D",
+              "text": "Little proof of human fascination with animals."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 353.94,
+          "clipEnd": 367.83,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 353.94,
+              "end": 367.83
+            }
+          ],
+          "transcript": "Of the oldest cave paintings discovered, some are up to 40,000 years old, and there are more images of animals than humans.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202506",
+              "sectionId": "t1s3",
+              "sentenceIndex": 29
+            }
+          ]
+        },
+        {
+          "numbers": [
+            23
+          ],
+          "selectCount": 1,
+          "prompt": "What do we learn about the first-known collections of animals?",
+          "options": [
+            {
+              "key": "A",
+              "text": "They were open to the public."
+            },
+            {
+              "key": "B",
+              "text": "They were primarily native."
+            },
+            {
+              "key": "C",
+              "text": "They were kept by royalty."
+            },
+            {
+              "key": "D",
+              "text": "They were hardly injured."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 368.72,
+          "clipEnd": 378.67,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 368.72,
+              "end": 378.67
+            }
+          ],
+          "transcript": "The first-known collections were held by royalty and were not open to the public.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202506",
+              "sectionId": "t1s3",
+              "sentenceIndex": 31
+            }
+          ]
+        },
+        {
+          "numbers": [
+            24
+          ],
+          "selectCount": 1,
+          "prompt": "What might be the reason the Egyptian Queen created the zoo?",
+          "options": [
+            {
+              "key": "A",
+              "text": "To enable the public to watch animals close by."
+            },
+            {
+              "key": "B",
+              "text": "To introduce to Egyptians animals from Punt."
+            },
+            {
+              "key": "C",
+              "text": "To protect the endangered animals."
+            },
+            {
+              "key": "D",
+              "text": "To show off her riches and power."
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "clipStart": 409.48,
+          "clipEnd": 421.33,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 409.48,
+              "end": 421.33
+            }
+          ],
+          "transcript": "It's unclear why the Queen built the zoo, but it might have been to show off her wealth and power.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202506",
+              "sectionId": "t1s3",
+              "sentenceIndex": 37
+            }
+          ]
+        },
+        {
+          "numbers": [
+            25
+          ],
+          "selectCount": 1,
+          "prompt": "What do we learn about King Henry I's collection of animals in England?",
+          "options": [
+            {
+              "key": "A",
+              "text": "It was part of the royal estate."
+            },
+            {
+              "key": "B",
+              "text": "It was a shelter for wild animals."
+            },
+            {
+              "key": "C",
+              "text": "It was the kingdom's best-equipped zoo."
+            },
+            {
+              "key": "D",
+              "text": "It was the first public exhibit of animals."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 433.72,
+          "clipEnd": 445.13,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 433.72,
+              "end": 445.13
+            }
+          ],
+          "transcript": "In England, King Henry I set up a collection of animals in about 1110 as part of the royal estate.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202506",
+              "sectionId": "t1s3",
+              "sentenceIndex": 41
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

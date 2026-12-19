@@ -1,0 +1,373 @@
+{
+  "id": "cet6y202506-t1-p2-q9-15",
+  "bookId": "cet6y202506",
+  "bookNumber": 202506,
+  "exam": "cet6",
+  "year": 2025,
+  "month": 6,
+  "variant": 1,
+  "materialType": "passage",
+  "test": 1,
+  "part": 2,
+  "firstQuestion": 9,
+  "lastQuestion": 15,
+  "audio": "cet6y202506/audio/cet6y202506-t1-p2.mp3",
+  "durationSec": 370.27,
+  "blocks": [
+    {
+      "kind": "choice",
+      "firstQuestion": 9,
+      "lastQuestion": 11,
+      "instruction": "Passage 1 · Questions 9–11",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 0,
+        "end": 178.62
+      },
+      "questions": [
+        {
+          "numbers": [
+            9
+          ],
+          "selectCount": 1,
+          "prompt": "What did the researchers do in their review in the journal Trends in Cognitive Sciences?",
+          "options": [
+            {
+              "key": "A",
+              "text": "They looked into the relationship between one's prior knowledge and creativity."
+            },
+            {
+              "key": "B",
+              "text": "They offered novel ways to help older adults to keep their memories from aging."
+            },
+            {
+              "key": "C",
+              "text": "They proposed an explanation for old people's difficulty in retrieving memories."
+            },
+            {
+              "key": "D",
+              "text": "They advanced a new model concerning human information storage and retrieval."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 10.45,
+          "clipEnd": 35.31,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 10.45,
+              "end": 35.31
+            }
+          ],
+          "transcript": "In a review published in the journal *Trends in Cognitive Sciences* on February 11th, researchers propose an explanation for why this might be happening: the brains of older adults allocate more space to accumulated knowledge and have more material to navigate when attempting to access memories.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202506",
+              "sectionId": "t1s2",
+              "sentenceIndex": 2
+            }
+          ]
+        },
+        {
+          "numbers": [
+            10
+          ],
+          "selectCount": 1,
+          "prompt": "What do several behavioral and brain imaging studies show?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Young adults rely on memory while older adults keep notes as a reminder."
+            },
+            {
+              "key": "B",
+              "text": "Older adults often retrieve irrelevant memories along with what they want."
+            },
+            {
+              "key": "C",
+              "text": "Young adults accumulate knowledge much more quickly than older adults."
+            },
+            {
+              "key": "D",
+              "text": "Older adults generally perform cognitive tasks much slower than young adults."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 36.23,
+          "clipEnd": 70.95,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 36.23,
+              "end": 70.95
+            }
+          ],
+          "transcript": "Researchers Tarek Amer, Jordana Wynn and Lynn Hasher looked at several behavioral and brain imaging studies, which show that older adults have difficulty suppressing information that is no longer relevant and that when searching for a specific memory, they often retrieve other, irrelevant memories along with it.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202506",
+              "sectionId": "t1s2",
+              "sentenceIndex": 4
+            }
+          ]
+        },
+        {
+          "numbers": [
+            11
+          ],
+          "selectCount": 1,
+          "prompt": "What does evidence suggest regarding older adults?",
+          "options": [
+            {
+              "key": "A",
+              "text": "They show preserved, and sometimes enhanced, creativity."
+            },
+            {
+              "key": "B",
+              "text": "They frequently suffer from disorderly crowded memories."
+            },
+            {
+              "key": "C",
+              "text": "They can rely on their accumulated wisdom in an emergency."
+            },
+            {
+              "key": "D",
+              "text": "They may well be served by forgetting their prior knowledge."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 81.2,
+          "clipEnd": 105.11,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 81.2,
+              "end": 105.11
+            }
+          ],
+          "transcript": "\"Evidence suggests that older adults show preserved, and at times enhanced, creativity as a function of enriched memories,\" the researchers write.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202506",
+              "sectionId": "t1s2",
+              "sentenceIndex": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "firstQuestion": 12,
+      "lastQuestion": 15,
+      "instruction": "Passage 2 · Questions 12–15",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 178.62,
+        "end": 370.27
+      },
+      "questions": [
+        {
+          "numbers": [
+            12
+          ],
+          "selectCount": 1,
+          "prompt": "What do we learn about American workers from the passage?",
+          "options": [
+            {
+              "key": "A",
+              "text": "They are actually proud of the goods and services they produce."
+            },
+            {
+              "key": "B",
+              "text": "They are worried about being alienated from the outside world."
+            },
+            {
+              "key": "C",
+              "text": "They are rarely in control of many things related to their work."
+            },
+            {
+              "key": "D",
+              "text": "They are longing to share the profits made from their work."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 185.52,
+          "clipEnd": 199.31,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 185.52,
+              "end": 199.31
+            }
+          ],
+          "transcript": "Workers are often not in control of how they work, when they work, what is done with the goods and services they produce, and what is done with the profits made from their work.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202506",
+              "sectionId": "t1s2",
+              "sentenceIndex": 11
+            }
+          ]
+        },
+        {
+          "numbers": [
+            13
+          ],
+          "selectCount": 1,
+          "prompt": "What does the passage say long working hours contribute to?",
+          "options": [
+            {
+              "key": "A",
+              "text": "The steady decrease in productivity."
+            },
+            {
+              "key": "B",
+              "text": "The adverse effect on physical health."
+            },
+            {
+              "key": "C",
+              "text": "The feeling of being time poor."
+            },
+            {
+              "key": "D",
+              "text": "The rising economic inequality."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 216.22,
+          "clipEnd": 233.47,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 216.22,
+              "end": 233.47
+            }
+          ],
+          "transcript": "Long working hours contribute to the feeling of \"time poverty\", which has an adverse effect on psychological well-being.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202506",
+              "sectionId": "t1s2",
+              "sentenceIndex": 16
+            }
+          ]
+        },
+        {
+          "numbers": [
+            14
+          ],
+          "selectCount": 1,
+          "prompt": "What does automation do, according to the passage?",
+          "options": [
+            {
+              "key": "A",
+              "text": "It alters the structure of work."
+            },
+            {
+              "key": "B",
+              "text": "It puts jobs and wages at risk."
+            },
+            {
+              "key": "C",
+              "text": "It liberates people from tedious and laborious work."
+            },
+            {
+              "key": "D",
+              "text": "It creates new work opportunities in the IT industry."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 225.6,
+          "clipEnd": 253.79,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 225.6,
+              "end": 253.79
+            }
+          ],
+          "transcript": "But unless changes are made to the structure of work, automation will simply exert downward pressure on wages and further diminish work opportunities.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202506",
+              "sectionId": "t1s2",
+              "sentenceIndex": 19
+            }
+          ]
+        },
+        {
+          "numbers": [
+            15
+          ],
+          "selectCount": 1,
+          "prompt": "What do post-work theorists advocate?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Finding meaning in work."
+            },
+            {
+              "key": "B",
+              "text": "Prioritizing life over work."
+            },
+            {
+              "key": "C",
+              "text": "Improving relationships in the community."
+            },
+            {
+              "key": "D",
+              "text": "Realizing one's social value in the workplace."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 264.2,
+          "clipEnd": 292.03,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 264.2,
+              "end": 292.03
+            }
+          ],
+          "transcript": "Thus, life should be seen as an end in itself.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202506",
+              "sectionId": "t1s2",
+              "sentenceIndex": 25
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

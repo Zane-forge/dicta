@@ -1,0 +1,645 @@
+{
+  "id": "t1s4",
+  "test": 1,
+  "section": 4,
+  "title": "In the 1930s, a local teacher realised that stones beneat...",
+  "sentences": [
+    {
+      "index": 0,
+      "audio": "audio/t1s4/000.mp3",
+      "start": 87.94,
+      "end": 100.08,
+      "text": "For my presentation today, I'm going to talk about the Céide Fields in the northwest of Ireland, one of the largest Neolithic sites in the world.",
+      "blanks": [
+        {
+          "id": "t1s4-b001",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 7,
+          "charEnd": 19,
+          "answer": "presentation",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "audio": "audio/t1s4/001.mp3",
+      "start": 100.08,
+      "end": 107.34,
+      "text": "I recently visited this site and observed the work that is currently being done by a team of archaeologists there.",
+      "blanks": [
+        {
+          "id": "t1s4-b002",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 33,
+          "charEnd": 41,
+          "answer": "observed",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "audio": "audio/t1s4/002.mp3",
+      "start": 107.34,
+      "end": 114.09,
+      "text": "The site was first discovered in the 1930s by a local teacher, Patrick Caulfield.",
+      "blanks": []
+    },
+    {
+      "index": 3,
+      "audio": "audio/t1s4/003.mp3",
+      "start": 114.09,
+      "end": 122.81,
+      "text": "He noticed that when local people were digging in the bog, they were constantly hitting against what seemed to be rows of stones.",
+      "blanks": []
+    },
+    {
+      "index": 4,
+      "audio": "audio/t1s4/004.mp3",
+      "start": 122.81,
+      "end": 133.01,
+      "text": "He realised that these must be walls and that they must be thousands of years old for them to predate the bog which subsequently grew over them.",
+      "blanks": [
+        {
+          "id": "t1s4-b003",
+          "kind": "keypoint",
+          "questionNo": 31,
+          "charStart": 31,
+          "charEnd": 36,
+          "answer": "walls",
+          "accepted": [
+            "wall"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "audio": "audio/t1s4/005.mp3",
+      "start": 133.01,
+      "end": 140.12,
+      "text": "He wrote to the National Museum in Dublin to ask them to investigate, but no one took him seriously.",
+      "blanks": [
+        {
+          "id": "t1s4-b004",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 57,
+          "charEnd": 68,
+          "answer": "investigate",
+          "accepted": []
+        },
+        {
+          "id": "t1s4-b005",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 81,
+          "charEnd": 99,
+          "answer": "took him seriously",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "audio": "audio/t1s4/006.mp3",
+      "start": 140.12,
+      "end": 150.62,
+      "text": "It wasn't until 40 years later, when Patrick Caulfield's son Seamus, who had become an archaeologist by then, began to explore further.",
+      "blanks": [
+        {
+          "id": "t1s4-b006",
+          "kind": "keypoint",
+          "questionNo": 32,
+          "charStart": 57,
+          "charEnd": 60,
+          "answer": "son",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "audio": "audio/t1s4/007.mp3",
+      "start": 150.62,
+      "end": 164.1,
+      "text": "He inserted iron probes into the bog to map the formation of the stones, a traditional method which local people had always used for finding fuel buried in the bog for thousands of years.",
+      "blanks": [
+        {
+          "id": "t1s4-b007",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 75,
+          "charEnd": 93,
+          "answer": "traditional method",
+          "accepted": []
+        },
+        {
+          "id": "t1s4-b008",
+          "kind": "keypoint",
+          "questionNo": 33,
+          "charStart": 141,
+          "charEnd": 145,
+          "answer": "fuel",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "audio": "audio/t1s4/008.mp3",
+      "start": 164.1,
+      "end": 174.31,
+      "text": "Carbon dating later proved that the site was over 5,000 years old and was the largest Neolithic site in Ireland.",
+      "blanks": [
+        {
+          "id": "t1s4-b009",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 0,
+          "charEnd": 13,
+          "answer": "Carbon dating",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "audio": "audio/t1s4/009.mp3",
+      "start": 174.31,
+      "end": 185.82,
+      "text": "Thanks to the bog which covers the area, the remains of the settlement at Céide Fields, which is over 5,000 years old, are extremely well-preserved.",
+      "blanks": [
+        {
+          "id": "t1s4-b010",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 60,
+          "charEnd": 70,
+          "answer": "settlement",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "audio": "audio/t1s4/010.mp3",
+      "start": 185.82,
+      "end": 199.61,
+      "text": "A bog is 90 percent water; its soil is so saturated that when the grasses and heathers that grow on its surface die, they don't fully decay but accumulate in layers.",
+      "blanks": [
+        {
+          "id": "t1s4-b011",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 42,
+          "charEnd": 51,
+          "answer": "saturated",
+          "accepted": []
+        },
+        {
+          "id": "t1s4-b012",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 134,
+          "charEnd": 139,
+          "answer": "decay",
+          "accepted": []
+        },
+        {
+          "id": "t1s4-b013",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 144,
+          "charEnd": 154,
+          "answer": "accumulate",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "audio": "audio/t1s4/011.mp3",
+      "start": 199.61,
+      "end": 207.25,
+      "text": "Objects remain so well preserved in these conditions because of the acidity of the peat and the deficiency of oxygen.",
+      "blanks": [
+        {
+          "id": "t1s4-b014",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 18,
+          "charEnd": 32,
+          "answer": "well preserved",
+          "accepted": []
+        },
+        {
+          "id": "t1s4-b015",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 68,
+          "charEnd": 75,
+          "answer": "acidity",
+          "accepted": []
+        },
+        {
+          "id": "t1s4-b016",
+          "kind": "keypoint",
+          "questionNo": 34,
+          "charStart": 110,
+          "charEnd": 116,
+          "answer": "oxygen",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "audio": "audio/t1s4/012.mp3",
+      "start": 207.25,
+      "end": 221.33,
+      "text": "At least 175 days of rain a year are required for this to happen; this part of Ireland gets an average of 225 days.",
+      "blanks": []
+    },
+    {
+      "index": 13,
+      "audio": "audio/t1s4/013.mp3",
+      "start": 221.33,
+      "end": 230.34,
+      "text": "The Neolithic farmers at Céide would have enjoyed several centuries of relative peace and stability.",
+      "blanks": [
+        {
+          "id": "t1s4-b017",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 80,
+          "charEnd": 99,
+          "answer": "peace and stability",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "audio": "audio/t1s4/014.mp3",
+      "start": 230.34,
+      "end": 239.23,
+      "text": "Neolithic farmers generally lived in larger communities than their predecessors, with a number of houses built around a community building.",
+      "blanks": [
+        {
+          "id": "t1s4-b018",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 67,
+          "charEnd": 79,
+          "answer": "predecessors",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "audio": "audio/t1s4/015.mp3",
+      "start": 239.23,
+      "end": 245.97,
+      "text": "As they lived in permanent settlements, Neolithic farmers were able to build bigger houses.",
+      "blanks": [
+        {
+          "id": "t1s4-b019",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 17,
+          "charEnd": 38,
+          "answer": "permanent settlements",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "audio": "audio/t1s4/016.mp3",
+      "start": 245.97,
+      "end": 255.11,
+      "text": "These weren't round as people often assume, but rectangular with a small hole in the roof that allowed smoke to escape.",
+      "blanks": [
+        {
+          "id": "t1s4-b020",
+          "kind": "keypoint",
+          "questionNo": 35,
+          "charStart": 48,
+          "charEnd": 59,
+          "answer": "rectangular",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "audio": "audio/t1s4/017.mp3",
+      "start": 255.11,
+      "end": 263.48,
+      "text": "This is one of many innovations and indicates that the Neolithic farmers were the first people to cook indoors.",
+      "blanks": [
+        {
+          "id": "t1s4-b021",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 20,
+          "charEnd": 31,
+          "answer": "innovations",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "audio": "audio/t1s4/018.mp3",
+      "start": 263.48,
+      "end": 268.8,
+      "text": "Another new technology that Neolithic settlers brought to Ireland was pottery.",
+      "blanks": [
+        {
+          "id": "t1s4-b022",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 70,
+          "charEnd": 77,
+          "answer": "pottery",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "audio": "audio/t1s4/019.mp3",
+      "start": 268.8,
+      "end": 274.46,
+      "text": "Fragments of Neolithic pots have been found in Céide and elsewhere in Ireland.",
+      "blanks": [
+        {
+          "id": "t1s4-b023",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 0,
+          "charEnd": 9,
+          "answer": "Fragments",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "audio": "audio/t1s4/020.mp3",
+      "start": 274.46,
+      "end": 286.32,
+      "text": "The pots were used for many things; as well as for storing food, pots were filled with a small amount of fat and when this was set alight, they served as lamps.",
+      "blanks": [
+        {
+          "id": "t1s4-b024",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 51,
+          "charEnd": 63,
+          "answer": "storing food",
+          "accepted": []
+        },
+        {
+          "id": "t1s4-b025",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 127,
+          "charEnd": 137,
+          "answer": "set alight",
+          "accepted": []
+        },
+        {
+          "id": "t1s4-b026",
+          "kind": "keypoint",
+          "questionNo": 36,
+          "charStart": 154,
+          "charEnd": 159,
+          "answer": "lamps",
+          "accepted": [
+            "lamp"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "audio": "audio/t1s4/021.mp3",
+      "start": 286.32,
+      "end": 293.29,
+      "text": "It's thought that the Céide Fields were mainly used as paddocks for animals to graze in.",
+      "blanks": []
+    },
+    {
+      "index": 22,
+      "audio": "audio/t1s4/022.mp3",
+      "start": 293.29,
+      "end": 301.17,
+      "text": "Evidence from the Céide Fields suggests that each plot of land was of a suitable size to sustain an extended family.",
+      "blanks": [
+        {
+          "id": "t1s4-b027",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 50,
+          "charEnd": 62,
+          "answer": "plot of land",
+          "accepted": []
+        },
+        {
+          "id": "t1s4-b028",
+          "kind": "keypoint",
+          "questionNo": 37,
+          "charStart": 109,
+          "charEnd": 115,
+          "answer": "family",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "audio": "audio/t1s4/023.mp3",
+      "start": 301.17,
+      "end": 310.8,
+      "text": "They may have used a system of rotational grazing in order to prevent over-grazing and to allow for plant recovery and regrowth.",
+      "blanks": []
+    },
+    {
+      "index": 24,
+      "audio": "audio/t1s4/024.mp3",
+      "start": 310.8,
+      "end": 318.43,
+      "text": "This must have been a year-round activity as no structures have been found which would have been used to shelter animals in the winter.",
+      "blanks": [
+        {
+          "id": "t1s4-b029",
+          "kind": "keypoint",
+          "questionNo": 38,
+          "charStart": 128,
+          "charEnd": 134,
+          "answer": "winter",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "audio": "audio/t1s4/025.mp3",
+      "start": 318.43,
+      "end": 325.73,
+      "text": "However, archaeologists believe that this way of life at Céide ceased abruptly.",
+      "blanks": [
+        {
+          "id": "t1s4-b030",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 42,
+          "charEnd": 53,
+          "answer": "way of life",
+          "accepted": []
+        },
+        {
+          "id": "t1s4-b031",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 63,
+          "charEnd": 78,
+          "answer": "ceased abruptly",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "audio": "audio/t1s4/026.mp3",
+      "start": 325.73,
+      "end": 332.34,
+      "text": "Why was this? Well, several factors may have contributed to the changing circumstances.",
+      "blanks": [
+        {
+          "id": "t1s4-b032",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 45,
+          "charEnd": 59,
+          "answer": "contributed to",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "audio": "audio/t1s4/027.mp3",
+      "start": 332.34,
+      "end": 337.65,
+      "text": "The soil would have become less productive and led to the abandonment of farming.",
+      "blanks": [
+        {
+          "id": "t1s4-b033",
+          "kind": "keypoint",
+          "questionNo": 39,
+          "charStart": 4,
+          "charEnd": 8,
+          "answer": "soil",
+          "accepted": []
+        },
+        {
+          "id": "t1s4-b034",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 27,
+          "charEnd": 42,
+          "answer": "less productive",
+          "accepted": []
+        },
+        {
+          "id": "t1s4-b035",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 47,
+          "charEnd": 53,
+          "answer": "led to",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "audio": "audio/t1s4/028.mp3",
+      "start": 337.65,
+      "end": 344.85,
+      "text": "The crop rotation system was partly responsible for this as it would have been very intensive and was not sustainable.",
+      "blanks": [
+        {
+          "id": "t1s4-b036",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 4,
+          "charEnd": 17,
+          "answer": "crop rotation",
+          "accepted": []
+        },
+        {
+          "id": "t1s4-b037",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 106,
+          "charEnd": 117,
+          "answer": "sustainable",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "audio": "audio/t1s4/029.mp3",
+      "start": 344.85,
+      "end": 348.58,
+      "text": "But there were also climatic pressures too.",
+      "blanks": []
+    },
+    {
+      "index": 30,
+      "audio": "audio/t1s4/030.mp3",
+      "start": 348.58,
+      "end": 358.83,
+      "text": "The farmers at Céide would have enjoyed a relatively dry period, but this began to change and the conditions became wetter as there was a lot more rain.",
+      "blanks": [
+        {
+          "id": "t1s4-b038",
+          "kind": "keypoint",
+          "questionNo": 40,
+          "charStart": 147,
+          "charEnd": 151,
+          "answer": "rain",
+          "accepted": [
+            "rainfall"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "audio": "audio/t1s4/031.mp3",
+      "start": 358.83,
+      "end": 365.79,
+      "text": "It was these conditions that encouraged the bog to form over the area which survives today.",
+      "blanks": []
+    },
+    {
+      "index": 32,
+      "audio": "audio/t1s4/032.mp3",
+      "start": 365.79,
+      "end": 368.48,
+      "text": "So now I'd like to show you some …",
+      "blanks": []
+    }
+  ]
+}

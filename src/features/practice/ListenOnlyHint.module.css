@@ -1,0 +1,13 @@
+.hint {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-md);
+}
+
+.dots {
+  margin: 0;
+  color: var(--color-text-muted);
+  font-size: var(--font-size-sentence);
+  letter-spacing: 0.45em;
+}

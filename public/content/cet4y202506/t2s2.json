@@ -1,0 +1,939 @@
+{
+  "id": "t2s2",
+  "test": 2,
+  "section": 2,
+  "title": "Section B · 长对话",
+  "sentences": [
+    {
+      "index": 0,
+      "audio": "audio/t2s2/000.mp3",
+      "start": 1.15,
+      "end": 5.41,
+      "text": "I've been thinking about moving off campus next semester.",
+      "blanks": [
+        {
+          "id": "t2s2-b001",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 25,
+          "charEnd": 42,
+          "answer": "moving off campus",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "audio": "audio/t2s2/001.mp3",
+      "start": 5.41,
+      "end": 14.79,
+      "text": "Hmm… I don't know if that's a good idea as your mother and I would worry about you living all by yourself in an apartment so far from home.",
+      "blanks": [
+        {
+          "id": "t2s2-b002",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 90,
+          "charEnd": 105,
+          "answer": "all by yourself",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "audio": "audio/t2s2/002.mp3",
+      "start": 15.43,
+      "end": 16.97,
+      "text": "And then there's the expense, too.",
+      "blanks": [
+        {
+          "id": "t2s2-b003",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 21,
+          "charEnd": 28,
+          "answer": "expense",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "audio": "audio/t2s2/003.mp3",
+      "start": 17.53,
+      "end": 19.31,
+      "text": "I'm not sure we can afford it.",
+      "blanks": [
+        {
+          "id": "t2s2-b004",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 20,
+          "charEnd": 26,
+          "answer": "afford",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "audio": "audio/t2s2/004.mp3",
+      "start": 19.51,
+      "end": 21.99,
+      "text": "Well, I wouldn't be alone, actually.",
+      "blanks": []
+    },
+    {
+      "index": 5,
+      "audio": "audio/t2s2/005.mp3",
+      "start": 22.51,
+      "end": 26.01,
+      "text": "Three of my friends from the dormitory would share the place with me.",
+      "blanks": [
+        {
+          "id": "t2s2-b005",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 45,
+          "charEnd": 60,
+          "answer": "share the place",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "audio": "audio/t2s2/006.mp3",
+      "start": 26.49,
+      "end": 30.59,
+      "text": "And with four of us, it wouldn't cost any more than living in the dorm.",
+      "blanks": []
+    },
+    {
+      "index": 7,
+      "audio": "audio/t2s2/007.mp3",
+      "start": 30.59,
+      "end": 32.57,
+      "text": "Are you sure about that?",
+      "blanks": []
+    },
+    {
+      "index": 8,
+      "audio": "audio/t2s2/008.mp3",
+      "start": 33.15,
+      "end": 37.25,
+      "text": "Rents in big cities are high, and then there's the cost of electricity and gas.",
+      "blanks": [
+        {
+          "id": "t2s2-b006",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 59,
+          "charEnd": 78,
+          "answer": "electricity and gas",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "audio": "audio/t2s2/009.mp3",
+      "start": 37.83,
+      "end": 39.05,
+      "text": "Have you factored those in?",
+      "blanks": [
+        {
+          "id": "t2s2-b007",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 9,
+          "charEnd": 26,
+          "answer": "factored those in",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "audio": "audio/t2s2/010.mp3",
+      "start": 39.59,
+      "end": 43.39,
+      "text": "We've budgeted for those, and for Internet and transportation.",
+      "blanks": [
+        {
+          "id": "t2s2-b008",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 6,
+          "charEnd": 18,
+          "answer": "budgeted for",
+          "accepted": []
+        },
+        {
+          "id": "t2s2-b009",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 47,
+          "charEnd": 61,
+          "answer": "transportation",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "audio": "audio/t2s2/011.mp3",
+      "start": 44.47,
+      "end": 51.11,
+      "text": "And if we move far enough from the city center, the rent is low enough for us to afford all of it.",
+      "blanks": [
+        {
+          "id": "t2s2-b010",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 35,
+          "charEnd": 46,
+          "answer": "city center",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "audio": "audio/t2s2/012.mp3",
+      "start": 51.77,
+      "end": 53.65,
+      "text": "What's about the commute to and from campus?",
+      "blanks": [
+        {
+          "id": "t2s2-b011",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 17,
+          "charEnd": 24,
+          "answer": "commute",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "audio": "audio/t2s2/013.mp3",
+      "start": 54.33,
+      "end": 58.89,
+      "text": "It sounds like you'll be wasting several hours every day on the road instead of studying.",
+      "blanks": [
+        {
+          "id": "t2s2-b012",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 25,
+          "charEnd": 46,
+          "answer": "wasting several hours",
+          "accepted": []
+        },
+        {
+          "id": "t2s2-b013",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 57,
+          "charEnd": 68,
+          "answer": "on the road",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "audio": "audio/t2s2/014.mp3",
+      "start": 61.31,
+      "end": 64.27,
+      "text": "It's about an hour to campus, but there's no reason I can't study on the bus.",
+      "blanks": [
+        {
+          "id": "t2s2-b014",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 66,
+          "charEnd": 76,
+          "answer": "on the bus",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "audio": "audio/t2s2/015.mp3",
+      "start": 64.91,
+      "end": 69.69,
+      "text": "After all, I did that during high school and my commute was even longer then.",
+      "blanks": [
+        {
+          "id": "t2s2-b015",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 29,
+          "charEnd": 40,
+          "answer": "high school",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "audio": "audio/t2s2/016.mp3",
+      "start": 70.27,
+      "end": 70.87,
+      "text": "That's true.",
+      "blanks": []
+    },
+    {
+      "index": 17,
+      "audio": "audio/t2s2/017.mp3",
+      "start": 71.45,
+      "end": 76.77,
+      "text": "But I'm not sure why you want to leave campus and go through all that trouble when the cost is the same.",
+      "blanks": [
+        {
+          "id": "t2s2-b016",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 50,
+          "charEnd": 60,
+          "answer": "go through",
+          "accepted": []
+        },
+        {
+          "id": "t2s2-b017",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 95,
+          "charEnd": 103,
+          "answer": "the same",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "audio": "audio/t2s2/018.mp3",
+      "start": 77.37,
+      "end": 78.43,
+      "text": "For a lot of reasons.",
+      "blanks": []
+    },
+    {
+      "index": 19,
+      "audio": "audio/t2s2/019.mp3",
+      "start": 79.05,
+      "end": 81.81,
+      "text": "We'd have a kitchen, so we could cook ourselves.",
+      "blanks": [
+        {
+          "id": "t2s2-b018",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 12,
+          "charEnd": 19,
+          "answer": "kitchen",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "audio": "audio/t2s2/020.mp3",
+      "start": 82.55,
+      "end": 87.85,
+      "text": "And we'd each have our own bedroom, where we could study instead of going to the library.",
+      "blanks": [
+        {
+          "id": "t2s2-b019",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 19,
+          "charEnd": 34,
+          "answer": "our own bedroom",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "audio": "audio/t2s2/021.mp3",
+      "start": 88.93,
+      "end": 91.31,
+      "text": "We just have more space and privacy.",
+      "blanks": [
+        {
+          "id": "t2s2-b020",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 18,
+          "charEnd": 35,
+          "answer": "space and privacy",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "audio": "audio/t2s2/022.mp3",
+      "start": 92.25,
+      "end": 97.83,
+      "text": "I'm not convinced that the benefits are greater than the disadvantages, but I'll discuss this with your mother.",
+      "blanks": [
+        {
+          "id": "t2s2-b021",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 8,
+          "charEnd": 17,
+          "answer": "convinced",
+          "accepted": []
+        },
+        {
+          "id": "t2s2-b022",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 27,
+          "charEnd": 35,
+          "answer": "benefits",
+          "accepted": []
+        },
+        {
+          "id": "t2s2-b023",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 57,
+          "charEnd": 70,
+          "answer": "disadvantages",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "audio": "audio/t2s2/023.mp3",
+      "start": 184.31,
+      "end": 185.43,
+      "text": "Good morning.",
+      "blanks": []
+    },
+    {
+      "index": 24,
+      "audio": "audio/t2s2/024.mp3",
+      "start": 185.83,
+      "end": 188.65,
+      "text": "I'm looking for a present for my nephew, Lawrence.",
+      "blanks": [
+        {
+          "id": "t2s2-b024",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 4,
+          "charEnd": 15,
+          "answer": "looking for",
+          "accepted": []
+        },
+        {
+          "id": "t2s2-b025",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 18,
+          "charEnd": 25,
+          "answer": "present",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "audio": "audio/t2s2/025.mp3",
+      "start": 189.35,
+      "end": 189.59,
+      "text": "Hi.",
+      "blanks": []
+    },
+    {
+      "index": 26,
+      "audio": "audio/t2s2/026.mp3",
+      "start": 190.17,
+      "end": 191.59,
+      "text": "Do you have anything in mind?",
+      "blanks": [
+        {
+          "id": "t2s2-b026",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 21,
+          "charEnd": 28,
+          "answer": "in mind",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "audio": "audio/t2s2/027.mp3",
+      "start": 191.59,
+      "end": 193.33,
+      "text": "I'm not sure.",
+      "blanks": []
+    },
+    {
+      "index": 28,
+      "audio": "audio/t2s2/028.mp3",
+      "start": 193.63,
+      "end": 193.91,
+      "text": "No.",
+      "blanks": []
+    },
+    {
+      "index": 29,
+      "audio": "audio/t2s2/029.mp3",
+      "start": 194.53,
+      "end": 198.31,
+      "text": "Do you know what boys aged around ten typically like?",
+      "blanks": [
+        {
+          "id": "t2s2-b027",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 38,
+          "charEnd": 47,
+          "answer": "typically",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "audio": "audio/t2s2/030.mp3",
+      "start": 199.09,
+      "end": 203.85,
+      "text": "For that age group, our biggest seller this year has been this action figure.",
+      "blanks": [
+        {
+          "id": "t2s2-b028",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 9,
+          "charEnd": 18,
+          "answer": "age group",
+          "accepted": []
+        },
+        {
+          "id": "t2s2-b029",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 24,
+          "charEnd": 38,
+          "answer": "biggest seller",
+          "accepted": []
+        },
+        {
+          "id": "t2s2-b030",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 63,
+          "charEnd": 76,
+          "answer": "action figure",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "audio": "audio/t2s2/031.mp3",
+      "start": 204.29,
+      "end": 207.29,
+      "text": "It's called Bobo Man, and it's incredibly popular.",
+      "blanks": [
+        {
+          "id": "t2s2-b031",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 31,
+          "charEnd": 49,
+          "answer": "incredibly popular",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "audio": "audio/t2s2/032.mp3",
+      "start": 207.67,
+      "end": 208.87,
+      "text": "Does it do anything?",
+      "blanks": []
+    },
+    {
+      "index": 33,
+      "audio": "audio/t2s2/033.mp3",
+      "start": 209.35,
+      "end": 210.39,
+      "text": "Not by itself.",
+      "blanks": []
+    },
+    {
+      "index": 34,
+      "audio": "audio/t2s2/034.mp3",
+      "start": 210.99,
+      "end": 213.33,
+      "text": "It has no batteries, if that's what you mean.",
+      "blanks": [
+        {
+          "id": "t2s2-b032",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 10,
+          "charEnd": 19,
+          "answer": "batteries",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 35,
+      "audio": "audio/t2s2/035.mp3",
+      "start": 213.97,
+      "end": 217.57,
+      "text": "There's a Bobo Man cartoon popular amongst young children, you see.",
+      "blanks": []
+    },
+    {
+      "index": 36,
+      "audio": "audio/t2s2/036.mp3",
+      "start": 217.83,
+      "end": 220.59,
+      "text": "And this toy is the lead character from the show.",
+      "blanks": [
+        {
+          "id": "t2s2-b033",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 20,
+          "charEnd": 34,
+          "answer": "lead character",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 37,
+      "audio": "audio/t2s2/037.mp3",
+      "start": 221.59,
+      "end": 222.91,
+      "text": "Oh, I understand now.",
+      "blanks": []
+    },
+    {
+      "index": 38,
+      "audio": "audio/t2s2/038.mp3",
+      "start": 223.43,
+      "end": 227.81,
+      "text": "I've never heard of it, but I do know little Lawrence loves cartoons.",
+      "blanks": []
+    },
+    {
+      "index": 39,
+      "audio": "audio/t2s2/039.mp3",
+      "start": 228.99,
+      "end": 230.87,
+      "text": "Do you have any other popular toys?",
+      "blanks": [
+        {
+          "id": "t2s2-b034",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 22,
+          "charEnd": 34,
+          "answer": "popular toys",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 40,
+      "audio": "audio/t2s2/040.mp3",
+      "start": 231.41,
+      "end": 232.83,
+      "text": "Perhaps something educational.",
+      "blanks": [
+        {
+          "id": "t2s2-b035",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 18,
+          "charEnd": 29,
+          "answer": "educational",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 41,
+      "audio": "audio/t2s2/041.mp3",
+      "start": 233.71,
+      "end": 234.33,
+      "text": "Yes, of course.",
+      "blanks": []
+    },
+    {
+      "index": 42,
+      "audio": "audio/t2s2/042.mp3",
+      "start": 234.93,
+      "end": 238.73,
+      "text": "Right over here, we have dozens of puzzles for children of all ages.",
+      "blanks": [
+        {
+          "id": "t2s2-b036",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 25,
+          "charEnd": 42,
+          "answer": "dozens of puzzles",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 43,
+      "audio": "audio/t2s2/043.mp3",
+      "start": 239.47,
+      "end": 245.01,
+      "text": "They are fun, great for exercising the mind and can be played either alone or in groups.",
+      "blanks": [
+        {
+          "id": "t2s2-b037",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 24,
+          "charEnd": 43,
+          "answer": "exercising the mind",
+          "accepted": []
+        },
+        {
+          "id": "t2s2-b038",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 78,
+          "charEnd": 87,
+          "answer": "in groups",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 44,
+      "audio": "audio/t2s2/044.mp3",
+      "start": 245.51,
+      "end": 247.13,
+      "text": "I like this sort of idea.",
+      "blanks": []
+    },
+    {
+      "index": 45,
+      "audio": "audio/t2s2/045.mp3",
+      "start": 247.83,
+      "end": 253.81,
+      "text": "Lawrence has a sister who is slightly older, so maybe a game that they can play together would be good.",
+      "blanks": [
+        {
+          "id": "t2s2-b039",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 29,
+          "charEnd": 43,
+          "answer": "slightly older",
+          "accepted": []
+        },
+        {
+          "id": "t2s2-b040",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 75,
+          "charEnd": 88,
+          "answer": "play together",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 46,
+      "audio": "audio/t2s2/046.mp3",
+      "start": 254.63,
+      "end": 256.71,
+      "text": "What do you think of Battleships, then?",
+      "blanks": []
+    },
+    {
+      "index": 47,
+      "audio": "audio/t2s2/047.mp3",
+      "start": 257.11,
+      "end": 258.17,
+      "text": "It's a total classic.",
+      "blanks": []
+    },
+    {
+      "index": 48,
+      "audio": "audio/t2s2/048.mp3",
+      "start": 258.77,
+      "end": 261.33,
+      "text": "It has been around since the 1930s.",
+      "blanks": []
+    },
+    {
+      "index": 49,
+      "audio": "audio/t2s2/049.mp3",
+      "start": 261.79,
+      "end": 262.23,
+      "text": "Oh, yeah.",
+      "blanks": []
+    },
+    {
+      "index": 50,
+      "audio": "audio/t2s2/050.mp3",
+      "start": 262.37,
+      "end": 264.27,
+      "text": "We had one of those when growing up.",
+      "blanks": []
+    },
+    {
+      "index": 51,
+      "audio": "audio/t2s2/051.mp3",
+      "start": 264.83,
+      "end": 265.71,
+      "text": "Of course you did.",
+      "blanks": []
+    },
+    {
+      "index": 52,
+      "audio": "audio/t2s2/052.mp3",
+      "start": 266.31,
+      "end": 267.01,
+      "text": "Everyone did.",
+      "blanks": []
+    },
+    {
+      "index": 53,
+      "audio": "audio/t2s2/053.mp3",
+      "start": 267.41,
+      "end": 271.65,
+      "text": "And kids enjoy it just as much today as you and I did when we were young.",
+      "blanks": []
+    },
+    {
+      "index": 54,
+      "audio": "audio/t2s2/054.mp3",
+      "start": 272.27,
+      "end": 274.09,
+      "text": "Some games just never get old.",
+      "blanks": [
+        {
+          "id": "t2s2-b041",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 16,
+          "charEnd": 29,
+          "answer": "never get old",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 55,
+      "audio": "audio/t2s2/055.mp3",
+      "start": 274.63,
+      "end": 275.85,
+      "text": "I suppose you are right.",
+      "blanks": []
+    },
+    {
+      "index": 56,
+      "audio": "audio/t2s2/056.mp3",
+      "start": 276.27,
+      "end": 280.23,
+      "text": "I have fond memories playing Battleships when it was raining outside and we had to stay indoors.",
+      "blanks": [
+        {
+          "id": "t2s2-b042",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 7,
+          "charEnd": 20,
+          "answer": "fond memories",
+          "accepted": []
+        },
+        {
+          "id": "t2s2-b043",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 83,
+          "charEnd": 95,
+          "answer": "stay indoors",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 57,
+      "audio": "audio/t2s2/057.mp3",
+      "start": 282.61,
+      "end": 283.87,
+      "text": "That's decided then.",
+      "blanks": []
+    },
+    {
+      "index": 58,
+      "audio": "audio/t2s2/058.mp3",
+      "start": 284.23,
+      "end": 284.69,
+      "text": "How much?",
+      "blanks": []
+    },
+    {
+      "index": 59,
+      "audio": "audio/t2s2/059.mp3",
+      "start": 285.93,
+      "end": 287.79,
+      "text": "19 pounds and 90 pence, please.",
+      "blanks": []
+    },
+    {
+      "index": 60,
+      "audio": "audio/t2s2/060.mp3",
+      "start": 288.45,
+      "end": 289.01,
+      "text": "There you are.",
+      "blanks": []
+    },
+    {
+      "index": 61,
+      "audio": "audio/t2s2/061.mp3",
+      "start": 289.27,
+      "end": 290.03,
+      "text": "Have a nice day.",
+      "blanks": []
+    },
+    {
+      "index": 62,
+      "audio": "audio/t2s2/062.mp3",
+      "start": 290.47,
+      "end": 290.85,
+      "text": "Thank you.",
+      "blanks": []
+    },
+    {
+      "index": 63,
+      "audio": "audio/t2s2/063.mp3",
+      "start": 291.29,
+      "end": 291.73,
+      "text": "You too.",
+      "blanks": []
+    }
+  ]
+}

@@ -1,0 +1,383 @@
+{
+  "id": "cet6y202512-t2-p2-q9-15",
+  "bookId": "cet6y202512",
+  "bookNumber": 202512,
+  "exam": "cet6",
+  "year": 2025,
+  "month": 12,
+  "variant": 2,
+  "materialType": "passage",
+  "test": 2,
+  "part": 2,
+  "firstQuestion": 9,
+  "lastQuestion": 15,
+  "audio": "cet6y202512/audio/cet6y202512-t2-p2.mp3",
+  "durationSec": 379.67,
+  "blocks": [
+    {
+      "kind": "choice",
+      "firstQuestion": 9,
+      "lastQuestion": 11,
+      "instruction": "Passage 1 · Questions 9–11",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 0,
+        "end": 183.73
+      },
+      "questions": [
+        {
+          "numbers": [
+            9
+          ],
+          "selectCount": 1,
+          "prompt": "What does a new study suggest about restaurants including vegetarian sections on their menus?",
+          "options": [
+            {
+              "key": "A",
+              "text": "They may unconsciously help customers choose greener dishes."
+            },
+            {
+              "key": "B",
+              "text": "They may unintentionally encourage customers to eat meat."
+            },
+            {
+              "key": "C",
+              "text": "They raise customers' environmental awareness."
+            },
+            {
+              "key": "D",
+              "text": "They enable customers to eat in a healthy way."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 0.84,
+          "clipEnd": 24.21,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 0.84,
+              "end": 24.21
+            }
+          ],
+          "transcript": "Although it sounds counter-intuitive, restaurants which include specific vegetarian sections on their menus may be unintentionally encouraging customers to eat meat, a new study suggests.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202512",
+              "sectionId": "t2s2",
+              "sentenceIndex": 1
+            }
+          ]
+        },
+        {
+          "numbers": [
+            10
+          ],
+          "selectCount": 1,
+          "prompt": "How was the study carried out on 750 participants?",
+          "options": [
+            {
+              "key": "A",
+              "text": "By inviting them to taste different kinds of food."
+            },
+            {
+              "key": "B",
+              "text": "By observing the eating behavior of strict vegetarians."
+            },
+            {
+              "key": "C",
+              "text": "By comparing participants eating vegetarian food frequently with those doing so rarely."
+            },
+            {
+              "key": "D",
+              "text": "By requiring participants to choose a meal as if they were feasting at a family gathering."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 40.98,
+          "clipEnd": 64.73,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 40.98,
+              "end": 64.73
+            }
+          ],
+          "transcript": "However, our findings suggest that while certain restaurant menu designs can encourage some consumers to make pro-environmental food choices, they can have the opposite effect on others.\" The study involved 750 people, half of whom frequently ate vegetarian food and half of whom rarely ate it.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202512",
+              "sectionId": "t2s2",
+              "sentenceIndex": 3
+            }
+          ]
+        },
+        {
+          "numbers": [
+            11
+          ],
+          "selectCount": 1,
+          "prompt": "How do altered menu designs affect frequent eaters of vegetarian food?",
+          "options": [
+            {
+              "key": "A",
+              "text": "They are less likely to choose a vegetarian dish."
+            },
+            {
+              "key": "B",
+              "text": "They find vegetarian dishes become more appealing."
+            },
+            {
+              "key": "C",
+              "text": "They tend to consume larger portions of unhealthy food."
+            },
+            {
+              "key": "D",
+              "text": "They are less likely to choose dishes recommended by chefs."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 90.5,
+          "clipEnd": 118.93,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 90.5,
+              "end": 118.93
+            }
+          ],
+          "transcript": "But again, these altered menu designs backfired with those who ate vegetarian food more frequently, leading them to be less likely to choose a vegetarian dish.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202512",
+              "sectionId": "t2s2",
+              "sentenceIndex": 9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "firstQuestion": 12,
+      "lastQuestion": 15,
+      "instruction": "Passage 2 · Questions 12–15",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 183.73,
+        "end": 379.67
+      },
+      "questions": [
+        {
+          "numbers": [
+            12
+          ],
+          "selectCount": 1,
+          "prompt": "What does the passage say about Nottingham Trent University and the Chinese Academy of Sciences?",
+          "options": [
+            {
+              "key": "A",
+              "text": "They have found a solution to the global problem of air pollution."
+            },
+            {
+              "key": "B",
+              "text": "They have managed to freeze polluting particles to around –18 °C."
+            },
+            {
+              "key": "C",
+              "text": "They have been seeking a way to prevent pollutants from penetrating indoors."
+            },
+            {
+              "key": "D",
+              "text": "They have been cooperating closely on developing a new type of air-conditioner."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 184.74,
+          "clipEnd": 221.53,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 184.74,
+              "end": 221.53
+            }
+          ],
+          "transcript": "Nottingham Trent University and the Chinese Academy of Sciences have been trying to find a way to prevent deadly outdoor air pollution from penetrating indoors. They found that if pollution is frozen to around –18 ℃ in a condensing tube, the particles gather together and fall to the bottom, allowing fresh, clean air to pass through. It is hoped that the work could pave the way for simple modification of air conditioning units so that they can also clean polluted indoor air.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202512",
+              "sectionId": "t2s2",
+              "sentenceIndex": 10
+            },
+            {
+              "bookId": "cet6y202512",
+              "sectionId": "t2s2",
+              "sentenceIndex": 11
+            },
+            {
+              "bookId": "cet6y202512",
+              "sectionId": "t2s2",
+              "sentenceIndex": 13
+            }
+          ]
+        },
+        {
+          "numbers": [
+            13
+          ],
+          "selectCount": 1,
+          "prompt": "What do we learn from the passage about existing technologies to purify indoor air?",
+          "options": [
+            {
+              "key": "A",
+              "text": "They can be costly and inefficient."
+            },
+            {
+              "key": "B",
+              "text": "They are constantly being perfected."
+            },
+            {
+              "key": "C",
+              "text": "They are by-products of health research."
+            },
+            {
+              "key": "D",
+              "text": "They can save over 40,000 lives each year."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 222.56,
+          "clipEnd": 241.81,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 222.56,
+              "end": 241.81
+            }
+          ],
+          "transcript": "While there are some existing technologies to purify indoor air, they can be inefficient, expensive or produce harmful by-products.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202512",
+              "sectionId": "t2s2",
+              "sentenceIndex": 15
+            }
+          ]
+        },
+        {
+          "numbers": [
+            14
+          ],
+          "selectCount": 1,
+          "prompt": "What do people tend to do when outdoor air quality is poor?",
+          "options": [
+            {
+              "key": "A",
+              "text": "They keep their windows closed."
+            },
+            {
+              "key": "B",
+              "text": "They spend a lot more time indoors."
+            },
+            {
+              "key": "C",
+              "text": "They make more use of air-conditioners."
+            },
+            {
+              "key": "D",
+              "text": "They try various ways to purify indoor air."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 233.6,
+          "clipEnd": 247.47,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 233.6,
+              "end": 247.47
+            }
+          ],
+          "transcript": "When outdoor air quality is poor, people tend to spend even more time indoors.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202512",
+              "sectionId": "t2s2",
+              "sentenceIndex": 16
+            }
+          ]
+        },
+        {
+          "numbers": [
+            15
+          ],
+          "selectCount": 1,
+          "prompt": "What did Professor Gang Pan of the Chinese Academy of Sciences say about their study?",
+          "options": [
+            {
+              "key": "A",
+              "text": "It shows the importance of eliminating indoor pollution."
+            },
+            {
+              "key": "B",
+              "text": "It may change the way of future environmental research."
+            },
+            {
+              "key": "C",
+              "text": "It demonstrates the fruitful cooperation between UK and Chinese scientists."
+            },
+            {
+              "key": "D",
+              "text": "It may make household appliances serve an additional air cleaner function."
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "clipStart": 260.1,
+          "clipEnd": 282.97,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 260.1,
+              "end": 282.97
+            }
+          ],
+          "transcript": "Our study makes it possible to add an air cleaner option to household appliances in areas which might experience extremely poor air conditions.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202512",
+              "sectionId": "t2s2",
+              "sentenceIndex": 20
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

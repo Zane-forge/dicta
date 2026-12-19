@@ -1,0 +1,195 @@
+{
+  "id": "cam20-t3-p2-q11-16",
+  "bookId": "cam20",
+  "bookNumber": 20,
+  "test": 3,
+  "part": 2,
+  "firstQuestion": 11,
+  "lastQuestion": 16,
+  "audio": "cam20/audio/cam20-t3-p2.mp3",
+  "durationSec": 525.37,
+  "blocks": [
+    {
+      "kind": "choice",
+      "firstQuestion": 11,
+      "lastQuestion": 16,
+      "instruction": "Choose the correct letter, A, B or C.",
+      "questions": [
+        {
+          "numbers": [
+            11
+          ],
+          "selectCount": 1,
+          "prompt": "Who was responsible for starting the community project?",
+          "options": [
+            {
+              "key": "A",
+              "text": "The castle owners"
+            },
+            {
+              "key": "B",
+              "text": "A national charity"
+            },
+            {
+              "key": "C",
+              "text": "The local council"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 92.87,
+          "clipEnd": 104.29,
+          "transcript": "I was asked to join the project by NHA, a charity which sets up projects like this up and down the country",
+          "trapDetail": "NHA, 'a charity which sets up projects up and down the country' = 'A national charity' (B).",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            12
+          ],
+          "selectCount": 1,
+          "prompt": "How was the gold coin found?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Heavy rain had removed some of the soil"
+            },
+            {
+              "key": "B",
+              "text": "The ground was dug up by wild rabbits"
+            },
+            {
+              "key": "C",
+              "text": "A person with a metal detector searched the area"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 138.69,
+          "clipEnd": 145.61,
+          "transcript": "a walker found it on the ground after a rainstorm washed away some of the earth and sand",
+          "trapDetail": "'rainstorm washed away some of the earth' = 'Heavy rain had removed some of the soil' (A).",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            13
+          ],
+          "selectCount": 1,
+          "prompt": "What led the archaeologists to believe there was an ancient village on this site?",
+          "options": [
+            {
+              "key": "A",
+              "text": "The lucky discovery of old records"
+            },
+            {
+              "key": "B",
+              "text": "The bases of several structures visible in the grass"
+            },
+            {
+              "key": "C",
+              "text": "The unusual stones found near the castle"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 160.82,
+          "clipEnd": 176.38,
+          "transcript": "Just by chance, the team found some old maps and documents in our library",
+          "trapDetail": "'Just by chance' = 'lucky discovery'; 'old maps and documents' = 'old records' (A).",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            14
+          ],
+          "selectCount": 1,
+          "prompt": "What are the team still hoping to find?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Everyday pottery"
+            },
+            {
+              "key": "B",
+              "text": "Animal bones"
+            },
+            {
+              "key": "C",
+              "text": "Pieces of jewellery"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 189.51,
+          "clipEnd": 197.05,
+          "transcript": "Normally you'd expect to find brooches and other jewellery, but we're still waiting to uncover any such items",
+          "trapDetail": "'still waiting to uncover any such items' = 'still hoping to find' jewellery (C).",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            15
+          ],
+          "selectCount": 1,
+          "prompt": "What was found on the other side of the river to the castle?",
+          "options": [
+            {
+              "key": "A",
+              "text": "The remains of a large palace"
+            },
+            {
+              "key": "B",
+              "text": "The outline of fields"
+            },
+            {
+              "key": "C",
+              "text": "A number of small huts"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 214.27,
+          "clipEnd": 221.09,
+          "transcript": "No other houses or huts so far, but we can see the borders of an ancient field system",
+          "trapDetail": "'No other houses or huts' rejects C; 'borders of an ancient field system' matches B ('outline of fields').",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            16
+          ],
+          "selectCount": 1,
+          "prompt": "What do the team plan to do after work ends this summer?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Prepare a display for a museum"
+            },
+            {
+              "key": "B",
+              "text": "Take part in a television programme"
+            },
+            {
+              "key": "C",
+              "text": "Start to organise school visits"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 234.62,
+          "clipEnd": 241.02,
+          "transcript": "In the meantime, we're putting on a series of guided tours for school groups this autumn",
+          "trapDetail": "'this autumn' (after summer) -> 'guided tours for school groups' = 'Start to organise school visits' (C).",
+          "distractors": []
+        }
+      ]
+    }
+  ]
+}

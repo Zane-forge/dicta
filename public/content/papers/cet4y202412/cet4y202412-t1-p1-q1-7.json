@@ -1,0 +1,386 @@
+{
+  "id": "cet4y202412-t1-p1-q1-7",
+  "bookId": "cet4y202412",
+  "bookNumber": 202412,
+  "exam": "cet4",
+  "year": 2024,
+  "month": 12,
+  "variant": 1,
+  "materialType": "news",
+  "test": 1,
+  "part": 1,
+  "firstQuestion": 1,
+  "lastQuestion": 7,
+  "audio": "cet4y202412/audio/cet4y202412-t1-p1.mp3",
+  "durationSec": 386.64,
+  "blocks": [
+    {
+      "kind": "choice",
+      "firstQuestion": 1,
+      "lastQuestion": 2,
+      "instruction": "News Report 1 · Questions 1–2",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 0,
+        "end": 107.98
+      },
+      "questions": [
+        {
+          "numbers": [
+            1
+          ],
+          "selectCount": 1,
+          "prompt": "What do we learn about Sherry Christian?",
+          "options": [
+            {
+              "key": "A",
+              "text": "She is making a special effort to be recognized."
+            },
+            {
+              "key": "B",
+              "text": "She has been living in Fayetteville for 25 years."
+            },
+            {
+              "key": "C",
+              "text": "She has been driving a school bus ever since 2009."
+            },
+            {
+              "key": "D",
+              "text": "She is the longest-serving bus driver in Fayetteville."
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "clipStart": 2.04,
+          "clipEnd": 21.41,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 2.04,
+              "end": 21.41
+            }
+          ],
+          "transcript": "That driver is Sherry Christian.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202412",
+              "sectionId": "t1s1",
+              "sentenceIndex": 2
+            }
+          ]
+        },
+        {
+          "numbers": [
+            2
+          ],
+          "selectCount": 1,
+          "prompt": "What did city officials of Fayetteville want bus drivers to be aware of?",
+          "options": [
+            {
+              "key": "A",
+              "text": "The importance of their service to the city."
+            },
+            {
+              "key": "B",
+              "text": "The number of riders they serve in the city."
+            },
+            {
+              "key": "C",
+              "text": "The new proclamation issued early this week."
+            },
+            {
+              "key": "D",
+              "text": "The significance of the event to take place March 18."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 45.32,
+          "clipEnd": 61.85,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 45.32,
+              "end": 61.85
+            }
+          ],
+          "transcript": "Officials said they want bus drivers to know how important they are to Fayetteville, serving almost 1.6 million riders a year.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202412",
+              "sectionId": "t1s1",
+              "sentenceIndex": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "firstQuestion": 3,
+      "lastQuestion": 4,
+      "instruction": "News Report 2 · Questions 3–4",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 107.98,
+        "end": 238.39
+      },
+      "questions": [
+        {
+          "numbers": [
+            3
+          ],
+          "selectCount": 1,
+          "prompt": "What does the news report say the Wilton School Board has done?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Budgeted $56.7 million for the coming school year."
+            },
+            {
+              "key": "B",
+              "text": "Requested to raise teachers' salaries by 3 percent."
+            },
+            {
+              "key": "C",
+              "text": "Proposed a spending increase by 5.99 percent."
+            },
+            {
+              "key": "D",
+              "text": "Kept raising funds for at least 8 budget cycles."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 109.04,
+          "clipEnd": 115.81,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 109.04,
+              "end": 115.81
+            }
+          ],
+          "transcript": "The Wilton School Board has proposed a 5.99% spending increase.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202412",
+              "sectionId": "t1s1",
+              "sentenceIndex": 9
+            }
+          ]
+        },
+        {
+          "numbers": [
+            4
+          ],
+          "selectCount": 1,
+          "prompt": "What will a decline in the total enrollment lead to?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Decrease in salaries for school administrators."
+            },
+            {
+              "key": "B",
+              "text": "Reduction in federal and state funding."
+            },
+            {
+              "key": "C",
+              "text": "Firing of less qualified faculty members."
+            },
+            {
+              "key": "D",
+              "text": "Closing down of some less competitive schools."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 173.0,
+          "clipEnd": 191.77,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 173.0,
+              "end": 191.77
+            }
+          ],
+          "transcript": "Fewer students mean less federal and state funding.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202412",
+              "sectionId": "t1s1",
+              "sentenceIndex": 20
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "firstQuestion": 5,
+      "lastQuestion": 7,
+      "instruction": "News Report 3 · Questions 5–7",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 238.39,
+        "end": 386.64
+      },
+      "questions": [
+        {
+          "numbers": [
+            5
+          ],
+          "selectCount": 1,
+          "prompt": "What do we learn about thundersnows from the report?",
+          "options": [
+            {
+              "key": "A",
+              "text": "They often take place in the Scottish highlands."
+            },
+            {
+              "key": "B",
+              "text": "They usually happen in the middle of the night."
+            },
+            {
+              "key": "C",
+              "text": "Their damage can be as serious as that of bombs."
+            },
+            {
+              "key": "D",
+              "text": "Their loud claps can be confused with explosions."
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "clipStart": 244.16,
+          "clipEnd": 261.41,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 244.16,
+              "end": 261.41
+            }
+          ],
+          "transcript": "The phenomenon happens when thunder and lightning mix with a heavy snowstorm—sometimes causing loud claps that can be confused with explosions.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202412",
+              "sectionId": "t1s1",
+              "sentenceIndex": 23
+            }
+          ]
+        },
+        {
+          "numbers": [
+            6
+          ],
+          "selectCount": 1,
+          "prompt": "What did the police do when they received the local residents' phone calls?",
+          "options": [
+            {
+              "key": "A",
+              "text": "They sent out a message to calm them down."
+            },
+            {
+              "key": "B",
+              "text": "They promised to stop the construction work."
+            },
+            {
+              "key": "C",
+              "text": "They told them the military exercise was over."
+            },
+            {
+              "key": "D",
+              "text": "They set off to inspect the site of the plane crash."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 274.38,
+          "clipEnd": 287.07,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 274.38,
+              "end": 287.07
+            }
+          ],
+          "transcript": "And they sent out a message asking people to remain calm.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202412",
+              "sectionId": "t1s1",
+              "sentenceIndex": 28
+            }
+          ]
+        },
+        {
+          "numbers": [
+            7
+          ],
+          "selectCount": 1,
+          "prompt": "What were people advised to do when traveling outside?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Keep warm."
+            },
+            {
+              "key": "B",
+              "text": "Take caution."
+            },
+            {
+              "key": "C",
+              "text": "Avoid driving."
+            },
+            {
+              "key": "D",
+              "text": "Use rail service."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 286.9,
+          "clipEnd": 301.43,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 286.9,
+              "end": 301.43
+            }
+          ],
+          "transcript": "The weather was the coldest it had been for the season, so people were warned to be careful when traveling outside.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202412",
+              "sectionId": "t1s1",
+              "sentenceIndex": 30
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

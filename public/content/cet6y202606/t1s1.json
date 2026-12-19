@@ -1,0 +1,867 @@
+{
+  "id": "t1s1",
+  "test": 1,
+  "section": 1,
+  "title": "Section A · 长对话",
+  "sentences": [
+    {
+      "index": 0,
+      "audio": "audio/t1s1/000.mp3",
+      "start": 1.27,
+      "end": 3.67,
+      "text": "Welcome to \"Business Matters\".",
+      "blanks": []
+    },
+    {
+      "index": 1,
+      "audio": "audio/t1s1/001.mp3",
+      "start": 4.15,
+      "end": 10.39,
+      "text": "Today we have invited career development consultant Lucy Williams to talk about how to get ahead at work.",
+      "blanks": [
+        {
+          "id": "t1s1-b001",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 22,
+          "charEnd": 40,
+          "answer": "career development",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b002",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 87,
+          "charEnd": 96,
+          "answer": "get ahead",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "audio": "audio/t1s1/002.mp3",
+      "start": 10.93,
+      "end": 11.39,
+      "text": "Hi, Lucy.",
+      "blanks": []
+    },
+    {
+      "index": 3,
+      "audio": "audio/t1s1/003.mp3",
+      "start": 12.07,
+      "end": 13.95,
+      "text": "Many of us never seem to get promoted.",
+      "blanks": [
+        {
+          "id": "t1s1-b003",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 25,
+          "charEnd": 37,
+          "answer": "get promoted",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "audio": "audio/t1s1/004.mp3",
+      "start": 14.41,
+      "end": 15.15,
+      "text": "Why is that?",
+      "blanks": []
+    },
+    {
+      "index": 5,
+      "audio": "audio/t1s1/005.mp3",
+      "start": 14.99,
+      "end": 16.89,
+      "text": "And what can we do about it?",
+      "blanks": []
+    },
+    {
+      "index": 6,
+      "audio": "audio/t1s1/006.mp3",
+      "start": 17.56,
+      "end": 21.62,
+      "text": "One mistake people make is to limit communication only to their bosses.",
+      "blanks": [
+        {
+          "id": "t1s1-b004",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 30,
+          "charEnd": 49,
+          "answer": "limit communication",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "audio": "audio/t1s1/007.mp3",
+      "start": 22.22,
+      "end": 25.85,
+      "text": "It's important to expand your network and include your co-workers.",
+      "blanks": [
+        {
+          "id": "t1s1-b005",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 18,
+          "charEnd": 37,
+          "answer": "expand your network",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "audio": "audio/t1s1/008.mp3",
+      "start": 26.45,
+      "end": 29.25,
+      "text": "But some of our co-workers are less senior to us.",
+      "blanks": []
+    },
+    {
+      "index": 9,
+      "audio": "audio/t1s1/009.mp3",
+      "start": 29.69,
+      "end": 31.65,
+      "text": "Is it really necessary to connect with them?",
+      "blanks": [
+        {
+          "id": "t1s1-b006",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 26,
+          "charEnd": 38,
+          "answer": "connect with",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "audio": "audio/t1s1/010.mp3",
+      "start": 32.53,
+      "end": 34.97,
+      "text": "It's important not to underestimate your colleagues.",
+      "blanks": [
+        {
+          "id": "t1s1-b007",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 22,
+          "charEnd": 51,
+          "answer": "underestimate your colleagues",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "audio": "audio/t1s1/011.mp3",
+      "start": 35.55,
+      "end": 40.09,
+      "text": "Sometimes a job title might not clearly demonstrate the influence they may have.",
+      "blanks": [
+        {
+          "id": "t1s1-b008",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 12,
+          "charEnd": 21,
+          "answer": "job title",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b009",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 56,
+          "charEnd": 65,
+          "answer": "influence",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "audio": "audio/t1s1/012.mp3",
+      "start": 40.79,
+      "end": 46.33,
+      "text": "Now many of us think that working hard creates a good impression, but this isn't always true, is it?",
+      "blanks": [
+        {
+          "id": "t1s1-b010",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 26,
+          "charEnd": 38,
+          "answer": "working hard",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b011",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 49,
+          "charEnd": 64,
+          "answer": "good impression",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "audio": "audio/t1s1/013.mp3",
+      "start": 46.57,
+      "end": 47.19,
+      "text": "That's right.",
+      "blanks": []
+    },
+    {
+      "index": 14,
+      "audio": "audio/t1s1/014.mp3",
+      "start": 47.61,
+      "end": 52.95,
+      "text": "We should avoid trying to take on too much work and constantly staying late, just to show that you are committed.",
+      "blanks": [
+        {
+          "id": "t1s1-b012",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 26,
+          "charEnd": 33,
+          "answer": "take on",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b013",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 103,
+          "charEnd": 112,
+          "answer": "committed",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "audio": "audio/t1s1/015.mp3",
+      "start": 54.05,
+      "end": 54.93,
+      "text": "I see.",
+      "blanks": []
+    },
+    {
+      "index": 16,
+      "audio": "audio/t1s1/016.mp3",
+      "start": 55.43,
+      "end": 61.11,
+      "text": "So setting expectations too high at the beginning can make us look bad if we don't maintain them.",
+      "blanks": [
+        {
+          "id": "t1s1-b014",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 3,
+          "charEnd": 23,
+          "answer": "setting expectations",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b015",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 83,
+          "charEnd": 91,
+          "answer": "maintain",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "audio": "audio/t1s1/017.mp3",
+      "start": 61.47,
+      "end": 67.79,
+      "text": "Yeah, it's better to make sure you are putting in quality time instead of just a large quantity of time.",
+      "blanks": [
+        {
+          "id": "t1s1-b016",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 50,
+          "charEnd": 62,
+          "answer": "quality time",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b017",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 79,
+          "charEnd": 95,
+          "answer": "a large quantity",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "audio": "audio/t1s1/018.mp3",
+      "start": 67.75,
+      "end": 72.15,
+      "text": "And these efforts can easily be demonstrated by the results we achieve.",
+      "blanks": [
+        {
+          "id": "t1s1-b018",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 32,
+          "charEnd": 44,
+          "answer": "demonstrated",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b019",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 63,
+          "charEnd": 70,
+          "answer": "achieve",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "audio": "audio/t1s1/019.mp3",
+      "start": 72.89,
+      "end": 74.55,
+      "text": "What about helping others at work?",
+      "blanks": []
+    },
+    {
+      "index": 20,
+      "audio": "audio/t1s1/020.mp3",
+      "start": 74.99,
+      "end": 79.99,
+      "text": "Should you try and go beyond your normal responsibilities and offer to help people with their projects?",
+      "blanks": [
+        {
+          "id": "t1s1-b020",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 19,
+          "charEnd": 28,
+          "answer": "go beyond",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b021",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 34,
+          "charEnd": 57,
+          "answer": "normal responsibilities",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "audio": "audio/t1s1/021.mp3",
+      "start": 80.93,
+      "end": 87.09,
+      "text": "Extend your assistance to those who need it, but only as long as your own work will not go unattended.",
+      "blanks": [
+        {
+          "id": "t1s1-b022",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 12,
+          "charEnd": 22,
+          "answer": "assistance",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b023",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 88,
+          "charEnd": 101,
+          "answer": "go unattended",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "audio": "audio/t1s1/022.mp3",
+      "start": 87.93,
+      "end": 93.51,
+      "text": "If someone can benefit from your assistance or advice, help them out to gain their respect and trust.",
+      "blanks": [
+        {
+          "id": "t1s1-b024",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 15,
+          "charEnd": 27,
+          "answer": "benefit from",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b025",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 83,
+          "charEnd": 100,
+          "answer": "respect and trust",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "audio": "audio/t1s1/023.mp3",
+      "start": 94.19,
+      "end": 99.77,
+      "text": "But it goes without saying that you shouldn't act like a know-it-all, otherwise you'll appear arrogant.",
+      "blanks": [
+        {
+          "id": "t1s1-b026",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 7,
+          "charEnd": 26,
+          "answer": "goes without saying",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b027",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 94,
+          "charEnd": 102,
+          "answer": "arrogant",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "audio": "audio/t1s1/024.mp3",
+      "start": 100.21,
+      "end": 100.67,
+      "text": "Absolutely.",
+      "blanks": []
+    },
+    {
+      "index": 25,
+      "audio": "audio/t1s1/025.mp3",
+      "start": 101.23,
+      "end": 105.01,
+      "text": "Be humble, and you'll get a lot of time later on to show your genius.",
+      "blanks": []
+    },
+    {
+      "index": 26,
+      "audio": "audio/t1s1/026.mp3",
+      "start": 183.03,
+      "end": 187.27,
+      "text": "I think we first need to decide how to divide up the presentation responsibilities.",
+      "blanks": [
+        {
+          "id": "t1s1-b028",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 39,
+          "charEnd": 48,
+          "answer": "divide up",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b029",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 53,
+          "charEnd": 82,
+          "answer": "presentation responsibilities",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "audio": "audio/t1s1/027.mp3",
+      "start": 188.17,
+      "end": 194.57,
+      "text": "From what I recall, the presentation consists of five parts, not including the introduction and conclusion.",
+      "blanks": [
+        {
+          "id": "t1s1-b030",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 37,
+          "charEnd": 48,
+          "answer": "consists of",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b031",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 79,
+          "charEnd": 106,
+          "answer": "introduction and conclusion",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "audio": "audio/t1s1/028.mp3",
+      "start": 195.53,
+      "end": 199.81,
+      "text": "That would mean altogether, we need to allocate seven parts between the two of us.",
+      "blanks": [
+        {
+          "id": "t1s1-b032",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 39,
+          "charEnd": 47,
+          "answer": "allocate",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "audio": "audio/t1s1/029.mp3",
+      "start": 200.21,
+      "end": 207.09,
+      "text": "So, we have the abstract, background research, the project design, the results and the discussion portions.",
+      "blanks": [
+        {
+          "id": "t1s1-b033",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 26,
+          "charEnd": 45,
+          "answer": "background research",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b034",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 51,
+          "charEnd": 65,
+          "answer": "project design",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "audio": "audio/t1s1/030.mp3",
+      "start": 209.25,
+      "end": 212.71,
+      "text": "As the abstract section only applies to the article, we needn't include it in the presentation.",
+      "blanks": [
+        {
+          "id": "t1s1-b035",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 29,
+          "charEnd": 39,
+          "answer": "applies to",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "audio": "audio/t1s1/031.mp3",
+      "start": 213.55,
+      "end": 215.61,
+      "text": "How would you suggest we dole out the rest?",
+      "blanks": []
+    },
+    {
+      "index": 32,
+      "audio": "audio/t1s1/032.mp3",
+      "start": 216.55,
+      "end": 218.85,
+      "text": "How do you feel about handling the background bit?",
+      "blanks": []
+    },
+    {
+      "index": 33,
+      "audio": "audio/t1s1/033.mp3",
+      "start": 219.27,
+      "end": 224.01,
+      "text": "In this way, we can both discuss the part of the project that we devoted most of our time to.",
+      "blanks": []
+    },
+    {
+      "index": 34,
+      "audio": "audio/t1s1/034.mp3",
+      "start": 224.43,
+      "end": 225.37,
+      "text": "Hold on a minute.",
+      "blanks": []
+    },
+    {
+      "index": 35,
+      "audio": "audio/t1s1/035.mp3",
+      "start": 226.03,
+      "end": 231.09,
+      "text": "You want me, the one who did the bulk of the task, to also do the majority of the presentation?",
+      "blanks": [
+        {
+          "id": "t1s1-b036",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 29,
+          "charEnd": 37,
+          "answer": "the bulk",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b037",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 62,
+          "charEnd": 74,
+          "answer": "the majority",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 36,
+      "audio": "audio/t1s1/036.mp3",
+      "start": 231.67,
+      "end": 235.51,
+      "text": "The background research which was so meticulous took more than a month.",
+      "blanks": [
+        {
+          "id": "t1s1-b038",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 37,
+          "charEnd": 47,
+          "answer": "meticulous",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 37,
+      "audio": "audio/t1s1/037.mp3",
+      "start": 235.99,
+      "end": 236.37,
+      "text": "OK.",
+      "blanks": []
+    },
+    {
+      "index": 38,
+      "audio": "audio/t1s1/038.mp3",
+      "start": 236.04,
+      "end": 236.37,
+      "text": "OK.",
+      "blanks": []
+    },
+    {
+      "index": 39,
+      "audio": "audio/t1s1/039.mp3",
+      "start": 236.79,
+      "end": 237.41,
+      "text": "I get it.",
+      "blanks": []
+    },
+    {
+      "index": 40,
+      "audio": "audio/t1s1/040.mp3",
+      "start": 237.53,
+      "end": 238.33,
+      "text": "Quit your moaning.",
+      "blanks": [
+        {
+          "id": "t1s1-b039",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 10,
+          "charEnd": 17,
+          "answer": "moaning",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 41,
+      "audio": "audio/t1s1/041.mp3",
+      "start": 238.81,
+      "end": 245.93,
+      "text": "I appreciate the rigorous work ethic you applied to the research, but not the sarcasm that comes up every time I mention it.",
+      "blanks": [
+        {
+          "id": "t1s1-b040",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 26,
+          "charEnd": 36,
+          "answer": "work ethic",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b041",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 78,
+          "charEnd": 85,
+          "answer": "sarcasm",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 42,
+      "audio": "audio/t1s1/042.mp3",
+      "start": 246.37,
+      "end": 248.25,
+      "text": "What do you think would be a fair arrangement?",
+      "blanks": []
+    },
+    {
+      "index": 43,
+      "audio": "audio/t1s1/043.mp3",
+      "start": 248.87,
+      "end": 255.07,
+      "text": "I think the best arrangement would be to split the research into two parts: before-1980 and afterward.",
+      "blanks": []
+    },
+    {
+      "index": 44,
+      "audio": "audio/t1s1/044.mp3",
+      "start": 255.75,
+      "end": 261.91,
+      "text": "I would take the before-portion and you would be assigned the after-1980, leaving the project and results.",
+      "blanks": []
+    },
+    {
+      "index": 45,
+      "audio": "audio/t1s1/045.mp3",
+      "start": 262.81,
+      "end": 264.45,
+      "text": "I volunteer to describe the project.",
+      "blanks": []
+    },
+    {
+      "index": 46,
+      "audio": "audio/t1s1/046.mp3",
+      "start": 264.45,
+      "end": 270.31,
+      "text": "But as I struggled a bit with the statistics in the results section, how about you handling that?",
+      "blanks": [
+        {
+          "id": "t1s1-b042",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 9,
+          "charEnd": 18,
+          "answer": "struggled",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b043",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 34,
+          "charEnd": 44,
+          "answer": "statistics",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 47,
+      "audio": "audio/t1s1/047.mp3",
+      "start": 270.67,
+      "end": 271.85,
+      "text": "That's agreeable to me.",
+      "blanks": []
+    },
+    {
+      "index": 48,
+      "audio": "audio/t1s1/048.mp3",
+      "start": 272.29,
+      "end": 280.95,
+      "text": "I propose we both handle the discussion section in parts along with the question and answer afterward, leaving only the introduction and conclusion.",
+      "blanks": []
+    },
+    {
+      "index": 49,
+      "audio": "audio/t1s1/049.mp3",
+      "start": 281.77,
+      "end": 286.63,
+      "text": "I will take responsibility for the conclusion and put you in charge of the introduction.",
+      "blanks": [
+        {
+          "id": "t1s1-b044",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 7,
+          "charEnd": 30,
+          "answer": "take responsibility for",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b045",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 58,
+          "charEnd": 70,
+          "answer": "in charge of",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 50,
+      "audio": "audio/t1s1/050.mp3",
+      "start": 287.13,
+      "end": 292.85,
+      "text": "This will make it so that we alternate presenting, so as to avoid sounding monotonous to the audience.",
+      "blanks": [
+        {
+          "id": "t1s1-b046",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 29,
+          "charEnd": 49,
+          "answer": "alternate presenting",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b047",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 66,
+          "charEnd": 85,
+          "answer": "sounding monotonous",
+          "accepted": []
+        }
+      ]
+    }
+  ]
+}

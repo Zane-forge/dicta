@@ -1,0 +1,585 @@
+{
+  "id": "t2s3",
+  "test": 2,
+  "section": 3,
+  "title": "At first, Don thought the topic of recycling footwear mig...",
+  "sentences": [
+    {
+      "index": 0,
+      "audio": "audio/t2s3/000.mp3",
+      "start": 47.66,
+      "end": 53.62,
+      "text": "Hi Don – did you get the copy of the article on recycling footwear that I emailed you?",
+      "blanks": [
+        {
+          "id": "t2s3-b001",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 48,
+          "charEnd": 66,
+          "answer": "recycling footwear",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "audio": "audio/t2s3/001.mp3",
+      "start": 53.62,
+      "end": 56.58,
+      "text": "Yeah – it's here … I've had a look at it.",
+      "blanks": []
+    },
+    {
+      "index": 2,
+      "audio": "audio/t2s3/002.mp3",
+      "start": 57.04,
+      "end": 60.81,
+      "text": "So do you think it's a good topic for our presentation?",
+      "blanks": []
+    },
+    {
+      "index": 3,
+      "audio": "audio/t2s3/003.mp3",
+      "start": 60.81,
+      "end": 77.3,
+      "text": "Well, before I started reading it, I thought recycling footwear, well, although it's quite interesting, perhaps there isn't enough to say about it, cos we put shoes in recycling bins, they go to charity shops and that's about it.",
+      "blanks": [
+        {
+          "id": "t2s3-b002",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 168,
+          "charEnd": 182,
+          "answer": "recycling bins",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b003",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 195,
+          "charEnd": 208,
+          "answer": "charity shops",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "audio": "audio/t2s3/004.mp3",
+      "start": 77.68,
+      "end": 80.02,
+      "text": "… but there's much more to it than that.",
+      "blanks": []
+    },
+    {
+      "index": 5,
+      "audio": "audio/t2s3/005.mp3",
+      "start": 80.02,
+      "end": 84.02,
+      "text": "I realise that now and I'm keen to research the topic more.",
+      "blanks": [
+        {
+          "id": "t2s3-b004",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 27,
+          "charEnd": 43,
+          "answer": "keen to research",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "audio": "audio/t2s3/006.mp3",
+      "start": 84.48,
+      "end": 84.98,
+      "text": "That's great.",
+      "blanks": []
+    },
+    {
+      "index": 7,
+      "audio": "audio/t2s3/007.mp3",
+      "start": 85.58,
+      "end": 92.5,
+      "text": "One of the things I didn't realise until I read the article was just how many pairs of trainers get recycled!",
+      "blanks": [
+        {
+          "id": "t2s3-b005",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 87,
+          "charEnd": 95,
+          "answer": "trainers",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "audio": "audio/t2s3/008.mp3",
+      "start": 92.5,
+      "end": 99.32,
+      "text": "Well, a lot of young people wear them all the time now. They've become more popular than ordinary shoes.",
+      "blanks": []
+    },
+    {
+      "index": 9,
+      "audio": "audio/t2s3/009.mp3",
+      "start": 99.82,
+      "end": 108.48,
+      "text": "I know. I guess they are very hard-wearing, but don't they look a bit casual for school uniform? I don't think they're right for that.",
+      "blanks": [
+        {
+          "id": "t2s3-b006",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 81,
+          "charEnd": 95,
+          "answer": "school uniform",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "audio": "audio/t2s3/010.mp3",
+      "start": 109.04,
+      "end": 115.63,
+      "text": "Actually, I think some of them look quite smart on pupils … better than a scruffy old pair of shoes.",
+      "blanks": [
+        {
+          "id": "t2s3-b007",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 74,
+          "charEnd": 81,
+          "answer": "scruffy",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "audio": "audio/t2s3/011.mp3",
+      "start": 115.63,
+      "end": 118.98,
+      "text": "So do you keep shoes a long time?",
+      "blanks": []
+    },
+    {
+      "index": 12,
+      "audio": "audio/t2s3/012.mp3",
+      "start": 119.54,
+      "end": 126.22,
+      "text": "Yes. Though I do tend to wear my old pairs for doing dirty jobs like cleaning my bike.",
+      "blanks": []
+    },
+    {
+      "index": 13,
+      "audio": "audio/t2s3/013.mp3",
+      "start": 126.22,
+      "end": 138.38,
+      "text": "I must admit, I've recycled some perfectly good shoes, that haven't gone out of fashion and still fit, just because they don't look great on me any more. That's awful isn't it?",
+      "blanks": [
+        {
+          "id": "t2s3-b008",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 73,
+          "charEnd": 87,
+          "answer": "out of fashion",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "audio": "audio/t2s3/014.mp3",
+      "start": 138.38,
+      "end": 147.56,
+      "text": "I think it's common because there's so much choice. The article did say that recent sales of footwear have increased enormously.",
+      "blanks": [
+        {
+          "id": "t2s3-b009",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 107,
+          "charEnd": 127,
+          "answer": "increased enormously",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "audio": "audio/t2s3/015.mp3",
+      "start": 147.56,
+      "end": 148.83,
+      "text": "That didn't surprise me.",
+      "blanks": []
+    },
+    {
+      "index": 16,
+      "audio": "audio/t2s3/016.mp3",
+      "start": 149.13,
+      "end": 161.9,
+      "text": "No. But then it said that the amount of recycled footwear has fallen: it's 6 percent now compared to a previous level of 11 percent. That doesn't seem to make sense.",
+      "blanks": [
+        {
+          "id": "t2s3-b010",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 103,
+          "charEnd": 117,
+          "answer": "previous level",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b011",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 154,
+          "charEnd": 164,
+          "answer": "make sense",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "audio": "audio/t2s3/017.mp3",
+      "start": 161.9,
+      "end": 172.51,
+      "text": "That's because not everything goes through the recycling process. Some footwear just isn't good enough to re-sell, for one reason or another, and gets rejected.",
+      "blanks": [
+        {
+          "id": "t2s3-b012",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 47,
+          "charEnd": 64,
+          "answer": "recycling process",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "audio": "audio/t2s3/018.mp3",
+      "start": 220.95,
+      "end": 227.49,
+      "text": "So let's find some examples in the article of footwear that was rejected for recycling.",
+      "blanks": []
+    },
+    {
+      "index": 19,
+      "audio": "audio/t2s3/019.mp3",
+      "start": 227.49,
+      "end": 235.23,
+      "text": "OK. I think there are some in the interview with the recycling manager. Yeah – here it is.",
+      "blanks": []
+    },
+    {
+      "index": 20,
+      "audio": "audio/t2s3/020.mp3",
+      "start": 235.73,
+      "end": 242.92,
+      "text": "Mmm. Let's start with the ladies' high-heeled shoes. What did he say about those?",
+      "blanks": []
+    },
+    {
+      "index": 21,
+      "audio": "audio/t2s3/021.mp3",
+      "start": 242.92,
+      "end": 261.02,
+      "text": "He said they were probably expensive – the material was suede and they were beige in colour – it looked like someone had only worn them once, but in a very wet field so the heels were too stained with mud and grass to re-sell them.",
+      "blanks": [
+        {
+          "id": "t2s3-b013",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 188,
+          "charEnd": 204,
+          "answer": "stained with mud",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "audio": "audio/t2s3/022.mp3",
+      "start": 261.5,
+      "end": 267.03,
+      "text": "OK … and the leather ankle boots. What was wrong with them?",
+      "blanks": [
+        {
+          "id": "t2s3-b014",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 13,
+          "charEnd": 32,
+          "answer": "leather ankle boots",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "audio": "audio/t2s3/023.mp3",
+      "start": 267.03,
+      "end": 272.01,
+      "text": "Apparently, the heels were worn – but that wasn't the problem.",
+      "blanks": []
+    },
+    {
+      "index": 24,
+      "audio": "audio/t2s3/024.mp3",
+      "start": 272.01,
+      "end": 281.42,
+      "text": "One of the shoes was a much lighter shade than the other one – it had obviously been left in the sun. I suppose even second-hand shoes should look the same!",
+      "blanks": [
+        {
+          "id": "t2s3-b015",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 28,
+          "charEnd": 41,
+          "answer": "lighter shade",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "audio": "audio/t2s3/025.mp3",
+      "start": 281.96,
+      "end": 286.21,
+      "text": "Sure. Then there were the red baby shoes.",
+      "blanks": []
+    },
+    {
+      "index": 26,
+      "audio": "audio/t2s3/026.mp3",
+      "start": 286.21,
+      "end": 294.25,
+      "text": "Oh yes – we're told to tie shoes together when we put them in a recycling bin, but people often don't bother.",
+      "blanks": [
+        {
+          "id": "t2s3-b016",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 23,
+          "charEnd": 41,
+          "answer": "tie shoes together",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "audio": "audio/t2s3/027.mp3",
+      "start": 294.83,
+      "end": 302.49,
+      "text": "You'd think it would have been easy to find the other, but it wasn't. That was a shame because they were obviously new.",
+      "blanks": []
+    },
+    {
+      "index": 28,
+      "audio": "audio/t2s3/028.mp3",
+      "start": 303.07,
+      "end": 310.01,
+      "text": "The trainers were interesting. He said they looked like they'd been worn by a marathon runner.",
+      "blanks": [
+        {
+          "id": "t2s3-b017",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 78,
+          "charEnd": 93,
+          "answer": "marathon runner",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "audio": "audio/t2s3/029.mp3",
+      "start": 310.59,
+      "end": 313.24,
+      "text": "Yeah – weren't they split?",
+      "blanks": []
+    },
+    {
+      "index": 30,
+      "audio": "audio/t2s3/030.mp3",
+      "start": 313.24,
+      "end": 320.5,
+      "text": "Not exactly. One of the soles was so worn under the foot that you could put your finger through it.",
+      "blanks": [
+        {
+          "id": "t2s3-b018",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 24,
+          "charEnd": 29,
+          "answer": "soles",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "audio": "audio/t2s3/031.mp3",
+      "start": 320.5,
+      "end": 332.75,
+      "text": "Well, we could certainly use some of those examples in our presentation to explain why 90 percent of shoes that people take to recycling centres or bins get thrown into landfill.",
+      "blanks": [
+        {
+          "id": "t2s3-b019",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 169,
+          "charEnd": 177,
+          "answer": "landfill",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "audio": "audio/t2s3/032.mp3",
+      "start": 332.75,
+      "end": 342.55,
+      "text": "Mmm. What did you think about the project his team set up to avoid this by making new shoes out of the good parts of old shoes?",
+      "blanks": [
+        {
+          "id": "t2s3-b020",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 51,
+          "charEnd": 57,
+          "answer": "set up",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 33,
+      "audio": "audio/t2s3/033.mp3",
+      "start": 342.55,
+      "end": 358.96,
+      "text": "It sounded like a good idea. They get so many shoes, they should be able to match parts. I wasn't surprised that it failed, though. I mean who wants to buy second-hand shoes really? Think of all the germs you could catch!",
+      "blanks": [
+        {
+          "id": "t2s3-b021",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 199,
+          "charEnd": 204,
+          "answer": "germs",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 34,
+      "audio": "audio/t2s3/034.mp3",
+      "start": 359.56,
+      "end": 366.99,
+      "text": "Well, people didn't refuse them for that reason, did they? It was because the pairs of shoes weren't identical.",
+      "blanks": [
+        {
+          "id": "t2s3-b022",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 101,
+          "charEnd": 110,
+          "answer": "identical",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 35,
+      "audio": "audio/t2s3/035.mp3",
+      "start": 366.99,
+      "end": 369.4,
+      "text": "They still managed to ship them overseas, though.",
+      "blanks": [
+        {
+          "id": "t2s3-b023",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 32,
+          "charEnd": 40,
+          "answer": "overseas",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 36,
+      "audio": "audio/t2s3/036.mp3",
+      "start": 369.97,
+      "end": 372.81,
+      "text": "That's another area we need to discuss.",
+      "blanks": []
+    },
+    {
+      "index": 37,
+      "audio": "audio/t2s3/037.mp3",
+      "start": 372.81,
+      "end": 387.04,
+      "text": "You know I used to consider this topic just from my own perspective, by thinking about my own recycling behaviour without looking at the bigger picture. So much happens once shoes leave the recycling area.",
+      "blanks": [
+        {
+          "id": "t2s3-b024",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 94,
+          "charEnd": 113,
+          "answer": "recycling behaviour",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b025",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 137,
+          "charEnd": 151,
+          "answer": "bigger picture",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 38,
+      "audio": "audio/t2s3/038.mp3",
+      "start": 387.04,
+      "end": 393.78,
+      "text": "It's not as simple as you first think, and we can show that by taking a very different approach to it.",
+      "blanks": [
+        {
+          "id": "t2s3-b026",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 77,
+          "charEnd": 95,
+          "answer": "different approach",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 39,
+      "audio": "audio/t2s3/039.mp3",
+      "start": 393.78,
+      "end": 405.98,
+      "text": "Absolutely. So let's discuss …",
+      "blanks": []
+    }
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "id": "cam19-t2-p4-q31-40",
+  "bookId": "cam19",
+  "bookNumber": 19,
+  "test": 2,
+  "part": 4,
+  "firstQuestion": 31,
+  "lastQuestion": 40,
+  "audio": "cam19/audio/cam19-t2-p4.mp3",
+  "durationSec": 426.95,
+  "blocks": [
+    {
+      "kind": "completion",
+      "firstQuestion": 31,
+      "lastQuestion": 40,
+      "instruction": "ONE WORD ONLY",
+      "sections": [
+        {
+          "heading": null,
+          "questions": [
+            {
+              "number": 31,
+              "before": "Known as water 'bears' (due to how they ",
+              "after": ")",
+              "answer": "move",
+              "accepted": [],
+              "clipStart": 106.93,
+              "clipEnd": 110.19,
+              "transcript": "'bear' because of the way they move",
+              "trapDetail": "'the way they move' -> 'how they move'.",
+              "distractors": [
+                "look"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Physical appearance",
+          "questions": [
+            {
+              "number": 32,
+              "before": "a ",
+              "after": " round body and four pairs of legs",
+              "answer": "short",
+              "accepted": [],
+              "clipStart": 139.29,
+              "clipEnd": 148.37,
+              "transcript": "They have a body which is short, and also rounded",
+              "trapDetail": "'body which is short and rounded' -> 'a short round body'.",
+              "distractors": [
+                "barrel"
+              ]
+            },
+            {
+              "number": 33,
+              "before": "claws or ",
+              "after": " for gripping",
+              "answer": "discs",
+              "accepted": [],
+              "clipStart": 155.89,
+              "clipEnd": 165.87,
+              "transcript": "some species don't have any claws: what they have are discs",
+              "trapDetail": "'claws or discs'.",
+              "distractors": [
+                "claws"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": null,
+          "questions": [
+            {
+              "number": 34,
+              "before": "Body liquid carries both ",
+              "after": " and blood",
+              "answer": "oxygen",
+              "accepted": [],
+              "clipStart": 176.93,
+              "clipEnd": 184.63,
+              "transcript": "Instead, oxygen and also blood are transported in a fluid",
+              "trapDetail": "'oxygen and also blood' -> 'both oxygen and blood'.",
+              "distractors": [
+                "fluid"
+              ]
+            },
+            {
+              "number": 35,
+              "before": "Mouth shaped like a ",
+              "after": " with teeth called stylets",
+              "answer": "tube",
+              "accepted": [],
+              "clipStart": 202.51,
+              "clipEnd": 211.17,
+              "transcript": "The tardigrade's mouth is a kind of tube that can open outwards",
+              "trapDetail": "'kind of tube' = 'shaped like a tube'.",
+              "distractors": [
+                "stylets"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Resilient",
+          "questions": [
+            {
+              "number": 36,
+              "before": "can exist in very low or high ",
+              "after": "",
+              "answer": "temperatures",
+              "accepted": [],
+              "clipStart": 232.44,
+              "clipEnd": 255.02,
+              "transcript": "withstand temperatures as low as minus ~200 degrees centigrade, or highs of more than 148",
+              "trapDetail": "'temperatures as low as... or highs of...' -> 'low or high temperatures'.",
+              "distractors": [
+                "centigrade",
+                "highs"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Cryptobiosis",
+          "questions": [
+            {
+              "number": 37,
+              "before": "A type of ",
+              "after": " ensures their DNA is not damaged",
+              "answer": "protein",
+              "accepted": [],
+              "clipStart": 298.91,
+              "clipEnd": 314.41,
+              "transcript": "tardigrades produce a protein that protects their DNA",
+              "trapDetail": "'protein that protects their DNA' = 'protein ensures DNA is not damaged'.",
+              "distractors": [
+                "tun",
+                "gel"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Research",
+          "questions": [
+            {
+              "number": 38,
+              "before": "how many days they can stay alive in ",
+              "after": "",
+              "answer": "space",
+              "accepted": [],
+              "clipStart": 325.11,
+              "clipEnd": 333.97,
+              "transcript": "tests taking place in space, to determine how long tardigrades might be able to survive there",
+              "trapDetail": "'survive in space' = 'stay alive in space'.",
+              "distractors": [
+                "days"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Feeding",
+          "questions": [
+            {
+              "number": 39,
+              "before": "consume liquids, e.g., those found in moss or ",
+              "after": "",
+              "answer": "seaweed",
+              "accepted": [],
+              "clipStart": 351.04,
+              "clipEnd": 362.92,
+              "transcript": "They suck the juices from moss, or extract fluid from seaweed",
+              "trapDetail": "'moss or seaweed'.",
+              "distractors": [
+                "moss"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Conservation",
+          "questions": [
+            {
+              "number": 40,
+              "before": "They are not considered to be ",
+              "after": "",
+              "answer": "endangered",
+              "accepted": [],
+              "clipStart": 387.87,
+              "clipEnd": 400.73,
+              "transcript": "Conservation of Nature and are not on any endangered list",
+              "trapDetail": "'not on any endangered list' = 'not considered to be endangered'.",
+              "distractors": [
+                "extinctions",
+                "thriving"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

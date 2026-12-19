@@ -1,0 +1,1001 @@
+{
+  "id": "t1s2",
+  "test": 1,
+  "section": 2,
+  "title": "Section B · 长对话",
+  "sentences": [
+    {
+      "index": 0,
+      "audio": "audio/t1s2/000.mp3",
+      "start": 2.14,
+      "end": 4.94,
+      "text": "Hey Mary, you seem to be very much annoyed.",
+      "blanks": [
+        {
+          "id": "t1s2-b001",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 35,
+          "charEnd": 42,
+          "answer": "annoyed",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "audio": "audio/t1s2/001.mp3",
+      "start": 5.46,
+      "end": 5.96,
+      "text": "What happened?",
+      "blanks": []
+    },
+    {
+      "index": 2,
+      "audio": "audio/t1s2/002.mp3",
+      "start": 6.72,
+      "end": 9.28,
+      "text": "Rush hour in this city is killing me.",
+      "blanks": [
+        {
+          "id": "t1s2-b002",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 26,
+          "charEnd": 36,
+          "answer": "killing me",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "audio": "audio/t1s2/003.mp3",
+      "start": 9.54,
+      "end": 10.26,
+      "text": "Ah, yes.",
+      "blanks": []
+    },
+    {
+      "index": 4,
+      "audio": "audio/t1s2/004.mp3",
+      "start": 10.82,
+      "end": 14.88,
+      "text": "Rush hour is terrible, especially in the morning between 8 and 9.",
+      "blanks": [
+        {
+          "id": "t1s2-b003",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 13,
+          "charEnd": 21,
+          "answer": "terrible",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "audio": "audio/t1s2/005.mp3",
+      "start": 15.36,
+      "end": 18.14,
+      "text": "But what else can you expect in a city this big?",
+      "blanks": []
+    },
+    {
+      "index": 6,
+      "audio": "audio/t1s2/006.mp3",
+      "start": 19.72,
+      "end": 21.9,
+      "text": "Well, I think the local government could help improve things.",
+      "blanks": [
+        {
+          "id": "t1s2-b004",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 18,
+          "charEnd": 34,
+          "answer": "local government",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "audio": "audio/t1s2/007.mp3",
+      "start": 21.9,
+      "end": 29.46,
+      "text": "I mean, getting rid of rush hour may be impossible, but it could be made more tolerable, don't you think?",
+      "blanks": [
+        {
+          "id": "t1s2-b005",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 8,
+          "charEnd": 22,
+          "answer": "getting rid of",
+          "accepted": []
+        },
+        {
+          "id": "t1s2-b006",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 78,
+          "charEnd": 87,
+          "answer": "tolerable",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "audio": "audio/t1s2/008.mp3",
+      "start": 31.7,
+      "end": 33.06,
+      "text": "Um… but I'm not sure how.",
+      "blanks": []
+    },
+    {
+      "index": 9,
+      "audio": "audio/t1s2/009.mp3",
+      "start": 33.72,
+      "end": 37.9,
+      "text": "Well, for example, the subway system could have air conditioning.",
+      "blanks": [
+        {
+          "id": "t1s2-b007",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 23,
+          "charEnd": 36,
+          "answer": "subway system",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "audio": "audio/t1s2/010.mp3",
+      "start": 38.68,
+      "end": 44.38,
+      "text": "I know many cities in the world have air conditioning in their subway, so why can't we?",
+      "blanks": [
+        {
+          "id": "t1s2-b008",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 37,
+          "charEnd": 53,
+          "answer": "air conditioning",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "audio": "audio/t1s2/011.mp3",
+      "start": 44.9,
+      "end": 46.88,
+      "text": "It gets so hot in the summer.",
+      "blanks": []
+    },
+    {
+      "index": 12,
+      "audio": "audio/t1s2/012.mp3",
+      "start": 47.38,
+      "end": 49.2,
+      "text": "I can hardly breathe down there.",
+      "blanks": [
+        {
+          "id": "t1s2-b009",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 6,
+          "charEnd": 20,
+          "answer": "hardly breathe",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "audio": "audio/t1s2/013.mp3",
+      "start": 50.36,
+      "end": 58.92,
+      "text": "And add to that the rush-hour crowds with strangers packed close together in the subway carriages, the whole thing is just horrible.",
+      "blanks": [
+        {
+          "id": "t1s2-b010",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 52,
+          "charEnd": 73,
+          "answer": "packed close together",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "audio": "audio/t1s2/014.mp3",
+      "start": 58.92,
+      "end": 62.06,
+      "text": "Ah, yes, you are completely right.",
+      "blanks": []
+    },
+    {
+      "index": 15,
+      "audio": "audio/t1s2/015.mp3",
+      "start": 62.06,
+      "end": 64.08,
+      "text": "The trains here are too old.",
+      "blanks": [
+        {
+          "id": "t1s2-b011",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 20,
+          "charEnd": 27,
+          "answer": "too old",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "audio": "audio/t1s2/016.mp3",
+      "start": 64.08,
+      "end": 68.3,
+      "text": "The government should definitely invest in new ones with air conditioning.",
+      "blanks": [
+        {
+          "id": "t1s2-b012",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 33,
+          "charEnd": 42,
+          "answer": "invest in",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "audio": "audio/t1s2/017.mp3",
+      "start": 68.3,
+      "end": 71.66,
+      "text": "I guess I'm fortunate I take the bus instead.",
+      "blanks": [
+        {
+          "id": "t1s2-b013",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 12,
+          "charEnd": 21,
+          "answer": "fortunate",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "audio": "audio/t1s2/018.mp3",
+      "start": 71.66,
+      "end": 73.38,
+      "text": "Oh, that's much better.",
+      "blanks": []
+    },
+    {
+      "index": 19,
+      "audio": "audio/t1s2/019.mp3",
+      "start": 73.38,
+      "end": 75.32,
+      "text": "Yeah, it's more convenient.",
+      "blanks": [
+        {
+          "id": "t1s2-b014",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 16,
+          "charEnd": 26,
+          "answer": "convenient",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "audio": "audio/t1s2/020.mp3",
+      "start": 75.32,
+      "end": 77.76,
+      "text": "Bus No. 36 goes straight from my house to the office.",
+      "blanks": [
+        {
+          "id": "t1s2-b015",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 11,
+          "charEnd": 24,
+          "answer": "goes straight",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "audio": "audio/t1s2/021.mp3",
+      "start": 80.02,
+      "end": 83.14,
+      "text": "It's a 30-minute ride and I don't have to make any changes.",
+      "blanks": [
+        {
+          "id": "t1s2-b016",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 42,
+          "charEnd": 58,
+          "answer": "make any changes",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "audio": "audio/t1s2/022.mp3",
+      "start": 83.14,
+      "end": 84.48,
+      "text": "That sounds nice.",
+      "blanks": []
+    },
+    {
+      "index": 23,
+      "audio": "audio/t1s2/023.mp3",
+      "start": 85.1,
+      "end": 88.3,
+      "text": "I tell you, my current commute is killing me.",
+      "blanks": [
+        {
+          "id": "t1s2-b017",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 15,
+          "charEnd": 30,
+          "answer": "current commute",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "audio": "audio/t1s2/024.mp3",
+      "start": 88.82,
+      "end": 90.82,
+      "text": "Maybe I should move closer to the office.",
+      "blanks": [
+        {
+          "id": "t1s2-b018",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 15,
+          "charEnd": 26,
+          "answer": "move closer",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "audio": "audio/t1s2/025.mp3",
+      "start": 91.56,
+      "end": 93.72,
+      "text": "Well, I know a great housing agent.",
+      "blanks": [
+        {
+          "id": "t1s2-b019",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 21,
+          "charEnd": 34,
+          "answer": "housing agent",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "audio": "audio/t1s2/026.mp3",
+      "start": 94.28,
+      "end": 96.44,
+      "text": "I found the flat I'm living in now through him.",
+      "blanks": [
+        {
+          "id": "t1s2-b020",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 12,
+          "charEnd": 16,
+          "answer": "flat",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "audio": "audio/t1s2/027.mp3",
+      "start": 96.58,
+      "end": 97.54,
+      "text": "And I love it.",
+      "blanks": []
+    },
+    {
+      "index": 28,
+      "audio": "audio/t1s2/028.mp3",
+      "start": 97.94,
+      "end": 100.28,
+      "text": "Hmm, could you send me his number, please?",
+      "blanks": [
+        {
+          "id": "t1s2-b021",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 27,
+          "charEnd": 33,
+          "answer": "number",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "audio": "audio/t1s2/029.mp3",
+      "start": 100.76,
+      "end": 101.22,
+      "text": "Sure thing.",
+      "blanks": []
+    },
+    {
+      "index": 30,
+      "audio": "audio/t1s2/030.mp3",
+      "start": 101.76,
+      "end": 106.18,
+      "text": "Just tell him exactly what you are looking for and I'm sure he will find something good.",
+      "blanks": [
+        {
+          "id": "t1s2-b022",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 35,
+          "charEnd": 46,
+          "answer": "looking for",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "audio": "audio/t1s2/031.mp3",
+      "start": 189.02,
+      "end": 190.38,
+      "text": "Did you hear about Johnny?",
+      "blanks": []
+    },
+    {
+      "index": 32,
+      "audio": "audio/t1s2/032.mp3",
+      "start": 191.02,
+      "end": 191.32,
+      "text": "No.",
+      "blanks": []
+    },
+    {
+      "index": 33,
+      "audio": "audio/t1s2/033.mp3",
+      "start": 191.6,
+      "end": 191.86,
+      "text": "Why?",
+      "blanks": []
+    },
+    {
+      "index": 34,
+      "audio": "audio/t1s2/034.mp3",
+      "start": 192.18,
+      "end": 192.76,
+      "text": "Is he okay?",
+      "blanks": []
+    },
+    {
+      "index": 35,
+      "audio": "audio/t1s2/035.mp3",
+      "start": 193.3,
+      "end": 195.08,
+      "text": "He had some plastic surgery done.",
+      "blanks": [
+        {
+          "id": "t1s2-b023",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 12,
+          "charEnd": 27,
+          "answer": "plastic surgery",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 36,
+      "audio": "audio/t1s2/036.mp3",
+      "start": 195.54,
+      "end": 195.92,
+      "text": "What?",
+      "blanks": []
+    },
+    {
+      "index": 37,
+      "audio": "audio/t1s2/037.mp3",
+      "start": 196.18,
+      "end": 196.38,
+      "text": "Why?",
+      "blanks": []
+    },
+    {
+      "index": 38,
+      "audio": "audio/t1s2/038.mp3",
+      "start": 196.8,
+      "end": 199.46,
+      "text": "Do you remember he had a scar on his face?",
+      "blanks": [
+        {
+          "id": "t1s2-b024",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 25,
+          "charEnd": 29,
+          "answer": "scar",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 39,
+      "audio": "audio/t1s2/039.mp3",
+      "start": 200.12,
+      "end": 200.84,
+      "text": "Yes, of course.",
+      "blanks": []
+    },
+    {
+      "index": 40,
+      "audio": "audio/t1s2/040.mp3",
+      "start": 201.24,
+      "end": 202.26,
+      "text": "He always had that.",
+      "blanks": []
+    },
+    {
+      "index": 41,
+      "audio": "audio/t1s2/041.mp3",
+      "start": 202.62,
+      "end": 207.56,
+      "text": "I've known him since primary school, and I always remember him having that on his cheek.",
+      "blanks": [
+        {
+          "id": "t1s2-b025",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 21,
+          "charEnd": 35,
+          "answer": "primary school",
+          "accepted": []
+        },
+        {
+          "id": "t1s2-b026",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 82,
+          "charEnd": 87,
+          "answer": "cheek",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 42,
+      "audio": "audio/t1s2/042.mp3",
+      "start": 208.28,
+      "end": 209.86,
+      "text": "Well, he had it fixed.",
+      "blanks": []
+    },
+    {
+      "index": 43,
+      "audio": "audio/t1s2/043.mp3",
+      "start": 210.76,
+      "end": 211.02,
+      "text": "Fixed?",
+      "blanks": []
+    },
+    {
+      "index": 44,
+      "audio": "audio/t1s2/044.mp3",
+      "start": 211.38,
+      "end": 212.1,
+      "text": "What do you mean?",
+      "blanks": []
+    },
+    {
+      "index": 45,
+      "audio": "audio/t1s2/045.mp3",
+      "start": 212.4,
+      "end": 214.1,
+      "text": "You can't fix a scar.",
+      "blanks": [
+        {
+          "id": "t1s2-b027",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 10,
+          "charEnd": 20,
+          "answer": "fix a scar",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 46,
+      "audio": "audio/t1s2/046.mp3",
+      "start": 214.58,
+      "end": 215.86,
+      "text": "You know what I mean?",
+      "blanks": []
+    },
+    {
+      "index": 47,
+      "audio": "audio/t1s2/047.mp3",
+      "start": 216.32,
+      "end": 222.22,
+      "text": "He had an operation done on it, plastic surgery, in order to cover it and make it less noticeable.",
+      "blanks": [
+        {
+          "id": "t1s2-b028",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 10,
+          "charEnd": 19,
+          "answer": "operation",
+          "accepted": []
+        },
+        {
+          "id": "t1s2-b029",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 82,
+          "charEnd": 97,
+          "answer": "less noticeable",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 48,
+      "audio": "audio/t1s2/048.mp3",
+      "start": 222.88,
+      "end": 225.92,
+      "text": "Oh, well, that's ridiculous, isn't it?",
+      "blanks": [
+        {
+          "id": "t1s2-b030",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 17,
+          "charEnd": 27,
+          "answer": "ridiculous",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 49,
+      "audio": "audio/t1s2/049.mp3",
+      "start": 226.16,
+      "end": 227.64,
+      "text": "It was noticeable, sure.",
+      "blanks": []
+    },
+    {
+      "index": 50,
+      "audio": "audio/t1s2/050.mp3",
+      "start": 227.84,
+      "end": 229.88,
+      "text": "But it wasn't an ugly scar.",
+      "blanks": [
+        {
+          "id": "t1s2-b031",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 17,
+          "charEnd": 26,
+          "answer": "ugly scar",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 51,
+      "audio": "audio/t1s2/051.mp3",
+      "start": 230.42,
+      "end": 233.98,
+      "text": "It never occurred to me that he should have it taken care of like that.",
+      "blanks": [
+        {
+          "id": "t1s2-b032",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 9,
+          "charEnd": 23,
+          "answer": "occurred to me",
+          "accepted": []
+        },
+        {
+          "id": "t1s2-b033",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 47,
+          "charEnd": 60,
+          "answer": "taken care of",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 52,
+      "audio": "audio/t1s2/052.mp3",
+      "start": 234.4,
+      "end": 235.04,
+      "text": "I agree.",
+      "blanks": []
+    },
+    {
+      "index": 53,
+      "audio": "audio/t1s2/053.mp3",
+      "start": 235.66,
+      "end": 241.68,
+      "text": "I can understand some scars and physical defects can be ugly and distracting, but not Johnny's.",
+      "blanks": [
+        {
+          "id": "t1s2-b034",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 32,
+          "charEnd": 48,
+          "answer": "physical defects",
+          "accepted": []
+        },
+        {
+          "id": "t1s2-b035",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 65,
+          "charEnd": 76,
+          "answer": "distracting",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 54,
+      "audio": "audio/t1s2/054.mp3",
+      "start": 241.92,
+      "end": 246.9,
+      "text": "In fact, I thought it added character… like it gave him a certain uniqueness.",
+      "blanks": [
+        {
+          "id": "t1s2-b036",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 22,
+          "charEnd": 37,
+          "answer": "added character",
+          "accepted": []
+        },
+        {
+          "id": "t1s2-b037",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 66,
+          "charEnd": 76,
+          "answer": "uniqueness",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 55,
+      "audio": "audio/t1s2/055.mp3",
+      "start": 247.62,
+      "end": 249.82,
+      "text": "He must have felt differently though.",
+      "blanks": []
+    },
+    {
+      "index": 56,
+      "audio": "audio/t1s2/056.mp3",
+      "start": 250.22,
+      "end": 254.12,
+      "text": "He must have felt self-conscious and insecure, perhaps.",
+      "blanks": [
+        {
+          "id": "t1s2-b038",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 18,
+          "charEnd": 32,
+          "answer": "self-conscious",
+          "accepted": []
+        },
+        {
+          "id": "t1s2-b039",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 37,
+          "charEnd": 45,
+          "answer": "insecure",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 57,
+      "audio": "audio/t1s2/057.mp3",
+      "start": 254.68,
+      "end": 256.52,
+      "text": "No, no, that's not the reason.",
+      "blanks": []
+    },
+    {
+      "index": 58,
+      "audio": "audio/t1s2/058.mp3",
+      "start": 257.06,
+      "end": 258.8,
+      "text": "He was totally fine with his scar.",
+      "blanks": []
+    },
+    {
+      "index": 59,
+      "audio": "audio/t1s2/059.mp3",
+      "start": 259.36,
+      "end": 262.22,
+      "text": "As you said, he had had it for most of his life.",
+      "blanks": []
+    },
+    {
+      "index": 60,
+      "audio": "audio/t1s2/060.mp3",
+      "start": 262.68,
+      "end": 264.52,
+      "text": "Then why did he have the operation?",
+      "blanks": [
+        {
+          "id": "t1s2-b040",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 25,
+          "charEnd": 34,
+          "answer": "operation",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 61,
+      "audio": "audio/t1s2/061.mp3",
+      "start": 265.02,
+      "end": 267.14,
+      "text": "Because his girlfriend wanted him to.",
+      "blanks": []
+    },
+    {
+      "index": 62,
+      "audio": "audio/t1s2/062.mp3",
+      "start": 267.58,
+      "end": 267.9,
+      "text": "What?",
+      "blanks": []
+    },
+    {
+      "index": 63,
+      "audio": "audio/t1s2/063.mp3",
+      "start": 268.3,
+      "end": 271.14,
+      "text": "That's so superficial and selfish of her.",
+      "blanks": [
+        {
+          "id": "t1s2-b041",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 10,
+          "charEnd": 21,
+          "answer": "superficial",
+          "accepted": []
+        },
+        {
+          "id": "t1s2-b042",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 26,
+          "charEnd": 33,
+          "answer": "selfish",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 64,
+      "audio": "audio/t1s2/064.mp3",
+      "start": 271.64,
+      "end": 277.58,
+      "text": "If Johnny's girlfriend doesn't like him for who he is, then she does not deserve to be his girlfriend.",
+      "blanks": [
+        {
+          "id": "t1s2-b043",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 73,
+          "charEnd": 80,
+          "answer": "deserve",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 65,
+      "audio": "audio/t1s2/065.mp3",
+      "start": 278.34,
+      "end": 278.56,
+      "text": "You are right.",
+      "blanks": []
+    },
+    {
+      "index": 66,
+      "audio": "audio/t1s2/066.mp3",
+      "start": 279.1,
+      "end": 281.68,
+      "text": "So he is insane to give in to her like that.",
+      "blanks": [
+        {
+          "id": "t1s2-b044",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 9,
+          "charEnd": 15,
+          "answer": "insane",
+          "accepted": []
+        },
+        {
+          "id": "t1s2-b045",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 19,
+          "charEnd": 29,
+          "answer": "give in to",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 67,
+      "audio": "audio/t1s2/067.mp3",
+      "start": 282.1,
+      "end": 286.92,
+      "text": "But when I told him, he said he loves her and would just do what she wants him to.",
+      "blanks": []
+    },
+    {
+      "index": 68,
+      "audio": "audio/t1s2/068.mp3",
+      "start": 287.72,
+      "end": 289.16,
+      "text": "What a fool he is.",
+      "blanks": []
+    }
+  ]
+}

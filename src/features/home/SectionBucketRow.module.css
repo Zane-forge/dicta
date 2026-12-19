@@ -1,0 +1,128 @@
+.wrap {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.wrap + .wrap {
+  border-top: var(--glass-rule) solid var(--home-divider);
+}
+
+.row {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: var(--space-sm);
+  width: 100%;
+  min-height: var(--control-height);
+  padding-block: var(--space-sm);
+  padding-inline: var(--space-sm) var(--space-xs);
+  border: 0;
+  border-radius: var(--radius-md);
+  background: transparent;
+  color: var(--text-primary);
+  text-align: left;
+  cursor: pointer;
+  transition: background-color var(--motion-fast) var(--ease-out);
+}
+
+.row:hover {
+  background: var(--home-row-hover);
+}
+
+.row:focus-visible {
+  outline: var(--focus-ring);
+  outline-offset: 2px;
+}
+
+.icon {
+  display: grid;
+  place-items: center;
+  width: var(--home-bucket-icon);
+  height: var(--home-bucket-icon);
+  border-radius: var(--radius-pill);
+  background: color-mix(in srgb, var(--home-surface) 78%, transparent);
+  color: var(--text-secondary);
+  font-size: var(--font-meta);
+}
+
+.iconActive {
+  color: var(--status-active);
+}
+
+.iconDone {
+  color: var(--status-correct);
+}
+
+.meta {
+  min-width: 0;
+}
+
+.name {
+  margin: 0;
+  font-size: var(--font-ui);
+  font-weight: 600;
+}
+
+.status {
+  margin: 0.12em 0 0;
+  color: var(--text-secondary);
+  font-size: var(--font-meta);
+  font-variant-numeric: tabular-nums;
+}
+
+.statusActive {
+  color: var(--status-active);
+}
+
+.statusDone {
+  color: var(--status-correct);
+}
+
+.arrow {
+  display: grid;
+  place-items: center;
+  color: var(--text-muted);
+  font-size: var(--font-meta);
+  transition: transform var(--motion-normal) var(--ease-out);
+}
+
+.arrowOpen {
+  transform: rotate(90deg);
+}
+
+.panel {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows var(--motion-normal) var(--ease-out);
+}
+
+.panelOpen {
+  grid-template-rows: 1fr;
+}
+
+.panelInner {
+  overflow: hidden;
+  min-height: 0;
+}
+
+.pieces {
+  display: flex;
+  flex-direction: column;
+  padding: 0 0 var(--space-xs);
+  margin-left: var(--space-md);
+  border-left: var(--glass-rule) solid var(--home-divider);
+}
+
+:global(html[data-visual="minimal"]) .icon {
+  background: var(--neu-page);
+  box-shadow: var(--shadow-inset);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .row,
+  .arrow,
+  .panel {
+    transition: none;
+  }
+}

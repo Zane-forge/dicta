@@ -1,0 +1,759 @@
+{
+  "id": "t4s1",
+  "test": 4,
+  "section": 1,
+  "title": "Accommodation",
+  "sentences": [
+    {
+      "index": 0,
+      "audio": "audio/t4s1/000.mp3",
+      "start": 102.19,
+      "end": 107.53,
+      "text": "Sandra, I seem to remember you had some family visitors staying with you recently",
+      "blanks": []
+    },
+    {
+      "index": 1,
+      "audio": "audio/t4s1/001.mp3",
+      "start": 107.95,
+      "end": 112.31,
+      "text": "Yeah that right. My brother and his family were here a couple of months ago.",
+      "blanks": []
+    },
+    {
+      "index": 2,
+      "audio": "audio/t4s1/002.mp3",
+      "start": 112.63,
+      "end": 124.55,
+      "text": "OK, good. Well, I wanted to ask for your advice. I got my cousin and her family visiting next month and as I don't have kids, I've no idea where to take them.",
+      "blanks": []
+    },
+    {
+      "index": 3,
+      "audio": "audio/t4s1/003.mp3",
+      "start": 124.91,
+      "end": 129.11,
+      "text": "Right. What about accommodation? Are they going to stay with you in your flat?",
+      "blanks": [
+        {
+          "id": "t4s1-b001",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 18,
+          "charEnd": 31,
+          "answer": "accommodation",
+          "accepted": []
+        },
+        {
+          "id": "t4s1-b002",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 73,
+          "charEnd": 77,
+          "answer": "flat",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "audio": "audio/t4s1/004.mp3",
+      "start": 129.11,
+      "end": 136.31,
+      "text": "No, thankfully. There wouldn't be room. My cousin wants me to recommend a hotel. Do you know anywhere?",
+      "blanks": [
+        {
+          "id": "t4s1-b003",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 62,
+          "charEnd": 71,
+          "answer": "recommend",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "audio": "audio/t4s1/005.mp3",
+      "start": 136.55,
+      "end": 141.27,
+      "text": "Yes, I do actually. I always recommend people stay at the King's Hotel.",
+      "blanks": [
+        {
+          "id": "t4s1-b004",
+          "kind": "keypoint",
+          "questionNo": 1,
+          "charStart": 58,
+          "charEnd": 64,
+          "answer": "Kings",
+          "accepted": [
+            "King's",
+            "kings"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "audio": "audio/t4s1/006.mp3",
+      "start": 141.85,
+      "end": 143.17,
+      "text": "Where's that near?",
+      "blanks": []
+    },
+    {
+      "index": 7,
+      "audio": "audio/t4s1/007.mp3",
+      "start": 143.17,
+      "end": 149.39,
+      "text": "It's about a five minutes walk from Murray Station, so nice and central. It's actually on George Street.",
+      "blanks": [
+        {
+          "id": "t4s1-b005",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 64,
+          "charEnd": 71,
+          "answer": "central",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "audio": "audio/t4s1/008.mp3",
+      "start": 149.67,
+      "end": 151.05,
+      "text": "Oh yes, I know.",
+      "blanks": []
+    },
+    {
+      "index": 9,
+      "audio": "audio/t4s1/009.mp3",
+      "start": 151.61,
+      "end": 162.69,
+      "text": "I think they're on quite a tight budget, so how much roughly is it to stay there? If you book a family room, it's about £125 per night.",
+      "blanks": [
+        {
+          "id": "t4s1-b006",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 27,
+          "charEnd": 39,
+          "answer": "tight budget",
+          "accepted": []
+        },
+        {
+          "id": "t4s1-b007",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 96,
+          "charEnd": 107,
+          "answer": "family room",
+          "accepted": []
+        },
+        {
+          "id": "t4s1-b008",
+          "kind": "keypoint",
+          "questionNo": 2,
+          "charStart": 121,
+          "charEnd": 124,
+          "answer": "125",
+          "accepted": [
+            "one hundred and twenty five"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "audio": "audio/t4s1/010.mp3",
+      "start": 162.69,
+      "end": 169.11,
+      "text": "My brother paid for two double rooms in the end, and I think that was around £95 for each room.",
+      "blanks": [
+        {
+          "id": "t4s1-b009",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 24,
+          "charEnd": 36,
+          "answer": "double rooms",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "audio": "audio/t4s1/011.mp3",
+      "start": 169.55,
+      "end": 170.65,
+      "text": "Oh, that's not too bad.",
+      "blanks": []
+    },
+    {
+      "index": 12,
+      "audio": "audio/t4s1/012.mp3",
+      "start": 171.03,
+      "end": 173.62,
+      "text": "So how old are your cousins' kids?",
+      "blanks": []
+    },
+    {
+      "index": 13,
+      "audio": "audio/t4s1/013.mp3",
+      "start": 173.62,
+      "end": 184.47,
+      "text": "Twelve and nine. So I want to organise some trips while they're here. I was thinking of doing a bus tour of the city centre, as none of them have been here before.",
+      "blanks": []
+    },
+    {
+      "index": 14,
+      "audio": "audio/t4s1/014.mp3",
+      "start": 184.99,
+      "end": 192.95,
+      "text": "Those bus tours are quite expensive. I think it's better to do a walking tour. It gives you a much better feel for the city.",
+      "blanks": [
+        {
+          "id": "t4s1-b010",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 6,
+          "charEnd": 15,
+          "answer": "bus tours",
+          "accepted": []
+        },
+        {
+          "id": "t4s1-b011",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 26,
+          "charEnd": 35,
+          "answer": "expensive",
+          "accepted": []
+        },
+        {
+          "id": "t4s1-b012",
+          "kind": "keypoint",
+          "questionNo": 3,
+          "charStart": 65,
+          "charEnd": 72,
+          "answer": "walking",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "audio": "audio/t4s1/015.mp3",
+      "start": 192.95,
+      "end": 198.22,
+      "text": "There's one that starts from Colton Square. It takes a couple of hours and doesn't cost that much.",
+      "blanks": []
+    },
+    {
+      "index": 16,
+      "audio": "audio/t4s1/016.mp3",
+      "start": 198.58,
+      "end": 201.04,
+      "text": "Sounds good. I'll look that up. Thanks.",
+      "blanks": [
+        {
+          "id": "t4s1-b013",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 18,
+          "charEnd": 30,
+          "answer": "look that up",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "audio": "audio/t4s1/017.mp3",
+      "start": 201.38,
+      "end": 208.72,
+      "text": "If the weather's nice, one thing you could do is visit the old fort. You could get there by boat. The whole trip takes half a day.",
+      "blanks": [
+        {
+          "id": "t4s1-b014",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 59,
+          "charEnd": 67,
+          "answer": "old fort",
+          "accepted": []
+        },
+        {
+          "id": "t4s1-b015",
+          "kind": "keypoint",
+          "questionNo": 4,
+          "charStart": 92,
+          "charEnd": 96,
+          "answer": "boat",
+          "accepted": []
+        },
+        {
+          "id": "t4s1-b016",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 119,
+          "charEnd": 129,
+          "answer": "half a day",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "audio": "audio/t4s1/018.mp3",
+      "start": 209.0,
+      "end": 221.18,
+      "text": "That's a really good idea. I'd like to do that myself. And if the weather bad I was thinking they could go to the science museum. But maybe they could do that when I at work.",
+      "blanks": [
+        {
+          "id": "t4s1-b017",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 114,
+          "charEnd": 128,
+          "answer": "science museum",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "audio": "audio/t4s1/019.mp3",
+      "start": 221.56,
+      "end": 224.5,
+      "text": "Yeah don forget it closed on Mondays",
+      "blanks": [
+        {
+          "id": "t4s1-b018",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 19,
+          "charEnd": 25,
+          "answer": "closed",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "audio": "audio/t4s1/020.mp3",
+      "start": 224.5,
+      "end": 229.86,
+      "text": "They here from Saturday for four nights so Tuesday would be best I think",
+      "blanks": [
+        {
+          "id": "t4s1-b019",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 28,
+          "charEnd": 39,
+          "answer": "four nights",
+          "accepted": []
+        },
+        {
+          "id": "t4s1-b020",
+          "kind": "keypoint",
+          "questionNo": 5,
+          "charStart": 43,
+          "charEnd": 50,
+          "answer": "Tuesday",
+          "accepted": [
+            "tuesday"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "audio": "audio/t4s1/021.mp3",
+      "start": 230.14,
+      "end": 241.08,
+      "text": "And it won't be so crowded then. Saturdays are terrible. I took my kids to the exhibition on old computers there and it was far too crowded. I wanted to go back but it's finished now.",
+      "blanks": [
+        {
+          "id": "t4s1-b021",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 19,
+          "charEnd": 26,
+          "answer": "crowded",
+          "accepted": []
+        },
+        {
+          "id": "t4s1-b022",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 79,
+          "charEnd": 89,
+          "answer": "exhibition",
+          "accepted": []
+        },
+        {
+          "id": "t4s1-b023",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 153,
+          "charEnd": 160,
+          "answer": "go back",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "audio": "audio/t4s1/022.mp3",
+      "start": 241.28,
+      "end": 244.76,
+      "text": "That's a shame. My cousin's kids would have enjoyed that.",
+      "blanks": []
+    },
+    {
+      "index": 23,
+      "audio": "audio/t4s1/023.mp3",
+      "start": 245.22,
+      "end": 249.06,
+      "text": "There's another one starting soon on space, which looks really good too.",
+      "blanks": [
+        {
+          "id": "t4s1-b024",
+          "kind": "keypoint",
+          "questionNo": 6,
+          "charStart": 37,
+          "charEnd": 42,
+          "answer": "space",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "audio": "audio/t4s1/024.mp3",
+      "start": 249.42,
+      "end": 251.8,
+      "text": "OK, well, I'll mention that to my cousin.",
+      "blanks": [
+        {
+          "id": "t4s1-b025",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 15,
+          "charEnd": 22,
+          "answer": "mention",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "audio": "audio/t4s1/025.mp3",
+      "start": 287.94,
+      "end": 290.8,
+      "text": "Have you thought about where to take them to eat?",
+      "blanks": []
+    },
+    {
+      "index": 26,
+      "audio": "audio/t4s1/026.mp3",
+      "start": 290.8,
+      "end": 300.82,
+      "text": "Well, I really like all the food stalls at Clacton Market. My cousin's vegetarian. I know it's one of the best places for that kind of food.",
+      "blanks": [
+        {
+          "id": "t4s1-b026",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 28,
+          "charEnd": 39,
+          "answer": "food stalls",
+          "accepted": []
+        },
+        {
+          "id": "t4s1-b027",
+          "kind": "keypoint",
+          "questionNo": 7,
+          "charStart": 71,
+          "charEnd": 81,
+          "answer": "vegetarian",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "audio": "audio/t4s1/027.mp3",
+      "start": 301.06,
+      "end": 310.76,
+      "text": "Definitely, and there'll be loads of choices for the kids too. You need to get there quite early, though. At the weekend, most of the stores stop serving lunch at 2.30.",
+      "blanks": [
+        {
+          "id": "t4s1-b028",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 146,
+          "charEnd": 159,
+          "answer": "serving lunch",
+          "accepted": []
+        },
+        {
+          "id": "t4s1-b029",
+          "kind": "keypoint",
+          "questionNo": 8,
+          "charStart": 163,
+          "charEnd": 167,
+          "answer": "2.30",
+          "accepted": [
+            "2:30",
+            "two thirty",
+            "half past two"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "audio": "audio/t4s1/028.mp3",
+      "start": 310.96,
+      "end": 320.88,
+      "text": "Good point. It's all going to need careful planning. My cousin said she'd love to take the kids to a show at the theatre, but tickets are so expensive.",
+      "blanks": [
+        {
+          "id": "t4s1-b030",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 35,
+          "charEnd": 51,
+          "answer": "careful planning",
+          "accepted": []
+        },
+        {
+          "id": "t4s1-b031",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 113,
+          "charEnd": 120,
+          "answer": "theatre",
+          "accepted": []
+        },
+        {
+          "id": "t4s1-b032",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 126,
+          "charEnd": 133,
+          "answer": "tickets",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "audio": "audio/t4s1/029.mp3",
+      "start": 321.44,
+      "end": 331.54,
+      "text": "I know. But you can get some good deals if you book online with bargained tickets for the following day. On some seats there a 75 discount",
+      "blanks": [
+        {
+          "id": "t4s1-b033",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 47,
+          "charEnd": 58,
+          "answer": "book online",
+          "accepted": []
+        },
+        {
+          "id": "t4s1-b034",
+          "kind": "keypoint",
+          "questionNo": 9,
+          "charStart": 127,
+          "charEnd": 129,
+          "answer": "75",
+          "accepted": [
+            "seventy five"
+          ]
+        },
+        {
+          "id": "t4s1-b035",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 130,
+          "charEnd": 138,
+          "answer": "discount",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "audio": "audio/t4s1/030.mp3",
+      "start": 331.82,
+      "end": 334.42,
+      "text": "Really. I must try and get some",
+      "blanks": []
+    },
+    {
+      "index": 31,
+      "audio": "audio/t4s1/031.mp3",
+      "start": 334.64,
+      "end": 339.26,
+      "text": "Yeah There are lots of things you can do for free as well. No need to spend a fortune.",
+      "blanks": [
+        {
+          "id": "t4s1-b036",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 41,
+          "charEnd": 49,
+          "answer": "for free",
+          "accepted": []
+        },
+        {
+          "id": "t4s1-b037",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 70,
+          "charEnd": 85,
+          "answer": "spend a fortune",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "audio": "audio/t4s1/032.mp3",
+      "start": 339.76,
+      "end": 340.22,
+      "text": "Like what?",
+      "blanks": []
+    },
+    {
+      "index": 33,
+      "audio": "audio/t4s1/033.mp3",
+      "start": 340.22,
+      "end": 349.01,
+      "text": "They're coming next month, right? Well, check and see if it's the same weekend as the Roots Music Festival in Blakewell Gardens.",
+      "blanks": []
+    },
+    {
+      "index": 34,
+      "audio": "audio/t4s1/034.mp3",
+      "start": 349.01,
+      "end": 351.7,
+      "text": "R-O-O-T-S?",
+      "blanks": []
+    },
+    {
+      "index": 35,
+      "audio": "audio/t4s1/035.mp3",
+      "start": 351.98,
+      "end": 357.26,
+      "text": "Yeah, check it out online. It's always a family-friendly event and there's no entry charge.",
+      "blanks": [
+        {
+          "id": "t4s1-b038",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 6,
+          "charEnd": 18,
+          "answer": "check it out",
+          "accepted": []
+        },
+        {
+          "id": "t4s1-b039",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 78,
+          "charEnd": 90,
+          "answer": "entry charge",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 36,
+      "audio": "audio/t4s1/036.mp3",
+      "start": 357.66,
+      "end": 358.58,
+      "text": "That sounds perfect.",
+      "blanks": []
+    },
+    {
+      "index": 37,
+      "audio": "audio/t4s1/037.mp3",
+      "start": 359.18,
+      "end": 368.44,
+      "text": "And if you're in Blakewell Gardens, climb Telegraph Hill. You'll be able to look right down on the port. Everyone's always really impressed because it's so huge.",
+      "blanks": [
+        {
+          "id": "t4s1-b040",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 36,
+          "charEnd": 41,
+          "answer": "climb",
+          "accepted": []
+        },
+        {
+          "id": "t4s1-b041",
+          "kind": "keypoint",
+          "questionNo": 10,
+          "charStart": 99,
+          "charEnd": 103,
+          "answer": "port",
+          "accepted": []
+        },
+        {
+          "id": "t4s1-b042",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 130,
+          "charEnd": 139,
+          "answer": "impressed",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 38,
+      "audio": "audio/t4s1/038.mp3",
+      "start": 368.44,
+      "end": 373.72,
+      "text": "Oh yeah, I've been meaning to do that for ages. I've heard the view's amazing.",
+      "blanks": []
+    },
+    {
+      "index": 39,
+      "audio": "audio/t4s1/039.mp3",
+      "start": 374.24,
+      "end": 375.86,
+      "text": "Yeah, it's really worth the effort.",
+      "blanks": [
+        {
+          "id": "t4s1-b043",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 18,
+          "charEnd": 34,
+          "answer": "worth the effort",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 40,
+      "audio": "audio/t4s1/040.mp3",
+      "start": 376.34,
+      "end": 387.88,
+      "text": "Well, that's given me loads of ideas. Thanks so much.",
+      "blanks": []
+    }
+  ]
+}

@@ -1,0 +1,691 @@
+{
+  "id": "t1s2",
+  "test": 1,
+  "section": 2,
+  "title": "During the visit to Malatte, in France, members especiall...",
+  "sentences": [
+    {
+      "index": 0,
+      "audio": "audio/t1s2/000.mp3",
+      "start": 62.96,
+      "end": 68.61,
+      "text": "It's great to see so many members of the Twinning Association here tonight.",
+      "blanks": []
+    },
+    {
+      "index": 1,
+      "audio": "audio/t1s2/001.mp3",
+      "start": 68.61,
+      "end": 83.15,
+      "text": "Since the twinning link between our two towns, Stanthorpe here in England and Malatte in France, was established, the relationship between the towns has gone from strength to strength.",
+      "blanks": [
+        {
+          "id": "t1s2-b001",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 101,
+          "charEnd": 112,
+          "answer": "established",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "audio": "audio/t1s2/002.mp3",
+      "start": 83.15,
+      "end": 90.79,
+      "text": "Last month, 25 members of the association from Stanthorpe spent a weekend in Malatte.",
+      "blanks": []
+    },
+    {
+      "index": 3,
+      "audio": "audio/t1s2/003.mp3",
+      "start": 90.79,
+      "end": 94.68,
+      "text": "Our hosts had arranged a great programme.",
+      "blanks": []
+    },
+    {
+      "index": 4,
+      "audio": "audio/t1s2/004.mp3",
+      "start": 94.68,
+      "end": 101.21,
+      "text": "We learned how cheese is produced in the region and had the chance to taste the products.",
+      "blanks": [
+        {
+          "id": "t1s2-b002",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 25,
+          "charEnd": 33,
+          "answer": "produced",
+          "accepted": []
+        },
+        {
+          "id": "t1s2-b003",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 41,
+          "charEnd": 47,
+          "answer": "region",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "audio": "audio/t1s2/005.mp3",
+      "start": 101.21,
+      "end": 111.8,
+      "text": "The theme park trip had to be cancelled, but we all had a great time on the final boat trip down the river – that was the real highlight.",
+      "blanks": [
+        {
+          "id": "t1s2-b004",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 4,
+          "charEnd": 14,
+          "answer": "theme park",
+          "accepted": []
+        },
+        {
+          "id": "t1s2-b005",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 82,
+          "charEnd": 91,
+          "answer": "boat trip",
+          "accepted": []
+        },
+        {
+          "id": "t1s2-b006",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 127,
+          "charEnd": 136,
+          "answer": "highlight",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "audio": "audio/t1s2/006.mp3",
+      "start": 111.8,
+      "end": 119.94,
+      "text": "This is a special year for the Association because it's 25 years since we were founded.",
+      "blanks": [
+        {
+          "id": "t1s2-b007",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 79,
+          "charEnd": 86,
+          "answer": "founded",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "audio": "audio/t1s2/007.mp3",
+      "start": 119.94,
+      "end": 126.61,
+      "text": "In Malatte, they're planning to mark this by building a footbridge in the municipal park.",
+      "blanks": [
+        {
+          "id": "t1s2-b008",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 56,
+          "charEnd": 66,
+          "answer": "footbridge",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "audio": "audio/t1s2/008.mp3",
+      "start": 126.61,
+      "end": 134.96,
+      "text": "We've been discussing what to do here and we've decided to plant a poplar tree in the museum gardens.",
+      "blanks": []
+    },
+    {
+      "index": 9,
+      "audio": "audio/t1s2/009.mp3",
+      "start": 134.96,
+      "end": 142.25,
+      "text": "We considered buying a garden seat to put there, but the authorities weren't happy with that idea.",
+      "blanks": [
+        {
+          "id": "t1s2-b009",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 57,
+          "charEnd": 68,
+          "answer": "authorities",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "audio": "audio/t1s2/010.mp3",
+      "start": 142.25,
+      "end": 148.99,
+      "text": "In terms of fundraising to support our activities, we've done very well.",
+      "blanks": []
+    },
+    {
+      "index": 11,
+      "audio": "audio/t1s2/011.mp3",
+      "start": 148.99,
+      "end": 154.83,
+      "text": "Our pancake evening was well attended and made record profits.",
+      "blanks": [
+        {
+          "id": "t1s2-b010",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 24,
+          "charEnd": 37,
+          "answer": "well attended",
+          "accepted": []
+        },
+        {
+          "id": "t1s2-b011",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 47,
+          "charEnd": 61,
+          "answer": "record profits",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "audio": "audio/t1s2/012.mp3",
+      "start": 154.83,
+      "end": 161.69,
+      "text": "And everyone enjoyed the demonstration of French cookery, which was nearly as successful.",
+      "blanks": [
+        {
+          "id": "t1s2-b012",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 25,
+          "charEnd": 38,
+          "answer": "demonstration",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "audio": "audio/t1s2/013.mp3",
+      "start": 161.69,
+      "end": 170.47,
+      "text": "Numbers for our film show were limited because of the venue so we're looking for somewhere bigger next year.",
+      "blanks": [
+        {
+          "id": "t1s2-b013",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 54,
+          "charEnd": 59,
+          "answer": "venue",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "audio": "audio/t1s2/014.mp3",
+      "start": 170.47,
+      "end": 181.17,
+      "text": "We're looking forward to welcoming our French visitors here next week, and I know that many of you here will be hosting individuals or families.",
+      "blanks": [
+        {
+          "id": "t1s2-b014",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 6,
+          "charEnd": 24,
+          "answer": "looking forward to",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "audio": "audio/t1s2/015.mp3",
+      "start": 181.17,
+      "end": 186.98,
+      "text": "The coach from France will arrive at 5 pm on Friday.",
+      "blanks": [
+        {
+          "id": "t1s2-b015",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 4,
+          "charEnd": 9,
+          "answer": "coach",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "audio": "audio/t1s2/016.mp3",
+      "start": 186.98,
+      "end": 197.41,
+      "text": "Don't try to do too much that first evening as they'll be tired, so have dinner in the house or garden rather than eating out.",
+      "blanks": [
+        {
+          "id": "t1s2-b016",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 115,
+          "charEnd": 125,
+          "answer": "eating out",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "audio": "audio/t1s2/017.mp3",
+      "start": 197.41,
+      "end": 203.59,
+      "text": "The weather looks as if it'll be OK so you might like to plan a barbecue.",
+      "blanks": [
+        {
+          "id": "t1s2-b017",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 64,
+          "charEnd": 72,
+          "answer": "barbecue",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "audio": "audio/t1s2/018.mp3",
+      "start": 203.59,
+      "end": 211.64,
+      "text": "Then the next morning's market day in town, and that's always a good place to stroll round.",
+      "blanks": []
+    },
+    {
+      "index": 19,
+      "audio": "audio/t1s2/019.mp3",
+      "start": 211.64,
+      "end": 224.13,
+      "text": "On Saturday evening, we'll all meet up at the football club, where once again we'll have Toby Sharp and his band performing English and Scottish country songs.",
+      "blanks": [
+        {
+          "id": "t1s2-b018",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 31,
+          "charEnd": 38,
+          "answer": "meet up",
+          "accepted": []
+        },
+        {
+          "id": "t1s2-b019",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 46,
+          "charEnd": 59,
+          "answer": "football club",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "audio": "audio/t1s2/020.mp3",
+      "start": 224.13,
+      "end": 233.48,
+      "text": "Toby will already be well known to many of you as last year he organized our special quiz night and presented the prizes.",
+      "blanks": [
+        {
+          "id": "t1s2-b020",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 85,
+          "charEnd": 95,
+          "answer": "quiz night",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "audio": "audio/t1s2/021.mp3",
+      "start": 275.92,
+      "end": 281.03,
+      "text": "Now on Sunday, we'll be taking our visitors to Farley House.",
+      "blanks": []
+    },
+    {
+      "index": 22,
+      "audio": "audio/t1s2/022.mp3",
+      "start": 281.03,
+      "end": 286.03,
+      "text": "You may not all be familiar with it, so here's a map to help you.",
+      "blanks": [
+        {
+          "id": "t1s2-b021",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 19,
+          "charEnd": 32,
+          "answer": "familiar with",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "audio": "audio/t1s2/023.mp3",
+      "start": 286.03,
+      "end": 289.74,
+      "text": "You can see the car park at the bottom of the map.",
+      "blanks": [
+        {
+          "id": "t1s2-b022",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 16,
+          "charEnd": 24,
+          "answer": "car park",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "audio": "audio/t1s2/024.mp3",
+      "start": 289.74,
+      "end": 301.03,
+      "text": "There's an excellent farm shop in the grounds where our visitors can buy local produce – it's in the old stables, which is the first building you come to.",
+      "blanks": [
+        {
+          "id": "t1s2-b023",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 21,
+          "charEnd": 30,
+          "answer": "farm shop",
+          "accepted": []
+        },
+        {
+          "id": "t1s2-b024",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 73,
+          "charEnd": 86,
+          "answer": "local produce",
+          "accepted": []
+        },
+        {
+          "id": "t1s2-b025",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 105,
+          "charEnd": 112,
+          "answer": "stables",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "audio": "audio/t1s2/025.mp3",
+      "start": 301.03,
+      "end": 307.3,
+      "text": "They're built round a courtyard, and the shop's in the far corner on the left.",
+      "blanks": [
+        {
+          "id": "t1s2-b026",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 22,
+          "charEnd": 31,
+          "answer": "courtyard",
+          "accepted": []
+        },
+        {
+          "id": "t1s2-b027",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 55,
+          "charEnd": 65,
+          "answer": "far corner",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "audio": "audio/t1s2/026.mp3",
+      "start": 307.3,
+      "end": 312.01,
+      "text": "There's also a small café on the right as you go in.",
+      "blanks": []
+    },
+    {
+      "index": 27,
+      "audio": "audio/t1s2/027.mp3",
+      "start": 312.01,
+      "end": 318.08,
+      "text": "I know that one or two of our visitors may not be all that mobile.",
+      "blanks": []
+    },
+    {
+      "index": 28,
+      "audio": "audio/t1s2/028.mp3",
+      "start": 318.08,
+      "end": 325.44,
+      "text": "The main entrance to the house has a lot of steps so you might want to use the disabled entry.",
+      "blanks": [
+        {
+          "id": "t1s2-b028",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 4,
+          "charEnd": 17,
+          "answer": "main entrance",
+          "accepted": []
+        },
+        {
+          "id": "t1s2-b029",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 79,
+          "charEnd": 93,
+          "answer": "disabled entry",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "audio": "audio/t1s2/029.mp3",
+      "start": 325.44,
+      "end": 329.96,
+      "text": "This is on the far side of the house from the car park.",
+      "blanks": []
+    },
+    {
+      "index": 30,
+      "audio": "audio/t1s2/030.mp3",
+      "start": 329.96,
+      "end": 335.4,
+      "text": "Children will probably be most interested in the adventure playground.",
+      "blanks": [
+        {
+          "id": "t1s2-b030",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 49,
+          "charEnd": 69,
+          "answer": "adventure playground",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "audio": "audio/t1s2/031.mp3",
+      "start": 335.4,
+      "end": 342.7,
+      "text": "That's at the northern end of the larger lake, in a bend on the path that leads to the lake.",
+      "blanks": [
+        {
+          "id": "t1s2-b031",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 14,
+          "charEnd": 26,
+          "answer": "northern end",
+          "accepted": []
+        },
+        {
+          "id": "t1s2-b032",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 52,
+          "charEnd": 56,
+          "answer": "bend",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "audio": "audio/t1s2/032.mp3",
+      "start": 342.7,
+      "end": 345.83,
+      "text": "There's lots for children to do there.",
+      "blanks": []
+    },
+    {
+      "index": 33,
+      "audio": "audio/t1s2/033.mp3",
+      "start": 345.83,
+      "end": 349.75,
+      "text": "There are a number of lovely gardens near the house.",
+      "blanks": []
+    },
+    {
+      "index": 34,
+      "audio": "audio/t1s2/034.mp3",
+      "start": 350.29,
+      "end": 355.37,
+      "text": "The kitchen gardens are rectangular and surrounded by a wall.",
+      "blanks": [
+        {
+          "id": "t1s2-b033",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 24,
+          "charEnd": 35,
+          "answer": "rectangular",
+          "accepted": []
+        },
+        {
+          "id": "t1s2-b034",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 40,
+          "charEnd": 53,
+          "answer": "surrounded by",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 35,
+      "audio": "audio/t1s2/035.mp3",
+      "start": 355.37,
+      "end": 360.06,
+      "text": "They're to the north-east of the house, quite near the smaller lake.",
+      "blanks": []
+    },
+    {
+      "index": 36,
+      "audio": "audio/t1s2/036.mp3",
+      "start": 360.06,
+      "end": 365.64,
+      "text": "They're still in use and have a great collection of fruit and vegetables.",
+      "blanks": []
+    },
+    {
+      "index": 37,
+      "audio": "audio/t1s2/037.mp3",
+      "start": 365.64,
+      "end": 372.08,
+      "text": "The Temple of the Four Winds is a bit more of a walk – but it's worth it.",
+      "blanks": []
+    },
+    {
+      "index": 38,
+      "audio": "audio/t1s2/038.mp3",
+      "start": 372.08,
+      "end": 379.45,
+      "text": "Take the path from the car park and go past the western sides of the stables and the house.",
+      "blanks": []
+    },
+    {
+      "index": 39,
+      "audio": "audio/t1s2/039.mp3",
+      "start": 379.45,
+      "end": 384.6,
+      "text": "Then when the path forks, take the right-hand path.",
+      "blanks": [
+        {
+          "id": "t1s2-b035",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 14,
+          "charEnd": 24,
+          "answer": "path forks",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 40,
+      "audio": "audio/t1s2/040.mp3",
+      "start": 384.6,
+      "end": 390.24,
+      "text": "Go up there with the woods on your left and the temple is right at the end.",
+      "blanks": []
+    },
+    {
+      "index": 41,
+      "audio": "audio/t1s2/041.mp3",
+      "start": 390.24,
+      "end": 393.55,
+      "text": "There are great views over the whole area.",
+      "blanks": []
+    },
+    {
+      "index": 42,
+      "audio": "audio/t1s2/042.mp3",
+      "start": 393.55,
+      "end": 395.54,
+      "text": "OK, so that's...",
+      "blanks": []
+    }
+  ]
+}

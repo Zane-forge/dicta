@@ -1,0 +1,1021 @@
+{
+  "id": "t2s3",
+  "test": 2,
+  "section": 3,
+  "title": "Section C · 讲座与报道",
+  "sentences": [
+    {
+      "index": 0,
+      "audio": "audio/t2s3/000.mp3",
+      "start": 2.19,
+      "end": 8.05,
+      "text": "My current research is mainly looking at factors like stress and how it affects our immune system.",
+      "blanks": [
+        {
+          "id": "t2s3-b001",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 84,
+          "charEnd": 97,
+          "answer": "immune system",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "audio": "audio/t2s3/001.mp3",
+      "start": 8.91,
+      "end": 15.39,
+      "text": "So the current projects that I'm quite excited about are looking at older people and factors that are important to them.",
+      "blanks": []
+    },
+    {
+      "index": 2,
+      "audio": "audio/t2s3/002.mp3",
+      "start": 16.1,
+      "end": 24.7,
+      "text": "In one project we are looking at hip fracture in older people, which is a common event and we're trying to understand the impact of depression.",
+      "blanks": [
+        {
+          "id": "t2s3-b002",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 33,
+          "charEnd": 45,
+          "answer": "hip fracture",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b003",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 118,
+          "charEnd": 131,
+          "answer": "the impact of",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "audio": "audio/t2s3/003.mp3",
+      "start": 25.69,
+      "end": 34.97,
+      "text": "Often people in hospital with a hip fracture develop depression, and these are the people that then go on to become feeble a lot more quickly than others.",
+      "blanks": [
+        {
+          "id": "t2s3-b004",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 45,
+          "charEnd": 63,
+          "answer": "develop depression",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "audio": "audio/t2s3/004.mp3",
+      "start": 35.77,
+      "end": 36.75,
+      "text": "They get infections.",
+      "blanks": []
+    },
+    {
+      "index": 5,
+      "audio": "audio/t2s3/005.mp3",
+      "start": 37.65,
+      "end": 39.65,
+      "text": "Often these infections lead to death.",
+      "blanks": [
+        {
+          "id": "t2s3-b005",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 23,
+          "charEnd": 36,
+          "answer": "lead to death",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "audio": "audio/t2s3/006.mp3",
+      "start": 40.35,
+      "end": 43.45,
+      "text": "So we're trying to slow down that progression to feebleness.",
+      "blanks": [
+        {
+          "id": "t2s3-b006",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 19,
+          "charEnd": 28,
+          "answer": "slow down",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "audio": "audio/t2s3/007.mp3",
+      "start": 44.57,
+      "end": 50.99,
+      "text": "So if we can better understand how these factors interact, then we can actually start doing something about it.",
+      "blanks": [
+        {
+          "id": "t2s3-b007",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 49,
+          "charEnd": 57,
+          "answer": "interact",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "audio": "audio/t2s3/008.mp3",
+      "start": 52.09,
+      "end": 67.21,
+      "text": "The impact that my research will have in Birmingham, first of all, is obviously for older people because these are the people that are having hip fractures and developing depression, and we're trying to improve their health and their quality of life.",
+      "blanks": [
+        {
+          "id": "t2s3-b008",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 234,
+          "charEnd": 249,
+          "answer": "quality of life",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "audio": "audio/t2s3/009.mp3",
+      "start": 68.19,
+      "end": 72.21,
+      "text": "But this isn't just a problem in Birmingham or even in the UK.",
+      "blanks": []
+    },
+    {
+      "index": 10,
+      "audio": "audio/t2s3/010.mp3",
+      "start": 72.97,
+      "end": 74.49,
+      "text": "This is a problem globally.",
+      "blanks": []
+    },
+    {
+      "index": 11,
+      "audio": "audio/t2s3/011.mp3",
+      "start": 75.59,
+      "end": 76.15,
+      "text": "People are aging.",
+      "blanks": []
+    },
+    {
+      "index": 12,
+      "audio": "audio/t2s3/012.mp3",
+      "start": 76.65,
+      "end": 85.23,
+      "text": "There's a lot more people in the older generation who are living for longer but not necessarily staying healthy for a large part of their lives.",
+      "blanks": [
+        {
+          "id": "t2s3-b009",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 96,
+          "charEnd": 111,
+          "answer": "staying healthy",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "audio": "audio/t2s3/013.mp3",
+      "start": 85.77,
+      "end": 95.51,
+      "text": "So the last part of their life can often be full of ill health, and we're trying to understand factors that can contribute to the quality of life later on.",
+      "blanks": [
+        {
+          "id": "t2s3-b010",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 112,
+          "charEnd": 125,
+          "answer": "contribute to",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "audio": "audio/t2s3/014.mp3",
+      "start": 96.39,
+      "end": 102.27,
+      "text": "I think the thing that excites me most about my research is that it feels real and relevant.",
+      "blanks": [
+        {
+          "id": "t2s3-b011",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 83,
+          "charEnd": 91,
+          "answer": "relevant",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "audio": "audio/t2s3/015.mp3",
+      "start": 102.17,
+      "end": 110.09,
+      "text": "Lots of academics are probably very excited about their research, but it might not be that relevant to those around them.",
+      "blanks": []
+    },
+    {
+      "index": 16,
+      "audio": "audio/t2s3/016.mp3",
+      "start": 110.63,
+      "end": 115.49,
+      "text": "Whereas I feel that the work I do is relevant to everyone because everyone is aging.",
+      "blanks": [
+        {
+          "id": "t2s3-b012",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 37,
+          "charEnd": 48,
+          "answer": "relevant to",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "audio": "audio/t2s3/017.mp3",
+      "start": 116.61,
+      "end": 127.19,
+      "text": "Health is an issue for everyone, regardless of their age, and what I'm trying to do is understand the factors that affect health and how we can improve the quality of life in people.",
+      "blanks": [
+        {
+          "id": "t2s3-b013",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 33,
+          "charEnd": 46,
+          "answer": "regardless of",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "audio": "audio/t2s3/018.mp3",
+      "start": 127.85,
+      "end": 131.75,
+      "text": "So that's one of the things that really excites me about it.",
+      "blanks": []
+    },
+    {
+      "index": 19,
+      "audio": "audio/t2s3/019.mp3",
+      "start": 132.51,
+      "end": 151.37,
+      "text": "One of the other things is, rather than just taking one perspective, so rather than looking at aging and health just from the perspective of the psychologist, we are now bringing together a lot of different techniques and a lot of different viewpoints to actually look at the sort of different factors affecting health.",
+      "blanks": [
+        {
+          "id": "t2s3-b014",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 170,
+          "charEnd": 187,
+          "answer": "bringing together",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b015",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 231,
+          "charEnd": 251,
+          "answer": "different viewpoints",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "audio": "audio/t2s3/020.mp3",
+      "start": 214.79,
+      "end": 217.47,
+      "text": "Americans are obsessed with celebrity chefs.",
+      "blanks": [
+        {
+          "id": "t2s3-b016",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 14,
+          "charEnd": 27,
+          "answer": "obsessed with",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "audio": "audio/t2s3/021.mp3",
+      "start": 217.47,
+      "end": 220.81,
+      "text": "We talk about them and try to eat like them.",
+      "blanks": []
+    },
+    {
+      "index": 22,
+      "audio": "audio/t2s3/022.mp3",
+      "start": 221.49,
+      "end": 225.21,
+      "text": "But could we learn something more from them than recipes and techniques?",
+      "blanks": [
+        {
+          "id": "t2s3-b017",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 49,
+          "charEnd": 71,
+          "answer": "recipes and techniques",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "audio": "audio/t2s3/023.mp3",
+      "start": 226.65,
+      "end": 235.23,
+      "text": "According to market data enterprises, Americans spend nearly 10 billion dollars a year on self-help and personal-organization products.",
+      "blanks": []
+    },
+    {
+      "index": 24,
+      "audio": "audio/t2s3/024.mp3",
+      "start": 235.61,
+      "end": 246.29,
+      "text": "The market is huge, partly because most colleges and graduate schools don't teach basic organization, but cooking schools and professional kitchens do.",
+      "blanks": [
+        {
+          "id": "t2s3-b018",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 82,
+          "charEnd": 100,
+          "answer": "basic organization",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b019",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 126,
+          "charEnd": 147,
+          "answer": "professional kitchens",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "audio": "audio/t2s3/025.mp3",
+      "start": 247.47,
+      "end": 254.15,
+      "text": "Perhaps the principles of cooking organization can be extended to help even those of us who aren't top chefs.",
+      "blanks": [
+        {
+          "id": "t2s3-b020",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 12,
+          "charEnd": 22,
+          "answer": "principles",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "audio": "audio/t2s3/026.mp3",
+      "start": 255.57,
+      "end": 261.15,
+      "text": "The system that makes kitchens function is called \"mise-en-place\", or literally \"put in place\".",
+      "blanks": []
+    },
+    {
+      "index": 27,
+      "audio": "audio/t2s3/027.mp3",
+      "start": 261.73,
+      "end": 267.21,
+      "text": "It's a French phrase that means to gather and arrange the ingredients and tools needed for cooking.",
+      "blanks": [
+        {
+          "id": "t2s3-b021",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 35,
+          "charEnd": 53,
+          "answer": "gather and arrange",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "audio": "audio/t2s3/028.mp3",
+      "start": 268.41,
+      "end": 271.81,
+      "text": "But for many professional cooks, the phrase means something deeper.",
+      "blanks": []
+    },
+    {
+      "index": 29,
+      "audio": "audio/t2s3/029.mp3",
+      "start": 272.43,
+      "end": 274.09,
+      "text": "Some cooks call it their religion.",
+      "blanks": []
+    },
+    {
+      "index": 30,
+      "audio": "audio/t2s3/030.mp3",
+      "start": 274.09,
+      "end": 283.15,
+      "text": "It helps them coordinate vast amounts of labor and material, and transforms the lives of its practitioners through focus and self-discipline.",
+      "blanks": [
+        {
+          "id": "t2s3-b022",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 25,
+          "charEnd": 40,
+          "answer": "vast amounts of",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b023",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 125,
+          "charEnd": 140,
+          "answer": "self-discipline",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "audio": "audio/t2s3/031.mp3",
+      "start": 284.51,
+      "end": 288.31,
+      "text": "Students at the culinary institute of America view it as a way of life.",
+      "blanks": [
+        {
+          "id": "t2s3-b024",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 59,
+          "charEnd": 70,
+          "answer": "way of life",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "audio": "audio/t2s3/032.mp3",
+      "start": 288.95,
+      "end": 297.69,
+      "text": "It's a way of concentrating their mind to only focus on the aspects that they need to be working on at the moment, to kind of rid themselves of distractions.",
+      "blanks": [
+        {
+          "id": "t2s3-b025",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 47,
+          "charEnd": 55,
+          "answer": "focus on",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b026",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 144,
+          "charEnd": 156,
+          "answer": "distractions",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 33,
+      "audio": "audio/t2s3/033.mp3",
+      "start": 298.63,
+      "end": 302.63,
+      "text": "And it's a habit that some students carry with them even when they're not in the kitchen.",
+      "blanks": []
+    },
+    {
+      "index": 34,
+      "audio": "audio/t2s3/034.mp3",
+      "start": 304.09,
+      "end": 305.19,
+      "text": "They mise-en-place their life.",
+      "blanks": []
+    },
+    {
+      "index": 35,
+      "audio": "audio/t2s3/035.mp3",
+      "start": 305.95,
+      "end": 307.43,
+      "text": "They set up their books for class.",
+      "blanks": [
+        {
+          "id": "t2s3-b027",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 5,
+          "charEnd": 11,
+          "answer": "set up",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 36,
+      "audio": "audio/t2s3/036.mp3",
+      "start": 307.97,
+      "end": 309.11,
+      "text": "They set up their chef whites.",
+      "blanks": []
+    },
+    {
+      "index": 37,
+      "audio": "audio/t2s3/037.mp3",
+      "start": 309.57,
+      "end": 310.47,
+      "text": "They shine their shoes.",
+      "blanks": []
+    },
+    {
+      "index": 38,
+      "audio": "audio/t2s3/038.mp3",
+      "start": 310.97,
+      "end": 314.37,
+      "text": "They know everything that they need every step of the day.",
+      "blanks": []
+    },
+    {
+      "index": 39,
+      "audio": "audio/t2s3/039.mp3",
+      "start": 315.27,
+      "end": 318.35,
+      "text": "Then how does one attain this level of organization?",
+      "blanks": [
+        {
+          "id": "t2s3-b028",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 18,
+          "charEnd": 24,
+          "answer": "attain",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 40,
+      "audio": "audio/t2s3/040.mp3",
+      "start": 319.31,
+      "end": 322.69,
+      "text": "The key to high-level organization is the mindset.",
+      "blanks": [
+        {
+          "id": "t2s3-b029",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 42,
+          "charEnd": 49,
+          "answer": "mindset",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 41,
+      "audio": "audio/t2s3/041.mp3",
+      "start": 323.63,
+      "end": 328.21,
+      "text": "Cooks can easily do six hours of preparation for a three-hour dinner shift.",
+      "blanks": []
+    },
+    {
+      "index": 42,
+      "audio": "audio/t2s3/042.mp3",
+      "start": 329.09,
+      "end": 334.91,
+      "text": "\"Mise-en-place forces cooks to account for every minute of their time and every movement.",
+      "blanks": [
+        {
+          "id": "t2s3-b030",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 31,
+          "charEnd": 42,
+          "answer": "account for",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 43,
+      "audio": "audio/t2s3/043.mp3",
+      "start": 335.95,
+      "end": 347.67,
+      "text": "Every component of one single dish is in one single corner, so their hand literally moves inches,\" explains Dwayne Lipuma, an instructor at the culinary institute of America.",
+      "blanks": []
+    },
+    {
+      "index": 44,
+      "audio": "audio/t2s3/044.mp3",
+      "start": 348.53,
+      "end": 352.73,
+      "text": "\"Once students set up their station, I should be able to cover up their eyes.",
+      "blanks": []
+    },
+    {
+      "index": 45,
+      "audio": "audio/t2s3/045.mp3",
+      "start": 352.73,
+      "end": 360.49,
+      "text": "And they should know that their knives are always here, their oil is always right here, their salt and pepper is always right here.\"",
+      "blanks": []
+    },
+    {
+      "index": 46,
+      "audio": "audio/t2s3/046.mp3",
+      "start": 360.43,
+      "end": 374.29,
+      "text": "But practiced at its highest level, mise-en-place says that time is precious, resources are precious, space is precious, your self-respect and the respect of others are precious.",
+      "blanks": [
+        {
+          "id": "t2s3-b031",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 78,
+          "charEnd": 100,
+          "answer": "resources are precious",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 47,
+      "audio": "audio/t2s3/047.mp3",
+      "start": 374.63,
+      "end": 375.61,
+      "text": "Use them wisely.",
+      "blanks": [
+        {
+          "id": "t2s3-b032",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 9,
+          "charEnd": 15,
+          "answer": "wisely",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 48,
+      "audio": "audio/t2s3/048.mp3",
+      "start": 376.51,
+      "end": 378.21,
+      "text": "Isn't that a philosophy for our time?",
+      "blanks": []
+    },
+    {
+      "index": 49,
+      "audio": "audio/t2s3/049.mp3",
+      "start": 447.21,
+      "end": 452.01,
+      "text": "Why do we stop making goals for ourselves and stop progressing in life?",
+      "blanks": []
+    },
+    {
+      "index": 50,
+      "audio": "audio/t2s3/050.mp3",
+      "start": 452.99,
+      "end": 458.89,
+      "text": "One reason is the belief that we should accept who we are and not constantly strive to improve ourselves.",
+      "blanks": [
+        {
+          "id": "t2s3-b033",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 77,
+          "charEnd": 94,
+          "answer": "strive to improve",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 51,
+      "audio": "audio/t2s3/051.mp3",
+      "start": 459.79,
+      "end": 467.87,
+      "text": "The mistake we make with this is that whilst self-acceptance is imperative, it should actually be used as the basis for growth.",
+      "blanks": [
+        {
+          "id": "t2s3-b034",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 110,
+          "charEnd": 126,
+          "answer": "basis for growth",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 52,
+      "audio": "audio/t2s3/052.mp3",
+      "start": 468.89,
+      "end": 478.09,
+      "text": "When we're not growing, learning and seeking improvements in our lives, we tend to stagnate, accepting what is, and stop believing we can be better.",
+      "blanks": [
+        {
+          "id": "t2s3-b035",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 37,
+          "charEnd": 57,
+          "answer": "seeking improvements",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 53,
+      "audio": "audio/t2s3/053.mp3",
+      "start": 479.71,
+      "end": 484.27,
+      "text": "A key tool for creating goals and progressing, is using our imagination.",
+      "blanks": [
+        {
+          "id": "t2s3-b036",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 60,
+          "charEnd": 71,
+          "answer": "imagination",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 54,
+      "audio": "audio/t2s3/054.mp3",
+      "start": 485.63,
+      "end": 496.23,
+      "text": "Yet as is so often the case, by the time we've reached midlife, we've stopped dreaming about what we want to achieve and feel quite negatively about goal setting.",
+      "blanks": [
+        {
+          "id": "t2s3-b037",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 149,
+          "charEnd": 161,
+          "answer": "goal setting",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 55,
+      "audio": "audio/t2s3/055.mp3",
+      "start": 497.35,
+      "end": 505.31,
+      "text": "Instead of feeling confidence, happiness and satisfaction from achieving our goals, we feel we are always falling short.",
+      "blanks": [
+        {
+          "id": "t2s3-b038",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 106,
+          "charEnd": 119,
+          "answer": "falling short",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 56,
+      "audio": "audio/t2s3/056.mp3",
+      "start": 506.51,
+      "end": 509.33,
+      "text": "That leads to disappointment, and we stop dreaming.",
+      "blanks": []
+    },
+    {
+      "index": 57,
+      "audio": "audio/t2s3/057.mp3",
+      "start": 510.31,
+      "end": 519.15,
+      "text": "We stop imagining the life we'd like to have or the person we'd like to be, quickly finding ourselves shattered by the pain of our reality.",
+      "blanks": [
+        {
+          "id": "t2s3-b039",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 102,
+          "charEnd": 111,
+          "answer": "shattered",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 58,
+      "audio": "audio/t2s3/058.mp3",
+      "start": 520.67,
+      "end": 527.85,
+      "text": "Up until now, unless we work in the creative industry, we've found the idea of using \"play\" a bit childish.",
+      "blanks": []
+    },
+    {
+      "index": 59,
+      "audio": "audio/t2s3/059.mp3",
+      "start": 530.75,
+      "end": 533.23,
+      "text": "In the West, we're mostly operating from our heads, the rational mind.",
+      "blanks": []
+    },
+    {
+      "index": 60,
+      "audio": "audio/t2s3/060.mp3",
+      "start": 534.17,
+      "end": 542.09,
+      "text": "But it's beginning to be better understood, because using our imagination is actually one of the most powerful things we could ever do.",
+      "blanks": [
+        {
+          "id": "t2s3-b040",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 102,
+          "charEnd": 110,
+          "answer": "powerful",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 61,
+      "audio": "audio/t2s3/061.mp3",
+      "start": 542.87,
+      "end": 552.63,
+      "text": "The problem with finding ourselves irritated for not achieving the goal is because the goal always changes and we're always adapting, whether we realize it or not.",
+      "blanks": [
+        {
+          "id": "t2s3-b041",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 124,
+          "charEnd": 132,
+          "answer": "adapting",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 62,
+      "audio": "audio/t2s3/062.mp3",
+      "start": 553.51,
+      "end": 558.05,
+      "text": "What happens, therefore, is that we end up feeling like we're never going to reach our goals.",
+      "blanks": []
+    },
+    {
+      "index": 63,
+      "audio": "audio/t2s3/063.mp3",
+      "start": 559.01,
+      "end": 565.99,
+      "text": "And herein lies one of the biggest misconceptions and reasons for failure, dissatisfaction and unhappiness.",
+      "blanks": [
+        {
+          "id": "t2s3-b042",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 35,
+          "charEnd": 49,
+          "answer": "misconceptions",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 64,
+      "audio": "audio/t2s3/064.mp3",
+      "start": 566.83,
+      "end": 570.51,
+      "text": "We measure against the goal, rather than where we've come from.",
+      "blanks": []
+    },
+    {
+      "index": 65,
+      "audio": "audio/t2s3/065.mp3",
+      "start": 571.33,
+      "end": 574.39,
+      "text": "Dan Sullivan calls this \"the gap and the gain\".",
+      "blanks": []
+    },
+    {
+      "index": 66,
+      "audio": "audio/t2s3/066.mp3",
+      "start": 575.23,
+      "end": 583.19,
+      "text": "We measure always against the goal, which we never feel we're reaching, rather than the gain, that is where we've come from.",
+      "blanks": []
+    },
+    {
+      "index": 67,
+      "audio": "audio/t2s3/067.mp3",
+      "start": 583.93,
+      "end": 589.19,
+      "text": "In measuring where we've come from, rather than where we're trying to get to, we see results.",
+      "blanks": []
+    },
+    {
+      "index": 68,
+      "audio": "audio/t2s3/068.mp3",
+      "start": 590.75,
+      "end": 593.11,
+      "text": "We see things we've taken for granted, or not noticed.",
+      "blanks": [
+        {
+          "id": "t2s3-b043",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 20,
+          "charEnd": 37,
+          "answer": "taken for granted",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 69,
+      "audio": "audio/t2s3/069.mp3",
+      "start": 593.93,
+      "end": 602.51,
+      "text": "It's a simple, yet profound change in perception, and what I love about it is the power it has to instantly shift us up a gear.",
+      "blanks": [
+        {
+          "id": "t2s3-b044",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 28,
+          "charEnd": 48,
+          "answer": "change in perception",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 70,
+      "audio": "audio/t2s3/070.mp3",
+      "start": 603.33,
+      "end": 608.71,
+      "text": "It's so, so simple, yet has an immediate, positive impact on our thinking.",
+      "blanks": [
+        {
+          "id": "t2s3-b045",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 42,
+          "charEnd": 57,
+          "answer": "positive impact",
+          "accepted": []
+        }
+      ]
+    }
+  ]
+}

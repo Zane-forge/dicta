@@ -1,0 +1,373 @@
+{
+  "id": "cet6y202606-t2-p2-q9-15",
+  "bookId": "cet6y202606",
+  "bookNumber": 202606,
+  "exam": "cet6",
+  "year": 2026,
+  "month": 6,
+  "variant": 2,
+  "materialType": "passage",
+  "test": 2,
+  "part": 2,
+  "firstQuestion": 9,
+  "lastQuestion": 15,
+  "audio": "cet6y202606/audio/cet6y202606-t2-p2.mp3",
+  "durationSec": 385.41,
+  "blocks": [
+    {
+      "kind": "choice",
+      "firstQuestion": 9,
+      "lastQuestion": 11,
+      "instruction": "Passage 1 · Questions 9–11",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 0,
+        "end": 190.08
+      },
+      "questions": [
+        {
+          "numbers": [
+            9
+          ],
+          "selectCount": 1,
+          "prompt": "What are passionate people considered likely to do in America?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Accomplish their goals."
+            },
+            {
+              "key": "B",
+              "text": "View things positively."
+            },
+            {
+              "key": "C",
+              "text": "Overstate their importance."
+            },
+            {
+              "key": "D",
+              "text": "Dominate job interviews."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 1.95,
+          "clipEnd": 16.64,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 1.95,
+              "end": 16.64
+            }
+          ],
+          "transcript": "On the whole, passionate people are thought of in a positive light and considered likely to achieve their goals.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202606",
+              "sectionId": "t2s2",
+              "sentenceIndex": 1
+            }
+          ]
+        },
+        {
+          "numbers": [
+            10
+          ],
+          "selectCount": 1,
+          "prompt": "What does a new study from Stanford show about the importance of passion in predicting achievement?",
+          "options": [
+            {
+              "key": "A",
+              "text": "It reflects a strong sense of obligation to others."
+            },
+            {
+              "key": "B",
+              "text": "It signifies a universal model of motivation."
+            },
+            {
+              "key": "C",
+              "text": "It may differ in various cultures."
+            },
+            {
+              "key": "D",
+              "text": "It may have been underestimated."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 17.53,
+          "clipEnd": 38.14,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 17.53,
+              "end": 38.14
+            }
+          ],
+          "transcript": "According to a new study from Stanford University, passion may be less important in certain cultures, and the fact that passion is often seen as a key to achievement may reflect a distinctly Western model of motivation.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202606",
+              "sectionId": "t2s2",
+              "sentenceIndex": 3
+            }
+          ]
+        },
+        {
+          "numbers": [
+            11
+          ],
+          "selectCount": 1,
+          "prompt": "What did the researchers find about the effect of passion on academic achievement for those in more collectivistic societies?",
+          "options": [
+            {
+              "key": "A",
+              "text": "It was under-investigated."
+            },
+            {
+              "key": "B",
+              "text": "It was more predictable."
+            },
+            {
+              "key": "C",
+              "text": "It was taken for granted."
+            },
+            {
+              "key": "D",
+              "text": "It was more subtle."
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "clipStart": 88.74,
+          "clipEnd": 107.98,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 88.74,
+              "end": 107.98
+            }
+          ],
+          "transcript": "The effect of passion on performance was more subtle for those in more collectivistic societies such as Colombia or Thailand.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202606",
+              "sectionId": "t2s2",
+              "sentenceIndex": 12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "firstQuestion": 12,
+      "lastQuestion": 15,
+      "instruction": "Passage 2 · Questions 12–15",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 190.08,
+        "end": 385.41
+      },
+      "questions": [
+        {
+          "numbers": [
+            12
+          ],
+          "selectCount": 1,
+          "prompt": "What does the passage say is a pattern in nature?",
+          "options": [
+            {
+              "key": "A",
+              "text": "It is any incidental happening in plants and animals or ice crystals."
+            },
+            {
+              "key": "B",
+              "text": "It is any basic physical or chemical work in designing substances."
+            },
+            {
+              "key": "C",
+              "text": "It is any symmetrical and colorful stripes or spots on organisms."
+            },
+            {
+              "key": "D",
+              "text": "It is any regularly repeated arrangement of shapes or colors."
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "clipStart": 206.87,
+          "clipEnd": 224.66,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 206.87,
+              "end": 224.66
+            }
+          ],
+          "transcript": "A pattern in nature is any regularly repeated arrangement of shapes or colors.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202606",
+              "sectionId": "t2s2",
+              "sentenceIndex": 18
+            }
+          ]
+        },
+        {
+          "numbers": [
+            13
+          ],
+          "selectCount": 1,
+          "prompt": "What gives rise to complex patterns at a larger scale?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Materials undergoing certain processes."
+            },
+            {
+              "key": "B",
+              "text": "Materials exposed to various natural forces."
+            },
+            {
+              "key": "C",
+              "text": "Materials impacted by any change of molecules."
+            },
+            {
+              "key": "D",
+              "text": "Materials going through extremely radical transformations."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 225.21,
+          "clipEnd": 254.24,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 225.21,
+              "end": 254.24
+            }
+          ],
+          "transcript": "Those changes then give rise to complex patterns at a larger scale that people can see.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202606",
+              "sectionId": "t2s2",
+              "sentenceIndex": 21
+            }
+          ]
+        },
+        {
+          "numbers": [
+            14
+          ],
+          "selectCount": 1,
+          "prompt": "What does the example of frozen crystals on a window show?",
+          "options": [
+            {
+              "key": "A",
+              "text": "The beauty of molecular clustering."
+            },
+            {
+              "key": "B",
+              "text": "The way for appreciating patterns."
+            },
+            {
+              "key": "C",
+              "text": "The creation of patterns."
+            },
+            {
+              "key": "D",
+              "text": "The factors affecting clusters."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 248.51,
+          "clipEnd": 291.9,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 248.51,
+              "end": 291.9
+            }
+          ],
+          "transcript": "If the water is freezing on a window, for example, random imperfections on the glass surface affect the stacking and create the larger pattern.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202606",
+              "sectionId": "t2s2",
+              "sentenceIndex": 27
+            }
+          ]
+        },
+        {
+          "numbers": [
+            15
+          ],
+          "selectCount": 1,
+          "prompt": "What might molecular processes produce, according to the passage?",
+          "options": [
+            {
+              "key": "A",
+              "text": "A pattern by accident."
+            },
+            {
+              "key": "B",
+              "text": "Patterns for specific purposes."
+            },
+            {
+              "key": "C",
+              "text": "Patterns with random imperfections."
+            },
+            {
+              "key": "D",
+              "text": "A pattern with artificial intervention."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 282.28,
+          "clipEnd": 304.14,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 282.28,
+              "end": 304.14
+            }
+          ],
+          "transcript": "The molecular processes involved are simple enough that they might generate a pattern by coincidence.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202606",
+              "sectionId": "t2s2",
+              "sentenceIndex": 29
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

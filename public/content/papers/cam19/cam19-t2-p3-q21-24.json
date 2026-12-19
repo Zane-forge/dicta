@@ -1,0 +1,137 @@
+{
+  "id": "cam19-t2-p3-q21-24",
+  "bookId": "cam19",
+  "bookNumber": 19,
+  "test": 2,
+  "part": 3,
+  "firstQuestion": 21,
+  "lastQuestion": 24,
+  "audio": "cam19/audio/cam19-t2-p3.mp3",
+  "durationSec": 410.78,
+  "blocks": [
+    {
+      "kind": "choice",
+      "firstQuestion": 21,
+      "lastQuestion": 24,
+      "instruction": "Choose the correct letter, A, B or C.",
+      "questions": [
+        {
+          "numbers": [
+            21
+          ],
+          "selectCount": 1,
+          "prompt": "At first, Don thought the topic of recycling footwear might be too",
+          "options": [
+            {
+              "key": "A",
+              "text": "limited in scope."
+            },
+            {
+              "key": "B",
+              "text": "hard to research."
+            },
+            {
+              "key": "C",
+              "text": "boring for listeners."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 65.65,
+          "clipEnd": 74.03,
+          "transcript": "perhaps there isn't enough to say about it",
+          "trapDetail": "'not enough to say about it' = 'limited in scope' (A).",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            22
+          ],
+          "selectCount": 1,
+          "prompt": "When discussing trainers, Bella and Don disagree about",
+          "options": [
+            {
+              "key": "A",
+              "text": "how popular they are among young people."
+            },
+            {
+              "key": "B",
+              "text": "how suitable they are for school."
+            },
+            {
+              "key": "C",
+              "text": "how quickly they wear out."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 103.53,
+          "clipEnd": 108.83,
+          "transcript": "don't they look a bit casual for school uniform? I don't think they're right for that",
+          "trapDetail": "'look too casual for school uniform / not right for that' = 'how suitable they are for school' (B).",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            23
+          ],
+          "selectCount": 1,
+          "prompt": "Bella says that she sometimes recycles shoes because",
+          "options": [
+            {
+              "key": "A",
+              "text": "they no longer fit."
+            },
+            {
+              "key": "B",
+              "text": "she no longer likes them."
+            },
+            {
+              "key": "C",
+              "text": "they are no longer in fashion."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 126.23,
+          "clipEnd": 136.49,
+          "transcript": "haven't gone out of fashion and still fit, just because they don't look great on me any more",
+          "trapDetail": "Reject fit (A) and fashion (C); reason is 'they don't look great on me' = 'no longer likes them' (B).",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            24
+          ],
+          "selectCount": 1,
+          "prompt": "What did the article say that confused Don?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Public consumption of footwear has risen."
+            },
+            {
+              "key": "B",
+              "text": "Less footwear is recycled now than in the past."
+            },
+            {
+              "key": "C",
+              "text": "People dispose of more footwear than they used to."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 148.88,
+          "clipEnd": 161.73,
+          "transcript": "amount of recycled footwear has fallen: it's 6 percent now compared to a previous level of 11 percent. That doesn't seem to make sense",
+          "trapDetail": "'amount recycled has fallen from 11% to 6%... doesn't make sense' = 'Less footwear is recycled now' (B).",
+          "distractors": []
+        }
+      ]
+    }
+  ]
+}

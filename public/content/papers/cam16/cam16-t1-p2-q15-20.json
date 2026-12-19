@@ -1,0 +1,96 @@
+{
+  "id": "cam16-t1-p2-q15-20",
+  "bookId": "cam16",
+  "bookNumber": 16,
+  "test": 1,
+  "part": 2,
+  "firstQuestion": 15,
+  "lastQuestion": 20,
+  "audio": "cam16/audio/cam16-t1-p2.mp3",
+  "durationSec": 417.36,
+  "blocks": [
+    {
+      "kind": "map",
+      "firstQuestion": 15,
+      "lastQuestion": 20,
+      "instruction": "Label the map below. Write the correct letter, A–J, next to Questions 15–20.",
+      "mapTitle": "Plan of Stevenson’s site",
+      "image": "cam16/maps/cam16-t1-p2-q15-20.jpg",
+      "letterRange": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "I",
+        "J"
+      ],
+      "questions": [
+        {
+          "number": 15,
+          "prompt": "coffee room",
+          "answer": "H",
+          "clipStart": 254.59,
+          "clipEnd": 272.09,
+          "transcript": "entrance to the coffee room. This looks out onto the main road on one side, and some trees on the other",
+          "trapDetail": "Facing end of corridor, between main road and trees = 'H'.",
+          "distractors": []
+        },
+        {
+          "number": 16,
+          "prompt": "warehouse",
+          "answer": "C",
+          "clipStart": 285.95,
+          "clipEnd": 292.99,
+          "transcript": "crossing to the far side of the courtyard, and then the door is on your right",
+          "trapDetail": "Far side of courtyard accessed by lorries = 'C'.",
+          "distractors": []
+        },
+        {
+          "number": 17,
+          "prompt": "staff canteen",
+          "answer": "G",
+          "clipStart": 293.52,
+          "clipEnd": 299.86,
+          "transcript": "staff canteen. This is right next to reception",
+          "trapDetail": "Right next to reception = 'G'.",
+          "distractors": []
+        },
+        {
+          "number": 18,
+          "prompt": "meeting room",
+          "answer": "B",
+          "clipStart": 317.64,
+          "clipEnd": 337.38,
+          "transcript": "corridor to the left of the courtyard... meeting room is the last one on the right",
+          "trapDetail": "End of corridor left of courtyard, last room on right = 'B'.",
+          "distractors": []
+        },
+        {
+          "number": 19,
+          "prompt": "human resources",
+          "answer": "I",
+          "clipStart": 341.93,
+          "clipEnd": 359.91,
+          "transcript": "corridor from reception, and it's the second room you come to. It looks out onto the main road",
+          "trapDetail": "Second room on left corridor facing main road = 'I'.",
+          "distractors": []
+        },
+        {
+          "number": 20,
+          "prompt": "boardroom",
+          "answer": "A",
+          "clipStart": 364.69,
+          "clipEnd": 372.57,
+          "transcript": "Go along the corridor past the courtyard, right to the end. The boardroom is on the left, next to the factory",
+          "trapDetail": "End of corridor on left, next to factory = 'A'.",
+          "distractors": []
+        }
+      ]
+    }
+  ],
+  "audioStartSec": 233.86
+}

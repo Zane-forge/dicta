@@ -1,0 +1,545 @@
+{
+  "id": "t1s2",
+  "test": 1,
+  "section": 2,
+  "title": "What is the maximum number of people who can stand on eac...",
+  "sentences": [
+    {
+      "index": 0,
+      "audio": "audio/t1s2/000.mp3",
+      "start": 58.72,
+      "end": 69.29,
+      "text": "So, hello everyone. My name's Lou Miller and I'm going to be your tour guide today as we take this fantastic boat trip around the Tasmanian coast.",
+      "blanks": [
+        {
+          "id": "t1s2-b001",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 66,
+          "charEnd": 76,
+          "answer": "tour guide",
+          "accepted": []
+        },
+        {
+          "id": "t1s2-b002",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 109,
+          "charEnd": 118,
+          "answer": "boat trip",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "audio": "audio/t1s2/001.mp3",
+      "start": 69.29,
+      "end": 74.47,
+      "text": "Before we set off, I just want to tell you a few things about our journey.",
+      "blanks": [
+        {
+          "id": "t1s2-b003",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 10,
+          "charEnd": 17,
+          "answer": "set off",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "audio": "audio/t1s2/002.mp3",
+      "start": 74.47,
+      "end": 77.42,
+      "text": "Our boats aren't huge as you can see.",
+      "blanks": []
+    },
+    {
+      "index": 3,
+      "audio": "audio/t1s2/003.mp3",
+      "start": 77.78,
+      "end": 88.88,
+      "text": "We already have three staff members on board and on top of that, we can transport a further fifteen people – that's you – around the coastline.",
+      "blanks": [
+        {
+          "id": "t1s2-b004",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 36,
+          "charEnd": 44,
+          "answer": "on board",
+          "accepted": []
+        },
+        {
+          "id": "t1s2-b005",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 72,
+          "charEnd": 81,
+          "answer": "transport",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "audio": "audio/t1s2/004.mp3",
+      "start": 88.88,
+      "end": 99.95,
+      "text": "But please note if there are more than nine people on either side of the boat, we'll move some of you over, otherwise all eighteen of us will end up in the sea!",
+      "blanks": []
+    },
+    {
+      "index": 5,
+      "audio": "audio/t1s2/005.mp3",
+      "start": 99.95,
+      "end": 103.36,
+      "text": "We've recently upgraded all our boats.",
+      "blanks": [
+        {
+          "id": "t1s2-b006",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 15,
+          "charEnd": 23,
+          "answer": "upgraded",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "audio": "audio/t1s2/006.mp3",
+      "start": 103.36,
+      "end": 116.01,
+      "text": "They used to be jet black, but our new ones now have these comfortable dark red seats and a light-green exterior in order to stand out from others and help promote our company.",
+      "blanks": [
+        {
+          "id": "t1s2-b007",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 16,
+          "charEnd": 25,
+          "answer": "jet black",
+          "accepted": []
+        },
+        {
+          "id": "t1s2-b008",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 104,
+          "charEnd": 112,
+          "answer": "exterior",
+          "accepted": []
+        },
+        {
+          "id": "t1s2-b009",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 125,
+          "charEnd": 134,
+          "answer": "stand out",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "audio": "audio/t1s2/007.mp3",
+      "start": 116.01,
+      "end": 120.46,
+      "text": "This gives our boats a rather unique appearance, don't you think?",
+      "blanks": []
+    },
+    {
+      "index": 8,
+      "audio": "audio/t1s2/008.mp3",
+      "start": 120.46,
+      "end": 126.05,
+      "text": "We offer you a free lunchbox during the trip and we have three types.",
+      "blanks": []
+    },
+    {
+      "index": 9,
+      "audio": "audio/t1s2/009.mp3",
+      "start": 126.05,
+      "end": 130.67,
+      "text": "Lunchbox 1 contains ham and tomato sandwiches.",
+      "blanks": []
+    },
+    {
+      "index": 10,
+      "audio": "audio/t1s2/010.mp3",
+      "start": 130.67,
+      "end": 140.76,
+      "text": "Lunchbox 2 contains a cheddar cheese roll and Lunchbox 3 is salad-based and also contains eggs and tuna.",
+      "blanks": []
+    },
+    {
+      "index": 11,
+      "audio": "audio/t1s2/011.mp3",
+      "start": 140.76,
+      "end": 146.67,
+      "text": "All three lunchboxes also have a packet of crisps and chocolate bar inside.",
+      "blanks": [
+        {
+          "id": "t1s2-b010",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 33,
+          "charEnd": 49,
+          "answer": "packet of crisps",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "audio": "audio/t1s2/012.mp3",
+      "start": 146.67,
+      "end": 151.01,
+      "text": "Please let staff know which lunchbox you prefer.",
+      "blanks": []
+    },
+    {
+      "index": 13,
+      "audio": "audio/t1s2/013.mp3",
+      "start": 151.01,
+      "end": 156.5,
+      "text": "I'm sure I don't have to ask you not to throw anything into the sea.",
+      "blanks": []
+    },
+    {
+      "index": 14,
+      "audio": "audio/t1s2/014.mp3",
+      "start": 156.5,
+      "end": 168.02,
+      "text": "We don't have any bins to put litter in, but Jess, myself or Ray, our other guide, will collect it from you after lunch and put it all in a large plastic sack.",
+      "blanks": [
+        {
+          "id": "t1s2-b011",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 30,
+          "charEnd": 36,
+          "answer": "litter",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "audio": "audio/t1s2/015.mp3",
+      "start": 215.31,
+      "end": 223.66,
+      "text": "The engine on the boat makes quite a lot of noise so before we head off, let me tell you a few things about what you're going to see.",
+      "blanks": [
+        {
+          "id": "t1s2-b012",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 4,
+          "charEnd": 10,
+          "answer": "engine",
+          "accepted": []
+        },
+        {
+          "id": "t1s2-b013",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 63,
+          "charEnd": 71,
+          "answer": "head off",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "audio": "audio/t1s2/016.mp3",
+      "start": 223.66,
+      "end": 231.92,
+      "text": "This area is famous for its ancient lighthouse, which you'll see from the boat as we turn past the first little island.",
+      "blanks": [
+        {
+          "id": "t1s2-b014",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 28,
+          "charEnd": 46,
+          "answer": "ancient lighthouse",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "audio": "audio/t1s2/017.mp3",
+      "start": 231.92,
+      "end": 240.61,
+      "text": "It was built in 1838 to protect sailors as a number of shipwrecks had led to significant loss of life.",
+      "blanks": [
+        {
+          "id": "t1s2-b015",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 55,
+          "charEnd": 65,
+          "answer": "shipwrecks",
+          "accepted": []
+        },
+        {
+          "id": "t1s2-b016",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 89,
+          "charEnd": 101,
+          "answer": "loss of life",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "audio": "audio/t1s2/018.mp3",
+      "start": 240.61,
+      "end": 248.36,
+      "text": "The construction itself was complicated as some of the original drawings kept by the local council show.",
+      "blanks": [
+        {
+          "id": "t1s2-b017",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 55,
+          "charEnd": 72,
+          "answer": "original drawings",
+          "accepted": []
+        },
+        {
+          "id": "t1s2-b018",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 85,
+          "charEnd": 98,
+          "answer": "local council",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "audio": "audio/t1s2/019.mp3",
+      "start": 248.36,
+      "end": 253.46,
+      "text": "It sits right on top of the cliffs in a very isolated spot.",
+      "blanks": [
+        {
+          "id": "t1s2-b019",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 45,
+          "charEnd": 58,
+          "answer": "isolated spot",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "audio": "audio/t1s2/020.mp3",
+      "start": 253.46,
+      "end": 266.47,
+      "text": "In the nineteenth century there were many jobs there, such as polishing the brass lamps, chopping firewood and cleaning windows, that kept lighthouse keepers busy.",
+      "blanks": []
+    },
+    {
+      "index": 21,
+      "audio": "audio/t1s2/021.mp3",
+      "start": 266.47,
+      "end": 277.46,
+      "text": "These workers were mainly prison convicts until the middle of that century when ordinary families willing to live in such circumstances took over.",
+      "blanks": [
+        {
+          "id": "t1s2-b020",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 136,
+          "charEnd": 145,
+          "answer": "took over",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "audio": "audio/t1s2/022.mp3",
+      "start": 277.46,
+      "end": 281.76,
+      "text": "Some of you have asked me what creatures we can expect to see.",
+      "blanks": []
+    },
+    {
+      "index": 23,
+      "audio": "audio/t1s2/023.mp3",
+      "start": 282.18,
+      "end": 299.15,
+      "text": "I know everyone loves the penguins, but they're very shy and, unfortunately, tend to hide from passing boats, but you might see birds in the distance, such as sea eagles, flying around the cliff edges where they nest.",
+      "blanks": [
+        {
+          "id": "t1s2-b021",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 134,
+          "charEnd": 149,
+          "answer": "in the distance",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "audio": "audio/t1s2/024.mp3",
+      "start": 299.15,
+      "end": 307.66,
+      "text": "When we get to the rocky area inhabited by fur seals, we'll stop and watch them swimming around the coast.",
+      "blanks": [
+        {
+          "id": "t1s2-b022",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 30,
+          "charEnd": 42,
+          "answer": "inhabited by",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "audio": "audio/t1s2/025.mp3",
+      "start": 307.66,
+      "end": 313.58,
+      "text": "They're inquisitive creatures so don't be surprised if one pops up right in front of you.",
+      "blanks": [
+        {
+          "id": "t1s2-b023",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 59,
+          "charEnd": 66,
+          "answer": "pops up",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "audio": "audio/t1s2/026.mp3",
+      "start": 314.15,
+      "end": 322.18,
+      "text": "Their predators, orca whales, hunt along the coastline too, but spotting one of these is rare.",
+      "blanks": [
+        {
+          "id": "t1s2-b024",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 6,
+          "charEnd": 15,
+          "answer": "predators",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "audio": "audio/t1s2/027.mp3",
+      "start": 322.18,
+      "end": 330.64,
+      "text": "Dolphins, on the other hand, can sometimes approach on their own or in groups as they ride the waves beside us.",
+      "blanks": []
+    },
+    {
+      "index": 28,
+      "audio": "audio/t1s2/028.mp3",
+      "start": 330.64,
+      "end": 334.25,
+      "text": "Lastly, I want to mention the caves.",
+      "blanks": []
+    },
+    {
+      "index": 29,
+      "audio": "audio/t1s2/029.mp3",
+      "start": 334.25,
+      "end": 342.84,
+      "text": "Tasmania is famous for its caves and the ones we'll pass by are so amazing that people are lost for words when they see them.",
+      "blanks": [
+        {
+          "id": "t1s2-b025",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 91,
+          "charEnd": 105,
+          "answer": "lost for words",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "audio": "audio/t1s2/030.mp3",
+      "start": 343.22,
+      "end": 358.43,
+      "text": "They can only be approached by sea, but if you feel that you want to see more than we're able to show you, then you can take a kayak into the area on another day and one of our staff will give you more information on that.",
+      "blanks": [
+        {
+          "id": "t1s2-b026",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 28,
+          "charEnd": 34,
+          "answer": "by sea",
+          "accepted": []
+        },
+        {
+          "id": "t1s2-b027",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 127,
+          "charEnd": 132,
+          "answer": "kayak",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "audio": "audio/t1s2/031.mp3",
+      "start": 358.43,
+      "end": 372.98,
+      "text": "What we'll do is to go through a narrow channel, past some incredible rock formations and from there we'll be able to see the openings to the caves, and at that point we'll talk to you about what lies beyond.",
+      "blanks": [
+        {
+          "id": "t1s2-b028",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 33,
+          "charEnd": 47,
+          "answer": "narrow channel",
+          "accepted": []
+        },
+        {
+          "id": "t1s2-b029",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 70,
+          "charEnd": 85,
+          "answer": "rock formations",
+          "accepted": []
+        }
+      ]
+    }
+  ]
+}

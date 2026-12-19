@@ -1,0 +1,610 @@
+{
+  "id": "t3s2",
+  "test": 3,
+  "section": 2,
+  "title": "Festival workshop",
+  "sentences": [
+    {
+      "index": 0,
+      "audio": "audio/t3s2/000.mp3",
+      "start": 54.28,
+      "end": 62.73,
+      "text": "The children's book festival is coming up again soon and here to tell us all about it is the festival's organiser, Jenny Morgan.",
+      "blanks": [
+        {
+          "id": "t3s2-b001",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 15,
+          "charEnd": 28,
+          "answer": "book festival",
+          "accepted": []
+        },
+        {
+          "id": "t3s2-b002",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 32,
+          "charEnd": 41,
+          "answer": "coming up",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "audio": "audio/t3s2/001.mp3",
+      "start": 62.73,
+      "end": 65.6,
+      "text": "So tell us what we can expect this year, Jenny.",
+      "blanks": []
+    },
+    {
+      "index": 2,
+      "audio": "audio/t3s2/002.mp3",
+      "start": 66.14,
+      "end": 77.08,
+      "text": "Well, as usual we've got five days of action-packed exciting events for children, with writers coming from all over the country getting involved.",
+      "blanks": [
+        {
+          "id": "t3s2-b003",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 128,
+          "charEnd": 144,
+          "answer": "getting involved",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "audio": "audio/t3s2/003.mp3",
+      "start": 77.08,
+      "end": 85.66,
+      "text": "Just to give you an idea of what's on offer in the workshops, first of all, there's a very special event called Superheroes.",
+      "blanks": [
+        {
+          "id": "t3s2-b004",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 35,
+          "charEnd": 43,
+          "answer": "on offer",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "audio": "audio/t3s2/004.mp3",
+      "start": 85.66,
+      "end": 95.52,
+      "text": "This is a chance for deaf children to share their reading experiences with author Madeleine Gordon, who is herself hearing impaired.",
+      "blanks": [
+        {
+          "id": "t3s2-b005",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 50,
+          "charEnd": 69,
+          "answer": "reading experiences",
+          "accepted": []
+        },
+        {
+          "id": "t3s2-b006",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 115,
+          "charEnd": 131,
+          "answer": "hearing impaired",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "audio": "audio/t3s2/005.mp3",
+      "start": 95.52,
+      "end": 102.24,
+      "text": "'Just do it' is a practical workshop led by the well-known illustrator Mark Keane.",
+      "blanks": [
+        {
+          "id": "t3s2-b007",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 18,
+          "charEnd": 36,
+          "answer": "practical workshop",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "audio": "audio/t3s2/006.mp3",
+      "start": 102.24,
+      "end": 111.68,
+      "text": "He'll take participants on a magical journey to faraway lands with an opportunity for aspiring actors to do some role play.",
+      "blanks": [
+        {
+          "id": "t3s2-b008",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 11,
+          "charEnd": 23,
+          "answer": "participants",
+          "accepted": []
+        },
+        {
+          "id": "t3s2-b009",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 113,
+          "charEnd": 122,
+          "answer": "role play",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "audio": "audio/t3s2/007.mp3",
+      "start": 111.68,
+      "end": 119.81,
+      "text": "'Count on me' is an inspiring and entertaining look at the issues of friendship for 13–14-year-olds.",
+      "blanks": []
+    },
+    {
+      "index": 8,
+      "audio": "audio/t3s2/008.mp3",
+      "start": 119.81,
+      "end": 128.6,
+      "text": "It looks at some of the friendships described in popular books and asks participants to compare these with their own experiences.",
+      "blanks": []
+    },
+    {
+      "index": 9,
+      "audio": "audio/t3s2/009.mp3",
+      "start": 128.6,
+      "end": 134.72,
+      "text": "'Speak up' is part of a series of workshops on the subject of mental health.",
+      "blanks": [
+        {
+          "id": "t3s2-b010",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 62,
+          "charEnd": 75,
+          "answer": "mental health",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "audio": "audio/t3s2/010.mp3",
+      "start": 134.72,
+      "end": 143.54,
+      "text": "This is a creative writing workshop encouraging children to describe situations where young people experience loneliness.",
+      "blanks": [
+        {
+          "id": "t3s2-b011",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 10,
+          "charEnd": 26,
+          "answer": "creative writing",
+          "accepted": []
+        },
+        {
+          "id": "t3s2-b012",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 110,
+          "charEnd": 120,
+          "answer": "loneliness",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "audio": "audio/t3s2/011.mp3",
+      "start": 143.54,
+      "end": 150.73,
+      "text": "A recent survey revealed that children can be lonely even when they're at home with their families.",
+      "blanks": [
+        {
+          "id": "t3s2-b013",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 9,
+          "charEnd": 24,
+          "answer": "survey revealed",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "audio": "audio/t3s2/012.mp3",
+      "start": 150.73,
+      "end": 162.19,
+      "text": "'Jump for joy', as many of you will know, is the heart-warming, best-selling story by Nina Karan about a young girl's trip to visit her relatives in India.",
+      "blanks": []
+    },
+    {
+      "index": 13,
+      "audio": "audio/t3s2/013.mp3",
+      "start": 162.19,
+      "end": 166.52,
+      "text": "It recently received the gold medal at the Waterford Awards.",
+      "blanks": [
+        {
+          "id": "t3s2-b014",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 25,
+          "charEnd": 35,
+          "answer": "gold medal",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "audio": "audio/t3s2/014.mp3",
+      "start": 166.52,
+      "end": 172.19,
+      "text": "Nina will get children to celebrate the word 'joy' by writing a poem.",
+      "blanks": []
+    },
+    {
+      "index": 15,
+      "audio": "audio/t3s2/015.mp3",
+      "start": 172.19,
+      "end": 185.52,
+      "text": "'Sticks and stones' is the beautifully illustrated picture book for young readers about a community who organise an African-Caribbean festival to help local children learn about their Jamaican roots.",
+      "blanks": [
+        {
+          "id": "t3s2-b015",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 27,
+          "charEnd": 50,
+          "answer": "beautifully illustrated",
+          "accepted": []
+        },
+        {
+          "id": "t3s2-b016",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 51,
+          "charEnd": 63,
+          "answer": "picture book",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "audio": "audio/t3s2/016.mp3",
+      "start": 185.52,
+      "end": 191.43,
+      "text": "This will be a musical event where children will have the chance to play steel drums.",
+      "blanks": []
+    },
+    {
+      "index": 17,
+      "audio": "audio/t3s2/017.mp3",
+      "start": 191.43,
+      "end": 196.52,
+      "text": "This is bound to be very popular, so please book as soon as possible.",
+      "blanks": []
+    },
+    {
+      "index": 18,
+      "audio": "audio/t3s2/018.mp3",
+      "start": 234.33,
+      "end": 237.42,
+      "text": "Thanks Jenny. That all sounds really interesting.",
+      "blanks": []
+    },
+    {
+      "index": 19,
+      "audio": "audio/t3s2/019.mp3",
+      "start": 237.42,
+      "end": 242.92,
+      "text": "I'm just wondering if you have a favourite book you could recommend for our readers?",
+      "blanks": []
+    },
+    {
+      "index": 20,
+      "audio": "audio/t3s2/020.mp3",
+      "start": 242.92,
+      "end": 248.87,
+      "text": "It's hard to choose, but Alive and Kicking is definitely worth mentioning.",
+      "blanks": []
+    },
+    {
+      "index": 21,
+      "audio": "audio/t3s2/021.mp3",
+      "start": 248.87,
+      "end": 254.23,
+      "text": "You won't have heard of the writer as it's her first book – which is really impressive.",
+      "blanks": []
+    },
+    {
+      "index": 22,
+      "audio": "audio/t3s2/022.mp3",
+      "start": 254.23,
+      "end": 260.37,
+      "text": "It's basically the teenage diary of a boy from Somalia who comes to live in the UK.",
+      "blanks": []
+    },
+    {
+      "index": 23,
+      "audio": "audio/t3s2/023.mp3",
+      "start": 260.37,
+      "end": 269.23,
+      "text": "It deals with the serious issue of immigration and all the challenges the boy has to face at school and with the language barrier, etc.",
+      "blanks": [
+        {
+          "id": "t3s2-b017",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 35,
+          "charEnd": 46,
+          "answer": "immigration",
+          "accepted": []
+        },
+        {
+          "id": "t3s2-b018",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 113,
+          "charEnd": 129,
+          "answer": "language barrier",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "audio": "audio/t3s2/024.mp3",
+      "start": 269.23,
+      "end": 276.5,
+      "text": "Usually, books like this are quite sad, but this one actually made me cry with laughter.",
+      "blanks": [
+        {
+          "id": "t3s2-b019",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 70,
+          "charEnd": 87,
+          "answer": "cry with laughter",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "audio": "audio/t3s2/025.mp3",
+      "start": 276.5,
+      "end": 283.49,
+      "text": "On each page, there are simple but hilarious black and white stick drawings of the boy with his friends and teachers.",
+      "blanks": [
+        {
+          "id": "t3s2-b020",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 45,
+          "charEnd": 60,
+          "answer": "black and white",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "audio": "audio/t3s2/026.mp3",
+      "start": 283.49,
+      "end": 292.51,
+      "text": "At the end of each diary entry, there are new English words the boy learns each day, which may help develop some children's vocabulary.",
+      "blanks": [
+        {
+          "id": "t3s2-b021",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 19,
+          "charEnd": 30,
+          "answer": "diary entry",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "audio": "audio/t3s2/027.mp3",
+      "start": 292.51,
+      "end": 294.97,
+      "text": "I think my kids would enjoy that.",
+      "blanks": []
+    },
+    {
+      "index": 28,
+      "audio": "audio/t3s2/028.mp3",
+      "start": 294.97,
+      "end": 301.36,
+      "text": "What about any advice for parents on how to encourage their children to read more?",
+      "blanks": []
+    },
+    {
+      "index": 29,
+      "audio": "audio/t3s2/029.mp3",
+      "start": 301.36,
+      "end": 304.11,
+      "text": "Well, this is something I get asked about a lot.",
+      "blanks": []
+    },
+    {
+      "index": 30,
+      "audio": "audio/t3s2/030.mp3",
+      "start": 304.11,
+      "end": 310.1,
+      "text": "There are so many distractions for kids these days that it can be hard to find time for reading.",
+      "blanks": [
+        {
+          "id": "t3s2-b022",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 18,
+          "charEnd": 30,
+          "answer": "distractions",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "audio": "audio/t3s2/031.mp3",
+      "start": 310.1,
+      "end": 315.35,
+      "text": "One thing I'd say is to make time to sit down with your child and share books with them.",
+      "blanks": [
+        {
+          "id": "t3s2-b023",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 24,
+          "charEnd": 33,
+          "answer": "make time",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "audio": "audio/t3s2/032.mp3",
+      "start": 315.75,
+      "end": 323.34,
+      "text": "A lot of parents give up reading aloud to their children as soon as they learn to read independently, but this is a mistake.",
+      "blanks": [
+        {
+          "id": "t3s2-b024",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 25,
+          "charEnd": 38,
+          "answer": "reading aloud",
+          "accepted": []
+        },
+        {
+          "id": "t3s2-b025",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 82,
+          "charEnd": 100,
+          "answer": "read independently",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 33,
+      "audio": "audio/t3s2/033.mp3",
+      "start": 323.34,
+      "end": 328.63,
+      "text": "It's good to read more advanced books to them as it helps to develop their vocabulary.",
+      "blanks": [
+        {
+          "id": "t3s2-b026",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 61,
+          "charEnd": 85,
+          "answer": "develop their vocabulary",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 34,
+      "audio": "audio/t3s2/034.mp3",
+      "start": 328.63,
+      "end": 333.31,
+      "text": "If you don't have time for this, then let them listen to audio books.",
+      "blanks": []
+    },
+    {
+      "index": 35,
+      "audio": "audio/t3s2/035.mp3",
+      "start": 333.31,
+      "end": 337.4,
+      "text": "Often, they'll want to read books they've listened to for themselves.",
+      "blanks": []
+    },
+    {
+      "index": 36,
+      "audio": "audio/t3s2/036.mp3",
+      "start": 337.4,
+      "end": 348.09,
+      "text": "I think it's a good idea to make a mental note of the type of books your child is reading – often they just read the same genre all the time, which can get a bit boring.",
+      "blanks": [
+        {
+          "id": "t3s2-b027",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 35,
+          "charEnd": 46,
+          "answer": "mental note",
+          "accepted": []
+        },
+        {
+          "id": "t3s2-b028",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 122,
+          "charEnd": 127,
+          "answer": "genre",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 37,
+      "audio": "audio/t3s2/037.mp3",
+      "start": 348.09,
+      "end": 351.5,
+      "text": "You can introduce new authors and genres to them.",
+      "blanks": []
+    },
+    {
+      "index": 38,
+      "audio": "audio/t3s2/038.mp3",
+      "start": 351.5,
+      "end": 353.94,
+      "text": "Librarians should be able to help you with this.",
+      "blanks": [
+        {
+          "id": "t3s2-b029",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 0,
+          "charEnd": 10,
+          "answer": "Librarians",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 39,
+      "audio": "audio/t3s2/039.mp3",
+      "start": 353.94,
+      "end": 356.14,
+      "text": "Well Jenny, I think that's really useful….",
+      "blanks": []
+    }
+  ]
+}

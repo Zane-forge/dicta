@@ -1,0 +1,1153 @@
+{
+  "id": "t2s3",
+  "test": 2,
+  "section": 3,
+  "title": "Section C · 讲座与报道",
+  "sentences": [
+    {
+      "index": 0,
+      "audio": "audio/t2s3/000.mp3",
+      "start": 2.48,
+      "end": 7.64,
+      "text": "Research recently carried out by my team suggests that fish may be self-aware.",
+      "blanks": [
+        {
+          "id": "t2s3-b001",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 18,
+          "charEnd": 29,
+          "answer": "carried out",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "audio": "audio/t2s3/001.mp3",
+      "start": 8.68,
+      "end": 12.82,
+      "text": "A certain species of fish recently passed the well-known mirror test.",
+      "blanks": [
+        {
+          "id": "t2s3-b002",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 10,
+          "charEnd": 17,
+          "answer": "species",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b003",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 57,
+          "charEnd": 68,
+          "answer": "mirror test",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "audio": "audio/t2s3/002.mp3",
+      "start": 12.76,
+      "end": 17.56,
+      "text": "This is a test that demonstrates self-recognition in animals.",
+      "blanks": [
+        {
+          "id": "t2s3-b004",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 33,
+          "charEnd": 49,
+          "answer": "self-recognition",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "audio": "audio/t2s3/003.mp3",
+      "start": 18.96,
+      "end": 26.2,
+      "text": "Only a few animals, such as humans, apes, dolphins and some birds, can recognize themselves in a mirror.",
+      "blanks": [
+        {
+          "id": "t2s3-b005",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 71,
+          "charEnd": 91,
+          "answer": "recognize themselves",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "audio": "audio/t2s3/004.mp3",
+      "start": 27.0,
+      "end": 35.4,
+      "text": "And only these animals, capable of self-recognition, will attempt to remove marks placed on their skin after noticing them in the reflection.",
+      "blanks": [
+        {
+          "id": "t2s3-b006",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 69,
+          "charEnd": 81,
+          "answer": "remove marks",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b007",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 130,
+          "charEnd": 140,
+          "answer": "reflection",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "audio": "audio/t2s3/005.mp3",
+      "start": 36.94,
+      "end": 40.88,
+      "text": "This ability suggests a level of higher intelligence and awareness.",
+      "blanks": [
+        {
+          "id": "t2s3-b008",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 33,
+          "charEnd": 52,
+          "answer": "higher intelligence",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b009",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 57,
+          "charEnd": 66,
+          "answer": "awareness",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "audio": "audio/t2s3/006.mp3",
+      "start": 42.82,
+      "end": 44.88,
+      "text": "This is not shown by children until around 18 months.",
+      "blanks": []
+    },
+    {
+      "index": 7,
+      "audio": "audio/t2s3/007.mp3",
+      "start": 46.66,
+      "end": 49.7,
+      "text": "Until now, no fish has demonstrated the ability.",
+      "blanks": []
+    },
+    {
+      "index": 8,
+      "audio": "audio/t2s3/008.mp3",
+      "start": 50.3,
+      "end": 61.28,
+      "text": "But our experiments show the fish in question will scrape up against hard surfaces to remove marks placed on its body by our researchers after viewing itself in a mirror.",
+      "blanks": [
+        {
+          "id": "t2s3-b010",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 69,
+          "charEnd": 82,
+          "answer": "hard surfaces",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "audio": "audio/t2s3/009.mp3",
+      "start": 63.22,
+      "end": 72.42,
+      "text": "The behaviors we observe leave little doubt that this fish behaviorally fulfills all criteria of the mirror test as originally laid out.",
+      "blanks": [
+        {
+          "id": "t2s3-b011",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 85,
+          "charEnd": 93,
+          "answer": "criteria",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b012",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 127,
+          "charEnd": 135,
+          "answer": "laid out",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "audio": "audio/t2s3/010.mp3",
+      "start": 74.3,
+      "end": 81.7,
+      "text": "The fish in our study never attempted to remove the marks when no mirror was present or when the marks were just placed on the mirror.",
+      "blanks": []
+    },
+    {
+      "index": 11,
+      "audio": "audio/t2s3/011.mp3",
+      "start": 82.98,
+      "end": 90.32,
+      "text": "Unmarked fish also did not attempt to remove marks from themselves when interacting with a marked fish on the other side of a window.",
+      "blanks": []
+    },
+    {
+      "index": 12,
+      "audio": "audio/t2s3/012.mp3",
+      "start": 91.32,
+      "end": 103.0,
+      "text": "These results show either that fish are self-aware or that the mirror test, which is considered to be the gold standard test used to denote higher intelligence, may be flawed.",
+      "blanks": [
+        {
+          "id": "t2s3-b013",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 106,
+          "charEnd": 119,
+          "answer": "gold standard",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b014",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 168,
+          "charEnd": 174,
+          "answer": "flawed",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "audio": "audio/t2s3/013.mp3",
+      "start": 104.3,
+      "end": 116.98,
+      "text": "What is less clear is whether these behaviors should be considered as evidence that fish are self-aware, even though in the past these same behaviors have been interpreted as self-awareness in so many other animals.",
+      "blanks": [
+        {
+          "id": "t2s3-b015",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 70,
+          "charEnd": 78,
+          "answer": "evidence",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b016",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 160,
+          "charEnd": 171,
+          "answer": "interpreted",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "audio": "audio/t2s3/014.mp3",
+      "start": 118.14,
+      "end": 125.92,
+      "text": "Depending on your position, you might reject the interpretation that these behaviors in a fish satisfy passing the test at all.",
+      "blanks": []
+    },
+    {
+      "index": 15,
+      "audio": "audio/t2s3/015.mp3",
+      "start": 126.66,
+      "end": 135.06,
+      "text": "But on what objective basis can you do this when the behaviors they show are so functionally similar to those of other species that have passed the test?",
+      "blanks": [
+        {
+          "id": "t2s3-b017",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 12,
+          "charEnd": 27,
+          "answer": "objective basis",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b018",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 80,
+          "charEnd": 100,
+          "answer": "functionally similar",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "audio": "audio/t2s3/016.mp3",
+      "start": 136.3,
+      "end": 139.9,
+      "text": "Results from our research raise more questions than answers.",
+      "blanks": [
+        {
+          "id": "t2s3-b019",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 26,
+          "charEnd": 46,
+          "answer": "raise more questions",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "audio": "audio/t2s3/017.mp3",
+      "start": 139.8,
+      "end": 147.38,
+      "text": "What if self-awareness develops like an onion, building layer upon layer rather than appearing all at once?",
+      "blanks": [
+        {
+          "id": "t2s3-b020",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 95,
+          "charEnd": 106,
+          "answer": "all at once",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "audio": "audio/t2s3/018.mp3",
+      "start": 148.32,
+      "end": 155.58,
+      "text": "Perhaps in order to explore self-awareness further, we should stop looking at responses to the mirror as a decisive test.",
+      "blanks": [
+        {
+          "id": "t2s3-b021",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 107,
+          "charEnd": 120,
+          "answer": "decisive test",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "audio": "audio/t2s3/019.mp3",
+      "start": 156.34,
+      "end": 169.62,
+      "text": "Only with a richer theory of the self and a larger test battery will we be able to determine all of the various levels of self-awareness, including where exactly fish fit in.",
+      "blanks": [
+        {
+          "id": "t2s3-b022",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 83,
+          "charEnd": 92,
+          "answer": "determine",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b023",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 104,
+          "charEnd": 118,
+          "answer": "various levels",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "audio": "audio/t2s3/020.mp3",
+      "start": 233.08,
+      "end": 235.86,
+      "text": "Reading with a young child is important.",
+      "blanks": []
+    },
+    {
+      "index": 21,
+      "audio": "audio/t2s3/021.mp3",
+      "start": 236.48,
+      "end": 240.54,
+      "text": "But does it matter whether you read from an electronic book or traditional print?",
+      "blanks": [
+        {
+          "id": "t2s3-b024",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 44,
+          "charEnd": 59,
+          "answer": "electronic book",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b025",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 63,
+          "charEnd": 80,
+          "answer": "traditional print",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "audio": "audio/t2s3/022.mp3",
+      "start": 241.26,
+      "end": 245.22,
+      "text": "As any parent knows, small children are generally keen on screens.",
+      "blanks": [
+        {
+          "id": "t2s3-b026",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 50,
+          "charEnd": 57,
+          "answer": "keen on",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "audio": "audio/t2s3/023.mp3",
+      "start": 245.82,
+      "end": 264.34,
+      "text": "So the finding from a new study that very young children enjoy electronic books more than printed picture books may not come as a huge surprise — but the following additional findings might: both parents and children behaved differently when reading electronic versus printed picture books.",
+      "blanks": []
+    },
+    {
+      "index": 24,
+      "audio": "audio/t2s3/024.mp3",
+      "start": 264.94,
+      "end": 268.26,
+      "text": "And the children who read the electronic books learned more.",
+      "blanks": [
+        {
+          "id": "t2s3-b027",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 47,
+          "charEnd": 59,
+          "answer": "learned more",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "audio": "audio/t2s3/025.mp3",
+      "start": 269.78,
+      "end": 281.42,
+      "text": "Previous studies of young children have suggested that electronic books, which incorporate extra features such as dictionaries and images that depict story events, may have advantages over print.",
+      "blanks": [
+        {
+          "id": "t2s3-b028",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 79,
+          "charEnd": 105,
+          "answer": "incorporate extra features",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b029",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 168,
+          "charEnd": 188,
+          "answer": "have advantages over",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "audio": "audio/t2s3/026.mp3",
+      "start": 282.52,
+      "end": 292.31,
+      "text": "In fact, multiple studies have found that electronic books support story comprehension and vocabulary gains beyond what is provided by printed books.",
+      "blanks": [
+        {
+          "id": "t2s3-b030",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 67,
+          "charEnd": 86,
+          "answer": "story comprehension",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b031",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 91,
+          "charEnd": 107,
+          "answer": "vocabulary gains",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "audio": "audio/t2s3/027.mp3",
+      "start": 292.95,
+      "end": 303.78,
+      "text": "But there's also work suggesting that children sometimes invest less mental effort in learning from electronic books, and that parents talk less about content when sharing such books.",
+      "blanks": [
+        {
+          "id": "t2s3-b032",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 69,
+          "charEnd": 82,
+          "answer": "mental effort",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b033",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 151,
+          "charEnd": 158,
+          "answer": "content",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "audio": "audio/t2s3/028.mp3",
+      "start": 305.3,
+      "end": 312.3,
+      "text": "The study we're looking at today aims to give us a better understanding of how good electronic books are for young children.",
+      "blanks": []
+    },
+    {
+      "index": 29,
+      "audio": "audio/t2s3/029.mp3",
+      "start": 313.06,
+      "end": 319.7,
+      "text": "For this study, researchers videoed children aged 17 to 26 months reading with one of their parents.",
+      "blanks": []
+    },
+    {
+      "index": 30,
+      "audio": "audio/t2s3/030.mp3",
+      "start": 320.6,
+      "end": 330.18,
+      "text": "Each parent-child pair was randomly assigned to read either two educational electronic books or two printed books with the same content.",
+      "blanks": [
+        {
+          "id": "t2s3-b034",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 27,
+          "charEnd": 44,
+          "answer": "randomly assigned",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "audio": "audio/t2s3/031.mp3",
+      "start": 331.34,
+      "end": 338.5,
+      "text": "While the parent read the words in the printed books aloud, the electronic books had audio of voice actors reading the text.",
+      "blanks": []
+    },
+    {
+      "index": 32,
+      "audio": "audio/t2s3/032.mp3",
+      "start": 339.64,
+      "end": 347.7,
+      "text": "The researchers found that parents who read the printed books pointed more frequently to pages than parents who read the electronic books.",
+      "blanks": []
+    },
+    {
+      "index": 33,
+      "audio": "audio/t2s3/033.mp3",
+      "start": 349.78,
+      "end": 350.54,
+      "text": "But the opposite was true for the children.",
+      "blanks": []
+    },
+    {
+      "index": 34,
+      "audio": "audio/t2s3/034.mp3",
+      "start": 351.26,
+      "end": 360.04,
+      "text": "Children who read the electronic books also commented more on the content and learned more new words than the children who read printed books.",
+      "blanks": [
+        {
+          "id": "t2s3-b035",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 44,
+          "charEnd": 53,
+          "answer": "commented",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b036",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 91,
+          "charEnd": 100,
+          "answer": "new words",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 35,
+      "audio": "audio/t2s3/035.mp3",
+      "start": 360.96,
+      "end": 365.56,
+      "text": "This greater learning is ascribed to greater engagement with the electronic books.",
+      "blanks": [
+        {
+          "id": "t2s3-b037",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 25,
+          "charEnd": 36,
+          "answer": "ascribed to",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b038",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 37,
+          "charEnd": 55,
+          "answer": "greater engagement",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 36,
+      "audio": "audio/t2s3/036.mp3",
+      "start": 367.26,
+      "end": 370.84,
+      "text": "It's important to note that the electronic books in the study were simple.",
+      "blanks": []
+    },
+    {
+      "index": 37,
+      "audio": "audio/t2s3/037.mp3",
+      "start": 371.48,
+      "end": 377.74,
+      "text": "While they included background music, animation and sound effects, there were no other extra features.",
+      "blanks": [
+        {
+          "id": "t2s3-b039",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 20,
+          "charEnd": 36,
+          "answer": "background music",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b040",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 52,
+          "charEnd": 65,
+          "answer": "sound effects",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 38,
+      "audio": "audio/t2s3/038.mp3",
+      "start": 379.98,
+      "end": 385.92,
+      "text": "It's also important to note that there's research on older children, finding that electronic books don't always bolster learning.",
+      "blanks": []
+    },
+    {
+      "index": 39,
+      "audio": "audio/t2s3/039.mp3",
+      "start": 387.42,
+      "end": 389.14,
+      "text": "Parents and educators need to beware.",
+      "blanks": []
+    },
+    {
+      "index": 40,
+      "audio": "audio/t2s3/040.mp3",
+      "start": 389.98,
+      "end": 402.84,
+      "text": "Extra features in electronic books may increase children's participation with them; however, if these features don't draw attention to the educational content, they may not serve as a supportive feature.",
+      "blanks": [
+        {
+          "id": "t2s3-b041",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 59,
+          "charEnd": 72,
+          "answer": "participation",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b042",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 117,
+          "charEnd": 134,
+          "answer": "draw attention to",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b043",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 139,
+          "charEnd": 158,
+          "answer": "educational content",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 41,
+      "audio": "audio/t2s3/041.mp3",
+      "start": 472.3,
+      "end": 474.44,
+      "text": "Let me be honest with you.",
+      "blanks": []
+    },
+    {
+      "index": 42,
+      "audio": "audio/t2s3/042.mp3",
+      "start": 474.92,
+      "end": 478.92,
+      "text": "If you're living your life full of regrets, you're wasting your time.",
+      "blanks": [
+        {
+          "id": "t2s3-b044",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 27,
+          "charEnd": 42,
+          "answer": "full of regrets",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b045",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 51,
+          "charEnd": 68,
+          "answer": "wasting your time",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 43,
+      "audio": "audio/t2s3/043.mp3",
+      "start": 479.72,
+      "end": 484.34,
+      "text": "Why would you go through life regretting the very decisions that made you who you are today?",
+      "blanks": []
+    },
+    {
+      "index": 44,
+      "audio": "audio/t2s3/044.mp3",
+      "start": 484.82,
+      "end": 490.46,
+      "text": "There are plenty of unfavorable decisions we've made, but does that mean we should regret them?",
+      "blanks": [
+        {
+          "id": "t2s3-b046",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 20,
+          "charEnd": 41,
+          "answer": "unfavorable decisions",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 45,
+      "audio": "audio/t2s3/045.mp3",
+      "start": 490.9,
+      "end": 491.26,
+      "text": "No!",
+      "blanks": []
+    },
+    {
+      "index": 46,
+      "audio": "audio/t2s3/046.mp3",
+      "start": 492.34,
+      "end": 497.34,
+      "text": "I've had many moments where I sit and think about all the things I wish I could have done differently.",
+      "blanks": []
+    },
+    {
+      "index": 47,
+      "audio": "audio/t2s3/047.mp3",
+      "start": 498.06,
+      "end": 503.42,
+      "text": "However, just because things could be different, it doesn't necessarily mean they would be better.",
+      "blanks": []
+    },
+    {
+      "index": 48,
+      "audio": "audio/t2s3/048.mp3",
+      "start": 504.4,
+      "end": 510.36,
+      "text": "You don't have to continually be thinking of all your past decisions and whether or not you made the right one.",
+      "blanks": [
+        {
+          "id": "t2s3-b047",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 54,
+          "charEnd": 68,
+          "answer": "past decisions",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 49,
+      "audio": "audio/t2s3/049.mp3",
+      "start": 511.02,
+      "end": 515.68,
+      "text": "You can't go back and change anything, so what's the point in worrying about it?",
+      "blanks": [
+        {
+          "id": "t2s3-b048",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 10,
+          "charEnd": 17,
+          "answer": "go back",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b049",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 62,
+          "charEnd": 70,
+          "answer": "worrying",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 50,
+      "audio": "audio/t2s3/050.mp3",
+      "start": 516.44,
+      "end": 522.46,
+      "text": "Every single decision you've ever made, positive or negative, has made you the person you are today.",
+      "blanks": [
+        {
+          "id": "t2s3-b050",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 40,
+          "charEnd": 60,
+          "answer": "positive or negative",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 51,
+      "audio": "audio/t2s3/051.mp3",
+      "start": 523.26,
+      "end": 528.0,
+      "text": "We want to go back and change parts of our past, but what would be the benefit of that?",
+      "blanks": []
+    },
+    {
+      "index": 52,
+      "audio": "audio/t2s3/052.mp3",
+      "start": 528.6,
+      "end": 532.26,
+      "text": "We would have lost the valuable knowledge from the lessons we learned.",
+      "blanks": [
+        {
+          "id": "t2s3-b051",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 23,
+          "charEnd": 41,
+          "answer": "valuable knowledge",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 53,
+      "audio": "audio/t2s3/053.mp3",
+      "start": 533.36,
+      "end": 538.38,
+      "text": "There are reasons you make the choices you do, and that tells us about who you are.",
+      "blanks": []
+    },
+    {
+      "index": 54,
+      "audio": "audio/t2s3/054.mp3",
+      "start": 538.38,
+      "end": 543.2,
+      "text": "So when it comes to any decision in life, be unapologetically yourself.",
+      "blanks": []
+    },
+    {
+      "index": 55,
+      "audio": "audio/t2s3/055.mp3",
+      "start": 543.98,
+      "end": 547.1,
+      "text": "Because at the end of the day, it was you who made that decision.",
+      "blanks": []
+    },
+    {
+      "index": 56,
+      "audio": "audio/t2s3/056.mp3",
+      "start": 548.56,
+      "end": 555.12,
+      "text": "With less time spent focused on regrets, you'll finally have time to focus on the more essential things in life.",
+      "blanks": [
+        {
+          "id": "t2s3-b052",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 69,
+          "charEnd": 77,
+          "answer": "focus on",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b053",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 87,
+          "charEnd": 103,
+          "answer": "essential things",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 57,
+      "audio": "audio/t2s3/057.mp3",
+      "start": 556.16,
+      "end": 560.9,
+      "text": "In any situation, you grow more as a person with every decision you make.",
+      "blanks": []
+    },
+    {
+      "index": 58,
+      "audio": "audio/t2s3/058.mp3",
+      "start": 561.72,
+      "end": 566.92,
+      "text": "Life is full of lessons to learn, so we can't let regret stop us from moving forward.",
+      "blanks": [
+        {
+          "id": "t2s3-b054",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 16,
+          "charEnd": 23,
+          "answer": "lessons",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b055",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 70,
+          "charEnd": 84,
+          "answer": "moving forward",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 59,
+      "audio": "audio/t2s3/059.mp3",
+      "start": 568.38,
+      "end": 576.02,
+      "text": "We don't know if we've made the right or wrong choice until after it's already been made, so it can be easy to start regretting your decision.",
+      "blanks": []
+    },
+    {
+      "index": 60,
+      "audio": "audio/t2s3/060.mp3",
+      "start": 577.3,
+      "end": 581.78,
+      "text": "But if the decision has already been made, what's the purpose of dwelling on it?",
+      "blanks": [
+        {
+          "id": "t2s3-b056",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 65,
+          "charEnd": 76,
+          "answer": "dwelling on",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 61,
+      "audio": "audio/t2s3/061.mp3",
+      "start": 582.34,
+      "end": 583.3,
+      "text": "There isn't one.",
+      "blanks": []
+    },
+    {
+      "index": 62,
+      "audio": "audio/t2s3/062.mp3",
+      "start": 584.0,
+      "end": 585.8,
+      "text": "All you can do is move forward.",
+      "blanks": []
+    },
+    {
+      "index": 63,
+      "audio": "audio/t2s3/063.mp3",
+      "start": 586.52,
+      "end": 589.96,
+      "text": "You can't let yourself sit there and worry about every past choice.",
+      "blanks": []
+    },
+    {
+      "index": 64,
+      "audio": "audio/t2s3/064.mp3",
+      "start": 590.42,
+      "end": 591.6,
+      "text": "We aren't all perfect.",
+      "blanks": []
+    },
+    {
+      "index": 65,
+      "audio": "audio/t2s3/065.mp3",
+      "start": 593.2,
+      "end": 600.18,
+      "text": "Whenever you make a decision, there will always be a possibility for regret later, but that's how life is supposed to be.",
+      "blanks": [
+        {
+          "id": "t2s3-b057",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 53,
+          "charEnd": 64,
+          "answer": "possibility",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b058",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 69,
+          "charEnd": 75,
+          "answer": "regret",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 66,
+      "audio": "audio/t2s3/066.mp3",
+      "start": 600.8,
+      "end": 607.84,
+      "text": "You will make poor decisions in life — we all do — but it's what you do with the lessons learned that matters.",
+      "blanks": [
+        {
+          "id": "t2s3-b059",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 14,
+          "charEnd": 28,
+          "answer": "poor decisions",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b060",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 81,
+          "charEnd": 96,
+          "answer": "lessons learned",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 67,
+      "audio": "audio/t2s3/067.mp3",
+      "start": 608.86,
+      "end": 610.94,
+      "text": "Think about every decision you've ever made.",
+      "blanks": []
+    },
+    {
+      "index": 68,
+      "audio": "audio/t2s3/068.mp3",
+      "start": 611.44,
+      "end": 612.48,
+      "text": "Were they always the best?",
+      "blanks": []
+    },
+    {
+      "index": 69,
+      "audio": "audio/t2s3/069.mp3",
+      "start": 612.98,
+      "end": 613.66,
+      "text": "Of course not.",
+      "blanks": []
+    },
+    {
+      "index": 70,
+      "audio": "audio/t2s3/070.mp3",
+      "start": 614.22,
+      "end": 616.76,
+      "text": "But look at how far you've come since then.",
+      "blanks": []
+    }
+  ]
+}

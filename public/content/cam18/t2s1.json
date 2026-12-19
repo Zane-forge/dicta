@@ -1,0 +1,784 @@
+{
+  "id": "t2s1",
+  "test": 2,
+  "section": 1,
+  "title": "Benefits",
+  "sentences": [
+    {
+      "index": 0,
+      "audio": "audio/t2s1/000.mp3",
+      "start": 83.51,
+      "end": 86.51,
+      "text": "So, I understand you're interested in restaurant work?",
+      "blanks": [
+        {
+          "id": "t2s1-b001",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 38,
+          "charEnd": 53,
+          "answer": "restaurant work",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "audio": "audio/t2s1/001.mp3",
+      "start": 86.73,
+      "end": 91.62,
+      "text": "Yes. I've got a bit of experience and I can provide references.",
+      "blanks": [
+        {
+          "id": "t2s1-b002",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 44,
+          "charEnd": 62,
+          "answer": "provide references",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "audio": "audio/t2s1/002.mp3",
+      "start": 91.62,
+      "end": 101.79,
+      "text": "That's good. I can check all that later. Now, Milo's Restaurants have some vacancies at the moment. They're a really good company to work for. Lots of benefits.",
+      "blanks": [
+        {
+          "id": "t2s1-b003",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 151,
+          "charEnd": 159,
+          "answer": "benefits",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "audio": "audio/t2s1/003.mp3",
+      "start": 101.79,
+      "end": 102.85,
+      "text": "Oh right.",
+      "blanks": []
+    },
+    {
+      "index": 4,
+      "audio": "audio/t2s1/004.mp3",
+      "start": 102.85,
+      "end": 112.03,
+      "text": "Yes. They've got a very good reputation for looking after staff. For example, all employees get training – even temporary staff.",
+      "blanks": [
+        {
+          "id": "t2s1-b004",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 29,
+          "charEnd": 39,
+          "answer": "reputation",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b005",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 44,
+          "charEnd": 63,
+          "answer": "looking after staff",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b006",
+          "kind": "keypoint",
+          "questionNo": 1,
+          "charStart": 96,
+          "charEnd": 104,
+          "answer": "training",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "audio": "audio/t2s1/005.mp3",
+      "start": 112.03,
+      "end": 114.61,
+      "text": "Oh really? That's quite unusual, isn't it?",
+      "blanks": []
+    },
+    {
+      "index": 6,
+      "audio": "audio/t2s1/006.mp3",
+      "start": 114.77,
+      "end": 115.49,
+      "text": "Certainly is.",
+      "blanks": []
+    },
+    {
+      "index": 7,
+      "audio": "audio/t2s1/007.mp3",
+      "start": 115.89,
+      "end": 119.04,
+      "text": "And do staff get free uniforms too?",
+      "blanks": [
+        {
+          "id": "t2s1-b007",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 17,
+          "charEnd": 30,
+          "answer": "free uniforms",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "audio": "audio/t2s1/008.mp3",
+      "start": 119.04,
+      "end": 127.58,
+      "text": "Um... you just need to wear a white T-shirt and black trousers, it says here. So I guess not...",
+      "blanks": [
+        {
+          "id": "t2s1-b008",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 48,
+          "charEnd": 62,
+          "answer": "black trousers",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "audio": "audio/t2s1/009.mp3",
+      "start": 127.58,
+      "end": 134.39,
+      "text": "But another benefit of working for a big company like this is that you can get a discount at any of their restaurants.",
+      "blanks": [
+        {
+          "id": "t2s1-b009",
+          "kind": "keypoint",
+          "questionNo": 2,
+          "charStart": 81,
+          "charEnd": 89,
+          "answer": "discount",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "audio": "audio/t2s1/010.mp3",
+      "start": 134.93,
+      "end": 136.21,
+      "text": "Even at weekends?",
+      "blanks": []
+    },
+    {
+      "index": 11,
+      "audio": "audio/t2s1/011.mp3",
+      "start": 136.21,
+      "end": 138.57,
+      "text": "No, but you'll be working then anyway.",
+      "blanks": []
+    },
+    {
+      "index": 12,
+      "audio": "audio/t2s1/012.mp3",
+      "start": 139.09,
+      "end": 147.47,
+      "text": "Oh yes. I suppose so. Most of their restaurants are in the city centre, aren't they? So, easy to get to by bus?",
+      "blanks": [
+        {
+          "id": "t2s1-b010",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 59,
+          "charEnd": 70,
+          "answer": "city centre",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "audio": "audio/t2s1/013.mp3",
+      "start": 147.93,
+      "end": 156.09,
+      "text": "Yes. That's right. But if you have to do a late shift and finish work after midnight, the company will pay for you to get a taxi home.",
+      "blanks": [
+        {
+          "id": "t2s1-b011",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 43,
+          "charEnd": 53,
+          "answer": "late shift",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b012",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 76,
+          "charEnd": 84,
+          "answer": "midnight",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b013",
+          "kind": "keypoint",
+          "questionNo": 3,
+          "charStart": 124,
+          "charEnd": 128,
+          "answer": "taxi",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "audio": "audio/t2s1/014.mp3",
+      "start": 156.47,
+      "end": 159.41,
+      "text": "I probably won't need one. I think I'd use my bike.",
+      "blanks": []
+    },
+    {
+      "index": 15,
+      "audio": "audio/t2s1/015.mp3",
+      "start": 159.79,
+      "end": 166.52,
+      "text": "OK. Now, they do have some quite specific requirements for the kind of person they're looking for.",
+      "blanks": [
+        {
+          "id": "t2s1-b014",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 33,
+          "charEnd": 54,
+          "answer": "specific requirements",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "audio": "audio/t2s1/016.mp3",
+      "start": 166.52,
+      "end": 175.9,
+      "text": "Milo's is a young, dynamic company and they're really keen on creating a strong team. It's really important that you can fit in and get on well with everyone.",
+      "blanks": [
+        {
+          "id": "t2s1-b015",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 121,
+          "charEnd": 127,
+          "answer": "fit in",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b016",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 132,
+          "charEnd": 143,
+          "answer": "get on well",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "audio": "audio/t2s1/017.mp3",
+      "start": 176.36,
+      "end": 187.78,
+      "text": "Yeah. I've got no problem with that. It sounds good, actually. The last place I worked for was quite demanding too. We had to make sure we gave a really high level of service.",
+      "blanks": [
+        {
+          "id": "t2s1-b017",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 101,
+          "charEnd": 110,
+          "answer": "demanding",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b018",
+          "kind": "keypoint",
+          "questionNo": 4,
+          "charStart": 167,
+          "charEnd": 174,
+          "answer": "service",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "audio": "audio/t2s1/018.mp3",
+      "start": 187.78,
+      "end": 194.7,
+      "text": "That's good to hear because that will be equally important at Milo's. I know they want people who have an eye for detail.",
+      "blanks": [
+        {
+          "id": "t2s1-b019",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 106,
+          "charEnd": 120,
+          "answer": "eye for detail",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "audio": "audio/t2s1/019.mp3",
+      "start": 195.24,
+      "end": 198.3,
+      "text": "That's fine. I'm very used to working in that kind of environment.",
+      "blanks": [
+        {
+          "id": "t2s1-b020",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 54,
+          "charEnd": 65,
+          "answer": "environment",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "audio": "audio/t2s1/020.mp3",
+      "start": 198.8,
+      "end": 206.16,
+      "text": "Perfect. So the only other thing that's required is good communication skills, so you'll need to have a certificate in English.",
+      "blanks": [
+        {
+          "id": "t2s1-b021",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 57,
+          "charEnd": 77,
+          "answer": "communication skills",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b022",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 104,
+          "charEnd": 115,
+          "answer": "certificate",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b023",
+          "kind": "keypoint",
+          "questionNo": 5,
+          "charStart": 119,
+          "charEnd": 126,
+          "answer": "English",
+          "accepted": [
+            "english"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "audio": "audio/t2s1/021.mp3",
+      "start": 206.56,
+      "end": 206.81,
+      "text": "Sure.",
+      "blanks": []
+    },
+    {
+      "index": 22,
+      "audio": "audio/t2s1/022.mp3",
+      "start": 247.89,
+      "end": 255.14,
+      "text": "OK. Let's have a look at the current job vacancies at Milo's. The first one is in Wivenhoe Street.",
+      "blanks": [
+        {
+          "id": "t2s1-b024",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 37,
+          "charEnd": 50,
+          "answer": "job vacancies",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b025",
+          "kind": "keypoint",
+          "questionNo": 6,
+          "charStart": 82,
+          "charEnd": 90,
+          "answer": "Wivenhoe",
+          "accepted": [
+            "wivenhoe"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "audio": "audio/t2s1/023.mp3",
+      "start": 255.14,
+      "end": 256.36,
+      "text": "Sorry, where?",
+      "blanks": []
+    },
+    {
+      "index": 24,
+      "audio": "audio/t2s1/024.mp3",
+      "start": 256.36,
+      "end": 266.19,
+      "text": "Wivenhoe. W-l-V-E-N-H-O-E. It's quite central, just off Cork Street.",
+      "blanks": []
+    },
+    {
+      "index": 25,
+      "audio": "audio/t2s1/025.mp3",
+      "start": 266.57,
+      "end": 267.09,
+      "text": "Oh right.",
+      "blanks": []
+    },
+    {
+      "index": 26,
+      "audio": "audio/t2s1/026.mp3",
+      "start": 267.65,
+      "end": 270.32,
+      "text": "They're looking for a breakfast supervisor.",
+      "blanks": [
+        {
+          "id": "t2s1-b026",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 22,
+          "charEnd": 42,
+          "answer": "breakfast supervisor",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "audio": "audio/t2s1/027.mp3",
+      "start": 270.32,
+      "end": 271.84,
+      "text": "That would be OK.",
+      "blanks": []
+    },
+    {
+      "index": 28,
+      "audio": "audio/t2s1/028.mp3",
+      "start": 271.84,
+      "end": 285.11,
+      "text": "So you're probably familiar with the kind of responsibilities involved. Obviously checking that all the portions are correct, etc., and then things like checking all the procedures for cleaning the equipment are being followed.",
+      "blanks": [
+        {
+          "id": "t2s1-b027",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 104,
+          "charEnd": 112,
+          "answer": "portions",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b028",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 170,
+          "charEnd": 180,
+          "answer": "procedures",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b029",
+          "kind": "keypoint",
+          "questionNo": 7,
+          "charStart": 198,
+          "charEnd": 207,
+          "answer": "equipment",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "audio": "audio/t2s1/029.mp3",
+      "start": 285.49,
+      "end": 294.99,
+      "text": "OK. And what about the salary? In my last job I was getting £9.50 per hour. I was hoping to get a bit more than that.",
+      "blanks": [
+        {
+          "id": "t2s1-b030",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 66,
+          "charEnd": 74,
+          "answer": "per hour",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "audio": "audio/t2s1/030.mp3",
+      "start": 295.43,
+      "end": 303.39,
+      "text": "Well, to begin with, you'd be getting £9.75 but that goes up to £11.25 after three months.",
+      "blanks": [
+        {
+          "id": "t2s1-b031",
+          "kind": "keypoint",
+          "questionNo": 8,
+          "charStart": 39,
+          "charEnd": 43,
+          "answer": "9.75",
+          "accepted": [
+            "9:75",
+            "nine pounds seventy five"
+          ]
+        },
+        {
+          "id": "t2s1-b032",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 53,
+          "charEnd": 60,
+          "answer": "goes up",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "audio": "audio/t2s1/031.mp3",
+      "start": 303.89,
+      "end": 308.56,
+      "text": "That's not too bad. And I suppose it's a very early start?",
+      "blanks": []
+    },
+    {
+      "index": 32,
+      "audio": "audio/t2s1/032.mp3",
+      "start": 308.56,
+      "end": 314.8,
+      "text": "Mmm. That's the only unattractive thing about this job. But then you have the afternoons and evenings free.",
+      "blanks": []
+    },
+    {
+      "index": 33,
+      "audio": "audio/t2s1/033.mp3",
+      "start": 314.8,
+      "end": 325.63,
+      "text": "So the restaurant starts serving breakfast from 7 a.m. And you'd have to be there at 5.30 to set everything up. But you'd be finished at 12.30.",
+      "blanks": [
+        {
+          "id": "t2s1-b033",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 25,
+          "charEnd": 42,
+          "answer": "serving breakfast",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 34,
+      "audio": "audio/t2s1/034.mp3",
+      "start": 325.63,
+      "end": 329.03,
+      "text": "Mmm. Well, as you say, there are advantages to that.",
+      "blanks": []
+    },
+    {
+      "index": 35,
+      "audio": "audio/t2s1/035.mp3",
+      "start": 329.59,
+      "end": 338.8,
+      "text": "Now, you might also be interested in the job at the City Road branch. That's for a junior chef, so again a position of responsibility.",
+      "blanks": []
+    },
+    {
+      "index": 36,
+      "audio": "audio/t2s1/036.mp3",
+      "start": 338.8,
+      "end": 340.69,
+      "text": "I might prefer that, actually.",
+      "blanks": []
+    },
+    {
+      "index": 37,
+      "audio": "audio/t2s1/037.mp3",
+      "start": 341.15,
+      "end": 353.97,
+      "text": "Right, well obviously this role would involve supporting the sous chef and other senior staff. And you'd be responsible for making sure there's enough stock each week – and sorting out all the deliveries.",
+      "blanks": [
+        {
+          "id": "t2s1-b034",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 81,
+          "charEnd": 93,
+          "answer": "senior staff",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b035",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 151,
+          "charEnd": 156,
+          "answer": "stock",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b036",
+          "kind": "keypoint",
+          "questionNo": 9,
+          "charStart": 193,
+          "charEnd": 203,
+          "answer": "deliveries",
+          "accepted": [
+            "delivery"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 38,
+      "audio": "audio/t2s1/038.mp3",
+      "start": 354.51,
+      "end": 360.05,
+      "text": "I've never done that before, but I imagine it's fairly straightforward, once you get the hang of it.",
+      "blanks": [
+        {
+          "id": "t2s1-b037",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 55,
+          "charEnd": 70,
+          "answer": "straightforward",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 39,
+      "audio": "audio/t2s1/039.mp3",
+      "start": 360.35,
+      "end": 372.61,
+      "text": "Yes, and you'd be working alongside more experienced staff to begin with, so I'm sure it wouldn't be a problem. The salary's slightly higher here. It's an annual salary of £23,000.",
+      "blanks": [
+        {
+          "id": "t2s1-b038",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 155,
+          "charEnd": 168,
+          "answer": "annual salary",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 40,
+      "audio": "audio/t2s1/040.mp3",
+      "start": 373.31,
+      "end": 373.65,
+      "text": "Right.",
+      "blanks": []
+    },
+    {
+      "index": 41,
+      "audio": "audio/t2s1/041.mp3",
+      "start": 374.17,
+      "end": 380.43,
+      "text": "I know that if they like you, it's likely you'll be promoted quite quickly. So that's worth thinking about.",
+      "blanks": [
+        {
+          "id": "t2s1-b039",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 52,
+          "charEnd": 60,
+          "answer": "promoted",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 42,
+      "audio": "audio/t2s1/042.mp3",
+      "start": 380.77,
+      "end": 384.63,
+      "text": "Yes. It does sound interesting. What are the hours like?",
+      "blanks": []
+    },
+    {
+      "index": 43,
+      "audio": "audio/t2s1/043.mp3",
+      "start": 384.99,
+      "end": 395.1,
+      "text": "The usual, I think. There's a lot of evening and weekend work, but they're closed on Mondays. But you do get one Sunday off every four weeks.",
+      "blanks": [
+        {
+          "id": "t2s1-b040",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 49,
+          "charEnd": 61,
+          "answer": "weekend work",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b041",
+          "kind": "keypoint",
+          "questionNo": 10,
+          "charStart": 113,
+          "charEnd": 119,
+          "answer": "Sunday",
+          "accepted": [
+            "sunday"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 44,
+      "audio": "audio/t2s1/044.mp3",
+      "start": 395.1,
+      "end": 397.27,
+      "text": "So would you like me to send off your...",
+      "blanks": [
+        {
+          "id": "t2s1-b042",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 24,
+          "charEnd": 32,
+          "answer": "send off",
+          "accepted": []
+        }
+      ]
+    }
+  ]
+}

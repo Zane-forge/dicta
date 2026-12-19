@@ -1,0 +1,527 @@
+{
+  "id": "cet4y202412-t2-p3-q16-25",
+  "bookId": "cet4y202412",
+  "bookNumber": 202412,
+  "exam": "cet4",
+  "year": 2024,
+  "month": 12,
+  "variant": 2,
+  "materialType": "passage",
+  "test": 2,
+  "part": 3,
+  "firstQuestion": 16,
+  "lastQuestion": 25,
+  "audio": "cet4y202412/audio/cet4y202412-t2-p3.mp3",
+  "durationSec": 568.52,
+  "blocks": [
+    {
+      "kind": "choice",
+      "firstQuestion": 16,
+      "lastQuestion": 18,
+      "instruction": "Passage 1 · Questions 16–18",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 0,
+        "end": 186.1
+      },
+      "questions": [
+        {
+          "numbers": [
+            16
+          ],
+          "selectCount": 1,
+          "prompt": "What do we learn from the passage about the lift-off of spacecraft?",
+          "options": [
+            {
+              "key": "A",
+              "text": "It usually requires years of preparations."
+            },
+            {
+              "key": "B",
+              "text": "It does a lot of harm to the environment."
+            },
+            {
+              "key": "C",
+              "text": "It often burns over three hundred tonnes of refined fuel."
+            },
+            {
+              "key": "D",
+              "text": "It proves to be the most complicated stage of space missions."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 2.04,
+          "clipEnd": 12.11,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 2.04,
+              "end": 12.11
+            }
+          ],
+          "transcript": "Lift-off is usually the most environmentally harmful stage of any space mission, with vast quantities of fuel burnt up in a matter of minutes.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202412",
+              "sectionId": "t2s3",
+              "sentenceIndex": 0
+            }
+          ]
+        },
+        {
+          "numbers": [
+            17
+          ],
+          "selectCount": 1,
+          "prompt": "What happens traditionally to boosters, fuel tanks and other components in spaceflight?",
+          "options": [
+            {
+              "key": "A",
+              "text": "They are burnt up in outer space."
+            },
+            {
+              "key": "B",
+              "text": "They are guided back to Earth."
+            },
+            {
+              "key": "C",
+              "text": "They are reused up to 100 times."
+            },
+            {
+              "key": "D",
+              "text": "They are treated as expendable."
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "clipStart": 76.98,
+          "clipEnd": 87.83,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 76.98,
+              "end": 87.83
+            }
+          ],
+          "transcript": "Traditionally, boosters, fuel tanks and other components are treated as expendable.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202412",
+              "sectionId": "t2s3",
+              "sentenceIndex": 11
+            }
+          ]
+        },
+        {
+          "numbers": [
+            18
+          ],
+          "selectCount": 1,
+          "prompt": "What does the passage say we already have regarding spaceflight?",
+          "options": [
+            {
+              "key": "A",
+              "text": "New technologies for bringing back space vehicles for recycling."
+            },
+            {
+              "key": "B",
+              "text": "The technology for meeting the needs of commercial space travel."
+            },
+            {
+              "key": "C",
+              "text": "Many of the technologies to limit the impact of space travel on Earth."
+            },
+            {
+              "key": "D",
+              "text": "The technology for effectively protecting ozone from being destroyed."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 100.92,
+          "clipEnd": 112.81,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 100.92,
+              "end": 112.81
+            }
+          ],
+          "transcript": "But we already have many of the technologies needed to start limiting its impact on our planet.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202412",
+              "sectionId": "t2s3",
+              "sentenceIndex": 14
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "firstQuestion": 19,
+      "lastQuestion": 21,
+      "instruction": "Passage 2 · Questions 19–21",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 186.1,
+        "end": 366.14
+      },
+      "questions": [
+        {
+          "numbers": [
+            19
+          ],
+          "selectCount": 1,
+          "prompt": "What does research show about reading to a loyal and nonjudgmental companion?",
+          "options": [
+            {
+              "key": "A",
+              "text": "It can help unskilled readers feel more secure."
+            },
+            {
+              "key": "B",
+              "text": "It can encourage reluctant readers to read aloud."
+            },
+            {
+              "key": "C",
+              "text": "It can strengthen children's confidence in others."
+            },
+            {
+              "key": "D",
+              "text": "It can boost children's interest in communication."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 186.92,
+          "clipEnd": 207.61,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 186.92,
+              "end": 207.61
+            }
+          ],
+          "transcript": "Research shows that reading to a loyal and nonjudgmental companion, such as a dog or cat, can encourage reluctant readers to read aloud, which will in turn boost their self-confidence.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202412",
+              "sectionId": "t2s3",
+              "sentenceIndex": 16
+            }
+          ]
+        },
+        {
+          "numbers": [
+            20
+          ],
+          "selectCount": 1,
+          "prompt": "How can parents make pets a fantastic subject for their children's research and learning?",
+          "options": [
+            {
+              "key": "A",
+              "text": "By motivating children to find out about their favourite pets."
+            },
+            {
+              "key": "B",
+              "text": "By taking children to the library to borrow books on animals."
+            },
+            {
+              "key": "C",
+              "text": "By allowing children to surf the internet about pets by themselves."
+            },
+            {
+              "key": "D",
+              "text": "By showing children how to acquire knowledge about healthy pets."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 237.92,
+          "clipEnd": 249.91,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 237.92,
+              "end": 249.91
+            }
+          ],
+          "transcript": "Parents can encourage their child to research their favourite pets at the library or during a supervised internet search.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202412",
+              "sectionId": "t2s3",
+              "sentenceIndex": 21
+            }
+          ]
+        },
+        {
+          "numbers": [
+            21
+          ],
+          "selectCount": 1,
+          "prompt": "How can children still benefit even when their family doesn't have a pet?",
+          "options": [
+            {
+              "key": "A",
+              "text": "By learning that raising pets can do much good."
+            },
+            {
+              "key": "B",
+              "text": "By watching how healthy pets are brought up."
+            },
+            {
+              "key": "C",
+              "text": "By hearing about their peers' passion for pets."
+            },
+            {
+              "key": "D",
+              "text": "By visiting friends who have household pets."
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "clipStart": 272.62,
+          "clipEnd": 291.35,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 272.62,
+              "end": 291.35
+            }
+          ],
+          "transcript": "And of course, if a child doesn't have a pet in their own household, they can still benefit from all of the above when visiting a friend who does.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202412",
+              "sectionId": "t2s3",
+              "sentenceIndex": 26
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "firstQuestion": 22,
+      "lastQuestion": 25,
+      "instruction": "Passage 3 · Questions 22–25",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 366.14,
+        "end": 568.52
+      },
+      "questions": [
+        {
+          "numbers": [
+            22
+          ],
+          "selectCount": 1,
+          "prompt": "What would the new bill in the Ohio legislature require public colleges and universities to do?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Send would-be students a packet of information."
+            },
+            {
+              "key": "B",
+              "text": "Update regularly all information on their websites."
+            },
+            {
+              "key": "C",
+              "text": "Inform prospective students of their yearly enrollment."
+            },
+            {
+              "key": "D",
+              "text": "Answer questions raised by applicants and their parents."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 366.82,
+          "clipEnd": 376.75,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 366.82,
+              "end": 376.75
+            }
+          ],
+          "transcript": "A new bill in the Ohio legislature would require state public colleges and universities to send prospective students a packet of information.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202412",
+              "sectionId": "t2s3",
+              "sentenceIndex": 27
+            }
+          ]
+        },
+        {
+          "numbers": [
+            23
+          ],
+          "selectCount": 1,
+          "prompt": "What can the state only do according to Adam Mathews?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Oversee private institutions directly."
+            },
+            {
+              "key": "B",
+              "text": "Follow other states' example."
+            },
+            {
+              "key": "C",
+              "text": "Supervise all schools consistently."
+            },
+            {
+              "key": "D",
+              "text": "Regulate public institutions by law."
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "clipStart": 403.86,
+          "clipEnd": 427.51,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 403.86,
+              "end": 427.51
+            }
+          ],
+          "transcript": "He notes that the state can only regulate public institutions in this way, but he hopes private institutions in Ohio follow the lead of the state and post similar information.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202412",
+              "sectionId": "t2s3",
+              "sentenceIndex": 33
+            }
+          ]
+        },
+        {
+          "numbers": [
+            24
+          ],
+          "selectCount": 1,
+          "prompt": "What do we learn about Ohio's schools from the passage?",
+          "options": [
+            {
+              "key": "A",
+              "text": "They are resourceful."
+            },
+            {
+              "key": "B",
+              "text": "They are competitive."
+            },
+            {
+              "key": "C",
+              "text": "They provide the best opportunity to realize one's dream."
+            },
+            {
+              "key": "D",
+              "text": "They appeal most to students from other states in the U.S."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 435.66,
+          "clipEnd": 451.17,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 435.66,
+              "end": 451.17
+            }
+          ],
+          "transcript": "The state attracts more undergraduate students than it sends to colleges out of state.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202412",
+              "sectionId": "t2s3",
+              "sentenceIndex": 37
+            }
+          ]
+        },
+        {
+          "numbers": [
+            25
+          ],
+          "selectCount": 1,
+          "prompt": "What is the problem with schools providing information on their websites?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Some students waste much time surfing the net."
+            },
+            {
+              "key": "B",
+              "text": "Students may need to visit too many websites."
+            },
+            {
+              "key": "C",
+              "text": "Students have to search for the information."
+            },
+            {
+              "key": "D",
+              "text": "Some students may lack adequate access."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 445.66,
+          "clipEnd": 466.91,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 445.66,
+              "end": 466.91
+            }
+          ],
+          "transcript": "But students need to search for the information.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202412",
+              "sectionId": "t2s3",
+              "sentenceIndex": 40
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

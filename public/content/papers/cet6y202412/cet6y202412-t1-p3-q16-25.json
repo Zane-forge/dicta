@@ -1,0 +1,532 @@
+{
+  "id": "cet6y202412-t1-p3-q16-25",
+  "bookId": "cet6y202412",
+  "bookNumber": 202412,
+  "exam": "cet6",
+  "year": 2024,
+  "month": 12,
+  "variant": 1,
+  "materialType": "lecture",
+  "test": 1,
+  "part": 3,
+  "firstQuestion": 16,
+  "lastQuestion": 25,
+  "audio": "cet6y202412/audio/cet6y202412-t1-p3.mp3",
+  "durationSec": 780.78,
+  "blocks": [
+    {
+      "kind": "choice",
+      "firstQuestion": 16,
+      "lastQuestion": 18,
+      "instruction": "Recording 1 · Questions 16–18",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 0,
+        "end": 260.68
+      },
+      "questions": [
+        {
+          "numbers": [
+            16
+          ],
+          "selectCount": 1,
+          "prompt": "What do we learn from the conclusion of the Oxford University researchers?",
+          "options": [
+            {
+              "key": "A",
+              "text": "All societies are built upon the cornerstones of basic values."
+            },
+            {
+              "key": "B",
+              "text": "Everyone everywhere demonstrates seven character traits."
+            },
+            {
+              "key": "C",
+              "text": "All societies are kept together by seven basic moral rules."
+            },
+            {
+              "key": "D",
+              "text": "Everyone everywhere shares a universal moral standard."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 1.88,
+          "clipEnd": 74.42,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 1.88,
+              "end": 74.42
+            }
+          ],
+          "transcript": "All societies are held together by seven universal moral rules, which include deferring to superiors and respecting the property of others, Oxford University has concluded. \"Everyone everywhere shares a common moral code,\" said Dr.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202412",
+              "sectionId": "t1s3",
+              "sentenceIndex": 0
+            },
+            {
+              "bookId": "cet6y202412",
+              "sectionId": "t1s3",
+              "sentenceIndex": 5
+            }
+          ]
+        },
+        {
+          "numbers": [
+            17
+          ],
+          "selectCount": 1,
+          "prompt": "What did the new study by Oxford researchers aim to do?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Ascertain whether deferring to authority was confined to right-wing people."
+            },
+            {
+              "key": "B",
+              "text": "Find out whether different societies had different versions of morality."
+            },
+            {
+              "key": "C",
+              "text": "Make clear whether all societies faced the same moral issues."
+            },
+            {
+              "key": "D",
+              "text": "Find out whether left-wing people still had a group loyalty."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 101.51,
+          "clipEnd": 122.72,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 101.51,
+              "end": 122.72
+            }
+          ],
+          "transcript": "The study published in Current Anthropology is the largest and most comprehensive and widespread survey of morals ever conducted and aimed to find out whether different societies had different versions of morality.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202412",
+              "sectionId": "t1s3",
+              "sentenceIndex": 10
+            }
+          ]
+        },
+        {
+          "numbers": [
+            18
+          ],
+          "selectCount": 1,
+          "prompt": "What does Harvey Whitehouse think social scientists should do to theories of morality?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Make independent descriptions of cultures around the world."
+            },
+            {
+              "key": "B",
+              "text": "Strive to understand the basic differences between peoples."
+            },
+            {
+              "key": "C",
+              "text": "Appreciate the foundational value of the existing data."
+            },
+            {
+              "key": "D",
+              "text": "Carry out systematic field studies to gather new data."
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "clipStart": 179.31,
+          "clipEnd": 195.9,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 179.31,
+              "end": 195.9
+            }
+          ],
+          "transcript": "In future, if social scientists are serious about testing theories of morality, they will need to gather new data, more systematically, out in the field.\"",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202412",
+              "sectionId": "t1s3",
+              "sentenceIndex": 19
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "firstQuestion": 19,
+      "lastQuestion": 21,
+      "instruction": "Recording 2 · Questions 19–21",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 260.68,
+        "end": 484.24
+      },
+      "questions": [
+        {
+          "numbers": [
+            19
+          ],
+          "selectCount": 1,
+          "prompt": "What does the speaker say about our eyes?",
+          "options": [
+            {
+              "key": "A",
+              "text": "They might be the most important part of our eating experience."
+            },
+            {
+              "key": "B",
+              "text": "They can activate our brain functions in a most direct fashion."
+            },
+            {
+              "key": "C",
+              "text": "They can be viewed as the windows to our soul."
+            },
+            {
+              "key": "D",
+              "text": "They could mislead us in more ways than one."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 292.75,
+          "clipEnd": 301.86,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 292.75,
+              "end": 301.86
+            }
+          ],
+          "transcript": "For all the talk of the tongue, our eyes really might be the most important part of the eating experience.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202412",
+              "sectionId": "t1s3",
+              "sentenceIndex": 26
+            }
+          ]
+        },
+        {
+          "numbers": [
+            20
+          ],
+          "selectCount": 1,
+          "prompt": "What does color actually do according to this lecture?",
+          "options": [
+            {
+              "key": "A",
+              "text": "It attracts food companies' growing attention."
+            },
+            {
+              "key": "B",
+              "text": "It adversely impacts one's eating experience."
+            },
+            {
+              "key": "C",
+              "text": "It invariably determines how food sells."
+            },
+            {
+              "key": "D",
+              "text": "It changes the way people taste food."
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "clipStart": 294.84,
+          "clipEnd": 316.5,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 294.84,
+              "end": 316.5
+            }
+          ],
+          "transcript": "A great number of our brain functions are dedicated to processing vision, while only a percent or two is given over to taste faculties, and the result is that color actually changes how we taste food.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202412",
+              "sectionId": "t1s3",
+              "sentenceIndex": 27
+            }
+          ]
+        },
+        {
+          "numbers": [
+            21
+          ],
+          "selectCount": 1,
+          "prompt": "What does the brain use color to do?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Enhance the taste."
+            },
+            {
+              "key": "B",
+              "text": "Make predictions."
+            },
+            {
+              "key": "C",
+              "text": "Identify distinct flavors."
+            },
+            {
+              "key": "D",
+              "text": "Enrich the eating experience."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 374.79,
+          "clipEnd": 382.08,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 374.79,
+              "end": 382.08
+            }
+          ],
+          "transcript": "The brain makes predictions using color.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202412",
+              "sectionId": "t1s3",
+              "sentenceIndex": 38
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "firstQuestion": 22,
+      "lastQuestion": 25,
+      "instruction": "Recording 3 · Questions 22–25",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 484.24,
+        "end": 780.78
+      },
+      "questions": [
+        {
+          "numbers": [
+            22
+          ],
+          "selectCount": 1,
+          "prompt": "What does the speaker say many of us search for throughout our lives?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Social status."
+            },
+            {
+              "key": "B",
+              "text": "Financial resources."
+            },
+            {
+              "key": "C",
+              "text": "Meaning."
+            },
+            {
+              "key": "D",
+              "text": "Happiness."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 486.13,
+          "clipEnd": 500.56,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 486.13,
+              "end": 500.56
+            }
+          ],
+          "transcript": "And having a sense of meaning can bring us happiness.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202412",
+              "sectionId": "t1s3",
+              "sentenceIndex": 47
+            }
+          ]
+        },
+        {
+          "numbers": [
+            23
+          ],
+          "selectCount": 1,
+          "prompt": "What do Rhia Catapano and colleagues find about economic resources?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Their effect on people's happiness has long been overstated."
+            },
+            {
+              "key": "B",
+              "text": "Their influence on people's life varies with social contexts."
+            },
+            {
+              "key": "C",
+              "text": "They can affect people's experience of meaning."
+            },
+            {
+              "key": "D",
+              "text": "They can ensure people's overall well-being."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 501.61,
+          "clipEnd": 524.98,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 501.61,
+              "end": 524.98
+            }
+          ],
+          "transcript": "Rhea Catapano from the University of Toronto and colleagues find meaning is a far weaker predictor of happiness for rich people than poorer people, suggesting economic resources can impact how we experience meaning.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202412",
+              "sectionId": "t1s3",
+              "sentenceIndex": 49
+            }
+          ]
+        },
+        {
+          "numbers": [
+            24
+          ],
+          "selectCount": 1,
+          "prompt": "What do we learn about Rhia Catapano and colleagues' second study?",
+          "options": [
+            {
+              "key": "A",
+              "text": "It used questions totally different from those in their first study."
+            },
+            {
+              "key": "B",
+              "text": "It focused on the sense of meaning of French participants."
+            },
+            {
+              "key": "C",
+              "text": "It analysed cases from a daily poll of US residents."
+            },
+            {
+              "key": "D",
+              "text": "It examined data collected from multiple countries."
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "clipStart": 586.63,
+          "clipEnd": 624.96,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 586.63,
+              "end": 624.96
+            }
+          ],
+          "transcript": "Happiness was measured using the same questions as in the first study, while meaning was measured using the single question: \"Do you feel your life has an important purpose or meaning?\" Again, the strength of the relationship between meaning and happiness depended on participants' income: meaning had a greater influence on happiness for those on lower incomes compared to those in higher brackets.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202412",
+              "sectionId": "t1s3",
+              "sentenceIndex": 58
+            }
+          ]
+        },
+        {
+          "numbers": [
+            25
+          ],
+          "selectCount": 1,
+          "prompt": "Why do meaning and happiness have a weaker relationship in those with more resources?",
+          "options": [
+            {
+              "key": "A",
+              "text": "They might have more access to external sources of happiness."
+            },
+            {
+              "key": "B",
+              "text": "They might focus on an individual sense of satisfaction or meaning."
+            },
+            {
+              "key": "C",
+              "text": "They might be less easily affected by a community's overall feeling."
+            },
+            {
+              "key": "D",
+              "text": "They might be less adversely impacted by failure to achieve a purpose."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 662.19,
+          "clipEnd": 684.1,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 662.19,
+              "end": 684.1
+            }
+          ],
+          "transcript": "This might be the case because rich individuals have more access to other sources of happiness—many of which will be external, like lack of stress or community.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202412",
+              "sectionId": "t1s3",
+              "sentenceIndex": 63
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

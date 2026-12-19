@@ -1,0 +1,688 @@
+{
+  "id": "t3s1",
+  "test": 3,
+  "section": 1,
+  "title": "Peak Rentals",
+  "sentences": [
+    {
+      "index": 0,
+      "audio": "audio/t3s1/000.mp3",
+      "start": 100.39,
+      "end": 101.8,
+      "text": "Good morning",
+      "blanks": []
+    },
+    {
+      "index": 1,
+      "audio": "audio/t3s1/001.mp3",
+      "start": 101.8,
+      "end": 108.88,
+      "text": "Hi, this is Michelin Meyer. I'm renting your house on Archwood Avenue. I'm due to move in next week.",
+      "blanks": [
+        {
+          "id": "t3s1-b001",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 32,
+          "charEnd": 39,
+          "answer": "renting",
+          "accepted": []
+        },
+        {
+          "id": "t3s1-b002",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 82,
+          "charEnd": 89,
+          "answer": "move in",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "audio": "audio/t3s1/002.mp3",
+      "start": 109.46,
+      "end": 112.64,
+      "text": "Oh, yes. Hello, Ms. Meyer. What can I do for you?",
+      "blanks": []
+    },
+    {
+      "index": 3,
+      "audio": "audio/t3s1/003.mp3",
+      "start": 113.06,
+      "end": 122.74,
+      "text": "When I viewed the house, I told you I'll most probably need to rent some furniture, at least until I know whether my temporary work contract is going to be made permanent.",
+      "blanks": [
+        {
+          "id": "t3s1-b003",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 117,
+          "charEnd": 140,
+          "answer": "temporary work contract",
+          "accepted": []
+        },
+        {
+          "id": "t3s1-b004",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 156,
+          "charEnd": 170,
+          "answer": "made permanent",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "audio": "audio/t3s1/004.mp3",
+      "start": 123.22,
+      "end": 130.3,
+      "text": "Yes, of course. I remember. And I said I could give you some information about furniture rental companies in the city.",
+      "blanks": [
+        {
+          "id": "t3s1-b005",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 79,
+          "charEnd": 105,
+          "answer": "furniture rental companies",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "audio": "audio/t3s1/005.mp3",
+      "start": 130.88,
+      "end": 131.94,
+      "text": "That's right.",
+      "blanks": []
+    },
+    {
+      "index": 6,
+      "audio": "audio/t3s1/006.mp3",
+      "start": 131.94,
+      "end": 140.14,
+      "text": "Well, the biggest company is called Peak Rentals. I've recommended them to other people and have always heard positive reports about them.",
+      "blanks": [
+        {
+          "id": "t3s1-b006",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 55,
+          "charEnd": 66,
+          "answer": "recommended",
+          "accepted": []
+        },
+        {
+          "id": "t3s1-b007",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 110,
+          "charEnd": 126,
+          "answer": "positive reports",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "audio": "audio/t3s1/007.mp3",
+      "start": 140.52,
+      "end": 143.58,
+      "text": "Could you give me an idea of their costs?",
+      "blanks": [
+        {
+          "id": "t3s1-b008",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 35,
+          "charEnd": 40,
+          "answer": "costs",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "audio": "audio/t3s1/008.mp3",
+      "start": 143.58,
+      "end": 159.14,
+      "text": "Sure. I actually have one of their brochures here. It says the monthly price per room starts at $105 and goes up to $239. That depends on which rooms you need furniture for, of course.",
+      "blanks": [
+        {
+          "id": "t3s1-b009",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 35,
+          "charEnd": 44,
+          "answer": "brochures",
+          "accepted": []
+        },
+        {
+          "id": "t3s1-b010",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 63,
+          "charEnd": 76,
+          "answer": "monthly price",
+          "accepted": []
+        },
+        {
+          "id": "t3s1-b011",
+          "kind": "keypoint",
+          "questionNo": 1,
+          "charStart": 117,
+          "charEnd": 120,
+          "answer": "239",
+          "accepted": [
+            "two hundred and thirty nine"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "audio": "audio/t3s1/009.mp3",
+      "start": 159.6,
+      "end": 169.08,
+      "text": "Sure. It's just to get a general idea of how much it's going to cost. And you said you had some positive feedback about this company?",
+      "blanks": [
+        {
+          "id": "t3s1-b012",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 25,
+          "charEnd": 37,
+          "answer": "general idea",
+          "accepted": []
+        },
+        {
+          "id": "t3s1-b013",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 96,
+          "charEnd": 113,
+          "answer": "positive feedback",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "audio": "audio/t3s1/010.mp3",
+      "start": 169.08,
+      "end": 183.39,
+      "text": "Yes. People have mentioned that the furniture from Peak Rentals is more modern than any of the other companies. And also, once you place an order, the furniture will be delivered to you in just one or two days.",
+      "blanks": [
+        {
+          "id": "t3s1-b014",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 17,
+          "charEnd": 26,
+          "answer": "mentioned",
+          "accepted": []
+        },
+        {
+          "id": "t3s1-b015",
+          "kind": "keypoint",
+          "questionNo": 2,
+          "charStart": 72,
+          "charEnd": 78,
+          "answer": "modern",
+          "accepted": []
+        },
+        {
+          "id": "t3s1-b016",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 131,
+          "charEnd": 145,
+          "answer": "place an order",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "audio": "audio/t3s1/011.mp3",
+      "start": 183.85,
+      "end": 186.0,
+      "text": "That would be really helpful.",
+      "blanks": []
+    },
+    {
+      "index": 12,
+      "audio": "audio/t3s1/012.mp3",
+      "start": 186.0,
+      "end": 200.76,
+      "text": "Oh, and the brochure says that there's a special offer at the moment. If you rent living room furniture, I believe that's a set of chairs and a TV table, you'll also get a lamp at no extra cost.",
+      "blanks": [
+        {
+          "id": "t3s1-b017",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 41,
+          "charEnd": 54,
+          "answer": "special offer",
+          "accepted": []
+        },
+        {
+          "id": "t3s1-b018",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 82,
+          "charEnd": 103,
+          "answer": "living room furniture",
+          "accepted": []
+        },
+        {
+          "id": "t3s1-b019",
+          "kind": "keypoint",
+          "questionNo": 3,
+          "charStart": 172,
+          "charEnd": 176,
+          "answer": "lamp",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "audio": "audio/t3s1/013.mp3",
+      "start": 200.76,
+      "end": 206.47,
+      "text": "Okay, but you know, that price range you gave is more than I was hoping to pay.",
+      "blanks": [
+        {
+          "id": "t3s1-b020",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 25,
+          "charEnd": 36,
+          "answer": "price range",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "audio": "audio/t3s1/014.mp3",
+      "start": 207.03,
+      "end": 209.59,
+      "text": "Then you could try Aaron and Oliver.",
+      "blanks": [
+        {
+          "id": "t3s1-b021",
+          "kind": "keypoint",
+          "questionNo": 4,
+          "charStart": 19,
+          "charEnd": 24,
+          "answer": "Aaron",
+          "accepted": [
+            "aaron"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "audio": "audio/t3s1/015.mp3",
+      "start": 209.97,
+      "end": 213.26,
+      "text": "Sorry, what and Oliver?",
+      "blanks": []
+    },
+    {
+      "index": 16,
+      "audio": "audio/t3s1/016.mp3",
+      "start": 213.26,
+      "end": 216.7,
+      "text": "Aaron, double A-R-O-N",
+      "blanks": []
+    },
+    {
+      "index": 17,
+      "audio": "audio/t3s1/017.mp3",
+      "start": 216.7,
+      "end": 219.76,
+      "text": "OK, are they cheaper",
+      "blanks": [
+        {
+          "id": "t3s1-b022",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 13,
+          "charEnd": 20,
+          "answer": "cheaper",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "audio": "audio/t3s1/018.mp3",
+      "start": 219.76,
+      "end": 229.12,
+      "text": "I say they are a mid company But if you chose them you need to be aware that they charge an extra 12 every month in case of damage",
+      "blanks": [
+        {
+          "id": "t3s1-b023",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 82,
+          "charEnd": 88,
+          "answer": "charge",
+          "accepted": []
+        },
+        {
+          "id": "t3s1-b024",
+          "kind": "keypoint",
+          "questionNo": 5,
+          "charStart": 124,
+          "charEnd": 130,
+          "answer": "damage",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "audio": "audio/t3s1/019.mp3",
+      "start": 229.72,
+      "end": 233.99,
+      "text": "Oh, I see. I'd have to do the math carefully then.",
+      "blanks": [
+        {
+          "id": "t3s1-b025",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 23,
+          "charEnd": 34,
+          "answer": "do the math",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "audio": "audio/t3s1/020.mp3",
+      "start": 234.33,
+      "end": 239.17,
+      "text": "Right. But one helpful thing is that they also do cleaning for customers.",
+      "blanks": [
+        {
+          "id": "t3s1-b026",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 50,
+          "charEnd": 58,
+          "answer": "cleaning",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "audio": "audio/t3s1/021.mp3",
+      "start": 239.69,
+      "end": 240.99,
+      "text": "For the furniture?",
+      "blanks": []
+    },
+    {
+      "index": 22,
+      "audio": "audio/t3s1/022.mp3",
+      "start": 240.99,
+      "end": 241.87,
+      "text": "For the house.",
+      "blanks": []
+    },
+    {
+      "index": 23,
+      "audio": "audio/t3s1/023.mp3",
+      "start": 242.39,
+      "end": 245.25,
+      "text": "Oh, I see. I probably won't need that.",
+      "blanks": []
+    },
+    {
+      "index": 24,
+      "audio": "audio/t3s1/024.mp3",
+      "start": 296.89,
+      "end": 308.35,
+      "text": "There's another company called Larch Furniture. It's quite new, and it has the lowest prices in town. That's for both furniture and also electronic equipment.",
+      "blanks": [
+        {
+          "id": "t3s1-b027",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 79,
+          "charEnd": 92,
+          "answer": "lowest prices",
+          "accepted": []
+        },
+        {
+          "id": "t3s1-b028",
+          "kind": "keypoint",
+          "questionNo": 6,
+          "charStart": 137,
+          "charEnd": 147,
+          "answer": "electronic",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "audio": "audio/t3s1/025.mp3",
+      "start": 308.35,
+      "end": 317.43,
+      "text": "Well, that would be good. I'm not bringing much with me, and I won't have much time to go shopping after I start my job.",
+      "blanks": [
+        {
+          "id": "t3s1-b029",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 87,
+          "charEnd": 98,
+          "answer": "go shopping",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "audio": "audio/t3s1/026.mp3",
+      "start": 317.43,
+      "end": 327.66,
+      "text": "There are two things you need to know about large furniture. First of all you have to take out insurance on the furniture and you need to organize that yourself",
+      "blanks": [
+        {
+          "id": "t3s1-b030",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 86,
+          "charEnd": 94,
+          "answer": "take out",
+          "accepted": []
+        },
+        {
+          "id": "t3s1-b031",
+          "kind": "keypoint",
+          "questionNo": 7,
+          "charStart": 95,
+          "charEnd": 104,
+          "answer": "insurance",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "audio": "audio/t3s1/027.mp3",
+      "start": 327.66,
+      "end": 329.65,
+      "text": "That wouldn't be too hard.",
+      "blanks": []
+    },
+    {
+      "index": 28,
+      "audio": "audio/t3s1/028.mp3",
+      "start": 329.65,
+      "end": 340.79,
+      "text": "Also you can take out a contract for less than six months but I figure that might not be a problem for you. You're renting the house for 12 months after all, aren't you?",
+      "blanks": [
+        {
+          "id": "t3s1-b032",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 24,
+          "charEnd": 32,
+          "answer": "contract",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "audio": "audio/t3s1/029.mp3",
+      "start": 341.09,
+      "end": 343.43,
+      "text": "Yes, okay. Well, I...",
+      "blanks": []
+    },
+    {
+      "index": 30,
+      "audio": "audio/t3s1/030.mp3",
+      "start": 343.43,
+      "end": 353.02,
+      "text": "Sorry to interrupt. I just thought of another furniture rental company. It's called Space Rentals, and it's located very near to the house.",
+      "blanks": [
+        {
+          "id": "t3s1-b033",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 9,
+          "charEnd": 18,
+          "answer": "interrupt",
+          "accepted": []
+        },
+        {
+          "id": "t3s1-b034",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 46,
+          "charEnd": 70,
+          "answer": "furniture rental company",
+          "accepted": []
+        },
+        {
+          "id": "t3s1-b035",
+          "kind": "keypoint",
+          "questionNo": 8,
+          "charStart": 84,
+          "charEnd": 89,
+          "answer": "Space",
+          "accepted": [
+            "space"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "audio": "audio/t3s1/031.mp3",
+      "start": 353.6,
+      "end": 354.08,
+      "text": "Okay.",
+      "blanks": []
+    },
+    {
+      "index": 32,
+      "audio": "audio/t3s1/032.mp3",
+      "start": 354.68,
+      "end": 362.96,
+      "text": "I don't have any information about their charges, so it's best to use their app to find out what it would cost you to use them.",
+      "blanks": [
+        {
+          "id": "t3s1-b036",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 41,
+          "charEnd": 48,
+          "answer": "charges",
+          "accepted": []
+        },
+        {
+          "id": "t3s1-b037",
+          "kind": "keypoint",
+          "questionNo": 9,
+          "charStart": 76,
+          "charEnd": 79,
+          "answer": "app",
+          "accepted": [
+            "application"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 33,
+      "audio": "audio/t3s1/033.mp3",
+      "start": 363.14,
+      "end": 365.51,
+      "text": "Okay, thanks. I'll do that.",
+      "blanks": []
+    },
+    {
+      "index": 34,
+      "audio": "audio/t3s1/034.mp3",
+      "start": 365.51,
+      "end": 375.93,
+      "text": "One good thing about that company is that if you don't like the furniture once it's delivered, you can request exchanges, as long as you do that within a week of receiving it.",
+      "blanks": [
+        {
+          "id": "t3s1-b038",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 84,
+          "charEnd": 93,
+          "answer": "delivered",
+          "accepted": []
+        },
+        {
+          "id": "t3s1-b039",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 103,
+          "charEnd": 110,
+          "answer": "request",
+          "accepted": []
+        },
+        {
+          "id": "t3s1-b040",
+          "kind": "keypoint",
+          "questionNo": 10,
+          "charStart": 111,
+          "charEnd": 120,
+          "answer": "exchanges",
+          "accepted": [
+            "exchange"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 35,
+      "audio": "audio/t3s1/035.mp3",
+      "start": 376.21,
+      "end": 383.05,
+      "text": "That sounds really great. Okay, well, thanks very much. That's so helpful",
+      "blanks": []
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+.shell {
+  flex: 1;
+  min-height: 0;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  padding: var(--page-pad-y) var(--page-pad-x) var(--space-lg);
+}
+
+.top {
+  flex: none;
+  display: flex;
+  align-items: center;
+}
+
+.heading,
+.notice,
+.audio p {
+  margin: 0;
+}
+
+.heading {
+  min-width: 0;
+  font-size: var(--font-ui);
+  font-weight: 600;
+}
+
+.notice {
+  flex: none;
+  padding-top: var(--space-xs);
+  text-align: center;
+  color: var(--status-warn);
+  font-size: var(--font-meta);
+}
+
+.board {
+  flex: 1;
+  min-height: 0;
+  width: min(100%, var(--stage-max-width));
+  align-self: center;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+  padding-top: var(--space-md);
+}
+
+.audio {
+  flex: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-sm);
+  color: var(--text-primary);
+  font-size: var(--font-meta);
+}
+
+.mistakes {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.mistakes > * {
+  flex: 1 1 auto;
+  min-height: 0;
+}
+
+.actions {
+  flex: none;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-sm);
+  padding-top: var(--space-md);
+}

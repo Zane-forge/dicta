@@ -1,0 +1,63 @@
+export type { ExamId } from "../../src/lib/exam.ts";
+export interface WrongWordCandidate {
+  wordKey: string;
+  answer: string;
+  latestAt?: string;
+  sources?: string[];
+  originalSentence?: string;
+}
+export interface SourceSentenceInfo { originalSentence: string }
+export interface Turn { speaker: "A" | "B"; text: string }
+export interface RawPartDraft { title: string; turns: Turn[]; cues: Record<string,string> }
+export interface ValidationError { code: string; message: string; detail: string }
+export interface Blank { answer: string; charStart: number; charEnd: number; notePrompt: string }
+export interface SentenceBlank {
+  id: string;
+  kind: "frequent";
+  questionNo: null;
+  answer: string;
+  accepted: string[];
+  charStart: number;
+  charEnd: number;
+  notePrompt: string;
+}
+export interface DialogueSentence {
+  index: number;
+  speaker: "A" | "B";
+  turn: number;
+  text: string;
+  blanks: SentenceBlank[];
+}
+export interface VoiceCast {
+  lang: "en-gb" | "en-us";
+  A: string;
+  B: string;
+}
+export interface TimedDialogueSentence extends DialogueSentence {
+  audio: string;
+  start: number;
+  end: number;
+}
+export interface PartAudioManifest {
+  provider: string;
+  audio: string;
+  sha256: string;
+  bytes: number;
+  durationSec: number;
+  initialDurationSec: number;
+  speed: number;
+  tempo: number;
+  inferenceMs: number;
+  encodeMs: number;
+  totalMs: number;
+  sentences: TimedDialogueSentence[];
+}
+export interface ValidationResult {
+  ok: boolean; errors: ValidationError[]; wordCount: number; turnCount: number;
+  text: string; sentences: string[]; sentenceItems: DialogueSentence[]; blanks: Blank[];
+}
+export type ReserveResult =
+  | { ok: true; jobId: string; cycle: number; version: number; reusedExisting: boolean;
+      words: WrongWordCandidate[]; freshCount: number; reusedOldCount: number }
+  | { ok: false; reason: "too_few_words"|"pending_jobs"|"needs_top_up"|"cycle_complete"|"released_request";
+      totalEligible: number; freshAvailable: number; needed: number; pendingJobIds?: string[] };

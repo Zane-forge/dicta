@@ -1,0 +1,149 @@
+{
+  "book": "cam17",
+  "sections": [
+    {
+      "id": "t1s1",
+      "test": 1,
+      "section": 1,
+      "title": "Beach",
+      "sentenceCount": 35,
+      "blankCount": 39,
+      "keyPointCount": 10
+    },
+    {
+      "id": "t1s2",
+      "test": 1,
+      "section": 2,
+      "title": "What is the maximum number of people who can stand on eac...",
+      "sentenceCount": 32,
+      "blankCount": 29,
+      "keyPointCount": 0
+    },
+    {
+      "id": "t1s3",
+      "test": 1,
+      "section": 3,
+      "title": "What problem did both Diana and Tim have when arranging t...",
+      "sentenceCount": 40,
+      "blankCount": 31,
+      "keyPointCount": 0
+    },
+    {
+      "id": "t1s4",
+      "test": 1,
+      "section": 4,
+      "title": "Mazes are a type of [31]...",
+      "sentenceCount": 38,
+      "blankCount": 40,
+      "keyPointCount": 10
+    },
+    {
+      "id": "t2s1",
+      "test": 2,
+      "section": 1,
+      "title": "Library",
+      "sentenceCount": 47,
+      "blankCount": 37,
+      "keyPointCount": 10
+    },
+    {
+      "id": "t2s2",
+      "test": 2,
+      "section": 2,
+      "title": "Many past owners made changes to",
+      "sentenceCount": 33,
+      "blankCount": 28,
+      "keyPointCount": 0
+    },
+    {
+      "id": "t2s3",
+      "test": 2,
+      "section": 3,
+      "title": "Which TWO things do the students agree they need to inclu...",
+      "sentenceCount": 43,
+      "blankCount": 30,
+      "keyPointCount": 0
+    },
+    {
+      "id": "t2s4",
+      "test": 2,
+      "section": 4,
+      "title": "The Icelandic language",
+      "sentenceCount": 28,
+      "blankCount": 32,
+      "keyPointCount": 10
+    },
+    {
+      "id": "t3s1",
+      "test": 3,
+      "section": 1,
+      "title": "Jack's advice",
+      "sentenceCount": 38,
+      "blankCount": 32,
+      "keyPointCount": 9
+    },
+    {
+      "id": "t3s2",
+      "test": 3,
+      "section": 2,
+      "title": "Which TWO facts are given about the school's extended hou...",
+      "sentenceCount": 40,
+      "blankCount": 29,
+      "keyPointCount": 0
+    },
+    {
+      "id": "t3s3",
+      "test": 3,
+      "section": 3,
+      "title": "Holly has chosen the Orion Stadium placement because",
+      "sentenceCount": 49,
+      "blankCount": 40,
+      "keyPointCount": 0
+    },
+    {
+      "id": "t3s4",
+      "test": 3,
+      "section": 4,
+      "title": "Hibernation",
+      "sentenceCount": 31,
+      "blankCount": 43,
+      "keyPointCount": 10
+    },
+    {
+      "id": "t4s1",
+      "test": 4,
+      "section": 1,
+      "title": "Basic cleaning",
+      "sentenceCount": 32,
+      "blankCount": 29,
+      "keyPointCount": 10
+    },
+    {
+      "id": "t4s2",
+      "test": 4,
+      "section": 2,
+      "title": "Many hotel managers are unaware that their staff often le...",
+      "sentenceCount": 41,
+      "blankCount": 29,
+      "keyPointCount": 0
+    },
+    {
+      "id": "t4s3",
+      "test": 4,
+      "section": 3,
+      "title": "Which TWO points do Thomas and Jeanne make about Thomas's...",
+      "sentenceCount": 51,
+      "blankCount": 32,
+      "keyPointCount": 0
+    },
+    {
+      "id": "t4s4",
+      "test": 4,
+      "section": 4,
+      "title": "What is maple syrup",
+      "sentenceCount": 36,
+      "blankCount": 42,
+      "keyPointCount": 10
+    }
+  ]
+}

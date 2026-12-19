@@ -1,0 +1,682 @@
+{
+  "id": "t2s4",
+  "test": 2,
+  "section": 4,
+  "title": "Experiment on uni students",
+  "sentences": [
+    {
+      "index": 0,
+      "audio": "audio/t2s4/000.mp3",
+      "start": 70.74,
+      "end": 75.61,
+      "text": "Dancing is something that humans do when they want to have a good time.",
+      "blanks": []
+    },
+    {
+      "index": 1,
+      "audio": "audio/t2s4/001.mp3",
+      "start": 75.61,
+      "end": 80.09,
+      "text": "It's a universal response to music, found in all cultures.",
+      "blanks": [
+        {
+          "id": "t2s4-b001",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 7,
+          "charEnd": 25,
+          "answer": "universal response",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "audio": "audio/t2s4/002.mp3",
+      "start": 80.09,
+      "end": 90.09,
+      "text": "But what's only been discovered recently is that dancing not only makes us feel good, it's also extremely good for our health.",
+      "blanks": []
+    },
+    {
+      "index": 3,
+      "audio": "audio/t2s4/003.mp3",
+      "start": 90.09,
+      "end": 100.0,
+      "text": "Dancing, like other forms of exercise, releases hormones, such as dopamine, which make us feel relaxed and happy.",
+      "blanks": [
+        {
+          "id": "t2s4-b002",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 20,
+          "charEnd": 37,
+          "answer": "forms of exercise",
+          "accepted": []
+        },
+        {
+          "id": "t2s4-b003",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 39,
+          "charEnd": 56,
+          "answer": "releases hormones",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "audio": "audio/t2s4/004.mp3",
+      "start": 100.0,
+      "end": 105.07,
+      "text": "And it also reduces feelings of stress or anxiety.",
+      "blanks": [
+        {
+          "id": "t2s4-b004",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 42,
+          "charEnd": 49,
+          "answer": "anxiety",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "audio": "audio/t2s4/005.mp3",
+      "start": 105.07,
+      "end": 112.36,
+      "text": "Dancing is also a sociable activity, which is another reason it makes us feel good.",
+      "blanks": []
+    },
+    {
+      "index": 6,
+      "audio": "audio/t2s4/006.mp3",
+      "start": 112.36,
+      "end": 121.66,
+      "text": "One study compared people's enjoyment of dancing at home in front of a video with dancing in a group in a studio.",
+      "blanks": [
+        {
+          "id": "t2s4-b005",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 28,
+          "charEnd": 37,
+          "answer": "enjoyment",
+          "accepted": []
+        },
+        {
+          "id": "t2s4-b006",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 106,
+          "charEnd": 112,
+          "answer": "studio",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "audio": "audio/t2s4/007.mp3",
+      "start": 121.66,
+      "end": 129.58,
+      "text": "The people dancing in a group reported feeling happier, whereas those dancing alone did not.",
+      "blanks": []
+    },
+    {
+      "index": 8,
+      "audio": "audio/t2s4/008.mp3",
+      "start": 129.58,
+      "end": 142.73,
+      "text": "In another experiment, university researchers at York and Sheffield took a group of students and sent each of them into a lab where music was played for five minutes.",
+      "blanks": [
+        {
+          "id": "t2s4-b007",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 23,
+          "charEnd": 45,
+          "answer": "university researchers",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "audio": "audio/t2s4/009.mp3",
+      "start": 142.73,
+      "end": 156.28,
+      "text": "Each had to choose from three options: to sit and listen quietly to the music, to cycle on an exercise bike while they listened, or to get up and dance.",
+      "blanks": [
+        {
+          "id": "t2s4-b008",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 94,
+          "charEnd": 107,
+          "answer": "exercise bike",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "audio": "audio/t2s4/010.mp3",
+      "start": 156.28,
+      "end": 162.33,
+      "text": "All were given cognitive tasks to perform before and after.",
+      "blanks": [
+        {
+          "id": "t2s4-b009",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 15,
+          "charEnd": 30,
+          "answer": "cognitive tasks",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "audio": "audio/t2s4/011.mp3",
+      "start": 162.33,
+      "end": 172.3,
+      "text": "The result showed that those who chose to dance showed much more creativity when doing problem-solving tasks.",
+      "blanks": [
+        {
+          "id": "t2s4-b010",
+          "kind": "keypoint",
+          "questionNo": 31,
+          "charStart": 65,
+          "charEnd": 75,
+          "answer": "creativity",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "audio": "audio/t2s4/012.mp3",
+      "start": 172.3,
+      "end": 183.38,
+      "text": "Doctor Lovatt at the University of Hertfordshire believes dance could be a very useful way to help people suffering from mental health problems.",
+      "blanks": [
+        {
+          "id": "t2s4-b011",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 121,
+          "charEnd": 143,
+          "answer": "mental health problems",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "audio": "audio/t2s4/013.mp3",
+      "start": 183.38,
+      "end": 193.59,
+      "text": "He thinks dance should be prescribed ad therapy to help people overcome issues such as depression.",
+      "blanks": [
+        {
+          "id": "t2s4-b012",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 26,
+          "charEnd": 36,
+          "answer": "prescribed",
+          "accepted": []
+        },
+        {
+          "id": "t2s4-b013",
+          "kind": "keypoint",
+          "questionNo": 32,
+          "charStart": 40,
+          "charEnd": 47,
+          "answer": "therapy",
+          "accepted": []
+        },
+        {
+          "id": "t2s4-b014",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 87,
+          "charEnd": 97,
+          "answer": "depression",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "audio": "audio/t2s4/014.mp3",
+      "start": 193.59,
+      "end": 205.65,
+      "text": "It's well established that dance is a good way of encouraging adolescent girls to take exercise but what about older people?",
+      "blanks": [
+        {
+          "id": "t2s4-b015",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 82,
+          "charEnd": 95,
+          "answer": "take exercise",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "audio": "audio/t2s4/015.mp3",
+      "start": 205.65,
+      "end": 211.98,
+      "text": "Studies have shown that there are enormous benefits for people in their sixties and beyond.",
+      "blanks": []
+    },
+    {
+      "index": 16,
+      "audio": "audio/t2s4/016.mp3",
+      "start": 211.98,
+      "end": 218.2,
+      "text": "One of the great things about dance is that there are no barriers to participation.",
+      "blanks": [
+        {
+          "id": "t2s4-b016",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 57,
+          "charEnd": 82,
+          "answer": "barriers to participation",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "audio": "audio/t2s4/017.mp3",
+      "start": 218.2,
+      "end": 224.83,
+      "text": "Anyone can have a go, even those whose standard of fitness is quite low.",
+      "blanks": [
+        {
+          "id": "t2s4-b017",
+          "kind": "keypoint",
+          "questionNo": 33,
+          "charStart": 51,
+          "charEnd": 58,
+          "answer": "fitness",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "audio": "audio/t2s4/018.mp3",
+      "start": 224.83,
+      "end": 235.84,
+      "text": "Dance can be especially beneficial for older adults who can't run or do more intense workouts, or for those who don't want to.",
+      "blanks": [
+        {
+          "id": "t2s4-b018",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 39,
+          "charEnd": 51,
+          "answer": "older adults",
+          "accepted": []
+        },
+        {
+          "id": "t2s4-b019",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 77,
+          "charEnd": 93,
+          "answer": "intense workouts",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "audio": "audio/t2s4/019.mp3",
+      "start": 235.84,
+      "end": 244.97,
+      "text": "One 2015 study found that even a gently dance workout helps to promote a healthy heart.",
+      "blanks": []
+    },
+    {
+      "index": 20,
+      "audio": "audio/t2s4/020.mp3",
+      "start": 244.97,
+      "end": 259.1,
+      "text": "And there's plenty of evidence which suggests that dancing lowers the risk of falls, which could result in a broken hip, for example, by helping people to improve their balance.",
+      "blanks": [
+        {
+          "id": "t2s4-b020",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 59,
+          "charEnd": 74,
+          "answer": "lowers the risk",
+          "accepted": []
+        },
+        {
+          "id": "t2s4-b021",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 109,
+          "charEnd": 119,
+          "answer": "broken hip",
+          "accepted": []
+        },
+        {
+          "id": "t2s4-b022",
+          "kind": "keypoint",
+          "questionNo": 34,
+          "charStart": 169,
+          "charEnd": 176,
+          "answer": "balance",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "audio": "audio/t2s4/021.mp3",
+      "start": 259.1,
+      "end": 265.0,
+      "text": "There are some less obvious benefits of dance for older people too.",
+      "blanks": []
+    },
+    {
+      "index": 22,
+      "audio": "audio/t2s4/022.mp3",
+      "start": 265.0,
+      "end": 273.22,
+      "text": "One thing I hadn't realised before researching this topic was that dance isn't just a physical challenge.",
+      "blanks": []
+    },
+    {
+      "index": 23,
+      "audio": "audio/t2s4/023.mp3",
+      "start": 273.22,
+      "end": 280.99,
+      "text": "It also requires a lot of concentration because you need to remember different steps and routines.",
+      "blanks": [
+        {
+          "id": "t2s4-b023",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 26,
+          "charEnd": 39,
+          "answer": "concentration",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "audio": "audio/t2s4/024.mp3",
+      "start": 280.99,
+      "end": 294.17,
+      "text": "For older people, this kind of activity is especially important because it forces their brain to process things more quickly and to retain more information.",
+      "blanks": [
+        {
+          "id": "t2s4-b024",
+          "kind": "keypoint",
+          "questionNo": 35,
+          "charStart": 88,
+          "charEnd": 93,
+          "answer": "brain",
+          "accepted": []
+        },
+        {
+          "id": "t2s4-b025",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 132,
+          "charEnd": 155,
+          "answer": "retain more information",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "audio": "audio/t2s4/025.mp3",
+      "start": 294.17,
+      "end": 306.21,
+      "text": "Current research also shows that dance promotes a general sense of well-being in older participants, which can last up to a week after a class.",
+      "blanks": []
+    },
+    {
+      "index": 26,
+      "audio": "audio/t2s4/026.mp3",
+      "start": 306.21,
+      "end": 320.18,
+      "text": "Participants report feeling less tired and having greater motivation to be more active and do daily activities such as gardening or walking to the shops or a park.",
+      "blanks": [
+        {
+          "id": "t2s4-b026",
+          "kind": "keypoint",
+          "questionNo": 36,
+          "charStart": 58,
+          "charEnd": 68,
+          "answer": "motivation",
+          "accepted": []
+        },
+        {
+          "id": "t2s4-b027",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 94,
+          "charEnd": 110,
+          "answer": "daily activities",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "audio": "audio/t2s4/027.mp3",
+      "start": 320.18,
+      "end": 327.84,
+      "text": "Ballroom or country dancing, both popular with older people, have to be done in groups.",
+      "blanks": []
+    },
+    {
+      "index": 28,
+      "audio": "audio/t2s4/028.mp3",
+      "start": 327.84,
+      "end": 337.57,
+      "text": "They require collaboration and often involve touching a dance partner, all of which encourages interaction on the dance floor.",
+      "blanks": [
+        {
+          "id": "t2s4-b028",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 13,
+          "charEnd": 26,
+          "answer": "collaboration",
+          "accepted": []
+        },
+        {
+          "id": "t2s4-b029",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 114,
+          "charEnd": 125,
+          "answer": "dance floor",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "audio": "audio/t2s4/029.mp3",
+      "start": 337.57,
+      "end": 348.73,
+      "text": "This helps to develop new relationships and can reduce older people's sense of isolation, which is a huge problem in many countries.",
+      "blanks": [
+        {
+          "id": "t2s4-b030",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 14,
+          "charEnd": 39,
+          "answer": "develop new relationships",
+          "accepted": []
+        },
+        {
+          "id": "t2s4-b031",
+          "kind": "keypoint",
+          "questionNo": 37,
+          "charStart": 79,
+          "charEnd": 88,
+          "answer": "isolation",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "audio": "audio/t2s4/030.mp3",
+      "start": 348.73,
+      "end": 352.68,
+      "text": "I also looked at the benefits of Zumba.",
+      "blanks": []
+    },
+    {
+      "index": 31,
+      "audio": "audio/t2s4/031.mp3",
+      "start": 352.68,
+      "end": 365.03,
+      "text": "Fifteen million people in 180 countries now regularly take a Zumba class, an aerobic workout based on Latin American dance moves.",
+      "blanks": [
+        {
+          "id": "t2s4-b032",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 77,
+          "charEnd": 92,
+          "answer": "aerobic workout",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "audio": "audio/t2s4/032.mp3",
+      "start": 365.03,
+      "end": 383.92,
+      "text": "John Porcari, a professor of exercise and sport science at the University of Wisconsin, analysed a group of women who were Zumba regulars and found that a class lasting 40 minutes burns about 370 calories.",
+      "blanks": [
+        {
+          "id": "t2s4-b033",
+          "kind": "keypoint",
+          "questionNo": 38,
+          "charStart": 196,
+          "charEnd": 204,
+          "answer": "calories",
+          "accepted": [
+            "calorie"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 33,
+      "audio": "audio/t2s4/033.mp3",
+      "start": 383.92,
+      "end": 391.72,
+      "text": "This is similar to moderately intense exercises like step aerobics or kickboxing.",
+      "blanks": []
+    },
+    {
+      "index": 34,
+      "audio": "audio/t2s4/034.mp3",
+      "start": 391.72,
+      "end": 410.16,
+      "text": "A study in the American Journal of Health Behavior showed that when women with obesity did Zumba three times a week for 16 weeks, they lost an average of 1.2 kilos and lowered their percentage of body fat by 1%.",
+      "blanks": [
+        {
+          "id": "t2s4-b034",
+          "kind": "keypoint",
+          "questionNo": 39,
+          "charStart": 79,
+          "charEnd": 86,
+          "answer": "obesity",
+          "accepted": []
+        },
+        {
+          "id": "t2s4-b035",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 196,
+          "charEnd": 204,
+          "answer": "body fat",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 35,
+      "audio": "audio/t2s4/035.mp3",
+      "start": 410.16,
+      "end": 426.66,
+      "text": "More importantly, the women enjoyed the class so much that they made it a habit and continued to attend classes at least once a week - very unusual for an aerobic exercise programme.",
+      "blanks": [
+        {
+          "id": "t2s4-b036",
+          "kind": "keypoint",
+          "questionNo": 40,
+          "charStart": 74,
+          "charEnd": 79,
+          "answer": "habit",
+          "accepted": []
+        },
+        {
+          "id": "t2s4-b037",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 97,
+          "charEnd": 111,
+          "answer": "attend classes",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 36,
+      "audio": "audio/t2s4/036.mp3",
+      "start": 426.66,
+      "end": 441.55,
+      "text": "Dance is never going to compete with high-intensity workouts when it comes to physical fitness gains, but its popularity is likely to keep on rising because it's such a fun way to keep fit.",
+      "blanks": [
+        {
+          "id": "t2s4-b038",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 78,
+          "charEnd": 94,
+          "answer": "physical fitness",
+          "accepted": []
+        },
+        {
+          "id": "t2s4-b039",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 180,
+          "charEnd": 188,
+          "answer": "keep fit",
+          "accepted": []
+        }
+      ]
+    }
+  ]
+}

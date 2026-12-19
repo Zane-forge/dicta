@@ -1,0 +1,911 @@
+{
+  "id": "t1s1",
+  "test": 1,
+  "section": 1,
+  "title": "Section A · 长对话",
+  "sentences": [
+    {
+      "index": 0,
+      "audio": "audio/t1s1/000.mp3",
+      "start": 1.11,
+      "end": 8.61,
+      "text": "Today's special guest is Lord Blackwell, one of our country's most experienced and distinguished career diplomats.",
+      "blanks": [
+        {
+          "id": "t1s1-b001",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 97,
+          "charEnd": 113,
+          "answer": "career diplomats",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "audio": "audio/t1s1/001.mp3",
+      "start": 9.15,
+      "end": 9.57,
+      "text": "Welcome!",
+      "blanks": []
+    },
+    {
+      "index": 2,
+      "audio": "audio/t1s1/002.mp3",
+      "start": 10.17,
+      "end": 10.99,
+      "text": "It's my pleasure.",
+      "blanks": []
+    },
+    {
+      "index": 3,
+      "audio": "audio/t1s1/003.mp3",
+      "start": 11.65,
+      "end": 16.41,
+      "text": "Our audience will be most interested in learning about a career in the foreign service.",
+      "blanks": [
+        {
+          "id": "t1s1-b002",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 71,
+          "charEnd": 86,
+          "answer": "foreign service",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "audio": "audio/t1s1/004.mp3",
+      "start": 17.05,
+      "end": 25.63,
+      "text": "However, before we talk about that, I'd like to ask you about the current developments hitting the news today regarding the Republic of Winopia.",
+      "blanks": [
+        {
+          "id": "t1s1-b003",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 66,
+          "charEnd": 86,
+          "answer": "current developments",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "audio": "audio/t1s1/005.mp3",
+      "start": 26.35,
+      "end": 27.49,
+      "text": "What can you tell us?",
+      "blanks": []
+    },
+    {
+      "index": 6,
+      "audio": "audio/t1s1/006.mp3",
+      "start": 28.09,
+      "end": 31.61,
+      "text": "I'm afraid I don't know much beyond what we've all seen on the news.",
+      "blanks": []
+    },
+    {
+      "index": 7,
+      "audio": "audio/t1s1/007.mp3",
+      "start": 31.93,
+      "end": 43.91,
+      "text": "It looks like the government of Winopia seems to be undergoing some sort of crisis of legitimacy, and an interim administration has been transitionally established until a head of state is agreed on.",
+      "blanks": [
+        {
+          "id": "t1s1-b004",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 76,
+          "charEnd": 96,
+          "answer": "crisis of legitimacy",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b005",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 105,
+          "charEnd": 127,
+          "answer": "interim administration",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "audio": "audio/t1s1/008.mp3",
+      "start": 44.25,
+      "end": 53.89,
+      "text": "But my career work has mostly focused around the continental spheres of Europe and the Americas, and thus I've never been involved with Winopian relations.",
+      "blanks": [
+        {
+          "id": "t1s1-b006",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 122,
+          "charEnd": 135,
+          "answer": "involved with",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "audio": "audio/t1s1/009.mp3",
+      "start": 54.57,
+      "end": 60.19,
+      "text": "It's for this reason that I don't know anything on this matter beyond what we can all read in the newspapers.",
+      "blanks": [
+        {
+          "id": "t1s1-b007",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 98,
+          "charEnd": 108,
+          "answer": "newspapers",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "audio": "audio/t1s1/010.mp3",
+      "start": 60.71,
+      "end": 61.51,
+      "text": "Oh, I see.",
+      "blanks": []
+    },
+    {
+      "index": 11,
+      "audio": "audio/t1s1/011.mp3",
+      "start": 62.11,
+      "end": 74.21,
+      "text": "Nevertheless, be rest assured that our expert envoys at our consulate there will be closely monitoring the situation, and I expect our bilateral relations with that country will not be affected.",
+      "blanks": [
+        {
+          "id": "t1s1-b008",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 84,
+          "charEnd": 102,
+          "answer": "closely monitoring",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b009",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 135,
+          "charEnd": 154,
+          "answer": "bilateral relations",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "audio": "audio/t1s1/012.mp3",
+      "start": 74.85,
+      "end": 78.09,
+      "text": "So how does one get a career in foreign relations?",
+      "blanks": [
+        {
+          "id": "t1s1-b010",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 32,
+          "charEnd": 49,
+          "answer": "foreign relations",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "audio": "audio/t1s1/013.mp3",
+      "start": 78.83,
+      "end": 81.11,
+      "text": "There are many different paths one can take.",
+      "blanks": [
+        {
+          "id": "t1s1-b011",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 15,
+          "charEnd": 30,
+          "answer": "different paths",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "audio": "audio/t1s1/014.mp3",
+      "start": 81.43,
+      "end": 83.39,
+      "text": "All diplomats have their own story.",
+      "blanks": []
+    },
+    {
+      "index": 15,
+      "audio": "audio/t1s1/015.mp3",
+      "start": 83.69,
+      "end": 90.05,
+      "text": "But in my case, I got a degree in electrical engineering followed by six years' service in the air force.",
+      "blanks": [
+        {
+          "id": "t1s1-b012",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 34,
+          "charEnd": 56,
+          "answer": "electrical engineering",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b013",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 95,
+          "charEnd": 104,
+          "answer": "air force",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "audio": "audio/t1s1/016.mp3",
+      "start": 90.67,
+      "end": 98.45,
+      "text": "Then I went to law school, and upon obtaining a degree in international law, I joined the diplomatic corps where I have been for 22 years.",
+      "blanks": [
+        {
+          "id": "t1s1-b014",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 58,
+          "charEnd": 75,
+          "answer": "international law",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b015",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 90,
+          "charEnd": 106,
+          "answer": "diplomatic corps",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "audio": "audio/t1s1/017.mp3",
+      "start": 99.03,
+      "end": 102.95,
+      "text": "What would you say are the key skills one needs for the job?",
+      "blanks": [
+        {
+          "id": "t1s1-b016",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 27,
+          "charEnd": 37,
+          "answer": "key skills",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "audio": "audio/t1s1/018.mp3",
+      "start": 103.43,
+      "end": 104.43,
+      "text": "There are so many.",
+      "blanks": []
+    },
+    {
+      "index": 19,
+      "audio": "audio/t1s1/019.mp3",
+      "start": 104.97,
+      "end": 107.75,
+      "text": "Being a hard worker and a good student is important.",
+      "blanks": [
+        {
+          "id": "t1s1-b017",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 8,
+          "charEnd": 19,
+          "answer": "hard worker",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "audio": "audio/t1s1/020.mp3",
+      "start": 107.99,
+      "end": 108.63,
+      "text": "You never stop learning.",
+      "blanks": [
+        {
+          "id": "t1s1-b018",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 10,
+          "charEnd": 23,
+          "answer": "stop learning",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "audio": "audio/t1s1/021.mp3",
+      "start": 109.59,
+      "end": 114.03,
+      "text": "In addition, a diplomat needs to be very articulate in their discourse and rhetoric.",
+      "blanks": [
+        {
+          "id": "t1s1-b019",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 41,
+          "charEnd": 51,
+          "answer": "articulate",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b020",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 61,
+          "charEnd": 70,
+          "answer": "discourse",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b021",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 75,
+          "charEnd": 83,
+          "answer": "rhetoric",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "audio": "audio/t1s1/022.mp3",
+      "start": 114.55,
+      "end": 120.21,
+      "text": "Whether it is defusing attention or enacting policy, people and communication skills are vital.",
+      "blanks": [
+        {
+          "id": "t1s1-b022",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 36,
+          "charEnd": 51,
+          "answer": "enacting policy",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b023",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 64,
+          "charEnd": 84,
+          "answer": "communication skills",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "audio": "audio/t1s1/023.mp3",
+      "start": 201.33,
+      "end": 205.21,
+      "text": "It's getting late and we're both displaying signs of weariness.",
+      "blanks": [
+        {
+          "id": "t1s1-b024",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 44,
+          "charEnd": 62,
+          "answer": "signs of weariness",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "audio": "audio/t1s1/024.mp3",
+      "start": 205.89,
+      "end": 208.83,
+      "text": "I think we should call it a day and meet again tomorrow morning.",
+      "blanks": [
+        {
+          "id": "t1s1-b025",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 47,
+          "charEnd": 63,
+          "answer": "tomorrow morning",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "audio": "audio/t1s1/025.mp3",
+      "start": 208.73,
+      "end": 209.93,
+      "text": "Oh, come on, Jeff.",
+      "blanks": []
+    },
+    {
+      "index": 26,
+      "audio": "audio/t1s1/026.mp3",
+      "start": 210.01,
+      "end": 211.09,
+      "text": "We are so close!",
+      "blanks": []
+    },
+    {
+      "index": 27,
+      "audio": "audio/t1s1/027.mp3",
+      "start": 211.55,
+      "end": 213.05,
+      "text": "Don't you think we are almost done?",
+      "blanks": []
+    },
+    {
+      "index": 28,
+      "audio": "audio/t1s1/028.mp3",
+      "start": 213.49,
+      "end": 215.29,
+      "text": "Let's do two more hours, please.",
+      "blanks": []
+    },
+    {
+      "index": 29,
+      "audio": "audio/t1s1/029.mp3",
+      "start": 216.37,
+      "end": 218.05,
+      "text": "One hour, then I'm going home.",
+      "blanks": []
+    },
+    {
+      "index": 30,
+      "audio": "audio/t1s1/030.mp3",
+      "start": 218.87,
+      "end": 219.17,
+      "text": "OK, fine.",
+      "blanks": []
+    },
+    {
+      "index": 31,
+      "audio": "audio/t1s1/031.mp3",
+      "start": 219.65,
+      "end": 225.53,
+      "text": "I think we are making good progress, and that with a few more amendments, we will be all done.",
+      "blanks": [
+        {
+          "id": "t1s1-b026",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 15,
+          "charEnd": 35,
+          "answer": "making good progress",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b027",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 62,
+          "charEnd": 72,
+          "answer": "amendments",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "audio": "audio/t1s1/032.mp3",
+      "start": 226.17,
+      "end": 227.71,
+      "text": "I'm sure looking forward to it.",
+      "blanks": [
+        {
+          "id": "t1s1-b028",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 9,
+          "charEnd": 24,
+          "answer": "looking forward",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 33,
+      "audio": "audio/t1s1/033.mp3",
+      "start": 228.17,
+      "end": 229.69,
+      "text": "I'm so tired of this project.",
+      "blanks": [
+        {
+          "id": "t1s1-b029",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 7,
+          "charEnd": 15,
+          "answer": "tired of",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 34,
+      "audio": "audio/t1s1/034.mp3",
+      "start": 230.31,
+      "end": 230.91,
+      "text": "Don't get me wrong.",
+      "blanks": []
+    },
+    {
+      "index": 35,
+      "audio": "audio/t1s1/035.mp3",
+      "start": 231.63,
+      "end": 237.81,
+      "text": "It's a great professional opportunity for me and a milestone for the company, but it's just been so long.",
+      "blanks": [
+        {
+          "id": "t1s1-b030",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 13,
+          "charEnd": 37,
+          "answer": "professional opportunity",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b031",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 51,
+          "charEnd": 60,
+          "answer": "milestone",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 36,
+      "audio": "audio/t1s1/036.mp3",
+      "start": 238.21,
+      "end": 238.59,
+      "text": "Yeah.",
+      "blanks": []
+    },
+    {
+      "index": 37,
+      "audio": "audio/t1s1/037.mp3",
+      "start": 238.71,
+      "end": 243.15,
+      "text": "Two months working on nothing but the same contract is a little tough.",
+      "blanks": [
+        {
+          "id": "t1s1-b032",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 38,
+          "charEnd": 51,
+          "answer": "same contract",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b033",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 64,
+          "charEnd": 69,
+          "answer": "tough",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 38,
+      "audio": "audio/t1s1/038.mp3",
+      "start": 243.31,
+      "end": 247.75,
+      "text": "Nevertheless, I think that with a bit of luck, we'll be done by next week.",
+      "blanks": [
+        {
+          "id": "t1s1-b034",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 34,
+          "charEnd": 45,
+          "answer": "bit of luck",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 39,
+      "audio": "audio/t1s1/039.mp3",
+      "start": 248.13,
+      "end": 250.25,
+      "text": "Ha, you must be delusional.",
+      "blanks": [
+        {
+          "id": "t1s1-b035",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 16,
+          "charEnd": 26,
+          "answer": "delusional",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 40,
+      "audio": "audio/t1s1/040.mp3",
+      "start": 250.67,
+      "end": 251.61,
+      "text": "You don't think so?",
+      "blanks": []
+    },
+    {
+      "index": 41,
+      "audio": "audio/t1s1/041.mp3",
+      "start": 251.99,
+      "end": 252.73,
+      "text": "No chance.",
+      "blanks": []
+    },
+    {
+      "index": 42,
+      "audio": "audio/t1s1/042.mp3",
+      "start": 253.69,
+      "end": 258.13,
+      "text": "Sections 4, 5, 8 and 9 still have to be aligned to the new framework.",
+      "blanks": [
+        {
+          "id": "t1s1-b036",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 40,
+          "charEnd": 47,
+          "answer": "aligned",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b037",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 55,
+          "charEnd": 68,
+          "answer": "new framework",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 43,
+      "audio": "audio/t1s1/043.mp3",
+      "start": 258.73,
+      "end": 263.85,
+      "text": "Then we need to proofread the whole thing and make sure all selling points are watertight.",
+      "blanks": [
+        {
+          "id": "t1s1-b038",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 16,
+          "charEnd": 25,
+          "answer": "proofread",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b039",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 60,
+          "charEnd": 74,
+          "answer": "selling points",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b040",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 79,
+          "charEnd": 89,
+          "answer": "watertight",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 44,
+      "audio": "audio/t1s1/044.mp3",
+      "start": 264.29,
+      "end": 267.07,
+      "text": "But that will all take no more than a couple of days.",
+      "blanks": []
+    },
+    {
+      "index": 45,
+      "audio": "audio/t1s1/045.mp3",
+      "start": 267.78,
+      "end": 268.77,
+      "text": "I wasn't finished.",
+      "blanks": []
+    },
+    {
+      "index": 46,
+      "audio": "audio/t1s1/046.mp3",
+      "start": 268.77,
+      "end": 272.87,
+      "text": "When we are done with it and send it upstairs, what do you think will happen?",
+      "blanks": []
+    },
+    {
+      "index": 47,
+      "audio": "audio/t1s1/047.mp3",
+      "start": 273.43,
+      "end": 273.61,
+      "text": "What?",
+      "blanks": []
+    },
+    {
+      "index": 48,
+      "audio": "audio/t1s1/048.mp3",
+      "start": 273.97,
+      "end": 276.27,
+      "text": "They'll argue about it for like a month.",
+      "blanks": []
+    },
+    {
+      "index": 49,
+      "audio": "audio/t1s1/049.mp3",
+      "start": 276.65,
+      "end": 281.51,
+      "text": "There's always going to be the odd board member who intervenes and demands rectifications be made.",
+      "blanks": [
+        {
+          "id": "t1s1-b041",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 35,
+          "charEnd": 47,
+          "answer": "board member",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b042",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 52,
+          "charEnd": 62,
+          "answer": "intervenes",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 50,
+      "audio": "audio/t1s1/050.mp3",
+      "start": 282.01,
+      "end": 286.79,
+      "text": "They might think they're being helpful, but in reality they're being obstructive and hampering progress.",
+      "blanks": [
+        {
+          "id": "t1s1-b043",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 44,
+          "charEnd": 54,
+          "answer": "in reality",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b044",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 85,
+          "charEnd": 103,
+          "answer": "hampering progress",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 51,
+      "audio": "audio/t1s1/051.mp3",
+      "start": 287.41,
+      "end": 290.27,
+      "text": "Oh, Jeff, you're too preoccupied and cynical.",
+      "blanks": []
+    },
+    {
+      "index": 52,
+      "audio": "audio/t1s1/052.mp3",
+      "start": 290.75,
+      "end": 292.63,
+      "text": "It won't be anywhere as bad as that.",
+      "blanks": []
+    },
+    {
+      "index": 53,
+      "audio": "audio/t1s1/053.mp3",
+      "start": 292.67,
+      "end": 302.83,
+      "text": "You'll see, the entire managerial hierarchy wants to see this project implemented as soon as possible, and the board, too, is virtually unanimous in its support.",
+      "blanks": [
+        {
+          "id": "t1s1-b045",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 23,
+          "charEnd": 43,
+          "answer": "managerial hierarchy",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b046",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 70,
+          "charEnd": 81,
+          "answer": "implemented",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b047",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 126,
+          "charEnd": 145,
+          "answer": "virtually unanimous",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 54,
+      "audio": "audio/t1s1/054.mp3",
+      "start": 303.53,
+      "end": 307.01,
+      "text": "Go on then, let's stop there and meet up again same time tomorrow.",
+      "blanks": [
+        {
+          "id": "t1s1-b048",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 33,
+          "charEnd": 40,
+          "answer": "meet up",
+          "accepted": []
+        }
+      ]
+    }
+  ]
+}

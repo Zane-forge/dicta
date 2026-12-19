@@ -1,0 +1,72 @@
+{
+  "id": "cam17-t2-p3-q21-22",
+  "bookId": "cam17",
+  "bookNumber": 17,
+  "test": 2,
+  "part": 3,
+  "firstQuestion": 21,
+  "lastQuestion": 22,
+  "audio": "cam17/audio/cam17-t2-p3.mp3",
+  "durationSec": 402.44,
+  "blocks": [
+    {
+      "kind": "choice",
+      "firstQuestion": 21,
+      "lastQuestion": 22,
+      "instruction": "Choose TWO letters, A–E.",
+      "questions": [
+        {
+          "numbers": [
+            21,
+            22
+          ],
+          "selectCount": 2,
+          "prompt": "Which TWO things do the students agree they need to include in their review of Romeo and Juliet?",
+          "options": [
+            {
+              "key": "A",
+              "text": "analysis of the text"
+            },
+            {
+              "key": "B",
+              "text": "a summary of the plot"
+            },
+            {
+              "key": "C",
+              "text": "a description of the theatre"
+            },
+            {
+              "key": "D",
+              "text": "a personal reaction"
+            },
+            {
+              "key": "E",
+              "text": "a reference to particular scenes"
+            }
+          ],
+          "answers": [
+            "D",
+            "E"
+          ],
+          "clipStart": 100.68,
+          "clipEnd": 117.02,
+          "transcript": "talking about the emotional impact the performance had on us [D] ... mention how well the director handled important bits of the play – like when Romeo climbs onto Juliet's balcony [E]",
+          "trapDetail": "'emotional impact on us' = personal reaction (D); 'important bits like balcony scene' = reference to particular scenes (E).",
+          "distractors": [],
+          "clips": [
+            {
+              "label": "答案 D",
+              "start": 100.68,
+              "end": 105.66
+            },
+            {
+              "label": "答案 E",
+              "start": 107.52,
+              "end": 117.02
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

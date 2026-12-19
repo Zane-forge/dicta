@@ -1,0 +1,589 @@
+{
+  "id": "t3s1",
+  "test": 3,
+  "section": 1,
+  "title": "Level 5",
+  "sentences": [
+    {
+      "index": 0,
+      "audio": "audio/t3s1/000.mp3",
+      "start": 87.1,
+      "end": 90.92,
+      "text": "Hello, Junior Cycle camp, Jake speaking.",
+      "blanks": []
+    },
+    {
+      "index": 1,
+      "audio": "audio/t3s1/001.mp3",
+      "start": 90.92,
+      "end": 98.86,
+      "text": "Hi. I'm calling for some information about the cycle camp - I'm thinking of sending my son.",
+      "blanks": []
+    },
+    {
+      "index": 2,
+      "audio": "audio/t3s1/002.mp3",
+      "start": 98.86,
+      "end": 118.27,
+      "text": "Great. Well, it's held every weekday morning over the summer vacation and we focus on basic cycling skills and safety. We have eight levels for children from three years upwards. How old's your son?",
+      "blanks": [
+        {
+          "id": "t3s1-b001",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 54,
+          "charEnd": 69,
+          "answer": "summer vacation",
+          "accepted": []
+        },
+        {
+          "id": "t3s1-b002",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 86,
+          "charEnd": 106,
+          "answer": "basic cycling skills",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "audio": "audio/t3s1/003.mp3",
+      "start": 118.27,
+      "end": 128.33,
+      "text": "Charlie? He's seven. He can ride a bike, but he needs a little more training before he's safe to go on the road.",
+      "blanks": [
+        {
+          "id": "t3s1-b003",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 28,
+          "charEnd": 39,
+          "answer": "ride a bike",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "audio": "audio/t3s1/004.mp3",
+      "start": 128.33,
+      "end": 145.55,
+      "text": "He'd probably be best in Level 5. They start off practising on the site here, and we aim to get them riding on the road, but first they're taken to ride in the park, away from the traffic.",
+      "blanks": [
+        {
+          "id": "t3s1-b004",
+          "kind": "keypoint",
+          "questionNo": 1,
+          "charStart": 160,
+          "charEnd": 164,
+          "answer": "park",
+          "accepted": []
+        },
+        {
+          "id": "t3s1-b005",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 180,
+          "charEnd": 187,
+          "answer": "traffic",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "audio": "audio/t3s1/005.mp3",
+      "start": 145.55,
+      "end": 151.51,
+      "text": "Right. And can you tell me a bit about the instructors?",
+      "blanks": [
+        {
+          "id": "t3s1-b006",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 43,
+          "charEnd": 54,
+          "answer": "instructors",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "audio": "audio/t3s1/006.mp3",
+      "start": 151.51,
+      "end": 162.1,
+      "text": "Well, all our staff wear different coloured shirts. So, we have three supervisors, and they have red shirts.",
+      "blanks": [
+        {
+          "id": "t3s1-b007",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 70,
+          "charEnd": 81,
+          "answer": "supervisors",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "audio": "audio/t3s1/007.mp3",
+      "start": 162.1,
+      "end": 179.07,
+      "text": "They support the instructors, and they also stand in for me if I'm not around. Then the instructors themselves are in blue shirts, and one of these is responsible for each class.",
+      "blanks": [
+        {
+          "id": "t3s1-b008",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 44,
+          "charEnd": 56,
+          "answer": "stand in for",
+          "accepted": []
+        },
+        {
+          "id": "t3s1-b009",
+          "kind": "keypoint",
+          "questionNo": 2,
+          "charStart": 118,
+          "charEnd": 122,
+          "answer": "blue",
+          "accepted": []
+        },
+        {
+          "id": "t3s1-b010",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 151,
+          "charEnd": 166,
+          "answer": "responsible for",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "audio": "audio/t3s1/008.mp3",
+      "start": 179.07,
+      "end": 180.44,
+      "text": "OK.",
+      "blanks": []
+    },
+    {
+      "index": 9,
+      "audio": "audio/t3s1/009.mp3",
+      "start": 180.44,
+      "end": 196.78,
+      "text": "In order to be accepted, all our instructors have to submit a reference from someone who's seen them work with children - like if they've worked as a babysitter, for example.",
+      "blanks": [
+        {
+          "id": "t3s1-b011",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 53,
+          "charEnd": 59,
+          "answer": "submit",
+          "accepted": []
+        },
+        {
+          "id": "t3s1-b012",
+          "kind": "keypoint",
+          "questionNo": 3,
+          "charStart": 62,
+          "charEnd": 71,
+          "answer": "reference",
+          "accepted": []
+        },
+        {
+          "id": "t3s1-b013",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 150,
+          "charEnd": 160,
+          "answer": "babysitter",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "audio": "audio/t3s1/010.mp3",
+      "start": 196.78,
+      "end": 212.76,
+      "text": "Then they have to complete our training course, including how to do lesson plans, and generally care for the well-being of the kids in their class. They do a great job, I have to say.",
+      "blanks": [
+        {
+          "id": "t3s1-b014",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 31,
+          "charEnd": 46,
+          "answer": "training course",
+          "accepted": []
+        },
+        {
+          "id": "t3s1-b015",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 68,
+          "charEnd": 80,
+          "answer": "lesson plans",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "audio": "audio/t3s1/011.mp3",
+      "start": 212.76,
+      "end": 221.33,
+      "text": "Right. And tell me a bit about the classes. What size will Charlie's class be?",
+      "blanks": []
+    },
+    {
+      "index": 12,
+      "audio": "audio/t3s1/012.mp3",
+      "start": 221.33,
+      "end": 230.66,
+      "text": "We have a limit of eight children in each class, so their instructor really gets to know them well.",
+      "blanks": [
+        {
+          "id": "t3s1-b016",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 10,
+          "charEnd": 15,
+          "answer": "limit",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "audio": "audio/t3s1/013.mp3",
+      "start": 230.66,
+      "end": 248.81,
+      "text": "They're out riding most of the time but they have quiet times too, where their instructor might tell them a story that's got something to do with cycling, or get them to play a game together. It's a lot of fun.",
+      "blanks": [
+        {
+          "id": "t3s1-b017",
+          "kind": "keypoint",
+          "questionNo": 4,
+          "charStart": 108,
+          "charEnd": 113,
+          "answer": "story",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "audio": "audio/t3s1/014.mp3",
+      "start": 248.81,
+      "end": 257.47,
+      "text": "It must be. Now, what happens if there's rain? Do the classes still run?",
+      "blanks": [
+        {
+          "id": "t3s1-b018",
+          "kind": "keypoint",
+          "questionNo": 5,
+          "charStart": 41,
+          "charEnd": 45,
+          "answer": "rain",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "audio": "audio/t3s1/015.mp3",
+      "start": 257.47,
+      "end": 265.44,
+      "text": "Oh yes. We don't let that put us off - we just put on our waterproofs and keep cycling.",
+      "blanks": [
+        {
+          "id": "t3s1-b019",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 26,
+          "charEnd": 36,
+          "answer": "put us off",
+          "accepted": []
+        },
+        {
+          "id": "t3s1-b020",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 58,
+          "charEnd": 69,
+          "answer": "waterproofs",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "audio": "audio/t3s1/016.mp3",
+      "start": 300.84,
+      "end": 312.11,
+      "text": "And is there anything special Charlie should bring along with him?",
+      "blanks": [
+        {
+          "id": "t3s1-b021",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 45,
+          "charEnd": 56,
+          "answer": "bring along",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "audio": "audio/t3s1/017.mp3",
+      "start": 312.11,
+      "end": 322.9,
+      "text": "Well, maybe some spare clothes, especially if the weather's not so good. And a snack for break time.",
+      "blanks": [
+        {
+          "id": "t3s1-b022",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 17,
+          "charEnd": 30,
+          "answer": "spare clothes",
+          "accepted": []
+        },
+        {
+          "id": "t3s1-b023",
+          "kind": "keypoint",
+          "questionNo": 6,
+          "charStart": 79,
+          "charEnd": 84,
+          "answer": "snack",
+          "accepted": []
+        },
+        {
+          "id": "t3s1-b024",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 89,
+          "charEnd": 99,
+          "answer": "break time",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "audio": "audio/t3s1/018.mp3",
+      "start": 322.9,
+      "end": 324.78,
+      "text": "How about a drink?",
+      "blanks": []
+    },
+    {
+      "index": 19,
+      "audio": "audio/t3s1/019.mp3",
+      "start": 324.78,
+      "end": 331.63,
+      "text": "No, we'll provide that. And make sure he has shoes, not sandals.",
+      "blanks": [
+        {
+          "id": "t3s1-b025",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 56,
+          "charEnd": 63,
+          "answer": "sandals",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "audio": "audio/t3s1/020.mp3",
+      "start": 331.97,
+      "end": 342.96,
+      "text": "Sure. And just at present Charlie has to take medication every few hours, so I'll make sure he has that.",
+      "blanks": [
+        {
+          "id": "t3s1-b026",
+          "kind": "keypoint",
+          "questionNo": 7,
+          "charStart": 46,
+          "charEnd": 56,
+          "answer": "medication",
+          "accepted": [
+            "medicine"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "audio": "audio/t3s1/021.mp3",
+      "start": 342.96,
+      "end": 350.77,
+      "text": "Absolutely. Just give us details of when he has to take it and we'll make sure he does.",
+      "blanks": []
+    },
+    {
+      "index": 22,
+      "audio": "audio/t3s1/022.mp3",
+      "start": 351.35,
+      "end": 351.95,
+      "text": "Thanks.",
+      "blanks": []
+    },
+    {
+      "index": 23,
+      "audio": "audio/t3s1/023.mp3",
+      "start": 352.49,
+      "end": 382.27,
+      "text": "Now, there are a few things you should know about Day 1 of the camp. The classes normally start at 9.30 every morning, but on Day 1 you should aim to get Charlie here by 9.20. The finishing time will be 12.30 as usual. We need the additional time because there are a few extra things to do.",
+      "blanks": [
+        {
+          "id": "t3s1-b027",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 180,
+          "charEnd": 194,
+          "answer": "finishing time",
+          "accepted": []
+        },
+        {
+          "id": "t3s1-b028",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 231,
+          "charEnd": 246,
+          "answer": "additional time",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "audio": "audio/t3s1/024.mp3",
+      "start": 382.27,
+      "end": 403.59,
+      "text": "The most important is that we have a very careful check to make sure that every child's helmet fits properly. If it doesn't fit, we'll try to adjust it, or we'll find him another one - but he must wear it all the time he's on the bike.",
+      "blanks": [
+        {
+          "id": "t3s1-b029",
+          "kind": "keypoint",
+          "questionNo": 8,
+          "charStart": 88,
+          "charEnd": 94,
+          "answer": "helmet",
+          "accepted": []
+        },
+        {
+          "id": "t3s1-b030",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 95,
+          "charEnd": 108,
+          "answer": "fits properly",
+          "accepted": []
+        },
+        {
+          "id": "t3s1-b031",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 142,
+          "charEnd": 148,
+          "answer": "adjust",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "audio": "audio/t3s1/025.mp3",
+      "start": 403.59,
+      "end": 405.2,
+      "text": "Of course.",
+      "blanks": []
+    },
+    {
+      "index": 26,
+      "audio": "audio/t3s1/026.mp3",
+      "start": 405.2,
+      "end": 421.91,
+      "text": "Then after that, all the instructors will be waiting to meet their classes, and they'll meet up in the tent - you can't miss it. And each instructor will take their class away and get started.",
+      "blanks": [
+        {
+          "id": "t3s1-b032",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 88,
+          "charEnd": 95,
+          "answer": "meet up",
+          "accepted": []
+        },
+        {
+          "id": "t3s1-b033",
+          "kind": "keypoint",
+          "questionNo": 9,
+          "charStart": 103,
+          "charEnd": 107,
+          "answer": "tent",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "audio": "audio/t3s1/027.mp3",
+      "start": 421.91,
+      "end": 435.37,
+      "text": "OK. Well that all sounds good. Now can you tell me how much the camp costs a week?",
+      "blanks": []
+    },
+    {
+      "index": 28,
+      "audio": "audio/t3s1/028.mp3",
+      "start": 435.37,
+      "end": 448.43,
+      "text": "One hundred ninety-nine dollars. We've managed to keep the price more or less the same as last year - it was one hundred ninety then. But the places are filling up quite quickly.",
+      "blanks": [
+        {
+          "id": "t3s1-b034",
+          "kind": "keypoint",
+          "questionNo": 10,
+          "charStart": 0,
+          "charEnd": 23,
+          "answer": "199",
+          "accepted": [
+            "one hundred and ninety nine",
+            "one hundred ninety-nine",
+            "One hundred ninety-nine"
+          ]
+        },
+        {
+          "id": "t3s1-b035",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 153,
+          "charEnd": 163,
+          "answer": "filling up",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "audio": "audio/t3s1/029.mp3",
+      "start": 448.43,
+      "end": 452.6,
+      "text": "Right. OK, well I'd like to book for …",
+      "blanks": []
+    }
+  ]
+}

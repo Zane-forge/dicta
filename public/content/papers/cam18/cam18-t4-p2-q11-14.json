@@ -1,0 +1,137 @@
+{
+  "id": "cam18-t4-p2-q11-14",
+  "bookId": "cam18",
+  "bookNumber": 18,
+  "test": 4,
+  "part": 2,
+  "firstQuestion": 11,
+  "lastQuestion": 14,
+  "audio": "cam18/audio/cam18-t4-p2.mp3",
+  "durationSec": 436.08,
+  "blocks": [
+    {
+      "kind": "choice",
+      "firstQuestion": 11,
+      "lastQuestion": 14,
+      "instruction": "Choose the correct letter, A, B or C.",
+      "questions": [
+        {
+          "numbers": [
+            11
+          ],
+          "selectCount": 1,
+          "prompt": "The museum building was originally",
+          "options": [
+            {
+              "key": "A",
+              "text": "a factory."
+            },
+            {
+              "key": "B",
+              "text": "a private home."
+            },
+            {
+              "key": "C",
+              "text": "a hall of residence."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 67.05,
+          "clipEnd": 81.79,
+          "transcript": "constructed in 1880 as the home of a local businessman",
+          "trapDetail": "'home of a local businessman' = 'a private home' (B).",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            12
+          ],
+          "selectCount": 1,
+          "prompt": "The university uses part of the museum building as",
+          "options": [
+            {
+              "key": "A",
+              "text": "teaching rooms."
+            },
+            {
+              "key": "B",
+              "text": "a research library."
+            },
+            {
+              "key": "C",
+              "text": "administration offices."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 111.41,
+          "clipEnd": 118.59,
+          "transcript": "You may see students going into the building for lessons",
+          "trapDetail": "'students going in for lessons' = 'teaching rooms' (A).",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            13
+          ],
+          "selectCount": 1,
+          "prompt": "What does the guide say about the entrance fee?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Visitors decide whether or not they wish to pay."
+            },
+            {
+              "key": "B",
+              "text": "Only children and students receive a discount."
+            },
+            {
+              "key": "C",
+              "text": "The museum charges extra for special exhibitions."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 150.45,
+          "clipEnd": 158.43,
+          "transcript": "donation box just over there so feel free to give whatever amount you consider appropriate",
+          "trapDetail": "'donation box... give whatever you consider appropriate' = 'Visitors decide whether or not they wish to pay' (A).",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            14
+          ],
+          "selectCount": 1,
+          "prompt": "What are visitors advised to leave in the cloakroom?",
+          "options": [
+            {
+              "key": "A",
+              "text": "cameras"
+            },
+            {
+              "key": "B",
+              "text": "coats"
+            },
+            {
+              "key": "C",
+              "text": "bags"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 174.13,
+          "clipEnd": 184.15,
+          "transcript": "comfortable not carrying around heavy rucksacks, though keep your coats and jackets on",
+          "trapDetail": "Keep coats on (distractor B); leave heavy rucksacks ('bags', C).",
+          "distractors": []
+        }
+      ]
+    }
+  ]
+}

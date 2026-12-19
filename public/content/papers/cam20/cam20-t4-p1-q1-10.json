@@ -1,0 +1,195 @@
+{
+  "id": "cam20-t4-p1-q1-10",
+  "bookId": "cam20",
+  "bookNumber": 20,
+  "test": 4,
+  "part": 1,
+  "firstQuestion": 1,
+  "lastQuestion": 10,
+  "audio": "cam20/audio/cam20-t4-p1.mp3",
+  "durationSec": 442.29,
+  "blocks": [
+    {
+      "kind": "completion",
+      "firstQuestion": 1,
+      "lastQuestion": 10,
+      "instruction": "ONE WORD AND/OR A NUMBER",
+      "sections": [
+        {
+          "heading": "Accommodation",
+          "questions": [
+            {
+              "number": 1,
+              "before": "",
+              "after": " Hotel on George Street",
+              "answer": "Kings",
+              "accepted": [
+                "King's"
+              ],
+              "clipStart": 138.02,
+              "clipEnd": 143.0,
+              "transcript": "I always recommend people stay at the King's Hotel",
+              "trapDetail": "Hotel name 'King's Hotel'.",
+              "distractors": [
+                "George Street"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": null,
+          "questions": [
+            {
+              "number": 2,
+              "before": "Cost of family room per night: £ ",
+              "after": " (approx.)",
+              "answer": "125",
+              "accepted": [],
+              "clipStart": 157.42,
+              "clipEnd": 162.52,
+              "transcript": "If you book a family room, it's about £125 per night",
+              "trapDetail": "'about £125 per night' matches 'approx £ 125'.",
+              "distractors": []
+            }
+          ]
+        },
+        {
+          "heading": "Recommended Trips",
+          "questions": [
+            {
+              "number": 3,
+              "before": "A ",
+              "after": " tour of the city centre (starts in Carlton Square)",
+              "answer": "walking",
+              "accepted": [],
+              "clipStart": 187.4,
+              "clipEnd": 192.74,
+              "transcript": "I think it's better to do a walking tour. It gives you a much better feel for the city",
+              "trapDetail": "'better to do a walking tour' -> 'A walking tour'.",
+              "distractors": [
+                "bus"
+              ]
+            },
+            {
+              "number": 4,
+              "before": "A trip by ",
+              "after": " to the old fort",
+              "answer": "boat",
+              "accepted": [],
+              "clipStart": 201.13,
+              "clipEnd": 207.15,
+              "transcript": "One thing you could do is visit the old fort. You could get there by boat",
+              "trapDetail": "'get there by boat' = 'trip by boat'.",
+              "distractors": [
+                "fort"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Science Museum",
+          "questions": [
+            {
+              "number": 5,
+              "before": "Best day to visit: ",
+              "after": "",
+              "answer": "Tuesday",
+              "accepted": [],
+              "clipStart": 224.35,
+              "clipEnd": 230.21,
+              "transcript": "They're here from Saturday for four nights so Tuesday would be best I think",
+              "trapDetail": "Saturday is arrival day (distractor); 'Tuesday would be best'.",
+              "distractors": [
+                "Saturday"
+              ]
+            },
+            {
+              "number": 6,
+              "before": "See the exhibition about ",
+              "after": " which opens soon",
+              "answer": "space",
+              "accepted": [],
+              "clipStart": 244.97,
+              "clipEnd": 249.41,
+              "transcript": "There's another one starting soon on space, which looks really good too",
+              "trapDetail": "'starting soon on space' = 'opens soon about space'.",
+              "distractors": [
+                "science"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Clacton Market",
+          "questions": [
+            {
+              "number": 7,
+              "before": "Good for ",
+              "after": " food",
+              "answer": "vegetarian",
+              "accepted": [],
+              "clipStart": 295.57,
+              "clipEnd": 301.17,
+              "transcript": "My cousin's vegetarian. I know it's one of the best places for that kind of food",
+              "trapDetail": "'cousin's vegetarian... best places for that kind of food' -> 'vegetarian food'.",
+              "distractors": [
+                "market"
+              ]
+            },
+            {
+              "number": 8,
+              "before": "Need to have lunch before ",
+              "after": " p.m.",
+              "answer": "2.30",
+              "accepted": [
+                "2:30"
+              ],
+              "clipStart": 306.91,
+              "clipEnd": 311.11,
+              "transcript": "At the weekend, most of the stores stop serving lunch at 2.30",
+              "trapDetail": "'stop serving lunch at 2.30' -> 'before 2.30 p.m.'.",
+              "distractors": []
+            }
+          ]
+        },
+        {
+          "heading": "Theatre Tickets",
+          "questions": [
+            {
+              "number": 9,
+              "before": "Save up to ",
+              "after": " % on ticket prices at bargaintickets.com",
+              "answer": "75",
+              "accepted": [],
+              "clipStart": 328.49,
+              "clipEnd": 331.89,
+              "transcript": "On some seats there a 75% discount",
+              "trapDetail": "'75% discount' = 'Save up to 75%'.",
+              "distractors": []
+            }
+          ]
+        },
+        {
+          "heading": "Free Activities",
+          "questions": [
+            {
+              "number": 10,
+              "before": "Climb Telegraph Hill to see a view of the ",
+              "after": "",
+              "answer": "port",
+              "accepted": [],
+              "clipStart": 362.83,
+              "clipEnd": 365.45,
+              "transcript": "You'll be able to look right down on the port",
+              "trapDetail": "'look right down on the port' = 'view of the port'.",
+              "distractors": [
+                "hill",
+                "gardens"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

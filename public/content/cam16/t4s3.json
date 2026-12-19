@@ -1,0 +1,603 @@
+{
+  "id": "t4s3",
+  "test": 4,
+  "section": 3,
+  "title": "Which TWO benefits of city bike-sharing schemes do the st...",
+  "sentences": [
+    {
+      "index": 0,
+      "audio": "audio/t4s3/000.mp3",
+      "start": 40.41,
+      "end": 48.61,
+      "text": "Now that we've done all the research into bike-sharing schemes in cities around the world, we need to think about how we're going to organise our report.",
+      "blanks": [
+        {
+          "id": "t4s3-b001",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 28,
+          "charEnd": 41,
+          "answer": "research into",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "audio": "audio/t4s3/001.mp3",
+      "start": 48.61,
+      "end": 53.82,
+      "text": "Right. I think we should start by talking about the benefits.",
+      "blanks": []
+    },
+    {
+      "index": 2,
+      "audio": "audio/t4s3/002.mp3",
+      "start": 53.82,
+      "end": 67.01,
+      "text": "I mean it's great that so many cities have introduced these schemes where anyone can pick up a bike from dozens of different locations and hire it for a few hours. It makes riding a bike very convenient for people.",
+      "blanks": [
+        {
+          "id": "t4s3-b002",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 85,
+          "charEnd": 92,
+          "answer": "pick up",
+          "accepted": []
+        },
+        {
+          "id": "t4s3-b003",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 139,
+          "charEnd": 143,
+          "answer": "hire",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "audio": "audio/t4s3/003.mp3",
+      "start": 67.33,
+      "end": 73.27,
+      "text": "Yes, but the costs can add up and that puts people on low incomes off in some places.",
+      "blanks": [
+        {
+          "id": "t4s3-b004",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 23,
+          "charEnd": 29,
+          "answer": "add up",
+          "accepted": []
+        },
+        {
+          "id": "t4s3-b005",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 54,
+          "charEnd": 65,
+          "answer": "low incomes",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "audio": "audio/t4s3/004.mp3",
+      "start": 73.27,
+      "end": 85.27,
+      "text": "I suppose so, but if it means more people in general are cycling rather than driving, then because they're increasing the amount of physical activity they do, it's good for their health",
+      "blanks": [
+        {
+          "id": "t4s3-b006",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 132,
+          "charEnd": 149,
+          "answer": "physical activity",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "audio": "audio/t4s3/005.mp3",
+      "start": 85.61,
+      "end": 95.97,
+      "text": "OK. But isn't that of less importance? I mean, doesn't the impact of reduced emissions on air pollution have a more significant effect on people's health?",
+      "blanks": [
+        {
+          "id": "t4s3-b007",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 69,
+          "charEnd": 86,
+          "answer": "reduced emissions",
+          "accepted": []
+        },
+        {
+          "id": "t4s3-b008",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 90,
+          "charEnd": 103,
+          "answer": "air pollution",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "audio": "audio/t4s3/006.mp3",
+      "start": 96.43,
+      "end": 105.62,
+      "text": "Certainly, in some cities bike-sharing had made a big contribution to that. And also helped to cut the number of cars on the road significantly.",
+      "blanks": [
+        {
+          "id": "t4s3-b009",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 54,
+          "charEnd": 66,
+          "answer": "contribution",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "audio": "audio/t4s3/007.mp3",
+      "start": 105.62,
+      "end": 106.75,
+      "text": "Which is the main point.",
+      "blanks": []
+    },
+    {
+      "index": 8,
+      "audio": "audio/t4s3/008.mp3",
+      "start": 107.07,
+      "end": 115.03,
+      "text": "Exactly. But I'd say it's had less of an impact on noise pollution because there are still loads of buses and lorries around.",
+      "blanks": [
+        {
+          "id": "t4s3-b010",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 51,
+          "charEnd": 66,
+          "answer": "noise pollution",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "audio": "audio/t4s3/009.mp3",
+      "start": 115.51,
+      "end": 116.25,
+      "text": "Right.",
+      "blanks": []
+    },
+    {
+      "index": 10,
+      "audio": "audio/t4s3/010.mp3",
+      "start": 116.25,
+      "end": 119.77,
+      "text": "Shall we quickly discuss the recommendations we're going to make?",
+      "blanks": [
+        {
+          "id": "t4s3-b011",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 29,
+          "charEnd": 44,
+          "answer": "recommendations",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "audio": "audio/t4s3/011.mp3",
+      "start": 120.29,
+      "end": 122.65,
+      "text": "In order to ensure bike-sharing schemes are successful?",
+      "blanks": []
+    },
+    {
+      "index": 12,
+      "audio": "audio/t4s3/012.mp3",
+      "start": 123.11,
+      "end": 123.37,
+      "text": "Yes.",
+      "blanks": []
+    },
+    {
+      "index": 13,
+      "audio": "audio/t4s3/013.mp3",
+      "start": 123.71,
+      "end": 133.41,
+      "text": "OK. Well, while I think it's nice to have really state-of-the art bikes with things like GPS, I wouldn't say they're absolutely necessary.",
+      "blanks": []
+    },
+    {
+      "index": 14,
+      "audio": "audio/t4s3/014.mp3",
+      "start": 133.41,
+      "end": 146.31,
+      "text": "But some technical things are really important - like a fully functional app - so people can make payments and book bikes easily. Places which haven't invested in that have really struggled.",
+      "blanks": [
+        {
+          "id": "t4s3-b012",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 56,
+          "charEnd": 72,
+          "answer": "fully functional",
+          "accepted": []
+        },
+        {
+          "id": "t4s3-b013",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 93,
+          "charEnd": 106,
+          "answer": "make payments",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "audio": "audio/t4s3/015.mp3",
+      "start": 146.65,
+      "end": 160.21,
+      "text": "Good point … Some people say there shouldn't be competing companies offering separate bike-sharing schemes, but in some really big cities, competition's beneficial and anyway one company might not be able to manage the whole thing.",
+      "blanks": [
+        {
+          "id": "t4s3-b014",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 48,
+          "charEnd": 67,
+          "answer": "competing companies",
+          "accepted": []
+        },
+        {
+          "id": "t4s3-b015",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 153,
+          "charEnd": 163,
+          "answer": "beneficial",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "audio": "audio/t4s3/016.mp3",
+      "start": 160.47,
+      "end": 165.07,
+      "text": "Right. Deciding how much to invest is a big question.",
+      "blanks": []
+    },
+    {
+      "index": 17,
+      "audio": "audio/t4s3/017.mp3",
+      "start": 165.07,
+      "end": 182.09,
+      "text": "Cities which have opened loads of new bike lanes at the same time as introducing bike-sharing schemes have generally been more successful - but there are examples of successful schemes where this hasn't happened … What does matter though - is having a big publicity campaign.",
+      "blanks": [
+        {
+          "id": "t4s3-b016",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 38,
+          "charEnd": 48,
+          "answer": "bike lanes",
+          "accepted": []
+        },
+        {
+          "id": "t4s3-b017",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 256,
+          "charEnd": 274,
+          "answer": "publicity campaign",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "audio": "audio/t4s3/018.mp3",
+      "start": 182.61,
+      "end": 192.08,
+      "text": "Definitely. If people don't know how to use the scheme or don't understand its benefits, they won't use it. People need a lot of persuasion to stop using their cars.",
+      "blanks": []
+    },
+    {
+      "index": 19,
+      "audio": "audio/t4s3/019.mp3",
+      "start": 239.7,
+      "end": 245.08,
+      "text": "Shall we look at some examples now? And say what we think is good or bad about them.",
+      "blanks": []
+    },
+    {
+      "index": 20,
+      "audio": "audio/t4s3/020.mp3",
+      "start": 245.44,
+      "end": 250.66,
+      "text": "I suppose we should start with Amsterdam as this was one of the first cities to have a bike-sharing scheme.",
+      "blanks": []
+    },
+    {
+      "index": 21,
+      "audio": "audio/t4s3/021.mp3",
+      "start": 250.9,
+      "end": 262.84,
+      "text": "Yes. There was already a strong culture of cycling here. In a way it's strange that there was such a demand for bike-sharing because you'd have thought most people would have used their own bikes.",
+      "blanks": [
+        {
+          "id": "t4s3-b018",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 101,
+          "charEnd": 111,
+          "answer": "demand for",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "audio": "audio/t4s3/022.mp3",
+      "start": 263.26,
+      "end": 268.88,
+      "text": "And yet it's one of the best-used schemes … Dublin's an interesting example of a success story.",
+      "blanks": [
+        {
+          "id": "t4s3-b019",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 81,
+          "charEnd": 94,
+          "answer": "success story",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "audio": "audio/t4s3/023.mp3",
+      "start": 269.28,
+      "end": 272.4,
+      "text": "It must be because the public transport system's quite limited.",
+      "blanks": [
+        {
+          "id": "t4s3-b020",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 23,
+          "charEnd": 46,
+          "answer": "public transport system",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "audio": "audio/t4s3/024.mp3",
+      "start": 272.94,
+      "end": 283.42,
+      "text": "Not really - there's no underground, but there are trams and a good bus network. I'd say price has a lot to do with it. It's one of the cheapest schemes in Europe to join.",
+      "blanks": [
+        {
+          "id": "t4s3-b021",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 51,
+          "charEnd": 56,
+          "answer": "trams",
+          "accepted": []
+        },
+        {
+          "id": "t4s3-b022",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 68,
+          "charEnd": 79,
+          "answer": "bus network",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "audio": "audio/t4s3/025.mp3",
+      "start": 283.9,
+      "end": 289.42,
+      "text": "But the buses are really slow - anyway the weather certainly can't be a factor!",
+      "blanks": []
+    },
+    {
+      "index": 26,
+      "audio": "audio/t4s3/026.mp3",
+      "start": 289.8,
+      "end": 293.66,
+      "text": "No - definitely not. The London scheme's been quite successful",
+      "blanks": []
+    },
+    {
+      "index": 27,
+      "audio": "audio/t4s3/027.mp3",
+      "start": 293.66,
+      "end": 303.36,
+      "text": "Yes - it's been a really good thing for the city. The bikes are popular and the whole system is well maintained but it isn't expanding quickly enough.",
+      "blanks": [
+        {
+          "id": "t4s3-b023",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 96,
+          "charEnd": 111,
+          "answer": "well maintained",
+          "accepted": []
+        },
+        {
+          "id": "t4s3-b024",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 125,
+          "charEnd": 134,
+          "answer": "expanding",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "audio": "audio/t4s3/028.mp3",
+      "start": 303.72,
+      "end": 308.94,
+      "text": "Basically, not enough's been spent on increasing the number of cycle lanes. Hopefully that'll change.",
+      "blanks": [
+        {
+          "id": "t4s3-b025",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 63,
+          "charEnd": 74,
+          "answer": "cycle lanes",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "audio": "audio/t4s3/029.mp3",
+      "start": 309.4,
+      "end": 313.48,
+      "text": "Yes. Now what about outside Europe?",
+      "blanks": []
+    },
+    {
+      "index": 30,
+      "audio": "audio/t4s3/030.mp3",
+      "start": 313.48,
+      "end": 318.47,
+      "text": "Well bike-sharing schemes have taken off in places like Buenos Aires.",
+      "blanks": [
+        {
+          "id": "t4s3-b026",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 31,
+          "charEnd": 40,
+          "answer": "taken off",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "audio": "audio/t4s3/031.mp3",
+      "start": 318.47,
+      "end": 328.2,
+      "text": "Mmm. They built a huge network of cycle lanes to support the introduction of the scheme there, didn't they? It attracted huge numbers of cyclists where previously there were hardly any.",
+      "blanks": []
+    },
+    {
+      "index": 32,
+      "audio": "audio/t4s3/032.mp3",
+      "start": 328.6,
+      "end": 329.98,
+      "text": "An example of good planning.",
+      "blanks": []
+    },
+    {
+      "index": 33,
+      "audio": "audio/t4s3/033.mp3",
+      "start": 330.38,
+      "end": 340.6,
+      "text": "Absolutely. New York is a good example of how not to introduce a scheme. When they launched it, it was more than ten times the price of most other schemes.",
+      "blanks": [
+        {
+          "id": "t4s3-b027",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 83,
+          "charEnd": 91,
+          "answer": "launched",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 34,
+      "audio": "audio/t4s3/034.mp3",
+      "start": 341.2,
+      "end": 347.7,
+      "text": "More than it costs to take a taxi, Crazy. I think the organisers lacked vision and ambition there.",
+      "blanks": [
+        {
+          "id": "t4s3-b028",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 65,
+          "charEnd": 78,
+          "answer": "lacked vision",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 35,
+      "audio": "audio/t4s3/035.mp3",
+      "start": 348.04,
+      "end": 355.61,
+      "text": "I think so too. Sydney would be a good example to use. I would have expected it to have grown pretty quickly here.",
+      "blanks": []
+    },
+    {
+      "index": 36,
+      "audio": "audio/t4s3/036.mp3",
+      "start": 355.87,
+      "end": 363.37,
+      "text": "Yes. I can't quite work out why it hasn't been an instant success like some of the others. It's a shame really.",
+      "blanks": [
+        {
+          "id": "t4s3-b029",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 19,
+          "charEnd": 27,
+          "answer": "work out",
+          "accepted": []
+        },
+        {
+          "id": "t4s3-b030",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 50,
+          "charEnd": 65,
+          "answer": "instant success",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 37,
+      "audio": "audio/t4s3/037.mp3",
+      "start": 363.63,
+      "end": 375.14,
+      "text": "I know. OK so now we've thought about …",
+      "blanks": []
+    }
+  ]
+}

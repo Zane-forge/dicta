@@ -1,0 +1,750 @@
+{
+  "id": "t2s1",
+  "test": 2,
+  "section": 1,
+  "title": "Library",
+  "sentences": [
+    {
+      "index": 0,
+      "audio": "audio/t2s1/000.mp3",
+      "start": 91.44,
+      "end": 94.15,
+      "text": "Hello, Jane Fairbanks speaking.",
+      "blanks": []
+    },
+    {
+      "index": 1,
+      "audio": "audio/t2s1/001.mp3",
+      "start": 94.15,
+      "end": 106.35,
+      "text": "Oh, good morning. My name's Frank Pritchard. I've just retired and moved to Southoe. I'd like to become a volunteer, and I gather you co-ordinate voluntary work in the village.",
+      "blanks": [
+        {
+          "id": "t2s1-b001",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 55,
+          "charEnd": 62,
+          "answer": "retired",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b002",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 146,
+          "charEnd": 160,
+          "answer": "voluntary work",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "audio": "audio/t2s1/002.mp3",
+      "start": 106.71,
+      "end": 107.89,
+      "text": "That's right.",
+      "blanks": []
+    },
+    {
+      "index": 3,
+      "audio": "audio/t2s1/003.mp3",
+      "start": 107.89,
+      "end": 110.29,
+      "text": "What sort of thing could I do?",
+      "blanks": []
+    },
+    {
+      "index": 4,
+      "audio": "audio/t2s1/004.mp3",
+      "start": 110.29,
+      "end": 126.13,
+      "text": "Well, we need help with the village library. We borrow books from the town library, and individuals also donate them. So, one thing you could do is get involved in collecting them – if you've got a car, that is.",
+      "blanks": [
+        {
+          "id": "t2s1-b003",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 48,
+          "charEnd": 60,
+          "answer": "borrow books",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b004",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 105,
+          "charEnd": 111,
+          "answer": "donate",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b005",
+          "kind": "keypoint",
+          "questionNo": 1,
+          "charStart": 164,
+          "charEnd": 174,
+          "answer": "collecting",
+          "accepted": [
+            "collect"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "audio": "audio/t2s1/005.mp3",
+      "start": 126.59,
+      "end": 128.41,
+      "text": "Yes, that's no problem.",
+      "blanks": []
+    },
+    {
+      "index": 6,
+      "audio": "audio/t2s1/006.mp3",
+      "start": 128.41,
+      "end": 142.35,
+      "text": "The times are pretty flexible so we can arrange it to suit you. Another thing is the records that we keep of the books we're given, and those we borrow and need to return to the town library.",
+      "blanks": [
+        {
+          "id": "t2s1-b006",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 21,
+          "charEnd": 29,
+          "answer": "flexible",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b007",
+          "kind": "keypoint",
+          "questionNo": 2,
+          "charStart": 85,
+          "charEnd": 92,
+          "answer": "records",
+          "accepted": [
+            "record"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "audio": "audio/t2s1/007.mp3",
+      "start": 142.35,
+      "end": 147.3,
+      "text": "It would be very useful to have another person to help keep them up to date.",
+      "blanks": [
+        {
+          "id": "t2s1-b008",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 65,
+          "charEnd": 75,
+          "answer": "up to date",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "audio": "audio/t2s1/008.mp3",
+      "start": 147.3,
+      "end": 153.13,
+      "text": "Right. I'm used to working on a computer – I presume they're computerised?",
+      "blanks": []
+    },
+    {
+      "index": 9,
+      "audio": "audio/t2s1/009.mp3",
+      "start": 153.13,
+      "end": 154.31,
+      "text": "Oh yes.",
+      "blanks": []
+    },
+    {
+      "index": 10,
+      "audio": "audio/t2s1/010.mp3",
+      "start": 154.31,
+      "end": 159.63,
+      "text": "Is the library purpose-built? I haven't noticed it when I've walked round the village.",
+      "blanks": []
+    },
+    {
+      "index": 11,
+      "audio": "audio/t2s1/011.mp3",
+      "start": 160.17,
+      "end": 168.22,
+      "text": "No, we simply have the use of a room in the village hall, the West Room. It's on the left as you go in.",
+      "blanks": [
+        {
+          "id": "t2s1-b009",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 44,
+          "charEnd": 56,
+          "answer": "village hall",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b010",
+          "kind": "keypoint",
+          "questionNo": 3,
+          "charStart": 62,
+          "charEnd": 66,
+          "answer": "West",
+          "accepted": [
+            "west"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "audio": "audio/t2s1/012.mp3",
+      "start": 168.22,
+      "end": 170.63,
+      "text": "I must go and have a look inside the hall.",
+      "blanks": []
+    },
+    {
+      "index": 13,
+      "audio": "audio/t2s1/013.mp3",
+      "start": 171.13,
+      "end": 173.5,
+      "text": "Yes, it's a nice building.",
+      "blanks": []
+    },
+    {
+      "index": 14,
+      "audio": "audio/t2s1/014.mp3",
+      "start": 173.5,
+      "end": 179.13,
+      "text": "Do you run a lunch club in the village for elderly people? I know a lot of places do.",
+      "blanks": [
+        {
+          "id": "t2s1-b011",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 13,
+          "charEnd": 23,
+          "answer": "lunch club",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b012",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 43,
+          "charEnd": 57,
+          "answer": "elderly people",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "audio": "audio/t2s1/015.mp3",
+      "start": 179.69,
+      "end": 182.8,
+      "text": "Yes, we have a very successful club.",
+      "blanks": []
+    },
+    {
+      "index": 16,
+      "audio": "audio/t2s1/016.mp3",
+      "start": 182.8,
+      "end": 186.41,
+      "text": "I could help with transport, if that's of any use.",
+      "blanks": [
+        {
+          "id": "t2s1-b013",
+          "kind": "keypoint",
+          "questionNo": 4,
+          "charStart": 18,
+          "charEnd": 27,
+          "answer": "transport",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "audio": "audio/t2s1/017.mp3",
+      "start": 186.41,
+      "end": 194.03,
+      "text": "Ooo definitely. People come to the club from neighbouring villages, and we're always in need of more drivers.",
+      "blanks": [
+        {
+          "id": "t2s1-b014",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 45,
+          "charEnd": 66,
+          "answer": "neighbouring villages",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "audio": "audio/t2s1/018.mp3",
+      "start": 194.03,
+      "end": 205.04,
+      "text": "And does the club have groups that focus on a particular hobby, too? I could get involved in one or two, particularly if there are any art groups.",
+      "blanks": [
+        {
+          "id": "t2s1-b015",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 35,
+          "charEnd": 43,
+          "answer": "focus on",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b016",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 77,
+          "charEnd": 92,
+          "answer": "get involved in",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b017",
+          "kind": "keypoint",
+          "questionNo": 5,
+          "charStart": 135,
+          "charEnd": 138,
+          "answer": "art",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "audio": "audio/t2s1/019.mp3",
+      "start": 205.04,
+      "end": 210.48,
+      "text": "Excellent. I'll find out where we need help and get back to you.",
+      "blanks": [
+        {
+          "id": "t2s1-b018",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 48,
+          "charEnd": 59,
+          "answer": "get back to",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "audio": "audio/t2s1/020.mp3",
+      "start": 210.48,
+      "end": 216.52,
+      "text": "Fine. What about help for individual residents. Do you arrange that at all?",
+      "blanks": []
+    },
+    {
+      "index": 21,
+      "audio": "audio/t2s1/021.mp3",
+      "start": 217.04,
+      "end": 228.68,
+      "text": "Yes, we do it as a one-off. In fact, there's Mrs Carroll. She needs a lift to the hospital next week, and we're struggling to find someone.",
+      "blanks": [
+        {
+          "id": "t2s1-b019",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 62,
+          "charEnd": 74,
+          "answer": "needs a lift",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b020",
+          "kind": "keypoint",
+          "questionNo": 6,
+          "charStart": 82,
+          "charEnd": 90,
+          "answer": "hospital",
+          "accepted": [
+            "the hospital"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "audio": "audio/t2s1/022.mp3",
+      "start": 228.68,
+      "end": 230.02,
+      "text": "When's her appointment?",
+      "blanks": [
+        {
+          "id": "t2s1-b021",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 11,
+          "charEnd": 22,
+          "answer": "appointment",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "audio": "audio/t2s1/023.mp3",
+      "start": 230.54,
+      "end": 234.17,
+      "text": "On Tuesday. It would take the whole morning.",
+      "blanks": []
+    },
+    {
+      "index": 24,
+      "audio": "audio/t2s1/024.mp3",
+      "start": 234.17,
+      "end": 235.22,
+      "text": "I could do that.",
+      "blanks": []
+    },
+    {
+      "index": 25,
+      "audio": "audio/t2s1/025.mp3",
+      "start": 235.22,
+      "end": 248.63,
+      "text": "Oh, that would be great. Thank you. And also, next week, we're arranging to have some work done to Mr Selsbury's house before he moves, as he isn't healthy enough to do it himself.",
+      "blanks": []
+    },
+    {
+      "index": 26,
+      "audio": "audio/t2s1/026.mp3",
+      "start": 248.63,
+      "end": 256.78,
+      "text": "We're got some people to decorate his kitchen, but if you could do some weeding in his garden, that would be wonderful.",
+      "blanks": [
+        {
+          "id": "t2s1-b022",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 25,
+          "charEnd": 33,
+          "answer": "decorate",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b023",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 72,
+          "charEnd": 79,
+          "answer": "weeding",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b024",
+          "kind": "keypoint",
+          "questionNo": 7,
+          "charStart": 87,
+          "charEnd": 93,
+          "answer": "garden",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "audio": "audio/t2s1/027.mp3",
+      "start": 256.78,
+      "end": 262.54,
+      "text": "OK. I'd enjoy that. And presumably the day and time are flexible.",
+      "blanks": []
+    },
+    {
+      "index": 28,
+      "audio": "audio/t2s1/028.mp3",
+      "start": 263.1,
+      "end": 268.62,
+      "text": "Oh yes. Just say when would suit you best, and we'll let Mr Selsbury know.",
+      "blanks": []
+    },
+    {
+      "index": 29,
+      "audio": "audio/t2s1/029.mp3",
+      "start": 268.62,
+      "end": 269.33,
+      "text": "Good.",
+      "blanks": []
+    },
+    {
+      "index": 30,
+      "audio": "audio/t2s1/030.mp3",
+      "start": 300.56,
+      "end": 307.88,
+      "text": "The volunteers group also organises monthly social events, which is a great way to meet other people, of course.",
+      "blanks": [
+        {
+          "id": "t2s1-b025",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 36,
+          "charEnd": 57,
+          "answer": "monthly social events",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "audio": "audio/t2s1/031.mp3",
+      "start": 307.88,
+      "end": 309.1,
+      "text": "Uhuh.",
+      "blanks": []
+    },
+    {
+      "index": 32,
+      "audio": "audio/t2s1/032.mp3",
+      "start": 309.1,
+      "end": 321.48,
+      "text": "So next month, on the 19th of October, we're holding a quiz – a couple of residents are great at planning unusual ones, and we always fill the village hall.",
+      "blanks": [
+        {
+          "id": "t2s1-b026",
+          "kind": "keypoint",
+          "questionNo": 8,
+          "charStart": 55,
+          "charEnd": 59,
+          "answer": "quiz",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 33,
+      "audio": "audio/t2s1/033.mp3",
+      "start": 322.08,
+      "end": 325.4,
+      "text": "That sounds like fun. Can I do anything to help?",
+      "blanks": []
+    },
+    {
+      "index": 34,
+      "audio": "audio/t2s1/034.mp3",
+      "start": 325.94,
+      "end": 336.34,
+      "text": "Well, because of the summer of people, we need plenty of refreshments for halfway through. So, if you could provide any, we'd be grateful.",
+      "blanks": [
+        {
+          "id": "t2s1-b027",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 57,
+          "charEnd": 69,
+          "answer": "refreshments",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 35,
+      "audio": "audio/t2s1/035.mp3",
+      "start": 336.34,
+      "end": 340.58,
+      "text": "I'm sure I could. I'll think about what to make, and let you know.",
+      "blanks": []
+    },
+    {
+      "index": 36,
+      "audio": "audio/t2s1/036.mp3",
+      "start": 341.0,
+      "end": 359.29,
+      "text": "Thank you. Then on November the 18th, we're holding a dance, also in the village hall. We've booked a band that specialises in music of the 1930s – they've been before, and we've had a lot of requests to bring them back.",
+      "blanks": [
+        {
+          "id": "t2s1-b028",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 44,
+          "charEnd": 59,
+          "answer": "holding a dance",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b029",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 93,
+          "charEnd": 106,
+          "answer": "booked a band",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b030",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 112,
+          "charEnd": 126,
+          "answer": "specialises in",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 37,
+      "audio": "audio/t2s1/037.mp3",
+      "start": 359.29,
+      "end": 363.54,
+      "text": "I'm not really a dancer, but I'd like to do something to help.",
+      "blanks": []
+    },
+    {
+      "index": 38,
+      "audio": "audio/t2s1/038.mp3",
+      "start": 364.04,
+      "end": 377.0,
+      "text": "Well, we sell tickets in advance, and having an extra person to check them at the door, as people arrive, would be good – it can be quite a bottleneck if everyone arrives at once!",
+      "blanks": [
+        {
+          "id": "t2s1-b031",
+          "kind": "keypoint",
+          "questionNo": 9,
+          "charStart": 14,
+          "charEnd": 21,
+          "answer": "tickets",
+          "accepted": [
+            "ticket"
+          ]
+        },
+        {
+          "id": "t2s1-b032",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 22,
+          "charEnd": 32,
+          "answer": "in advance",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b033",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 140,
+          "charEnd": 150,
+          "answer": "bottleneck",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 39,
+      "audio": "audio/t2s1/039.mp3",
+      "start": 377.0,
+      "end": 379.25,
+      "text": "OK, I'm happy with that.",
+      "blanks": []
+    },
+    {
+      "index": 40,
+      "audio": "audio/t2s1/040.mp3",
+      "start": 379.25,
+      "end": 391.46,
+      "text": "We're also arranging a New Year's Eve party. We're expecting that to be a really big event, so instead of the village hall, it'll be held in the Mountfort Hotel.",
+      "blanks": []
+    },
+    {
+      "index": 41,
+      "audio": "audio/t2s1/041.mp3",
+      "start": 391.46,
+      "end": 392.28,
+      "text": "The …?",
+      "blanks": []
+    },
+    {
+      "index": 42,
+      "audio": "audio/t2s1/042.mp3",
+      "start": 392.28,
+      "end": 408.03,
+      "text": "Mountfort. M-O-U-N-T-F-O-R-T Hotel. It isn't in Southoe itself, but it's only a couple of miles away.",
+      "blanks": []
+    },
+    {
+      "index": 43,
+      "audio": "audio/t2s1/043.mp3",
+      "start": 408.03,
+      "end": 419.8,
+      "text": "The hotel will be providing dinner and we've booked a band. The one thing we haven't got yet is a poster. That isn't something you could do, by any chance, is it?",
+      "blanks": [
+        {
+          "id": "t2s1-b034",
+          "kind": "keypoint",
+          "questionNo": 10,
+          "charStart": 98,
+          "charEnd": 104,
+          "answer": "poster",
+          "accepted": [
+            "posters"
+          ]
+        },
+        {
+          "id": "t2s1-b035",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 141,
+          "charEnd": 154,
+          "answer": "by any chance",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 44,
+      "audio": "audio/t2s1/044.mp3",
+      "start": 420.38,
+      "end": 427.18,
+      "text": "Well actually, yes. Before I retired I was a graphic designer, so that's right up my street.",
+      "blanks": [
+        {
+          "id": "t2s1-b036",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 45,
+          "charEnd": 61,
+          "answer": "graphic designer",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 45,
+      "audio": "audio/t2s1/045.mp3",
+      "start": 427.64,
+      "end": 433.77,
+      "text": "Oh perfect! I'll give you the details, and then perhaps you could send me a draft …",
+      "blanks": [
+        {
+          "id": "t2s1-b037",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 76,
+          "charEnd": 81,
+          "answer": "draft",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 46,
+      "audio": "audio/t2s1/046.mp3",
+      "start": 433.77,
+      "end": 434.2,
+      "text": "Of course.",
+      "blanks": []
+    }
+  ]
+}

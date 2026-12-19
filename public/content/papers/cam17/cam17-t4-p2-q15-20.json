@@ -1,0 +1,99 @@
+{
+  "id": "cam17-t4-p2-q15-20",
+  "bookId": "cam17",
+  "bookNumber": 17,
+  "test": 4,
+  "part": 2,
+  "firstQuestion": 15,
+  "lastQuestion": 20,
+  "audio": "cam17/audio/cam17-t4-p2.mp3",
+  "durationSec": 472.63,
+  "blocks": [
+    {
+      "kind": "matching",
+      "firstQuestion": 15,
+      "lastQuestion": 20,
+      "instruction": "Write the correct letter, A, B or C, next to Questions 15–20. You may choose any letter more than once.",
+      "boxTitle": "Ways of reducing staff turnover",
+      "allowReuse": true,
+      "options": [
+        {
+          "key": "A",
+          "text": "improving relationships and teamwork"
+        },
+        {
+          "key": "B",
+          "text": "offering incentives and financial benefits"
+        },
+        {
+          "key": "C",
+          "text": "providing career opportunities"
+        }
+      ],
+      "questions": [
+        {
+          "number": 15,
+          "prompt": "The Sun Club",
+          "answer": "A",
+          "clipStart": 301.9,
+          "clipEnd": 308.98,
+          "transcript": "Junior staff at all levels are regularly invited to meetings where their ideas are welcomed",
+          "trapDetail": "'invited to meetings, welcoming ideas' = 'improving relationships and teamwork' (A).",
+          "distractors": []
+        },
+        {
+          "number": 16,
+          "prompt": "The Portland",
+          "answer": "C",
+          "clipStart": 316.49,
+          "clipEnd": 322.77,
+          "transcript": "scheme for recognising talent amongst their employees",
+          "trapDetail": "'recognising talent / promotions' = 'providing career opportunities' (C).",
+          "distractors": []
+        },
+        {
+          "number": 17,
+          "prompt": "Bluewater Hotels",
+          "answer": "B",
+          "clipStart": 342.43,
+          "clipEnd": 348.27,
+          "transcript": "reward, they're sent on an all-expenses-paid trip abroad every year",
+          "trapDetail": "'paid trip abroad reward' = 'offering incentives and financial benefits' (B).",
+          "distractors": []
+        },
+        {
+          "number": 18,
+          "prompt": "Pentlow Hotels",
+          "answer": "C",
+          "clipStart": 372.66,
+          "clipEnd": 383.38,
+          "transcript": "good prospects, they introduced a management programme",
+          "trapDetail": "'management programme with good prospects' = 'providing career opportunities' (C).",
+          "distractors": []
+        },
+        {
+          "number": 19,
+          "prompt": "Green Planet",
+          "answer": "B",
+          "clipStart": 396.26,
+          "clipEnd": 407.08,
+          "transcript": "issuing vouchers to help cover the cost of childcare",
+          "trapDetail": "'childcare vouchers' = 'offering incentives and financial benefits' (B).",
+          "distractors": []
+        },
+        {
+          "number": 20,
+          "prompt": "The Amesbury",
+          "answer": "A",
+          "clipStart": 414.93,
+          "clipEnd": 428.85,
+          "transcript": "co-operative and supportive environment. For her, the staff are part of a large family",
+          "trapDetail": "'co-operative environment / family' = 'improving relationships and teamwork' (A).",
+          "distractors": []
+        }
+      ],
+      "leadPrompt": "Hotel retention method"
+    }
+  ],
+  "audioStartSec": 265.02
+}

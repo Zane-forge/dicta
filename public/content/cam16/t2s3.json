@@ -1,0 +1,599 @@
+{
+  "id": "t2s3",
+  "test": 2,
+  "section": 3,
+  "title": "Luke read that one reason why we often forget dreams is that",
+  "sentences": [
+    {
+      "index": 0,
+      "audio": "audio/t2s3/000.mp3",
+      "start": 52.68,
+      "end": 58.9,
+      "text": "So Luke, for our next psychology assignment we have to do something on sleep and dreams.",
+      "blanks": [
+        {
+          "id": "t2s3-b001",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 22,
+          "charEnd": 43,
+          "answer": "psychology assignment",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "audio": "audio/t2s3/001.mp3",
+      "start": 58.9,
+      "end": 79.27,
+      "text": "Right. I've just read an article suggesting why we tend to forget most of our dreams soon after we wake up. I mean, most of my dreams aren't that interesting anyway, but what it said was that if we remembered everything, we might get mixed up about what actually happened and what we dreamed.",
+      "blanks": [
+        {
+          "id": "t2s3-b002",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 99,
+          "charEnd": 106,
+          "answer": "wake up",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b003",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 230,
+          "charEnd": 242,
+          "answer": "get mixed up",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "audio": "audio/t2s3/002.mp3",
+      "start": 79.27,
+      "end": 89.78,
+      "text": "So it's a sort of protection. I hadn't heard that idea before. I'd always assumed that it was just that we didn't have room in our memories for all that stuff.",
+      "blanks": []
+    },
+    {
+      "index": 3,
+      "audio": "audio/t2s3/003.mp3",
+      "start": 90.04,
+      "end": 96.13,
+      "text": "Me too. What do you think about the idea that our dreams may predict the future?",
+      "blanks": [
+        {
+          "id": "t2s3-b004",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 61,
+          "charEnd": 79,
+          "answer": "predict the future",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "audio": "audio/t2s3/004.mp3",
+      "start": 96.13,
+      "end": 98.56,
+      "text": "It's a belief that you get all over the world.",
+      "blanks": []
+    },
+    {
+      "index": 5,
+      "audio": "audio/t2s3/005.mp3",
+      "start": 98.84,
+      "end": 113.38,
+      "text": "Yeah, lots of people have a story of it happening to them, but the explanation I've read is that for each dream that comes true, we have thousands that don't, but we don't notice those, we don't even remember them.",
+      "blanks": [
+        {
+          "id": "t2s3-b005",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 117,
+          "charEnd": 127,
+          "answer": "comes true",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "audio": "audio/t2s3/006.mp3",
+      "start": 113.72,
+      "end": 122.06,
+      "text": "We just remember the ones where something in the real world, like a view or an action, happens to trigger a dream memory.",
+      "blanks": [
+        {
+          "id": "t2s3-b006",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 98,
+          "charEnd": 105,
+          "answer": "trigger",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "audio": "audio/t2s3/007.mp3",
+      "start": 122.48,
+      "end": 131.52,
+      "text": "Right. So it's just a coincidence really. Something else I read about is what they call segmented sleeping.",
+      "blanks": [
+        {
+          "id": "t2s3-b007",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 22,
+          "charEnd": 33,
+          "answer": "coincidence",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "audio": "audio/t2s3/008.mp3",
+      "start": 131.52,
+      "end": 142.7,
+      "text": "That's a theory that hundreds of years ago, people used to get up in the middle of the night and have a chat or something to eat, then go back to bed. So I tried it myself.",
+      "blanks": []
+    },
+    {
+      "index": 9,
+      "audio": "audio/t2s3/009.mp3",
+      "start": 142.7,
+      "end": 143.15,
+      "text": "Why?",
+      "blanks": []
+    },
+    {
+      "index": 10,
+      "audio": "audio/t2s3/010.mp3",
+      "start": 143.71,
+      "end": 152.51,
+      "text": "Well it's meant to make you more creative. I don't know why. But I gave it up after a week. It just didn't fit in with my lifestyle.",
+      "blanks": [
+        {
+          "id": "t2s3-b008",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 67,
+          "charEnd": 77,
+          "answer": "gave it up",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b009",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 107,
+          "charEnd": 118,
+          "answer": "fit in with",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "audio": "audio/t2s3/011.mp3",
+      "start": 152.51,
+      "end": 164.59,
+      "text": "But most pre-school children have a short sleep in the day don't they? There was an experiment some students did here last term to see at what age kids should stop having naps.",
+      "blanks": [
+        {
+          "id": "t2s3-b010",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 164,
+          "charEnd": 175,
+          "answer": "having naps",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "audio": "audio/t2s3/012.mp3",
+      "start": 164.59,
+      "end": 175.27,
+      "text": "But they didn't really find an answer. They spent a lot of time working out the most appropriate methodology, but the results didn't seem to show any obvious patterns.",
+      "blanks": [
+        {
+          "id": "t2s3-b011",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 64,
+          "charEnd": 75,
+          "answer": "working out",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b012",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 97,
+          "charEnd": 108,
+          "answer": "methodology",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b013",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 150,
+          "charEnd": 166,
+          "answer": "obvious patterns",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "audio": "audio/t2s3/013.mp3",
+      "start": 175.65,
+      "end": 190.67,
+      "text": "Right. Anyway, let's think about our assignment. Last time I had problems with the final stage, where we had to describe and justify how successful we thought we'd been. I struggled a bit with the action plan too.",
+      "blanks": [
+        {
+          "id": "t2s3-b014",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 125,
+          "charEnd": 132,
+          "answer": "justify",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b015",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 197,
+          "charEnd": 208,
+          "answer": "action plan",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "audio": "audio/t2s3/014.mp3",
+      "start": 191.05,
+      "end": 202.35,
+      "text": "I was OK with the planning, but I got marked down for the self-assessment as well. And I had big problems with the statistical stuff, that's where I really lost marks.",
+      "blanks": [
+        {
+          "id": "t2s3-b016",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 38,
+          "charEnd": 49,
+          "answer": "marked down",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "audio": "audio/t2s3/015.mp3",
+      "start": 202.75,
+      "end": 203.09,
+      "text": "Right.",
+      "blanks": []
+    },
+    {
+      "index": 16,
+      "audio": "audio/t2s3/016.mp3",
+      "start": 250.6,
+      "end": 253.78,
+      "text": "So shall we plan what we have to do for this assignment?",
+      "blanks": []
+    },
+    {
+      "index": 17,
+      "audio": "audio/t2s3/017.mp3",
+      "start": 253.78,
+      "end": 255.06,
+      "text": "OK.",
+      "blanks": []
+    },
+    {
+      "index": 18,
+      "audio": "audio/t2s3/018.mp3",
+      "start": 255.06,
+      "end": 266.98,
+      "text": "First, we have to decide on our research question. So how about 'Is there a relationship between hours of sleep and number of dreams?'",
+      "blanks": [
+        {
+          "id": "t2s3-b017",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 32,
+          "charEnd": 49,
+          "answer": "research question",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b018",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 76,
+          "charEnd": 88,
+          "answer": "relationship",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "audio": "audio/t2s3/019.mp3",
+      "start": 267.54,
+      "end": 274.36,
+      "text": "OK. Then we need to think about who we'll do they study on. About 12 people?",
+      "blanks": []
+    },
+    {
+      "index": 20,
+      "audio": "audio/t2s3/020.mp3",
+      "start": 274.62,
+      "end": 278.6,
+      "text": "Right. And shall we use other psychology students?",
+      "blanks": []
+    },
+    {
+      "index": 21,
+      "audio": "audio/t2s3/021.mp3",
+      "start": 279.18,
+      "end": 284.1,
+      "text": "Let's use people from a different department. What about history?",
+      "blanks": [
+        {
+          "id": "t2s3-b019",
+          "kind": "keypoint",
+          "questionNo": 25,
+          "charStart": 57,
+          "charEnd": 64,
+          "answer": "history",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "audio": "audio/t2s3/022.mp3",
+      "start": 284.42,
+      "end": 289.95,
+      "text": "Yes, they might have interesting dreams! Or literature students?",
+      "blanks": []
+    },
+    {
+      "index": 23,
+      "audio": "audio/t2s3/023.mp3",
+      "start": 289.95,
+      "end": 291.24,
+      "text": "I don't really know any.",
+      "blanks": []
+    },
+    {
+      "index": 24,
+      "audio": "audio/t2s3/024.mp3",
+      "start": 291.6,
+      "end": 302.09,
+      "text": "OK, forget that idea. Then we have to think about our methodology. So we could use observation, but that doesn't seem appropriate.",
+      "blanks": [
+        {
+          "id": "t2s3-b020",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 83,
+          "charEnd": 94,
+          "answer": "observation",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "audio": "audio/t2s3/025.mp3",
+      "start": 302.09,
+      "end": 309.77,
+      "text": "No. it needs to be self-reporting I think. And we could ask them to answer questions online.",
+      "blanks": [
+        {
+          "id": "t2s3-b021",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 68,
+          "charEnd": 91,
+          "answer": "answer questions online",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "audio": "audio/t2s3/026.mp3",
+      "start": 309.77,
+      "end": 319.59,
+      "text": "But in this case, paper might be better as they'll be doing it straight after they wake up … in fact while they're still half-asleep.",
+      "blanks": [
+        {
+          "id": "t2s3-b022",
+          "kind": "keypoint",
+          "questionNo": 26,
+          "charStart": 18,
+          "charEnd": 23,
+          "answer": "paper",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "audio": "audio/t2s3/027.mp3",
+      "start": 320.03,
+      "end": 325.49,
+      "text": "Right. And we'll have to check the ethical guidelines for this sort of research.",
+      "blanks": [
+        {
+          "id": "t2s3-b023",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 35,
+          "charEnd": 53,
+          "answer": "ethical guidelines",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "audio": "audio/t2s3/028.mp3",
+      "start": 325.49,
+      "end": 331.8,
+      "text": "Mm, because our experiment involves humans, so there are special regulations.",
+      "blanks": [
+        {
+          "id": "t2s3-b024",
+          "kind": "keypoint",
+          "questionNo": 27,
+          "charStart": 36,
+          "charEnd": 42,
+          "answer": "humans",
+          "accepted": [
+            "people"
+          ]
+        },
+        {
+          "id": "t2s3-b025",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 65,
+          "charEnd": 76,
+          "answer": "regulations",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "audio": "audio/t2s3/029.mp3",
+      "start": 331.8,
+      "end": 344.49,
+      "text": "Yes, I had a look at those for another assignment I did. There's a whole section on risk assessment, and another section on making sure they aren't put under any unnecessary stress.",
+      "blanks": [
+        {
+          "id": "t2s3-b026",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 84,
+          "charEnd": 99,
+          "answer": "risk assessment",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b027",
+          "kind": "keypoint",
+          "questionNo": 28,
+          "charStart": 174,
+          "charEnd": 180,
+          "answer": "stress",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "audio": "audio/t2s3/030.mp3",
+      "start": 345.01,
+      "end": 348.09,
+      "text": "Let's hope they don't have any bad dreams!",
+      "blanks": []
+    },
+    {
+      "index": 31,
+      "audio": "audio/t2s3/031.mp3",
+      "start": 348.09,
+      "end": 349.25,
+      "text": "Yeah.",
+      "blanks": []
+    },
+    {
+      "index": 32,
+      "audio": "audio/t2s3/032.mp3",
+      "start": 349.25,
+      "end": 365.61,
+      "text": "Then when we've collected all our data we have to analyse it and calculate the correlation between our two variables, that's time sleeping and number of dreams and then present our results visually in a graph.",
+      "blanks": [
+        {
+          "id": "t2s3-b028",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 79,
+          "charEnd": 90,
+          "answer": "correlation",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b029",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 107,
+          "charEnd": 116,
+          "answer": "variables",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b030",
+          "kind": "keypoint",
+          "questionNo": 29,
+          "charStart": 203,
+          "charEnd": 208,
+          "answer": "graph",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 33,
+      "audio": "audio/t2s3/033.mp3",
+      "start": 366.09,
+      "end": 373.29,
+      "text": "Right. And the final thing is to think about our research and evaluate it. So that seems quite straightforward.",
+      "blanks": [
+        {
+          "id": "t2s3-b031",
+          "kind": "keypoint",
+          "questionNo": 30,
+          "charStart": 62,
+          "charEnd": 70,
+          "answer": "evaluate",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b032",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 95,
+          "charEnd": 110,
+          "answer": "straightforward",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 34,
+      "audio": "audio/t2s3/034.mp3",
+      "start": 373.87,
+      "end": 383.47,
+      "text": "Yeah. So now let's …",
+      "blanks": []
+    }
+  ]
+}

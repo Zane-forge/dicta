@@ -1,0 +1,1069 @@
+{
+  "id": "t2s3",
+  "test": 2,
+  "section": 3,
+  "title": "Section C · 讲座与报道",
+  "sentences": [
+    {
+      "index": 0,
+      "audio": "audio/t2s3/000.mp3",
+      "start": 1.97,
+      "end": 5.49,
+      "text": "It's revision time for exams and dissertations.",
+      "blanks": []
+    },
+    {
+      "index": 1,
+      "audio": "audio/t2s3/001.mp3",
+      "start": 6.15,
+      "end": 12.09,
+      "text": "The pressure is on, so you want all the help you can get to aid your memory and raise your grades.",
+      "blanks": [
+        {
+          "id": "t2s3-b001",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 60,
+          "charEnd": 75,
+          "answer": "aid your memory",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b002",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 80,
+          "charEnd": 97,
+          "answer": "raise your grades",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "audio": "audio/t2s3/002.mp3",
+      "start": 13.11,
+      "end": 23.93,
+      "text": "As a nutrition expert, I want to say that eating well can make a real difference to your revision regime—so what brain-boosting food and drink would I recommend?",
+      "blanks": [
+        {
+          "id": "t2s3-b003",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 5,
+          "charEnd": 21,
+          "answer": "nutrition expert",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b004",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 58,
+          "charEnd": 69,
+          "answer": "make a real",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "audio": "audio/t2s3/003.mp3",
+      "start": 25.37,
+      "end": 26.83,
+      "text": "Coffee can have numerous benefits.",
+      "blanks": []
+    },
+    {
+      "index": 4,
+      "audio": "audio/t2s3/004.mp3",
+      "start": 27.49,
+      "end": 34.93,
+      "text": "However, while coffee may make you more alert, individuals can build up a tolerance, meaning this is short-lived.",
+      "blanks": [
+        {
+          "id": "t2s3-b005",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 63,
+          "charEnd": 71,
+          "answer": "build up",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b006",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 72,
+          "charEnd": 83,
+          "answer": "a tolerance",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "audio": "audio/t2s3/005.mp3",
+      "start": 36.03,
+      "end": 41.13,
+      "text": "Coffee can also increase blood sugar and eventually cause lack of focus and energy.",
+      "blanks": [
+        {
+          "id": "t2s3-b007",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 25,
+          "charEnd": 36,
+          "answer": "blood sugar",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b008",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 58,
+          "charEnd": 71,
+          "answer": "lack of focus",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "audio": "audio/t2s3/006.mp3",
+      "start": 42.01,
+      "end": 45.51,
+      "text": "It's also worth noting that people react differently to coffee.",
+      "blanks": []
+    },
+    {
+      "index": 7,
+      "audio": "audio/t2s3/007.mp3",
+      "start": 45.51,
+      "end": 53.93,
+      "text": "Some people can drink it at midnight and go straight to sleep, whereas others get feelings of anxiety after a small amount.",
+      "blanks": [
+        {
+          "id": "t2s3-b009",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 82,
+          "charEnd": 101,
+          "answer": "feelings of anxiety",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "audio": "audio/t2s3/008.mp3",
+      "start": 55.07,
+      "end": 60.61,
+      "text": "Also remember that coffee from a coffee shop may be stronger than coffee made at home.",
+      "blanks": []
+    },
+    {
+      "index": 9,
+      "audio": "audio/t2s3/009.mp3",
+      "start": 61.35,
+      "end": 70.97,
+      "text": "So stop drinking coffee by 2 pm and have a maximum of 2 cups of coffee a day, but be aware of your own reaction to it.",
+      "blanks": [
+        {
+          "id": "t2s3-b010",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 82,
+          "charEnd": 93,
+          "answer": "be aware of",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b011",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 103,
+          "charEnd": 111,
+          "answer": "reaction",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "audio": "audio/t2s3/010.mp3",
+      "start": 71.89,
+      "end": 74.75,
+      "text": "Whole grain foods will ward off hunger.",
+      "blanks": [
+        {
+          "id": "t2s3-b012",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 23,
+          "charEnd": 38,
+          "answer": "ward off hunger",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "audio": "audio/t2s3/011.mp3",
+      "start": 75.81,
+      "end": 78.27,
+      "text": "Examples include porridge and whole wheat bread.",
+      "blanks": []
+    },
+    {
+      "index": 12,
+      "audio": "audio/t2s3/012.mp3",
+      "start": 79.51,
+      "end": 87.69,
+      "text": "Combining whole grain foods with protein will help keep your blood sugar levels balanced, which is essential for mood and concentration.",
+      "blanks": [
+        {
+          "id": "t2s3-b013",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 33,
+          "charEnd": 40,
+          "answer": "protein",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b014",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 113,
+          "charEnd": 135,
+          "answer": "mood and concentration",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "audio": "audio/t2s3/013.mp3",
+      "start": 89.05,
+      "end": 92.83,
+      "text": "Berries and nuts are a convenient and nutritious snack.",
+      "blanks": [
+        {
+          "id": "t2s3-b015",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 23,
+          "charEnd": 33,
+          "answer": "convenient",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b016",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 38,
+          "charEnd": 54,
+          "answer": "nutritious snack",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "audio": "audio/t2s3/014.mp3",
+      "start": 93.71,
+      "end": 100.85,
+      "text": "Blueberries, like many dark colored fruits and vegetables, can slow down brain damage and age-related decline.",
+      "blanks": []
+    },
+    {
+      "index": 15,
+      "audio": "audio/t2s3/015.mp3",
+      "start": 101.99,
+      "end": 104.13,
+      "text": "Frozen berries are also a good choice.",
+      "blanks": []
+    },
+    {
+      "index": 16,
+      "audio": "audio/t2s3/016.mp3",
+      "start": 104.81,
+      "end": 109.79,
+      "text": "They are usually cheap, last longer and don't lose their nutrients when frozen.",
+      "blanks": [
+        {
+          "id": "t2s3-b017",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 57,
+          "charEnd": 66,
+          "answer": "nutrients",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "audio": "audio/t2s3/017.mp3",
+      "start": 111.01,
+      "end": 117.65,
+      "text": "But flavored and coated nuts are less healthy as they contain added oil, salt, and sugar.",
+      "blanks": []
+    },
+    {
+      "index": 18,
+      "audio": "audio/t2s3/018.mp3",
+      "start": 119.79,
+      "end": 124.35,
+      "text": "Doctors often recommend taking vitamin supplements to top up on the nutrients you need.",
+      "blanks": [
+        {
+          "id": "t2s3-b018",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 31,
+          "charEnd": 50,
+          "answer": "vitamin supplements",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b019",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 54,
+          "charEnd": 63,
+          "answer": "top up on",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "audio": "audio/t2s3/019.mp3",
+      "start": 124.83,
+      "end": 138.27,
+      "text": "But I would say food should always come before supplements and the key to getting as many nutrients as possible is to eat a varied diet with lots of different colors such as frozen berries and dark green vegetables.",
+      "blanks": [
+        {
+          "id": "t2s3-b020",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 122,
+          "charEnd": 135,
+          "answer": "a varied diet",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "audio": "audio/t2s3/020.mp3",
+      "start": 140.97,
+      "end": 142.05,
+      "text": "It's better to get everything you need from food and drink.",
+      "blanks": []
+    },
+    {
+      "index": 21,
+      "audio": "audio/t2s3/021.mp3",
+      "start": 143.41,
+      "end": 154.25,
+      "text": "For example, oranges contain not only vitamin C which boosts the immune system, but also fiber and other components that you can't get packaged together in a tablet.",
+      "blanks": [
+        {
+          "id": "t2s3-b021",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 61,
+          "charEnd": 78,
+          "answer": "the immune system",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "audio": "audio/t2s3/022.mp3",
+      "start": 155.51,
+      "end": 163.61,
+      "text": "Don't forget to drink a proper amount of water, which can boost attention by almost 25 percent and can elevate your mood as well.",
+      "blanks": [
+        {
+          "id": "t2s3-b022",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 58,
+          "charEnd": 73,
+          "answer": "boost attention",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b023",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 103,
+          "charEnd": 120,
+          "answer": "elevate your mood",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "audio": "audio/t2s3/023.mp3",
+      "start": 164.95,
+      "end": 166.77,
+      "text": "Finally, don't skip meals.",
+      "blanks": []
+    },
+    {
+      "index": 24,
+      "audio": "audio/t2s3/024.mp3",
+      "start": 167.49,
+      "end": 173.11,
+      "text": "Eating regularly will help keep blood sugar balanced and feed the brain with the fuel it needs.",
+      "blanks": [
+        {
+          "id": "t2s3-b024",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 32,
+          "charEnd": 52,
+          "answer": "blood sugar balanced",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "audio": "audio/t2s3/025.mp3",
+      "start": 237.39,
+      "end": 255.65,
+      "text": "The late Swedish academic Hans Rosling has identified a worrying trend: not only do many people across advanced economies have no idea that the world is becoming a much better place, but they actually even think the opposite.",
+      "blanks": []
+    },
+    {
+      "index": 26,
+      "audio": "audio/t2s3/026.mp3",
+      "start": 256.79,
+      "end": 265.09,
+      "text": "This is no wonder, when the news focuses on reporting catastrophes, terrorist attacks, wars, and famines.",
+      "blanks": [
+        {
+          "id": "t2s3-b025",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 33,
+          "charEnd": 43,
+          "answer": "focuses on",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b026",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 68,
+          "charEnd": 85,
+          "answer": "terrorist attacks",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "audio": "audio/t2s3/027.mp3",
+      "start": 266.53,
+      "end": 275.65,
+      "text": "Who wants to hear about the fact that every day some 200,000 people around the world are lifted above the $2-a-day poverty line?",
+      "blanks": []
+    },
+    {
+      "index": 28,
+      "audio": "audio/t2s3/028.mp3",
+      "start": 276.17,
+      "end": 284.33,
+      "text": "Or that more than 300,000 people get access to electricity and clean water for the first time every day?",
+      "blanks": [
+        {
+          "id": "t2s3-b027",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 33,
+          "charEnd": 46,
+          "answer": "get access to",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b028",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 63,
+          "charEnd": 74,
+          "answer": "clean water",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "audio": "audio/t2s3/029.mp3",
+      "start": 285.27,
+      "end": 291.65,
+      "text": "These stories in people in low-income countries simply don't make for exciting news coverage.",
+      "blanks": []
+    },
+    {
+      "index": 30,
+      "audio": "audio/t2s3/030.mp3",
+      "start": 292.57,
+      "end": 300.49,
+      "text": "But, as Rosling pointed out in his book Factfulness, it's important to put all the bad news in perspective.",
+      "blanks": [
+        {
+          "id": "t2s3-b029",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 92,
+          "charEnd": 106,
+          "answer": "in perspective",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "audio": "audio/t2s3/031.mp3",
+      "start": 301.57,
+      "end": 317.25,
+      "text": "While it is true that globalization has put some downward pressure on middle-class wages in advanced economies in recent decades, it has also helped lift hundreds of millions of people above the global poverty line.",
+      "blanks": [
+        {
+          "id": "t2s3-b030",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 49,
+          "charEnd": 66,
+          "answer": "downward pressure",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b031",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 195,
+          "charEnd": 214,
+          "answer": "global poverty line",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "audio": "audio/t2s3/032.mp3",
+      "start": 318.43,
+      "end": 333.15,
+      "text": "If we really care about global welfare, globalization is the only way forward to ensure that economic prosperity is shared among all countries and not only a select few advanced economies.",
+      "blanks": [
+        {
+          "id": "t2s3-b032",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 24,
+          "charEnd": 38,
+          "answer": "global welfare",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b033",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 93,
+          "charEnd": 112,
+          "answer": "economic prosperity",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b034",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 169,
+          "charEnd": 187,
+          "answer": "advanced economies",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 33,
+      "audio": "audio/t2s3/033.mp3",
+      "start": 334.85,
+      "end": 351.27,
+      "text": "While some people glorify the past, one of the big facts of economic history is that until quite recently a significant part of the world population has lived under quite miserable conditions—and this has been true throughout most of human history.",
+      "blanks": [
+        {
+          "id": "t2s3-b035",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 106,
+          "charEnd": 124,
+          "answer": "a significant part",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b036",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 171,
+          "charEnd": 191,
+          "answer": "miserable conditions",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 34,
+      "audio": "audio/t2s3/034.mp3",
+      "start": 352.57,
+      "end": 364.83,
+      "text": "While there were many long-lasting ups and downs, like the Great Depression or the recent Great Recession, the constancy of the long-run growth rate is actually quite miraculous.",
+      "blanks": []
+    },
+    {
+      "index": 35,
+      "audio": "audio/t2s3/035.mp3",
+      "start": 366.11,
+      "end": 376.49,
+      "text": "Low-income countries, including China and India, have been growing at a significantly faster pace in recent decades and are quickly catching up to the West.",
+      "blanks": [
+        {
+          "id": "t2s3-b037",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 132,
+          "charEnd": 143,
+          "answer": "catching up",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 36,
+      "audio": "audio/t2s3/036.mp3",
+      "start": 377.37,
+      "end": 385.03,
+      "text": "A 10% growth rate over a prolonged period means that income levels double roughly every seven years.",
+      "blanks": []
+    },
+    {
+      "index": 37,
+      "audio": "audio/t2s3/037.mp3",
+      "start": 385.03,
+      "end": 391.09,
+      "text": "It is obviously good news if prosperity is more shared across the globe.",
+      "blanks": []
+    },
+    {
+      "index": 38,
+      "audio": "audio/t2s3/038.mp3",
+      "start": 392.71,
+      "end": 403.55,
+      "text": "While inequality within countries has gone up as a result of globalization, global inequality has been on a steady downward trend for several decades.",
+      "blanks": [
+        {
+          "id": "t2s3-b038",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 46,
+          "charEnd": 57,
+          "answer": "as a result",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b039",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 108,
+          "charEnd": 129,
+          "answer": "steady downward trend",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 39,
+      "audio": "audio/t2s3/039.mp3",
+      "start": 404.71,
+      "end": 411.27,
+      "text": "This is mostly a result of the improvement of hundreds of millions of people's living standards.",
+      "blanks": [
+        {
+          "id": "t2s3-b040",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 79,
+          "charEnd": 95,
+          "answer": "living standards",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 40,
+      "audio": "audio/t2s3/040.mp3",
+      "start": 412.07,
+      "end": 420.89,
+      "text": "In fact, for the first time ever since the Industrial Revolution, about half of the global population can be considered middle class.",
+      "blanks": [
+        {
+          "id": "t2s3-b041",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 84,
+          "charEnd": 101,
+          "answer": "global population",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b042",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 120,
+          "charEnd": 132,
+          "answer": "middle class",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 41,
+      "audio": "audio/t2s3/041.mp3",
+      "start": 485.73,
+      "end": 488.25,
+      "text": "We all know that the sense of smell is powerful.",
+      "blanks": []
+    },
+    {
+      "index": 42,
+      "audio": "audio/t2s3/042.mp3",
+      "start": 489.09,
+      "end": 492.85,
+      "text": "The delicious scent of bread, for example, can act like a time machine.",
+      "blanks": []
+    },
+    {
+      "index": 43,
+      "audio": "audio/t2s3/043.mp3",
+      "start": 493.59,
+      "end": 496.85,
+      "text": "One sniff can bring back a memory from many years ago.",
+      "blanks": [
+        {
+          "id": "t2s3-b043",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 14,
+          "charEnd": 24,
+          "answer": "bring back",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b044",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 25,
+          "charEnd": 33,
+          "answer": "a memory",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 44,
+      "audio": "audio/t2s3/044.mp3",
+      "start": 497.89,
+      "end": 503.09,
+      "text": "Indeed, scent particles, in general, can revive memories that have been long forgotten.",
+      "blanks": []
+    },
+    {
+      "index": 45,
+      "audio": "audio/t2s3/045.mp3",
+      "start": 504.03,
+      "end": 509.25,
+      "text": "But why do smells sometimes trigger powerful memories, especially emotional ones?",
+      "blanks": [
+        {
+          "id": "t2s3-b045",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 28,
+          "charEnd": 53,
+          "answer": "trigger powerful memories",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 46,
+      "audio": "audio/t2s3/046.mp3",
+      "start": 510.23,
+      "end": 516.25,
+      "text": "The short answer is that the brain regions that handle smells, memories and emotions are linked.",
+      "blanks": [
+        {
+          "id": "t2s3-b046",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 29,
+          "charEnd": 42,
+          "answer": "brain regions",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 47,
+      "audio": "audio/t2s3/047.mp3",
+      "start": 517.79,
+      "end": 528.87,
+      "text": "A scent is a chemical particle that floats in through the nose and into the region of the brain responsible for smell, where the sensation is first processed into a form that the brain can read.",
+      "blanks": []
+    },
+    {
+      "index": 48,
+      "audio": "audio/t2s3/048.mp3",
+      "start": 529.81,
+      "end": 542.17,
+      "text": "Brain cells then carry that information to the area of the brain where emotions are processed, and then to an adjacent area of the brain where learning and memory formation take place.",
+      "blanks": [
+        {
+          "id": "t2s3-b047",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 156,
+          "charEnd": 172,
+          "answer": "memory formation",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b048",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 173,
+          "charEnd": 183,
+          "answer": "take place",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 49,
+      "audio": "audio/t2s3/049.mp3",
+      "start": 543.21,
+      "end": 549.53,
+      "text": "Scents are the only sensations that travel such a direct path to the emotional and memory centers of the brain.",
+      "blanks": [
+        {
+          "id": "t2s3-b049",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 48,
+          "charEnd": 61,
+          "answer": "a direct path",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 50,
+      "audio": "audio/t2s3/050.mp3",
+      "start": 549.97,
+      "end": 562.51,
+      "text": "That results in an intimate connection between emotions, memories and scents, which is why memories triggered by scents are experienced as more emotional than those triggered by sight or sound.",
+      "blanks": [
+        {
+          "id": "t2s3-b050",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 16,
+          "charEnd": 38,
+          "answer": "an intimate connection",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 51,
+      "audio": "audio/t2s3/051.mp3",
+      "start": 564.03,
+      "end": 567.35,
+      "text": "Let's take a closer look at how those memories are activated.",
+      "blanks": []
+    },
+    {
+      "index": 52,
+      "audio": "audio/t2s3/052.mp3",
+      "start": 568.65,
+      "end": 579.41,
+      "text": "Usually, when a person smells something that's connected to a meaningful event in their past, they'll first have an emotional response to the sensation and then a memory might follow.",
+      "blanks": [
+        {
+          "id": "t2s3-b051",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 60,
+          "charEnd": 78,
+          "answer": "a meaningful event",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b052",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 113,
+          "charEnd": 134,
+          "answer": "an emotional response",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 53,
+      "audio": "audio/t2s3/053.mp3",
+      "start": 580.53,
+      "end": 583.33,
+      "text": "But sometimes, the memory doesn't come to the surface.",
+      "blanks": []
+    },
+    {
+      "index": 54,
+      "audio": "audio/t2s3/054.mp3",
+      "start": 584.01,
+      "end": 589.69,
+      "text": "The person might feel the emotion of something that happened in the past but won't remember what they experienced.",
+      "blanks": []
+    },
+    {
+      "index": 55,
+      "audio": "audio/t2s3/055.mp3",
+      "start": 590.59,
+      "end": 592.61,
+      "text": "What causes this baffling phenomenon?",
+      "blanks": []
+    },
+    {
+      "index": 56,
+      "audio": "audio/t2s3/056.mp3",
+      "start": 593.81,
+      "end": 595.51,
+      "text": "The explanation is context.",
+      "blanks": []
+    },
+    {
+      "index": 57,
+      "audio": "audio/t2s3/057.mp3",
+      "start": 596.43,
+      "end": 605.99,
+      "text": "Imagine this scenario—a person is walking down the street smelling a scent that they first encountered decades ago, which activates an emotional response.",
+      "blanks": []
+    },
+    {
+      "index": 58,
+      "audio": "audio/t2s3/058.mp3",
+      "start": 606.91,
+      "end": 620.53,
+      "text": "If the person had first come across that smell in a very different context, it will be much more difficult to recover the associated memory, because the brain uses the context to give meaning to the information and find that memory.",
+      "blanks": [
+        {
+          "id": "t2s3-b053",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 24,
+          "charEnd": 35,
+          "answer": "come across",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b054",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 50,
+          "charEnd": 66,
+          "answer": "a very different",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b055",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 118,
+          "charEnd": 139,
+          "answer": "the associated memory",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 59,
+      "audio": "audio/t2s3/059.mp3",
+      "start": 621.67,
+      "end": 628.37,
+      "text": "The special nature of memories brought back by scents notwithstanding, they have the same drawbacks as other memories.",
+      "blanks": []
+    },
+    {
+      "index": 60,
+      "audio": "audio/t2s3/060.mp3",
+      "start": 628.93,
+      "end": 632.41,
+      "text": "They aren't always accurate, and they can change over time.",
+      "blanks": [
+        {
+          "id": "t2s3-b056",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 19,
+          "charEnd": 27,
+          "answer": "accurate",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b057",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 49,
+          "charEnd": 58,
+          "answer": "over time",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 61,
+      "audio": "audio/t2s3/061.mp3",
+      "start": 633.07,
+      "end": 637.63,
+      "text": "In fact, each time we remember something, that memory can become distorted.",
+      "blanks": [
+        {
+          "id": "t2s3-b058",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 58,
+          "charEnd": 74,
+          "answer": "become distorted",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 62,
+      "audio": "audio/t2s3/062.mp3",
+      "start": 638.69,
+      "end": 650.67,
+      "text": "But, because of the strong emotional associations these memories evoke, people who remember something due to a scent are often convinced that the memories are accurate, even when they aren't.",
+      "blanks": []
+    }
+  ]
+}

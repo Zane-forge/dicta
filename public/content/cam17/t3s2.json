@@ -1,0 +1,611 @@
+{
+  "id": "t3s2",
+  "test": 3,
+  "section": 2,
+  "title": "Which TWO facts are given about the school's extended hou...",
+  "sentences": [
+    {
+      "index": 0,
+      "audio": "audio/t3s2/000.mp3",
+      "start": 60.19,
+      "end": 68.58,
+      "text": "Good afternoon. My name's Mrs Carter and I run the before and after school extended hours childcare service.",
+      "blanks": [
+        {
+          "id": "t3s2-b001",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 75,
+          "charEnd": 89,
+          "answer": "extended hours",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "audio": "audio/t3s2/001.mp3",
+      "start": 68.58,
+      "end": 74.36,
+      "text": "I hope you've had a chance to have a good look around the school and talk to staff and pupils.",
+      "blanks": []
+    },
+    {
+      "index": 2,
+      "audio": "audio/t3s2/002.mp3",
+      "start": 74.36,
+      "end": 88.58,
+      "text": "I know that many of you are interested in using our childcare service when your child joins the school, and perhaps you already know something about it, but for those that don't, I'll go through the main details now.",
+      "blanks": [
+        {
+          "id": "t3s2-b002",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 184,
+          "charEnd": 194,
+          "answer": "go through",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "audio": "audio/t3s2/003.mp3",
+      "start": 88.58,
+      "end": 96.32,
+      "text": "We offer childcare for children from the ages of four to eleven both before and after school.",
+      "blanks": []
+    },
+    {
+      "index": 4,
+      "audio": "audio/t3s2/004.mp3",
+      "start": 96.32,
+      "end": 100.96,
+      "text": "I know that many parents who work find this service invaluable.",
+      "blanks": [
+        {
+          "id": "t3s2-b003",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 52,
+          "charEnd": 62,
+          "answer": "invaluable",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "audio": "audio/t3s2/005.mp3",
+      "start": 100.96,
+      "end": 107.73,
+      "text": "You can leave your child with us safe in the knowledge that they will be extremely well cared for.",
+      "blanks": [
+        {
+          "id": "t3s2-b004",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 88,
+          "charEnd": 97,
+          "answer": "cared for",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "audio": "audio/t3s2/006.mp3",
+      "start": 107.73,
+      "end": 116.69,
+      "text": "We are insured to provide care for up to 70 children, although we rarely have this many attending at any one session.",
+      "blanks": []
+    },
+    {
+      "index": 7,
+      "audio": "audio/t3s2/007.mp3",
+      "start": 116.69,
+      "end": 126.9,
+      "text": "I think we generally expect around 50-60 children for the afternoon sessions and about half that number for the breakfast sessions.",
+      "blanks": [
+        {
+          "id": "t3s2-b005",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 112,
+          "charEnd": 130,
+          "answer": "breakfast sessions",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "audio": "audio/t3s2/008.mp3",
+      "start": 126.9,
+      "end": 134.4,
+      "text": "Although we currently do have 70 children registered with us, not all of these attend every day.",
+      "blanks": [
+        {
+          "id": "t3s2-b006",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 42,
+          "charEnd": 52,
+          "answer": "registered",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "audio": "audio/t3s2/009.mp3",
+      "start": 134.4,
+      "end": 141.84,
+      "text": "It's ten years since we began offering an extended hours service and we've come a long way during that time.",
+      "blanks": []
+    },
+    {
+      "index": 10,
+      "audio": "audio/t3s2/010.mp3",
+      "start": 141.84,
+      "end": 147.25,
+      "text": "When we first opened, we only had about 20 children attending regularly.",
+      "blanks": [
+        {
+          "id": "t3s2-b007",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 52,
+          "charEnd": 71,
+          "answer": "attending regularly",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "audio": "audio/t3s2/011.mp3",
+      "start": 147.25,
+      "end": 154.53,
+      "text": "We try to keep our costs as low as we can and we think we provide very good value for money.",
+      "blanks": [
+        {
+          "id": "t3s2-b008",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 76,
+          "charEnd": 91,
+          "answer": "value for money",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "audio": "audio/t3s2/012.mp3",
+      "start": 154.53,
+      "end": 160.82,
+      "text": "For the afternoon sessions, which run from 3.30 until 6 p.m., it's £7.20.",
+      "blanks": []
+    },
+    {
+      "index": 13,
+      "audio": "audio/t3s2/013.mp3",
+      "start": 160.82,
+      "end": 171.34,
+      "text": "But if you prefer, you can pay for one hour only, which costs £3.50, or two hours which costs £5.70.",
+      "blanks": []
+    },
+    {
+      "index": 14,
+      "audio": "audio/t3s2/014.mp3",
+      "start": 171.34,
+      "end": 175.84,
+      "text": "The cost of the childcare includes food and snacks.",
+      "blanks": []
+    },
+    {
+      "index": 15,
+      "audio": "audio/t3s2/015.mp3",
+      "start": 175.84,
+      "end": 183.31,
+      "text": "They'll be given breakfast in the morning and in the afternoon, a healthy snack as soon as they finish school.",
+      "blanks": [
+        {
+          "id": "t3s2-b009",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 66,
+          "charEnd": 79,
+          "answer": "healthy snack",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "audio": "audio/t3s2/016.mp3",
+      "start": 183.31,
+      "end": 190.14,
+      "text": "At 5 p.m. children are given something more substantial, such as pasta or a casserole.",
+      "blanks": [
+        {
+          "id": "t3s2-b010",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 44,
+          "charEnd": 55,
+          "answer": "substantial",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "audio": "audio/t3s2/017.mp3",
+      "start": 190.14,
+      "end": 198.92,
+      "text": "Please inform us of any allergies that your child might have and we'll make sure they're offered a suitable alternative.",
+      "blanks": [
+        {
+          "id": "t3s2-b011",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 24,
+          "charEnd": 33,
+          "answer": "allergies",
+          "accepted": []
+        },
+        {
+          "id": "t3s2-b012",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 99,
+          "charEnd": 119,
+          "answer": "suitable alternative",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "audio": "audio/t3s2/018.mp3",
+      "start": 198.92,
+      "end": 206.09,
+      "text": "As you may know, the childcare service runs through the school holidays from 8 a.m. to 6 p.m.",
+      "blanks": [
+        {
+          "id": "t3s2-b013",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 56,
+          "charEnd": 71,
+          "answer": "school holidays",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "audio": "audio/t3s2/019.mp3",
+      "start": 206.09,
+      "end": 215.23,
+      "text": "We offer a really varied and exciting programme to keep the children entertained – we don't want them to feel as if they are still at school!",
+      "blanks": [
+        {
+          "id": "t3s2-b014",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 18,
+          "charEnd": 24,
+          "answer": "varied",
+          "accepted": []
+        },
+        {
+          "id": "t3s2-b015",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 69,
+          "charEnd": 80,
+          "answer": "entertained",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "audio": "audio/t3s2/020.mp3",
+      "start": 215.23,
+      "end": 229.26,
+      "text": "It will also feel different because they'll get the chance to make new friends with children from other schools – spaces are available for them because a lot of our term-time children don't always attend during the holiday.",
+      "blanks": [
+        {
+          "id": "t3s2-b016",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 62,
+          "charEnd": 78,
+          "answer": "make new friends",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "audio": "audio/t3s2/021.mp3",
+      "start": 229.26,
+      "end": 242.54,
+      "text": "In the past, parents have asked if children over the age of 11 are allowed to come with their younger brothers and sisters – but I'm afraid we're unable to do this because of the type of insurance we have.",
+      "blanks": [
+        {
+          "id": "t3s2-b017",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 187,
+          "charEnd": 196,
+          "answer": "insurance",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "audio": "audio/t3s2/022.mp3",
+      "start": 284.95,
+      "end": 291.81,
+      "text": "So now let me tell you about some of the activities that your child can do during the after-school sessions.",
+      "blanks": []
+    },
+    {
+      "index": 23,
+      "audio": "audio/t3s2/023.mp3",
+      "start": 291.81,
+      "end": 302.77,
+      "text": "As well as being able to use the playground equipment, computers and the library, there is usually at least one 'special' activity that children can do each day.",
+      "blanks": [
+        {
+          "id": "t3s2-b018",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 33,
+          "charEnd": 53,
+          "answer": "playground equipment",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "audio": "audio/t3s2/024.mp3",
+      "start": 302.77,
+      "end": 312.98,
+      "text": "For example, Spanish. We have a specialist teacher coming in every Thursday to give a basic introduction to the language through games and songs.",
+      "blanks": [
+        {
+          "id": "t3s2-b019",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 32,
+          "charEnd": 50,
+          "answer": "specialist teacher",
+          "accepted": []
+        },
+        {
+          "id": "t3s2-b020",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 86,
+          "charEnd": 104,
+          "answer": "basic introduction",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "audio": "audio/t3s2/025.mp3",
+      "start": 312.98,
+      "end": 318.65,
+      "text": "She does two sessions: one for the over 8s and one for the younger children.",
+      "blanks": []
+    },
+    {
+      "index": 26,
+      "audio": "audio/t3s2/026.mp3",
+      "start": 318.65,
+      "end": 325.77,
+      "text": "This is the only activity which we have to make an extra charge for – but it's well worth it.",
+      "blanks": [
+        {
+          "id": "t3s2-b021",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 51,
+          "charEnd": 63,
+          "answer": "extra charge",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "audio": "audio/t3s2/027.mp3",
+      "start": 325.77,
+      "end": 330.24,
+      "text": "Once a week the children have the opportunity to do some music.",
+      "blanks": []
+    },
+    {
+      "index": 28,
+      "audio": "audio/t3s2/028.mp3",
+      "start": 330.24,
+      "end": 334.99,
+      "text": "We're very lucky that one of our staff is a member of a folk band.",
+      "blanks": [
+        {
+          "id": "t3s2-b022",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 56,
+          "charEnd": 65,
+          "answer": "folk band",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "audio": "audio/t3s2/029.mp3",
+      "start": 334.99,
+      "end": 339.78,
+      "text": "On Mondays, she teaches singing and percussion to groups of children.",
+      "blanks": []
+    },
+    {
+      "index": 30,
+      "audio": "audio/t3s2/030.mp3",
+      "start": 339.78,
+      "end": 351.18,
+      "text": "We do rely on parental support for this, so if any of you sing or play an instrument and would be prepared to help out at these sessions, we'd be delighted.",
+      "blanks": [
+        {
+          "id": "t3s2-b023",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 14,
+          "charEnd": 30,
+          "answer": "parental support",
+          "accepted": []
+        },
+        {
+          "id": "t3s2-b024",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 66,
+          "charEnd": 84,
+          "answer": "play an instrument",
+          "accepted": []
+        },
+        {
+          "id": "t3s2-b025",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 110,
+          "charEnd": 118,
+          "answer": "help out",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "audio": "audio/t3s2/031.mp3",
+      "start": 351.18,
+      "end": 355.74,
+      "text": "Painting continues to be one of the most popular activities.",
+      "blanks": []
+    },
+    {
+      "index": 32,
+      "audio": "audio/t3s2/032.mp3",
+      "start": 355.74,
+      "end": 366.92,
+      "text": "To begin with we weren't keen on offering this because of the extra mess involved, but children kept asking if they could do some art and so we finally gave in.",
+      "blanks": [
+        {
+          "id": "t3s2-b026",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 25,
+          "charEnd": 32,
+          "answer": "keen on",
+          "accepted": []
+        },
+        {
+          "id": "t3s2-b027",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 152,
+          "charEnd": 159,
+          "answer": "gave in",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 33,
+      "audio": "audio/t3s2/033.mp3",
+      "start": 366.92,
+      "end": 372.95,
+      "text": "Art is great for helping the children to relax after working hard at school all day.",
+      "blanks": []
+    },
+    {
+      "index": 34,
+      "audio": "audio/t3s2/034.mp3",
+      "start": 372.95,
+      "end": 382.67,
+      "text": "Yoga is something that we've been meaning to introduce for some time but haven't been able to find anyone available to teach it – until now that is.",
+      "blanks": []
+    },
+    {
+      "index": 35,
+      "audio": "audio/t3s2/035.mp3",
+      "start": 382.67,
+      "end": 384.84,
+      "text": "So we'll see how this goes.",
+      "blanks": []
+    },
+    {
+      "index": 36,
+      "audio": "audio/t3s2/036.mp3",
+      "start": 384.84,
+      "end": 389.79,
+      "text": "Hopefully, children will benefit in all sorts of ways from this.",
+      "blanks": []
+    },
+    {
+      "index": 37,
+      "audio": "audio/t3s2/037.mp3",
+      "start": 389.79,
+      "end": 393.16,
+      "text": "Cooking is another popular activity.",
+      "blanks": []
+    },
+    {
+      "index": 38,
+      "audio": "audio/t3s2/038.mp3",
+      "start": 393.16,
+      "end": 397.65,
+      "text": "They make a different sort of cake, or pizza or bread each week.",
+      "blanks": []
+    },
+    {
+      "index": 39,
+      "audio": "audio/t3s2/039.mp3",
+      "start": 397.65,
+      "end": 409.42,
+      "text": "Although the younger children love doing it, we found that the mess was just too much, so we've decided to restrict this to the over 8s, as they are better able to clean up after themselves.",
+      "blanks": [
+        {
+          "id": "t3s2-b028",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 107,
+          "charEnd": 115,
+          "answer": "restrict",
+          "accepted": []
+        },
+        {
+          "id": "t3s2-b029",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 164,
+          "charEnd": 172,
+          "answer": "clean up",
+          "accepted": []
+        }
+      ]
+    }
+  ]
+}

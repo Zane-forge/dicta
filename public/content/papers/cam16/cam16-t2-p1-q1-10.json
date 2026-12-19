@@ -1,0 +1,187 @@
+{
+  "id": "cam16-t2-p1-q1-10",
+  "bookId": "cam16",
+  "bookNumber": 16,
+  "test": 2,
+  "part": 1,
+  "firstQuestion": 1,
+  "lastQuestion": 10,
+  "audio": "cam16/audio/cam16-t2-p1.mp3",
+  "durationSec": 397.98,
+  "blocks": [
+    {
+      "kind": "completion",
+      "firstQuestion": 1,
+      "lastQuestion": 10,
+      "instruction": "ONE WORD AND/OR A NUMBER",
+      "sections": [
+        {
+          "heading": "Requirements",
+          "questions": [
+            {
+              "number": 1,
+              "before": "Photos must not be in a ",
+              "after": " or an album",
+              "answer": "frame",
+              "accepted": [],
+              "clipStart": 127.39,
+              "clipEnd": 134.71,
+              "transcript": "some of them are in a frame – should I take them out before I send them? Yes please",
+              "trapDetail": "'must not be in a frame or an album'.",
+              "distractors": [
+                "album"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Cost",
+          "questions": [
+            {
+              "number": 2,
+              "before": "The cost for 360 photos is £ ",
+              "after": " (including one disk)",
+              "answer": "195",
+              "accepted": [],
+              "clipStart": 152.61,
+              "clipEnd": 159.67,
+              "transcript": "We charge £195 for 300 to 400 photos for the basic service",
+              "trapDetail": "360 photos falls in 300-400 bracket = '£195'.",
+              "distractors": [
+                "360",
+                "5"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": null,
+          "questions": [
+            {
+              "number": 3,
+              "before": "Before complete order is sent, ",
+              "after": " is required",
+              "answer": "payment",
+              "accepted": [],
+              "clipStart": 180.25,
+              "clipEnd": 184.65,
+              "transcript": "once we've received the payment, we'll send the parcel off to you",
+              "trapDetail": "'once received payment, send parcel' = 'payment is required'.",
+              "distractors": []
+            },
+            {
+              "number": 4,
+              "before": "Photos can be placed in a folder, e.g. with the name ",
+              "after": "",
+              "answer": "Grandparents",
+              "accepted": [],
+              "clipStart": 255.17,
+              "clipEnd": 258.41,
+              "transcript": "So I could have one called 'Grandparents' for instance?",
+              "trapDetail": "Folder name example: 'Grandparents'.",
+              "distractors": []
+            },
+            {
+              "number": 5,
+              "before": "The ",
+              "after": " and contrast can be improved if necessary",
+              "answer": "colour",
+              "accepted": [
+                "color"
+              ],
+              "clipStart": 268.19,
+              "clipEnd": 276.41,
+              "transcript": "we can sometimes touch up the colour a bit, and improve the contrast",
+              "trapDetail": "'colour and contrast'.",
+              "distractors": [
+                "contrast"
+              ]
+            },
+            {
+              "number": 6,
+              "before": "Photos which are very fragile will be scanned by ",
+              "after": "",
+              "answer": "hand",
+              "accepted": [],
+              "clipStart": 286.13,
+              "clipEnd": 290.93,
+              "transcript": "if any look particularly fragile, we'd do them by hand",
+              "trapDetail": "'scanned by hand'.",
+              "distractors": []
+            }
+          ]
+        },
+        {
+          "heading": "Restore service",
+          "questions": [
+            {
+              "number": 7,
+              "before": "remove an object from a photo, or change the ",
+              "after": "",
+              "answer": "background",
+              "accepted": [],
+              "clipStart": 299.89,
+              "clipEnd": 307.39,
+              "transcript": "remove an object from a photo, or maybe alter the background",
+              "trapDetail": "'alter the background' = 'change the background'.",
+              "distractors": []
+            }
+          ]
+        },
+        {
+          "heading": null,
+          "questions": [
+            {
+              "number": 8,
+              "before": "A photo which is not correctly in ",
+              "after": " cannot be fixed",
+              "answer": "focus",
+              "accepted": [],
+              "clipStart": 317.36,
+              "clipEnd": 327.7,
+              "transcript": "got a few that aren't properly in focus... No, I'm afraid we can't do anything about that",
+              "trapDetail": "'not correctly in focus'.",
+              "distractors": []
+            }
+          ]
+        },
+        {
+          "heading": "Other info",
+          "questions": [
+            {
+              "number": 9,
+              "before": "Orders are completed within ",
+              "after": "",
+              "answer": "ten days",
+              "accepted": [],
+              "clipStart": 334.26,
+              "clipEnd": 337.42,
+              "transcript": "We aim to get the copying done in ten days",
+              "trapDetail": "Turnaround: 'ten days'.",
+              "distractors": []
+            }
+          ]
+        },
+        {
+          "heading": null,
+          "questions": [
+            {
+              "number": 10,
+              "before": "Send the photos in a box (not ",
+              "after": ")",
+              "answer": "plastic",
+              "accepted": [],
+              "clipStart": 348.32,
+              "clipEnd": 352.14,
+              "transcript": "We've found that plastic ones sometimes break in the post",
+              "trapDetail": "'in a box, not plastic'.",
+              "distractors": [
+                "box"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+.block {
+  width: min(100%, var(--stage-max-width));
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-md);
+}
+
+.line,
+.transcript {
+  width: 100%;
+  margin: 0;
+  text-align: center;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.line {
+  font-size: var(--font-stage);
+  line-height: 2.25;
+  color: var(--text-primary);
+}
+
+.compact .line {
+  font-size: var(--font-body);
+  line-height: 1.75;
+}
+
+.transcript {
+  padding-top: var(--space-md);
+  border-top: var(--glass-border-width) solid var(--glass-stroke);
+  color: var(--text-secondary);
+  font-size: var(--font-body);
+  line-height: 1.6;
+}
+
+.transcript strong {
+  color: var(--text-primary);
+  font-weight: 700;
+}

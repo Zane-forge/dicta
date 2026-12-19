@@ -1,0 +1,552 @@
+{
+  "id": "t2s1",
+  "test": 2,
+  "section": 1,
+  "title": "Section A · 短篇新闻",
+  "sentences": [
+    {
+      "index": 0,
+      "audio": "audio/t2s1/000.mp3",
+      "start": 4.37,
+      "end": 8.81,
+      "text": "U.S. families are looking to the winter with fear as energy costs soar.",
+      "blanks": []
+    },
+    {
+      "index": 1,
+      "audio": "audio/t2s1/001.mp3",
+      "start": 9.35,
+      "end": 16.81,
+      "text": "A number of factors are creating a bad situation: Global energy consumption is up, but supplies have been reduced.",
+      "blanks": [
+        {
+          "id": "t2s1-b001",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 57,
+          "charEnd": 75,
+          "answer": "energy consumption",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b002",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 87,
+          "charEnd": 95,
+          "answer": "supplies",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "audio": "audio/t2s1/002.mp3",
+      "start": 17.59,
+      "end": 24.77,
+      "text": "The Energy Department projects heating bills will jump 28% this winter for those who rely on natural gas.",
+      "blanks": [
+        {
+          "id": "t2s1-b003",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 31,
+          "charEnd": 44,
+          "answer": "heating bills",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b004",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 85,
+          "charEnd": 92,
+          "answer": "rely on",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b005",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 93,
+          "charEnd": 104,
+          "answer": "natural gas",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "audio": "audio/t2s1/003.mp3",
+      "start": 25.63,
+      "end": 29.69,
+      "text": "Natural gas is used by nearly half of U.S. households for heat.",
+      "blanks": []
+    },
+    {
+      "index": 4,
+      "audio": "audio/t2s1/004.mp3",
+      "start": 30.41,
+      "end": 35.97,
+      "text": "Heating oil is projected to be 27% higher and electricity 10% higher.",
+      "blanks": []
+    },
+    {
+      "index": 5,
+      "audio": "audio/t2s1/005.mp3",
+      "start": 35.97,
+      "end": 44.13,
+      "text": "That comes against inflation rates that accelerated last month with consumer prices growing 6.6%.",
+      "blanks": [
+        {
+          "id": "t2s1-b006",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 19,
+          "charEnd": 34,
+          "answer": "inflation rates",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b007",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 68,
+          "charEnd": 83,
+          "answer": "consumer prices",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "audio": "audio/t2s1/006.mp3",
+      "start": 44.13,
+      "end": 46.91,
+      "text": "That's the fastest pace in four decades.",
+      "blanks": []
+    },
+    {
+      "index": 7,
+      "audio": "audio/t2s1/007.mp3",
+      "start": 47.57,
+      "end": 54.17,
+      "text": "The pain will be especially acute in parts of the country that heavily rely on heating oil to keep homes warm.",
+      "blanks": [
+        {
+          "id": "t2s1-b008",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 28,
+          "charEnd": 33,
+          "answer": "acute",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b009",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 79,
+          "charEnd": 90,
+          "answer": "heating oil",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "audio": "audio/t2s1/008.mp3",
+      "start": 54.85,
+      "end": 62.09,
+      "text": "It's projected to cost more than $2,300 to heat a typical home with heating oil this winter.",
+      "blanks": []
+    },
+    {
+      "index": 9,
+      "audio": "audio/t2s1/009.mp3",
+      "start": 62.09,
+      "end": 73.17,
+      "text": "Last month, the federal government added $1 billion in funding to Low Income Home Energy Assistance Program, bringing the total to $4.8 billion.",
+      "blanks": [
+        {
+          "id": "t2s1-b010",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 16,
+          "charEnd": 34,
+          "answer": "federal government",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b011",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 55,
+          "charEnd": 62,
+          "answer": "funding",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "audio": "audio/t2s1/010.mp3",
+      "start": 74.13,
+      "end": 80.21,
+      "text": "But that represents a reduction from last year's energy assistance package of over $8 billion.",
+      "blanks": [
+        {
+          "id": "t2s1-b012",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 22,
+          "charEnd": 31,
+          "answer": "reduction",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b013",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 56,
+          "charEnd": 74,
+          "answer": "assistance package",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "audio": "audio/t2s1/011.mp3",
+      "start": 131.23,
+      "end": 138.63,
+      "text": "Many Americans think they make healthy food choices, but they may be viewing their diet too optimistically.",
+      "blanks": []
+    },
+    {
+      "index": 12,
+      "audio": "audio/t2s1/012.mp3",
+      "start": 139.29,
+      "end": 143.15,
+      "text": "That's the main finding of a new study by researchers at the U.S.",
+      "blanks": []
+    },
+    {
+      "index": 13,
+      "audio": "audio/t2s1/013.mp3",
+      "start": 143.41,
+      "end": 144.37,
+      "text": "Department of Agriculture in Stoneville, Mississippi.",
+      "blanks": []
+    },
+    {
+      "index": 14,
+      "audio": "audio/t2s1/014.mp3",
+      "start": 146.39,
+      "end": 155.01,
+      "text": "The study aimed to identify disconnects between how healthily Americans think they eat and how they actually do.",
+      "blanks": [
+        {
+          "id": "t2s1-b014",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 19,
+          "charEnd": 27,
+          "answer": "identify",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b015",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 28,
+          "charEnd": 39,
+          "answer": "disconnects",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "audio": "audio/t2s1/015.mp3",
+      "start": 155.83,
+      "end": 163.85,
+      "text": "For the study, the researchers asked participants to rate their diet as excellent, very good, good, fair or poor.",
+      "blanks": [
+        {
+          "id": "t2s1-b016",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 37,
+          "charEnd": 49,
+          "answer": "participants",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b017",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 53,
+          "charEnd": 68,
+          "answer": "rate their diet",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "audio": "audio/t2s1/016.mp3",
+      "start": 164.59,
+      "end": 168.51,
+      "text": "Folks also completed 24-hour food questionnaires.",
+      "blanks": []
+    },
+    {
+      "index": 17,
+      "audio": "audio/t2s1/017.mp3",
+      "start": 168.51,
+      "end": 175.69,
+      "text": "Then, the researchers compared answers to see how well responses to the two exercises matched up.",
+      "blanks": []
+    },
+    {
+      "index": 18,
+      "audio": "audio/t2s1/018.mp3",
+      "start": 176.41,
+      "end": 189.65,
+      "text": "Of more than 9,700 people, roughly 85 percent were off base when asked to rate the quality of their diet, and almost all overestimated how healthy it was.",
+      "blanks": [
+        {
+          "id": "t2s1-b018",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 51,
+          "charEnd": 59,
+          "answer": "off base",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b019",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 121,
+          "charEnd": 134,
+          "answer": "overestimated",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "audio": "audio/t2s1/019.mp3",
+      "start": 190.27,
+      "end": 194.95,
+      "text": "Those who rated their diet as poor tended to be far more accurate.",
+      "blanks": []
+    },
+    {
+      "index": 20,
+      "audio": "audio/t2s1/020.mp3",
+      "start": 194.95,
+      "end": 200.53,
+      "text": "Their rating matched that of the researchers more than nine times out of ten.",
+      "blanks": [
+        {
+          "id": "t2s1-b020",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 6,
+          "charEnd": 12,
+          "answer": "rating",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b021",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 13,
+          "charEnd": 20,
+          "answer": "matched",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "audio": "audio/t2s1/021.mp3",
+      "start": 250.17,
+      "end": 261.53,
+      "text": "It was a heartwarming moment that dozens of Indian rescuers rallied together to use a crane in order to save an elephant trapped at the bottom of a 20-foot well.",
+      "blanks": [
+        {
+          "id": "t2s1-b022",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 9,
+          "charEnd": 28,
+          "answer": "heartwarming moment",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b023",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 60,
+          "charEnd": 76,
+          "answer": "rallied together",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b024",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 129,
+          "charEnd": 142,
+          "answer": "at the bottom",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "audio": "audio/t2s1/022.mp3",
+      "start": 262.31,
+      "end": 266.95,
+      "text": "The massive rescue effort took place last week close to an army camp.",
+      "blanks": [
+        {
+          "id": "t2s1-b025",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 12,
+          "charEnd": 25,
+          "answer": "rescue effort",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b026",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 26,
+          "charEnd": 36,
+          "answer": "took place",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "audio": "audio/t2s1/023.mp3",
+      "start": 267.59,
+      "end": 271.13,
+      "text": "The elephant wandered out of the jungle and fell into the well.",
+      "blanks": []
+    },
+    {
+      "index": 24,
+      "audio": "audio/t2s1/024.mp3",
+      "start": 271.91,
+      "end": 278.23,
+      "text": "The army officers heard a noise coming from the well and realized an elephant was trapped deep inside.",
+      "blanks": []
+    },
+    {
+      "index": 25,
+      "audio": "audio/t2s1/025.mp3",
+      "start": 279.15,
+      "end": 285.31,
+      "text": "The officers then threw in some food for the creature and called the local forest department for help.",
+      "blanks": [
+        {
+          "id": "t2s1-b027",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 45,
+          "charEnd": 53,
+          "answer": "creature",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b028",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 75,
+          "charEnd": 92,
+          "answer": "forest department",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "audio": "audio/t2s1/026.mp3",
+      "start": 286.25,
+      "end": 295.13,
+      "text": "Video of the rescue operation shows how the team used a crane to lift up the huge animal out of the well and onto the back of a truck.",
+      "blanks": []
+    },
+    {
+      "index": 27,
+      "audio": "audio/t2s1/027.mp3",
+      "start": 295.91,
+      "end": 300.61,
+      "text": "It was then taken to an examining room for evaluation of any injuries.",
+      "blanks": [
+        {
+          "id": "t2s1-b029",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 43,
+          "charEnd": 53,
+          "answer": "evaluation",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b030",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 61,
+          "charEnd": 69,
+          "answer": "injuries",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "audio": "audio/t2s1/028.mp3",
+      "start": 301.49,
+      "end": 309.13,
+      "text": "The elephant was kept under close supervision for a few days before it was successfully released back into the wild.",
+      "blanks": [
+        {
+          "id": "t2s1-b031",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 22,
+          "charEnd": 45,
+          "answer": "under close supervision",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b032",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 88,
+          "charEnd": 96,
+          "answer": "released",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b033",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 111,
+          "charEnd": 115,
+          "answer": "wild",
+          "accepted": []
+        }
+      ]
+    }
+  ]
+}

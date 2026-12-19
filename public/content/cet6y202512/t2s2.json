@@ -1,0 +1,304 @@
+{
+  "id": "t2s2",
+  "test": 2,
+  "section": 2,
+  "title": "Section B · 听力篇章",
+  "sentences": [
+    {
+      "index": 0,
+      "audio": "audio/t2s2/000.mp3",
+      "start": 0.91,
+      "end": 10.79,
+      "text": "Many restaurants are trying to persuade customers to eat more sustainably, moving away from environmentally unfriendly meat towards greener dishes.",
+      "blanks": [
+        {
+          "id": "t2s2-b001",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 31,
+          "charEnd": 49,
+          "answer": "persuade customers",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "audio": "audio/t2s2/001.mp3",
+      "start": 11.91,
+      "end": 24.19,
+      "text": "Although it sounds counter-intuitive, restaurants which include specific vegetarian sections on their menus may be unintentionally encouraging customers to eat meat, a new study suggests.",
+      "blanks": [
+        {
+          "id": "t2s2-b002",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 73,
+          "charEnd": 92,
+          "answer": "vegetarian sections",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "audio": "audio/t2s2/002.mp3",
+      "start": 26.21,
+      "end": 39.79,
+      "text": "Behavioral scientist Linda Bacon, one of the study's authors, said, \"Restaurants can have a positive impact on the environment by encouraging their customers to choose more plant-based food and less meat.",
+      "blanks": []
+    },
+    {
+      "index": 3,
+      "audio": "audio/t2s2/003.mp3",
+      "start": 41.05,
+      "end": 62.39,
+      "text": "However, our findings suggest that while certain restaurant menu designs can encourage some consumers to make pro-environmental food choices, they can have the opposite effect on others.\" The study involved 750 people, half of whom frequently ate vegetarian food and half of whom rarely ate it.",
+      "blanks": [
+        {
+          "id": "t2s2-b003",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 160,
+          "charEnd": 175,
+          "answer": "opposite effect",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "audio": "audio/t2s2/004.mp3",
+      "start": 62.79,
+      "end": 64.71,
+      "text": "No vegetarians were included.",
+      "blanks": []
+    },
+    {
+      "index": 5,
+      "audio": "audio/t2s2/005.mp3",
+      "start": 65.87,
+      "end": 70.53,
+      "text": "They were given different menus and asked to choose a meal as if they were eating out with friends.",
+      "blanks": [
+        {
+          "id": "t2s2-b004",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 75,
+          "charEnd": 85,
+          "answer": "eating out",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "audio": "audio/t2s2/006.mp3",
+      "start": 72.03,
+      "end": 80.67,
+      "text": "Placing vegetarian dishes in a separate section did not have a significant effect on the choices made by infrequent vegetarian food eaters.",
+      "blanks": [
+        {
+          "id": "t2s2-b005",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 63,
+          "charEnd": 81,
+          "answer": "significant effect",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "audio": "audio/t2s2/007.mp3",
+      "start": 81.15,
+      "end": 90.07,
+      "text": "But it did have a notable effect on the frequent eaters, lowering their chance of picking a vegetarian option by 65%.",
+      "blanks": []
+    },
+    {
+      "index": 8,
+      "audio": "audio/t2s2/008.mp3",
+      "start": 90.57,
+      "end": 107.21,
+      "text": "The researchers also discovered that presenting a vegetarian dish as the chef's recommendation, or including a more appealing description of a non-meat meal, leads to a greater proportion of infrequent vegetarian eaters choosing a vegetarian option.",
+      "blanks": [
+        {
+          "id": "t2s2-b006",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 116,
+          "charEnd": 137,
+          "answer": "appealing description",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "audio": "audio/t2s2/009.mp3",
+      "start": 108.17,
+      "end": 118.91,
+      "text": "But again, these altered menu designs backfired with those who ate vegetarian food more frequently, leading them to be less likely to choose a vegetarian dish.",
+      "blanks": [
+        {
+          "id": "t2s2-b007",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 119,
+          "charEnd": 130,
+          "answer": "less likely",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "audio": "audio/t2s2/010.mp3",
+      "start": 184.75,
+      "end": 195.01,
+      "text": "Nottingham Trent University and the Chinese Academy of Sciences have been trying to find a way to prevent deadly outdoor air pollution from penetrating indoors.",
+      "blanks": []
+    },
+    {
+      "index": 11,
+      "audio": "audio/t2s2/011.mp3",
+      "start": 194.93,
+      "end": 208.21,
+      "text": "They found that if pollution is frozen to around –18 ℃ in a condensing tube, the particles gather together and fall to the bottom, allowing fresh, clean air to pass through.",
+      "blanks": [
+        {
+          "id": "t2s2-b008",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 91,
+          "charEnd": 106,
+          "answer": "gather together",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "audio": "audio/t2s2/012.mp3",
+      "start": 209.11,
+      "end": 212.03,
+      "text": "Their method was able to remove 99% of pollutants.",
+      "blanks": []
+    },
+    {
+      "index": 13,
+      "audio": "audio/t2s2/013.mp3",
+      "start": 212.85,
+      "end": 221.53,
+      "text": "It is hoped that the work could pave the way for simple modification of air conditioning units so that they can also clean polluted indoor air.",
+      "blanks": [
+        {
+          "id": "t2s2-b009",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 32,
+          "charEnd": 44,
+          "answer": "pave the way",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "audio": "audio/t2s2/014.mp3",
+      "start": 222.63,
+      "end": 232.19,
+      "text": "Outdoor air pollution in cities is a global problem, whether it be haze plaguing Calcutta or poor air impacting the health of children in London schools.",
+      "blanks": []
+    },
+    {
+      "index": 15,
+      "audio": "audio/t2s2/015.mp3",
+      "start": 233.61,
+      "end": 241.79,
+      "text": "While there are some existing technologies to purify indoor air, they can be inefficient, expensive or produce harmful by-products.",
+      "blanks": [
+        {
+          "id": "t2s2-b010",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 111,
+          "charEnd": 130,
+          "answer": "harmful by-products",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "audio": "audio/t2s2/016.mp3",
+      "start": 242.71,
+      "end": 247.47,
+      "text": "When outdoor air quality is poor, people tend to spend even more time indoors.",
+      "blanks": [
+        {
+          "id": "t2s2-b011",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 13,
+          "charEnd": 24,
+          "answer": "air quality",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "audio": "audio/t2s2/017.mp3",
+      "start": 247.99,
+      "end": 252.99,
+      "text": "But outdoor pollution also leads to indoor pollution, and people still suffer.",
+      "blanks": []
+    },
+    {
+      "index": 18,
+      "audio": "audio/t2s2/018.mp3",
+      "start": 253.87,
+      "end": 258.95,
+      "text": "It is estimated that pollution is linked to over 40,000 early deaths in Britain each year.",
+      "blanks": []
+    },
+    {
+      "index": 19,
+      "audio": "audio/t2s2/019.mp3",
+      "start": 260.17,
+      "end": 273.21,
+      "text": "Professor Gang Pan of the Chinese Academy of Sciences said, \"We have shown in our experiments that simply by circulating polluted air through a small freezing chamber, we can remove most of the fine particles and gas pollutants.",
+      "blanks": []
+    },
+    {
+      "index": 20,
+      "audio": "audio/t2s2/020.mp3",
+      "start": 273.89,
+      "end": 282.95,
+      "text": "Our study makes it possible to add an air cleaner option to household appliances in areas which might experience extremely poor air conditions.",
+      "blanks": [
+        {
+          "id": "t2s2-b012",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 60,
+          "charEnd": 80,
+          "answer": "household appliances",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "audio": "audio/t2s2/021.mp3",
+      "start": 283.73,
+      "end": 291.19,
+      "text": "By controlling indoor air pollution and improving air quality in this way, this work could be greatly beneficial to public health.\"",
+      "blanks": []
+    }
+  ]
+}

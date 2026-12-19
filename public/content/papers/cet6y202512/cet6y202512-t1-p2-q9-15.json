@@ -1,0 +1,373 @@
+{
+  "id": "cet6y202512-t1-p2-q9-15",
+  "bookId": "cet6y202512",
+  "bookNumber": 202512,
+  "exam": "cet6",
+  "year": 2025,
+  "month": 12,
+  "variant": 1,
+  "materialType": "passage",
+  "test": 1,
+  "part": 2,
+  "firstQuestion": 9,
+  "lastQuestion": 15,
+  "audio": "cet6y202512/audio/cet6y202512-t1-p2.mp3",
+  "durationSec": 359.55,
+  "blocks": [
+    {
+      "kind": "choice",
+      "firstQuestion": 9,
+      "lastQuestion": 11,
+      "instruction": "Passage 1 · Questions 9–11",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 0,
+        "end": 161.44
+      },
+      "questions": [
+        {
+          "numbers": [
+            9
+          ],
+          "selectCount": 1,
+          "prompt": "When can it be hard to know whom to believe?",
+          "options": [
+            {
+              "key": "A",
+              "text": "When two employees propose contrary solutions to their dispute."
+            },
+            {
+              "key": "B",
+              "text": "When two employees are directed by their respective manager."
+            },
+            {
+              "key": "C",
+              "text": "When two people behave in an apparently clashing manner."
+            },
+            {
+              "key": "D",
+              "text": "When two people tell different stories of the same event."
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "clipStart": 0.65,
+          "clipEnd": 20.14,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 0.65,
+              "end": 20.14
+            }
+          ],
+          "transcript": "When two people have different versions of the same event, it can be hard to know whom to believe.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202512",
+              "sectionId": "t1s2",
+              "sentenceIndex": 1
+            }
+          ]
+        },
+        {
+          "numbers": [
+            10
+          ],
+          "selectCount": 1,
+          "prompt": "What does the speaker definitely recall about the dispute mentioned as an example?",
+          "options": [
+            {
+              "key": "A",
+              "text": "How it got resolved."
+            },
+            {
+              "key": "B",
+              "text": "How it happened."
+            },
+            {
+              "key": "C",
+              "text": "What it was about."
+            },
+            {
+              "key": "D",
+              "text": "When it was settled."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 20.69,
+          "clipEnd": 34.26,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 20.69,
+              "end": 34.26
+            }
+          ],
+          "transcript": "It happened years ago, and it's a measure of the forgettable nature of the conflict that I no longer even recall what the dispute was about, but I definitely recall the resolution.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202512",
+              "sectionId": "t1s2",
+              "sentenceIndex": 3
+            }
+          ]
+        },
+        {
+          "numbers": [
+            11
+          ],
+          "selectCount": 1,
+          "prompt": "What did the speaker and his counterpart do when the two employees gave different accounts of the same event?",
+          "options": [
+            {
+              "key": "A",
+              "text": "They intervened promptly lest their dispute escalate."
+            },
+            {
+              "key": "B",
+              "text": "They tried to ascertain the actual facts of the matter."
+            },
+            {
+              "key": "C",
+              "text": "They assumed the best about them and moved on."
+            },
+            {
+              "key": "D",
+              "text": "They persuaded them to put their conflict aside."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 61.34,
+          "clipEnd": 80.74,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 61.34,
+              "end": 80.74
+            }
+          ],
+          "transcript": "We assumed the best about both of them and moved on.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202512",
+              "sectionId": "t1s2",
+              "sentenceIndex": 9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "firstQuestion": 12,
+      "lastQuestion": 15,
+      "instruction": "Passage 2 · Questions 12–15",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 161.44,
+        "end": 359.55
+      },
+      "questions": [
+        {
+          "numbers": [
+            12
+          ],
+          "selectCount": 1,
+          "prompt": "What do an increasing number of Americans do according to the passage?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Dine out daily."
+            },
+            {
+              "key": "B",
+              "text": "Budget sensibly."
+            },
+            {
+              "key": "C",
+              "text": "Enjoy cooking."
+            },
+            {
+              "key": "D",
+              "text": "Shop at groceries."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 163.79,
+          "clipEnd": 178.54,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 163.79,
+              "end": 178.54
+            }
+          ],
+          "transcript": "And that second group of people is becoming the majority as the number of Americans who enjoy cooking is declining.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202512",
+              "sectionId": "t1s2",
+              "sentenceIndex": 16
+            }
+          ]
+        },
+        {
+          "numbers": [
+            13
+          ],
+          "selectCount": 1,
+          "prompt": "What does Eddie Yoon think cooking is akin to?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Shopping."
+            },
+            {
+              "key": "B",
+              "text": "Sewing."
+            },
+            {
+              "key": "C",
+              "text": "Entertaining oneself."
+            },
+            {
+              "key": "D",
+              "text": "Fashion designing."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 199.5,
+          "clipEnd": 222.46,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 199.5,
+              "end": 222.46
+            }
+          ],
+          "transcript": "Yoon asserts cooking is akin to sewing.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202512",
+              "sectionId": "t1s2",
+              "sentenceIndex": 20
+            }
+          ]
+        },
+        {
+          "numbers": [
+            14
+          ],
+          "selectCount": 1,
+          "prompt": "What will Americans be able to do by making their own lunch?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Satisfy their taste."
+            },
+            {
+              "key": "B",
+              "text": "Cut down expenses."
+            },
+            {
+              "key": "C",
+              "text": "Eat more healthily."
+            },
+            {
+              "key": "D",
+              "text": "Cultivate new hobbies."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 249.63,
+          "clipEnd": 267.68,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 249.63,
+              "end": 267.68
+            }
+          ],
+          "transcript": "Making your own lunch, meanwhile, will cost less.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202512",
+              "sectionId": "t1s2",
+              "sentenceIndex": 28
+            }
+          ]
+        },
+        {
+          "numbers": [
+            15
+          ],
+          "selectCount": 1,
+          "prompt": "What does the passage say signifies a host of challenges for America's grocery industry?",
+          "options": [
+            {
+              "key": "A",
+              "text": "People's intense focus on convenience."
+            },
+            {
+              "key": "B",
+              "text": "People's deteriorating family finances."
+            },
+            {
+              "key": "C",
+              "text": "People's strong aversion to junk foods."
+            },
+            {
+              "key": "D",
+              "text": "People's increasing dislike of cooking."
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "clipStart": 260.95,
+          "clipEnd": 275.52,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 260.95,
+              "end": 275.52
+            }
+          ],
+          "transcript": "Americans' growing aversion to spending time in the kitchen signifies a host of challenges for the grocery industry.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202512",
+              "sectionId": "t1s2",
+              "sentenceIndex": 30
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

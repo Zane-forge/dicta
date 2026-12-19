@@ -1,0 +1,781 @@
+{
+  "id": "t2s1",
+  "test": 2,
+  "section": 1,
+  "title": "Section A · 长对话",
+  "sentences": [
+    {
+      "index": 0,
+      "audio": "audio/t2s1/000.mp3",
+      "start": 2.05,
+      "end": 4.91,
+      "text": "Hi, Frank, are you working through your lunch hour again?",
+      "blanks": [
+        {
+          "id": "t2s1-b001",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 40,
+          "charEnd": 50,
+          "answer": "lunch hour",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "audio": "audio/t2s1/001.mp3",
+      "start": 5.47,
+      "end": 6.41,
+      "text": "No, not at all.",
+      "blanks": []
+    },
+    {
+      "index": 2,
+      "audio": "audio/t2s1/002.mp3",
+      "start": 6.63,
+      "end": 17.13,
+      "text": "It's my 10th wedding anniversary next week, and I promised Jane that I would book a city break for us, as I have annual leave to take, and it would be nice to celebrate somewhere warm.",
+      "blanks": [
+        {
+          "id": "t2s1-b002",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 13,
+          "charEnd": 32,
+          "answer": "wedding anniversary",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b003",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 113,
+          "charEnd": 125,
+          "answer": "annual leave",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "audio": "audio/t2s1/003.mp3",
+      "start": 17.71,
+      "end": 19.73,
+      "text": "So, I'm trying to book something in Barcelona.",
+      "blanks": []
+    },
+    {
+      "index": 4,
+      "audio": "audio/t2s1/004.mp3",
+      "start": 20.55,
+      "end": 21.59,
+      "text": "That sounds so romantic.",
+      "blanks": []
+    },
+    {
+      "index": 5,
+      "audio": "audio/t2s1/005.mp3",
+      "start": 22.21,
+      "end": 23.21,
+      "text": "I adore Barcelona.",
+      "blanks": []
+    },
+    {
+      "index": 6,
+      "audio": "audio/t2s1/006.mp3",
+      "start": 23.75,
+      "end": 26.17,
+      "text": "It's such a fabulous cosmopolitan city.",
+      "blanks": [
+        {
+          "id": "t2s1-b004",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 21,
+          "charEnd": 38,
+          "answer": "cosmopolitan city",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "audio": "audio/t2s1/007.mp3",
+      "start": 26.75,
+      "end": 34.87,
+      "text": "There's so much to do there, excellent food, and that cathedral that they are still building after about 150 years.",
+      "blanks": []
+    },
+    {
+      "index": 8,
+      "audio": "audio/t2s1/008.mp3",
+      "start": 35.33,
+      "end": 36.07,
+      "text": "Very cool.",
+      "blanks": []
+    },
+    {
+      "index": 9,
+      "audio": "audio/t2s1/009.mp3",
+      "start": 36.07,
+      "end": 37.09,
+      "text": "I know.",
+      "blanks": []
+    },
+    {
+      "index": 10,
+      "audio": "audio/t2s1/010.mp3",
+      "start": 37.51,
+      "end": 42.13,
+      "text": "But the anniversary is looming, and I'm still scrambling to find accommodation.",
+      "blanks": [
+        {
+          "id": "t2s1-b005",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 65,
+          "charEnd": 78,
+          "answer": "accommodation",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "audio": "audio/t2s1/011.mp3",
+      "start": 42.81,
+      "end": 46.59,
+      "text": "Everything is either wildly expensive or already fully booked.",
+      "blanks": [
+        {
+          "id": "t2s1-b006",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 49,
+          "charEnd": 61,
+          "answer": "fully booked",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "audio": "audio/t2s1/012.mp3",
+      "start": 46.95,
+      "end": 48.99,
+      "text": "I'm starting to feel a bit frantic.",
+      "blanks": [
+        {
+          "id": "t2s1-b007",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 27,
+          "charEnd": 34,
+          "answer": "frantic",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "audio": "audio/t2s1/013.mp3",
+      "start": 49.49,
+      "end": 63.71,
+      "text": "Well, if you are going for a whole week, why don't you do a couple of nights in somewhere really glamorous, and then do the rest of the week a bit further up the coast, where the accommodation is cheaper, and that will offset the cost of the expensive place?",
+      "blanks": [
+        {
+          "id": "t2s1-b008",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 219,
+          "charEnd": 234,
+          "answer": "offset the cost",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "audio": "audio/t2s1/014.mp3",
+      "start": 64.64,
+      "end": 66.07,
+      "text": "That might be a good plan.",
+      "blanks": []
+    },
+    {
+      "index": 15,
+      "audio": "audio/t2s1/015.mp3",
+      "start": 66.07,
+      "end": 70.89,
+      "text": "It's not too expensive to rent a car, so we could still drive into the city.",
+      "blanks": []
+    },
+    {
+      "index": 16,
+      "audio": "audio/t2s1/016.mp3",
+      "start": 71.75,
+      "end": 79.71,
+      "text": "Yes, there are lots of places outside the city that have pools and are all inclusive, so we wouldn't even need to pay for food or drinks.",
+      "blanks": [
+        {
+          "id": "t2s1-b009",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 71,
+          "charEnd": 84,
+          "answer": "all inclusive",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "audio": "audio/t2s1/017.mp3",
+      "start": 80.43,
+      "end": 83.25,
+      "text": "I'll send a query now about the dates we're interested in.",
+      "blanks": [
+        {
+          "id": "t2s1-b010",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 12,
+          "charEnd": 17,
+          "answer": "query",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "audio": "audio/t2s1/018.mp3",
+      "start": 83.87,
+      "end": 84.97,
+      "text": "That sounds perfect.",
+      "blanks": []
+    },
+    {
+      "index": 19,
+      "audio": "audio/t2s1/019.mp3",
+      "start": 85.29,
+      "end": 88.39,
+      "text": "I'm sure that Jane will be absolutely thrilled to bits.",
+      "blanks": [
+        {
+          "id": "t2s1-b011",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 38,
+          "charEnd": 54,
+          "answer": "thrilled to bits",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "audio": "audio/t2s1/020.mp3",
+      "start": 88.97,
+      "end": 91.13,
+      "text": "I really do recommend visiting that cathedral.",
+      "blanks": []
+    },
+    {
+      "index": 21,
+      "audio": "audio/t2s1/021.mp3",
+      "start": 91.13,
+      "end": 98.39,
+      "text": "You can go all the way up to the top of it, but you need to go up a really steep spiral staircase to get there.",
+      "blanks": [
+        {
+          "id": "t2s1-b012",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 81,
+          "charEnd": 97,
+          "answer": "spiral staircase",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "audio": "audio/t2s1/022.mp3",
+      "start": 99.29,
+      "end": 105.07,
+      "text": "Considering Jane is terrified of heights, I think if I tried to make her do that, I would come back divorced.",
+      "blanks": [
+        {
+          "id": "t2s1-b013",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 20,
+          "charEnd": 40,
+          "answer": "terrified of heights",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "audio": "audio/t2s1/023.mp3",
+      "start": 105.83,
+      "end": 109.63,
+      "text": "Thanks for the help though; it was turning into a logistical nightmare.",
+      "blanks": [
+        {
+          "id": "t2s1-b014",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 50,
+          "charEnd": 70,
+          "answer": "logistical nightmare",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "audio": "audio/t2s1/024.mp3",
+      "start": 186.43,
+      "end": 188.11,
+      "text": "Hey there, Paul.",
+      "blanks": []
+    },
+    {
+      "index": 25,
+      "audio": "audio/t2s1/025.mp3",
+      "start": 188.11,
+      "end": 189.13,
+      "text": "How's it going?",
+      "blanks": []
+    },
+    {
+      "index": 26,
+      "audio": "audio/t2s1/026.mp3",
+      "start": 189.13,
+      "end": 190.19,
+      "text": "Hi, Suzanne.",
+      "blanks": []
+    },
+    {
+      "index": 27,
+      "audio": "audio/t2s1/027.mp3",
+      "start": 190.13,
+      "end": 198.33,
+      "text": "Just keeping busy with the usual stuff, filling prescriptions, talking to patients about their medications, that kind of thing.",
+      "blanks": [
+        {
+          "id": "t2s1-b015",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 40,
+          "charEnd": 61,
+          "answer": "filling prescriptions",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "audio": "audio/t2s1/028.mp3",
+      "start": 198.23,
+      "end": 199.45,
+      "text": "How about you?",
+      "blanks": []
+    },
+    {
+      "index": 29,
+      "audio": "audio/t2s1/029.mp3",
+      "start": 199.39,
+      "end": 204.29,
+      "text": "Same here, although I did have an interesting case come in this morning.",
+      "blanks": [
+        {
+          "id": "t2s1-b016",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 34,
+          "charEnd": 50,
+          "answer": "interesting case",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "audio": "audio/t2s1/030.mp3",
+      "start": 204.19,
+      "end": 212.23,
+      "text": "A patient came in, inquiring about a medication that had a potential interaction with another medication she was already taking.",
+      "blanks": [
+        {
+          "id": "t2s1-b017",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 59,
+          "charEnd": 80,
+          "answer": "potential interaction",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "audio": "audio/t2s1/031.mp3",
+      "start": 213.03,
+      "end": 214.19,
+      "text": "Oh, that's always tricky.",
+      "blanks": []
+    },
+    {
+      "index": 32,
+      "audio": "audio/t2s1/032.mp3",
+      "start": 214.73,
+      "end": 215.45,
+      "text": "What did you do?",
+      "blanks": []
+    },
+    {
+      "index": 33,
+      "audio": "audio/t2s1/033.mp3",
+      "start": 215.95,
+      "end": 221.61,
+      "text": "I explained the issue to her as best I could, and recommended she double-check with her doctor.",
+      "blanks": [
+        {
+          "id": "t2s1-b018",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 66,
+          "charEnd": 78,
+          "answer": "double-check",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 34,
+      "audio": "audio/t2s1/034.mp3",
+      "start": 222.07,
+      "end": 222.93,
+      "text": "And you know what?",
+      "blanks": []
+    },
+    {
+      "index": 35,
+      "audio": "audio/t2s1/035.mp3",
+      "start": 223.11,
+      "end": 227.99,
+      "text": "She actually followed my advice, and the doctor ended up switching the patient's medication.",
+      "blanks": [
+        {
+          "id": "t2s1-b019",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 81,
+          "charEnd": 91,
+          "answer": "medication",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 36,
+      "audio": "audio/t2s1/036.mp3",
+      "start": 228.61,
+      "end": 229.47,
+      "text": "Ah, that's great.",
+      "blanks": []
+    },
+    {
+      "index": 37,
+      "audio": "audio/t2s1/037.mp3",
+      "start": 229.99,
+      "end": 231.37,
+      "text": "You must feel quite accomplished.",
+      "blanks": [
+        {
+          "id": "t2s1-b020",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 20,
+          "charEnd": 32,
+          "answer": "accomplished",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 38,
+      "audio": "audio/t2s1/038.mp3",
+      "start": 231.91,
+      "end": 232.25,
+      "text": "Totally.",
+      "blanks": []
+    },
+    {
+      "index": 39,
+      "audio": "audio/t2s1/039.mp3",
+      "start": 232.87,
+      "end": 240.75,
+      "text": "These moments are the highlights of my routine work, employing my pharmaceutical expertise to the benefit of people's health and well-being.",
+      "blanks": [
+        {
+          "id": "t2s1-b021",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 66,
+          "charEnd": 90,
+          "answer": "pharmaceutical expertise",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 40,
+      "audio": "audio/t2s1/040.mp3",
+      "start": 241.29,
+      "end": 242.05,
+      "text": "I fully agree.",
+      "blanks": []
+    },
+    {
+      "index": 41,
+      "audio": "audio/t2s1/041.mp3",
+      "start": 243.19,
+      "end": 248.33,
+      "text": "Unfortunately, the opposite is true when the patient is too stubborn and they refuse to listen to us.",
+      "blanks": [
+        {
+          "id": "t2s1-b022",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 60,
+          "charEnd": 68,
+          "answer": "stubborn",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 42,
+      "audio": "audio/t2s1/042.mp3",
+      "start": 248.85,
+      "end": 249.41,
+      "text": "So true.",
+      "blanks": []
+    },
+    {
+      "index": 43,
+      "audio": "audio/t2s1/043.mp3",
+      "start": 250.13,
+      "end": 255.75,
+      "text": "In other developments, we've had a lot of people coming in to get their flu shots, which is always good to see.",
+      "blanks": [
+        {
+          "id": "t2s1-b023",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 72,
+          "charEnd": 81,
+          "answer": "flu shots",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 44,
+      "audio": "audio/t2s1/044.mp3",
+      "start": 256.1,
+      "end": 257.0,
+      "text": "Good, good.",
+      "blanks": []
+    },
+    {
+      "index": 45,
+      "audio": "audio/t2s1/045.mp3",
+      "start": 257.24,
+      "end": 262.94,
+      "text": "I've been working on a new medication therapy management program for our patients with chronic conditions.",
+      "blanks": [
+        {
+          "id": "t2s1-b024",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 87,
+          "charEnd": 105,
+          "answer": "chronic conditions",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 46,
+      "audio": "audio/t2s1/046.mp3",
+      "start": 263.38,
+      "end": 266.21,
+      "text": "It helps patients manage their medications more effectively.",
+      "blanks": [
+        {
+          "id": "t2s1-b025",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 48,
+          "charEnd": 59,
+          "answer": "effectively",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 47,
+      "audio": "audio/t2s1/047.mp3",
+      "start": 267.13,
+      "end": 268.31,
+      "text": "That sounds interesting.",
+      "blanks": []
+    },
+    {
+      "index": 48,
+      "audio": "audio/t2s1/048.mp3",
+      "start": 268.99,
+      "end": 273.69,
+      "text": "We review all of their medications, and make sure that they're taking them as prescribed.",
+      "blanks": [
+        {
+          "id": "t2s1-b026",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 75,
+          "charEnd": 88,
+          "answer": "as prescribed",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 49,
+      "audio": "audio/t2s1/049.mp3",
+      "start": 274.47,
+      "end": 278.05,
+      "text": "We also look for any potential drug interactions or side effects.",
+      "blanks": [
+        {
+          "id": "t2s1-b027",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 52,
+          "charEnd": 64,
+          "answer": "side effects",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 50,
+      "audio": "audio/t2s1/050.mp3",
+      "start": 279.31,
+      "end": 281.83,
+      "text": "Patient response has so far been very positive.",
+      "blanks": []
+    },
+    {
+      "index": 51,
+      "audio": "audio/t2s1/051.mp3",
+      "start": 282.59,
+      "end": 287.09,
+      "text": "Some have reported seeing improvements in their health, which is really rewarding to see.",
+      "blanks": [
+        {
+          "id": "t2s1-b028",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 72,
+          "charEnd": 81,
+          "answer": "rewarding",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 52,
+      "audio": "audio/t2s1/052.mp3",
+      "start": 287.37,
+      "end": 288.33,
+      "text": "That's great to hear.",
+      "blanks": []
+    },
+    {
+      "index": 53,
+      "audio": "audio/t2s1/053.mp3",
+      "start": 288.83,
+      "end": 290.79,
+      "text": "Do you use text message reminders?",
+      "blanks": [
+        {
+          "id": "t2s1-b029",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 24,
+          "charEnd": 33,
+          "answer": "reminders",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 54,
+      "audio": "audio/t2s1/054.mp3",
+      "start": 292.03,
+      "end": 292.99,
+      "text": "Yes, absolutely.",
+      "blanks": []
+    },
+    {
+      "index": 55,
+      "audio": "audio/t2s1/055.mp3",
+      "start": 293.81,
+      "end": 294.89,
+      "text": "It's a great idea.",
+      "blanks": []
+    },
+    {
+      "index": 56,
+      "audio": "audio/t2s1/056.mp3",
+      "start": 295.55,
+      "end": 300.15,
+      "text": "Medication non-adherence is a big problem, especially for older patients.",
+      "blanks": [
+        {
+          "id": "t2s1-b030",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 11,
+          "charEnd": 24,
+          "answer": "non-adherence",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 57,
+      "audio": "audio/t2s1/057.mp3",
+      "start": 300.67,
+      "end": 306.99,
+      "text": "We're still in the early stages of the program, but I'm hopeful that it will make a real difference for our patients.",
+      "blanks": [
+        {
+          "id": "t2s1-b031",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 19,
+          "charEnd": 31,
+          "answer": "early stages",
+          "accepted": []
+        }
+      ]
+    }
+  ]
+}

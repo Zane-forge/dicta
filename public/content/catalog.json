@@ -1,0 +1,93 @@
+{
+  "books": [
+    {
+      "id": "cam20",
+      "title": "剑桥雅思 20",
+      "path": "cam20"
+    },
+    {
+      "id": "cam19",
+      "title": "剑桥雅思 19",
+      "path": "cam19"
+    },
+    {
+      "id": "cam18",
+      "title": "剑桥雅思 18",
+      "path": "cam18"
+    },
+    {
+      "id": "cam17",
+      "title": "剑桥雅思 17",
+      "path": "cam17"
+    },
+    {
+      "id": "cam16",
+      "title": "剑桥雅思 16",
+      "path": "cam16"
+    },
+    {
+      "id": "cet4y202606",
+      "title": "2026 年 6 月四级",
+      "path": "cet4y202606",
+      "exam": "cet4",
+      "year": 2026,
+      "month": 6
+    },
+    {
+      "id": "cet4y202512",
+      "title": "2025 年 12 月四级",
+      "path": "cet4y202512",
+      "exam": "cet4",
+      "year": 2025,
+      "month": 12
+    },
+    {
+      "id": "cet4y202506",
+      "title": "2025 年 6 月四级",
+      "path": "cet4y202506",
+      "exam": "cet4",
+      "year": 2025,
+      "month": 6
+    },
+    {
+      "id": "cet4y202412",
+      "title": "2024 年 12 月四级",
+      "path": "cet4y202412",
+      "exam": "cet4",
+      "year": 2024,
+      "month": 12
+    },
+    {
+      "id": "cet6y202606",
+      "title": "2026 年 6 月六级",
+      "path": "cet6y202606",
+      "exam": "cet6",
+      "year": 2026,
+      "month": 6
+    },
+    {
+      "id": "cet6y202512",
+      "title": "2025 年 12 月六级",
+      "path": "cet6y202512",
+      "exam": "cet6",
+      "year": 2025,
+      "month": 12
+    },
+    {
+      "id": "cet6y202506",
+      "title": "2025 年 6 月六级",
+      "path": "cet6y202506",
+      "exam": "cet6",
+      "year": 2025,
+      "month": 6
+    },
+    {
+      "id": "cet6y202412",
+      "title": "2024 年 12 月六级",
+      "path": "cet6y202412",
+      "exam": "cet6",
+      "year": 2024,
+      "month": 12
+    }
+  ]
+}

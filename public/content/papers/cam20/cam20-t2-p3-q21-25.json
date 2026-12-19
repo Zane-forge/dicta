@@ -1,0 +1,104 @@
+{
+  "id": "cam20-t2-p3-q21-25",
+  "bookId": "cam20",
+  "bookNumber": 20,
+  "test": 2,
+  "part": 3,
+  "firstQuestion": 21,
+  "lastQuestion": 25,
+  "audio": "cam20/audio/cam20-t2-p3.mp3",
+  "durationSec": 422.39,
+  "blocks": [
+    {
+      "kind": "matching",
+      "firstQuestion": 21,
+      "lastQuestion": 25,
+      "instruction": "Choose FIVE answers from the box and write the correct letter, A–G, next to Questions 21–25.",
+      "boxTitle": null,
+      "allowReuse": false,
+      "options": [
+        {
+          "key": "A",
+          "text": "The information given about this was too vague."
+        },
+        {
+          "key": "B",
+          "text": "This may not be relevant to their course."
+        },
+        {
+          "key": "C",
+          "text": "This will involve only a small number of statistics."
+        },
+        {
+          "key": "D",
+          "text": "It will be easy to find facts about this."
+        },
+        {
+          "key": "E",
+          "text": "The facts about this may not be reliable."
+        },
+        {
+          "key": "F",
+          "text": "No useful research has been done on this."
+        },
+        {
+          "key": "G",
+          "text": "The information provided about this was interesting."
+        }
+      ],
+      "questions": [
+        {
+          "number": 21,
+          "prompt": "Population",
+          "answer": "D",
+          "clipStart": 74.52,
+          "clipEnd": 78.0,
+          "transcript": "quite straightforward to find on the internet",
+          "trapDetail": "'straightforward to find on the internet' = 'It will be easy to find facts about this' (D).",
+          "distractors": []
+        },
+        {
+          "number": 22,
+          "prompt": "Health",
+          "answer": "G",
+          "clipStart": 94.07,
+          "clipEnd": 96.43,
+          "transcript": "Yes, fascinating, wasn't it",
+          "trapDetail": "'fascinating' = 'The information provided about this was interesting' (G).",
+          "distractors": []
+        },
+        {
+          "number": 23,
+          "prompt": "Economies",
+          "answer": "B",
+          "clipStart": 105.55,
+          "clipEnd": 108.13,
+          "transcript": "I thought that had been taken off the syllabus for this year",
+          "trapDetail": "'taken off syllabus' = 'This may not be relevant to their course' (B).",
+          "distractors": []
+        },
+        {
+          "number": 24,
+          "prompt": "Culture",
+          "answer": "A",
+          "clipStart": 121.53,
+          "clipEnd": 125.75,
+          "transcript": "It was all so general and the lecturer didn't give any useful examples",
+          "trapDetail": "'all so general without useful examples' = 'The information given about this was too vague' (A).",
+          "distractors": []
+        },
+        {
+          "number": 25,
+          "prompt": "Poverty",
+          "answer": "E",
+          "clipStart": 134.85,
+          "clipEnd": 142.49,
+          "transcript": "you have to be careful with some of the figures relating to poverty. They're sometimes deliberately manipulated",
+          "trapDetail": "'figures deliberately manipulated' = 'The facts about this may not be reliable' (E).",
+          "distractors": []
+        }
+      ],
+      "leadPrompt": "What is Rosie and Colin's opinion about each of the following aspects of human geography?"
+    }
+  ]
+}

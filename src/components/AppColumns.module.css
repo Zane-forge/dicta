@@ -1,0 +1,84 @@
+.columns {
+  display: grid;
+  grid-template-columns: var(--home-sidebar-width) minmax(0, 1fr) var(--home-aside-width);
+  gap: var(--home-gap);
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  padding: var(--home-pad);
+  overflow: hidden;
+}
+
+.detail {
+  grid-template-columns: var(--home-sidebar-width) var(--notebook-list-track) var(--notebook-detail-track);
+}
+
+.main {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+  height: 100%;
+  min-width: 0;
+  min-height: 0;
+}
+
+.aside {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: auto auto;
+  align-content: start;
+  gap: var(--home-gap);
+  height: 100%;
+  min-width: 0;
+  min-height: 0;
+}
+
+.detailAside {
+  display: flex;
+  flex-direction: column;
+  align-content: stretch;
+}
+
+.detailAside > * {
+  flex: 1 1 auto;
+  min-height: 0;
+}
+
+.home .aside {
+  grid-auto-rows: max-content;
+  grid-template-rows: none;
+  overflow-x: hidden;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: var(--space-xs);
+  scrollbar-width: thin;
+  scrollbar-color: var(--scrollbar-thumb) transparent;
+}
+
+.home .aside::-webkit-scrollbar {
+  width: var(--scrollbar-size);
+}
+
+.home .aside::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.home .aside::-webkit-scrollbar-thumb {
+  border-radius: var(--radius-pill);
+  background: var(--scrollbar-thumb);
+}
+
+@media (max-width: 48rem) {
+  .home {
+    display: flex;
+    flex-direction: column;
+    overflow-x: hidden;
+    overflow-y: auto;
+  }
+
+  .home .main, .home .aside { display: contents; }
+  .home .main > header { order: -2; }
+  .home .aside > :first-child { order: -1; }
+  .home .main > *, .home .aside > * { flex: none; height: auto; }
+  .home > aside:first-child { order: 1; height: auto; flex: none; }
+}

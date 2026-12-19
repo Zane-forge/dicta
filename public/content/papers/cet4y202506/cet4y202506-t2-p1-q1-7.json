@@ -1,0 +1,386 @@
+{
+  "id": "cet4y202506-t2-p1-q1-7",
+  "bookId": "cet4y202506",
+  "bookNumber": 202506,
+  "exam": "cet4",
+  "year": 2025,
+  "month": 6,
+  "variant": 2,
+  "materialType": "news",
+  "test": 2,
+  "part": 1,
+  "firstQuestion": 1,
+  "lastQuestion": 7,
+  "audio": "cet4y202506/audio/cet4y202506-t2-p1.mp3",
+  "durationSec": 390.52,
+  "blocks": [
+    {
+      "kind": "choice",
+      "firstQuestion": 1,
+      "lastQuestion": 2,
+      "instruction": "News Report 1 · Questions 1–2",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 0,
+        "end": 126.55
+      },
+      "questions": [
+        {
+          "numbers": [
+            1
+          ],
+          "selectCount": 1,
+          "prompt": "What does the news report say about Vaclav Bursa and Joanna Stephens?",
+          "options": [
+            {
+              "key": "A",
+              "text": "They are young teenagers from Atlanta."
+            },
+            {
+              "key": "B",
+              "text": "They won this year's 7 Mile Bridge Run."
+            },
+            {
+              "key": "C",
+              "text": "They completed the race in less than 40 minutes."
+            },
+            {
+              "key": "D",
+              "text": "They are both students at Marathon High School."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 2.31,
+          "clipEnd": 47.32,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 2.31,
+              "end": 47.32
+            }
+          ],
+          "transcript": "She won the women's division title and placed second overall.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202506",
+              "sectionId": "t2s1",
+              "sentenceIndex": 6
+            }
+          ]
+        },
+        {
+          "numbers": [
+            2
+          ],
+          "selectCount": 1,
+          "prompt": "What do we learn about the April contest?",
+          "options": [
+            {
+              "key": "A",
+              "text": "It drew competitors from more than 40 countries."
+            },
+            {
+              "key": "B",
+              "text": "It is watched live online by fans all over the world."
+            },
+            {
+              "key": "C",
+              "text": "It closed the city of Big Pine Key to traffic for three hours."
+            },
+            {
+              "key": "D",
+              "text": "It is one of the most popular running events in the southeastern U.S."
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "clipStart": 58.47,
+          "clipEnd": 73.1,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 58.47,
+              "end": 73.1
+            }
+          ],
+          "transcript": "The April contest is one of the most popular running events in the southeastern United States.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202506",
+              "sectionId": "t2s1",
+              "sentenceIndex": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "firstQuestion": 3,
+      "lastQuestion": 4,
+      "instruction": "News Report 2 · Questions 3–4",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 126.55,
+        "end": 242.45
+      },
+      "questions": [
+        {
+          "numbers": [
+            3
+          ],
+          "selectCount": 1,
+          "prompt": "What do we learn from the news report about Tim Peake?",
+          "options": [
+            {
+              "key": "A",
+              "text": "He was once a full-time ambassador."
+            },
+            {
+              "key": "B",
+              "text": "He was soon to retire from the army."
+            },
+            {
+              "key": "C",
+              "text": "He became an astronaut in 2015."
+            },
+            {
+              "key": "D",
+              "text": "He used to be a helicopter pilot."
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "clipStart": 136.31,
+          "clipEnd": 154.48,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 136.31,
+              "end": 154.48
+            }
+          ],
+          "transcript": "The former British Army Air Corps helicopter pilot was selected as a European Space Agency astronaut in 2009.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202506",
+              "sectionId": "t2s1",
+              "sentenceIndex": 14
+            }
+          ]
+        },
+        {
+          "numbers": [
+            4
+          ],
+          "selectCount": 1,
+          "prompt": "What does Tim Peake say about his work with the European Space Agency?",
+          "options": [
+            {
+              "key": "A",
+              "text": "It has been unbelievably exciting and rewarding."
+            },
+            {
+              "key": "B",
+              "text": "It has been extraordinarily tough and demanding."
+            },
+            {
+              "key": "C",
+              "text": "It has contributed a great deal to human flights to space."
+            },
+            {
+              "key": "D",
+              "text": "It has given him exceptional privilege as an ambassador."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 174.77,
+          "clipEnd": 185.3,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 174.77,
+              "end": 185.3
+            }
+          ],
+          "transcript": "It has been incredibly exciting and rewarding.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202506",
+              "sectionId": "t2s1",
+              "sentenceIndex": 20
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "firstQuestion": 5,
+      "lastQuestion": 7,
+      "instruction": "News Report 3 · Questions 5–7",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 242.45,
+        "end": 390.52
+      },
+      "questions": [
+        {
+          "numbers": [
+            5
+          ],
+          "selectCount": 1,
+          "prompt": "What do we learn about the five cats seen in the Asda store?",
+          "options": [
+            {
+              "key": "A",
+              "text": "They are known for their loyalty to their owners."
+            },
+            {
+              "key": "B",
+              "text": "They are brought in by the store's customers."
+            },
+            {
+              "key": "C",
+              "text": "They are regular visitors to the store."
+            },
+            {
+              "key": "D",
+              "text": "They are pets kept by the store staff."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 301.47,
+          "clipEnd": 312.42,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 301.47,
+              "end": 312.42
+            }
+          ],
+          "transcript": "There are now at least five different cats who come almost on a daily basis.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202506",
+              "sectionId": "t2s1",
+              "sentenceIndex": 31
+            }
+          ]
+        },
+        {
+          "numbers": [
+            6
+          ],
+          "selectCount": 1,
+          "prompt": "What did some customers think when they saw the first cat routinely appear in the store?",
+          "options": [
+            {
+              "key": "A",
+              "text": "It might be a nuisance to the loyal shoppers."
+            },
+            {
+              "key": "B",
+              "text": "It might have been abandoned by its owner."
+            },
+            {
+              "key": "C",
+              "text": "It might be 12 months old."
+            },
+            {
+              "key": "D",
+              "text": "It might have got lost."
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "clipStart": 270.51,
+          "clipEnd": 286.96,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 270.51,
+              "end": 286.96
+            }
+          ],
+          "transcript": "Local newspapers reported that puzzled customers posted on Facebook groups to try to find out if the cat was lost.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202506",
+              "sectionId": "t2s1",
+              "sentenceIndex": 26
+            }
+          ]
+        },
+        {
+          "numbers": [
+            7
+          ],
+          "selectCount": 1,
+          "prompt": "What are customers asked not to do?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Feed the cats."
+            },
+            {
+              "key": "B",
+              "text": "Remove any store signs."
+            },
+            {
+              "key": "C",
+              "text": "Sit in the shop aisles."
+            },
+            {
+              "key": "D",
+              "text": "Bring in pets with them."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 307.19,
+          "clipEnd": 322.08,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 307.19,
+              "end": 322.08
+            }
+          ],
+          "transcript": "They visit the store so much that staff have been forced to put up signs, asking their customers not to feed them.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202506",
+              "sectionId": "t2s1",
+              "sentenceIndex": 32
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

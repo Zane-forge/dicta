@@ -1,0 +1,123 @@
+{
+  "id": "cam20-t4-p2-q11-14",
+  "bookId": "cam20",
+  "bookNumber": 20,
+  "test": 4,
+  "part": 2,
+  "firstQuestion": 11,
+  "lastQuestion": 14,
+  "audio": "cam20/audio/cam20-t4-p2.mp3",
+  "durationSec": 508.45,
+  "blocks": [
+    {
+      "kind": "choice",
+      "firstQuestion": 11,
+      "lastQuestion": 14,
+      "instruction": "Choose TWO letters, A–E.",
+      "questions": [
+        {
+          "numbers": [
+            11,
+            12
+          ],
+          "selectCount": 2,
+          "prompt": "Which TWO things does the speaker say about visiting the football stadium with children?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Children can get their photo taken with a football player"
+            },
+            {
+              "key": "B",
+              "text": "There is a competition for children today"
+            },
+            {
+              "key": "C",
+              "text": "Parents must stay with their children at all times"
+            },
+            {
+              "key": "D",
+              "text": "Children will need sunhats and drinks"
+            },
+            {
+              "key": "E",
+              "text": "The café has a special offer on meals for children"
+            }
+          ],
+          "answers": [
+            "B",
+            "C"
+          ],
+          "clipStart": 84.99,
+          "clipEnd": 137.02,
+          "transcript": "Please don't let your children wander off on their own, even for a minute [C] ... children are invited to do a football drawing. We pick the best one at the end of the afternoon [B]",
+          "trapDetail": "'don't let children wander off' = stay with children at all times (C); 'pick the best drawing' = competition (B).",
+          "distractors": [],
+          "clips": [
+            {
+              "label": "答案 C",
+              "start": 84.99,
+              "end": 90.21
+            },
+            {
+              "label": "答案 B",
+              "start": 120.9,
+              "end": 137.02
+            }
+          ]
+        },
+        {
+          "numbers": [
+            13,
+            14
+          ],
+          "selectCount": 2,
+          "prompt": "Which TWO features of the stadium tour are new this year?",
+          "options": [
+            {
+              "key": "A",
+              "text": "VIP tour"
+            },
+            {
+              "key": "B",
+              "text": "360 cinema experience"
+            },
+            {
+              "key": "C",
+              "text": "audio guide"
+            },
+            {
+              "key": "D",
+              "text": "dressing room tour"
+            },
+            {
+              "key": "E",
+              "text": "tours in other languages"
+            }
+          ],
+          "answers": [
+            "A",
+            "C"
+          ],
+          "clipStart": 167.16,
+          "clipEnd": 209.5,
+          "transcript": "collect headphones... listen to the pre-recorded information... only just introduced this feature [C] ... VIP tours. We've only just started offering these [A]",
+          "trapDetail": "'only just introduced' = audio guide (C); 'only just started offering' = VIP tour (A).",
+          "distractors": [],
+          "clips": [
+            {
+              "label": "答案 C",
+              "start": 167.16,
+              "end": 186.7
+            },
+            {
+              "label": "答案 A",
+              "start": 197.12,
+              "end": 209.5
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

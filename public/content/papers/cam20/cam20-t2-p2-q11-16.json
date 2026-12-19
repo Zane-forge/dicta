@@ -1,0 +1,122 @@
+{
+  "id": "cam20-t2-p2-q11-16",
+  "bookId": "cam20",
+  "bookNumber": 20,
+  "test": 2,
+  "part": 2,
+  "firstQuestion": 11,
+  "lastQuestion": 16,
+  "audio": "cam20/audio/cam20-t2-p2.mp3",
+  "durationSec": 428.85,
+  "blocks": [
+    {
+      "kind": "matching",
+      "firstQuestion": 11,
+      "lastQuestion": 16,
+      "instruction": "Choose SIX answers from the box and write the correct letter, A–I, next to 11–16.",
+      "boxTitle": null,
+      "allowReuse": false,
+      "options": [
+        {
+          "key": "A",
+          "text": "providing entertainment"
+        },
+        {
+          "key": "B",
+          "text": "providing publicity about a council service"
+        },
+        {
+          "key": "C",
+          "text": "contacting local businesses"
+        },
+        {
+          "key": "D",
+          "text": "giving advice to visitors"
+        },
+        {
+          "key": "E",
+          "text": "collecting feedback on events"
+        },
+        {
+          "key": "F",
+          "text": "selling tickets"
+        },
+        {
+          "key": "G",
+          "text": "introducing guest speakers at an event"
+        },
+        {
+          "key": "H",
+          "text": "encouraging cooperation between local organisations"
+        },
+        {
+          "key": "I",
+          "text": "helping people find their seats"
+        }
+      ],
+      "questions": [
+        {
+          "number": 11,
+          "prompt": "walking around the town centre",
+          "answer": "D",
+          "clipStart": 94.17,
+          "clipEnd": 102.23,
+          "transcript": "Tourists often ask how to get to a particular shop, and they might also be grateful for recommendations about what to visit",
+          "trapDetail": "Helping tourists with directions & recommendations = 'giving advice to visitors' (D).",
+          "distractors": []
+        },
+        {
+          "number": 12,
+          "prompt": "helping at concerts",
+          "answer": "I",
+          "clipStart": 106.05,
+          "clipEnd": 128.99,
+          "transcript": "part of the volunteers' role is to get everyone in the audience to the right place as smoothly as possible",
+          "trapDetail": "'get audience to the right place' = 'helping people find their seats' (I).",
+          "distractors": []
+        },
+        {
+          "number": 13,
+          "prompt": "getting involved with community groups",
+          "answer": "H",
+          "clipStart": 129.61,
+          "clipEnd": 134.19,
+          "transcript": "Here, the volunteers talk about how groups can help each other",
+          "trapDetail": "'how groups can help each other' = 'encouraging cooperation between local organisations' (H).",
+          "distractors": []
+        },
+        {
+          "number": 14,
+          "prompt": "helping with a magazine",
+          "answer": "E",
+          "clipStart": 163.3,
+          "clipEnd": 174.74,
+          "transcript": "find out what people think of events they've attended and any suggestions they have for the future. The volunteers then send a summary to the editors",
+          "trapDetail": "'find out what people think of events' = 'collecting feedback on events' (E).",
+          "distractors": []
+        },
+        {
+          "number": 15,
+          "prompt": "participating at lunches for retired people",
+          "answer": "A",
+          "clipStart": 184.33,
+          "clipEnd": 201.43,
+          "transcript": "some volunteers put on a show. Usually around half an hour of songs and short plays",
+          "trapDetail": "'put on a show... songs and short plays' = 'providing entertainment' (A).",
+          "distractors": []
+        },
+        {
+          "number": 16,
+          "prompt": "helping with the website",
+          "answer": "B",
+          "clipStart": 202.36,
+          "clipEnd": 210.1,
+          "transcript": "making sure residents know about it",
+          "trapDetail": "'making sure residents know about it' = 'providing publicity about a council service' (B).",
+          "distractors": []
+        }
+      ],
+      "leadPrompt": "What is the role of the volunteers in each of the following activities?"
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "id": "cam19-t4-p3-q26-30",
+  "bookId": "cam19",
+  "bookNumber": 19,
+  "test": 4,
+  "part": 3,
+  "firstQuestion": 26,
+  "lastQuestion": 30,
+  "audio": "cam19/audio/cam19-t4-p3.mp3",
+  "durationSec": 429.37,
+  "blocks": [
+    {
+      "kind": "matching",
+      "firstQuestion": 26,
+      "lastQuestion": 30,
+      "instruction": "Choose FIVE answers from the box and write the correct letter, A–G, next to Questions 26–30.",
+      "boxTitle": "Location of books",
+      "allowReuse": false,
+      "options": [
+        {
+          "key": "A",
+          "text": "near the entrance"
+        },
+        {
+          "key": "B",
+          "text": "in the attic"
+        },
+        {
+          "key": "C",
+          "text": "at the back of the shop"
+        },
+        {
+          "key": "D",
+          "text": "on a high shelf"
+        },
+        {
+          "key": "E",
+          "text": "near the stairs"
+        },
+        {
+          "key": "F",
+          "text": "in a specially designed space"
+        },
+        {
+          "key": "G",
+          "text": "within the café"
+        }
+      ],
+      "questions": [
+        {
+          "number": 26,
+          "prompt": "rare books",
+          "answer": "D",
+          "clipStart": 317.21,
+          "clipEnd": 322.89,
+          "transcript": "makes sure you need a ladder to get them",
+          "trapDetail": "'need a ladder to get them' = 'on a high shelf' (D).",
+          "distractors": []
+        },
+        {
+          "number": 27,
+          "prompt": "children's books",
+          "answer": "F",
+          "clipStart": 342.31,
+          "clipEnd": 352.69,
+          "transcript": "dedicated area on the ground floor with cushions",
+          "trapDetail": "'dedicated area with cushions' = 'in a specially designed space' (F).",
+          "distractors": []
+        },
+        {
+          "number": 28,
+          "prompt": "unwanted books",
+          "answer": "A",
+          "clipStart": 373.25,
+          "clipEnd": 378.31,
+          "transcript": "leaves unwanted books by the front door for customers to take",
+          "trapDetail": "'by the front door' = 'near the entrance' (A).",
+          "distractors": []
+        },
+        {
+          "number": 29,
+          "prompt": "requested books",
+          "answer": "C",
+          "clipStart": 380.73,
+          "clipEnd": 387.07,
+          "transcript": "books people or institutions have requested, they all go at the far end",
+          "trapDetail": "'at the far end' = 'at the back of the shop' (C).",
+          "distractors": []
+        },
+        {
+          "number": 30,
+          "prompt": "coursebooks",
+          "answer": "G",
+          "clipStart": 409.95,
+          "clipEnd": 414.39,
+          "transcript": "They're actually part of the coffee shop, on low shelves all around it",
+          "trapDetail": "'part of the coffee shop' = 'within the cafe' (G).",
+          "distractors": []
+        }
+      ],
+      "leadPrompt": "Where does Jane’s grandfather keep each of the following types of books in his shop?"
+    }
+  ],
+  "audioStartSec": 282.54
+}

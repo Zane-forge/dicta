@@ -1,0 +1,149 @@
+{
+  "book": "cam18",
+  "sections": [
+    {
+      "id": "t1s1",
+      "test": 1,
+      "section": 1,
+      "title": "Postcode",
+      "sentenceCount": 42,
+      "blankCount": 31,
+      "keyPointCount": 8
+    },
+    {
+      "id": "t1s2",
+      "test": 1,
+      "section": 2,
+      "title": "Why does the speaker apologise about the seats?",
+      "sentenceCount": 32,
+      "blankCount": 31,
+      "keyPointCount": 0
+    },
+    {
+      "id": "t1s3",
+      "test": 1,
+      "section": 3,
+      "title": "What problem did Chantal have at the start of the talk?",
+      "sentenceCount": 43,
+      "blankCount": 31,
+      "keyPointCount": 0
+    },
+    {
+      "id": "t1s4",
+      "test": 1,
+      "section": 4,
+      "title": "Problems",
+      "sentenceCount": 38,
+      "blankCount": 43,
+      "keyPointCount": 10
+    },
+    {
+      "id": "t2s1",
+      "test": 2,
+      "section": 1,
+      "title": "Benefits",
+      "sentenceCount": 45,
+      "blankCount": 42,
+      "keyPointCount": 10
+    },
+    {
+      "id": "t2s2",
+      "test": 2,
+      "section": 2,
+      "title": "What are the TWO main reasons why this site has been chos...",
+      "sentenceCount": 33,
+      "blankCount": 30,
+      "keyPointCount": 0
+    },
+    {
+      "id": "t2s3",
+      "test": 2,
+      "section": 3,
+      "title": "Why do the students think the Laki eruption of 1783 is so...",
+      "sentenceCount": 31,
+      "blankCount": 26,
+      "keyPointCount": 0
+    },
+    {
+      "id": "t2s4",
+      "test": 2,
+      "section": 4,
+      "title": "Reason",
+      "sentenceCount": 25,
+      "blankCount": 32,
+      "keyPointCount": 10
+    },
+    {
+      "id": "t3s1",
+      "test": 3,
+      "section": 1,
+      "title": "Home address",
+      "sentenceCount": 56,
+      "blankCount": 44,
+      "keyPointCount": 10
+    },
+    {
+      "id": "t3s2",
+      "test": 3,
+      "section": 2,
+      "title": "Which TWO warnings does Dan give about picking mushrooms?",
+      "sentenceCount": 36,
+      "blankCount": 33,
+      "keyPointCount": 0
+    },
+    {
+      "id": "t3s3",
+      "test": 3,
+      "section": 3,
+      "title": "Which TWO opinions about the Luddites do the students exp...",
+      "sentenceCount": 28,
+      "blankCount": 26,
+      "keyPointCount": 0
+    },
+    {
+      "id": "t3s4",
+      "test": 3,
+      "section": 4,
+      "title": "Aims",
+      "sentenceCount": 30,
+      "blankCount": 35,
+      "keyPointCount": 10
+    },
+    {
+      "id": "t4s1",
+      "test": 4,
+      "section": 1,
+      "title": "Job details",
+      "sentenceCount": 41,
+      "blankCount": 34,
+      "keyPointCount": 10
+    },
+    {
+      "id": "t4s2",
+      "test": 4,
+      "section": 2,
+      "title": "The museum building was originally",
+      "sentenceCount": 43,
+      "blankCount": 35,
+      "keyPointCount": 0
+    },
+    {
+      "id": "t4s3",
+      "test": 4,
+      "section": 3,
+      "title": "Which TWO educational skills were shown in the video of c...",
+      "sentenceCount": 37,
+      "blankCount": 27,
+      "keyPointCount": 0
+    },
+    {
+      "id": "t4s4",
+      "test": 4,
+      "section": 4,
+      "title": "We know more about its overall [31]... than about its author",
+      "sentenceCount": 33,
+      "blankCount": 36,
+      "keyPointCount": 10
+    }
+  ]
+}

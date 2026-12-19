@@ -1,0 +1,961 @@
+{
+  "id": "t2s1",
+  "test": 2,
+  "section": 1,
+  "title": "Section A · 长对话",
+  "sentences": [
+    {
+      "index": 0,
+      "audio": "audio/t2s1/000.mp3",
+      "start": 2.25,
+      "end": 4.75,
+      "text": "I must say, I love our canteen!",
+      "blanks": [
+        {
+          "id": "t2s1-b001",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 23,
+          "charEnd": 30,
+          "answer": "canteen",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "audio": "audio/t2s1/001.mp3",
+      "start": 5.07,
+      "end": 6.55,
+      "text": "It's such a great meeting point!",
+      "blanks": [
+        {
+          "id": "t2s1-b002",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 18,
+          "charEnd": 31,
+          "answer": "meeting point",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "audio": "audio/t2s1/002.mp3",
+      "start": 7.21,
+      "end": 10.11,
+      "text": "Yeah, it really is, both for students and teachers.",
+      "blanks": []
+    },
+    {
+      "index": 3,
+      "audio": "audio/t2s1/003.mp3",
+      "start": 10.97,
+      "end": 11.83,
+      "text": "Shame about the food.",
+      "blanks": []
+    },
+    {
+      "index": 4,
+      "audio": "audio/t2s1/004.mp3",
+      "start": 12.31,
+      "end": 12.99,
+      "text": "What do you mean?",
+      "blanks": []
+    },
+    {
+      "index": 5,
+      "audio": "audio/t2s1/005.mp3",
+      "start": 13.25,
+      "end": 14.55,
+      "text": "I think the food is fine.",
+      "blanks": []
+    },
+    {
+      "index": 6,
+      "audio": "audio/t2s1/006.mp3",
+      "start": 15.17,
+      "end": 19.07,
+      "text": "I would say the food is just OK, but the prices are absurd.",
+      "blanks": [
+        {
+          "id": "t2s1-b003",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 41,
+          "charEnd": 47,
+          "answer": "prices",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b004",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 52,
+          "charEnd": 58,
+          "answer": "absurd",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "audio": "audio/t2s1/007.mp3",
+      "start": 19.41,
+      "end": 20.03,
+      "text": "Don't you agree?",
+      "blanks": []
+    },
+    {
+      "index": 8,
+      "audio": "audio/t2s1/008.mp3",
+      "start": 19.97,
+      "end": 21.89,
+      "text": "I don't, actually.",
+      "blanks": []
+    },
+    {
+      "index": 9,
+      "audio": "audio/t2s1/009.mp3",
+      "start": 22.15,
+      "end": 24.75,
+      "text": "I personally think they're perfectly appropriate.",
+      "blanks": [
+        {
+          "id": "t2s1-b005",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 27,
+          "charEnd": 48,
+          "answer": "perfectly appropriate",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "audio": "audio/t2s1/010.mp3",
+      "start": 25.55,
+      "end": 28.95,
+      "text": "If it's overpriced, why does it get so frantically busy at lunchtimes?",
+      "blanks": [
+        {
+          "id": "t2s1-b006",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 8,
+          "charEnd": 18,
+          "answer": "overpriced",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b007",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 39,
+          "charEnd": 55,
+          "answer": "frantically busy",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "audio": "audio/t2s1/011.mp3",
+      "start": 30.33,
+      "end": 32.09,
+      "text": "Hmm, you make a good point.",
+      "blanks": []
+    },
+    {
+      "index": 12,
+      "audio": "audio/t2s1/012.mp3",
+      "start": 32.79,
+      "end": 36.33,
+      "text": "I guess a lot of it is good value, maybe even most of it.",
+      "blanks": [
+        {
+          "id": "t2s1-b008",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 23,
+          "charEnd": 33,
+          "answer": "good value",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "audio": "audio/t2s1/013.mp3",
+      "start": 36.83,
+      "end": 42.13,
+      "text": "However, don't you think 6 bucks for a slice of apple crumble is beyond most students' budgets?",
+      "blanks": [
+        {
+          "id": "t2s1-b009",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 48,
+          "charEnd": 61,
+          "answer": "apple crumble",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b010",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 87,
+          "charEnd": 94,
+          "answer": "budgets",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "audio": "audio/t2s1/014.mp3",
+      "start": 43.05,
+      "end": 45.13,
+      "text": "Um, yes, desserts are overpriced.",
+      "blanks": [
+        {
+          "id": "t2s1-b011",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 9,
+          "charEnd": 17,
+          "answer": "desserts",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "audio": "audio/t2s1/015.mp3",
+      "start": 45.53,
+      "end": 46.27,
+      "text": "I'll give you that.",
+      "blanks": []
+    },
+    {
+      "index": 16,
+      "audio": "audio/t2s1/016.mp3",
+      "start": 46.85,
+      "end": 50.29,
+      "text": "To be honest, I've forgotten about those, as I never eat them.",
+      "blanks": []
+    },
+    {
+      "index": 17,
+      "audio": "audio/t2s1/017.mp3",
+      "start": 50.65,
+      "end": 54.69,
+      "text": "I never really crave sweet things or any fancy delicacies.",
+      "blanks": [
+        {
+          "id": "t2s1-b012",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 15,
+          "charEnd": 33,
+          "answer": "crave sweet things",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b013",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 41,
+          "charEnd": 57,
+          "answer": "fancy delicacies",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "audio": "audio/t2s1/018.mp3",
+      "start": 55.93,
+      "end": 58.57,
+      "text": "What I always go for is their scrambled eggs.",
+      "blanks": [
+        {
+          "id": "t2s1-b014",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 30,
+          "charEnd": 44,
+          "answer": "scrambled eggs",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "audio": "audio/t2s1/019.mp3",
+      "start": 59.11,
+      "end": 60.79,
+      "text": "They have such a great variety.",
+      "blanks": [
+        {
+          "id": "t2s1-b015",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 17,
+          "charEnd": 30,
+          "answer": "great variety",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "audio": "audio/t2s1/020.mp3",
+      "start": 61.55,
+      "end": 63.17,
+      "text": "Yeah, those are good.",
+      "blanks": []
+    },
+    {
+      "index": 21,
+      "audio": "audio/t2s1/021.mp3",
+      "start": 63.71,
+      "end": 65.47,
+      "text": "They also come out really fast.",
+      "blanks": []
+    },
+    {
+      "index": 22,
+      "audio": "audio/t2s1/022.mp3",
+      "start": 66.07,
+      "end": 70.11,
+      "text": "Actually, that's one of the best things about the canteen — the speed.",
+      "blanks": [
+        {
+          "id": "t2s1-b016",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 64,
+          "charEnd": 69,
+          "answer": "speed",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "audio": "audio/t2s1/023.mp3",
+      "start": 70.61,
+      "end": 78.43,
+      "text": "If I fancy something more substantial than a sandwich, but I don't have much time for lunch, the university canteen is always a good option.",
+      "blanks": [
+        {
+          "id": "t2s1-b017",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 21,
+          "charEnd": 37,
+          "answer": "more substantial",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b018",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 128,
+          "charEnd": 139,
+          "answer": "good option",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "audio": "audio/t2s1/024.mp3",
+      "start": 80.03,
+      "end": 81.57,
+      "text": "The kitchen staff work at such a brisk pace.",
+      "blanks": [
+        {
+          "id": "t2s1-b019",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 33,
+          "charEnd": 43,
+          "answer": "brisk pace",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "audio": "audio/t2s1/025.mp3",
+      "start": 82.07,
+      "end": 84.27,
+      "text": "They really deserve to be complimented for it.",
+      "blanks": [
+        {
+          "id": "t2s1-b020",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 26,
+          "charEnd": 38,
+          "answer": "complimented",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "audio": "audio/t2s1/026.mp3",
+      "start": 84.87,
+      "end": 87.63,
+      "text": "Totally, and it's such a great environment too.",
+      "blanks": []
+    },
+    {
+      "index": 27,
+      "audio": "audio/t2s1/027.mp3",
+      "start": 88.05,
+      "end": 89.95,
+      "text": "Like the entire building is beautiful.",
+      "blanks": []
+    },
+    {
+      "index": 28,
+      "audio": "audio/t2s1/028.mp3",
+      "start": 90.57,
+      "end": 91.45,
+      "text": "It is very nice.",
+      "blanks": []
+    },
+    {
+      "index": 29,
+      "audio": "audio/t2s1/029.mp3",
+      "start": 91.85,
+      "end": 94.37,
+      "text": "The massive glass windows make all the difference.",
+      "blanks": [
+        {
+          "id": "t2s1-b021",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 4,
+          "charEnd": 25,
+          "answer": "massive glass windows",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "audio": "audio/t2s1/030.mp3",
+      "start": 94.85,
+      "end": 95.93,
+      "text": "I think they're so cool.",
+      "blanks": []
+    },
+    {
+      "index": 31,
+      "audio": "audio/t2s1/031.mp3",
+      "start": 96.55,
+      "end": 99.91,
+      "text": "Apparently, they did a massive renovation a few years ago.",
+      "blanks": [
+        {
+          "id": "t2s1-b022",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 23,
+          "charEnd": 41,
+          "answer": "massive renovation",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "audio": "audio/t2s1/032.mp3",
+      "start": 100.09,
+      "end": 101.35,
+      "text": "It cost them a pretty penny.",
+      "blanks": [
+        {
+          "id": "t2s1-b023",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 15,
+          "charEnd": 27,
+          "answer": "pretty penny",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 33,
+      "audio": "audio/t2s1/033.mp3",
+      "start": 101.97,
+      "end": 102.77,
+      "text": "Yeah, I'm not surprised.",
+      "blanks": []
+    },
+    {
+      "index": 34,
+      "audio": "audio/t2s1/034.mp3",
+      "start": 103.37,
+      "end": 107.57,
+      "text": "It's a very versatile space, suitable both for eating and relaxing.",
+      "blanks": [
+        {
+          "id": "t2s1-b024",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 12,
+          "charEnd": 27,
+          "answer": "versatile space",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 35,
+      "audio": "audio/t2s1/035.mp3",
+      "start": 108.11,
+      "end": 108.85,
+      "text": "And for working.",
+      "blanks": []
+    },
+    {
+      "index": 36,
+      "audio": "audio/t2s1/036.mp3",
+      "start": 110.03,
+      "end": 110.77,
+      "text": "You're right, working too.",
+      "blanks": []
+    },
+    {
+      "index": 37,
+      "audio": "audio/t2s1/037.mp3",
+      "start": 111.39,
+      "end": 113.41,
+      "text": "I've used my laptop there once or twice.",
+      "blanks": []
+    },
+    {
+      "index": 38,
+      "audio": "audio/t2s1/038.mp3",
+      "start": 113.83,
+      "end": 117.29,
+      "text": "And there's always a group project or meeting going on at the far end.",
+      "blanks": [
+        {
+          "id": "t2s1-b025",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 21,
+          "charEnd": 34,
+          "answer": "group project",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 39,
+      "audio": "audio/t2s1/039.mp3",
+      "start": 198.75,
+      "end": 205.15,
+      "text": "Hi, Tony, today we're talking about how managers can get along better with young people at work.",
+      "blanks": []
+    },
+    {
+      "index": 40,
+      "audio": "audio/t2s1/040.mp3",
+      "start": 206.31,
+      "end": 209.87,
+      "text": "We often hear young people today have a poor work ethic.",
+      "blanks": [
+        {
+          "id": "t2s1-b026",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 40,
+          "charEnd": 55,
+          "answer": "poor work ethic",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 41,
+      "audio": "audio/t2s1/041.mp3",
+      "start": 210.13,
+      "end": 212.69,
+      "text": "That's not really justified though, is it?",
+      "blanks": [
+        {
+          "id": "t2s1-b027",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 18,
+          "charEnd": 27,
+          "answer": "justified",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 42,
+      "audio": "audio/t2s1/042.mp3",
+      "start": 213.23,
+      "end": 213.65,
+      "text": "Not really.",
+      "blanks": []
+    },
+    {
+      "index": 43,
+      "audio": "audio/t2s1/043.mp3",
+      "start": 214.31,
+      "end": 220.03,
+      "text": "In reality, young people of this age group are as varied and multifaceted as any other generation.",
+      "blanks": [
+        {
+          "id": "t2s1-b028",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 50,
+          "charEnd": 73,
+          "answer": "varied and multifaceted",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 44,
+      "audio": "audio/t2s1/044.mp3",
+      "start": 221.93,
+      "end": 226.01,
+      "text": "Yeah, but if you are struggling to work with young people in your workspace, what can you do?",
+      "blanks": []
+    },
+    {
+      "index": 45,
+      "audio": "audio/t2s1/045.mp3",
+      "start": 226.59,
+      "end": 230.05,
+      "text": "Well, it's essential to connect with them to learn about their values.",
+      "blanks": [
+        {
+          "id": "t2s1-b029",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 24,
+          "charEnd": 36,
+          "answer": "connect with",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b030",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 63,
+          "charEnd": 69,
+          "answer": "values",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 46,
+      "audio": "audio/t2s1/046.mp3",
+      "start": 230.57,
+      "end": 236.97,
+      "text": "It's also really important to recognize the way young people want to balance their work life with their personal life.",
+      "blanks": [
+        {
+          "id": "t2s1-b031",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 69,
+          "charEnd": 76,
+          "answer": "balance",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b032",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 104,
+          "charEnd": 117,
+          "answer": "personal life",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 47,
+      "audio": "audio/t2s1/047.mp3",
+      "start": 237.61,
+      "end": 242.93,
+      "text": "So they generally don't want to defer happiness in return for career advancement?",
+      "blanks": [
+        {
+          "id": "t2s1-b033",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 62,
+          "charEnd": 80,
+          "answer": "career advancement",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 48,
+      "audio": "audio/t2s1/048.mp3",
+      "start": 243.57,
+      "end": 244.03,
+      "text": "Absolutely.",
+      "blanks": []
+    },
+    {
+      "index": 49,
+      "audio": "audio/t2s1/049.mp3",
+      "start": 244.61,
+      "end": 249.01,
+      "text": "They are not willing to sacrifice their personal lives for their work lives and this leads people to equate that with an unwillingness to work hard.",
+      "blanks": [
+        {
+          "id": "t2s1-b034",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 24,
+          "charEnd": 33,
+          "answer": "sacrifice",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b035",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 121,
+          "charEnd": 134,
+          "answer": "unwillingness",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 50,
+      "audio": "audio/t2s1/050.mp3",
+      "start": 252.41,
+      "end": 253.01,
+      "text": "Right.",
+      "blanks": []
+    },
+    {
+      "index": 51,
+      "audio": "audio/t2s1/051.mp3",
+      "start": 253.27,
+      "end": 256.09,
+      "text": "But that couldn't be further from the truth, could it?",
+      "blanks": []
+    },
+    {
+      "index": 52,
+      "audio": "audio/t2s1/052.mp3",
+      "start": 256.51,
+      "end": 265.03,
+      "text": "Young people will work extremely hard during their defined work hours, but they expect to have their time off, like weekends and nights free from work.",
+      "blanks": [
+        {
+          "id": "t2s1-b036",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 51,
+          "charEnd": 69,
+          "answer": "defined work hours",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b037",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 101,
+          "charEnd": 109,
+          "answer": "time off",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 53,
+      "audio": "audio/t2s1/053.mp3",
+      "start": 265.69,
+      "end": 269.63,
+      "text": "So how should managers go about assessing young people's productivity?",
+      "blanks": [
+        {
+          "id": "t2s1-b038",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 32,
+          "charEnd": 41,
+          "answer": "assessing",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b039",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 57,
+          "charEnd": 69,
+          "answer": "productivity",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 54,
+      "audio": "audio/t2s1/054.mp3",
+      "start": 270.63,
+      "end": 281.21,
+      "text": "Generally, young people believe their productivity should not be measured by the number of hours they work, since someone can work for eight hours and accomplish next to nothing of significance for the company.",
+      "blanks": [
+        {
+          "id": "t2s1-b040",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 151,
+          "charEnd": 161,
+          "answer": "accomplish",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b041",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 181,
+          "charEnd": 193,
+          "answer": "significance",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 55,
+      "audio": "audio/t2s1/055.mp3",
+      "start": 281.87,
+      "end": 286.99,
+      "text": "Instead, young people measure their productivity levels by the quality of the work they perform.",
+      "blanks": [
+        {
+          "id": "t2s1-b042",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 36,
+          "charEnd": 55,
+          "answer": "productivity levels",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b043",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 63,
+          "charEnd": 70,
+          "answer": "quality",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 56,
+      "audio": "audio/t2s1/056.mp3",
+      "start": 287.59,
+      "end": 292.95,
+      "text": "But we often hear that young people want to feel more than just being a part of a big machine.",
+      "blanks": []
+    },
+    {
+      "index": 57,
+      "audio": "audio/t2s1/057.mp3",
+      "start": 293.71,
+      "end": 296.93,
+      "text": "Such a perspective can be hard to discredit, can't it?",
+      "blanks": []
+    },
+    {
+      "index": 58,
+      "audio": "audio/t2s1/058.mp3",
+      "start": 297.49,
+      "end": 299.89,
+      "text": "It's important to legitimize their work.",
+      "blanks": [
+        {
+          "id": "t2s1-b044",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 18,
+          "charEnd": 28,
+          "answer": "legitimize",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 59,
+      "audio": "audio/t2s1/059.mp3",
+      "start": 300.47,
+      "end": 305.91,
+      "text": "Young workers want to work on projects that matter to themselves, the company or the world at large.",
+      "blanks": [
+        {
+          "id": "t2s1-b045",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 91,
+          "charEnd": 99,
+          "answer": "at large",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 60,
+      "audio": "audio/t2s1/060.mp3",
+      "start": 306.37,
+      "end": 311.17,
+      "text": "They must feel the need to stay working at a company whose values align with their own.",
+      "blanks": [
+        {
+          "id": "t2s1-b046",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 59,
+          "charEnd": 65,
+          "answer": "values",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b047",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 66,
+          "charEnd": 76,
+          "answer": "align with",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 61,
+      "audio": "audio/t2s1/061.mp3",
+      "start": 311.93,
+      "end": 312.91,
+      "text": "Thanks for your advice.",
+      "blanks": []
+    }
+  ]
+}

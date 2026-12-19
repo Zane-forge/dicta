@@ -1,0 +1,739 @@
+{
+  "id": "t1s4",
+  "test": 1,
+  "section": 4,
+  "title": "Problems",
+  "sentences": [
+    {
+      "index": 0,
+      "audio": "audio/t1s4/000.mp3",
+      "start": 74.43,
+      "end": 83.84,
+      "text": "For my presentation today I want to tell you about how groups of elephants have been moved and settled in new reserves.",
+      "blanks": [
+        {
+          "id": "t1s4-b001",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 95,
+          "charEnd": 105,
+          "answer": "settled in",
+          "accepted": []
+        },
+        {
+          "id": "t1s4-b002",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 110,
+          "charEnd": 118,
+          "answer": "reserves",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "audio": "audio/t1s4/001.mp3",
+      "start": 83.84,
+      "end": 91.89,
+      "text": "This is known as translocation and has been carried out in Malawi in Africa in recent years.",
+      "blanks": [
+        {
+          "id": "t1s4-b003",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 44,
+          "charEnd": 55,
+          "answer": "carried out",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "audio": "audio/t1s4/002.mp3",
+      "start": 91.89,
+      "end": 99.22,
+      "text": "The reason this is being done is because of overpopulation of elephants in some areas.",
+      "blanks": [
+        {
+          "id": "t1s4-b004",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 44,
+          "charEnd": 58,
+          "answer": "overpopulation",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "audio": "audio/t1s4/003.mp3",
+      "start": 99.22,
+      "end": 107.07,
+      "text": "Overpopulation is a good problem to have and not one we tend to hear about very often.",
+      "blanks": []
+    },
+    {
+      "index": 4,
+      "audio": "audio/t1s4/004.mp3",
+      "start": 107.07,
+      "end": 117.59,
+      "text": "In Malawi's Majete National Park the elephant population had been wiped out by poachers, who killed the elephants for their ivory.",
+      "blanks": [
+        {
+          "id": "t1s4-b005",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 66,
+          "charEnd": 75,
+          "answer": "wiped out",
+          "accepted": []
+        },
+        {
+          "id": "t1s4-b006",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 124,
+          "charEnd": 129,
+          "answer": "ivory",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "audio": "audio/t1s4/005.mp3",
+      "start": 117.59,
+      "end": 126.02,
+      "text": "But in 2003, the park was restocked and effective law enforcement was introduced.",
+      "blanks": [
+        {
+          "id": "t1s4-b007",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 50,
+          "charEnd": 65,
+          "answer": "law enforcement",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "audio": "audio/t1s4/006.mp3",
+      "start": 126.02,
+      "end": 130.88,
+      "text": "Since then, not a single elephant has been poached.",
+      "blanks": []
+    },
+    {
+      "index": 7,
+      "audio": "audio/t1s4/007.mp3",
+      "start": 130.88,
+      "end": 136.52,
+      "text": "In this safe environment, the elephant population boomed.",
+      "blanks": []
+    },
+    {
+      "index": 8,
+      "audio": "audio/t1s4/008.mp3",
+      "start": 136.52,
+      "end": 143.52,
+      "text": "Breeding went so well that there were more elephants than the park could support.",
+      "blanks": [
+        {
+          "id": "t1s4-b008",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 0,
+          "charEnd": 8,
+          "answer": "Breeding",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "audio": "audio/t1s4/009.mp3",
+      "start": 143.52,
+      "end": 146.82,
+      "text": "This led to a number of problems.",
+      "blanks": []
+    },
+    {
+      "index": 10,
+      "audio": "audio/t1s4/010.mp3",
+      "start": 146.82,
+      "end": 155.98,
+      "text": "Firstly, there was more competition for food, which meant that some elephants were suffering from hunger.",
+      "blanks": [
+        {
+          "id": "t1s4-b009",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 24,
+          "charEnd": 44,
+          "answer": "competition for food",
+          "accepted": []
+        },
+        {
+          "id": "t1s4-b010",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 83,
+          "charEnd": 104,
+          "answer": "suffering from hunger",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "audio": "audio/t1s4/011.mp3",
+      "start": 155.98,
+      "end": 164.94,
+      "text": "As there was a limit to the amount of food in the national park, some elephants began looking further afield.",
+      "blanks": [
+        {
+          "id": "t1s4-b011",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 94,
+          "charEnd": 108,
+          "answer": "further afield",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "audio": "audio/t1s4/012.mp3",
+      "start": 164.94,
+      "end": 176.25,
+      "text": "Elephants were routinely knocking down fences around the park, which then had to be repaired at a significant cost.",
+      "blanks": [
+        {
+          "id": "t1s4-b012",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 25,
+          "charEnd": 38,
+          "answer": "knocking down",
+          "accepted": []
+        },
+        {
+          "id": "t1s4-b013",
+          "kind": "keypoint",
+          "questionNo": 31,
+          "charStart": 39,
+          "charEnd": 45,
+          "answer": "fences",
+          "accepted": [
+            "fence"
+          ]
+        },
+        {
+          "id": "t1s4-b014",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 98,
+          "charEnd": 114,
+          "answer": "significant cost",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "audio": "audio/t1s4/013.mp3",
+      "start": 176.25,
+      "end": 189.82,
+      "text": "To solve this problem, the decision was made to move dozens of elephants from Majete National Park to Nkhotakota Wildlife Park, where there were no elephants.",
+      "blanks": []
+    },
+    {
+      "index": 14,
+      "audio": "audio/t1s4/014.mp3",
+      "start": 189.82,
+      "end": 202.66,
+      "text": "But, obviously, attempting to move significant numbers of elephants to a new home 300 kilometres away is quite a challenge.",
+      "blanks": []
+    },
+    {
+      "index": 15,
+      "audio": "audio/t1s4/015.mp3",
+      "start": 202.66,
+      "end": 210.9,
+      "text": "So how did this translocation process work in practice?",
+      "blanks": [
+        {
+          "id": "t1s4-b015",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 43,
+          "charEnd": 54,
+          "answer": "in practice",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "audio": "audio/t1s4/016.mp3",
+      "start": 210.9,
+      "end": 219.77,
+      "text": "Elephants were moved in groups of between eight and twenty, all belonging to one family.",
+      "blanks": [
+        {
+          "id": "t1s4-b016",
+          "kind": "keypoint",
+          "questionNo": 32,
+          "charStart": 81,
+          "charEnd": 87,
+          "answer": "family",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "audio": "audio/t1s4/017.mp3",
+      "start": 219.77,
+      "end": 227.81,
+      "text": "Because relationships are very important to elephants, they all had to be moved at the same time.",
+      "blanks": []
+    },
+    {
+      "index": 18,
+      "audio": "audio/t1s4/018.mp3",
+      "start": 227.81,
+      "end": 242.46,
+      "text": "A team of vets and park rangers flew over the park in helicopters and targeted a group, which were rounded up and directed to a designated open plain.",
+      "blanks": [
+        {
+          "id": "t1s4-b017",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 19,
+          "charEnd": 31,
+          "answer": "park rangers",
+          "accepted": []
+        },
+        {
+          "id": "t1s4-b018",
+          "kind": "keypoint",
+          "questionNo": 33,
+          "charStart": 54,
+          "charEnd": 65,
+          "answer": "helicopters",
+          "accepted": [
+            "helicopter"
+          ]
+        },
+        {
+          "id": "t1s4-b019",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 99,
+          "charEnd": 109,
+          "answer": "rounded up",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "audio": "audio/t1s4/019.mp3",
+      "start": 242.46,
+      "end": 262.58,
+      "text": "The vets then used darts to immobilise the elephants – this was a tricky manoeuvre, as they not only had to select the right dose of tranquiliser for different-sized elephants but they had to dart the elephants as they were running around.",
+      "blanks": []
+    },
+    {
+      "index": 20,
+      "audio": "audio/t1s4/020.mp3",
+      "start": 262.58,
+      "end": 270.97,
+      "text": "This also had to be done as quickly as possible so as to minimise the stress caused.",
+      "blanks": [
+        {
+          "id": "t1s4-b020",
+          "kind": "keypoint",
+          "questionNo": 34,
+          "charStart": 70,
+          "charEnd": 76,
+          "answer": "stress",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "audio": "audio/t1s4/021.mp3",
+      "start": 270.97,
+      "end": 278.74,
+      "text": "As soon as the elephants began to flop onto the ground, the team moved in to take care of them.",
+      "blanks": [
+        {
+          "id": "t1s4-b021",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 77,
+          "charEnd": 89,
+          "answer": "take care of",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "audio": "audio/t1s4/022.mp3",
+      "start": 278.74,
+      "end": 291.6,
+      "text": "To avoid the risk of suffocation, the team had to make sure none of the elephants were lying on their chests because their lungs could be crushed in this position.",
+      "blanks": []
+    },
+    {
+      "index": 23,
+      "audio": "audio/t1s4/023.mp3",
+      "start": 291.6,
+      "end": 297.39,
+      "text": "So all the elephants had to be placed on their sides.",
+      "blanks": [
+        {
+          "id": "t1s4-b022",
+          "kind": "keypoint",
+          "questionNo": 35,
+          "charStart": 47,
+          "charEnd": 52,
+          "answer": "sides",
+          "accepted": [
+            "side"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "audio": "audio/t1s4/024.mp3",
+      "start": 297.39,
+      "end": 304.43,
+      "text": "One person stayed with each elephant while they waited for the vets to do checks.",
+      "blanks": []
+    },
+    {
+      "index": 25,
+      "audio": "audio/t1s4/025.mp3",
+      "start": 304.43,
+      "end": 318.09,
+      "text": "It was very important to keep an eye on their breathing – if there were fewer than six breaths per minute, the elephant would need urgent medical attention.",
+      "blanks": [
+        {
+          "id": "t1s4-b023",
+          "kind": "keypoint",
+          "questionNo": 36,
+          "charStart": 46,
+          "charEnd": 55,
+          "answer": "breathing",
+          "accepted": []
+        },
+        {
+          "id": "t1s4-b024",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 131,
+          "charEnd": 155,
+          "answer": "urgent medical attention",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "audio": "audio/t1s4/026.mp3",
+      "start": 318.09,
+      "end": 326.32,
+      "text": "Collars were fitted to the matriarch in each group so their movements could be tracked in their new home.",
+      "blanks": []
+    },
+    {
+      "index": 27,
+      "audio": "audio/t1s4/027.mp3",
+      "start": 326.32,
+      "end": 339.82,
+      "text": "Measurements were taken of each elephant's tusks – elephants with large tusks would be at greater risk from poachers – and also of their feet.",
+      "blanks": [
+        {
+          "id": "t1s4-b025",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 0,
+          "charEnd": 23,
+          "answer": "Measurements were taken",
+          "accepted": []
+        },
+        {
+          "id": "t1s4-b026",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 87,
+          "charEnd": 102,
+          "answer": "at greater risk",
+          "accepted": []
+        },
+        {
+          "id": "t1s4-b027",
+          "kind": "keypoint",
+          "questionNo": 37,
+          "charStart": 137,
+          "charEnd": 141,
+          "answer": "feet",
+          "accepted": [
+            "foot"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "audio": "audio/t1s4/028.mp3",
+      "start": 339.82,
+      "end": 350.11,
+      "text": "The elephants were then taken to a recovery area before being loaded onto trucks and transported to their new home.",
+      "blanks": [
+        {
+          "id": "t1s4-b028",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 35,
+          "charEnd": 48,
+          "answer": "recovery area",
+          "accepted": []
+        },
+        {
+          "id": "t1s4-b029",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 62,
+          "charEnd": 73,
+          "answer": "loaded onto",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "audio": "audio/t1s4/029.mp3",
+      "start": 350.11,
+      "end": 364.95,
+      "text": "The elephants translocated to Nkhotakota settled in very well and the project has generally been accepted to have been a huge success - and not just for the elephants.",
+      "blanks": [
+        {
+          "id": "t1s4-b030",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 121,
+          "charEnd": 133,
+          "answer": "huge success",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "audio": "audio/t1s4/030.mp3",
+      "start": 364.95,
+      "end": 374.92,
+      "text": "Employment prospects have improved enormously, contributing to rising living standards for the whole community.",
+      "blanks": [
+        {
+          "id": "t1s4-b031",
+          "kind": "keypoint",
+          "questionNo": 38,
+          "charStart": 0,
+          "charEnd": 10,
+          "answer": "employment",
+          "accepted": [
+            "job",
+            "Employment"
+          ]
+        },
+        {
+          "id": "t1s4-b032",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 70,
+          "charEnd": 86,
+          "answer": "living standards",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "audio": "audio/t1s4/031.mp3",
+      "start": 374.92,
+      "end": 384.05,
+      "text": "Poaching is no longer an issue, as former poachers are able to find more reliable sources of income.",
+      "blanks": [
+        {
+          "id": "t1s4-b033",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 82,
+          "charEnd": 99,
+          "answer": "sources of income",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "audio": "audio/t1s4/032.mp3",
+      "start": 384.05,
+      "end": 392.19,
+      "text": "In fact, many of them volunteered to give up their weapons, as they were no longer of any use to them.",
+      "blanks": [
+        {
+          "id": "t1s4-b034",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 37,
+          "charEnd": 44,
+          "answer": "give up",
+          "accepted": []
+        },
+        {
+          "id": "t1s4-b035",
+          "kind": "keypoint",
+          "questionNo": 39,
+          "charStart": 51,
+          "charEnd": 58,
+          "answer": "weapons",
+          "accepted": [
+            "weapon"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 33,
+      "audio": "audio/t1s4/033.mp3",
+      "start": 392.19,
+      "end": 399.34,
+      "text": "More than two dozen elephants have been born at Nkhotakota since relocation.",
+      "blanks": [
+        {
+          "id": "t1s4-b036",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 65,
+          "charEnd": 75,
+          "answer": "relocation",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 34,
+      "audio": "audio/t1s4/034.mp3",
+      "start": 399.34,
+      "end": 409.12,
+      "text": "With an area of more than 1,800 square kilometres, there's plenty of space for the elephant population to continue to grow.",
+      "blanks": [
+        {
+          "id": "t1s4-b037",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 32,
+          "charEnd": 49,
+          "answer": "square kilometres",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 35,
+      "audio": "audio/t1s4/035.mp3",
+      "start": 409.12,
+      "end": 423.59,
+      "text": "Their presence is also helping to rebalance Nkhotakota's damaged ecosystem and providing a sustainable conservation model, which could be replicated in other parks.",
+      "blanks": [
+        {
+          "id": "t1s4-b038",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 65,
+          "charEnd": 74,
+          "answer": "ecosystem",
+          "accepted": []
+        },
+        {
+          "id": "t1s4-b039",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 91,
+          "charEnd": 121,
+          "answer": "sustainable conservation model",
+          "accepted": []
+        },
+        {
+          "id": "t1s4-b040",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 138,
+          "charEnd": 148,
+          "answer": "replicated",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 36,
+      "audio": "audio/t1s4/036.mp3",
+      "start": 423.59,
+      "end": 438.02,
+      "text": "All this has been a big draw for tourism, which contributes five times more than the illegal wildlife trade to GDP, and this is mainly because of the elephants.",
+      "blanks": [
+        {
+          "id": "t1s4-b041",
+          "kind": "keypoint",
+          "questionNo": 40,
+          "charStart": 33,
+          "charEnd": 40,
+          "answer": "tourism",
+          "accepted": []
+        },
+        {
+          "id": "t1s4-b042",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 85,
+          "charEnd": 107,
+          "answer": "illegal wildlife trade",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 37,
+      "audio": "audio/t1s4/037.mp3",
+      "start": 438.02,
+      "end": 441.67,
+      "text": "There's also been a dramatic rise in interest...",
+      "blanks": [
+        {
+          "id": "t1s4-b043",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 20,
+          "charEnd": 33,
+          "answer": "dramatic rise",
+          "accepted": []
+        }
+      ]
+    }
+  ]
+}

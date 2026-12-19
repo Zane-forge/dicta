@@ -1,0 +1,73 @@
+{
+  "id": "cam16-t2-p2-q19-20",
+  "bookId": "cam16",
+  "bookNumber": 16,
+  "test": 2,
+  "part": 2,
+  "firstQuestion": 19,
+  "lastQuestion": 20,
+  "audio": "cam16/audio/cam16-t2-p2.mp3",
+  "durationSec": 464.2,
+  "blocks": [
+    {
+      "kind": "choice",
+      "firstQuestion": 19,
+      "lastQuestion": 20,
+      "instruction": "Choose TWO letters, A–E.",
+      "questions": [
+        {
+          "numbers": [
+            19,
+            20
+          ],
+          "selectCount": 2,
+          "prompt": "Which TWO optional after-school lessons are new?",
+          "options": [
+            {
+              "key": "A",
+              "text": "swimming"
+            },
+            {
+              "key": "B",
+              "text": "piano"
+            },
+            {
+              "key": "C",
+              "text": "acting"
+            },
+            {
+              "key": "D",
+              "text": "cycling"
+            },
+            {
+              "key": "E",
+              "text": "theatre sound and lighting"
+            }
+          ],
+          "answers": [
+            "B",
+            "C"
+          ],
+          "clipStart": 404.96,
+          "clipEnd": 423.89,
+          "transcript": "grand piano to the school, so a few pupils will be able to learn at the school [B] ... going to start drama classes in there, too [C]",
+          "trapDetail": "'piano lessons at school' (B); 'start drama/acting classes' (C).",
+          "distractors": [],
+          "clips": [
+            {
+              "label": "答案 B",
+              "start": 404.96,
+              "end": 423.89
+            },
+            {
+              "label": "答案 C",
+              "start": 404.96,
+              "end": 423.89
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "audioStartSec": 392.96
+}

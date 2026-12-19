@@ -1,0 +1,105 @@
+{
+  "id": "cam17-t2-p3-q23-27",
+  "bookId": "cam17",
+  "bookNumber": 17,
+  "test": 2,
+  "part": 3,
+  "firstQuestion": 23,
+  "lastQuestion": 27,
+  "audio": "cam17/audio/cam17-t2-p3.mp3",
+  "durationSec": 402.44,
+  "blocks": [
+    {
+      "kind": "matching",
+      "firstQuestion": 23,
+      "lastQuestion": 27,
+      "instruction": "Choose FIVE answers from the box and write the correct letter, A–G, next to Questions 23–27.",
+      "boxTitle": "Opinions",
+      "allowReuse": false,
+      "options": [
+        {
+          "key": "A",
+          "text": "They both expected this to be more traditional."
+        },
+        {
+          "key": "B",
+          "text": "They both thought this was original."
+        },
+        {
+          "key": "C",
+          "text": "They agree this created the right atmosphere."
+        },
+        {
+          "key": "D",
+          "text": "They agree this was a major strength."
+        },
+        {
+          "key": "E",
+          "text": "They were both disappointed by this."
+        },
+        {
+          "key": "F",
+          "text": "They disagree about why this was an issue."
+        },
+        {
+          "key": "G",
+          "text": "They disagree about how this could be improved."
+        }
+      ],
+      "questions": [
+        {
+          "number": 23,
+          "prompt": "the set",
+          "answer": "D",
+          "clipStart": 212.99,
+          "clipEnd": 220.53,
+          "transcript": "visually really stunning. I'd say that was probably the most memorable thing",
+          "trapDetail": "'visually stunning, most memorable thing' = 'major strength' (D).",
+          "distractors": []
+        },
+        {
+          "number": 24,
+          "prompt": "the lighting",
+          "answer": "C",
+          "clipStart": 236.99,
+          "clipEnd": 240.27,
+          "transcript": "helped to change the mood of the quieter scenes",
+          "trapDetail": "'change the mood' = 'created the right atmosphere' (C).",
+          "distractors": []
+        },
+        {
+          "number": 25,
+          "prompt": "the costume design",
+          "answer": "A",
+          "clipStart": 243.83,
+          "clipEnd": 247.83,
+          "transcript": "bit surprised by the contemporary dress, I must say",
+          "trapDetail": "'surprised by contemporary dress' = 'expected this to be more traditional' (A).",
+          "distractors": []
+        },
+        {
+          "number": 26,
+          "prompt": "the music",
+          "answer": "E",
+          "clipStart": 253.01,
+          "clipEnd": 264.43,
+          "transcript": "I thought they were wasted because the music didn't have much impact",
+          "trapDetail": "'wasted / didn't have impact' = 'were both disappointed by this' (E).",
+          "distractors": []
+        },
+        {
+          "number": 27,
+          "prompt": "the actors' delivery",
+          "answer": "F",
+          "clipStart": 270.75,
+          "clipEnd": 272.83,
+          "transcript": "They were speaking too fast",
+          "trapDetail": "Disagree on why it didn't work (accent vs speed) = 'disagree about why this was an issue' (F).",
+          "distractors": []
+        }
+      ],
+      "leadPrompt": "Which opinion do the speakers give about each of the following aspects of The Emporium’s production of Romeo and Juliet?"
+    }
+  ],
+  "audioStartSec": 200.99
+}

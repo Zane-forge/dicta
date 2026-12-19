@@ -1,0 +1,505 @@
+{
+  "id": "t4s4",
+  "test": 4,
+  "section": 4,
+  "title": "Importance",
+  "sentences": [
+    {
+      "index": 0,
+      "audio": "audio/t4s4/000.mp3",
+      "start": 89.03,
+      "end": 101.28,
+      "text": "We've been looking at different types of conflicts that may arise between wildlife and humans at the boundaries of protected areas, such as national parks and animal sanctuaries.",
+      "blanks": [
+        {
+          "id": "t4s4-b001",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 115,
+          "charEnd": 130,
+          "answer": "protected areas",
+          "accepted": []
+        },
+        {
+          "id": "t4s4-b002",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 140,
+          "charEnd": 154,
+          "answer": "national parks",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "audio": "audio/t4s4/001.mp3",
+      "start": 101.28,
+      "end": 141.07,
+      "text": "I'd like to illustrate this by telling you about some research that I've been involved in recently in the Central African country of Zambia in the area around the Chembe Bird Sanctuary which contains over 300 of the listed birds of Zambia These include a number of birds of prey such as eagles hawks and owls that live by hunting and killing other birds and animals Now most of the people living in the local communities near to the bird sanctuary are small-scale farmers and these birds of prey provide important social and ecological benefits to them.",
+      "blanks": [
+        {
+          "id": "t4s4-b003",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 265,
+          "charEnd": 278,
+          "answer": "birds of prey",
+          "accepted": []
+        },
+        {
+          "id": "t4s4-b004",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 525,
+          "charEnd": 544,
+          "answer": "ecological benefits",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "audio": "audio/t4s4/002.mp3",
+      "start": 141.07,
+      "end": 155.66,
+      "text": "For example, a lot of damage can be caused to farmers' crops by rodents, such as rats, which would consume the crops as they grow in the fields, as well as after harvesting if they weren't hunted and killed by the birds.",
+      "blanks": [
+        {
+          "id": "t4s4-b005",
+          "kind": "keypoint",
+          "questionNo": 31,
+          "charStart": 81,
+          "charEnd": 85,
+          "answer": "rats",
+          "accepted": [
+            "rat"
+          ]
+        },
+        {
+          "id": "t4s4-b006",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 162,
+          "charEnd": 172,
+          "answer": "harvesting",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "audio": "audio/t4s4/003.mp3",
+      "start": 155.66,
+      "end": 161.21,
+      "text": "And the predatory habits of these birds also protect farmers in other ways.",
+      "blanks": []
+    },
+    {
+      "index": 4,
+      "audio": "audio/t4s4/004.mp3",
+      "start": 161.21,
+      "end": 175.11,
+      "text": "For example, a major danger to rural workers is snakes, whose bite may be dangerous or even fatal, and birds of prey have a major role in keeping their populations under control.",
+      "blanks": [
+        {
+          "id": "t4s4-b007",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 31,
+          "charEnd": 44,
+          "answer": "rural workers",
+          "accepted": []
+        },
+        {
+          "id": "t4s4-b008",
+          "kind": "keypoint",
+          "questionNo": 32,
+          "charStart": 48,
+          "charEnd": 54,
+          "answer": "snakes",
+          "accepted": [
+            "snake"
+          ]
+        },
+        {
+          "id": "t4s4-b009",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 164,
+          "charEnd": 177,
+          "answer": "under control",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "audio": "audio/t4s4/005.mp3",
+      "start": 175.11,
+      "end": 188.33,
+      "text": "Local people have always been aware of these benefits and for years, even before the sanctuary was opened in 1973, the birds played a key role in the culture of the region.",
+      "blanks": [
+        {
+          "id": "t4s4-b010",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 134,
+          "charEnd": 142,
+          "answer": "key role",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "audio": "audio/t4s4/006.mp3",
+      "start": 188.33,
+      "end": 207.19,
+      "text": "However, more recently, the sanctuary and its birds have also become increasingly important to the community in economic terms, because at present, after a relatively slow start, tourism has become an important source of revenue for them.",
+      "blanks": [
+        {
+          "id": "t4s4-b011",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 112,
+          "charEnd": 126,
+          "answer": "economic terms",
+          "accepted": []
+        },
+        {
+          "id": "t4s4-b012",
+          "kind": "keypoint",
+          "questionNo": 33,
+          "charStart": 179,
+          "charEnd": 186,
+          "answer": "tourism",
+          "accepted": [
+            "tourists"
+          ]
+        },
+        {
+          "id": "t4s4-b013",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 211,
+          "charEnd": 228,
+          "answer": "source of revenue",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "audio": "audio/t4s4/007.mp3",
+      "start": 207.19,
+      "end": 214.46,
+      "text": "However, although these birds of prey are protected by the government, their numbers are falling.",
+      "blanks": []
+    },
+    {
+      "index": 8,
+      "audio": "audio/t4s4/008.mp3",
+      "start": 214.46,
+      "end": 217.06,
+      "text": "Some of these deaths are accidental.",
+      "blanks": []
+    },
+    {
+      "index": 9,
+      "audio": "audio/t4s4/009.mp3",
+      "start": 217.06,
+      "end": 224.7,
+      "text": "Fatalities occur when birds alight on roads to catch and eat their prey, and are hit by fast moving traffic.",
+      "blanks": [
+        {
+          "id": "t4s4-b014",
+          "kind": "keypoint",
+          "questionNo": 34,
+          "charStart": 100,
+          "charEnd": 107,
+          "answer": "traffic",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "audio": "audio/t4s4/010.mp3",
+      "start": 224.7,
+      "end": 233.53,
+      "text": "Drivers in Zambia have to take special care at night, as birds may regard the quieter roads as safe places to sleep.",
+      "blanks": []
+    },
+    {
+      "index": 11,
+      "audio": "audio/t4s4/011.mp3",
+      "start": 233.53,
+      "end": 254.8,
+      "text": "Accidental deaths may also occur if these birds fly close to high power lines as they may be electrocuted This is a particular danger in the heavy rain which can occur in the region in the months from December to April And local farmers also pose a threat to these birds.",
+      "blanks": [
+        {
+          "id": "t4s4-b015",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 66,
+          "charEnd": 77,
+          "answer": "power lines",
+          "accepted": []
+        },
+        {
+          "id": "t4s4-b016",
+          "kind": "keypoint",
+          "questionNo": 35,
+          "charStart": 147,
+          "charEnd": 151,
+          "answer": "rain",
+          "accepted": [
+            "rainfall"
+          ]
+        },
+        {
+          "id": "t4s4-b017",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 242,
+          "charEnd": 255,
+          "answer": "pose a threat",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "audio": "audio/t4s4/012.mp3",
+      "start": 254.8,
+      "end": 260.9,
+      "text": "As well as growing crops, small-scale farmers in the area also rear chickens.",
+      "blanks": []
+    },
+    {
+      "index": 13,
+      "audio": "audio/t4s4/013.mp3",
+      "start": 260.9,
+      "end": 267.32,
+      "text": "These provide food for the farmers' families, as well as being an important source of income.",
+      "blanks": [
+        {
+          "id": "t4s4-b018",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 76,
+          "charEnd": 92,
+          "answer": "source of income",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "audio": "audio/t4s4/014.mp3",
+      "start": 267.32,
+      "end": 284.19,
+      "text": "But they're also an easy target for birds of prey, and so farmers may shoot these birds, which is illegal but understandable, or they may poison the birds, which again is illegal and can have negative effects on the ecosystem.",
+      "blanks": [
+        {
+          "id": "t4s4-b019",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 20,
+          "charEnd": 31,
+          "answer": "easy target",
+          "accepted": []
+        },
+        {
+          "id": "t4s4-b020",
+          "kind": "keypoint",
+          "questionNo": 36,
+          "charStart": 138,
+          "charEnd": 144,
+          "answer": "poison",
+          "accepted": []
+        },
+        {
+          "id": "t4s4-b021",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 192,
+          "charEnd": 208,
+          "answer": "negative effects",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "audio": "audio/t4s4/015.mp3",
+      "start": 284.19,
+      "end": 294.17,
+      "text": "So how else can farmers protect their chickens from birds of prey?",
+      "blanks": []
+    },
+    {
+      "index": 16,
+      "audio": "audio/t4s4/016.mp3",
+      "start": 294.17,
+      "end": 304.3,
+      "text": "Some people believe that to prevent the predators from settling near the area where the chickens are kept, it's best to keep this area free from vegetation.",
+      "blanks": [
+        {
+          "id": "t4s4-b022",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 145,
+          "charEnd": 155,
+          "answer": "vegetation",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "audio": "audio/t4s4/017.mp3",
+      "start": 304.3,
+      "end": 313.58,
+      "text": "But in fact, this is counterproductive, as it means the chickens have no cover to hide in and they'll be easier for the birds to see.",
+      "blanks": []
+    },
+    {
+      "index": 18,
+      "audio": "audio/t4s4/018.mp3",
+      "start": 313.58,
+      "end": 327.66,
+      "text": "Another possibility would be to prevent the chickens from going outside at all and to keep them safe from predators inside a building, but this would cost far too much to be a practical solution.",
+      "blanks": [
+        {
+          "id": "t4s4-b023",
+          "kind": "keypoint",
+          "questionNo": 37,
+          "charStart": 125,
+          "charEnd": 133,
+          "answer": "building",
+          "accepted": []
+        },
+        {
+          "id": "t4s4-b024",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 176,
+          "charEnd": 194,
+          "answer": "practical solution",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "audio": "audio/t4s4/019.mp3",
+      "start": 327.66,
+      "end": 338.11,
+      "text": "Nearly all the farmers reported that they spent a lot of time and effort trying to frighten off the birds of prey without actually harming them.",
+      "blanks": [
+        {
+          "id": "t4s4-b025",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 83,
+          "charEnd": 95,
+          "answer": "frighten off",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "audio": "audio/t4s4/020.mp3",
+      "start": 338.11,
+      "end": 345.68,
+      "text": "Most of the farmers had at least one dog and said this was a big help at scaring away the predators.",
+      "blanks": [
+        {
+          "id": "t4s4-b026",
+          "kind": "keypoint",
+          "questionNo": 38,
+          "charStart": 37,
+          "charEnd": 40,
+          "answer": "dog",
+          "accepted": [
+            "dogs"
+          ]
+        },
+        {
+          "id": "t4s4-b027",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 73,
+          "charEnd": 85,
+          "answer": "scaring away",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "audio": "audio/t4s4/021.mp3",
+      "start": 345.68,
+      "end": 380.55,
+      "text": "Some of the farmers also reported that during the breeding season, when the chickens were particularly vulnerable, they encouraged their children to watch over the chickens and to hit pans with a metal spoon so that the resulting noise would succeed in driving away birds that were trying to seize the young chicks None of these methods was 100 effective so as a result the village people told us that rather than just using one method, they were forced to use a combination for them to have any effect.",
+      "blanks": [
+        {
+          "id": "t4s4-b028",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 50,
+          "charEnd": 65,
+          "answer": "breeding season",
+          "accepted": []
+        },
+        {
+          "id": "t4s4-b029",
+          "kind": "keypoint",
+          "questionNo": 39,
+          "charStart": 230,
+          "charEnd": 235,
+          "answer": "noise",
+          "accepted": []
+        },
+        {
+          "id": "t4s4-b030",
+          "kind": "keypoint",
+          "questionNo": 40,
+          "charStart": 463,
+          "charEnd": 474,
+          "answer": "combination",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "audio": "audio/t4s4/022.mp3",
+      "start": 380.55,
+      "end": 390.5,
+      "text": "And even so, these birds of prey remain a major threat to the chickens' survival and cause considerable economic loss to farmers.",
+      "blanks": [
+        {
+          "id": "t4s4-b031",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 104,
+          "charEnd": 117,
+          "answer": "economic loss",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "audio": "audio/t4s4/023.mp3",
+      "start": 390.5,
+      "end": 395.22,
+      "text": "So we looked at the possibility of a longer-term solution to...",
+      "blanks": []
+    }
+  ]
+}

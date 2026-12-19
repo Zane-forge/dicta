@@ -1,0 +1,743 @@
+{
+  "id": "t4s3",
+  "test": 4,
+  "section": 3,
+  "title": "Which TWO benefits for children of learning to write did ...",
+  "sentences": [
+    {
+      "index": 0,
+      "audio": "audio/t4s3/000.mp3",
+      "start": 50.42,
+      "end": 53.64,
+      "text": "How are you getting on with the assignment on handwriting?",
+      "blanks": [
+        {
+          "id": "t4s3-b001",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 32,
+          "charEnd": 42,
+          "answer": "assignment",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "audio": "audio/t4s3/001.mp3",
+      "start": 53.64,
+      "end": 61.63,
+      "text": "Not too bad. You know, I hadn't realised that children benefit in so many ways from learning to write.",
+      "blanks": []
+    },
+    {
+      "index": 2,
+      "audio": "audio/t4s3/002.mp3",
+      "start": 61.63,
+      "end": 71.86,
+      "text": "It's such an important skill, and yet most people think handwriting is less important than in the past, because people hardly ever write by hand these days.",
+      "blanks": [
+        {
+          "id": "t4s3-b002",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 131,
+          "charEnd": 144,
+          "answer": "write by hand",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "audio": "audio/t4s3/003.mp3",
+      "start": 72.28,
+      "end": 80.84,
+      "text": "Yes, and all the evidence suggests children should learn to write by hand before they learn to type, not least because it helps their memory.",
+      "blanks": [
+        {
+          "id": "t4s3-b003",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 17,
+          "charEnd": 25,
+          "answer": "evidence",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "audio": "audio/t4s3/004.mp3",
+      "start": 81.18,
+      "end": 90.31,
+      "text": "That's right. The physical act of writing helps children to remember letters. That seems pretty obvious when you think about it.",
+      "blanks": [
+        {
+          "id": "t4s3-b004",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 18,
+          "charEnd": 30,
+          "answer": "physical act",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "audio": "audio/t4s3/005.mp3",
+      "start": 90.31,
+      "end": 97.42,
+      "text": "What's less obvious is how it helps develop their concentration. They have to sit still and focus on one thing.",
+      "blanks": [
+        {
+          "id": "t4s3-b005",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 50,
+          "charEnd": 63,
+          "answer": "concentration",
+          "accepted": []
+        },
+        {
+          "id": "t4s3-b006",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 78,
+          "charEnd": 87,
+          "answer": "sit still",
+          "accepted": []
+        },
+        {
+          "id": "t4s3-b007",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 92,
+          "charEnd": 100,
+          "answer": "focus on",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "audio": "audio/t4s3/006.mp3",
+      "start": 97.74,
+      "end": 101.76,
+      "text": "Yeah, that aspect of handwriting had never occurred to me before.",
+      "blanks": [
+        {
+          "id": "t4s3-b008",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 43,
+          "charEnd": 54,
+          "answer": "occurred to",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "audio": "audio/t4s3/007.mp3",
+      "start": 102.1,
+      "end": 107.92,
+      "text": "Same here. I'm not sure I understand how it improves children's imagination, though.",
+      "blanks": [
+        {
+          "id": "t4s3-b009",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 64,
+          "charEnd": 75,
+          "answer": "imagination",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "audio": "audio/t4s3/008.mp3",
+      "start": 108.18,
+      "end": 119.84,
+      "text": "Well there was that study which showed that primary age children generated more ideas when they were writing by hand than using a keyboard I would have guessed that would be the case.",
+      "blanks": [
+        {
+          "id": "t4s3-b010",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 130,
+          "charEnd": 138,
+          "answer": "keyboard",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "audio": "audio/t4s3/009.mp3",
+      "start": 120.28,
+      "end": 133.27,
+      "text": "Hmm yeah I never associated spatial awareness with handwriting either. I thought spatial awareness was more to do with knowing where you are in relation to objects or other people.",
+      "blanks": [
+        {
+          "id": "t4s3-b011",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 28,
+          "charEnd": 45,
+          "answer": "spatial awareness",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "audio": "audio/t4s3/010.mp3",
+      "start": 133.27,
+      "end": 148.05,
+      "text": "I thought that too. But good spatial awareness is essential for writing because you have to space words correctly. It's not just fine motor skills that improve through writing, as I'd always assumed.",
+      "blanks": [
+        {
+          "id": "t4s3-b012",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 50,
+          "charEnd": 59,
+          "answer": "essential",
+          "accepted": []
+        },
+        {
+          "id": "t4s3-b013",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 129,
+          "charEnd": 146,
+          "answer": "fine motor skills",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "audio": "audio/t4s3/011.mp3",
+      "start": 148.05,
+      "end": 158.14,
+      "text": "Handwriting is so much harder for children with dyspraxia, who have problems coordinating movement. It's good there are lots of things you can do in the classroom to help them.",
+      "blanks": [
+        {
+          "id": "t4s3-b014",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 77,
+          "charEnd": 98,
+          "answer": "coordinating movement",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "audio": "audio/t4s3/012.mp3",
+      "start": 158.52,
+      "end": 167.48,
+      "text": "They need so much more support with letter formation. You need to play lots of games to help them distinguish letter shapes. It takes a lot of patience.",
+      "blanks": [
+        {
+          "id": "t4s3-b015",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 36,
+          "charEnd": 52,
+          "answer": "letter formation",
+          "accepted": []
+        },
+        {
+          "id": "t4s3-b016",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 98,
+          "charEnd": 109,
+          "answer": "distinguish",
+          "accepted": []
+        },
+        {
+          "id": "t4s3-b017",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 110,
+          "charEnd": 123,
+          "answer": "letter shapes",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "audio": "audio/t4s3/013.mp3",
+      "start": 167.92,
+      "end": 176.5,
+      "text": "Yeah, I like the idea of using one of those pens that lights up if you press too hard. That seems like a really simple solution.",
+      "blanks": [
+        {
+          "id": "t4s3-b018",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 54,
+          "charEnd": 63,
+          "answer": "lights up",
+          "accepted": []
+        },
+        {
+          "id": "t4s3-b019",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 112,
+          "charEnd": 127,
+          "answer": "simple solution",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "audio": "audio/t4s3/014.mp3",
+      "start": 176.78,
+      "end": 191.62,
+      "text": "Yes, absolutely. I'm not sure there's much you can do about children with dyspraxia writing very slowly. It's more important to focus on accuracy and as they get more confident, I think they eventually speed up.",
+      "blanks": [
+        {
+          "id": "t4s3-b020",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 137,
+          "charEnd": 145,
+          "answer": "accuracy",
+          "accepted": []
+        },
+        {
+          "id": "t4s3-b021",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 202,
+          "charEnd": 210,
+          "answer": "speed up",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "audio": "audio/t4s3/015.mp3",
+      "start": 192.0,
+      "end": 201.84,
+      "text": "One quite simple thing you can do is to use grid paper. So they write each letter in a box and that trains them to space the letters correctly.",
+      "blanks": [
+        {
+          "id": "t4s3-b022",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 44,
+          "charEnd": 54,
+          "answer": "grid paper",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "audio": "audio/t4s3/016.mp3",
+      "start": 202.34,
+      "end": 207.42,
+      "text": "Indeed, that's more important for legibility than trying to get them to write in a straight line.",
+      "blanks": [
+        {
+          "id": "t4s3-b023",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 34,
+          "charEnd": 44,
+          "answer": "legibility",
+          "accepted": []
+        },
+        {
+          "id": "t4s3-b024",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 83,
+          "charEnd": 96,
+          "answer": "straight line",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "audio": "audio/t4s3/017.mp3",
+      "start": 275.5,
+      "end": 288.38,
+      "text": "For some children, it might be better to teach them to write on a laptop rather than by hand, like children with dyslexia. They often really struggle with handwriting and some just give up.",
+      "blanks": [
+        {
+          "id": "t4s3-b025",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 66,
+          "charEnd": 72,
+          "answer": "laptop",
+          "accepted": []
+        },
+        {
+          "id": "t4s3-b026",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 141,
+          "charEnd": 154,
+          "answer": "struggle with",
+          "accepted": []
+        },
+        {
+          "id": "t4s3-b027",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 181,
+          "charEnd": 188,
+          "answer": "give up",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "audio": "audio/t4s3/018.mp3",
+      "start": 288.62,
+      "end": 300.48,
+      "text": "Yeah, it's not as frustrating for them if they get things wrong. On a keyboard, they can be more willing to have a go. But I read that developing fluency isn't any faster.",
+      "blanks": [
+        {
+          "id": "t4s3-b028",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 18,
+          "charEnd": 29,
+          "answer": "frustrating",
+          "accepted": []
+        },
+        {
+          "id": "t4s3-b029",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 108,
+          "charEnd": 117,
+          "answer": "have a go",
+          "accepted": []
+        },
+        {
+          "id": "t4s3-b030",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 146,
+          "charEnd": 153,
+          "answer": "fluency",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "audio": "audio/t4s3/019.mp3",
+      "start": 301.06,
+      "end": 309.6,
+      "text": "That's right. Did you read that article on the benefits of teaching print rather than cursive handwriting, where the letters are joined up?",
+      "blanks": [
+        {
+          "id": "t4s3-b031",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 86,
+          "charEnd": 105,
+          "answer": "cursive handwriting",
+          "accepted": []
+        },
+        {
+          "id": "t4s3-b032",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 129,
+          "charEnd": 138,
+          "answer": "joined up",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "audio": "audio/t4s3/020.mp3",
+      "start": 309.88,
+      "end": 318.64,
+      "text": "Yes. Well, in the past, cursive writing was certainly considered more stylish and educated, but not anymore.",
+      "blanks": [
+        {
+          "id": "t4s3-b033",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 24,
+          "charEnd": 39,
+          "answer": "cursive writing",
+          "accepted": []
+        },
+        {
+          "id": "t4s3-b034",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 70,
+          "charEnd": 77,
+          "answer": "stylish",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "audio": "audio/t4s3/021.mp3",
+      "start": 318.64,
+      "end": 330.72,
+      "text": "Teachers' attitudes have changed because it's been proved that cursive is more difficult to learn, especially for children with learning difficulties who find joining up letters really challenging.",
+      "blanks": [
+        {
+          "id": "t4s3-b035",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 128,
+          "charEnd": 149,
+          "answer": "learning difficulties",
+          "accepted": []
+        },
+        {
+          "id": "t4s3-b036",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 185,
+          "charEnd": 196,
+          "answer": "challenging",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "audio": "audio/t4s3/022.mp3",
+      "start": 331.24,
+      "end": 341.27,
+      "text": "I agree. I was always worried that my poor handwriting affected my exam results, and now research shows that I was right to worry.",
+      "blanks": [
+        {
+          "id": "t4s3-b037",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 67,
+          "charEnd": 79,
+          "answer": "exam results",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "audio": "audio/t4s3/023.mp3",
+      "start": 341.27,
+      "end": 348.11,
+      "text": "I'm sure a lot of students think it's unfair that they're being judged on their handwriting, not just their knowledge.",
+      "blanks": [
+        {
+          "id": "t4s3-b038",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 64,
+          "charEnd": 73,
+          "answer": "judged on",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "audio": "audio/t4s3/024.mp3",
+      "start": 348.11,
+      "end": 361.02,
+      "text": "Marks are definitely affected if examiners can read the script. That is why it has always been so important to teach children to write legibly. Do you think the role of handwriting will change in the future",
+      "blanks": [
+        {
+          "id": "t4s3-b039",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 33,
+          "charEnd": 42,
+          "answer": "examiners",
+          "accepted": []
+        },
+        {
+          "id": "t4s3-b040",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 56,
+          "charEnd": 62,
+          "answer": "script",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "audio": "audio/t4s3/025.mp3",
+      "start": 361.62,
+      "end": 369.14,
+      "text": "I can't see that changing much. Touch typing still isn't taught in most schools, which is a shame.",
+      "blanks": [
+        {
+          "id": "t4s3-b041",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 32,
+          "charEnd": 44,
+          "answer": "Touch typing",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "audio": "audio/t4s3/026.mp3",
+      "start": 369.14,
+      "end": 382.9,
+      "text": "But maybe that won't be necessary in the future, because people will also be able to write by hand on digital devices. Anyway, teachers understand the value of handwriting. It's a basic life skill.",
+      "blanks": [
+        {
+          "id": "t4s3-b042",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 102,
+          "charEnd": 117,
+          "answer": "digital devices",
+          "accepted": []
+        },
+        {
+          "id": "t4s3-b043",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 186,
+          "charEnd": 196,
+          "answer": "life skill",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "audio": "audio/t4s3/027.mp3",
+      "start": 383.26,
+      "end": 393.46,
+      "text": "True. However, the fact is that people are writing by hand less and less and relying on digital devices. That does cause some problems.",
+      "blanks": [
+        {
+          "id": "t4s3-b044",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 77,
+          "charEnd": 87,
+          "answer": "relying on",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "audio": "audio/t4s3/028.mp3",
+      "start": 393.88,
+      "end": 398.24,
+      "text": "You mean like note-taking. There are lots of apps for that.",
+      "blanks": []
+    },
+    {
+      "index": 29,
+      "audio": "audio/t4s3/029.mp3",
+      "start": 398.76,
+      "end": 411.45,
+      "text": "And for reading historical documents, apparently. But my mum is shocked by my awful spelling and the fact that my punctuation is really inconsistent. I think you can put that down to lack of practice.",
+      "blanks": [
+        {
+          "id": "t4s3-b045",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 16,
+          "charEnd": 36,
+          "answer": "historical documents",
+          "accepted": []
+        },
+        {
+          "id": "t4s3-b046",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 114,
+          "charEnd": 125,
+          "answer": "punctuation",
+          "accepted": []
+        },
+        {
+          "id": "t4s3-b047",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 136,
+          "charEnd": 148,
+          "answer": "inconsistent",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "audio": "audio/t4s3/030.mp3",
+      "start": 411.95,
+      "end": 430.15,
+      "text": "I expect so. Personally, I miss writing by hand. I hardly ever write anything now. I remember my grandparents had such beautiful handwriting and it was so individual. Nobody I know would be able to identify my handwriting now. It's a shame.",
+      "blanks": [
+        {
+          "id": "t4s3-b048",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 198,
+          "charEnd": 206,
+          "answer": "identify",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "audio": "audio/t4s3/031.mp3",
+      "start": 430.55,
+      "end": 438.33,
+      "text": "I know. I feel the same way. I used to write a diary by hand and now I do that digitally.",
+      "blanks": [
+        {
+          "id": "t4s3-b049",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 39,
+          "charEnd": 52,
+          "answer": "write a diary",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "audio": "audio/t4s3/032.mp3",
+      "start": 438.33,
+      "end": 451.58,
+      "text": "It just seems less effort to do it that way. So it's not just a problem...",
+      "blanks": []
+    }
+  ]
+}

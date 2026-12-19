@@ -1,0 +1,98 @@
+.menuWrap {
+  position: relative;
+  width: 100%;
+  min-width: 0;
+  overflow: visible;
+}
+
+.guestBadge {
+  position: absolute;
+  top: 0;
+  right: var(--space-xs);
+  z-index: 1;
+  transform: translateY(-58%);
+}
+
+.guestBtn {
+  width: 100% !important;
+  height: auto !important;
+  min-height: var(--home-row-min-height) !important;
+  padding-block: var(--space-xs) !important;
+  padding-inline: var(--space-sm) !important;
+  justify-content: flex-start !important;
+  border-radius: var(--radius-md) !important;
+}
+
+.accountTrigger {
+  width: 100% !important;
+  height: auto !important;
+  min-height: var(--home-row-min-height) !important;
+  padding-block: var(--space-xs) !important;
+  padding-inline: var(--space-sm) !important;
+  justify-content: flex-start !important;
+  border-radius: var(--radius-md) !important;
+}
+
+.triggerInner {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  width: 100%;
+  min-width: 0;
+  text-align: left;
+}
+
+.textCol {
+  display: flex;
+  flex-direction: column;
+  gap: var(--home-brand-text-gap);
+  min-width: 0;
+  flex: 1 1 auto;
+  text-align: left;
+}
+
+.primaryText {
+  font-size: var(--font-ui);
+  font-weight: 600;
+  line-height: 1.25;
+  color: var(--text-primary);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.statusRow {
+  display: flex;
+  align-items: center;
+  gap: var(--space-xs);
+  min-width: 0;
+}
+
+.secondaryText {
+  font-size: var(--font-meta);
+  font-weight: 500;
+  line-height: 1.2;
+  color: var(--text-secondary);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.dot {
+  flex: none;
+  width: var(--account-dot-size);
+  height: var(--account-dot-size);
+  border-radius: var(--radius-pill);
+}
+
+.dotOk {
+  background: var(--status-correct);
+}
+
+.dotWarn {
+  background: var(--status-warn);
+}
+
+.dotError {
+  background: var(--status-wrong);
+}

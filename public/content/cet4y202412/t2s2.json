@@ -1,0 +1,603 @@
+{
+  "id": "t2s2",
+  "test": 2,
+  "section": 2,
+  "title": "Section B · 长对话",
+  "sentences": [
+    {
+      "index": 0,
+      "audio": "audio/t2s2/000.mp3",
+      "start": 2.15,
+      "end": 4.97,
+      "text": "I need to stop at the bank to withdraw some cash.",
+      "blanks": [
+        {
+          "id": "t2s2-b001",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 30,
+          "charEnd": 48,
+          "answer": "withdraw some cash",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "audio": "audio/t2s2/001.mp3",
+      "start": 5.77,
+      "end": 7.37,
+      "text": "Why not just pay with your phone?",
+      "blanks": []
+    },
+    {
+      "index": 2,
+      "audio": "audio/t2s2/002.mp3",
+      "start": 8.39,
+      "end": 12.25,
+      "text": "Well, actually, I've stopped using online payments for the past three months now.",
+      "blanks": [
+        {
+          "id": "t2s2-b002",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 35,
+          "charEnd": 50,
+          "answer": "online payments",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "audio": "audio/t2s2/003.mp3",
+      "start": 13.01,
+      "end": 14.17,
+      "text": "Stopped paying online?",
+      "blanks": []
+    },
+    {
+      "index": 4,
+      "audio": "audio/t2s2/004.mp3",
+      "start": 14.83,
+      "end": 18.29,
+      "text": "Oh, you must be worried that online payments aren't secure.",
+      "blanks": [
+        {
+          "id": "t2s2-b003",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 52,
+          "charEnd": 58,
+          "answer": "secure",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "audio": "audio/t2s2/005.mp3",
+      "start": 19.01,
+      "end": 20.61,
+      "text": "No, they are safe.",
+      "blanks": []
+    },
+    {
+      "index": 6,
+      "audio": "audio/t2s2/006.mp3",
+      "start": 21.25,
+      "end": 26.27,
+      "text": "But paying online is too convenient and I spent too much money on things I didn't need.",
+      "blanks": [
+        {
+          "id": "t2s2-b004",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 25,
+          "charEnd": 35,
+          "answer": "convenient",
+          "accepted": []
+        },
+        {
+          "id": "t2s2-b005",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 42,
+          "charEnd": 56,
+          "answer": "spent too much",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "audio": "audio/t2s2/007.mp3",
+      "start": 27.03,
+      "end": 30.83,
+      "text": "Oh, impulse purchases can be an issue for me, too.",
+      "blanks": [
+        {
+          "id": "t2s2-b006",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 4,
+          "charEnd": 21,
+          "answer": "impulse purchases",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "audio": "audio/t2s2/008.mp3",
+      "start": 30.83,
+      "end": 38.61,
+      "text": "I've definitely bought clothes and shoes I didn't need because they were on sale, and paying with my phone was so easy.",
+      "blanks": [
+        {
+          "id": "t2s2-b007",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 73,
+          "charEnd": 80,
+          "answer": "on sale",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "audio": "audio/t2s2/009.mp3",
+      "start": 39.23,
+      "end": 44.77,
+      "text": "But I've found that if I review my spending every night, that keeps me from spending too much.",
+      "blanks": [
+        {
+          "id": "t2s2-b008",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 25,
+          "charEnd": 43,
+          "answer": "review my spending",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "audio": "audio/t2s2/010.mp3",
+      "start": 45.27,
+      "end": 50.93,
+      "text": "I tried that strategy, but it just didn't work, because I'd be busy studying all day.",
+      "blanks": [
+        {
+          "id": "t2s2-b009",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 13,
+          "charEnd": 21,
+          "answer": "strategy",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "audio": "audio/t2s2/011.mp3",
+      "start": 51.07,
+      "end": 61.39,
+      "text": "Then, when I was tired and hungry, I'd use my phone to order food, like burgers and other junk, instead of going to the canteen, where I could get a healthier meal for half the price.",
+      "blanks": [
+        {
+          "id": "t2s2-b010",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 55,
+          "charEnd": 65,
+          "answer": "order food",
+          "accepted": []
+        },
+        {
+          "id": "t2s2-b011",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 149,
+          "charEnd": 163,
+          "answer": "healthier meal",
+          "accepted": []
+        },
+        {
+          "id": "t2s2-b012",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 168,
+          "charEnd": 182,
+          "answer": "half the price",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "audio": "audio/t2s2/012.mp3",
+      "start": 62.27,
+      "end": 63.81,
+      "text": "Well, what do you do now then?",
+      "blanks": []
+    },
+    {
+      "index": 13,
+      "audio": "audio/t2s2/013.mp3",
+      "start": 64.21,
+      "end": 66.71,
+      "text": "It seems like you'd have the same problems with cash.",
+      "blanks": []
+    },
+    {
+      "index": 14,
+      "audio": "audio/t2s2/014.mp3",
+      "start": 67.55,
+      "end": 74.25,
+      "text": "I go to the bank once a week, and the rest of the time I keep my bank card at home, so I can't get more cash out.",
+      "blanks": [
+        {
+          "id": "t2s2-b013",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 17,
+          "charEnd": 28,
+          "answer": "once a week",
+          "accepted": []
+        },
+        {
+          "id": "t2s2-b014",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 65,
+          "charEnd": 74,
+          "answer": "bank card",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "audio": "audio/t2s2/015.mp3",
+      "start": 74.99,
+      "end": 78.13,
+      "text": "And I also have a notebook where I record my expenses.",
+      "blanks": [
+        {
+          "id": "t2s2-b015",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 35,
+          "charEnd": 53,
+          "answer": "record my expenses",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "audio": "audio/t2s2/016.mp3",
+      "start": 78.89,
+      "end": 83.89,
+      "text": "But what prevents you from just going to the bank and getting more money, if you want to buy something?",
+      "blanks": []
+    },
+    {
+      "index": 17,
+      "audio": "audio/t2s2/017.mp3",
+      "start": 86.55,
+      "end": 89.59,
+      "text": "The first month I did withdraw extra cash twice, but I felt guilty about it.",
+      "blanks": [
+        {
+          "id": "t2s2-b016",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 31,
+          "charEnd": 41,
+          "answer": "extra cash",
+          "accepted": []
+        },
+        {
+          "id": "t2s2-b017",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 55,
+          "charEnd": 66,
+          "answer": "felt guilty",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "audio": "audio/t2s2/018.mp3",
+      "start": 89.75,
+      "end": 96.13,
+      "text": "And after that I refused to spend more than what I had budgeted, and by now it's just a habit.",
+      "blanks": [
+        {
+          "id": "t2s2-b018",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 17,
+          "charEnd": 33,
+          "answer": "refused to spend",
+          "accepted": []
+        },
+        {
+          "id": "t2s2-b019",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 55,
+          "charEnd": 63,
+          "answer": "budgeted",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "audio": "audio/t2s2/019.mp3",
+      "start": 185.75,
+      "end": 187.03,
+      "text": "Please hear me out.",
+      "blanks": []
+    },
+    {
+      "index": 20,
+      "audio": "audio/t2s2/020.mp3",
+      "start": 187.47,
+      "end": 194.25,
+      "text": "I don't want our son to spend his afternoons doing something he hates, even if it might prepare him for the future.",
+      "blanks": [
+        {
+          "id": "t2s2-b020",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 88,
+          "charEnd": 99,
+          "answer": "prepare him",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "audio": "audio/t2s2/021.mp3",
+      "start": 194.93,
+      "end": 197.81,
+      "text": "What about getting him to join a sport, like soccer?",
+      "blanks": []
+    },
+    {
+      "index": 22,
+      "audio": "audio/t2s2/022.mp3",
+      "start": 198.49,
+      "end": 201.55,
+      "text": "From all the running and training, he could become quite athletic.",
+      "blanks": []
+    },
+    {
+      "index": 23,
+      "audio": "audio/t2s2/023.mp3",
+      "start": 201.99,
+      "end": 206.85,
+      "text": "Not to mention the great physical benefits from exercising outside every day.",
+      "blanks": [
+        {
+          "id": "t2s2-b021",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 25,
+          "charEnd": 42,
+          "answer": "physical benefits",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "audio": "audio/t2s2/024.mp3",
+      "start": 208.17,
+      "end": 212.85,
+      "text": "Um, I don't think he should be doing something so challenging with all his breathing issues.",
+      "blanks": [
+        {
+          "id": "t2s2-b022",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 50,
+          "charEnd": 61,
+          "answer": "challenging",
+          "accepted": []
+        },
+        {
+          "id": "t2s2-b023",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 75,
+          "charEnd": 91,
+          "answer": "breathing issues",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "audio": "audio/t2s2/025.mp3",
+      "start": 213.89,
+      "end": 216.57,
+      "text": "What about playing an indoor sport, like badminton?",
+      "blanks": []
+    },
+    {
+      "index": 26,
+      "audio": "audio/t2s2/026.mp3",
+      "start": 217.25,
+      "end": 224.45,
+      "text": "The environment is easier to control, and he can still get a good workout, in addition to improving his hand-eye coordination.",
+      "blanks": [
+        {
+          "id": "t2s2-b024",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 61,
+          "charEnd": 73,
+          "answer": "good workout",
+          "accepted": []
+        },
+        {
+          "id": "t2s2-b025",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 104,
+          "charEnd": 125,
+          "answer": "hand-eye coordination",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "audio": "audio/t2s2/027.mp3",
+      "start": 225.33,
+      "end": 229.95,
+      "text": "Besides, I could teach him some of the basics from my time as a badminton player.",
+      "blanks": []
+    },
+    {
+      "index": 28,
+      "audio": "audio/t2s2/028.mp3",
+      "start": 231.65,
+      "end": 234.61,
+      "text": "Um, I'm thinking team sports should be the way to go.",
+      "blanks": []
+    },
+    {
+      "index": 29,
+      "audio": "audio/t2s2/029.mp3",
+      "start": 236.85,
+      "end": 241.03,
+      "text": "There's nothing like playing as part of a unit to accomplish a goal like winning a game or even a championship.",
+      "blanks": []
+    },
+    {
+      "index": 30,
+      "audio": "audio/t2s2/030.mp3",
+      "start": 241.89,
+      "end": 250.91,
+      "text": "He could try basketball since many of the courts are indoors now and it's a sport that could help him understand team spirit while cooperating with others.",
+      "blanks": [
+        {
+          "id": "t2s2-b026",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 113,
+          "charEnd": 124,
+          "answer": "team spirit",
+          "accepted": []
+        },
+        {
+          "id": "t2s2-b027",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 131,
+          "charEnd": 154,
+          "answer": "cooperating with others",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "audio": "audio/t2s2/031.mp3",
+      "start": 251.77,
+      "end": 255.21,
+      "text": "Maybe he could even join the school basketball team when he's ready.",
+      "blanks": []
+    },
+    {
+      "index": 32,
+      "audio": "audio/t2s2/032.mp3",
+      "start": 255.89,
+      "end": 257.79,
+      "text": "Oh, oh, what about volleyball?",
+      "blanks": []
+    },
+    {
+      "index": 33,
+      "audio": "audio/t2s2/033.mp3",
+      "start": 258.55,
+      "end": 264.89,
+      "text": "It's a team sport and they often have mixed-gender teams so he could socialize with both girls and boys.",
+      "blanks": []
+    },
+    {
+      "index": 34,
+      "audio": "audio/t2s2/034.mp3",
+      "start": 265.63,
+      "end": 272.59,
+      "text": "It's not as popular as some sports, which means he has better odds of possibly getting an athletic scholarship in the future.",
+      "blanks": [
+        {
+          "id": "t2s2-b028",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 55,
+          "charEnd": 66,
+          "answer": "better odds",
+          "accepted": []
+        },
+        {
+          "id": "t2s2-b029",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 90,
+          "charEnd": 110,
+          "answer": "athletic scholarship",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 35,
+      "audio": "audio/t2s2/035.mp3",
+      "start": 273.47,
+      "end": 277.71,
+      "text": "I also believe you were a beach volleyball athlete yourself not so long ago.",
+      "blanks": []
+    },
+    {
+      "index": 36,
+      "audio": "audio/t2s2/036.mp3",
+      "start": 278.45,
+      "end": 285.27,
+      "text": "As I've said many times before, beach volleyball and indoor volleyball are completely different.",
+      "blanks": [
+        {
+          "id": "t2s2-b030",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 53,
+          "charEnd": 70,
+          "answer": "indoor volleyball",
+          "accepted": []
+        },
+        {
+          "id": "t2s2-b031",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 75,
+          "charEnd": 95,
+          "answer": "completely different",
+          "accepted": []
+        }
+      ]
+    }
+  ]
+}

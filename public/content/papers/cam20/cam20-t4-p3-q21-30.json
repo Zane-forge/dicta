@@ -1,0 +1,305 @@
+{
+  "id": "cam20-t4-p3-q21-30",
+  "bookId": "cam20",
+  "bookNumber": 20,
+  "test": 4,
+  "part": 3,
+  "firstQuestion": 21,
+  "lastQuestion": 30,
+  "audio": "cam20/audio/cam20-t4-p3.mp3",
+  "durationSec": 472.69,
+  "blocks": [
+    {
+      "kind": "choice",
+      "firstQuestion": 21,
+      "lastQuestion": 24,
+      "instruction": "Choose TWO letters, A–E.",
+      "questions": [
+        {
+          "numbers": [
+            21,
+            22
+          ],
+          "selectCount": 2,
+          "prompt": "Which TWO benefits for children of learning to write did both students find surprising?",
+          "options": [
+            {
+              "key": "A",
+              "text": "improved fine motor skills"
+            },
+            {
+              "key": "B",
+              "text": "improved memory"
+            },
+            {
+              "key": "C",
+              "text": "improved concentration"
+            },
+            {
+              "key": "D",
+              "text": "improved imagination"
+            },
+            {
+              "key": "E",
+              "text": "improved spatial awareness"
+            }
+          ],
+          "answers": [
+            "C",
+            "E"
+          ],
+          "clipStart": 90.21,
+          "clipEnd": 126.39,
+          "transcript": "What's less obvious is how it helps develop their concentration [C] ... I never associated spatial awareness with handwriting either [E]",
+          "trapDetail": "'less obvious' = concentration (C); 'never associated either' = spatial awareness (E).",
+          "distractors": [],
+          "clips": [
+            {
+              "label": "答案 C",
+              "start": 90.21,
+              "end": 94.13
+            },
+            {
+              "label": "答案 E",
+              "start": 121.87,
+              "end": 126.39
+            }
+          ]
+        },
+        {
+          "numbers": [
+            23,
+            24
+          ],
+          "selectCount": 2,
+          "prompt": "For children with dyspraxia, which TWO problems with handwriting do the students think are easiest to correct?",
+          "options": [
+            {
+              "key": "A",
+              "text": "not spacing letters correctly"
+            },
+            {
+              "key": "B",
+              "text": "not writing in a straight line"
+            },
+            {
+              "key": "C",
+              "text": "applying too much pressure when writing"
+            },
+            {
+              "key": "D",
+              "text": "confusing letter shapes"
+            },
+            {
+              "key": "E",
+              "text": "writing very slowly"
+            }
+          ],
+          "answers": [
+            "A",
+            "C"
+          ],
+          "clipStart": 168.47,
+          "clipEnd": 202.19,
+          "transcript": "pens that lights up if you press too hard. That seems like a really simple solution [C] ... write each letter in a box and that trains them to space the letters correctly [A]",
+          "trapDetail": "'really simple solution' for pressing hard (C); simple grid paper to 'space letters correctly' (A).",
+          "distractors": [],
+          "clips": [
+            {
+              "label": "答案 C",
+              "start": 168.47,
+              "end": 176.85
+            },
+            {
+              "label": "答案 A",
+              "start": 191.75,
+              "end": 202.19
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "firstQuestion": 25,
+      "lastQuestion": 30,
+      "instruction": "Choose the correct letter, A, B or C.",
+      "questions": [
+        {
+          "numbers": [
+            25
+          ],
+          "selectCount": 1,
+          "prompt": "What does the woman say about using laptops to teach writing to children with dyslexia?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Children often lack motivation to learn that way"
+            },
+            {
+              "key": "B",
+              "text": "Children become fluent relatively quickly"
+            },
+            {
+              "key": "C",
+              "text": "Children react more positively if they make a mistake"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 289.31,
+          "clipEnd": 296.39,
+          "transcript": "it's not as frustrating for them if they get things wrong. On a keyboard, they can be more willing to have a go",
+          "trapDetail": "'not as frustrating if they get things wrong' = 'react more positively if they make a mistake' (C).",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            26
+          ],
+          "selectCount": 1,
+          "prompt": "When discussing whether to teach cursive or print writing, the woman thinks that",
+          "options": [
+            {
+              "key": "A",
+              "text": "cursive writing disadvantages a certain group of children"
+            },
+            {
+              "key": "B",
+              "text": "print writing is associated with lower academic performance"
+            },
+            {
+              "key": "C",
+              "text": "most teachers in the UK prefer a traditional approach to handwriting"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 318.65,
+          "clipEnd": 331.07,
+          "transcript": "cursive is more difficult to learn, especially for children with learning difficulties who find joining up letters really challenging",
+          "trapDetail": "'especially for children with learning difficulties... really challenging' = 'disadvantages a certain group of children' (A).",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            27
+          ],
+          "selectCount": 1,
+          "prompt": "According to the students, what impact does poor handwriting have on exam performance?",
+          "options": [
+            {
+              "key": "A",
+              "text": "There is evidence to suggest grades are affected by poor handwriting"
+            },
+            {
+              "key": "B",
+              "text": "Neat handwriting is less important now than it used to be"
+            },
+            {
+              "key": "C",
+              "text": "Candidates write more slowly and produce shorter answers"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 332.33,
+          "clipEnd": 341.15,
+          "transcript": "I was always worried that my poor handwriting affected my exam results, and now research shows that I was right to worry",
+          "trapDetail": "'research shows affected exam results' = 'evidence to suggest grades are affected' (A).",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            28
+          ],
+          "selectCount": 1,
+          "prompt": "What prediction does the man make about the future of handwriting?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Touch typing will be taught before writing by hand"
+            },
+            {
+              "key": "B",
+              "text": "Children will continue to learn to write by hand"
+            },
+            {
+              "key": "C",
+              "text": "People will dislike handwriting on digital devices"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 376.95,
+          "clipEnd": 383.25,
+          "transcript": "Anyway, teachers understand the value of handwriting. It's a basic life skill",
+          "trapDetail": "'basic life skill... can't see that changing' = 'Children will continue to learn to write by hand' (B).",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            29
+          ],
+          "selectCount": 1,
+          "prompt": "The woman is concerned that relying on digital devices has made it difficult for her to",
+          "options": [
+            {
+              "key": "A",
+              "text": "take detailed notes"
+            },
+            {
+              "key": "B",
+              "text": "spell and punctuate"
+            },
+            {
+              "key": "C",
+              "text": "read old documents"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 402.18,
+          "clipEnd": 408.44,
+          "transcript": "shocked by my awful spelling and the fact that my punctuation is really inconsistent",
+          "trapDetail": "'awful spelling and inconsistent punctuation' = 'spell and punctuate' (B).",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            30
+          ],
+          "selectCount": 1,
+          "prompt": "How do the students feel about their own handwriting?",
+          "options": [
+            {
+              "key": "A",
+              "text": "concerned they are unable to write quickly"
+            },
+            {
+              "key": "B",
+              "text": "embarrassed by comments made about it"
+            },
+            {
+              "key": "C",
+              "text": "regretful that they have lost the habit"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 425.08,
+          "clipEnd": 430.5,
+          "transcript": "Nobody I know would be able to identify my handwriting now. It's a shame",
+          "trapDetail": "'It's a shame' = 'regretful that they have lost the habit' (C).",
+          "distractors": []
+        }
+      ]
+    }
+  ]
+}

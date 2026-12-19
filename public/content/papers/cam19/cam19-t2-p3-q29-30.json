@@ -1,0 +1,80 @@
+{
+  "id": "cam19-t2-p3-q29-30",
+  "bookId": "cam19",
+  "bookNumber": 19,
+  "test": 2,
+  "part": 3,
+  "firstQuestion": 29,
+  "lastQuestion": 30,
+  "audio": "cam19/audio/cam19-t2-p3.mp3",
+  "durationSec": 410.78,
+  "blocks": [
+    {
+      "kind": "choice",
+      "firstQuestion": 29,
+      "lastQuestion": 30,
+      "instruction": "Choose the correct letter, A, B or C.",
+      "questions": [
+        {
+          "numbers": [
+            29
+          ],
+          "selectCount": 1,
+          "prompt": "Why did the project to make 'new' shoes out of old shoes fail?",
+          "options": [
+            {
+              "key": "A",
+              "text": "People believed the 'new' pairs of shoes were unhygienic."
+            },
+            {
+              "key": "B",
+              "text": "There were not enough good parts to use in the old shoes."
+            },
+            {
+              "key": "C",
+              "text": "The shoes in the ‘new’ pairs were not completely alike."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 363.45,
+          "clipEnd": 366.95,
+          "transcript": "It was because the pairs of shoes weren't identical",
+          "trapDetail": "'pairs weren't identical' = 'shoes in the new pairs were not completely alike' (C).",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            30
+          ],
+          "selectCount": 1,
+          "prompt": "Bella and Don agree that they can present their topic",
+          "options": [
+            {
+              "key": "A",
+              "text": "from a new angle."
+            },
+            {
+              "key": "B",
+              "text": "with relevant images."
+            },
+            {
+              "key": "C",
+              "text": "in a straightforward way."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 386.99,
+          "clipEnd": 394.13,
+          "transcript": "we can show that by taking a very different approach to it",
+          "trapDetail": "'taking a very different approach' = 'from a new angle' (A).",
+          "distractors": []
+        }
+      ]
+    }
+  ],
+  "audioStartSec": 351.45
+}

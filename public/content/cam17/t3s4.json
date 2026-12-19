@@ -1,0 +1,674 @@
+{
+  "id": "t3s4",
+  "test": 3,
+  "section": 4,
+  "title": "Hibernation",
+  "sentences": [
+    {
+      "index": 0,
+      "audio": "audio/t3s4/000.mp3",
+      "start": 69.86,
+      "end": 76.74,
+      "text": "Scientists believe that a majority of the earth's bird population migrate in some fashion or other.",
+      "blanks": [
+        {
+          "id": "t3s4-b001",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 26,
+          "charEnd": 34,
+          "answer": "majority",
+          "accepted": []
+        },
+        {
+          "id": "t3s4-b002",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 66,
+          "charEnd": 73,
+          "answer": "migrate",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "audio": "audio/t3s4/001.mp3",
+      "start": 76.74,
+      "end": 88.27,
+      "text": "Some travel seasonally for relatively short distances, such as birds that move from their winter habitats in lowlands to mountain tops for the summers.",
+      "blanks": [
+        {
+          "id": "t3s4-b003",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 38,
+          "charEnd": 53,
+          "answer": "short distances",
+          "accepted": []
+        },
+        {
+          "id": "t3s4-b004",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 90,
+          "charEnd": 105,
+          "answer": "winter habitats",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "audio": "audio/t3s4/002.mp3",
+      "start": 88.27,
+      "end": 98.71,
+      "text": "Others, like the Arctic Tern, travel more than 25,000 miles seasonally between the northern and southern poles.",
+      "blanks": []
+    },
+    {
+      "index": 3,
+      "audio": "audio/t3s4/003.mp3",
+      "start": 98.71,
+      "end": 104.52,
+      "text": "Bird migration has been studied over many centuries through a variety of observations.",
+      "blanks": [
+        {
+          "id": "t3s4-b005",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 0,
+          "charEnd": 14,
+          "answer": "Bird migration",
+          "accepted": []
+        },
+        {
+          "id": "t3s4-b006",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 73,
+          "charEnd": 85,
+          "answer": "observations",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "audio": "audio/t3s4/004.mp3",
+      "start": 104.52,
+      "end": 112.81,
+      "text": "But until relatively recently, where birds went to in the winter was considered something of a mystery.",
+      "blanks": []
+    },
+    {
+      "index": 5,
+      "audio": "audio/t3s4/005.mp3",
+      "start": 112.81,
+      "end": 123.28,
+      "text": "The lack of modern science and technology led to many theories that we now recognize as error-filled and even somewhat amusing.",
+      "blanks": [
+        {
+          "id": "t3s4-b007",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 19,
+          "charEnd": 41,
+          "answer": "science and technology",
+          "accepted": []
+        },
+        {
+          "id": "t3s4-b008",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 42,
+          "charEnd": 48,
+          "answer": "led to",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "audio": "audio/t3s4/006.mp3",
+      "start": 123.28,
+      "end": 137.47,
+      "text": "Take hibernation theory for example – two thousand years ago, it was commonly believed that when birds left an area, they went underwater to hibernate in the seas and oceans.",
+      "blanks": [
+        {
+          "id": "t3s4-b009",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 69,
+          "charEnd": 86,
+          "answer": "commonly believed",
+          "accepted": []
+        },
+        {
+          "id": "t3s4-b010",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 141,
+          "charEnd": 150,
+          "answer": "hibernate",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "audio": "audio/t3s4/007.mp3",
+      "start": 137.47,
+      "end": 149.26,
+      "text": "Another theory for the regular appearance and disappearance of birds was that they spend winter hidden in mud till the weather changed and food became abundant again.",
+      "blanks": [
+        {
+          "id": "t3s4-b011",
+          "kind": "keypoint",
+          "questionNo": 31,
+          "charStart": 106,
+          "charEnd": 109,
+          "answer": "mud",
+          "accepted": []
+        },
+        {
+          "id": "t3s4-b012",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 151,
+          "charEnd": 159,
+          "answer": "abundant",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "audio": "audio/t3s4/008.mp3",
+      "start": 149.26,
+      "end": 163.43,
+      "text": "The theory that some birds hibernate persisted until experiments were done on caged birds in the 1940s which demonstrated that birds have no hibernation instinct.",
+      "blanks": [
+        {
+          "id": "t3s4-b013",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 37,
+          "charEnd": 46,
+          "answer": "persisted",
+          "accepted": []
+        },
+        {
+          "id": "t3s4-b014",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 53,
+          "charEnd": 64,
+          "answer": "experiments",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "audio": "audio/t3s4/009.mp3",
+      "start": 163.43,
+      "end": 178.44,
+      "text": "One of the earliest naturalists and philosophers from ancient Greece was Aristotle who was the first writer to discuss the disappearance and reappearance of some bird species at certain times of year.",
+      "blanks": [
+        {
+          "id": "t3s4-b015",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 123,
+          "charEnd": 153,
+          "answer": "disappearance and reappearance",
+          "accepted": []
+        },
+        {
+          "id": "t3s4-b016",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 162,
+          "charEnd": 174,
+          "answer": "bird species",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "audio": "audio/t3s4/010.mp3",
+      "start": 178.44,
+      "end": 189.36,
+      "text": "He developed the theory of transmutation, the seasonal change of one species into another, by observing redstarts and robins.",
+      "blanks": [
+        {
+          "id": "t3s4-b017",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 46,
+          "charEnd": 61,
+          "answer": "seasonal change",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "audio": "audio/t3s4/011.mp3",
+      "start": 189.36,
+      "end": 204.92,
+      "text": "He observed that in the autumn, small birds called 'redstarts' began to lose their feathers, which convinced Aristotle that they changed into robins for the winter, and back into redstarts in the summer.",
+      "blanks": [
+        {
+          "id": "t3s4-b018",
+          "kind": "keypoint",
+          "questionNo": 32,
+          "charStart": 83,
+          "charEnd": 91,
+          "answer": "feathers",
+          "accepted": [
+            "feather"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "audio": "audio/t3s4/012.mp3",
+      "start": 204.92,
+      "end": 219.24,
+      "text": "These assumptions are understandable given that this pair of species are similar in shape, but are a classic example of an incorrect interpretation based on correct observations.",
+      "blanks": [
+        {
+          "id": "t3s4-b019",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 6,
+          "charEnd": 17,
+          "answer": "assumptions",
+          "accepted": []
+        },
+        {
+          "id": "t3s4-b020",
+          "kind": "keypoint",
+          "questionNo": 33,
+          "charStart": 84,
+          "charEnd": 89,
+          "answer": "shape",
+          "accepted": []
+        },
+        {
+          "id": "t3s4-b021",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 101,
+          "charEnd": 116,
+          "answer": "classic example",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "audio": "audio/t3s4/013.mp3",
+      "start": 219.24,
+      "end": 235.4,
+      "text": "The most bizarre theory was put forward by an English amateur scientist, Charles Morton, in the seventeenth century.",
+      "blanks": [
+        {
+          "id": "t3s4-b022",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 28,
+          "charEnd": 39,
+          "answer": "put forward",
+          "accepted": []
+        },
+        {
+          "id": "t3s4-b023",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 54,
+          "charEnd": 71,
+          "answer": "amateur scientist",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "audio": "audio/t3s4/014.mp3",
+      "start": 235.4,
+      "end": 236.08,
+      "text": "He wrote a surprisingly well-regarded paper claiming that birds migrate to the moon and back every year.",
+      "blanks": [
+        {
+          "id": "t3s4-b024",
+          "kind": "keypoint",
+          "questionNo": 34,
+          "charStart": 79,
+          "charEnd": 83,
+          "answer": "moon",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "audio": "audio/t3s4/015.mp3",
+      "start": 236.08,
+      "end": 246.25,
+      "text": "He came to this conclusion as the only logical explanation for the total disappearance of some species.",
+      "blanks": [
+        {
+          "id": "t3s4-b025",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 39,
+          "charEnd": 58,
+          "answer": "logical explanation",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "audio": "audio/t3s4/016.mp3",
+      "start": 246.25,
+      "end": 258.89,
+      "text": "One of the key moments in the development of migration theory came in 1822 when a white stork was shot in Germany.",
+      "blanks": []
+    },
+    {
+      "index": 17,
+      "audio": "audio/t3s4/017.mp3",
+      "start": 258.89,
+      "end": 274.04,
+      "text": "This particular stork made history because of the long spear in its neck which incredibly had not killed it – everyone immediately realised this spear was definitely not European.",
+      "blanks": [
+        {
+          "id": "t3s4-b026",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 22,
+          "charEnd": 34,
+          "answer": "made history",
+          "accepted": []
+        },
+        {
+          "id": "t3s4-b027",
+          "kind": "keypoint",
+          "questionNo": 35,
+          "charStart": 68,
+          "charEnd": 72,
+          "answer": "neck",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "audio": "audio/t3s4/018.mp3",
+      "start": 274.04,
+      "end": 278.79,
+      "text": "It turned out to be a spear from a tribe in Central Africa.",
+      "blanks": [
+        {
+          "id": "t3s4-b028",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 3,
+          "charEnd": 13,
+          "answer": "turned out",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "audio": "audio/t3s4/019.mp3",
+      "start": 278.79,
+      "end": 290.74,
+      "text": "This was a truly defining moment in the history of ornithology because it was the first evidence that storks spend their winters in sub-Saharan Africa.",
+      "blanks": [
+        {
+          "id": "t3s4-b029",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 17,
+          "charEnd": 32,
+          "answer": "defining moment",
+          "accepted": []
+        },
+        {
+          "id": "t3s4-b030",
+          "kind": "keypoint",
+          "questionNo": 36,
+          "charStart": 88,
+          "charEnd": 96,
+          "answer": "evidence",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "audio": "audio/t3s4/020.mp3",
+      "start": 290.74,
+      "end": 299.98,
+      "text": "You can still see the 'arrow stork' in the Zoological Collection of the University of Rostock in Germany.",
+      "blanks": []
+    },
+    {
+      "index": 21,
+      "audio": "audio/t3s4/021.mp3",
+      "start": 299.98,
+      "end": 315.35,
+      "text": "People gradually became aware that European birds moved south in autumn and north in summer but didn't know much about it until the practice of catching birds and putting rings on their legs became established.",
+      "blanks": [
+        {
+          "id": "t3s4-b031",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 17,
+          "charEnd": 29,
+          "answer": "became aware",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "audio": "audio/t3s4/022.mp3",
+      "start": 315.35,
+      "end": 325.24,
+      "text": "Before this, very little information was available about the actual destinations of particular species and how they travelled there.",
+      "blanks": [
+        {
+          "id": "t3s4-b032",
+          "kind": "keypoint",
+          "questionNo": 37,
+          "charStart": 68,
+          "charEnd": 80,
+          "answer": "destinations",
+          "accepted": [
+            "destination"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "audio": "audio/t3s4/023.mp3",
+      "start": 325.24,
+      "end": 334.4,
+      "text": "People speculated that larger birds provided a kind of taxi service for smaller birds by carrying them on their backs.",
+      "blanks": [
+        {
+          "id": "t3s4-b033",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 7,
+          "charEnd": 17,
+          "answer": "speculated",
+          "accepted": []
+        },
+        {
+          "id": "t3s4-b034",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 55,
+          "charEnd": 67,
+          "answer": "taxi service",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "audio": "audio/t3s4/024.mp3",
+      "start": 334.4,
+      "end": 344.24,
+      "text": "This idea came about because it seemed impossible that small birds weighing only a few grams could fly over vast oceans.",
+      "blanks": [
+        {
+          "id": "t3s4-b035",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 10,
+          "charEnd": 20,
+          "answer": "came about",
+          "accepted": []
+        },
+        {
+          "id": "t3s4-b036",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 67,
+          "charEnd": 75,
+          "answer": "weighing",
+          "accepted": []
+        },
+        {
+          "id": "t3s4-b037",
+          "kind": "keypoint",
+          "questionNo": 38,
+          "charStart": 113,
+          "charEnd": 119,
+          "answer": "oceans",
+          "accepted": [
+            "ocean"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "audio": "audio/t3s4/025.mp3",
+      "start": 344.24,
+      "end": 354.03,
+      "text": "This idea was supported by observations of bird behaviour such as the harassment of larger birds by smaller birds.",
+      "blanks": [
+        {
+          "id": "t3s4-b038",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 43,
+          "charEnd": 57,
+          "answer": "bird behaviour",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "audio": "audio/t3s4/026.mp3",
+      "start": 354.03,
+      "end": 364.77,
+      "text": "The development of bird ringing, by a Danish schoolteacher, Hans Christian Cornelius Mortensen, made many discoveries possible.",
+      "blanks": []
+    },
+    {
+      "index": 27,
+      "audio": "audio/t3s4/027.mp3",
+      "start": 364.77,
+      "end": 378.32,
+      "text": "This is still common practice today and relies upon what is known as 'recovery' – this is when ringed birds are found dead in the place they have migrated to, and identified.",
+      "blanks": [
+        {
+          "id": "t3s4-b039",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 14,
+          "charEnd": 29,
+          "answer": "common practice",
+          "accepted": []
+        },
+        {
+          "id": "t3s4-b040",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 40,
+          "charEnd": 51,
+          "answer": "relies upon",
+          "accepted": []
+        },
+        {
+          "id": "t3s4-b041",
+          "kind": "keypoint",
+          "questionNo": 39,
+          "charStart": 70,
+          "charEnd": 78,
+          "answer": "recovery",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "audio": "audio/t3s4/028.mp3",
+      "start": 378.32,
+      "end": 390.28,
+      "text": "Huge amounts of data were gathered in the early part of the twentieth century and for the first time in history people understood where birds actually went to in winter.",
+      "blanks": [
+        {
+          "id": "t3s4-b042",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 5,
+          "charEnd": 20,
+          "answer": "amounts of data",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "audio": "audio/t3s4/029.mp3",
+      "start": 390.28,
+      "end": 398.58,
+      "text": "In 1931, an atlas was published showing where the most common species of European birds migrated to.",
+      "blanks": [
+        {
+          "id": "t3s4-b043",
+          "kind": "keypoint",
+          "questionNo": 40,
+          "charStart": 12,
+          "charEnd": 17,
+          "answer": "atlas",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "audio": "audio/t3s4/030.mp3",
+      "start": 398.58,
+      "end": 401.54,
+      "text": "More recent theories about bird migration …",
+      "blanks": []
+    }
+  ]
+}

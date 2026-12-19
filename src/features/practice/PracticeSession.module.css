@@ -1,0 +1,86 @@
+.shell {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  padding: var(--page-pad-y) var(--page-pad-x) var(--space-lg);
+}
+
+.top {
+  flex: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-md);
+}
+
+.heading,
+.count,
+.notice,
+.playing,
+.audioError p {
+  margin: 0;
+}
+
+.heading {
+  min-width: 0;
+  font-size: var(--font-ui);
+  font-weight: 600;
+}
+
+.count {
+  flex: none;
+  color: var(--text-secondary);
+  font-size: var(--font-ui);
+  font-variant-numeric: tabular-nums;
+}
+
+.notice {
+  padding-top: var(--space-xs);
+  text-align: center;
+  color: var(--status-warn);
+  font-size: var(--font-meta);
+}
+
+.playing {
+  color: var(--text-muted);
+  font-size: var(--font-body);
+}
+
+.audioError {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-sm);
+  color: var(--text-primary);
+  font-size: var(--font-body);
+}
+
+.column {
+  flex: 1;
+  align-self: stretch;
+  min-height: 0;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: safe center;
+  gap: var(--space-md);
+}
+
+.sentenceSlot {
+  flex: 0 1 auto;
+  align-self: stretch;
+  width: 100%;
+}
+
+/* 重做本句贴着句子切换时，琉璃会在两颗按钮中间熔出一块。这排留在句子外面，并留出间距。 */
+.actions {
+  flex: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-sm);
+  padding-bottom: var(--space-lg);
+}
+

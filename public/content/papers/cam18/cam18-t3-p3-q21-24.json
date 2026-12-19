@@ -1,0 +1,123 @@
+{
+  "id": "cam18-t3-p3-q21-24",
+  "bookId": "cam18",
+  "bookNumber": 18,
+  "test": 3,
+  "part": 3,
+  "firstQuestion": 21,
+  "lastQuestion": 24,
+  "audio": "cam18/audio/cam18-t3-p3.mp3",
+  "durationSec": 355.22,
+  "blocks": [
+    {
+      "kind": "choice",
+      "firstQuestion": 21,
+      "lastQuestion": 24,
+      "instruction": "Choose TWO letters, A–E.",
+      "questions": [
+        {
+          "numbers": [
+            21,
+            22
+          ],
+          "selectCount": 2,
+          "prompt": "Which TWO opinions about the Luddites do the students express?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Their actions were ineffective."
+            },
+            {
+              "key": "B",
+              "text": "They are still influential today."
+            },
+            {
+              "key": "C",
+              "text": "They have received unfair criticism."
+            },
+            {
+              "key": "D",
+              "text": "They were proved right."
+            },
+            {
+              "key": "E",
+              "text": "Their attitude is understandable."
+            }
+          ],
+          "answers": [
+            "A",
+            "E"
+          ],
+          "clipStart": 75.79,
+          "clipEnd": 91.55,
+          "transcript": "ultimately, they didn't achieve anything [A] ... I can see why the Luddites felt so threatened [E]",
+          "trapDetail": "'didn't achieve anything' = ineffective (A); 'can see why they felt threatened' = understandable (E).",
+          "distractors": [],
+          "clips": [
+            {
+              "label": "答案 A",
+              "start": 75.79,
+              "end": 79.37
+            },
+            {
+              "label": "答案 E",
+              "start": 88.93,
+              "end": 91.55
+            }
+          ]
+        },
+        {
+          "numbers": [
+            23,
+            24
+          ],
+          "selectCount": 2,
+          "prompt": "Which TWO predictions about the future of work are the students doubtful about?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Work will be more rewarding."
+            },
+            {
+              "key": "B",
+              "text": "Unemployment will fall."
+            },
+            {
+              "key": "C",
+              "text": "People will want to delay retiring."
+            },
+            {
+              "key": "D",
+              "text": "Working hours will be shorter."
+            },
+            {
+              "key": "E",
+              "text": "People will change jobs more frequently."
+            }
+          ],
+          "answers": [
+            "B",
+            "D"
+          ],
+          "clipStart": 112.24,
+          "clipEnd": 127.42,
+          "transcript": "spending longer than ever at work [D] ... what about lower unemployment? I'm not so sure about that [B]",
+          "trapDetail": "'spending longer at work' casts doubt on shorter hours (D); 'not sure about lower unemployment' (B).",
+          "distractors": [],
+          "clips": [
+            {
+              "label": "答案 D",
+              "start": 112.24,
+              "end": 121.32
+            },
+            {
+              "label": "答案 B",
+              "start": 123.32,
+              "end": 127.42
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

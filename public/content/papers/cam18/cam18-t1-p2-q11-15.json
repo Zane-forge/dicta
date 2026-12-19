@@ -1,0 +1,167 @@
+{
+  "id": "cam18-t1-p2-q11-15",
+  "bookId": "cam18",
+  "bookNumber": 18,
+  "test": 1,
+  "part": 2,
+  "firstQuestion": 11,
+  "lastQuestion": 15,
+  "audio": "cam18/audio/cam18-t1-p2.mp3",
+  "durationSec": 398.05,
+  "blocks": [
+    {
+      "kind": "choice",
+      "firstQuestion": 11,
+      "lastQuestion": 13,
+      "instruction": "Choose the correct letter, A, B or C.",
+      "questions": [
+        {
+          "numbers": [
+            11
+          ],
+          "selectCount": 1,
+          "prompt": "Why does the speaker apologise about the seats?",
+          "options": [
+            {
+              "key": "A",
+              "text": "They are too small."
+            },
+            {
+              "key": "B",
+              "text": "There are not enough of them."
+            },
+            {
+              "key": "C",
+              "text": "Some of them are very close together."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 81.09,
+          "clipEnd": 94.53,
+          "transcript": "brought in extra seats so that no one has to stand, but it does mean that the people at the back of the room may be a bit squashed",
+          "trapDetail": "'people at back a bit squashed' = 'Some of them are very close together' (C).",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            12
+          ],
+          "selectCount": 1,
+          "prompt": "What does the speaker say about the age of volunteers?",
+          "options": [
+            {
+              "key": "A",
+              "text": "The age of volunteers is less important than other factors."
+            },
+            {
+              "key": "B",
+              "text": "Young volunteers are less reliable than older ones."
+            },
+            {
+              "key": "C",
+              "text": "Most volunteers are about 60 years old."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 110.91,
+          "clipEnd": 120.33,
+          "transcript": "Other considerations, such as reliability, are crucial in voluntary work and age isn't related to these",
+          "trapDetail": "'age isn't related to crucial considerations like reliability' = 'age is less important than other factors' (A).",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            13
+          ],
+          "selectCount": 1,
+          "prompt": "What does the speaker say about training?",
+          "options": [
+            {
+              "key": "A",
+              "text": "It is continuous."
+            },
+            {
+              "key": "B",
+              "text": "It is conducted by a manager."
+            },
+            {
+              "key": "C",
+              "text": "It takes place online."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 129.93,
+          "clipEnd": 138.99,
+          "transcript": "training doesn't end when you start working for us - it takes place before, during and after periods of work",
+          "trapDetail": "'takes place before, during and after work' = 'It is continuous' (A).",
+          "distractors": []
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "firstQuestion": 14,
+      "lastQuestion": 15,
+      "instruction": "Choose TWO letters, A–E.",
+      "questions": [
+        {
+          "numbers": [
+            14,
+            15
+          ],
+          "selectCount": 2,
+          "prompt": "Which TWO issues does the speaker ask the audience to consider before they apply to be volunteers?",
+          "options": [
+            {
+              "key": "A",
+              "text": "their financial situation"
+            },
+            {
+              "key": "B",
+              "text": "their level of commitment"
+            },
+            {
+              "key": "C",
+              "text": "their work experience"
+            },
+            {
+              "key": "D",
+              "text": "their ambition"
+            },
+            {
+              "key": "E",
+              "text": "their availability"
+            }
+          ],
+          "answers": [
+            "B",
+            "E"
+          ],
+          "clipStart": 190.17,
+          "clipEnd": 280.6,
+          "transcript": "What we value is dedication [B] ... it is critical that you have enough hours in the day [E]",
+          "trapDetail": "'dedication' = level of commitment (B); 'enough hours in the day' = availability (E).",
+          "distractors": [],
+          "clips": [
+            {
+              "label": "答案 B",
+              "start": 190.17,
+              "end": 192.59
+            },
+            {
+              "label": "答案 E",
+              "start": 254.13,
+              "end": 280.6
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

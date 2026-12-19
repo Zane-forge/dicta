@@ -1,0 +1,64 @@
+.hit {
+  padding-block: var(--space-xs);
+}
+
+.track {
+  display: flex;
+  width: 100%;
+  height: var(--progress-thickness);
+  gap: var(--progress-gap);
+  overflow: hidden;
+  border-radius: var(--radius-pill);
+  background: var(--progress-track);
+  box-shadow: var(--glass-inset);
+  transform-origin: center;
+  transition: transform var(--motion-normal) var(--ease-spring);
+}
+
+.hit:hover .track {
+  transform: scaleY(var(--progress-hover-scale));
+}
+
+.segment {
+  flex: 1 1 0;
+  min-width: 0;
+  background: transparent;
+  transition: background-color var(--motion-normal) var(--ease-out);
+}
+
+.submitted {
+  background: var(--progress-fill);
+}
+
+.skipped {
+  background: var(--progress-fill-soft);
+}
+
+.fill {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: var(--progress-fill);
+  transition: width var(--motion-normal) var(--ease-out);
+}
+
+:global(html[data-visual="minimal"]) .track {
+  box-shadow: var(--shadow-inset-thin);
+  transition: none;
+}
+
+:global(html[data-visual="minimal"]) .hit:hover .track {
+  transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .track,
+  .segment,
+  .fill {
+    transition: none;
+  }
+
+  .hit:hover .track {
+    transform: none;
+  }
+}

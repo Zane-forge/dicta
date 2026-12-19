@@ -1,0 +1,492 @@
+{
+  "id": "t2s2",
+  "test": 2,
+  "section": 2,
+  "title": "Section B · 长对话",
+  "sentences": [
+    {
+      "index": 0,
+      "audio": "audio/t2s2/000.mp3",
+      "start": 2.76,
+      "end": 5.12,
+      "text": "Good afternoon, Theatre Bookings International.",
+      "blanks": []
+    },
+    {
+      "index": 1,
+      "audio": "audio/t2s2/001.mp3",
+      "start": 5.88,
+      "end": 6.54,
+      "text": "My name's Philip.",
+      "blanks": []
+    },
+    {
+      "index": 2,
+      "audio": "audio/t2s2/002.mp3",
+      "start": 7.1,
+      "end": 8.18,
+      "text": "How may I help you today?",
+      "blanks": []
+    },
+    {
+      "index": 3,
+      "audio": "audio/t2s2/003.mp3",
+      "start": 8.8,
+      "end": 9.82,
+      "text": "Oh, good afternoon.",
+      "blanks": []
+    },
+    {
+      "index": 4,
+      "audio": "audio/t2s2/004.mp3",
+      "start": 10.59,
+      "end": 11.66,
+      "text": "My name's Helen.",
+      "blanks": []
+    },
+    {
+      "index": 5,
+      "audio": "audio/t2s2/005.mp3",
+      "start": 11.66,
+      "end": 21.6,
+      "text": "I've been trying to book tickets for the musical Cats in London on the evening of May the 28th, but I can't get the computer to accept my card payment.",
+      "blanks": [
+        {
+          "id": "t2s2-b002",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 20,
+          "charEnd": 32,
+          "answer": "book tickets",
+          "accepted": []
+        },
+        {
+          "id": "t2s2-b001",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 138,
+          "charEnd": 150,
+          "answer": "card payment",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "audio": "audio/t2s2/006.mp3",
+      "start": 21.9,
+      "end": 25.72,
+      "text": "I've tried three times, but it just doesn't want to take it.",
+      "blanks": []
+    },
+    {
+      "index": 7,
+      "audio": "audio/t2s2/007.mp3",
+      "start": 25.72,
+      "end": 27.18,
+      "text": "That's OK, madam.",
+      "blanks": []
+    },
+    {
+      "index": 8,
+      "audio": "audio/t2s2/008.mp3",
+      "start": 27.18,
+      "end": 31.66,
+      "text": "I can book it and take the payment over the phone if that's not a problem for you.",
+      "blanks": [
+        {
+          "id": "t2s2-b003",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 35,
+          "charEnd": 49,
+          "answer": "over the phone",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "audio": "audio/t2s2/009.mp3",
+      "start": 31.66,
+      "end": 32.94,
+      "text": "That would be wonderful.",
+      "blanks": []
+    },
+    {
+      "index": 10,
+      "audio": "audio/t2s2/010.mp3",
+      "start": 33.14,
+      "end": 35.04,
+      "text": "I'm not very good with computers.",
+      "blanks": []
+    },
+    {
+      "index": 11,
+      "audio": "audio/t2s2/011.mp3",
+      "start": 35.04,
+      "end": 45.3,
+      "text": "My husband usually does all of these things, but he is in Italy on a business trip until next Thursday, and I know how quickly these things can sell out.",
+      "blanks": [
+        {
+          "id": "t2s2-b004",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 69,
+          "charEnd": 82,
+          "answer": "business trip",
+          "accepted": []
+        },
+        {
+          "id": "t2s2-b005",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 144,
+          "charEnd": 152,
+          "answer": "sell out",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "audio": "audio/t2s2/012.mp3",
+      "start": 45.56,
+      "end": 46.92,
+      "text": "They do indeed, madam.",
+      "blanks": []
+    },
+    {
+      "index": 13,
+      "audio": "audio/t2s2/013.mp3",
+      "start": 47.72,
+      "end": 54.8,
+      "text": "Firstly, can you confirm that it's the performance of Cats on May the 28th at the Lion Theatre in London at 7:30 pm?",
+      "blanks": [
+        {
+          "id": "t2s2-b006",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 39,
+          "charEnd": 50,
+          "answer": "performance",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "audio": "audio/t2s2/014.mp3",
+      "start": 56.0,
+      "end": 61.24,
+      "text": "Yes, that's the one, and I will need two tickets please, not too close to the front.",
+      "blanks": []
+    },
+    {
+      "index": 15,
+      "audio": "audio/t2s2/015.mp3",
+      "start": 61.24,
+      "end": 65.6,
+      "text": "Actually, all the tickets at the front are already sold out anyway.",
+      "blanks": [
+        {
+          "id": "t2s2-b007",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 51,
+          "charEnd": 59,
+          "answer": "sold out",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "audio": "audio/t2s2/016.mp3",
+      "start": 65.98,
+      "end": 68.88,
+      "text": "But I can offer you two upstairs near the middle.",
+      "blanks": []
+    },
+    {
+      "index": 17,
+      "audio": "audio/t2s2/017.mp3",
+      "start": 69.66,
+      "end": 71.8,
+      "text": "I assume that you don't want to be too high up.",
+      "blanks": [
+        {
+          "id": "t2s2-b008",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 2,
+          "charEnd": 8,
+          "answer": "assume",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "audio": "audio/t2s2/018.mp3",
+      "start": 72.2,
+      "end": 73.22,
+      "text": "Oh, my goodness, no.",
+      "blanks": []
+    },
+    {
+      "index": 19,
+      "audio": "audio/t2s2/019.mp3",
+      "start": 73.64,
+      "end": 78.44,
+      "text": "I'm scared of heights, and you can never see anything if you are too high up anyway.",
+      "blanks": [
+        {
+          "id": "t2s2-b009",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 4,
+          "charEnd": 21,
+          "answer": "scared of heights",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "audio": "audio/t2s2/020.mp3",
+      "start": 78.92,
+      "end": 80.14,
+      "text": "No problem, madam.",
+      "blanks": []
+    },
+    {
+      "index": 21,
+      "audio": "audio/t2s2/021.mp3",
+      "start": 80.68,
+      "end": 88.32,
+      "text": "I'll reserve those for you now, and all we need after that is the details of your card number and your full name, and then we are done.",
+      "blanks": [
+        {
+          "id": "t2s2-b010",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 5,
+          "charEnd": 12,
+          "answer": "reserve",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "audio": "audio/t2s2/022.mp3",
+      "start": 176.06,
+      "end": 179.9,
+      "text": "Hi, John, why haven't you answered my text messages lately?",
+      "blanks": [
+        {
+          "id": "t2s2-b011",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 38,
+          "charEnd": 51,
+          "answer": "text messages",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "audio": "audio/t2s2/023.mp3",
+      "start": 180.74,
+      "end": 183.18,
+      "text": "Oh, I didn't know you had sent any.",
+      "blanks": []
+    },
+    {
+      "index": 24,
+      "audio": "audio/t2s2/024.mp3",
+      "start": 184.18,
+      "end": 188.78,
+      "text": "I turned off my phone almost a week ago and haven't turned it back on since then.",
+      "blanks": [
+        {
+          "id": "t2s2-b012",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 2,
+          "charEnd": 12,
+          "answer": "turned off",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "audio": "audio/t2s2/025.mp3",
+      "start": 189.46,
+      "end": 194.42,
+      "text": "Why would you do something like that, when our phones make our lives so much more convenient?",
+      "blanks": [
+        {
+          "id": "t2s2-b013",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 82,
+          "charEnd": 92,
+          "answer": "convenient",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "audio": "audio/t2s2/026.mp3",
+      "start": 194.42,
+      "end": 200.84,
+      "text": "Well, I downloaded an APP that recorded how much time I spent on my phone.",
+      "blanks": [
+        {
+          "id": "t2s2-b014",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 8,
+          "charEnd": 18,
+          "answer": "downloaded",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "audio": "audio/t2s2/027.mp3",
+      "start": 201.16,
+      "end": 211.18,
+      "text": "And I was shocked to realize I was using my phone an average of 8 hours a day, and on my worst day, I used it for 12 hours.",
+      "blanks": [
+        {
+          "id": "t2s2-b015",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 53,
+          "charEnd": 60,
+          "answer": "average",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "audio": "audio/t2s2/028.mp3",
+      "start": 211.86,
+      "end": 214.22,
+      "text": "Were you addicted to mobile phone games?",
+      "blanks": [
+        {
+          "id": "t2s2-b016",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 9,
+          "charEnd": 20,
+          "answer": "addicted to",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "audio": "audio/t2s2/029.mp3",
+      "start": 214.88,
+      "end": 219.5,
+      "text": "I had a friend who was, and he sometimes played them all day and into the night.",
+      "blanks": []
+    },
+    {
+      "index": 30,
+      "audio": "audio/t2s2/030.mp3",
+      "start": 219.5,
+      "end": 228.48,
+      "text": "No, my problem was I was spending too much time on social media, messaging friends and commenting on other people's posts.",
+      "blanks": [
+        {
+          "id": "t2s2-b017",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 51,
+          "charEnd": 63,
+          "answer": "social media",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "audio": "audio/t2s2/031.mp3",
+      "start": 229.38,
+      "end": 234.84,
+      "text": "I do all of that too, as well as shopping online and paying for everything with my phone.",
+      "blanks": []
+    },
+    {
+      "index": 32,
+      "audio": "audio/t2s2/032.mp3",
+      "start": 235.66,
+      "end": 239.74,
+      "text": "That is really why I don't see how anyone could live without a mobile phone.",
+      "blanks": []
+    },
+    {
+      "index": 33,
+      "audio": "audio/t2s2/033.mp3",
+      "start": 240.56,
+      "end": 243.54,
+      "text": "How do you buy things or communicate with your friends?",
+      "blanks": []
+    },
+    {
+      "index": 34,
+      "audio": "audio/t2s2/034.mp3",
+      "start": 244.14,
+      "end": 249.08,
+      "text": "Since I stopped using my phone, I go to physical stores and pay in cash.",
+      "blanks": [
+        {
+          "id": "t2s2-b018",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 60,
+          "charEnd": 71,
+          "answer": "pay in cash",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 35,
+      "audio": "audio/t2s2/035.mp3",
+      "start": 249.72,
+      "end": 252.82,
+      "text": "I've actually met friends for meals at cafés and restaurants.",
+      "blanks": []
+    },
+    {
+      "index": 36,
+      "audio": "audio/t2s2/036.mp3",
+      "start": 253.6,
+      "end": 263.12,
+      "text": "That's great for you, but my friends and family don't live in this city, so we can't see each other often, and I don't have any choice but to chat with them online.",
+      "blanks": [
+        {
+          "id": "t2s2-b019",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 142,
+          "charEnd": 146,
+          "answer": "chat",
+          "accepted": []
+        }
+      ]
+    }
+  ]
+}

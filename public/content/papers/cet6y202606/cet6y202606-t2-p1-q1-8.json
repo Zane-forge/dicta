@@ -1,0 +1,420 @@
+{
+  "id": "cet6y202606-t2-p1-q1-8",
+  "bookId": "cet6y202606",
+  "bookNumber": 202606,
+  "exam": "cet6",
+  "year": 2026,
+  "month": 6,
+  "variant": 2,
+  "materialType": "conversation",
+  "test": 2,
+  "part": 1,
+  "firstQuestion": 1,
+  "lastQuestion": 8,
+  "audio": "cet6y202606/audio/cet6y202606-t2-p1.mp3",
+  "durationSec": 384.51,
+  "blocks": [
+    {
+      "kind": "choice",
+      "firstQuestion": 1,
+      "lastQuestion": 4,
+      "instruction": "Conversation 1 · Questions 1–4",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 0,
+        "end": 185.13
+      },
+      "questions": [
+        {
+          "numbers": [
+            1
+          ],
+          "selectCount": 1,
+          "prompt": "What is the man planning to do?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Celebrate his 10th wedding anniversary."
+            },
+            {
+              "key": "B",
+              "text": "Celebrate his promotion in Barcelona."
+            },
+            {
+              "key": "C",
+              "text": "Give his wife a pleasant surprise."
+            },
+            {
+              "key": "D",
+              "text": "Ask for leave to visit Barcelona."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 5.4,
+          "clipEnd": 17.15,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 5.4,
+              "end": 17.15
+            }
+          ],
+          "transcript": "It's my 10th wedding anniversary next week, and I promised Jane that I would book a city break for us, as I have annual leave to take, and it would be nice to celebrate somewhere warm.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202606",
+              "sectionId": "t2s1",
+              "sentenceIndex": 2
+            }
+          ]
+        },
+        {
+          "numbers": [
+            2
+          ],
+          "selectCount": 1,
+          "prompt": "Why is the man starting to feel a bit frantic?",
+          "options": [
+            {
+              "key": "A",
+              "text": "He is unable to find some inexpensive accommodation."
+            },
+            {
+              "key": "B",
+              "text": "There are few warm places to go at this time of the year."
+            },
+            {
+              "key": "C",
+              "text": "There is so much for him to do before going on vacation."
+            },
+            {
+              "key": "D",
+              "text": "He is afraid Barcelona may not be so fabulous as expected."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 36.01,
+          "clipEnd": 49.01,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 36.01,
+              "end": 49.01
+            }
+          ],
+          "transcript": "Everything is either wildly expensive or already fully booked.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202606",
+              "sectionId": "t2s1",
+              "sentenceIndex": 11
+            }
+          ]
+        },
+        {
+          "numbers": [
+            3
+          ],
+          "selectCount": 1,
+          "prompt": "What does the woman suggest the man do?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Rent a car to drive into the city and scenic spots so as to save the expenses on transportation."
+            },
+            {
+              "key": "B",
+              "text": "Spend a couple of nights in a glamorous hotel and the rest of the week in inexpensive places."
+            },
+            {
+              "key": "C",
+              "text": "Find all-inclusive accommodation to eliminate the need to pay for food and drinks."
+            },
+            {
+              "key": "D",
+              "text": "Stay in a hotel away from the coast where the accommodation is less expensive."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 46.94,
+          "clipEnd": 63.73,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 46.94,
+              "end": 63.73
+            }
+          ],
+          "transcript": "Well, if you are going for a whole week, why don't you do a couple of nights in somewhere really glamorous, and then do the rest of the week a bit further up the coast, where the accommodation is cheaper, and that will offset the cost of the expensive place?",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202606",
+              "sectionId": "t2s1",
+              "sentenceIndex": 13
+            }
+          ]
+        },
+        {
+          "numbers": [
+            4
+          ],
+          "selectCount": 1,
+          "prompt": "What does the man say about his wife Jane?",
+          "options": [
+            {
+              "key": "A",
+              "text": "She is sure to like the cathedral."
+            },
+            {
+              "key": "B",
+              "text": "She is a romantic at heart."
+            },
+            {
+              "key": "C",
+              "text": "She is no good at logistics."
+            },
+            {
+              "key": "D",
+              "text": "She is scared of heights."
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "clipStart": 91.06,
+          "clipEnd": 105.09,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 91.06,
+              "end": 105.09
+            }
+          ],
+          "transcript": "Considering Jane is terrified of heights, I think if I tried to make her do that, I would come back divorced.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202606",
+              "sectionId": "t2s1",
+              "sentenceIndex": 22
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "firstQuestion": 5,
+      "lastQuestion": 8,
+      "instruction": "Conversation 2 · Questions 5–8",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 185.13,
+        "end": 384.51
+      },
+      "questions": [
+        {
+          "numbers": [
+            5
+          ],
+          "selectCount": 1,
+          "prompt": "What do we learn about the speakers?",
+          "options": [
+            {
+              "key": "A",
+              "text": "They often share each other's experiences."
+            },
+            {
+              "key": "B",
+              "text": "They enjoy interacting with patients."
+            },
+            {
+              "key": "C",
+              "text": "They always do things tricky."
+            },
+            {
+              "key": "D",
+              "text": "They are both pharmacists."
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "clipStart": 189.07,
+          "clipEnd": 204.29,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 189.07,
+              "end": 204.29
+            }
+          ],
+          "transcript": "Same here, although I did have an interesting case come in this morning.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202606",
+              "sectionId": "t2s1",
+              "sentenceIndex": 29
+            }
+          ]
+        },
+        {
+          "numbers": [
+            6
+          ],
+          "selectCount": 1,
+          "prompt": "What does the woman say about an interesting case she had?",
+          "options": [
+            {
+              "key": "A",
+              "text": "The doctor ended up admitting his mistake."
+            },
+            {
+              "key": "B",
+              "text": "The patient consulted another doctor."
+            },
+            {
+              "key": "C",
+              "text": "The patient actually took her advice."
+            },
+            {
+              "key": "D",
+              "text": "The doctor double-checked with her."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 214.66,
+          "clipEnd": 228.01,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 214.66,
+              "end": 228.01
+            }
+          ],
+          "transcript": "She actually followed my advice, and the doctor ended up switching the patient's medication.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202606",
+              "sectionId": "t2s1",
+              "sentenceIndex": 35
+            }
+          ]
+        },
+        {
+          "numbers": [
+            7
+          ],
+          "selectCount": 1,
+          "prompt": "What does the man say he has been working on?",
+          "options": [
+            {
+              "key": "A",
+              "text": "A proposal for applying flu shots more effectively."
+            },
+            {
+              "key": "B",
+              "text": "A new medication therapy management program."
+            },
+            {
+              "key": "C",
+              "text": "A novel strategy to persuade stubborn patients."
+            },
+            {
+              "key": "D",
+              "text": "A therapy for patients with similar conditions."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 250.06,
+          "clipEnd": 266.23,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 250.06,
+              "end": 266.23
+            }
+          ],
+          "transcript": "I've been working on a new medication therapy management program for our patients with chronic conditions.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202606",
+              "sectionId": "t2s1",
+              "sentenceIndex": 45
+            }
+          ]
+        },
+        {
+          "numbers": [
+            8
+          ],
+          "selectCount": 1,
+          "prompt": "What is a big problem, especially for older patients according to the woman?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Inability to send text messages."
+            },
+            {
+              "key": "B",
+              "text": "Distrust in pharmaceutical experts."
+            },
+            {
+              "key": "C",
+              "text": "Medication non-adherence."
+            },
+            {
+              "key": "D",
+              "text": "Need for constant reminding."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 293.75,
+          "clipEnd": 300.17,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 293.75,
+              "end": 300.17
+            }
+          ],
+          "transcript": "Medication non-adherence is a big problem, especially for older patients.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202606",
+              "sectionId": "t2s1",
+              "sentenceIndex": 56
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

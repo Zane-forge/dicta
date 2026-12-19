@@ -1,0 +1,673 @@
+{
+  "id": "t2s4",
+  "test": 2,
+  "section": 4,
+  "title": "The growth in interest in food fashions started with [31]...",
+  "sentences": [
+    {
+      "index": 0,
+      "audio": "audio/t2s4/000.mp3",
+      "start": 86.13,
+      "end": 91.57,
+      "text": "There are trends in food much as there are trends in clothing.",
+      "blanks": []
+    },
+    {
+      "index": 1,
+      "audio": "audio/t2s4/001.mp3",
+      "start": 91.57,
+      "end": 105.99,
+      "text": "Interest in food fashions has risen rapidly since the birth of the smartphone when people first began taking photos of their food and instantly sharing them with their friends.",
+      "blanks": [
+        {
+          "id": "t2s4-b001",
+          "kind": "keypoint",
+          "questionNo": 31,
+          "charStart": 109,
+          "charEnd": 115,
+          "answer": "photos",
+          "accepted": [
+            "photographs",
+            "pictures"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "audio": "audio/t2s4/002.mp3",
+      "start": 105.99,
+      "end": 116.58,
+      "text": "The food industry in the UK in particular is obsessed with finding and exploiting the next big food trend.",
+      "blanks": [
+        {
+          "id": "t2s4-b002",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 4,
+          "charEnd": 17,
+          "answer": "food industry",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "audio": "audio/t2s4/003.mp3",
+      "start": 116.58,
+      "end": 126.01,
+      "text": "Marketeers aim to create a huge demand for a food item which was previously unknown or not needed.",
+      "blanks": [
+        {
+          "id": "t2s4-b003",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 27,
+          "charEnd": 38,
+          "answer": "huge demand",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "audio": "audio/t2s4/004.mp3",
+      "start": 126.01,
+      "end": 161.01,
+      "text": "One of the most effective ways of promoting a new food product is by using social media influencers as brand ambassadors In return for free samples many influencers will post content about a product although there are influencers with hundreds of thousands of followers who can command large fees for their services Companies which sell vegan produce were pioneers in being able to increase sales really quickly in this way.",
+      "blanks": [
+        {
+          "id": "t2s4-b004",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 75,
+          "charEnd": 99,
+          "answer": "social media influencers",
+          "accepted": []
+        },
+        {
+          "id": "t2s4-b005",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 103,
+          "charEnd": 120,
+          "answer": "brand ambassadors",
+          "accepted": []
+        },
+        {
+          "id": "t2s4-b006",
+          "kind": "keypoint",
+          "questionNo": 32,
+          "charStart": 337,
+          "charEnd": 342,
+          "answer": "vegan",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "audio": "audio/t2s4/005.mp3",
+      "start": 161.01,
+      "end": 167.42,
+      "text": "For a food item to become really popular, it has to be readily available.",
+      "blanks": [
+        {
+          "id": "t2s4-b007",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 55,
+          "charEnd": 72,
+          "answer": "readily available",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "audio": "audio/t2s4/006.mp3",
+      "start": 167.42,
+      "end": 172.91,
+      "text": "So supermarkets have a role to play in creating a new food trend.",
+      "blanks": []
+    },
+    {
+      "index": 7,
+      "audio": "audio/t2s4/007.mp3",
+      "start": 172.91,
+      "end": 190.42,
+      "text": "They have dedicated teams closely following which new products or ingredients are trending on social media and are particularly interested in what well-known chefs are putting on their menus.",
+      "blanks": [
+        {
+          "id": "t2s4-b008",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 66,
+          "charEnd": 77,
+          "answer": "ingredients",
+          "accepted": []
+        },
+        {
+          "id": "t2s4-b009",
+          "kind": "keypoint",
+          "questionNo": 33,
+          "charStart": 158,
+          "charEnd": 163,
+          "answer": "chefs",
+          "accepted": [
+            "cooks"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "audio": "audio/t2s4/008.mp3",
+      "start": 190.42,
+      "end": 202.31,
+      "text": "I'd like to look at a few examples of marketing campaigns which were really successful in launching a new fashion trend.",
+      "blanks": [
+        {
+          "id": "t2s4-b010",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 38,
+          "charEnd": 57,
+          "answer": "marketing campaigns",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "audio": "audio/t2s4/009.mp3",
+      "start": 202.31,
+      "end": 206.71,
+      "text": "Starting in the 1990s with the avocado.",
+      "blanks": []
+    },
+    {
+      "index": 10,
+      "audio": "audio/t2s4/010.mp3",
+      "start": 206.71,
+      "end": 213.54,
+      "text": "A British PR company was hired to raise its profile and stimulate demand.",
+      "blanks": [
+        {
+          "id": "t2s4-b011",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 34,
+          "charEnd": 51,
+          "answer": "raise its profile",
+          "accepted": []
+        },
+        {
+          "id": "t2s4-b012",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 56,
+          "charEnd": 72,
+          "answer": "stimulate demand",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "audio": "audio/t2s4/011.mp3",
+      "start": 213.54,
+      "end": 222.19,
+      "text": "They paid for a group of journalists to travel out to South Africa to meet avocado farmers.",
+      "blanks": [
+        {
+          "id": "t2s4-b013",
+          "kind": "keypoint",
+          "questionNo": 34,
+          "charStart": 25,
+          "charEnd": 36,
+          "answer": "journalists",
+          "accepted": [
+            "reporters"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "audio": "audio/t2s4/012.mp3",
+      "start": 222.19,
+      "end": 236.12,
+      "text": "Articles written following this visit helped to educate the British public about the avocado, which at this time was certainly not the daily staple it's since become.",
+      "blanks": [
+        {
+          "id": "t2s4-b014",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 135,
+          "charEnd": 147,
+          "answer": "daily staple",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "audio": "audio/t2s4/013.mp3",
+      "start": 236.12,
+      "end": 247.26,
+      "text": "Advertisements were designed to promote the avocado as a superfood, rich in nutrients and therefore beneficial for health.",
+      "blanks": [
+        {
+          "id": "t2s4-b015",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 68,
+          "charEnd": 85,
+          "answer": "rich in nutrients",
+          "accepted": []
+        },
+        {
+          "id": "t2s4-b016",
+          "kind": "keypoint",
+          "questionNo": 35,
+          "charStart": 115,
+          "charEnd": 121,
+          "answer": "health",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "audio": "audio/t2s4/014.mp3",
+      "start": 247.26,
+      "end": 269.74,
+      "text": "Avocados became hugely fashionable, and within a few years UK avocado sales had grown from £13 million annually to around £150 million, making it one of the most successful fresh produce campaigns in UK history.",
+      "blanks": [
+        {
+          "id": "t2s4-b017",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 173,
+          "charEnd": 186,
+          "answer": "fresh produce",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "audio": "audio/t2s4/015.mp3",
+      "start": 269.74,
+      "end": 277.15,
+      "text": "Oat milk is a recent example of a new product which became fashionable very quickly.",
+      "blanks": []
+    },
+    {
+      "index": 16,
+      "audio": "audio/t2s4/016.mp3",
+      "start": 277.15,
+      "end": 297.16,
+      "text": "Now there are many brands available but one company which had early success was the Swedish brand Oatly They attracted a lot of attention with a media campaign which used provocation as a way of getting their message across effectively.",
+      "blanks": [
+        {
+          "id": "t2s4-b018",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 145,
+          "charEnd": 159,
+          "answer": "media campaign",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "audio": "audio/t2s4/017.mp3",
+      "start": 297.16,
+      "end": 310.55,
+      "text": "The fact that this campaign aggravated competitors producing milk from dairy cows was seen as a plus, as it helped to make oat milk seem cool.",
+      "blanks": [
+        {
+          "id": "t2s4-b019",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 39,
+          "charEnd": 50,
+          "answer": "competitors",
+          "accepted": []
+        },
+        {
+          "id": "t2s4-b020",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 71,
+          "charEnd": 81,
+          "answer": "dairy cows",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "audio": "audio/t2s4/018.mp3",
+      "start": 310.55,
+      "end": 324.85,
+      "text": "In the USA, the brand decided against a big retail launch in favour of getting the product into coffee chains, which removed the need for a big advertising budget.",
+      "blanks": [
+        {
+          "id": "t2s4-b021",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 44,
+          "charEnd": 57,
+          "answer": "retail launch",
+          "accepted": []
+        },
+        {
+          "id": "t2s4-b022",
+          "kind": "keypoint",
+          "questionNo": 36,
+          "charStart": 96,
+          "charEnd": 102,
+          "answer": "coffee",
+          "accepted": []
+        },
+        {
+          "id": "t2s4-b023",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 144,
+          "charEnd": 162,
+          "answer": "advertising budget",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "audio": "audio/t2s4/019.mp3",
+      "start": 324.85,
+      "end": 330.72,
+      "text": "This proved far more effective than offering samples in supermarkets.",
+      "blanks": []
+    },
+    {
+      "index": 20,
+      "audio": "audio/t2s4/020.mp3",
+      "start": 330.72,
+      "end": 338.19,
+      "text": "Oat milk had an advantage over other alternative milk products, such as almond milk.",
+      "blanks": []
+    },
+    {
+      "index": 21,
+      "audio": "audio/t2s4/021.mp3",
+      "start": 338.19,
+      "end": 344.52,
+      "text": "Many consumers prefer it because it has less of an impact on the environment.",
+      "blanks": [
+        {
+          "id": "t2s4-b024",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 5,
+          "charEnd": 14,
+          "answer": "consumers",
+          "accepted": []
+        },
+        {
+          "id": "t2s4-b025",
+          "kind": "keypoint",
+          "questionNo": 37,
+          "charStart": 65,
+          "charEnd": 76,
+          "answer": "environment",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "audio": "audio/t2s4/022.mp3",
+      "start": 344.52,
+      "end": 356.53,
+      "text": "It requires significantly less water to produce than other alternative milk products and it also has a relatively low carbon footprint.",
+      "blanks": [
+        {
+          "id": "t2s4-b026",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 118,
+          "charEnd": 134,
+          "answer": "carbon footprint",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "audio": "audio/t2s4/023.mp3",
+      "start": 356.53,
+      "end": 371.46,
+      "text": "Norwegian scray, a rarely available seasonal fish delicacy, otherwise known as Arctic cod, is now found on the menus of Michelin-starred restaurants throughout Europe.",
+      "blanks": []
+    },
+    {
+      "index": 24,
+      "audio": "audio/t2s4/024.mp3",
+      "start": 371.46,
+      "end": 384.72,
+      "text": "The demand for Skre has been used by a food marketing agency to build the reputation of Norway's fisheries in general.",
+      "blanks": [
+        {
+          "id": "t2s4-b027",
+          "kind": "keypoint",
+          "questionNo": 38,
+          "charStart": 74,
+          "charEnd": 84,
+          "answer": "reputation",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "audio": "audio/t2s4/025.mp3",
+      "start": 384.72,
+      "end": 390.72,
+      "text": "Marketing surveys have shown that a significant number of shoppers now associate Norway with excellent seafood.",
+      "blanks": []
+    },
+    {
+      "index": 26,
+      "audio": "audio/t2s4/026.mp3",
+      "start": 390.72,
+      "end": 401.77,
+      "text": "Food trends can be considered a good thing in some ways, as they can benefit farmers and food producers enormously.",
+      "blanks": [
+        {
+          "id": "t2s4-b028",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 89,
+          "charEnd": 103,
+          "answer": "food producers",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "audio": "audio/t2s4/027.mp3",
+      "start": 401.77,
+      "end": 408.58,
+      "text": "The public can also be encouraged to buy things which are more sustainably produced.",
+      "blanks": [
+        {
+          "id": "t2s4-b029",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 63,
+          "charEnd": 83,
+          "answer": "sustainably produced",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "audio": "audio/t2s4/028.mp3",
+      "start": 408.58,
+      "end": 415.58,
+      "text": "But ethical concerns have been raised about the effects a surge in demand can cause.",
+      "blanks": [
+        {
+          "id": "t2s4-b030",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 4,
+          "charEnd": 20,
+          "answer": "ethical concerns",
+          "accepted": []
+        },
+        {
+          "id": "t2s4-b031",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 58,
+          "charEnd": 73,
+          "answer": "surge in demand",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "audio": "audio/t2s4/029.mp3",
+      "start": 415.58,
+      "end": 418.6,
+      "text": "Quinoa is a classic example.",
+      "blanks": []
+    },
+    {
+      "index": 30,
+      "audio": "audio/t2s4/030.mp3",
+      "start": 418.6,
+      "end": 430.0,
+      "text": "This plant is native to Peru and when demand peaked some years ago the price soared making it unaffordable for local people.",
+      "blanks": [
+        {
+          "id": "t2s4-b032",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 14,
+          "charEnd": 23,
+          "answer": "native to",
+          "accepted": []
+        },
+        {
+          "id": "t2s4-b033",
+          "kind": "keypoint",
+          "questionNo": 39,
+          "charStart": 71,
+          "charEnd": 76,
+          "answer": "price",
+          "accepted": [
+            "cost"
+          ]
+        },
+        {
+          "id": "t2s4-b034",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 94,
+          "charEnd": 106,
+          "answer": "unaffordable",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "audio": "audio/t2s4/031.mp3",
+      "start": 430.0,
+      "end": 438.6,
+      "text": "While the popularity of quinoa has benefited farmers financially there have been other negative consequences.",
+      "blanks": [
+        {
+          "id": "t2s4-b035",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 87,
+          "charEnd": 108,
+          "answer": "negative consequences",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "audio": "audio/t2s4/032.mp3",
+      "start": 438.6,
+      "end": 446.88,
+      "text": "As demand grew, farmers began working the land all year round in order to produce more quinoa.",
+      "blanks": [
+        {
+          "id": "t2s4-b036",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 47,
+          "charEnd": 61,
+          "answer": "all year round",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 33,
+      "audio": "audio/t2s4/033.mp3",
+      "start": 446.88,
+      "end": 458.64,
+      "text": "One issue has been that the fertility of the soil decreased dramatically. which could potentially lead to desertification in some areas.",
+      "blanks": [
+        {
+          "id": "t2s4-b037",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 28,
+          "charEnd": 37,
+          "answer": "fertility",
+          "accepted": []
+        },
+        {
+          "id": "t2s4-b038",
+          "kind": "keypoint",
+          "questionNo": 40,
+          "charStart": 45,
+          "charEnd": 49,
+          "answer": "soil",
+          "accepted": []
+        },
+        {
+          "id": "t2s4-b039",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 98,
+          "charEnd": 105,
+          "answer": "lead to",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 34,
+      "audio": "audio/t2s4/034.mp3",
+      "start": 458.64,
+      "end": 466.82,
+      "text": "Another example would be the case of...",
+      "blanks": []
+    }
+  ]
+}

@@ -1,0 +1,305 @@
+{
+  "id": "cam18-t3-p2-q11-20",
+  "bookId": "cam18",
+  "bookNumber": 18,
+  "test": 3,
+  "part": 2,
+  "firstQuestion": 11,
+  "lastQuestion": 20,
+  "audio": "cam18/audio/cam18-t3-p2.mp3",
+  "durationSec": 467.37,
+  "blocks": [
+    {
+      "kind": "choice",
+      "firstQuestion": 11,
+      "lastQuestion": 14,
+      "instruction": "Choose TWO letters, A–E.",
+      "questions": [
+        {
+          "numbers": [
+            11,
+            12
+          ],
+          "selectCount": 2,
+          "prompt": "Which TWO warnings does Dan give about picking mushrooms?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Don't pick more than one variety of mushroom at a time."
+            },
+            {
+              "key": "B",
+              "text": "Don't pick mushrooms near busy roads."
+            },
+            {
+              "key": "C",
+              "text": "Don't eat mushrooms given to you."
+            },
+            {
+              "key": "D",
+              "text": "Don't eat mushrooms while picking them."
+            },
+            {
+              "key": "E",
+              "text": "Don't pick old mushrooms."
+            }
+          ],
+          "answers": [
+            "B",
+            "C"
+          ],
+          "clipStart": 81.57,
+          "clipEnd": 109.8,
+          "transcript": "never consume mushrooms picked by friends or neighbours [C] ... avoid mushrooms growing beside busy roads [B]",
+          "trapDetail": "'never consume mushrooms picked by friends' = don't eat mushrooms given to you (C); 'avoid mushrooms beside busy roads' (B).",
+          "distractors": [],
+          "clips": [
+            {
+              "label": "答案 C",
+              "start": 81.57,
+              "end": 91.23
+            },
+            {
+              "label": "答案 B",
+              "start": 103.14,
+              "end": 109.8
+            }
+          ]
+        },
+        {
+          "numbers": [
+            13,
+            14
+          ],
+          "selectCount": 2,
+          "prompt": "Which TWO ideas about wild mushrooms does Dan say are correct?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Mushrooms should always be peeled before eating."
+            },
+            {
+              "key": "B",
+              "text": "Mushrooms eaten by animals may be unsafe."
+            },
+            {
+              "key": "C",
+              "text": "Cooking destroys toxins in mushrooms."
+            },
+            {
+              "key": "D",
+              "text": "Brightly coloured mushrooms can be edible."
+            },
+            {
+              "key": "E",
+              "text": "All poisonous mushrooms have a bad smell."
+            }
+          ],
+          "answers": [
+            "B",
+            "D"
+          ],
+          "clipStart": 140.87,
+          "clipEnd": 179.69,
+          "transcript": "Some edible mushrooms are bright red [D] ... just because deer or squirrels eat a particular mushroom doesn't mean that you can [B]",
+          "trapDetail": "'bright red mushrooms can be edible' (D); 'animals eating them doesn't mean safe for humans' (B).",
+          "distractors": [],
+          "clips": [
+            {
+              "label": "答案 D",
+              "start": 140.87,
+              "end": 144.81
+            },
+            {
+              "label": "答案 B",
+              "start": 171.83,
+              "end": 179.69
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "firstQuestion": 15,
+      "lastQuestion": 20,
+      "instruction": "Choose the correct letter, A, B or C.",
+      "questions": [
+        {
+          "numbers": [
+            15
+          ],
+          "selectCount": 1,
+          "prompt": "What advice does Dan give about picking mushrooms in parks?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Choose wooded areas."
+            },
+            {
+              "key": "B",
+              "text": "Don't disturb wildlife."
+            },
+            {
+              "key": "C",
+              "text": "Get there early."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 261.61,
+          "clipEnd": 267.67,
+          "transcript": "you need to be there first thing in the morning",
+          "trapDetail": "'first thing in the morning' = 'Get there early' (C).",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            16
+          ],
+          "selectCount": 1,
+          "prompt": "Dan says it is a good idea for beginners to",
+          "options": [
+            {
+              "key": "A",
+              "text": "use a mushroom app."
+            },
+            {
+              "key": "B",
+              "text": "join a group."
+            },
+            {
+              "key": "C",
+              "text": "take a reference book."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 298.8,
+          "clipEnd": 307.04,
+          "transcript": "go with a group led by an expert – you'll stay safe and learn a lot",
+          "trapDetail": "'go with a group led by an expert' = 'join a group' (B).",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            17
+          ],
+          "selectCount": 1,
+          "prompt": "What does Dan say is important for conservation?",
+          "options": [
+            {
+              "key": "A",
+              "text": "selecting only fully grown mushrooms"
+            },
+            {
+              "key": "B",
+              "text": "picking a limited amount of mushrooms"
+            },
+            {
+              "key": "C",
+              "text": "avoiding areas where rare mushroom species grow"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 314.99,
+          "clipEnd": 322.55,
+          "transcript": "never pick all the mushrooms in one area – collect only enough for your own needs",
+          "trapDetail": "'collect only enough for own needs' = 'picking a limited amount' (B).",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            18
+          ],
+          "selectCount": 1,
+          "prompt": "According to Dan, some varieties of wild mushrooms are in decline because there is",
+          "options": [
+            {
+              "key": "A",
+              "text": "a huge demand for them from restaurants."
+            },
+            {
+              "key": "B",
+              "text": "a lack of rain in this part of the country."
+            },
+            {
+              "key": "C",
+              "text": "a rise in building developments locally."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 344.34,
+          "clipEnd": 367.75,
+          "transcript": "so many new houses have been built in this area in the last ten years",
+          "trapDetail": "'so many new houses built' = 'rise in building developments locally' (C).",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            19
+          ],
+          "selectCount": 1,
+          "prompt": "Dan says that when storing mushrooms, people should",
+          "options": [
+            {
+              "key": "A",
+              "text": "keep them in the fridge for no more than two days."
+            },
+            {
+              "key": "B",
+              "text": "keep them in a brown bag in a dark room."
+            },
+            {
+              "key": "C",
+              "text": "leave them for a period after washing them."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 379.97,
+          "clipEnd": 385.61,
+          "transcript": "They'll be fine for a couple of days, but it's best to cook them as soon as possible",
+          "trapDetail": "'fine for a couple of days' = 'for no more than two days' (A).",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            20
+          ],
+          "selectCount": 1,
+          "prompt": "What does Dan say about trying new varieties of mushrooms?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Experiment with different recipes."
+            },
+            {
+              "key": "B",
+              "text": "Expect some to have a strong taste."
+            },
+            {
+              "key": "C",
+              "text": "Cook them for a long time."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 402.78,
+          "clipEnd": 408.3,
+          "transcript": "They're great in so many dishes – stir fries, risottos, pasta",
+          "trapDetail": "'great in so many dishes (stir fries, risottos)' = 'Experiment with different recipes' (A).",
+          "distractors": []
+        }
+      ]
+    }
+  ]
+}

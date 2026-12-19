@@ -1,0 +1,103 @@
+.radio {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-sm);
+  min-width: 0;
+}
+.row, .dialTop, .scale {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-xs);
+  min-width: 0;
+}
+.title { margin: 0; font-size: var(--font-body); font-weight: 600; }
+.date, .status, .dialTop, .scale { font-size: var(--font-meta); }
+.date { color: var(--text-secondary); font-variant-numeric: tabular-nums; }
+
+.dial {
+  position: relative;
+  overflow: hidden;
+  padding: var(--space-sm) var(--space-md);
+  border: var(--glass-border-width) solid var(--glass-stroke);
+  border-radius: var(--radius-md);
+  background: var(--glass-bg);
+  color: var(--text-primary);
+  box-shadow: var(--glass-inset);
+}
+:global(html[data-visual="minimal"]) .dial {
+  background: var(--neu-surface);
+  border-color: transparent;
+  box-shadow: var(--shadow-inset);
+}
+.dialTop b { font: italic 600 var(--font-body) Georgia, serif; }
+.dialTop span, .scale { font-family: ui-monospace, monospace; font-variant-numeric: tabular-nums; }
+.dialTop span { color: var(--text-secondary); }
+.scale {
+  padding: var(--space-xs) 0 var(--space-sm);
+  background: repeating-linear-gradient(90deg,var(--radio-tick) 0 1px,transparent 1px 2%) bottom / 100% var(--space-xs) no-repeat;
+  border-bottom: 1px solid var(--radio-tick);
+}
+.needle {
+  position: absolute;
+  bottom: var(--space-xs);
+  height: var(--space-md);
+  left: 16%;
+  width: 3px;
+  border-radius: var(--radius-pill);
+  background: var(--radio-needle);
+}
+.needle::before {
+  content: "";
+  position: absolute;
+  bottom: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  border-inline: 3px solid transparent;
+  border-top: 4px solid var(--radio-needle);
+}
+.radio[data-phase="tuning"] .needle, .radio[data-checked="true"] .needle { left: 74%; }
+@media (prefers-reduced-motion: no-preference) {
+  .radio[data-phase="tuning"] .needle { transition: left var(--radio-travel) var(--ease-out); }
+}
+.status { display: inline-flex; align-items: center; gap: var(--space-xs); min-width: 0; }
+.lamp {
+  width: .65em;
+  height: .65em;
+  flex: none;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--radio-tick);
+}
+.radio[data-checked="true"] .lamp {
+  border-color: var(--radio-needle);
+  background: var(--radio-needle);
+}
+.row .key { font-size: var(--font-ui); flex: none; }
+
+.total strong { font-weight: 600; font-variant-numeric: tabular-nums; }
+.pointsBar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-xs);
+  min-width: 0;
+}
+.streakMeta {
+  flex: 1 1 auto;
+  min-width: 0;
+  font-size: var(--font-meta);
+  color: var(--text-secondary);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.awardHighlight {
+  color: var(--status-correct);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .total { animation: revealTotal var(--motion-normal) var(--ease-out); }
+}
+@keyframes revealTotal { from { opacity: 0; } to { opacity: 1; } }

@@ -1,0 +1,118 @@
+{
+  "id": "cam19-t3-p2-q11-16",
+  "bookId": "cam19",
+  "bookNumber": 19,
+  "test": 3,
+  "part": 2,
+  "firstQuestion": 11,
+  "lastQuestion": 16,
+  "audio": "cam19/audio/cam19-t3-p2.mp3",
+  "durationSec": 371.8,
+  "blocks": [
+    {
+      "kind": "matching",
+      "firstQuestion": 11,
+      "lastQuestion": 16,
+      "instruction": "Choose SIX answers from the box and write the correct letter, A–H, next to Questions 11–16.",
+      "boxTitle": "Information",
+      "allowReuse": false,
+      "options": [
+        {
+          "key": "A",
+          "text": "involves painting and drawing"
+        },
+        {
+          "key": "B",
+          "text": "will be led by a prize-winning author"
+        },
+        {
+          "key": "C",
+          "text": "is aimed at children with a disability"
+        },
+        {
+          "key": "D",
+          "text": "involves a drama activity"
+        },
+        {
+          "key": "E",
+          "text": "focuses on new relationships"
+        },
+        {
+          "key": "F",
+          "text": "is aimed at a specific age group"
+        },
+        {
+          "key": "G",
+          "text": "explores an unhappy feeling"
+        },
+        {
+          "key": "H",
+          "text": "raises awareness of a particular culture"
+        }
+      ],
+      "questions": [
+        {
+          "number": 11,
+          "prompt": "Superheroes",
+          "answer": "C",
+          "clipStart": 85.56,
+          "clipEnd": 95.16,
+          "transcript": "This is a chance for deaf children to share their reading experience",
+          "trapDetail": "'deaf children' = 'is aimed at children with a disability' (C).",
+          "distractors": []
+        },
+        {
+          "number": 12,
+          "prompt": "Just do it",
+          "answer": "D",
+          "clipStart": 102.26,
+          "clipEnd": 111.12,
+          "transcript": "opportunity for aspiring actors to do some role play",
+          "trapDetail": "'actors to do role play' = 'involves a drama activity' (D).",
+          "distractors": []
+        },
+        {
+          "number": 13,
+          "prompt": "Count on me",
+          "answer": "F",
+          "clipStart": 111.91,
+          "clipEnd": 119.67,
+          "transcript": "entertaining look at the issues of friendship for 13-14-year-olds",
+          "trapDetail": "'for 13-14-year-olds' = 'is aimed at a specific age group' (F).",
+          "distractors": []
+        },
+        {
+          "number": 14,
+          "prompt": "Speak up",
+          "answer": "G",
+          "clipStart": 134.82,
+          "clipEnd": 142.9,
+          "transcript": "creative writing workshop encouraging children to describe situations where young people experience loneliness",
+          "trapDetail": "'describe situations where young people experience loneliness' = 'explores an unhappy feeling' (G).",
+          "distractors": []
+        },
+        {
+          "number": 15,
+          "prompt": "Jump for joy",
+          "answer": "B",
+          "clipStart": 150.97,
+          "clipEnd": 166.31,
+          "transcript": "story by Nina Karan... recently received the gold medal at the Waterford Awards",
+          "trapDetail": "'received the gold medal' = 'will be led by a prize-winning author' (B).",
+          "distractors": []
+        },
+        {
+          "number": 16,
+          "prompt": "Sticks and stones",
+          "answer": "H",
+          "clipStart": 172.23,
+          "clipEnd": 185.29,
+          "transcript": "African-Caribbean festival to help local children learn about their Jamaican roots",
+          "trapDetail": "'learn about Jamaican roots' = 'raises awareness of a particular culture' (H).",
+          "distractors": []
+        }
+      ],
+      "leadPrompt": "What information is given about each of the following festival workshops?"
+    }
+  ]
+}

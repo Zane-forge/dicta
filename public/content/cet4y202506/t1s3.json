@@ -1,0 +1,598 @@
+{
+  "id": "t1s3",
+  "test": 1,
+  "section": 3,
+  "title": "Section C · 听力篇章",
+  "sentences": [
+    {
+      "index": 0,
+      "audio": "audio/t1s3/000.mp3",
+      "start": 2.11,
+      "end": 3.61,
+      "text": "Talking is unique to humans.",
+      "blanks": [
+        {
+          "id": "t1s3-b001",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 11,
+          "charEnd": 17,
+          "answer": "unique",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "audio": "audio/t1s3/001.mp3",
+      "start": 4.17,
+      "end": 10.13,
+      "text": "An animal might make 10 different sounds, but an adult human knows more than 20,000 words.",
+      "blanks": [
+        {
+          "id": "t1s3-b002",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 24,
+          "charEnd": 40,
+          "answer": "different sounds",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "audio": "audio/t1s3/002.mp3",
+      "start": 10.79,
+      "end": 15.25,
+      "text": "Additionally, we're the only animal that expresses thoughts in full sentences.",
+      "blanks": [
+        {
+          "id": "t1s3-b003",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 41,
+          "charEnd": 59,
+          "answer": "expresses thoughts",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "audio": "audio/t1s3/003.mp3",
+      "start": 17.87,
+      "end": 21.01,
+      "text": "Researchers don't think language was invented; instead, they think it evolved.",
+      "blanks": [
+        {
+          "id": "t1s3-b004",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 70,
+          "charEnd": 77,
+          "answer": "evolved",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "audio": "audio/t1s3/004.mp3",
+      "start": 21.91,
+      "end": 23.03,
+      "text": "How did talking evolve?",
+      "blanks": []
+    },
+    {
+      "index": 5,
+      "audio": "audio/t1s3/005.mp3",
+      "start": 23.87,
+      "end": 25.33,
+      "text": "There are two main theories.",
+      "blanks": []
+    },
+    {
+      "index": 6,
+      "audio": "audio/t1s3/006.mp3",
+      "start": 26.17,
+      "end": 37.53,
+      "text": "The first theory is that language started with people making different sounds, mostly imitating the things around them, like animal calls, nature sounds, and the sounds of tools.",
+      "blanks": [
+        {
+          "id": "t1s3-b005",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 86,
+          "charEnd": 95,
+          "answer": "imitating",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "audio": "audio/t1s3/007.mp3",
+      "start": 38.35,
+      "end": 46.55,
+      "text": "Perhaps they made the sound of wind to comment on the weather or imitated the sound of a bird to tell a friend that there was a bird nearby.",
+      "blanks": []
+    },
+    {
+      "index": 8,
+      "audio": "audio/t1s3/008.mp3",
+      "start": 47.27,
+      "end": 55.33,
+      "text": "Then over hundreds of thousands of years, those sounds turned into words that people began to learn as part of their language.",
+      "blanks": [
+        {
+          "id": "t1s3-b006",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 55,
+          "charEnd": 72,
+          "answer": "turned into words",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "audio": "audio/t1s3/009.mp3",
+      "start": 55.83,
+      "end": 60.95,
+      "text": "At some point, people started stringing the words together to form sentences.",
+      "blanks": [
+        {
+          "id": "t1s3-b007",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 62,
+          "charEnd": 76,
+          "answer": "form sentences",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "audio": "audio/t1s3/010.mp3",
+      "start": 62.13,
+      "end": 72.81,
+      "text": "The other main theory, which is more recent, is that people started off by gesturing—pointing at things with their hands and imitating actions using their bodies.",
+      "blanks": [
+        {
+          "id": "t1s3-b008",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 125,
+          "charEnd": 142,
+          "answer": "imitating actions",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "audio": "audio/t1s3/011.mp3",
+      "start": 73.67,
+      "end": 77.51,
+      "text": "Eventually these gestures turned into a full sign language.",
+      "blanks": [
+        {
+          "id": "t1s3-b009",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 45,
+          "charEnd": 58,
+          "answer": "sign language",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "audio": "audio/t1s3/012.mp3",
+      "start": 78.27,
+      "end": 86.63,
+      "text": "This theory guesses that after developing sign languages, people eventually started making sounds along with their gestures.",
+      "blanks": []
+    },
+    {
+      "index": 13,
+      "audio": "audio/t1s3/013.mp3",
+      "start": 87.17,
+      "end": 94.27,
+      "text": "At some point, they switched to mostly making sounds that became words instead of just using their bodies.",
+      "blanks": []
+    },
+    {
+      "index": 14,
+      "audio": "audio/t1s3/014.mp3",
+      "start": 94.95,
+      "end": 104.43,
+      "text": "The reason they switched to making sounds, the theory goes, is that talking out loud lets you communicate with someone even when you can't see them.",
+      "blanks": [
+        {
+          "id": "t1s3-b010",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 94,
+          "charEnd": 118,
+          "answer": "communicate with someone",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "audio": "audio/t1s3/015.mp3",
+      "start": 174.73,
+      "end": 180.79,
+      "text": "Is it a good idea to display luxury brands and other signals of status?",
+      "blanks": []
+    },
+    {
+      "index": 16,
+      "audio": "audio/t1s3/016.mp3",
+      "start": 181.67,
+      "end": 183.19,
+      "text": "It depends on the situation.",
+      "blanks": []
+    },
+    {
+      "index": 17,
+      "audio": "audio/t1s3/017.mp3",
+      "start": 184.43,
+      "end": 193.67,
+      "text": "Studies have shown that people who appear to be wealthy tend to be considered more intelligent, disciplined, and competent than those who do not.",
+      "blanks": [
+        {
+          "id": "t1s3-b011",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 113,
+          "charEnd": 122,
+          "answer": "competent",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "audio": "audio/t1s3/018.mp3",
+      "start": 196.03,
+      "end": 203.95,
+      "text": "But new research found that people believe someone who shows off their social status cares more about benefiting themselves than helping others.",
+      "blanks": [
+        {
+          "id": "t1s3-b012",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 71,
+          "charEnd": 84,
+          "answer": "social status",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "audio": "audio/t1s3/019.mp3",
+      "start": 205.17,
+      "end": 208.43,
+      "text": "This means people are less willing to collaborate with them.",
+      "blanks": [
+        {
+          "id": "t1s3-b013",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 38,
+          "charEnd": 49,
+          "answer": "collaborate",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "audio": "audio/t1s3/020.mp3",
+      "start": 209.59,
+      "end": 218.95,
+      "text": "Modesty may be key when cooperation is essential, but the researchers also found that in some cases, status signaling has advantages.",
+      "blanks": [
+        {
+          "id": "t1s3-b014",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 24,
+          "charEnd": 48,
+          "answer": "cooperation is essential",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "audio": "audio/t1s3/021.mp3",
+      "start": 220.17,
+      "end": 229.31,
+      "text": "Experiments showed that participants were less likely to choose someone who signals their wealth or status to join a group seeking cooperative members.",
+      "blanks": []
+    },
+    {
+      "index": 22,
+      "audio": "audio/t1s3/022.mp3",
+      "start": 230.39,
+      "end": 236.07,
+      "text": "But participants were more likely to choose that person when they're looking for a competitive team member.",
+      "blanks": [
+        {
+          "id": "t1s3-b015",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 83,
+          "charEnd": 106,
+          "answer": "competitive team member",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "audio": "audio/t1s3/023.mp3",
+      "start": 237.23,
+      "end": 243.25,
+      "text": "These findings suggest that people should change how they present themselves depending on their social goal.",
+      "blanks": []
+    },
+    {
+      "index": 24,
+      "audio": "audio/t1s3/024.mp3",
+      "start": 244.23,
+      "end": 246.07,
+      "text": "This is the era of social media.",
+      "blanks": []
+    },
+    {
+      "index": 25,
+      "audio": "audio/t1s3/025.mp3",
+      "start": 246.75,
+      "end": 253.43,
+      "text": "People can easily share their wealth and status to large audiences, but they need to consider the consequences.",
+      "blanks": [
+        {
+          "id": "t1s3-b016",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 85,
+          "charEnd": 110,
+          "answer": "consider the consequences",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "audio": "audio/t1s3/026.mp3",
+      "start": 256.07,
+      "end": 271.39,
+      "text": "Posting about luxury purchases and expensive vacations online may help you to persuade others and frighten competitors, but it could also signal to potential friends or future employers that you are unlikely to think about the needs of others.",
+      "blanks": [
+        {
+          "id": "t1s3-b017",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 148,
+          "charEnd": 165,
+          "answer": "potential friends",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "audio": "audio/t1s3/027.mp3",
+      "start": 272.33,
+      "end": 279.85,
+      "text": "This makes things tricky for people who may want to impress others while also demonstrating that they are a team player.",
+      "blanks": [
+        {
+          "id": "t1s3-b018",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 108,
+          "charEnd": 119,
+          "answer": "team player",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "audio": "audio/t1s3/028.mp3",
+      "start": 354.01,
+      "end": 357.93,
+      "text": "Human fascination with animals goes back as far as humans do.",
+      "blanks": []
+    },
+    {
+      "index": 29,
+      "audio": "audio/t1s3/029.mp3",
+      "start": 358.24,
+      "end": 367.73,
+      "text": "Of the oldest cave paintings discovered, some are up to 40,000 years old, and there are more images of animals than humans.",
+      "blanks": [
+        {
+          "id": "t1s3-b019",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 14,
+          "charEnd": 28,
+          "answer": "cave paintings",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "audio": "audio/t1s3/030.mp3",
+      "start": 368.79,
+      "end": 372.85,
+      "text": "At some point, humans began to capture and hold animals.",
+      "blanks": []
+    },
+    {
+      "index": 31,
+      "audio": "audio/t1s3/031.mp3",
+      "start": 373.57,
+      "end": 378.57,
+      "text": "The first-known collections were held by royalty and were not open to the public.",
+      "blanks": [
+        {
+          "id": "t1s3-b020",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 33,
+          "charEnd": 48,
+          "answer": "held by royalty",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "audio": "audio/t1s3/032.mp3",
+      "start": 379.69,
+      "end": 390.41,
+      "text": "In Egypt, researchers have found buildings from around 3500 B.C., containing the remains of animals, including elephants, which were not native to Egypt.",
+      "blanks": []
+    },
+    {
+      "index": 33,
+      "audio": "audio/t1s3/033.mp3",
+      "start": 391.09,
+      "end": 393.27,
+      "text": "But life wasn't easy for these animals.",
+      "blanks": []
+    },
+    {
+      "index": 34,
+      "audio": "audio/t1s3/034.mp3",
+      "start": 393.87,
+      "end": 398.89,
+      "text": "They probably had short lives, and their remains show evidence of severe injuries.",
+      "blanks": []
+    },
+    {
+      "index": 35,
+      "audio": "audio/t1s3/035.mp3",
+      "start": 399.59,
+      "end": 408.17,
+      "text": "The first public exhibit of animals may have been created by Egypt's Queen Hatshepsut around 1480 B.C.",
+      "blanks": []
+    },
+    {
+      "index": 36,
+      "audio": "audio/t1s3/036.mp3",
+      "start": 409.55,
+      "end": 414.85,
+      "text": "Researchers think the zoo was started with animals brought home from a far-off land known as Punt.",
+      "blanks": []
+    },
+    {
+      "index": 37,
+      "audio": "audio/t1s3/037.mp3",
+      "start": 415.57,
+      "end": 421.23,
+      "text": "It's unclear why the Queen built the zoo, but it might have been to show off her wealth and power.",
+      "blanks": [
+        {
+          "id": "t1s3-b021",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 81,
+          "charEnd": 97,
+          "answer": "wealth and power",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 38,
+      "audio": "audio/t1s3/038.mp3",
+      "start": 422.11,
+      "end": 425.11,
+      "text": "Early zoos are found all over the world.",
+      "blanks": []
+    },
+    {
+      "index": 39,
+      "audio": "audio/t1s3/039.mp3",
+      "start": 425.79,
+      "end": 432.63,
+      "text": "In China, Emperor Wenwang is said to have built a \"Garden of Intelligence\" around 1060 B.C.",
+      "blanks": []
+    },
+    {
+      "index": 40,
+      "audio": "audio/t1s3/040.mp3",
+      "start": 433.79,
+      "end": 436.77,
+      "text": "It included deer, birds, and many fish.",
+      "blanks": []
+    },
+    {
+      "index": 41,
+      "audio": "audio/t1s3/041.mp3",
+      "start": 437.87,
+      "end": 445.03,
+      "text": "In England, King Henry I set up a collection of animals in about 1110 as part of the royal estate.",
+      "blanks": [
+        {
+          "id": "t1s3-b022",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 85,
+          "charEnd": 97,
+          "answer": "royal estate",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 42,
+      "audio": "audio/t1s3/042.mp3",
+      "start": 445.91,
+      "end": 448.49,
+      "text": "His collection included tigers and lions.",
+      "blanks": []
+    },
+    {
+      "index": 43,
+      "audio": "audio/t1s3/043.mp3",
+      "start": 449.49,
+      "end": 453.67,
+      "text": "This collection eventually moved to the Tower of London in 1235.",
+      "blanks": []
+    },
+    {
+      "index": 44,
+      "audio": "audio/t1s3/044.mp3",
+      "start": 454.59,
+      "end": 458.07,
+      "text": "The collection stayed at that location for 600 years.",
+      "blanks": [
+        {
+          "id": "t1s3-b023",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 30,
+          "charEnd": 38,
+          "answer": "location",
+          "accepted": []
+        }
+      ]
+    }
+  ]
+}

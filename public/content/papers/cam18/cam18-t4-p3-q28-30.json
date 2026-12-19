@@ -1,0 +1,109 @@
+{
+  "id": "cam18-t4-p3-q28-30",
+  "bookId": "cam18",
+  "bookNumber": 18,
+  "test": 4,
+  "part": 3,
+  "firstQuestion": 28,
+  "lastQuestion": 30,
+  "audio": "cam18/audio/cam18-t4-p3.mp3",
+  "durationSec": 418.06,
+  "blocks": [
+    {
+      "kind": "choice",
+      "firstQuestion": 28,
+      "lastQuestion": 30,
+      "instruction": "Choose the correct letter, A, B or C.",
+      "questions": [
+        {
+          "numbers": [
+            28
+          ],
+          "selectCount": 1,
+          "prompt": "Before starting an origami activity in class, the students think it is important for the teacher to",
+          "options": [
+            {
+              "key": "A",
+              "text": "make models that demonstrate the different stages."
+            },
+            {
+              "key": "B",
+              "text": "check children understand the terminology involved."
+            },
+            {
+              "key": "C",
+              "text": "tell children not to worry if they find the activity difficult."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 284.66,
+          "clipEnd": 294.14,
+          "transcript": "prepare examples, showing each of the steps involved in making the bird",
+          "trapDetail": "'examples showing steps' = 'make models demonstrating stages' (A).",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            29
+          ],
+          "selectCount": 1,
+          "prompt": "The students agree that some teachers might be unwilling to use origami in class because",
+          "options": [
+            {
+              "key": "A",
+              "text": "they may not think that crafts are important."
+            },
+            {
+              "key": "B",
+              "text": "they may not have the necessary skills."
+            },
+            {
+              "key": "C",
+              "text": "they may worry that it will take up too much time."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 327.36,
+          "clipEnd": 331.5,
+          "transcript": "so many teachers are clumsy like me",
+          "trapDetail": "'clumsy / lack manual dexterity' = 'may not have necessary skills' (B).",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            30
+          ],
+          "selectCount": 1,
+          "prompt": "Why do the students decide to use origami in their maths teaching practice?",
+          "options": [
+            {
+              "key": "A",
+              "text": "to correct a particular misunderstanding"
+            },
+            {
+              "key": "B",
+              "text": "to set a challenge"
+            },
+            {
+              "key": "C",
+              "text": "to introduce a new concept"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 342.46,
+          "clipEnd": 358.72,
+          "transcript": "work really well for presenting fractions, which is coming up soon",
+          "trapDetail": "'presenting fractions coming up soon' = 'introduce a new concept' (C).",
+          "distractors": []
+        }
+      ]
+    }
+  ],
+  "audioStartSec": 268.61
+}

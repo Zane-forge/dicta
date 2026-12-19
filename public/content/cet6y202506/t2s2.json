@@ -1,0 +1,472 @@
+{
+  "id": "t2s2",
+  "test": 2,
+  "section": 2,
+  "title": "Section B · 听力篇章",
+  "sentences": [
+    {
+      "index": 0,
+      "audio": "audio/t2s2/000.mp3",
+      "start": 1.86,
+      "end": 12.88,
+      "text": "Pet dogs can often readily understand a wide range of their owners' commands and gestures, but are these abilities inborn or are they exclusively learned through training?",
+      "blanks": [
+        {
+          "id": "t2s2-b001",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 40,
+          "charEnd": 50,
+          "answer": "wide range",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "audio": "audio/t2s2/001.mp3",
+      "start": 13.82,
+      "end": 19.14,
+      "text": "To find out, a new study examined whether stray dogs could understand human gestures.",
+      "blanks": [
+        {
+          "id": "t2s2-b002",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 42,
+          "charEnd": 52,
+          "answer": "stray dogs",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "audio": "audio/t2s2/002.mp3",
+      "start": 19.7,
+      "end": 30.66,
+      "text": "The study revealed that 80% of participating dogs successfully followed pointing gestures to a specific location despite having never received prior training.",
+      "blanks": [
+        {
+          "id": "t2s2-b003",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 72,
+          "charEnd": 89,
+          "answer": "pointing gestures",
+          "accepted": []
+        },
+        {
+          "id": "t2s2-b004",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 143,
+          "charEnd": 157,
+          "answer": "prior training",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "audio": "audio/t2s2/003.mp3",
+      "start": 31.56,
+      "end": 37.4,
+      "text": "The results suggest that dogs can understand complex gestures by simply watching humans.",
+      "blanks": [
+        {
+          "id": "t2s2-b005",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 45,
+          "charEnd": 61,
+          "answer": "complex gestures",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "audio": "audio/t2s2/004.mp3",
+      "start": 38.5,
+      "end": 43.4,
+      "text": "This could have implications in reducing conflict between stray dogs and humans.",
+      "blanks": [
+        {
+          "id": "t2s2-b006",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 32,
+          "charEnd": 49,
+          "answer": "reducing conflict",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "audio": "audio/t2s2/005.mp3",
+      "start": 44.8,
+      "end": 48.86,
+      "text": "Dogs were domesticated 10,000 to 15,000 years ago.",
+      "blanks": []
+    },
+    {
+      "index": 6,
+      "audio": "audio/t2s2/006.mp3",
+      "start": 49.66,
+      "end": 53.94,
+      "text": "This means they are probably the oldest domesticated animals on the planet.",
+      "blanks": []
+    },
+    {
+      "index": 7,
+      "audio": "audio/t2s2/007.mp3",
+      "start": 55.16,
+      "end": 62.14,
+      "text": "Humans then bred dogs with the most desirable and useful traits so that they could function as companions and workers.",
+      "blanks": [
+        {
+          "id": "t2s2-b007",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 50,
+          "charEnd": 63,
+          "answer": "useful traits",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "audio": "audio/t2s2/008.mp3",
+      "start": 63.24,
+      "end": 68.92,
+      "text": "This resulted in domesticated dogs that are highly responsive to human commands and gestures.",
+      "blanks": [
+        {
+          "id": "t2s2-b008",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 44,
+          "charEnd": 61,
+          "answer": "highly responsive",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "audio": "audio/t2s2/009.mp3",
+      "start": 70.02,
+      "end": 77.7,
+      "text": "However, it was not clear whether dogs understand us through training alone, or whether this was an inherent ability.",
+      "blanks": [
+        {
+          "id": "t2s2-b009",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 100,
+          "charEnd": 116,
+          "answer": "inherent ability",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "audio": "audio/t2s2/010.mp3",
+      "start": 78.58,
+      "end": 79.62,
+      "text": "Why does this matter?",
+      "blanks": []
+    },
+    {
+      "index": 11,
+      "audio": "audio/t2s2/011.mp3",
+      "start": 80.8,
+      "end": 83.74,
+      "text": "Stray dogs are a common feature in cities around the world.",
+      "blanks": []
+    },
+    {
+      "index": 12,
+      "audio": "audio/t2s2/012.mp3",
+      "start": 84.42,
+      "end": 92.62,
+      "text": "They may observe and occasionally interact with people, but such dogs have never been trained, and are behaviorally \"wild\".",
+      "blanks": [
+        {
+          "id": "t2s2-b010",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 34,
+          "charEnd": 47,
+          "answer": "interact with",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "audio": "audio/t2s2/013.mp3",
+      "start": 93.9,
+      "end": 96.96,
+      "text": "Conflicts between stray dogs and humans are a problem.",
+      "blanks": []
+    },
+    {
+      "index": 14,
+      "audio": "audio/t2s2/014.mp3",
+      "start": 97.92,
+      "end": 103.56,
+      "text": "Understanding how humans shape stray dogs' behavior may help alleviate this problem.",
+      "blanks": [
+        {
+          "id": "t2s2-b011",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 61,
+          "charEnd": 83,
+          "answer": "alleviate this problem",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "audio": "audio/t2s2/015.mp3",
+      "start": 104.74,
+      "end": 109.38,
+      "text": "According to the researchers of the new study, stray dogs are intelligent creatures.",
+      "blanks": []
+    },
+    {
+      "index": 16,
+      "audio": "audio/t2s2/016.mp3",
+      "start": 110.2,
+      "end": 115.14,
+      "text": "They closely observe humans and use their understanding of us to make a decision.",
+      "blanks": [
+        {
+          "id": "t2s2-b012",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 65,
+          "charEnd": 80,
+          "answer": "make a decision",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "audio": "audio/t2s2/017.mp3",
+      "start": 116.42,
+      "end": 124.14,
+      "text": "Treating stray dogs with sensitivity and respect, and giving them space, the researchers assert, can reduce much conflict.",
+      "blanks": [
+        {
+          "id": "t2s2-b013",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 25,
+          "charEnd": 48,
+          "answer": "sensitivity and respect",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "audio": "audio/t2s2/018.mp3",
+      "start": 191.0,
+      "end": 194.94,
+      "text": "Think your refrigerator is just one big box of evenly cold air?",
+      "blanks": []
+    },
+    {
+      "index": 19,
+      "audio": "audio/t2s2/019.mp3",
+      "start": 195.56,
+      "end": 196.06,
+      "text": "Not so!",
+      "blanks": []
+    },
+    {
+      "index": 20,
+      "audio": "audio/t2s2/020.mp3",
+      "start": 196.68,
+      "end": 203.92,
+      "text": "The temperature inside the average fridge actually varies from front to back, bottom to top and everywhere in between.",
+      "blanks": [
+        {
+          "id": "t2s2-b014",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 51,
+          "charEnd": 57,
+          "answer": "varies",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "audio": "audio/t2s2/021.mp3",
+      "start": 204.8,
+      "end": 211.08,
+      "text": "Because of this, food product placement within the appliance is far more important than you probably realize.",
+      "blanks": [
+        {
+          "id": "t2s2-b015",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 22,
+          "charEnd": 39,
+          "answer": "product placement",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "audio": "audio/t2s2/022.mp3",
+      "start": 212.42,
+      "end": 222.88,
+      "text": "The whole purpose of the modern refrigerator is to slow the growth of bacteria, which thrive in temperatures from 4.4 to 60 degrees Celsius.",
+      "blanks": [
+        {
+          "id": "t2s2-b016",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 60,
+          "charEnd": 78,
+          "answer": "growth of bacteria",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "audio": "audio/t2s2/023.mp3",
+      "start": 223.82,
+      "end": 231.34,
+      "text": "As a result, refrigerators are typically set at or below that low end to protect foods against bacteria.",
+      "blanks": []
+    },
+    {
+      "index": 24,
+      "audio": "audio/t2s2/024.mp3",
+      "start": 232.66,
+      "end": 244.26,
+      "text": "Although it might seem like time spent organizing the fridge will spoil your day, doing so will actually make it more user-friendly, easier to clean and food safety-conscious.",
+      "blanks": []
+    },
+    {
+      "index": 25,
+      "audio": "audio/t2s2/025.mp3",
+      "start": 245.28,
+      "end": 255.94,
+      "text": "Those little bins on the inside of refrigerator doors are convenient, but they don't maintain a consistent temperature, so definitely refrain from putting perishable foods in there.",
+      "blanks": [
+        {
+          "id": "t2s2-b017",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 96,
+          "charEnd": 118,
+          "answer": "consistent temperature",
+          "accepted": []
+        },
+        {
+          "id": "t2s2-b018",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 155,
+          "charEnd": 171,
+          "answer": "perishable foods",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "audio": "audio/t2s2/026.mp3",
+      "start": 256.76,
+      "end": 263.98,
+      "text": "The top area is not as cold as the bottom of the fridge, so save it for the foods that don't need extra-chilly temperatures.",
+      "blanks": []
+    },
+    {
+      "index": 27,
+      "audio": "audio/t2s2/027.mp3",
+      "start": 265.06,
+      "end": 269.15,
+      "text": "Store foods that are ready to eat or already cooked on the top shelf.",
+      "blanks": [
+        {
+          "id": "t2s2-b019",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 21,
+          "charEnd": 33,
+          "answer": "ready to eat",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "audio": "audio/t2s2/028.mp3",
+      "start": 269.94,
+      "end": 275.66,
+      "text": "The middle shelf is the most temperature-controlled part of the fridge, so place eggs here.",
+      "blanks": []
+    },
+    {
+      "index": 29,
+      "audio": "audio/t2s2/029.mp3",
+      "start": 276.8,
+      "end": 282.3,
+      "text": "Drinks and prepared foods can also live on the middle shelf if you ran out of room up top.",
+      "blanks": []
+    },
+    {
+      "index": 30,
+      "audio": "audio/t2s2/030.mp3",
+      "start": 283.44,
+      "end": 291.82,
+      "text": "The back of the bottom shelf is the coldest spot in the fridge, so store perishable dairy products here to keep them edible longer.",
+      "blanks": [
+        {
+          "id": "t2s2-b020",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 84,
+          "charEnd": 98,
+          "answer": "dairy products",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "audio": "audio/t2s2/031.mp3",
+      "start": 291.76,
+      "end": 300.7,
+      "text": "Never store foods with high water content here, because the water within them can and will freeze, effectively ruining them.",
+      "blanks": [
+        {
+          "id": "t2s2-b021",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 23,
+          "charEnd": 41,
+          "answer": "high water content",
+          "accepted": []
+        }
+      ]
+    }
+  ]
+}

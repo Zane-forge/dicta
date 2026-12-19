@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>听力题库抽检</title>
+<style>
+:root {font: 16px/1.55 system-ui, sans-serif; color: #19232a; background: #fafafa}
+body {max-width: 76rem; margin: auto; padding: 1rem}
+header {background: #fafafa; position: sticky; top: 0; padding: .5rem 0; border-bottom: 1px solid #bbb}
+h1 {font-size: 1.5rem; margin: 0 0 .4rem}
+select,button {font: inherit; padding: .18rem .5rem}
+audio {vertical-align: middle; width: min(22rem,95%)}
+article {background: white; border-bottom: 1px solid #ccc; padding: .75rem; display: grid;
+         grid-template-columns: auto minmax(0,1fr) auto; gap: .8rem; align-items: baseline}
+article p {margin: 0; overflow-wrap: anywhere}
+mark {border-radius: .2rem; padding: .06rem .1rem}
+.keypoint {background: #ffda84} .frequent {background: #adeddc}
+.issue,#notice {color: #982321}
+@media (max-width: 40rem) {article {grid-template-columns: 1fr} header {position: static}}
+</style>
+<h1>听力题库抽检</h1>
+<header>
+<label>Section <select id="section"></select></label>
+<audio id="player" controls preload="metadata"></audio>
+<span id="notice" role="status"></span>
+</header>
+<main>
+<h2>问题与过滤区间</h2><ul id="issues"></ul>
+<h2>分句</h2>
+<p><mark class="keypoint">考点空 · 题号</mark> <mark class="frequent">高频词空</mark></p>
+<div id="rows"></div>
+</main>
+<script type="application/json" id="data">__REVIEW_DATA__</script>
+<script>
+'use strict';
+const sections = JSON.parse(document.getElementById('data').textContent);
+const select = document.getElementById('section');
+const notice = document.getElementById('notice');
+const rows = document.getElementById('rows');
+const issues = document.getElementById('issues');
+let player = document.getElementById('player');
+let timer;
+const names = {filtered_narration:'已过滤旁白', suspect_narration:'疑似旁白边界',
+  low_probability:'低置信度词', long_sentence:'原句超过 12 秒', unlocated_keypoint:'考点未定位'};
+function el(tag, text) {
+  const node = document.createElement(tag);
+  if (text !== undefined) node.textContent = text;
+  return node;
+}
+function resetPlayer() {
+  clearTimeout(timer);
+  const next = player.cloneNode(false);
+  next.removeAttribute('src');
+  player.pause();
+  player.replaceWith(next);
+  player = next;
+  return player;
+}
+function play(entry, start, end, clip) {
+  const audio = resetPlayer();
+  notice.textContent = '';
+  if (clip) {
+    audio.onerror = () => { if (player === audio) play(entry, start, end, null); };
+    audio.src = clip;
+  } else {
+    audio.onerror = () => { if (player === audio) notice.textContent = '无法读取原音频'; };
+    audio.src = entry.original + '#t=' + start + ',' + end;
+    audio.onloadedmetadata = () => { audio.currentTime = start; };
+    const limit = () => {
+      if (audio !== player) return;
+      clearTimeout(timer);
+      if (audio.currentTime >= end) { audio.pause(); return; }
+      if (!audio.paused) timer = setTimeout(limit, Math.max(10, (end - audio.currentTime) * 1000));
+    };
+    audio.onplaying = audio.ontimeupdate = limit;
+    audio.onplay = () => {
+      if (audio.currentTime < start || audio.currentTime >= end) audio.currentTime = start;
+    };
+  }
+  audio.play().catch(err => {
+    if (audio === player && err.name === 'NotAllowedError') notice.textContent = '请点击播放器播放';
+  });
+}
+function button(text, action) {
+  const b = el('button', text);
+  b.type = 'button'; b.onclick = action;
+  return b;
+}
+function issueText(item) {
+  const parts = [names[item.kind]];
+  if (Number.isInteger(item.index)) parts.push('句 ' + item.index);
+  if (item.questionNo) parts.push('Q' + item.questionNo, item.answer, item.reason);
+  if (Number.isFinite(item.start) && Number.isFinite(item.end))
+    parts.push(item.start.toFixed(2) + '–' + item.end.toFixed(2) + ' s');
+  if (item.probability !== undefined) parts.push(String(item.probability));
+  if (item.text) parts.push(item.text);
+  return parts.join(' · ');
+}
+function draw() {
+  resetPlayer(); notice.textContent = ''; rows.replaceChildren(); issues.replaceChildren();
+  const entry = sections[select.selectedIndex];
+  for (const item of entry.issues) {
+    const li = el('li', issueText(item));
+    li.className = 'issue';
+    if (Number.isFinite(item.start) && item.end > item.start)
+      li.append(' ', button('抽听区间', () => play(entry, item.start, item.end, null)));
+    issues.append(li);
+  }
+  if (!entry.issues.length) issues.append(el('li', '无问题记录'));
+  for (const s of entry.sentences) {
+    const row = el('article');
+    row.append(button('▶ ' + s.index + ' · ' + s.start.toFixed(2) + '–' + s.end.toFixed(2),
+      () => play(entry, s.start, s.end, entry.content + s.audio)));
+    const p = el('p');
+    const chars = Array.from(s.text);
+    let pos = 0;
+    for (const b of s.blanks) {
+      p.append(chars.slice(pos, b.charStart).join(''));
+      const mark = el('mark', chars.slice(b.charStart, b.charEnd).join(''));
+      mark.className = b.kind;
+      mark.title = [b.answer, ...b.accepted].join(' / ');
+      if (b.kind === 'keypoint') mark.append(el('sup', ' Q' + b.questionNo));
+      p.append(mark); pos = b.charEnd;
+    }
+    p.append(chars.slice(pos).join(''));
+    for (const item of entry.issues.filter(item => item.index === s.index)) {
+      const flag = el('small', issueText(item)); flag.className = 'issue'; p.append(el('br'), flag);
+    }
+    const label = el('label'), check = el('input');
+    check.type = 'checkbox';
+    const key = ['ielts-cam20-review', entry.id, s.index, s.start, s.end, s.text].join('/');
+    try { check.checked = localStorage.getItem(key) === '1'; }
+    catch { notice.textContent = '浏览器未开放本地存储'; }
+    check.onchange = () => {
+      try { if (check.checked) localStorage.setItem(key, '1'); else localStorage.removeItem(key); }
+      catch { notice.textContent = '抽检状态无法保存'; }
+    };
+    label.append(check, '已抽检'); row.append(p, label); rows.append(row);
+  }
+}
+for (const entry of sections) select.add(new Option(entry.id + ' · ' + entry.title, entry.id));
+select.onchange = draw;
+draw();
+</script>
+</html>

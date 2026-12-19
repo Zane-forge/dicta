@@ -1,0 +1,195 @@
+{
+  "id": "cam20-t3-p3-q21-26",
+  "bookId": "cam20",
+  "bookNumber": 20,
+  "test": 3,
+  "part": 3,
+  "firstQuestion": 21,
+  "lastQuestion": 26,
+  "audio": "cam20/audio/cam20-t3-p3.mp3",
+  "durationSec": 446.52,
+  "blocks": [
+    {
+      "kind": "choice",
+      "firstQuestion": 21,
+      "lastQuestion": 26,
+      "instruction": "Choose the correct letter, A, B or C.",
+      "questions": [
+        {
+          "numbers": [
+            21
+          ],
+          "selectCount": 1,
+          "prompt": "Finn was pleased to discover that their topic",
+          "options": [
+            {
+              "key": "A",
+              "text": "was not familiar to their module leader."
+            },
+            {
+              "key": "B",
+              "text": "had not been chosen by other students."
+            },
+            {
+              "key": "C",
+              "text": "did not prove to be difficult to research."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 95.05,
+          "clipEnd": 101.93,
+          "transcript": "No one else on the course is doing the same as us",
+          "trapDetail": "'No one else on the course is doing the same as us' = 'had not been chosen by other students' (B).",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            22
+          ],
+          "selectCount": 1,
+          "prompt": "Maya says a mistaken belief about theatre programmes is that",
+          "options": [
+            {
+              "key": "A",
+              "text": "theatres pay companies to produce them."
+            },
+            {
+              "key": "B",
+              "text": "few theatre-goers buy them nowadays."
+            },
+            {
+              "key": "C",
+              "text": "they contain far more adverts than previously."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 114.41,
+          "clipEnd": 129.73,
+          "transcript": "Contrary to what many people think, theatres don't hire people to do the programmes. In fact, companies buy the rights to publish programmes",
+          "trapDetail": "'Contrary to what many people think, theatres don't hire people' = mistaken belief that theatres pay companies (A).",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            23
+          ],
+          "selectCount": 1,
+          "prompt": "Finn was surprised that, in early British theatre, programmes",
+          "options": [
+            {
+              "key": "A",
+              "text": "were difficult for audiences to obtain."
+            },
+            {
+              "key": "B",
+              "text": "were given out free of charge."
+            },
+            {
+              "key": "C",
+              "text": "were seen as a kind of contract."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 155.19,
+          "clipEnd": 160.67,
+          "transcript": "people accused the theatre of breaking their agreement with the audience",
+          "trapDetail": "'breaking their agreement with the audience' = 'seen as a kind of contract' (C).",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            24
+          ],
+          "selectCount": 1,
+          "prompt": "Maya feels their project should include an explanation of why companies of actors",
+          "options": [
+            {
+              "key": "A",
+              "text": "promoted their own plays."
+            },
+            {
+              "key": "B",
+              "text": "performed plays outdoors."
+            },
+            {
+              "key": "C",
+              "text": "had to tour with their plays."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 191.53,
+          "clipEnd": 200.93,
+          "transcript": "parade around the streets in their costumes, beating drums and announcing their upcoming performances",
+          "trapDetail": "'announcing their upcoming performances' = 'promoted their own plays' (A).",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            25
+          ],
+          "selectCount": 1,
+          "prompt": "Finn and Maya both think that, compared to nineteenth-century programmes, those from the eighteenth century",
+          "options": [
+            {
+              "key": "A",
+              "text": "were more original."
+            },
+            {
+              "key": "B",
+              "text": "were more colourful."
+            },
+            {
+              "key": "C",
+              "text": "were more informative."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 227.13,
+          "clipEnd": 236.87,
+          "transcript": "18th century programmes were superior because they told the theatregoers so many things",
+          "trapDetail": "'told theatregoers so many things' = 'were more informative' (C).",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            26
+          ],
+          "selectCount": 1,
+          "prompt": "Maya doesn’t fully understand why, in the twentieth century,",
+          "options": [
+            {
+              "key": "A",
+              "text": "very few theatre programmes were printed in the USA."
+            },
+            {
+              "key": "B",
+              "text": "British theatre programmes failed to develop for so long."
+            },
+            {
+              "key": "C",
+              "text": "theatre programmes in Britain copied fashions from the USA"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 275.91,
+          "clipEnd": 286.35,
+          "transcript": "What I don't really get is that after the war they didn't go back to being more than one sheet or change in any way for over 25 years",
+          "trapDetail": "'What I don't really get' = doesn't understand; 'didn't change in any way for over 25 years' = failed to develop for so long (B).",
+          "distractors": []
+        }
+      ]
+    }
+  ]
+}

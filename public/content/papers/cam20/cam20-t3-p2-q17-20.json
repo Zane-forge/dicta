@@ -1,0 +1,73 @@
+{
+  "id": "cam20-t3-p2-q17-20",
+  "bookId": "cam20",
+  "bookNumber": 20,
+  "test": 3,
+  "part": 2,
+  "firstQuestion": 17,
+  "lastQuestion": 20,
+  "audio": "cam20/audio/cam20-t3-p2.mp3",
+  "durationSec": 525.37,
+  "blocks": [
+    {
+      "kind": "map",
+      "firstQuestion": 17,
+      "lastQuestion": 20,
+      "instruction": "Label the map below. Write the correct letter, A–G, next to Questions 17–20.",
+      "mapTitle": "Bidcaster Archaeological Dig",
+      "image": "cam20/maps/cam20-t3-p2-q17-20.jpg",
+      "letterRange": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G"
+      ],
+      "questions": [
+        {
+          "number": 17,
+          "prompt": "bridge foundations",
+          "answer": "B",
+          "clipStart": 331.88,
+          "clipEnd": 345.35,
+          "transcript": "To reach the bridge, take the main path ahead of you, go straight on, and keep going till the path bends to the left. You'll see a smaller track leading off to the right",
+          "trapDetail": "Main path straight, bends left, take track to right -> B.",
+          "distractors": []
+        },
+        {
+          "number": 18,
+          "prompt": "rubbish pit",
+          "answer": "A",
+          "clipStart": 353.61,
+          "clipEnd": 359.07,
+          "transcript": "very near the castle walls in the north-west corner of the site",
+          "trapDetail": "North-west corner near castle walls -> A.",
+          "distractors": []
+        },
+        {
+          "number": 19,
+          "prompt": "meeting hall",
+          "answer": "G",
+          "clipStart": 387.63,
+          "clipEnd": 394.49,
+          "transcript": "It is the largest structure in the central area of the site next to the current excavation area",
+          "trapDetail": "Largest central structure next to excavation area -> G.",
+          "distractors": []
+        },
+        {
+          "number": 20,
+          "prompt": "fish pond",
+          "answer": "E",
+          "clipStart": 408.54,
+          "clipEnd": 423.18,
+          "transcript": "turn right at the first information board you come to and follow the path into the trees. Before you come out of the trees, you'll see it on your right",
+          "trapDetail": "Turn right at info board, path into trees, on the right inside trees -> E.",
+          "distractors": []
+        }
+      ]
+    }
+  ],
+  "audioStartSec": 293.12
+}

@@ -1,0 +1,19 @@
+.wave {
+  flex: 1 1 auto;
+  min-width: 0;
+  height: var(--wave-height);
+  display: flex;
+  align-items: center;
+  gap: var(--wave-gap);
+}
+
+.dense {
+  height: var(--wave-height-dense);
+}
+
+.bar {
+  flex: 1 1 0;
+  min-width: 0;
+  min-height: var(--wave-bar-min);
+  border-radius: var(--radius-pill);
+}

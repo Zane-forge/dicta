@@ -1,0 +1,527 @@
+{
+  "id": "cet4y202412-t1-p3-q16-25",
+  "bookId": "cet4y202412",
+  "bookNumber": 202412,
+  "exam": "cet4",
+  "year": 2024,
+  "month": 12,
+  "variant": 1,
+  "materialType": "passage",
+  "test": 1,
+  "part": 3,
+  "firstQuestion": 16,
+  "lastQuestion": 25,
+  "audio": "cet4y202412/audio/cet4y202412-t1-p3.mp3",
+  "durationSec": 558.61,
+  "blocks": [
+    {
+      "kind": "choice",
+      "firstQuestion": 16,
+      "lastQuestion": 18,
+      "instruction": "Passage 1 · Questions 16–18",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 0,
+        "end": 193.6
+      },
+      "questions": [
+        {
+          "numbers": [
+            16
+          ],
+          "selectCount": 1,
+          "prompt": "What do children seem to have a natural desire to do?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Play outdoors and enjoy themselves."
+            },
+            {
+              "key": "B",
+              "text": "Beat challenges and take risks."
+            },
+            {
+              "key": "C",
+              "text": "Take care of their well-being."
+            },
+            {
+              "key": "D",
+              "text": "Grow up strong and healthy."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 6.54,
+          "clipEnd": 24.13,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 6.54,
+              "end": 24.13
+            }
+          ],
+          "transcript": "To begin with, children seem to have a natural desire to overcome challenges and take risks.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202412",
+              "sectionId": "t1s3",
+              "sentenceIndex": 2
+            }
+          ]
+        },
+        {
+          "numbers": [
+            17
+          ],
+          "selectCount": 1,
+          "prompt": "According to the American Psychological Association, what does regular physical activity do to children?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Enable them to develop their motor skills."
+            },
+            {
+              "key": "B",
+              "text": "Help them to conceal their frustration."
+            },
+            {
+              "key": "C",
+              "text": "Reduce their stress and depression."
+            },
+            {
+              "key": "D",
+              "text": "Prevent them from feeling lonely."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 35.02,
+          "clipEnd": 65.77,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 35.02,
+              "end": 65.77
+            }
+          ],
+          "transcript": "Thirdly, according to the American Psychological Association, regular physical activity (and especially outdoor activity) reduces children's stress and depression, and improves their ability to focus and learn.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202412",
+              "sectionId": "t1s3",
+              "sentenceIndex": 5
+            }
+          ]
+        },
+        {
+          "numbers": [
+            18
+          ],
+          "selectCount": 1,
+          "prompt": "What does the passage say about cultivating the habit of physical activity?",
+          "options": [
+            {
+              "key": "A",
+              "text": "It begins early."
+            },
+            {
+              "key": "B",
+              "text": "It proves demanding."
+            },
+            {
+              "key": "C",
+              "text": "It calls for lifelong efforts."
+            },
+            {
+              "key": "D",
+              "text": "It lies in nature experiences."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 76.5,
+          "clipEnd": 96.59,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 76.5,
+              "end": 96.59
+            }
+          ],
+          "transcript": "Finally, we know that physical activity is important for our physical and mental health, and cultivating the habit of physical activity starts early.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202412",
+              "sectionId": "t1s3",
+              "sentenceIndex": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "firstQuestion": 19,
+      "lastQuestion": 21,
+      "instruction": "Passage 2 · Questions 19–21",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 193.6,
+        "end": 369.21
+      },
+      "questions": [
+        {
+          "numbers": [
+            19
+          ],
+          "selectCount": 1,
+          "prompt": "When are job seekers willing to explore jobs with lower salaries, according to a new study?",
+          "options": [
+            {
+              "key": "A",
+              "text": "When companies share their information online."
+            },
+            {
+              "key": "B",
+              "text": "When their job search criteria are met fully."
+            },
+            {
+              "key": "C",
+              "text": "When companies embrace greater diversity"
+            },
+            {
+              "key": "D",
+              "text": "When they find job postings visually attractive."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 194.1,
+          "clipEnd": 204.03,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 194.1,
+              "end": 204.03
+            }
+          ],
+          "transcript": "A new study finds that job seekers are even willing to explore jobs with lower salaries when companies are more diverse.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202412",
+              "sectionId": "t1s3",
+              "sentenceIndex": 12
+            }
+          ]
+        },
+        {
+          "numbers": [
+            20
+          ],
+          "selectCount": 1,
+          "prompt": "What did participants see in the baseline condition of the study?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Emails in the normal format."
+            },
+            {
+              "key": "B",
+              "text": "Major companies in one location."
+            },
+            {
+              "key": "C",
+              "text": "All companies in the same sector."
+            },
+            {
+              "key": "D",
+              "text": "Various aspects of a company's workforce."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 224.34,
+          "clipEnd": 258.63,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 224.34,
+              "end": 258.63
+            }
+          ],
+          "transcript": "In the baseline condition, participants saw emails in the normal format, with no information on diversity; in the diversity condition, participants saw a diversity score for each listing: information about the race, gender, education, and language skills of a company's workforce compared to others in the same sector and location.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202412",
+              "sectionId": "t1s3",
+              "sentenceIndex": 16
+            }
+          ]
+        },
+        {
+          "numbers": [
+            21
+          ],
+          "selectCount": 1,
+          "prompt": "What does the passage say participants seem to be paying attention to?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Job security."
+            },
+            {
+              "key": "B",
+              "text": "Potential pay raises."
+            },
+            {
+              "key": "C",
+              "text": "Minimum base salary."
+            },
+            {
+              "key": "D",
+              "text": "Information about diversity."
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "clipStart": 259.16,
+          "clipEnd": 287.09,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 259.16,
+              "end": 287.09
+            }
+          ],
+          "transcript": "Participants in the diversity condition tended to click on job listings from companies with slightly higher diversity scores than those in the baseline condition: that is, participants seemed to be paying attention to information about diversity, and using this when deciding whether to click on the listing.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202412",
+              "sectionId": "t1s3",
+              "sentenceIndex": 18
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "firstQuestion": 22,
+      "lastQuestion": 25,
+      "instruction": "Passage 3 · Questions 22–25",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 369.21,
+        "end": 558.61
+      },
+      "questions": [
+        {
+          "numbers": [
+            22
+          ],
+          "selectCount": 1,
+          "prompt": "What does the passage say about the findings of a new study from Oregon State University?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Positive."
+            },
+            {
+              "key": "B",
+              "text": "Original."
+            },
+            {
+              "key": "C",
+              "text": "Important."
+            },
+            {
+              "key": "D",
+              "text": "Surprising."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 369.72,
+          "clipEnd": 386.53,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 369.72,
+              "end": 386.53
+            }
+          ],
+          "transcript": "The findings are important because there is a growing body of evidence that dogs can help children in many ways.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202412",
+              "sectionId": "t1s3",
+              "sentenceIndex": 21
+            }
+          ]
+        },
+        {
+          "numbers": [
+            23
+          ],
+          "selectCount": 1,
+          "prompt": "What does a growing body of evidence show according to the passage?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Dogs match their behavior with kids as much as with adults."
+            },
+            {
+              "key": "B",
+              "text": "Kids and adults alike find in dogs a source of attachment."
+            },
+            {
+              "key": "C",
+              "text": "Kids' attitude to dogs is influenced by adults."
+            },
+            {
+              "key": "D",
+              "text": "Dogs can help kids in many ways."
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "clipStart": 369.72,
+          "clipEnd": 386.53,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 369.72,
+              "end": 386.53
+            }
+          ],
+          "transcript": "The findings are important because there is a growing body of evidence that dogs can help children in many ways.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202412",
+              "sectionId": "t1s3",
+              "sentenceIndex": 21
+            }
+          ]
+        },
+        {
+          "numbers": [
+            24
+          ],
+          "selectCount": 1,
+          "prompt": "What did Monique Udell say their study suggests?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Dogs pay much attention to the kids they live with."
+            },
+            {
+              "key": "B",
+              "text": "Dogs view both adults and kids as social companions."
+            },
+            {
+              "key": "C",
+              "text": "Kids differ from adults in their behavior towards dogs."
+            },
+            {
+              "key": "D",
+              "text": "Kids need to be aware of the risks in playing with dogs."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 400.28,
+          "clipEnd": 418.37,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 400.28,
+              "end": 418.37
+            }
+          ],
+          "transcript": "\"The great news is that this study suggests dogs are paying a lot of attention to the kids that they live with,\" said Monique Udell, the lead author of the study.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202412",
+              "sectionId": "t1s3",
+              "sentenceIndex": 24
+            }
+          ]
+        },
+        {
+          "numbers": [
+            25
+          ],
+          "selectCount": 1,
+          "prompt": "What does research show kids are very capable of doing?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Understanding dogs."
+            },
+            {
+              "key": "B",
+              "text": "Training dogs."
+            },
+            {
+              "key": "C",
+              "text": "Taking care of dogs."
+            },
+            {
+              "key": "D",
+              "text": "Associating with dogs."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 456.96,
+          "clipEnd": 467.59,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 456.96,
+              "end": 467.59
+            }
+          ],
+          "transcript": "\"But research does show that kids are very capable of training dogs.\"",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202412",
+              "sectionId": "t1s3",
+              "sentenceIndex": 30
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

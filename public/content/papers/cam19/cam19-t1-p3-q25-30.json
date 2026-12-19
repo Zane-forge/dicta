@@ -1,0 +1,119 @@
+{
+  "id": "cam19-t1-p3-q25-30",
+  "bookId": "cam19",
+  "bookNumber": 19,
+  "test": 1,
+  "part": 3,
+  "firstQuestion": 25,
+  "lastQuestion": 30,
+  "audio": "cam19/audio/cam19-t1-p3.mp3",
+  "durationSec": 420.23,
+  "blocks": [
+    {
+      "kind": "matching",
+      "firstQuestion": 25,
+      "lastQuestion": 30,
+      "instruction": "Choose SIX answers from the box and write the correct letter, A–H, next to Questions 25–30.",
+      "boxTitle": "Opinions",
+      "allowReuse": false,
+      "options": [
+        {
+          "key": "A",
+          "text": "This is only relevant to young people."
+        },
+        {
+          "key": "B",
+          "text": "This may have disappointing results."
+        },
+        {
+          "key": "C",
+          "text": "This already seems to be widespread."
+        },
+        {
+          "key": "D",
+          "text": "Retailers should do more to encourage this."
+        },
+        {
+          "key": "E",
+          "text": "More financial support is needed for this."
+        },
+        {
+          "key": "F",
+          "text": "Most people know little about this."
+        },
+        {
+          "key": "G",
+          "text": "There should be stricter regulations about this."
+        },
+        {
+          "key": "H",
+          "text": "This could be dangerous."
+        }
+      ],
+      "questions": [
+        {
+          "number": 25,
+          "prompt": "Use of local products",
+          "answer": "D",
+          "clipStart": 253.36,
+          "clipEnd": 258.56,
+          "transcript": "That seems so obvious, but the shops are still full of imported foods",
+          "trapDetail": "'shops still full of imported food' = 'Retailers should do more to encourage this' (D).",
+          "distractors": []
+        },
+        {
+          "number": 26,
+          "prompt": "Reduction in unnecessary packaging",
+          "answer": "G",
+          "clipStart": 271.8,
+          "clipEnd": 281.0,
+          "transcript": "just about everything you buy in supermarkets is still covered in plastic. The government needs to do something about it",
+          "trapDetail": "'government needs to do something' = 'There should be stricter regulations about this' (G).",
+          "distractors": []
+        },
+        {
+          "number": 27,
+          "prompt": "Gluten-free and lactose-free food",
+          "answer": "C",
+          "clipStart": 282.04,
+          "clipEnd": 293.64,
+          "transcript": "Do you think there'll be more interest in gluten and lactose-free food? It's already everywhere",
+          "trapDetail": "'already everywhere' = 'This already seems to be widespread' (C).",
+          "distractors": []
+        },
+        {
+          "number": 28,
+          "prompt": "Use of branded products related to celebrity chefs",
+          "answer": "B",
+          "clipStart": 321.32,
+          "clipEnd": 335.94,
+          "transcript": "I bought something like that once, but I won't again",
+          "trapDetail": "'bought once, won't again' = 'This may have disappointing results' (B).",
+          "distractors": []
+        },
+        {
+          "number": 29,
+          "prompt": "Development of 'ghost kitchens' for takeaway food",
+          "answer": "F",
+          "clipStart": 337.33,
+          "clipEnd": 352.15,
+          "transcript": "Did the article mention 'ghost kitchens' used to produce takeaway food? Most people have never heard of them",
+          "trapDetail": "'never heard of them' = 'Most people know little about this' (F).",
+          "distractors": []
+        },
+        {
+          "number": 30,
+          "prompt": "Use of mushrooms for common health concerns",
+          "answer": "H",
+          "clipStart": 365.18,
+          "clipEnd": 373.2,
+          "transcript": "Did you know more and more people are using all sorts of different mushrooms now, to treat different health concerns? That could go wrong",
+          "trapDetail": "'could go wrong' = 'This could be dangerous' (H).",
+          "distractors": []
+        }
+      ],
+      "leadPrompt": "What is the students’ opinion about each of the following food trends?"
+    }
+  ],
+  "audioStartSec": 233.34
+}

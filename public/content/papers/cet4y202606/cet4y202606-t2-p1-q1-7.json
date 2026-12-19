@@ -1,0 +1,386 @@
+{
+  "id": "cet4y202606-t2-p1-q1-7",
+  "bookId": "cet4y202606",
+  "bookNumber": 202606,
+  "exam": "cet4",
+  "year": 2026,
+  "month": 6,
+  "variant": 2,
+  "materialType": "news",
+  "test": 2,
+  "part": 1,
+  "firstQuestion": 1,
+  "lastQuestion": 7,
+  "audio": "cet4y202606/audio/cet4y202606-t2-p1.mp3",
+  "durationSec": 375.32,
+  "blocks": [
+    {
+      "kind": "choice",
+      "firstQuestion": 1,
+      "lastQuestion": 2,
+      "instruction": "News Report 1 · Questions 1–2",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 0,
+        "end": 115.07
+      },
+      "questions": [
+        {
+          "numbers": [
+            1
+          ],
+          "selectCount": 1,
+          "prompt": "What does the news report say about Nancy Gifford?",
+          "options": [
+            {
+              "key": "A",
+              "text": "She was born months after the end of World War I."
+            },
+            {
+              "key": "B",
+              "text": "She has been living in her house throughout her life."
+            },
+            {
+              "key": "C",
+              "text": "She suffered a great deal during the Second World War."
+            },
+            {
+              "key": "D",
+              "text": "She is a 102-year-old woman living in Somerset Village."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 2.33,
+          "clipEnd": 19.3,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 2.33,
+              "end": 19.3
+            }
+          ],
+          "transcript": "Nancy Gifford was born months after the end of the First World War, and spent 102 years living in her three-bedroom house in the Somerset Village of Street.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202606",
+              "sectionId": "t2s1",
+              "sentenceIndex": 1
+            }
+          ]
+        },
+        {
+          "numbers": [
+            2
+          ],
+          "selectCount": 1,
+          "prompt": "Why is Mrs. Gifford selling the house?",
+          "options": [
+            {
+              "key": "A",
+              "text": "She has been persuaded by the estate agent."
+            },
+            {
+              "key": "B",
+              "text": "She needs the money badly for her health."
+            },
+            {
+              "key": "C",
+              "text": "She is leaving Glastonbury Village."
+            },
+            {
+              "key": "D",
+              "text": "She is moving to a nursing home."
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "clipStart": 56.41,
+          "clipEnd": 68.64,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 56.41,
+              "end": 68.64
+            }
+          ],
+          "transcript": "Mrs. Gifford is selling the house and moving to a nursing home in nearby Glastonbury because of her health.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202606",
+              "sectionId": "t2s1",
+              "sentenceIndex": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "firstQuestion": 3,
+      "lastQuestion": 4,
+      "instruction": "News Report 2 · Questions 3–4",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 115.07,
+        "end": 225.28
+      },
+      "questions": [
+        {
+          "numbers": [
+            3
+          ],
+          "selectCount": 1,
+          "prompt": "What does the news report say was key to the man's rescue?",
+          "options": [
+            {
+              "key": "A",
+              "text": "The navy's timely arrival."
+            },
+            {
+              "key": "B",
+              "text": "His rich sailing experience."
+            },
+            {
+              "key": "C",
+              "text": "The word HELP written on the boat."
+            },
+            {
+              "key": "D",
+              "text": "His use of a mirror to send a signal."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 117.57,
+          "clipEnd": 134.2,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 117.57,
+              "end": 134.2
+            }
+          ],
+          "transcript": "The man, 47, wrote the word \"HELP\" in English on the boat, which was key to his rescue.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202606",
+              "sectionId": "t2s1",
+              "sentenceIndex": 10
+            }
+          ]
+        },
+        {
+          "numbers": [
+            4
+          ],
+          "selectCount": 1,
+          "prompt": "What do we learn about the man when he was rescued?",
+          "options": [
+            {
+              "key": "A",
+              "text": "He lost all consciousness."
+            },
+            {
+              "key": "B",
+              "text": "He was in good condition."
+            },
+            {
+              "key": "C",
+              "text": "He was too distressed to pick himself up."
+            },
+            {
+              "key": "D",
+              "text": "He entirely abandoned himself to despair."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 169.33,
+          "clipEnd": 177.9,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 169.33,
+              "end": 177.9
+            }
+          ],
+          "transcript": "He was found in good health but had lost weight.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202606",
+              "sectionId": "t2s1",
+              "sentenceIndex": 18
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "firstQuestion": 5,
+      "lastQuestion": 7,
+      "instruction": "News Report 3 · Questions 5–7",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 225.28,
+        "end": 375.32
+      },
+      "questions": [
+        {
+          "numbers": [
+            5
+          ],
+          "selectCount": 1,
+          "prompt": "What do we learn about the elementary and middle schools to be closed in Denver?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Their efforts to provide social services have been ignored."
+            },
+            {
+              "key": "B",
+              "text": "They have been criticized by the Denver school board."
+            },
+            {
+              "key": "C",
+              "text": "They have taken various steps to get more funding."
+            },
+            {
+              "key": "D",
+              "text": "Their enrollment has been on a noticeable decline."
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "clipStart": 226.51,
+          "clipEnd": 236.96,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 226.51,
+              "end": 236.96
+            }
+          ],
+          "transcript": "The board of Denver public schools is set to close several elementary and middle schools to make up for a decreased budget caused by declining enrollment.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202606",
+              "sectionId": "t2s1",
+              "sentenceIndex": 19
+            }
+          ]
+        },
+        {
+          "numbers": [
+            6
+          ],
+          "selectCount": 1,
+          "prompt": "What does the Denver district expect to do in the next three years?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Approve criteria for closing schools with decreased funding."
+            },
+            {
+              "key": "B",
+              "text": "Enroll 3,000 fewer elementary and middle school students."
+            },
+            {
+              "key": "C",
+              "text": "Decide which elementary and middle schools to close."
+            },
+            {
+              "key": "D",
+              "text": "Alter its per-pupil funding policy on a rational basis."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 242.73,
+          "clipEnd": 265.56,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 242.73,
+              "end": 265.56
+            }
+          ],
+          "transcript": "In the next three years, the district expects to enroll 3,000 fewer elementary and middle school students, it said.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202606",
+              "sectionId": "t2s1",
+              "sentenceIndex": 22
+            }
+          ]
+        },
+        {
+          "numbers": [
+            7
+          ],
+          "selectCount": 1,
+          "prompt": "Why are some schools in Denver to be closed according to the district spokesperson?",
+          "options": [
+            {
+              "key": "A",
+              "text": "To enable the district to remain competitive."
+            },
+            {
+              "key": "B",
+              "text": "To avoid a negative impact on its economy."
+            },
+            {
+              "key": "C",
+              "text": "To keep the district free of debt."
+            },
+            {
+              "key": "D",
+              "text": "To obtain the expected funding."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 267.27,
+          "clipEnd": 291.16,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 267.27,
+              "end": 291.16
+            }
+          ],
+          "transcript": "But in order for the district to stay out of debt, it's a step that needs to be taken,\" he said.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202606",
+              "sectionId": "t2s1",
+              "sentenceIndex": 25
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

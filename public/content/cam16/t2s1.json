@@ -1,0 +1,639 @@
+{
+  "id": "t2s1",
+  "test": 2,
+  "section": 1,
+  "title": "Requirements",
+  "sentences": [
+    {
+      "index": 0,
+      "audio": "audio/t2s1/000.mp3",
+      "start": 76.52,
+      "end": 78.32,
+      "text": "Hello, Picturerep. Can I help you?",
+      "blanks": []
+    },
+    {
+      "index": 1,
+      "audio": "audio/t2s1/001.mp3",
+      "start": 78.7,
+      "end": 87.65,
+      "text": "Oh, hi. I saw your advertisement about copying pictures to disk and I'd like a bit more information about what you do.",
+      "blanks": [
+        {
+          "id": "t2s1-b001",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 19,
+          "charEnd": 32,
+          "answer": "advertisement",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "audio": "audio/t2s1/002.mp3",
+      "start": 87.65,
+      "end": 89.66,
+      "text": "Sure. What would you like to know?",
+      "blanks": []
+    },
+    {
+      "index": 3,
+      "audio": "audio/t2s1/003.mp3",
+      "start": 90.08,
+      "end": 104.0,
+      "text": "Well, I've got a box full of old family photos that's been up in the attic for years, some of them must be 50 or 60 years old, and I'd like to get them converted to digital format.",
+      "blanks": [
+        {
+          "id": "t2s1-b002",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 33,
+          "charEnd": 46,
+          "answer": "family photos",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b003",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 165,
+          "charEnd": 179,
+          "answer": "digital format",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "audio": "audio/t2s1/004.mp3",
+      "start": 104.0,
+      "end": 105.84,
+      "text": "Sure, we can do that for you.",
+      "blanks": []
+    },
+    {
+      "index": 5,
+      "audio": "audio/t2s1/005.mp3",
+      "start": 106.22,
+      "end": 114.58,
+      "text": "Right. And what about size? The photos are all sorts of sizes - are there any restrictions?",
+      "blanks": [
+        {
+          "id": "t2s1-b004",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 78,
+          "charEnd": 90,
+          "answer": "restrictions",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "audio": "audio/t2s1/006.mp3",
+      "start": 114.58,
+      "end": 126.46,
+      "text": "Well the maximum size of photo we can do with our normal services is 30 centimetres. And each picture must be a least 4 centimetres, that's the minimum we can cope with.",
+      "blanks": [
+        {
+          "id": "t2s1-b005",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 9,
+          "charEnd": 21,
+          "answer": "maximum size",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b006",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 159,
+          "charEnd": 168,
+          "answer": "cope with",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "audio": "audio/t2s1/007.mp3",
+      "start": 126.84,
+      "end": 133.26,
+      "text": "That should be fine. And some of them are in a frame - should I take them out before I send them?",
+      "blanks": [
+        {
+          "id": "t2s1-b007",
+          "kind": "keypoint",
+          "questionNo": 1,
+          "charStart": 47,
+          "charEnd": 52,
+          "answer": "frame",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "audio": "audio/t2s1/008.mp3",
+      "start": 133.7,
+      "end": 141.26,
+      "text": "Yes please, we can't copy them otherwise. And also the photos must all be separate, they mustn't be stuck into an album.",
+      "blanks": [
+        {
+          "id": "t2s1-b008",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 74,
+          "charEnd": 82,
+          "answer": "separate",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b009",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 114,
+          "charEnd": 119,
+          "answer": "album",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "audio": "audio/t2s1/009.mp3",
+      "start": 141.84,
+      "end": 152.32,
+      "text": "OK, that's not a problem. So can you give me an idea of how much this will cost? I've got about 360 photos I think.",
+      "blanks": []
+    },
+    {
+      "index": 10,
+      "audio": "audio/t2s1/010.mp3",
+      "start": 152.86,
+      "end": 159.67,
+      "text": "We charge £195 for 300 to 400 photos for the basic service.",
+      "blanks": [
+        {
+          "id": "t2s1-b010",
+          "kind": "keypoint",
+          "questionNo": 2,
+          "charStart": 11,
+          "charEnd": 14,
+          "answer": "195",
+          "accepted": [
+            "one hundred and ninety five",
+            "one hundred ninety-five"
+          ]
+        },
+        {
+          "id": "t2s1-b011",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 45,
+          "charEnd": 58,
+          "answer": "basic service",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "audio": "audio/t2s1/011.mp3",
+      "start": 159.67,
+      "end": 162.74,
+      "text": "OK. And does that include the disk?",
+      "blanks": []
+    },
+    {
+      "index": 12,
+      "audio": "audio/t2s1/012.mp3",
+      "start": 163.3,
+      "end": 167.94,
+      "text": "Yes, one disk - but you can get extra ones for £5 each.",
+      "blanks": []
+    },
+    {
+      "index": 13,
+      "audio": "audio/t2s1/013.mp3",
+      "start": 168.44,
+      "end": 173.24,
+      "text": "That's good. So do I need to pay when I send you the photos?",
+      "blanks": []
+    },
+    {
+      "index": 14,
+      "audio": "audio/t2s1/014.mp3",
+      "start": 173.24,
+      "end": 184.3,
+      "text": "No, we won't need anything until we've actually copied the pictures. Then we'll let you know how much it is, and once we've received the payment, we'll send the parcel off to you.",
+      "blanks": [
+        {
+          "id": "t2s1-b012",
+          "kind": "keypoint",
+          "questionNo": 3,
+          "charStart": 137,
+          "charEnd": 144,
+          "answer": "payment",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "audio": "audio/t2s1/015.mp3",
+      "start": 184.68,
+      "end": 185.06,
+      "text": "Right.",
+      "blanks": []
+    },
+    {
+      "index": 16,
+      "audio": "audio/t2s1/016.mp3",
+      "start": 231.9,
+      "end": 235.62,
+      "text": "Is there anything else you'd like to ask about our services?",
+      "blanks": []
+    },
+    {
+      "index": 17,
+      "audio": "audio/t2s1/017.mp3",
+      "start": 235.62,
+      "end": 246.02,
+      "text": "Yes. I've roughly sorted out the photos into groups, according to what they're about - so can you keep them in those groups when you copy them?",
+      "blanks": [
+        {
+          "id": "t2s1-b013",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 18,
+          "charEnd": 28,
+          "answer": "sorted out",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "audio": "audio/t2s1/018.mp3",
+      "start": 246.62,
+      "end": 254.41,
+      "text": "Sure. We'll save each group in a different folder on the disk and if you like, you can suggest a name for each folder.",
+      "blanks": [
+        {
+          "id": "t2s1-b014",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 33,
+          "charEnd": 49,
+          "answer": "different folder",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "audio": "audio/t2s1/019.mp3",
+      "start": 254.41,
+      "end": 258.75,
+      "text": "So I could have one called 'Grandparents' for instance?",
+      "blanks": [
+        {
+          "id": "t2s1-b015",
+          "kind": "keypoint",
+          "questionNo": 4,
+          "charStart": 28,
+          "charEnd": 40,
+          "answer": "Grandparents",
+          "accepted": [
+            "grandparents"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "audio": "audio/t2s1/020.mp3",
+      "start": 258.75,
+      "end": 260.25,
+      "text": "Exactly.",
+      "blanks": []
+    },
+    {
+      "index": 21,
+      "audio": "audio/t2s1/021.mp3",
+      "start": 260.25,
+      "end": 267.33,
+      "text": "And do you do anything besides scan the photos? Like, can you make any improvements?",
+      "blanks": [
+        {
+          "id": "t2s1-b016",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 31,
+          "charEnd": 35,
+          "answer": "scan",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b017",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 71,
+          "charEnd": 83,
+          "answer": "improvements",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "audio": "audio/t2s1/022.mp3",
+      "start": 267.33,
+      "end": 278.76,
+      "text": "Yes, in the standard service each photo is checked, and we can sometimes touch up the colour a bit, or improve the contrast - that can make a big difference.",
+      "blanks": [
+        {
+          "id": "t2s1-b018",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 12,
+          "charEnd": 28,
+          "answer": "standard service",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b019",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 73,
+          "charEnd": 81,
+          "answer": "touch up",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b020",
+          "kind": "keypoint",
+          "questionNo": 5,
+          "charStart": 86,
+          "charEnd": 92,
+          "answer": "colour",
+          "accepted": [
+            "color"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "audio": "audio/t2s1/023.mp3",
+      "start": 278.76,
+      "end": 285.88,
+      "text": "OK. And some of the photos are actually quite fragile - they won't get damaged in the process, will they?",
+      "blanks": [
+        {
+          "id": "t2s1-b021",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 46,
+          "charEnd": 53,
+          "answer": "fragile",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b022",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 67,
+          "charEnd": 78,
+          "answer": "get damaged",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "audio": "audio/t2s1/024.mp3",
+      "start": 286.38,
+      "end": 294.16,
+      "text": "No, if any look particularly fragile, we'd do them by hand. We do realise how precious these old photos can be.",
+      "blanks": [
+        {
+          "id": "t2s1-b023",
+          "kind": "keypoint",
+          "questionNo": 6,
+          "charStart": 54,
+          "charEnd": 58,
+          "answer": "hand",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b024",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 78,
+          "charEnd": 86,
+          "answer": "precious",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "audio": "audio/t2s1/025.mp3",
+      "start": 294.72,
+      "end": 295.5,
+      "text": "Sure.",
+      "blanks": []
+    },
+    {
+      "index": 26,
+      "audio": "audio/t2s1/026.mp3",
+      "start": 295.5,
+      "end": 307.04,
+      "text": "And another thing is we can make changes to a photo if you want - so if you want to remove an object from a photo, or maybe alter the background, we can do that.",
+      "blanks": [
+        {
+          "id": "t2s1-b025",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 28,
+          "charEnd": 40,
+          "answer": "make changes",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b026",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 84,
+          "charEnd": 100,
+          "answer": "remove an object",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b027",
+          "kind": "keypoint",
+          "questionNo": 7,
+          "charStart": 134,
+          "charEnd": 144,
+          "answer": "background",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "audio": "audio/t2s1/027.mp3",
+      "start": 307.36,
+      "end": 323.14,
+      "text": "Really? I might be interested in that. I'll have a look through the photos and see. Oh, and talking of fixing photos - I've got a few that aren't properly in focus. Can you do anything to make that better?",
+      "blanks": [
+        {
+          "id": "t2s1-b028",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 51,
+          "charEnd": 63,
+          "answer": "look through",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b029",
+          "kind": "keypoint",
+          "questionNo": 8,
+          "charStart": 158,
+          "charEnd": 163,
+          "answer": "focus",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "audio": "audio/t2s1/028.mp3",
+      "start": 323.14,
+      "end": 326.45,
+      "text": "No, I'm afraid that's one thing we can't do.",
+      "blanks": []
+    },
+    {
+      "index": 29,
+      "audio": "audio/t2s1/029.mp3",
+      "start": 327.01,
+      "end": 327.35,
+      "text": "OK.",
+      "blanks": []
+    },
+    {
+      "index": 30,
+      "audio": "audio/t2s1/030.mp3",
+      "start": 327.91,
+      "end": 330.25,
+      "text": "Any other information I can give you?",
+      "blanks": []
+    },
+    {
+      "index": 31,
+      "audio": "audio/t2s1/031.mp3",
+      "start": 330.25,
+      "end": 333.93,
+      "text": "Er … oh, how long will it all take?",
+      "blanks": []
+    },
+    {
+      "index": 32,
+      "audio": "audio/t2s1/032.mp3",
+      "start": 334.51,
+      "end": 337.44,
+      "text": "We aim to get the copying done in ten days.",
+      "blanks": [
+        {
+          "id": "t2s1-b030",
+          "kind": "keypoint",
+          "questionNo": 9,
+          "charStart": 34,
+          "charEnd": 42,
+          "answer": "ten days",
+          "accepted": [
+            "10 days"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 33,
+      "audio": "audio/t2s1/033.mp3",
+      "start": 337.44,
+      "end": 343.85,
+      "text": "Fine. Right, well I'll get the photos packed up in a box and post them off to you.",
+      "blanks": [
+        {
+          "id": "t2s1-b031",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 38,
+          "charEnd": 47,
+          "answer": "packed up",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b032",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 61,
+          "charEnd": 74,
+          "answer": "post them off",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 34,
+      "audio": "audio/t2s1/034.mp3",
+      "start": 344.25,
+      "end": 352.18,
+      "text": "Right. If you've got a strong cardboard box, that's best. We've found that plastic ones sometimes break in the post.",
+      "blanks": [
+        {
+          "id": "t2s1-b033",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 30,
+          "charEnd": 43,
+          "answer": "cardboard box",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b034",
+          "kind": "keypoint",
+          "questionNo": 10,
+          "charStart": 75,
+          "charEnd": 82,
+          "answer": "plastic",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 35,
+      "audio": "audio/t2s1/035.mp3",
+      "start": 352.18,
+      "end": 357.15,
+      "text": "OK. Right, thanks for your help. Bye.",
+      "blanks": []
+    },
+    {
+      "index": 36,
+      "audio": "audio/t2s1/036.mp3",
+      "start": 357.15,
+      "end": 357.64,
+      "text": "Bye.",
+      "blanks": []
+    }
+  ]
+}

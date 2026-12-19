@@ -1,0 +1,109 @@
+.tabs {
+  flex: none;
+  max-width: 100%;
+  font-size: var(--font-ui);
+  color: var(--text-secondary);
+}
+
+/* 玻璃选项把选中字写成 text-neutral-900，dark: 变体又被全局关掉，夜间会落到黑字。 */
+:global(html[data-theme="dark"]) .tabs [role="radio"] {
+  color: var(--text-secondary);
+}
+
+:global(html[data-theme="dark"]) .tabs [role="radio"]:is([aria-checked="true"], :hover, :active) {
+  color: var(--text-primary);
+}
+
+.fullWidth {
+  width: 100%;
+  max-width: none;
+  display: flex;
+  box-sizing: border-box;
+}
+
+.fullWidth > [role="radio"],
+.fullWidth > [role="tab"] {
+  flex: 1 1 0;
+  min-width: 0;
+  justify-content: center;
+}
+
+.lens {
+  background: var(--home-surface) !important;
+  box-shadow: var(--glass-inset);
+}
+
+.inertHost {
+  width: 100%;
+  max-width: 100%;
+}
+
+.plain {
+  display: inline-flex;
+  align-items: center;
+  box-sizing: border-box;
+  max-width: 100%;
+  gap: var(--tabs-pad);
+  padding: var(--tabs-pad);
+  border-radius: var(--radius-pill);
+  background: var(--neu-track);
+  box-shadow: var(--shadow-inset);
+  overflow: visible;
+}
+
+.option {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  overflow: visible;
+  min-width: 0;
+  margin: 0;
+  padding-inline: 0.75rem;
+  border: 0;
+  border-radius: var(--radius-pill);
+  outline: none;
+  background: transparent;
+  color: var(--text-secondary);
+  font-family: inherit;
+  font-size: var(--font-ui);
+  font-weight: 600;
+  line-height: 1;
+  gap: 0.35em;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.option svg {
+  width: 1em;
+  height: 1em;
+  flex: none;
+}
+
+.option:focus-visible,
+.tabs [role="radio"]:focus-visible,
+.tabs [role="tab"]:focus-visible {
+  outline: var(--focus-ring);
+  outline-offset: 2px;
+}
+
+.option:disabled {
+  opacity: var(--glass-disabled);
+  cursor: default;
+}
+
+.itemSm {
+  height: var(--tabs-height-sm);
+}
+
+.itemMd {
+  height: var(--tabs-height-md);
+}
+
+.itemLg {
+  height: var(--tabs-height-lg);
+}
+
+.optionOn {
+  color: var(--text-primary);
+}

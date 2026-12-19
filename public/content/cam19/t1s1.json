@@ -1,0 +1,603 @@
+{
+  "id": "t1s1",
+  "test": 1,
+  "section": 1,
+  "title": "The park",
+  "sentences": [
+    {
+      "index": 0,
+      "audio": "audio/t1s1/000.mp3",
+      "start": 37.78,
+      "end": 38.08,
+      "text": "Good morning. Hinchingbrooke Country Park, Sally speaking. I'm one of the rangers.",
+      "blanks": []
+    },
+    {
+      "index": 1,
+      "audio": "audio/t1s1/001.mp3",
+      "start": 54.56,
+      "end": 118.78,
+      "text": "Oh hello. My name's John Chapman, and I'm a teaching assistant at a local primary school. I've been asked to arrange a visit to the park for two of our classes.",
+      "blanks": []
+    },
+    {
+      "index": 2,
+      "audio": "audio/t1s1/002.mp3",
+      "start": 119.34,
+      "end": 122.11,
+      "text": "OK. What would you like to know?",
+      "blanks": []
+    },
+    {
+      "index": 3,
+      "audio": "audio/t1s1/003.mp3",
+      "start": 122.11,
+      "end": 129.3,
+      "text": "Well, I'm new to this area, so perhaps you could tell me something about the park first, please.",
+      "blanks": []
+    },
+    {
+      "index": 4,
+      "audio": "audio/t1s1/004.mp3",
+      "start": 129.68,
+      "end": 152.15,
+      "text": "Of course. Altogether the park covers 170 acres, that's 69 hectares. There are three main types of habitat: wetland, grassland and woodland. The woods are well established and varied, with an oak plantation, and other areas of mixed species.",
+      "blanks": [
+        {
+          "id": "t1s1-b001",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 42,
+          "charEnd": 47,
+          "answer": "acres",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b002",
+          "kind": "keypoint",
+          "questionNo": 1,
+          "charStart": 56,
+          "charEnd": 58,
+          "answer": "69",
+          "accepted": [
+            "sixty nine"
+          ]
+        },
+        {
+          "id": "t1s1-b003",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 99,
+          "charEnd": 106,
+          "answer": "habitat",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "audio": "audio/t1s1/005.mp3",
+      "start": 152.15,
+      "end": 152.68,
+      "text": "Right.",
+      "blanks": []
+    },
+    {
+      "index": 6,
+      "audio": "audio/t1s1/006.mp3",
+      "start": 153.14,
+      "end": 161.7,
+      "text": "The wetland is quite varied, too. The original farmland was dug up around 40 years ago to extract gravel.",
+      "blanks": [
+        {
+          "id": "t1s1-b004",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 47,
+          "charEnd": 55,
+          "answer": "farmland",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b005",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 60,
+          "charEnd": 66,
+          "answer": "dug up",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "audio": "audio/t1s1/007.mp3",
+      "start": 161.7,
+      "end": 175.78,
+      "text": "Once this work was completed, the gravel pits filled with water, forming the two large lakes. There are also several smaller ones, ponds and a stream that flows through the park.",
+      "blanks": [
+        {
+          "id": "t1s1-b006",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 34,
+          "charEnd": 45,
+          "answer": "gravel pits",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b007",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 46,
+          "charEnd": 63,
+          "answer": "filled with water",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b008",
+          "kind": "keypoint",
+          "questionNo": 2,
+          "charStart": 143,
+          "charEnd": 149,
+          "answer": "stream",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "audio": "audio/t1s1/008.mp3",
+      "start": 176.3,
+      "end": 183.81,
+      "text": "OK, so I suppose with these different habitats there's quite a variety of wildlife.",
+      "blanks": [
+        {
+          "id": "t1s1-b009",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 63,
+          "charEnd": 82,
+          "answer": "variety of wildlife",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "audio": "audio/t1s1/009.mp3",
+      "start": 183.81,
+      "end": 193.15,
+      "text": "There certainly is – a lot of different species of birds and insects, and also animals like deer and rabbits.",
+      "blanks": [
+        {
+          "id": "t1s1-b010",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 61,
+          "charEnd": 68,
+          "answer": "insects",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "audio": "audio/t1s1/010.mp3",
+      "start": 193.15,
+      "end": 200.76,
+      "text": "And I understand you organise educational visits for school parties.",
+      "blanks": [
+        {
+          "id": "t1s1-b011",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 30,
+          "charEnd": 41,
+          "answer": "educational",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "audio": "audio/t1s1/011.mp3",
+      "start": 200.92,
+      "end": 205.88,
+      "text": "That's right. We can organise a wide range of activities and adapt them to suit all ages.",
+      "blanks": [
+        {
+          "id": "t1s1-b012",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 32,
+          "charEnd": 45,
+          "answer": "wide range of",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b013",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 75,
+          "charEnd": 88,
+          "answer": "suit all ages",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "audio": "audio/t1s1/012.mp3",
+      "start": 205.88,
+      "end": 209.26,
+      "text": "Can you give me some examples of the activities?",
+      "blanks": []
+    },
+    {
+      "index": 13,
+      "audio": "audio/t1s1/013.mp3",
+      "start": 209.26,
+      "end": 222.86,
+      "text": "Well, one focus is on science, where we help children to discover and study plants, trees and insects. They also collect and analyse data about the things they see.",
+      "blanks": [
+        {
+          "id": "t1s1-b014",
+          "kind": "keypoint",
+          "questionNo": 3,
+          "charStart": 133,
+          "charEnd": 137,
+          "answer": "data",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "audio": "audio/t1s1/014.mp3",
+      "start": 222.86,
+      "end": 223.5,
+      "text": "Uhuh.",
+      "blanks": []
+    },
+    {
+      "index": 15,
+      "audio": "audio/t1s1/015.mp3",
+      "start": 223.5,
+      "end": 235.81,
+      "text": "Another focus is on geography. The park is a great environment to learn and practice reading a map and using a compass to navigate around the park.",
+      "blanks": [
+        {
+          "id": "t1s1-b015",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 51,
+          "charEnd": 62,
+          "answer": "environment",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b016",
+          "kind": "keypoint",
+          "questionNo": 4,
+          "charStart": 95,
+          "charEnd": 98,
+          "answer": "map",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b017",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 111,
+          "charEnd": 118,
+          "answer": "compass",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "audio": "audio/t1s1/016.mp3",
+      "start": 235.81,
+      "end": 239.18,
+      "text": "Do you do anything connected with history?",
+      "blanks": []
+    },
+    {
+      "index": 17,
+      "audio": "audio/t1s1/017.mp3",
+      "start": 239.72,
+      "end": 250.19,
+      "text": "Yes, we do. For instance, the children can explore how the use of the land has changed over time. Then there's leisure and tourism.",
+      "blanks": [
+        {
+          "id": "t1s1-b018",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 111,
+          "charEnd": 130,
+          "answer": "leisure and tourism",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "audio": "audio/t1s1/018.mp3",
+      "start": 250.19,
+      "end": 253.98,
+      "text": "That focuses on your visitors, I would imagine.",
+      "blanks": [
+        {
+          "id": "t1s1-b019",
+          "kind": "keypoint",
+          "questionNo": 5,
+          "charStart": 21,
+          "charEnd": 29,
+          "answer": "visitors",
+          "accepted": [
+            "visitor"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "audio": "audio/t1s1/019.mp3",
+      "start": 254.44,
+      "end": 263.83,
+      "text": "Yes, mostly. The children find out about them, their requirements, the problems they may cause and how we manage these.",
+      "blanks": [
+        {
+          "id": "t1s1-b020",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 26,
+          "charEnd": 40,
+          "answer": "find out about",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b021",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 53,
+          "charEnd": 65,
+          "answer": "requirements",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "audio": "audio/t1s1/020.mp3",
+      "start": 263.83,
+      "end": 275.38,
+      "text": "And another subject we cover is music: here the children experiment with natural materials to create sounds and explore rhythm and tempo.",
+      "blanks": [
+        {
+          "id": "t1s1-b022",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 73,
+          "charEnd": 90,
+          "answer": "natural materials",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b023",
+          "kind": "keypoint",
+          "questionNo": 6,
+          "charStart": 101,
+          "charEnd": 107,
+          "answer": "sounds",
+          "accepted": [
+            "sound"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "audio": "audio/t1s1/021.mp3",
+      "start": 275.92,
+      "end": 276.82,
+      "text": "That must be fun!",
+      "blanks": []
+    },
+    {
+      "index": 22,
+      "audio": "audio/t1s1/022.mp3",
+      "start": 277.42,
+      "end": 279.54,
+      "text": "Most children really enjoy it.",
+      "blanks": []
+    },
+    {
+      "index": 23,
+      "audio": "audio/t1s1/023.mp3",
+      "start": 315.84,
+      "end": 329.33,
+      "text": "And of course, all the activities are educational, too. Learning outside the classroom encourages children to be creative, and to explore and discover for themselves.",
+      "blanks": [
+        {
+          "id": "t1s1-b024",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 65,
+          "charEnd": 86,
+          "answer": "outside the classroom",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "audio": "audio/t1s1/024.mp3",
+      "start": 329.33,
+      "end": 335.38,
+      "text": "I would imagine they get a sense of freedom that might not be a normal part of their lives.",
+      "blanks": [
+        {
+          "id": "t1s1-b025",
+          "kind": "keypoint",
+          "questionNo": 7,
+          "charStart": 36,
+          "charEnd": 43,
+          "answer": "freedom",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "audio": "audio/t1s1/025.mp3",
+      "start": 335.82,
+      "end": 348.42,
+      "text": "That's right. And very often the children discover that they can do things they didn't know they could do, and they develop new skills. This gives them greater self-confidence.",
+      "blanks": [
+        {
+          "id": "t1s1-b026",
+          "kind": "keypoint",
+          "questionNo": 8,
+          "charStart": 128,
+          "charEnd": 134,
+          "answer": "skills",
+          "accepted": [
+            "skill"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "audio": "audio/t1s1/026.mp3",
+      "start": 348.42,
+      "end": 362.45,
+      "text": "It sounds great. So, what about the practical side of it? How much does it cost for a full-day visit? We would expect to bring between 30 and 40 children.",
+      "blanks": []
+    },
+    {
+      "index": 27,
+      "audio": "audio/t1s1/027.mp3",
+      "start": 362.93,
+      "end": 378.68,
+      "text": "If there are over 30, it costs £ 4.95 for each child who attends on the day. We invoice you afterwards, so you don't pay for children who can't come because of sickness, for example.",
+      "blanks": [
+        {
+          "id": "t1s1-b027",
+          "kind": "keypoint",
+          "questionNo": 9,
+          "charStart": 33,
+          "charEnd": 37,
+          "answer": "4.95",
+          "accepted": [
+            "4:95",
+            "four pounds ninety five"
+          ]
+        },
+        {
+          "id": "t1s1-b028",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 57,
+          "charEnd": 64,
+          "answer": "attends",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b029",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 80,
+          "charEnd": 87,
+          "answer": "invoice",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "audio": "audio/t1s1/028.mp3",
+      "start": 378.68,
+      "end": 384.46,
+      "text": "There's no charge for leaders and other adults – as many as you want to bring.",
+      "blanks": [
+        {
+          "id": "t1s1-b030",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 8,
+          "charEnd": 17,
+          "answer": "no charge",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b031",
+          "kind": "keypoint",
+          "questionNo": 10,
+          "charStart": 22,
+          "charEnd": 29,
+          "answer": "leaders",
+          "accepted": [
+            "leader"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "audio": "audio/t1s1/029.mp3",
+      "start": 384.94,
+      "end": 396.1,
+      "text": "That sounds very fair. Well, thanks for all the information. I'll need to discuss it with my colleagues, and I hope to get back to you soon to make a booking.",
+      "blanks": [
+        {
+          "id": "t1s1-b032",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 93,
+          "charEnd": 103,
+          "answer": "colleagues",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b033",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 143,
+          "charEnd": 157,
+          "answer": "make a booking",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "audio": "audio/t1s1/030.mp3",
+      "start": 396.56,
+      "end": 399.9,
+      "text": "We'll look forward to hearing from you. Goodbye.",
+      "blanks": [
+        {
+          "id": "t1s1-b034",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 6,
+          "charEnd": 21,
+          "answer": "look forward to",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "audio": "audio/t1s1/031.mp3",
+      "start": 399.9,
+      "end": 401.86,
+      "text": "Goodbye, and thank you.",
+      "blanks": []
+    }
+  ]
+}

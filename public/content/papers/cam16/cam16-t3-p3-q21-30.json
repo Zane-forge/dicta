@@ -1,0 +1,305 @@
+{
+  "id": "cam16-t3-p3-q21-30",
+  "bookId": "cam16",
+  "bookNumber": 16,
+  "test": 3,
+  "part": 3,
+  "firstQuestion": 21,
+  "lastQuestion": 30,
+  "audio": "cam16/audio/cam16-t3-p3.mp3",
+  "durationSec": 411.38,
+  "blocks": [
+    {
+      "kind": "choice",
+      "firstQuestion": 21,
+      "lastQuestion": 24,
+      "instruction": "Choose TWO letters, A–E.",
+      "questions": [
+        {
+          "numbers": [
+            21,
+            22
+          ],
+          "selectCount": 2,
+          "prompt": "Which TWO points does Adam make about his experiment on artificial sweeteners?",
+          "options": [
+            {
+              "key": "A",
+              "text": "The results were what he had predicted."
+            },
+            {
+              "key": "B",
+              "text": "The experiment was simple to set up"
+            },
+            {
+              "key": "C",
+              "text": "A large sample of people was tested."
+            },
+            {
+              "key": "D",
+              "text": "The subjects were unaware of what they were drinking."
+            },
+            {
+              "key": "E",
+              "text": "The test was repeated several times for each person."
+            }
+          ],
+          "answers": [
+            "C",
+            "D"
+          ],
+          "clipStart": 64.61,
+          "clipEnd": 79.99,
+          "transcript": "make sure that people didn't know which drink I was giving them [D] ... hard to keep track of it all, especially as I had so many people doing it [C]",
+          "trapDetail": "'didn't know which drink' = unaware what drinking (D); 'so many people doing it' = large sample tested (C).",
+          "distractors": [],
+          "clips": [
+            {
+              "label": "答案 D",
+              "start": 64.61,
+              "end": 74.27
+            },
+            {
+              "label": "答案 C",
+              "start": 74.03,
+              "end": 79.99
+            }
+          ]
+        },
+        {
+          "numbers": [
+            23,
+            24
+          ],
+          "selectCount": 2,
+          "prompt": "Which TWO problems did Rosie have when measuring the fat content of nuts?",
+          "options": [
+            {
+              "key": "A",
+              "text": "She used the wrong sort of nuts."
+            },
+            {
+              "key": "B",
+              "text": "She used an unsuitable chemical."
+            },
+            {
+              "key": "C",
+              "text": "She did not grind the nuts finely enough."
+            },
+            {
+              "key": "D",
+              "text": "The information on the nut package was incorrect."
+            },
+            {
+              "key": "E",
+              "text": "The weighing scales may have been unsuitable."
+            }
+          ],
+          "answers": [
+            "C",
+            "E"
+          ],
+          "clipStart": 119.29,
+          "clipEnd": 127.77,
+          "transcript": "ground up the nuts more than I did [C] ... scales for weighing the fat weren't accurate enough [E]",
+          "trapDetail": "'should have ground up nuts more' = not ground finely enough (C); 'scales not accurate enough' = scales unsuitable (E).",
+          "distractors": [],
+          "clips": [
+            {
+              "label": "答案 C",
+              "start": 119.29,
+              "end": 123.15
+            },
+            {
+              "label": "答案 E",
+              "start": 123.27,
+              "end": 127.77
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "firstQuestion": 25,
+      "lastQuestion": 30,
+      "instruction": "Choose the correct letter, A, B or C.",
+      "questions": [
+        {
+          "numbers": [
+            25
+          ],
+          "selectCount": 1,
+          "prompt": "Adam suggests that restaurants could reduce obesity if their menus",
+          "options": [
+            {
+              "key": "A",
+              "text": "offered fewer options."
+            },
+            {
+              "key": "B",
+              "text": "had more low-calorie foods."
+            },
+            {
+              "key": "C",
+              "text": "were organised in a particular way."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 211.09,
+          "clipEnd": 222.33,
+          "transcript": "if you put the low-calorie items at the beginning and end of the menu",
+          "trapDetail": "'put low-calorie items at beginning/end' = 'menus organised in a particular way' (C).",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            26
+          ],
+          "selectCount": 1,
+          "prompt": "The students agree that food manufacturers deliberately",
+          "options": [
+            {
+              "key": "A",
+              "text": "make calorie counts hard to understand."
+            },
+            {
+              "key": "B",
+              "text": "fail to provide accurate calorie counts."
+            },
+            {
+              "key": "C",
+              "text": "use ineffective methods to reduce calories."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 227.99,
+          "clipEnd": 241.17,
+          "transcript": "calorie counts of a food on the label, they're sometimes really confusing and I suspect they do it on purpose",
+          "trapDetail": "'confusing calorie counts on purpose' = 'deliberately make calorie counts hard to understand' (A).",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            27
+          ],
+          "selectCount": 1,
+          "prompt": "What does Rosie say about levels of exercise in England?",
+          "options": [
+            {
+              "key": "A",
+              "text": "The amount recommended is much too low."
+            },
+            {
+              "key": "B",
+              "text": "Most people overestimate how much they do."
+            },
+            {
+              "key": "C",
+              "text": "Women now exercise more than they used to."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 269.52,
+          "clipEnd": 289.18,
+          "transcript": "40% men / 30% women say they do, but when you objectively measure... only 6% and 4% do",
+          "trapDetail": "'say they do much more than measured' = 'overestimate how much they do' (B).",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            28
+          ],
+          "selectCount": 1,
+          "prompt": "Adam refers to the location and width of stairs in a train station to illustrate",
+          "options": [
+            {
+              "key": "A",
+              "text": "practical changes that can influence people's behaviour."
+            },
+            {
+              "key": "B",
+              "text": "methods of helping people who have mobility problems."
+            },
+            {
+              "key": "C",
+              "text": "ways of preventing accidents by controlling crowd movement."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 317.36,
+          "clipEnd": 323.52,
+          "transcript": "unconscious process and influenced by minor modifications in their environment",
+          "trapDetail": "'minor modifications in environment influence process' = 'practical changes influence behaviour' (A).",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            29
+          ],
+          "selectCount": 1,
+          "prompt": "What do the students agree about including reference to exercise in their presentation?",
+          "options": [
+            {
+              "key": "A",
+              "text": "They should probably leave it out."
+            },
+            {
+              "key": "B",
+              "text": "They need to do more research on it."
+            },
+            {
+              "key": "C",
+              "text": "They should discuss this with their tutor."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 317.36,
+          "clipEnd": 330.0,
+          "transcript": "not sure if we should be talking about exercise in our presentation",
+          "trapDetail": "'not sure if talk about exercise' = 'should probably leave it out' (A).",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            30
+          ],
+          "selectCount": 1,
+          "prompt": "What are the students going to do next for their presentation?",
+          "options": [
+            {
+              "key": "A",
+              "text": "prepare some slides for it"
+            },
+            {
+              "key": "B",
+              "text": "find out how long they have for it"
+            },
+            {
+              "key": "C",
+              "text": "decide on its content and organisation"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 362.56,
+          "clipEnd": 366.88,
+          "transcript": "think about what we're going to include and what will go where",
+          "trapDetail": "'what to include and what goes where' = 'decide on content and organisation' (C).",
+          "distractors": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "id": "cam19-t2-p1-q1-10",
+  "bookId": "cam19",
+  "bookNumber": 19,
+  "test": 2,
+  "part": 1,
+  "firstQuestion": 1,
+  "lastQuestion": 10,
+  "audio": "cam19/audio/cam19-t2-p1.mp3",
+  "durationSec": 481.88,
+  "blocks": [
+    {
+      "kind": "completion",
+      "firstQuestion": 1,
+      "lastQuestion": 10,
+      "instruction": "ONE WORD AND/OR A NUMBER",
+      "sections": [
+        {
+          "heading": "Guitar Group",
+          "questions": [
+            {
+              "number": 1,
+              "before": "Coordinator: Gary ",
+              "after": "",
+              "answer": "MATHIESON",
+              "accepted": [],
+              "clipStart": 128.45,
+              "clipEnd": 139.05,
+              "transcript": "It's M-A-T-H-I-E-S-O-N",
+              "trapDetail": "Spelling: M-A-T-H-I-E-S-O-N with 'I-E' vowel sequence.",
+              "distractors": []
+            },
+            {
+              "number": 2,
+              "before": "Level: ",
+              "after": "",
+              "answer": "beginners",
+              "accepted": [],
+              "clipStart": 168.77,
+              "clipEnd": 181.45,
+              "transcript": "he said it was a class for beginners, but I was still worried",
+              "trapDetail": "'class for beginners' -> 'beginners'.",
+              "distractors": [
+                "hopeless"
+              ]
+            },
+            {
+              "number": 3,
+              "before": "Place: the ",
+              "after": "",
+              "answer": "college",
+              "accepted": [],
+              "clipStart": 186.87,
+              "clipEnd": 197.55,
+              "transcript": "he decided to book a room at the college in town",
+              "trapDetail": "Used to meet at Gary's home (distractor); now meets at 'the college'.",
+              "distractors": [
+                "home",
+                "secondary school"
+              ]
+            },
+            {
+              "number": 4,
+              "before": "",
+              "after": " Street, First floor, Room T347",
+              "answer": "New",
+              "accepted": [],
+              "clipStart": 216.22,
+              "clipEnd": 223.16,
+              "transcript": "It's just beyond there at the bottom of New Street near the city roundabout",
+              "trapDetail": "Lock Street suggested by speaker 1 (distractor); corrected to 'New Street'.",
+              "distractors": [
+                "Lock Street",
+                "Lock"
+              ]
+            },
+            {
+              "number": 5,
+              "before": "Time: Thursday morning at ",
+              "after": "",
+              "answer": "11",
+              "accepted": [],
+              "clipStart": 240.65,
+              "clipEnd": 255.05,
+              "transcript": "It used to be 10.30 and that suited me well, but now we meet at 11",
+              "trapDetail": "Used to be 10.30 (past distractor); now meets at '11'.",
+              "distractors": [
+                "10.30",
+                "10:30"
+              ]
+            },
+            {
+              "number": 6,
+              "before": "Recommended website: 'The perfect ",
+              "after": "'",
+              "answer": "instrument",
+              "accepted": [],
+              "clipStart": 266.53,
+              "clipEnd": 275.05,
+              "transcript": "There's a website called 'The perfect instrument' that sells all kinds of guitars",
+              "trapDetail": "'The perfect instrument'.",
+              "distractors": [
+                "guitars",
+                "violins"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": null,
+          "questions": [
+            {
+              "number": 7,
+              "before": "5 minutes tuning guitars using an app or by ",
+              "after": "",
+              "answer": "ear",
+              "accepted": [],
+              "clipStart": 327.41,
+              "clipEnd": 332.61,
+              "transcript": "Some people have an app they use, but others do it by ear",
+              "trapDetail": "'by app or by ear' -> 'ear'.",
+              "distractors": [
+                "app"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "10 minutes strumming",
+          "questions": [
+            {
+              "number": 8,
+              "before": "keeping time while the teacher is ",
+              "after": "",
+              "answer": "clapping",
+              "accepted": [],
+              "clipStart": 375.99,
+              "clipEnd": 379.39,
+              "transcript": "Gary starts clapping to help us",
+              "trapDetail": "'teacher is clapping'.",
+              "distractors": [
+                "laughing"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "15 minutes playing songs",
+          "questions": [
+            {
+              "number": 9,
+              "before": "often listening to a ",
+              "after": " of a song",
+              "answer": "recording",
+              "accepted": [],
+              "clipStart": 397.01,
+              "clipEnd": 403.67,
+              "transcript": "He often brings a recording of the song and plays it to us first",
+              "trapDetail": "'recording of the song'.",
+              "distractors": [
+                "song"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "10 minutes playing single notes",
+          "questions": [
+            {
+              "number": 10,
+              "before": "playing together, then ",
+              "after": "",
+              "answer": "alone",
+              "accepted": [],
+              "clipStart": 442.02,
+              "clipEnd": 449.52,
+              "transcript": "gets us to play one at a time - you know, alone",
+              "trapDetail": "'together, then alone' (one at a time).",
+              "distractors": [
+                "together"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

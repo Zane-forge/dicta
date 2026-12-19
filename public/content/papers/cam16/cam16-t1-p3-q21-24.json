@@ -1,0 +1,123 @@
+{
+  "id": "cam16-t1-p3-q21-24",
+  "bookId": "cam16",
+  "bookNumber": 16,
+  "test": 1,
+  "part": 3,
+  "firstQuestion": 21,
+  "lastQuestion": 24,
+  "audio": "cam16/audio/cam16-t1-p3.mp3",
+  "durationSec": 401.84,
+  "blocks": [
+    {
+      "kind": "choice",
+      "firstQuestion": 21,
+      "lastQuestion": 24,
+      "instruction": "Choose TWO letters, A–E.",
+      "questions": [
+        {
+          "numbers": [
+            21,
+            22
+          ],
+          "selectCount": 2,
+          "prompt": "Which TWO parts of the introductory stage to their art projects do Jess and Tom agree were useful?",
+          "options": [
+            {
+              "key": "A",
+              "text": "the Bird Park visit"
+            },
+            {
+              "key": "B",
+              "text": "the workshop sessions"
+            },
+            {
+              "key": "C",
+              "text": "the Natural History Museum visit"
+            },
+            {
+              "key": "D",
+              "text": "the projects done in previous years"
+            },
+            {
+              "key": "E",
+              "text": "the handouts with research sources"
+            }
+          ],
+          "answers": [
+            "C",
+            "E"
+          ],
+          "clipStart": 58.11,
+          "clipEnd": 89.21,
+          "transcript": "handouts with details of books and websites to look at... read, the more interested I got [E] ... trip to the Natural History Museum [C]",
+          "trapDetail": "'Natural History Museum visit' (C); 'handouts with sources' (E).",
+          "distractors": [],
+          "clips": [
+            {
+              "label": "答案 E",
+              "start": 58.11,
+              "end": 68.31
+            },
+            {
+              "label": "答案 C",
+              "start": 85.73,
+              "end": 89.21
+            }
+          ]
+        },
+        {
+          "numbers": [
+            23,
+            24
+          ],
+          "selectCount": 2,
+          "prompt": "In which TWO ways do both Jess and Tom decide to change their proposals?",
+          "options": [
+            {
+              "key": "A",
+              "text": "by giving a rationale for their action plans"
+            },
+            {
+              "key": "B",
+              "text": "by being less specific about the outcome"
+            },
+            {
+              "key": "C",
+              "text": "by adding a video diary presentation"
+            },
+            {
+              "key": "D",
+              "text": "by providing a timeline and a mind map"
+            },
+            {
+              "key": "E",
+              "text": "by making their notes more evaluative"
+            }
+          ],
+          "answers": [
+            "B",
+            "E"
+          ],
+          "clipStart": 122.31,
+          "clipEnd": 173.62,
+          "transcript": "haven't actually evaluated anything. So I'll have to fix that [E] ... not to be too precise about your actual outcome... make it a bit more vague [B]",
+          "trapDetail": "'make it more vague / not too precise' = less specific about outcome (B); 'evaluated anything / fix that' = notes more evaluative (E).",
+          "distractors": [],
+          "clips": [
+            {
+              "label": "答案 E",
+              "start": 122.31,
+              "end": 126.61
+            },
+            {
+              "label": "答案 B",
+              "start": 159.44,
+              "end": 173.62
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

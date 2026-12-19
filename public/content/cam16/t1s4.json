@@ -1,0 +1,654 @@
+{
+  "id": "t1s4",
+  "test": 1,
+  "section": 4,
+  "title": "Stoicism is still relevant today because of its [31]... a...",
+  "sentences": [
+    {
+      "index": 0,
+      "audio": "audio/t1s4/000.mp3",
+      "start": 71.72,
+      "end": 79.42,
+      "text": "Ancient philosophy is not just about talking or lecturing, or even reading long, dense books.",
+      "blanks": [
+        {
+          "id": "t1s4-b001",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 48,
+          "charEnd": 57,
+          "answer": "lecturing",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "audio": "audio/t1s4/001.mp3",
+      "start": 79.42,
+      "end": 89.65,
+      "text": "In fact, it is something people have used throughout history - to solve their problems and to achieve their greatest triumphs.",
+      "blanks": [
+        {
+          "id": "t1s4-b002",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 42,
+          "charEnd": 60,
+          "answer": "throughout history",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "audio": "audio/t1s4/002.mp3",
+      "start": 89.65,
+      "end": 101.19,
+      "text": "Specifically, I am referring to Stoicism, which, in my opinion, is the most practical of all philosophies and therefore the most appealing.",
+      "blanks": [
+        {
+          "id": "t1s4-b003",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 19,
+          "charEnd": 31,
+          "answer": "referring to",
+          "accepted": []
+        },
+        {
+          "id": "t1s4-b004",
+          "kind": "keypoint",
+          "questionNo": 31,
+          "charStart": 76,
+          "charEnd": 85,
+          "answer": "practical",
+          "accepted": []
+        },
+        {
+          "id": "t1s4-b005",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 129,
+          "charEnd": 138,
+          "answer": "appealing",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "audio": "audio/t1s4/003.mp3",
+      "start": 101.19,
+      "end": 112.97,
+      "text": "Stoicism was founded in Ancient Greece by Zeno of Citium in the early 3rd century BC, but was practised by the likes of Epictetus, Cato.",
+      "blanks": [
+        {
+          "id": "t1s4-b006",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 13,
+          "charEnd": 20,
+          "answer": "founded",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "audio": "audio/t1s4/004.mp3",
+      "start": 112.97,
+      "end": 125.54,
+      "text": "Seneca and Marcus Aurelius. Amazingly, we still have access to these ideas, despite the fact that the most famous Stoics never wrote anything down for publication.",
+      "blanks": [
+        {
+          "id": "t1s4-b007",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 48,
+          "charEnd": 62,
+          "answer": "have access to",
+          "accepted": []
+        },
+        {
+          "id": "t1s4-b008",
+          "kind": "keypoint",
+          "questionNo": 32,
+          "charStart": 151,
+          "charEnd": 162,
+          "answer": "publication",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "audio": "audio/t1s4/005.mp3",
+      "start": 125.54,
+      "end": 133.48,
+      "text": "Cato definitely didn't. Marcus Aurelius never intended his Meditations to be anything but personal.",
+      "blanks": []
+    },
+    {
+      "index": 6,
+      "audio": "audio/t1s4/006.mp3",
+      "start": 133.48,
+      "end": 143.39,
+      "text": "Seneca's letters were, well, letters and Epictetus' thoughts come to us by way of a note-taking student.",
+      "blanks": []
+    },
+    {
+      "index": 7,
+      "audio": "audio/t1s4/007.mp3",
+      "start": 143.39,
+      "end": 155.05,
+      "text": "Stoic principles were based on the idea that its followers could have an unshakable happiness in this life and the key to achieving this was virtue.",
+      "blanks": [
+        {
+          "id": "t1s4-b009",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 6,
+          "charEnd": 16,
+          "answer": "principles",
+          "accepted": []
+        },
+        {
+          "id": "t1s4-b010",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 22,
+          "charEnd": 30,
+          "answer": "based on",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "audio": "audio/t1s4/008.mp3",
+      "start": 155.05,
+      "end": 172.83,
+      "text": "The road to virtue, in turn, lay in understanding that destructive emotions, like anger and jealousy, are under our conscious control - they don't have to control us, because we can learn to control them.",
+      "blanks": [
+        {
+          "id": "t1s4-b011",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 55,
+          "charEnd": 75,
+          "answer": "destructive emotions",
+          "accepted": []
+        },
+        {
+          "id": "t1s4-b012",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 116,
+          "charEnd": 133,
+          "answer": "conscious control",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "audio": "audio/t1s4/009.mp3",
+      "start": 172.83,
+      "end": 181.79,
+      "text": "In the words of Epictetus: \" external events I cannot control, but the choices I make with regard to them, I do control\".",
+      "blanks": [
+        {
+          "id": "t1s4-b013",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 29,
+          "charEnd": 44,
+          "answer": "external events",
+          "accepted": []
+        },
+        {
+          "id": "t1s4-b014",
+          "kind": "keypoint",
+          "questionNo": 33,
+          "charStart": 71,
+          "charEnd": 78,
+          "answer": "choices",
+          "accepted": [
+            "choice"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "audio": "audio/t1s4/010.mp3",
+      "start": 182.33,
+      "end": 211.29,
+      "text": "The modern day philosopher and writer Nassim Nicholas Taleb defines a Stoic as someone who has a different perspective on experience which most of us would see as wholly negative; a Stoic \"transforms fear into caution, pain into transformation, mistakes into initiation and desire into undertaking\".",
+      "blanks": [
+        {
+          "id": "t1s4-b015",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 97,
+          "charEnd": 118,
+          "answer": "different perspective",
+          "accepted": []
+        },
+        {
+          "id": "t1s4-b016",
+          "kind": "keypoint",
+          "questionNo": 34,
+          "charStart": 170,
+          "charEnd": 178,
+          "answer": "negative",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "audio": "audio/t1s4/011.mp3",
+      "start": 211.29,
+      "end": 229.46,
+      "text": "Using this definition as a model, we can see that throughout the centuries Stoicism has been practised in more recent history by kings, presidents, artists, writers and entrepreneurs.",
+      "blanks": [
+        {
+          "id": "t1s4-b017",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 169,
+          "charEnd": 182,
+          "answer": "entrepreneurs",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "audio": "audio/t1s4/012.mp3",
+      "start": 229.46,
+      "end": 236.22,
+      "text": "The founding fathers of the United States were inspired by the philosophy.",
+      "blanks": [
+        {
+          "id": "t1s4-b018",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 47,
+          "charEnd": 58,
+          "answer": "inspired by",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "audio": "audio/t1s4/013.mp3",
+      "start": 236.22,
+      "end": 247.82,
+      "text": "George Washington was introduced to Stoicism by his neighbours at age seventeen, and later, put on a play based on the life of Cato to inspire his men.",
+      "blanks": [
+        {
+          "id": "t1s4-b019",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 22,
+          "charEnd": 35,
+          "answer": "introduced to",
+          "accepted": []
+        },
+        {
+          "id": "t1s4-b020",
+          "kind": "keypoint",
+          "questionNo": 35,
+          "charStart": 101,
+          "charEnd": 105,
+          "answer": "play",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "audio": "audio/t1s4/014.mp3",
+      "start": 247.82,
+      "end": 252.69,
+      "text": "Thomas Jefferson kept a copy of Seneca beside his bed.",
+      "blanks": []
+    },
+    {
+      "index": 15,
+      "audio": "audio/t1s4/015.mp3",
+      "start": 252.69,
+      "end": 258.14,
+      "text": "Writers and artists have also been inspired by the stoics.",
+      "blanks": []
+    },
+    {
+      "index": 16,
+      "audio": "audio/t1s4/016.mp3",
+      "start": 258.14,
+      "end": 272.3,
+      "text": "Eugène Delacroix, the renowned French Romantic artist (known best for his painting Liberty Leading the People ) was an ardent Stoic, referring to it as his \"consoling religion\".",
+      "blanks": [
+        {
+          "id": "t1s4-b021",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 22,
+          "charEnd": 30,
+          "answer": "renowned",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "audio": "audio/t1s4/017.mp3",
+      "start": 272.3,
+      "end": 287.05,
+      "text": "The economist Adam Smith's theories on capitalism were significantly influenced by the Stoicism that he studied as a schoolboy, under a teacher who had translated Marcus Aurelius' works.",
+      "blanks": [
+        {
+          "id": "t1s4-b022",
+          "kind": "keypoint",
+          "questionNo": 36,
+          "charStart": 39,
+          "charEnd": 49,
+          "answer": "capitalism",
+          "accepted": []
+        },
+        {
+          "id": "t1s4-b023",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 55,
+          "charEnd": 79,
+          "answer": "significantly influenced",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "audio": "audio/t1s4/018.mp3",
+      "start": 287.05,
+      "end": 294.42,
+      "text": "Today's political leaders are no different, with many finding their inspiration from the ancient texts.",
+      "blanks": [
+        {
+          "id": "t1s4-b024",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 8,
+          "charEnd": 25,
+          "answer": "political leaders",
+          "accepted": []
+        },
+        {
+          "id": "t1s4-b025",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 89,
+          "charEnd": 102,
+          "answer": "ancient texts",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "audio": "audio/t1s4/019.mp3",
+      "start": 294.42,
+      "end": 307.86,
+      "text": "Former US president Bill Clinton rereads Marcus Aurelius every single year, and many have compared former President Obama's calm leadership style to that of Cato.",
+      "blanks": [
+        {
+          "id": "t1s4-b026",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 129,
+          "charEnd": 145,
+          "answer": "leadership style",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "audio": "audio/t1s4/020.mp3",
+      "start": 307.86,
+      "end": 321.68,
+      "text": "Wen Jiabao, the former prime minister of China, claims that Meditations is one of two books he travels with and that he has read it more than one hundred times over the course of his life.",
+      "blanks": []
+    },
+    {
+      "index": 21,
+      "audio": "audio/t1s4/021.mp3",
+      "start": 321.68,
+      "end": 335.46,
+      "text": "Stoicism had a profound influence on Albert Ellis, who invented Cognitive Behaviour Therapy, which is used to help people manage their problems by changing the way that they think and behave.",
+      "blanks": [
+        {
+          "id": "t1s4-b027",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 15,
+          "charEnd": 33,
+          "answer": "profound influence",
+          "accepted": []
+        },
+        {
+          "id": "t1s4-b028",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 64,
+          "charEnd": 91,
+          "answer": "Cognitive Behaviour Therapy",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "audio": "audio/t1s4/022.mp3",
+      "start": 335.46,
+      "end": 339.09,
+      "text": "It's most commonly used to treat depression.",
+      "blanks": [
+        {
+          "id": "t1s4-b029",
+          "kind": "keypoint",
+          "questionNo": 37,
+          "charStart": 33,
+          "charEnd": 43,
+          "answer": "depression",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "audio": "audio/t1s4/023.mp3",
+      "start": 339.09,
+      "end": 351.97,
+      "text": "The idea is that we can take control of our lives by challenging the irrational belief that create our faulty thinking, symptoms and behaviours by using logic instead.",
+      "blanks": [
+        {
+          "id": "t1s4-b030",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 24,
+          "charEnd": 39,
+          "answer": "take control of",
+          "accepted": []
+        },
+        {
+          "id": "t1s4-b031",
+          "kind": "keypoint",
+          "questionNo": 38,
+          "charStart": 153,
+          "charEnd": 158,
+          "answer": "logic",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "audio": "audio/t1s4/024.mp3",
+      "start": 351.97,
+      "end": 356.85,
+      "text": "Stoicism has also become popular in the world of business.",
+      "blanks": []
+    },
+    {
+      "index": 25,
+      "audio": "audio/t1s4/025.mp3",
+      "start": 356.85,
+      "end": 367.75,
+      "text": "Stoic principles can build the resilience and state of mind required to overcome setbacks because Stoics teach turning obstacles into opportunity.",
+      "blanks": [
+        {
+          "id": "t1s4-b032",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 46,
+          "charEnd": 59,
+          "answer": "state of mind",
+          "accepted": []
+        },
+        {
+          "id": "t1s4-b033",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 72,
+          "charEnd": 89,
+          "answer": "overcome setbacks",
+          "accepted": []
+        },
+        {
+          "id": "t1s4-b034",
+          "kind": "keypoint",
+          "questionNo": 39,
+          "charStart": 134,
+          "charEnd": 145,
+          "answer": "opportunity",
+          "accepted": [
+            "opportunities"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "audio": "audio/t1s4/026.mp3",
+      "start": 367.75,
+      "end": 372.2,
+      "text": "A lesson every business entrepreneur needs to learn.",
+      "blanks": []
+    },
+    {
+      "index": 27,
+      "audio": "audio/t1s4/027.mp3",
+      "start": 372.2,
+      "end": 385.04,
+      "text": "I would argue that study Stoicism is as relevant today as it was 2,000 years ago, thanks to its brilliant insights into how to lead a good life.",
+      "blanks": [
+        {
+          "id": "t1s4-b035",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 40,
+          "charEnd": 48,
+          "answer": "relevant",
+          "accepted": []
+        },
+        {
+          "id": "t1s4-b036",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 106,
+          "charEnd": 119,
+          "answer": "insights into",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "audio": "audio/t1s4/028.mp3",
+      "start": 385.04,
+      "end": 394.63,
+      "text": "At the very root of the thinking, there is a very simple way of living - control what you can and accept what you can't.",
+      "blanks": []
+    },
+    {
+      "index": 29,
+      "audio": "audio/t1s4/029.mp3",
+      "start": 395.08,
+      "end": 403.88,
+      "text": "This is not as easy as it sounds and will require considerable practice - it can take a lifetime to master.",
+      "blanks": [
+        {
+          "id": "t1s4-b037",
+          "kind": "keypoint",
+          "questionNo": 40,
+          "charStart": 63,
+          "charEnd": 71,
+          "answer": "practice",
+          "accepted": [
+            "practise"
+          ]
+        },
+        {
+          "id": "t1s4-b038",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 81,
+          "charEnd": 96,
+          "answer": "take a lifetime",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "audio": "audio/t1s4/030.mp3",
+      "start": 403.88,
+      "end": 422.8,
+      "text": "The Stoics also believed the most important foundation for a good and happy life is not money, fame, power or pleasure, but having a disciplined and principled character - something which seems to resonate with many people today.",
+      "blanks": [
+        {
+          "id": "t1s4-b039",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 44,
+          "charEnd": 54,
+          "answer": "foundation",
+          "accepted": []
+        },
+        {
+          "id": "t1s4-b040",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 133,
+          "charEnd": 144,
+          "answer": "disciplined",
+          "accepted": []
+        },
+        {
+          "id": "t1s4-b041",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 197,
+          "charEnd": 210,
+          "answer": "resonate with",
+          "accepted": []
+        }
+      ]
+    }
+  ]
+}

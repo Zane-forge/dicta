@@ -1,0 +1,420 @@
+{
+  "id": "cet6y202512-t2-p1-q1-8",
+  "bookId": "cet6y202512",
+  "bookNumber": 202512,
+  "exam": "cet6",
+  "year": 2025,
+  "month": 12,
+  "variant": 2,
+  "materialType": "conversation",
+  "test": 2,
+  "part": 1,
+  "firstQuestion": 1,
+  "lastQuestion": 8,
+  "audio": "cet6y202512/audio/cet6y202512-t2-p1.mp3",
+  "durationSec": 398.65,
+  "blocks": [
+    {
+      "kind": "choice",
+      "firstQuestion": 1,
+      "lastQuestion": 4,
+      "instruction": "Conversation 1 · Questions 1–4",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 0,
+        "end": 197.29
+      },
+      "questions": [
+        {
+          "numbers": [
+            1
+          ],
+          "selectCount": 1,
+          "prompt": "What does the woman say about the food at the canteen?",
+          "options": [
+            {
+              "key": "A",
+              "text": "It is absurdly expensive."
+            },
+            {
+              "key": "B",
+              "text": "It is appropriately priced."
+            },
+            {
+              "key": "C",
+              "text": "It brings shame on the university."
+            },
+            {
+              "key": "D",
+              "text": "It caters to students and teachers."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 17.56,
+          "clipEnd": 24.77,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 17.56,
+              "end": 24.77
+            }
+          ],
+          "transcript": "I personally think they're perfectly appropriate.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202512",
+              "sectionId": "t2s1",
+              "sentenceIndex": 9
+            }
+          ]
+        },
+        {
+          "numbers": [
+            2
+          ],
+          "selectCount": 1,
+          "prompt": "How does the woman feel about the canteen's sweet things or fancy delicacies?",
+          "options": [
+            {
+              "key": "A",
+              "text": "They never really appeal to her."
+            },
+            {
+              "key": "B",
+              "text": "They are never actually good value."
+            },
+            {
+              "key": "C",
+              "text": "They are within students' budgets."
+            },
+            {
+              "key": "D",
+              "text": "They always come at a high speed."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 46.78,
+          "clipEnd": 54.71,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 46.78,
+              "end": 54.71
+            }
+          ],
+          "transcript": "I never really crave sweet things or any fancy delicacies.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202512",
+              "sectionId": "t2s1",
+              "sentenceIndex": 17
+            }
+          ]
+        },
+        {
+          "numbers": [
+            3
+          ],
+          "selectCount": 1,
+          "prompt": "What does the man say is one of the best things about the canteen?",
+          "options": [
+            {
+              "key": "A",
+              "text": "The food."
+            },
+            {
+              "key": "B",
+              "text": "The space."
+            },
+            {
+              "key": "C",
+              "text": "The speed."
+            },
+            {
+              "key": "D",
+              "text": "The environment."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 63.64,
+          "clipEnd": 70.13,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 63.64,
+              "end": 70.13
+            }
+          ],
+          "transcript": "Actually, that's one of the best things about the canteen — the speed.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202512",
+              "sectionId": "t2s1",
+              "sentenceIndex": 22
+            }
+          ]
+        },
+        {
+          "numbers": [
+            4
+          ],
+          "selectCount": 1,
+          "prompt": "What did the canteen undergo a few years ago?",
+          "options": [
+            {
+              "key": "A",
+              "text": "A complete refurnishing."
+            },
+            {
+              "key": "B",
+              "text": "A ruinous burning down."
+            },
+            {
+              "key": "C",
+              "text": "A substantial expansion."
+            },
+            {
+              "key": "D",
+              "text": "A massive renovation."
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "clipStart": 94.78,
+          "clipEnd": 99.93,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 94.78,
+              "end": 99.93
+            }
+          ],
+          "transcript": "Apparently, they did a massive renovation a few years ago.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202512",
+              "sectionId": "t2s1",
+              "sentenceIndex": 31
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "firstQuestion": 5,
+      "lastQuestion": 8,
+      "instruction": "Conversation 2 · Questions 5–8",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 197.29,
+        "end": 398.65
+      },
+      "questions": [
+        {
+          "numbers": [
+            5
+          ],
+          "selectCount": 1,
+          "prompt": "According to the woman, what view about today's young people is not really justified?",
+          "options": [
+            {
+              "key": "A",
+              "text": "They have a poor work ethic."
+            },
+            {
+              "key": "B",
+              "text": "They don't get along with managers."
+            },
+            {
+              "key": "C",
+              "text": "They are struggling in the workplace."
+            },
+            {
+              "key": "D",
+              "text": "They aren't as varied as their predecessors."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 200.74,
+          "clipEnd": 212.71,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 200.74,
+              "end": 212.71
+            }
+          ],
+          "transcript": "That's not really justified though, is it?",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202512",
+              "sectionId": "t2s1",
+              "sentenceIndex": 41
+            }
+          ]
+        },
+        {
+          "numbers": [
+            6
+          ],
+          "selectCount": 1,
+          "prompt": "What does the man say is important for managers to get along better with young workers?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Learning about the way they adhere to their own values."
+            },
+            {
+              "key": "B",
+              "text": "Recognizing how they try to strike a work-life balance."
+            },
+            {
+              "key": "C",
+              "text": "Knowing how they struggle to connect with managers."
+            },
+            {
+              "key": "D",
+              "text": "Understanding the way they seek career advancement."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 221.11,
+          "clipEnd": 236.99,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 221.11,
+              "end": 236.99
+            }
+          ],
+          "transcript": "It's also really important to recognize the way young people want to balance their work life with their personal life.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202512",
+              "sectionId": "t2s1",
+              "sentenceIndex": 46
+            }
+          ]
+        },
+        {
+          "numbers": [
+            7
+          ],
+          "selectCount": 1,
+          "prompt": "How do young people measure their productivity levels according to the man?",
+          "options": [
+            {
+              "key": "A",
+              "text": "In terms of the number of hours spent."
+            },
+            {
+              "key": "B",
+              "text": "By the amount of work they perform."
+            },
+            {
+              "key": "C",
+              "text": "In terms of the work done in 8 hours."
+            },
+            {
+              "key": "D",
+              "text": "By the quality of the work they do."
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "clipStart": 265.62,
+          "clipEnd": 287.01,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 265.62,
+              "end": 287.01
+            }
+          ],
+          "transcript": "Instead, young people measure their productivity levels by the quality of the work they perform.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202512",
+              "sectionId": "t2s1",
+              "sentenceIndex": 55
+            }
+          ]
+        },
+        {
+          "numbers": [
+            8
+          ],
+          "selectCount": 1,
+          "prompt": "What companies does the man think would appeal to young workers?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Those whose culture facilitates their advancement."
+            },
+            {
+              "key": "B",
+              "text": "Those allowing them to do projects of their choice."
+            },
+            {
+              "key": "C",
+              "text": "Those whose values align with their own."
+            },
+            {
+              "key": "D",
+              "text": "Those refraining from discrediting their perspectives."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 297.42,
+          "clipEnd": 311.19,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 297.42,
+              "end": 311.19
+            }
+          ],
+          "transcript": "They must feel the need to stay working at a company whose values align with their own.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202512",
+              "sectionId": "t2s1",
+              "sentenceIndex": 60
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "id": "cam17-t4-p1-q1-10",
+  "bookId": "cam17",
+  "bookNumber": 17,
+  "test": 4,
+  "part": 1,
+  "firstQuestion": 1,
+  "lastQuestion": 10,
+  "audio": "cam17/audio/cam17-t4-p1.mp3",
+  "durationSec": 383.11,
+  "blocks": [
+    {
+      "kind": "completion",
+      "firstQuestion": 1,
+      "lastQuestion": 10,
+      "instruction": "ONE WORD",
+      "sections": [
+        {
+          "heading": "Basic cleaning",
+          "questions": [
+            {
+              "number": 1,
+              "before": "Cleaning the ",
+              "after": " throughout the apartment",
+              "answer": "floor",
+              "accepted": [],
+              "clipStart": 111.27,
+              "clipEnd": 121.09,
+              "transcript": "don't have any, but the floor would need cleaning. Of course – we'd do that in every room",
+              "trapDetail": "No carpets (distractor); clean the 'floor' in every room.",
+              "distractors": [
+                "carpets"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Every week",
+          "questions": [
+            {
+              "number": 2,
+              "before": "Cleaning the ",
+              "after": "",
+              "answer": "fridge",
+              "accepted": [],
+              "clipStart": 130.53,
+              "clipEnd": 138.03,
+              "transcript": "hardly ever use that, but can you do the fridge? Sure. Would you like that done every week",
+              "trapDetail": "Oven rejected (distractor); requested the 'fridge'.",
+              "distractors": [
+                "oven"
+              ]
+            },
+            {
+              "number": 3,
+              "before": "Ironing clothes – ",
+              "after": " only",
+              "answer": "shirts",
+              "accepted": [],
+              "clipStart": 144.85,
+              "clipEnd": 148.59,
+              "transcript": "It wouldn't be much, just my shirts for work that week",
+              "trapDetail": "'just my shirts' = 'shirts only'.",
+              "distractors": [
+                "clothes"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Every month",
+          "questions": [
+            {
+              "number": 4,
+              "before": "Cleaning all the ",
+              "after": " from the inside",
+              "answer": "windows",
+              "accepted": [],
+              "clipStart": 163.19,
+              "clipEnd": 168.05,
+              "transcript": "if the inside of your windows need cleaning, we could do that",
+              "trapDetail": "'inside of your windows'.",
+              "distractors": [
+                "microwave"
+              ]
+            },
+            {
+              "number": 5,
+              "before": "Washing down the ",
+              "after": "",
+              "answer": "balcony",
+              "accepted": [],
+              "clipStart": 182.43,
+              "clipEnd": 191.79,
+              "transcript": "do something about the balcony? It's quite small... do with a wash every month",
+              "trapDetail": "'wash the balcony every month'.",
+              "distractors": [
+                "curtains"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Other possibilities",
+          "questions": [
+            {
+              "number": 6,
+              "before": "Organise a plumber or an ",
+              "after": " if necessary",
+              "answer": "electrician",
+              "accepted": [],
+              "clipStart": 250.88,
+              "clipEnd": 253.7,
+              "transcript": "same thing if you need an electrician",
+              "trapDetail": "'plumber or an electrician'.",
+              "distractors": [
+                "plumber"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": null,
+          "questions": [
+            {
+              "number": 7,
+              "before": "Special service for customers allergic to ",
+              "after": "",
+              "answer": "dust",
+              "accepted": [],
+              "clipStart": 260.71,
+              "clipEnd": 277.97,
+              "transcript": "capturing up to 99% of all the dust in the air. So if you're troubled by allergies",
+              "trapDetail": "'all the dust in the air... troubled by allergies'.",
+              "distractors": [
+                "air"
+              ]
+            },
+            {
+              "number": 8,
+              "before": "Before being hired, background check carried out by the ",
+              "after": "",
+              "answer": "police",
+              "accepted": [],
+              "clipStart": 290.89,
+              "clipEnd": 298.49,
+              "transcript": "undergo a security check with the police to make sure they don't have any sort of criminal background",
+              "trapDetail": "'check with the police' = 'check carried out by the police'.",
+              "distractors": [
+                "references"
+              ]
+            },
+            {
+              "number": 9,
+              "before": "All cleaners are given ",
+              "after": " for two weeks",
+              "answer": "training",
+              "accepted": [],
+              "clipStart": 302.17,
+              "clipEnd": 309.97,
+              "transcript": "we give them training for it. That lasts for two weeks",
+              "trapDetail": "'give them training... lasts for two weeks'.",
+              "distractors": [
+                "test"
+              ]
+            },
+            {
+              "number": 10,
+              "before": "Customers send a ",
+              "after": " after each visit",
+              "answer": "review",
+              "accepted": [],
+              "clipStart": 316.93,
+              "clipEnd": 323.83,
+              "transcript": "complete a review of their performance after every visit and to email it to us",
+              "trapDetail": "'complete a review... email it' = 'send a review'.",
+              "distractors": [
+                "email"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

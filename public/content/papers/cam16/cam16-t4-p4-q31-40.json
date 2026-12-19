@@ -1,0 +1,189 @@
+{
+  "id": "cam16-t4-p4-q31-40",
+  "bookId": "cam16",
+  "bookNumber": 16,
+  "test": 4,
+  "part": 4,
+  "firstQuestion": 31,
+  "lastQuestion": 40,
+  "audio": "cam16/audio/cam16-t4-p4.mp3",
+  "durationSec": 553.95,
+  "blocks": [
+    {
+      "kind": "completion",
+      "firstQuestion": 31,
+      "lastQuestion": 40,
+      "instruction": "ONE WORD ONLY",
+      "sections": [
+        {
+          "heading": null,
+          "questions": [
+            {
+              "number": 31,
+              "before": "1507 – Portuguese ships transporting ",
+              "after": " stopped at island",
+              "answer": "spices",
+              "accepted": [],
+              "clipStart": 119.49,
+              "clipEnd": 134.63,
+              "transcript": "sailors were carrying spices back to Europe",
+              "trapDetail": "'transporting spices'.",
+              "distractors": [
+                "food",
+                "water"
+              ]
+            },
+            {
+              "number": 32,
+              "before": "1638 – The Dutch established a ",
+              "after": " on the island",
+              "answer": "colony",
+              "accepted": [],
+              "clipStart": 135.77,
+              "clipEnd": 143.35,
+              "transcript": "in 1683 the Dutch arrived and set up a colony there",
+              "trapDetail": "'set up a colony' = 'established a colony'.",
+              "distractors": [
+                "island"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Description",
+          "questions": [
+            {
+              "number": 33,
+              "before": "A Dutch painting suggests the dodo was very ",
+              "after": "",
+              "answer": "fat",
+              "accepted": [],
+              "clipStart": 171.19,
+              "clipEnd": 180.31,
+              "transcript": "Dutch painting in which the bird appears to be extremely fat",
+              "trapDetail": "Indian painting showed thinner (distractor); Dutch showed 'extremely fat'.",
+              "distractors": [
+                "thinner"
+              ]
+            },
+            {
+              "number": 34,
+              "before": "The only remaining soft tissue is a dried ",
+              "after": "",
+              "answer": "head",
+              "accepted": [],
+              "clipStart": 203.01,
+              "clipEnd": 212.85,
+              "transcript": "only one example of soft tissue from the dodo survives, a dodo head",
+              "trapDetail": "'dried dodo head'.",
+              "distractors": [
+                "skeleton"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": null,
+          "questions": [
+            {
+              "number": 35,
+              "before": "Studies suggest birds were capable of rapid ",
+              "after": "",
+              "answer": "movement",
+              "accepted": [],
+              "clipStart": 237.71,
+              "clipEnd": 256.77,
+              "transcript": "strong knee joints would have made it capable of movement which was not slow, but actually quite fast",
+              "trapDetail": "'capable of movement... quite fast' = 'capable of rapid movement'.",
+              "distractors": [
+                "slow"
+              ]
+            },
+            {
+              "number": 36,
+              "before": "Thought they used small wings to maintain ",
+              "after": "",
+              "answer": "balance",
+              "accepted": [],
+              "clipStart": 266.4,
+              "clipEnd": 281.53,
+              "transcript": "probably employed for balance while going over uneven ground",
+              "trapDetail": "'employed for balance' = 'maintain balance'.",
+              "distractors": [
+                "wings"
+              ]
+            },
+            {
+              "number": 37,
+              "before": "Their ",
+              "after": " was of average size",
+              "answer": "brain",
+              "accepted": [],
+              "clipStart": 288.74,
+              "clipEnd": 303.36,
+              "transcript": "which suggested the bird's brain was not small",
+              "trapDetail": "'brain was not small' = 'brain was of average size'.",
+              "distractors": [
+                "skull"
+              ]
+            },
+            {
+              "number": 38,
+              "before": "Their sense of ",
+              "after": " enabled them to find food",
+              "answer": "smell",
+              "accepted": [],
+              "clipStart": 303.67,
+              "clipEnd": 325.66,
+              "transcript": "one sense which was particularly well-developed was that of smell",
+              "trapDetail": "'sense of smell'.",
+              "distractors": [
+                "food"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Extinction",
+          "questions": [
+            {
+              "number": 39,
+              "before": "",
+              "after": " also escaped onto island and ate eggs",
+              "answer": "rats",
+              "accepted": [],
+              "clipStart": 392.06,
+              "clipEnd": 406.18,
+              "transcript": "another type of creature – rats, which came to land... consumed their eggs",
+              "trapDetail": "Dogs and monkeys ate fruit (distractors); 'rats' ate their eggs.",
+              "distractors": [
+                "dogs",
+                "monkeys"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": null,
+          "questions": [
+            {
+              "number": 40,
+              "before": "Arrival of farming meant the ",
+              "after": " was destroyed",
+              "answer": "forest",
+              "accepted": [],
+              "clipStart": 446.96,
+              "clipEnd": 460.9,
+              "transcript": "forest that has once covered all the island... was cut down",
+              "trapDetail": "'forest was cut down' = 'forest was destroyed'.",
+              "distractors": [
+                "crops",
+                "sugar"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,177 @@
+{
+  "id": "cam17-t2-p4-q31-40",
+  "bookId": "cam17",
+  "bookNumber": 17,
+  "test": 2,
+  "part": 4,
+  "firstQuestion": 31,
+  "lastQuestion": 40,
+  "audio": "cam17/audio/cam17-t2-p4.mp3",
+  "durationSec": 434.39,
+  "blocks": [
+    {
+      "kind": "completion",
+      "firstQuestion": 31,
+      "lastQuestion": 40,
+      "instruction": "ONE WORD AND/OR A NUMBER",
+      "sections": [
+        {
+          "heading": "The Icelandic language",
+          "questions": [
+            {
+              "number": 31,
+              "before": "has approximately ",
+              "after": " speakers",
+              "answer": "321,000",
+              "accepted": [
+                "321000"
+              ],
+              "clipStart": 96.22,
+              "clipEnd": 110.26,
+              "transcript": "spoken by around 321,000 people",
+              "trapDetail": "Population: '321,000'.",
+              "distractors": []
+            },
+            {
+              "number": 32,
+              "before": "has a ",
+              "after": " that is still growing",
+              "answer": "vocabulary",
+              "accepted": [],
+              "clipStart": 121.36,
+              "clipEnd": 133.38,
+              "transcript": "vocabulary of Icelandic is continually increasing",
+              "trapDetail": "'vocabulary is continually increasing' = 'vocabulary that is still growing'.",
+              "distractors": [
+                "language"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Concepts",
+          "questions": [
+            {
+              "number": 33,
+              "before": "web browser and ",
+              "after": "",
+              "answer": "podcast",
+              "accepted": [],
+              "clipStart": 161.84,
+              "clipEnd": 167.9,
+              "transcript": "Icelandic word for podcast – which is too hard to pronounce",
+              "trapDetail": "'web browser and podcast'.",
+              "distractors": [
+                "browser"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Young speakers",
+          "questions": [
+            {
+              "number": 34,
+              "before": "users of digital tech, such as ",
+              "after": "",
+              "answer": "smartphones",
+              "accepted": [],
+              "clipStart": 179.97,
+              "clipEnd": 194.53,
+              "transcript": "Think about smartphones... young people use them all the time",
+              "trapDetail": "'digital tech, such as smartphones'.",
+              "distractors": [
+                "books",
+                "films"
+              ]
+            },
+            {
+              "number": 35,
+              "before": "are becoming ",
+              "after": " very quickly",
+              "answer": "bilingual",
+              "accepted": [],
+              "clipStart": 195.1,
+              "clipEnd": 207.56,
+              "transcript": "promotes their bilingual skills... happening really fast",
+              "trapDetail": "'becoming bilingual very quickly'.",
+              "distractors": []
+            }
+          ]
+        },
+        {
+          "heading": null,
+          "questions": [
+            {
+              "number": 36,
+              "before": "Discussions using only English while in the ",
+              "after": " at school",
+              "answer": "playground",
+              "accepted": [],
+              "clipStart": 221.06,
+              "clipEnd": 238.32,
+              "transcript": "playground conversations in Icelandic secondary schools can be conducted entirely in English",
+              "trapDetail": "'in the playground at school'.",
+              "distractors": [
+                "school",
+                "classes"
+              ]
+            },
+            {
+              "number": 37,
+              "before": "Better able to identify content of a ",
+              "after": " in English than Icelandic",
+              "answer": "picture",
+              "accepted": [],
+              "clipStart": 221.06,
+              "clipEnd": 238.32,
+              "transcript": "easier to say what is in a picture using English, rather than Icelandic",
+              "trapDetail": "'what is in a picture' -> 'content of a picture'.",
+              "distractors": [
+                "classes"
+              ]
+            },
+            {
+              "number": 38,
+              "before": "Because of how complicated its ",
+              "after": " is",
+              "answer": "grammar",
+              "accepted": [],
+              "clipStart": 270.92,
+              "clipEnd": 277.34,
+              "transcript": "The other drawback of Icelandic is the grammar, which is significantly more complex",
+              "trapDetail": "'grammar is significantly more complex' = 'how complicated its grammar is'.",
+              "distractors": [
+                "drawback"
+              ]
+            },
+            {
+              "number": 39,
+              "before": "Worried that young Icelanders may lose their ",
+              "after": " as Icelanders",
+              "answer": "identity",
+              "accepted": [],
+              "clipStart": 328.91,
+              "clipEnd": 336.19,
+              "transcript": "will young Icelanders lose their sense of their own identity",
+              "trapDetail": "'lose their sense of their own identity'.",
+              "distractors": []
+            },
+            {
+              "number": 40,
+              "before": "Worried about children not being ",
+              "after": " in either Icelandic or English",
+              "answer": "fluent",
+              "accepted": [],
+              "clipStart": 336.71,
+              "clipEnd": 350.03,
+              "transcript": "neither of which they are fully fluent in",
+              "trapDetail": "'not being fully fluent'.",
+              "distractors": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

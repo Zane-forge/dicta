@@ -1,0 +1,646 @@
+{
+  "id": "t2s3",
+  "test": 2,
+  "section": 3,
+  "title": "Which TWO things do the students agree they need to inclu...",
+  "sentences": [
+    {
+      "index": 0,
+      "audio": "audio/t2s3/000.mp3",
+      "start": 34.58,
+      "end": 39.08,
+      "text": "Did you make notes while you were watching the performances of Romeo and Juliet, Gemma?",
+      "blanks": [
+        {
+          "id": "t2s3-b001",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 8,
+          "charEnd": 18,
+          "answer": "make notes",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "audio": "audio/t2s3/001.mp3",
+      "start": 39.08,
+      "end": 44.85,
+      "text": "Yes, I did. I found it quite hard though. I kept getting too involved in the play.",
+      "blanks": []
+    },
+    {
+      "index": 2,
+      "audio": "audio/t2s3/002.mp3",
+      "start": 45.19,
+      "end": 58.59,
+      "text": "Me too. I ended up not taking notes. I wrote down my impressions when I got home. Do you mind if I check a few things with you? In case I've missed anything. And I've also got some questions about our assignment.",
+      "blanks": [
+        {
+          "id": "t2s3-b002",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 39,
+          "charEnd": 49,
+          "answer": "wrote down",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b003",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 201,
+          "charEnd": 211,
+          "answer": "assignment",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "audio": "audio/t2s3/003.mp3",
+      "start": 59.15,
+      "end": 63.55,
+      "text": "No, it's good to talk things through. I may have missed things too.",
+      "blanks": []
+    },
+    {
+      "index": 4,
+      "audio": "audio/t2s3/004.mp3",
+      "start": 63.91,
+      "end": 70.45,
+      "text": "OK great. So first of all, I'm not sure how much information we should include in our reviews.",
+      "blanks": []
+    },
+    {
+      "index": 5,
+      "audio": "audio/t2s3/005.mp3",
+      "start": 70.95,
+      "end": 80.17,
+      "text": "Right. Well, I don't think we need to describe what happens. Especially as Romeo and Juliet is one of Shakespeare's most well-known plays.",
+      "blanks": []
+    },
+    {
+      "index": 6,
+      "audio": "audio/t2s3/006.mp3",
+      "start": 80.65,
+      "end": 96.84,
+      "text": "Yeah, everyone knows the story. In an essay we'd focus on the poetry and Shakespeare's use of imagery etc., but that isn't really relevant in a review. We're supposed to focus on how effective this particular production is.",
+      "blanks": [
+        {
+          "id": "t2s3-b004",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 49,
+          "charEnd": 57,
+          "answer": "focus on",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b005",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 130,
+          "charEnd": 138,
+          "answer": "relevant",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b006",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 209,
+          "charEnd": 219,
+          "answer": "production",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "audio": "audio/t2s3/007.mp3",
+      "start": 96.84,
+      "end": 100.68,
+      "text": "Mmm. We should say what made it a success or a failure.",
+      "blanks": []
+    },
+    {
+      "index": 8,
+      "audio": "audio/t2s3/008.mp3",
+      "start": 100.68,
+      "end": 106.49,
+      "text": "And part of that means talking about the emotional impact the performance had on us. I think that's important.",
+      "blanks": [
+        {
+          "id": "t2s3-b007",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 41,
+          "charEnd": 57,
+          "answer": "emotional impact",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "audio": "audio/t2s3/009.mp3",
+      "start": 106.97,
+      "end": 116.67,
+      "text": "Yes. And we should definitely mention how well the director handled important bits of the play – like when Romeo climbs onto Juliet's balcony.",
+      "blanks": []
+    },
+    {
+      "index": 10,
+      "audio": "audio/t2s3/010.mp3",
+      "start": 116.67,
+      "end": 119.03,
+      "text": "And the fight between Mercutio and Tybalt.",
+      "blanks": []
+    },
+    {
+      "index": 11,
+      "audio": "audio/t2s3/011.mp3",
+      "start": 119.59,
+      "end": 129.41,
+      "text": "Yes. It would also be interesting to mention the theatre space and how the director used it but I don't think we'll have space in 800 words.",
+      "blanks": []
+    },
+    {
+      "index": 12,
+      "audio": "audio/t2s3/012.mp3",
+      "start": 129.73,
+      "end": 133.04,
+      "text": "No. OK. That all sounds quite straightforward.",
+      "blanks": [
+        {
+          "id": "t2s3-b008",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 30,
+          "charEnd": 45,
+          "answer": "straightforward",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "audio": "audio/t2s3/013.mp3",
+      "start": 200.92,
+      "end": 204.46,
+      "text": "So what about The Emporium Theatre's production of the play?",
+      "blanks": []
+    },
+    {
+      "index": 14,
+      "audio": "audio/t2s3/014.mp3",
+      "start": 205.06,
+      "end": 209.5,
+      "text": "I thought some things worked really well but there were some problems too.",
+      "blanks": []
+    },
+    {
+      "index": 15,
+      "audio": "audio/t2s3/015.mp3",
+      "start": 209.9,
+      "end": 212.76,
+      "text": "Yeah. What about the set, for example?",
+      "blanks": []
+    },
+    {
+      "index": 16,
+      "audio": "audio/t2s3/016.mp3",
+      "start": 213.24,
+      "end": 220.18,
+      "text": "I think it was visually really stunning. I'd say that was probably the most memorable thing about this production.",
+      "blanks": [
+        {
+          "id": "t2s3-b009",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 76,
+          "charEnd": 85,
+          "answer": "memorable",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "audio": "audio/t2s3/017.mp3",
+      "start": 220.56,
+      "end": 227.84,
+      "text": "You're right. The set design was really amazing, but actually I have seen similar ideas used in other productions.",
+      "blanks": [
+        {
+          "id": "t2s3-b010",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 18,
+          "charEnd": 28,
+          "answer": "set design",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "audio": "audio/t2s3/018.mp3",
+      "start": 228.24,
+      "end": 234.72,
+      "text": "What about the lighting? Some of the scenes were so dimly lit it was quite hard to see.",
+      "blanks": [
+        {
+          "id": "t2s3-b011",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 15,
+          "charEnd": 23,
+          "answer": "lighting",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b012",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 52,
+          "charEnd": 61,
+          "answer": "dimly lit",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "audio": "audio/t2s3/019.mp3",
+      "start": 235.22,
+      "end": 239.92,
+      "text": "I didn't dislike it. It helped to change the mood of the quieter scenes.",
+      "blanks": [
+        {
+          "id": "t2s3-b013",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 34,
+          "charEnd": 49,
+          "answer": "change the mood",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "audio": "audio/t2s3/020.mp3",
+      "start": 240.36,
+      "end": 241.75,
+      "text": "That's a good point.",
+      "blanks": []
+    },
+    {
+      "index": 21,
+      "audio": "audio/t2s3/021.mp3",
+      "start": 241.75,
+      "end": 243.95,
+      "text": "What did you think of the costumes?",
+      "blanks": [
+        {
+          "id": "t2s3-b014",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 26,
+          "charEnd": 34,
+          "answer": "costumes",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "audio": "audio/t2s3/022.mp3",
+      "start": 243.95,
+      "end": 247.48,
+      "text": "I was a bit surprised by the contemporary dress, I must say.",
+      "blanks": [
+        {
+          "id": "t2s3-b015",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 29,
+          "charEnd": 47,
+          "answer": "contemporary dress",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "audio": "audio/t2s3/023.mp3",
+      "start": 247.48,
+      "end": 251.9,
+      "text": "Yeah – I think it worked well, but I had assumed it would be more conventional.",
+      "blanks": [
+        {
+          "id": "t2s3-b016",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 66,
+          "charEnd": 78,
+          "answer": "conventional",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "audio": "audio/t2s3/024.mp3",
+      "start": 252.3,
+      "end": 263.86,
+      "text": "Me too. I liked the music at the beginning and I thought the musicians were brilliant, but I thought they were wasted because the music didn't have much impact in Acts 2 and 3.",
+      "blanks": [
+        {
+          "id": "t2s3-b017",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 61,
+          "charEnd": 70,
+          "answer": "musicians",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "audio": "audio/t2s3/025.mp3",
+      "start": 264.34,
+      "end": 265.77,
+      "text": "Yes – that was a shame.",
+      "blanks": []
+    },
+    {
+      "index": 26,
+      "audio": "audio/t2s3/026.mp3",
+      "start": 265.77,
+      "end": 272.48,
+      "text": "One problem with this production was that the actors didn't deliver the lines that well. They were speaking too fast.",
+      "blanks": [
+        {
+          "id": "t2s3-b018",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 60,
+          "charEnd": 77,
+          "answer": "deliver the lines",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "audio": "audio/t2s3/027.mp3",
+      "start": 272.9,
+      "end": 279.8,
+      "text": "It was a problem I agree, but I thought it was because they weren't speaking loudly enough – especially at key points in the play.",
+      "blanks": [
+        {
+          "id": "t2s3-b019",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 107,
+          "charEnd": 117,
+          "answer": "key points",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "audio": "audio/t2s3/028.mp3",
+      "start": 280.4,
+      "end": 283.12,
+      "text": "I actually didn't have a problem with that.",
+      "blanks": []
+    },
+    {
+      "index": 29,
+      "audio": "audio/t2s3/029.mp3",
+      "start": 283.12,
+      "end": 288.14,
+      "text": "It's been an interesting experience watching different versions of Romeo and Juliet, hasn't it?",
+      "blanks": []
+    },
+    {
+      "index": 30,
+      "audio": "audio/t2s3/030.mp3",
+      "start": 288.32,
+      "end": 292.82,
+      "text": "Definitely. It's made me realise how relevant the play still is.",
+      "blanks": []
+    },
+    {
+      "index": 31,
+      "audio": "audio/t2s3/031.mp3",
+      "start": 292.96,
+      "end": 302.54,
+      "text": "Right. I mean a lot's changed since Shakespeare's time, but in many ways nothing's changed. There are always disagreements and tension between teenagers and their parents.",
+      "blanks": [
+        {
+          "id": "t2s3-b020",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 127,
+          "charEnd": 134,
+          "answer": "tension",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "audio": "audio/t2s3/032.mp3",
+      "start": 302.8,
+      "end": 310.8,
+      "text": "Yes, that's something all young people can relate to – more than the violence and the extreme emotions in the play.",
+      "blanks": [
+        {
+          "id": "t2s3-b021",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 43,
+          "charEnd": 52,
+          "answer": "relate to",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b022",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 69,
+          "charEnd": 77,
+          "answer": "violence",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 33,
+      "audio": "audio/t2s3/033.mp3",
+      "start": 310.8,
+      "end": 313.73,
+      "text": "How did you find watching it in translation?",
+      "blanks": [
+        {
+          "id": "t2s3-b023",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 29,
+          "charEnd": 43,
+          "answer": "in translation",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 34,
+      "audio": "audio/t2s3/034.mp3",
+      "start": 313.73,
+      "end": 320.26,
+      "text": "Really interesting. I expected to find it more challenging, but I could follow the story pretty well.",
+      "blanks": [
+        {
+          "id": "t2s3-b024",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 47,
+          "charEnd": 58,
+          "answer": "challenging",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b025",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 72,
+          "charEnd": 88,
+          "answer": "follow the story",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 35,
+      "audio": "audio/t2s3/035.mp3",
+      "start": 320.74,
+      "end": 328.13,
+      "text": "I stopped worrying about not being able to understand all the words and focused on the actors' expressions. The ending was pretty powerful.",
+      "blanks": [
+        {
+          "id": "t2s3-b026",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 95,
+          "charEnd": 106,
+          "answer": "expressions",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 36,
+      "audio": "audio/t2s3/036.mp3",
+      "start": 328.13,
+      "end": 332.35,
+      "text": "Yes. That somehow intensified the emotion for me.",
+      "blanks": []
+    },
+    {
+      "index": 37,
+      "audio": "audio/t2s3/037.mp3",
+      "start": 332.83,
+      "end": 338.87,
+      "text": "Did you know Shakespeare's been translated into more languages than any other writer?",
+      "blanks": [
+        {
+          "id": "t2s3-b027",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 32,
+          "charEnd": 47,
+          "answer": "translated into",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 38,
+      "audio": "audio/t2s3/038.mp3",
+      "start": 338.87,
+      "end": 342.45,
+      "text": "What's the reason for his international appeal, do you think?",
+      "blanks": [
+        {
+          "id": "t2s3-b028",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 26,
+          "charEnd": 46,
+          "answer": "international appeal",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 39,
+      "audio": "audio/t2s3/039.mp3",
+      "start": 343.03,
+      "end": 348.89,
+      "text": "I was reading that it's because his plays are about basic themes that people everywhere are familiar with.",
+      "blanks": [
+        {
+          "id": "t2s3-b029",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 92,
+          "charEnd": 105,
+          "answer": "familiar with",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 40,
+      "audio": "audio/t2s3/040.mp3",
+      "start": 349.13,
+      "end": 355.07,
+      "text": "Yeah, and they can also be understood on different levels. The characters have such depth.",
+      "blanks": []
+    },
+    {
+      "index": 41,
+      "audio": "audio/t2s3/041.mp3",
+      "start": 355.45,
+      "end": 359.98,
+      "text": "Right – which allows directors to experiment and find new angles.",
+      "blanks": [
+        {
+          "id": "t2s3-b030",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 34,
+          "charEnd": 44,
+          "answer": "experiment",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 42,
+      "audio": "audio/t2s3/042.mp3",
+      "start": 359.98,
+      "end": 369.28,
+      "text": "That's really important because …",
+      "blanks": []
+    }
+  ]
+}

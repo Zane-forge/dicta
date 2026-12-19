@@ -1,0 +1,897 @@
+{
+  "id": "t3s1",
+  "test": 3,
+  "section": 1,
+  "title": "Home address",
+  "sentences": [
+    {
+      "index": 0,
+      "audio": "audio/t3s1/000.mp3",
+      "start": 75.5,
+      "end": 78.95,
+      "text": "Hello, Wayside Camera Club, Breda speaking.",
+      "blanks": []
+    },
+    {
+      "index": 1,
+      "audio": "audio/t3s1/001.mp3",
+      "start": 78.95,
+      "end": 83.16,
+      "text": "Oh, hello, um, my name's Dan and I'd like to join your club.",
+      "blanks": []
+    },
+    {
+      "index": 2,
+      "audio": "audio/t3s1/002.mp3",
+      "start": 83.62,
+      "end": 92.26,
+      "text": "That's great, Dan. We have an application form- would you like to complete it over the phone, then you can ask any questions you might have?",
+      "blanks": [
+        {
+          "id": "t3s1-b001",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 30,
+          "charEnd": 46,
+          "answer": "application form",
+          "accepted": []
+        },
+        {
+          "id": "t3s1-b002",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 78,
+          "charEnd": 92,
+          "answer": "over the phone",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "audio": "audio/t3s1/003.mp3",
+      "start": 92.54,
+      "end": 93.34,
+      "text": "Oh, yes, thanks.",
+      "blanks": []
+    },
+    {
+      "index": 4,
+      "audio": "audio/t3s1/004.mp3",
+      "start": 93.82,
+      "end": 97.19,
+      "text": "OK, so what's your family name?",
+      "blanks": [
+        {
+          "id": "t3s1-b003",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 19,
+          "charEnd": 30,
+          "answer": "family name",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "audio": "audio/t3s1/005.mp3",
+      "start": 97.19,
+      "end": 99.53,
+      "text": "It's Green- Dan Green.",
+      "blanks": []
+    },
+    {
+      "index": 6,
+      "audio": "audio/t3s1/006.mp3",
+      "start": 99.53,
+      "end": 102.14,
+      "text": "So – can I take your email address?",
+      "blanks": [
+        {
+          "id": "t3s1-b004",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 21,
+          "charEnd": 34,
+          "answer": "email address",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "audio": "audio/t3s1/007.mp3",
+      "start": 102.14,
+      "end": 109.78,
+      "text": "Yes, it's dan1068@market.com.",
+      "blanks": []
+    },
+    {
+      "index": 8,
+      "audio": "audio/t3s1/008.mp3",
+      "start": 109.78,
+      "end": 113.72,
+      "text": "Thanks. And what about your home address?",
+      "blanks": [
+        {
+          "id": "t3s1-b005",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 28,
+          "charEnd": 40,
+          "answer": "home address",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "audio": "audio/t3s1/009.mp3",
+      "start": 113.72,
+      "end": 120.36,
+      "text": "Well, I'm about ten miles away from your club in Peacetown. I live in a house there.",
+      "blanks": []
+    },
+    {
+      "index": 10,
+      "audio": "audio/t3s1/010.mp3",
+      "start": 120.8,
+      "end": 124.39,
+      "text": "OK, so what's the house number and street?",
+      "blanks": [
+        {
+          "id": "t3s1-b006",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 18,
+          "charEnd": 30,
+          "answer": "house number",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "audio": "audio/t3s1/011.mp3",
+      "start": 124.39,
+      "end": 128.3,
+      "text": "It's 52 Marrowfield Street.",
+      "blanks": [
+        {
+          "id": "t3s1-b007",
+          "kind": "keypoint",
+          "questionNo": 1,
+          "charStart": 8,
+          "charEnd": 19,
+          "answer": "Marrowfield",
+          "accepted": [
+            "marrowfield"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "audio": "audio/t3s1/012.mp3",
+      "start": 128.3,
+      "end": 139.12,
+      "text": "Is that M-A double R-O-W-F-l-E-L-D?",
+      "blanks": []
+    },
+    {
+      "index": 13,
+      "audio": "audio/t3s1/013.mp3",
+      "start": 139.56,
+      "end": 140.74,
+      "text": "That's right.",
+      "blanks": []
+    },
+    {
+      "index": 14,
+      "audio": "audio/t3s1/014.mp3",
+      "start": 140.74,
+      "end": 143.28,
+      "text": "... and that's Peacetown, you said?",
+      "blanks": []
+    },
+    {
+      "index": 15,
+      "audio": "audio/t3s1/015.mp3",
+      "start": 143.28,
+      "end": 143.66,
+      "text": "Uhuh.",
+      "blanks": []
+    },
+    {
+      "index": 16,
+      "audio": "audio/t3s1/016.mp3",
+      "start": 143.66,
+      "end": 148.48,
+      "text": "So how did you hear about our club? Did you look on the internet?",
+      "blanks": [
+        {
+          "id": "t3s1-b008",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 15,
+          "charEnd": 25,
+          "answer": "hear about",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "audio": "audio/t3s1/017.mp3",
+      "start": 149.02,
+      "end": 157.32,
+      "text": "I usually do that, but this time, well, I was talking to a relative the other day and he suggested it.",
+      "blanks": [
+        {
+          "id": "t3s1-b009",
+          "kind": "keypoint",
+          "questionNo": 2,
+          "charStart": 59,
+          "charEnd": 67,
+          "answer": "relative",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "audio": "audio/t3s1/018.mp3",
+      "start": 157.56,
+      "end": 159.42,
+      "text": "Oh, is he a member too?",
+      "blanks": [
+        {
+          "id": "t3s1-b010",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 12,
+          "charEnd": 18,
+          "answer": "member",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "audio": "audio/t3s1/019.mp3",
+      "start": 160.0,
+      "end": 164.22,
+      "text": "He belongs to another club – but he'd heard good things about yours.",
+      "blanks": [
+        {
+          "id": "t3s1-b011",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 3,
+          "charEnd": 13,
+          "answer": "belongs to",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "audio": "audio/t3s1/020.mp3",
+      "start": 164.78,
+      "end": 168.99,
+      "text": "OK. So what do you hope to get from joining?",
+      "blanks": []
+    },
+    {
+      "index": 21,
+      "audio": "audio/t3s1/021.mp3",
+      "start": 168.99,
+      "end": 176.5,
+      "text": "Well, one thing that really interests me is the competitions that you have. I enjoy entering those.",
+      "blanks": [
+        {
+          "id": "t3s1-b012",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 48,
+          "charEnd": 60,
+          "answer": "competitions",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "audio": "audio/t3s1/022.mp3",
+      "start": 176.9,
+      "end": 178.6,
+      "text": "Right. Anything else?",
+      "blanks": []
+    },
+    {
+      "index": 23,
+      "audio": "audio/t3s1/023.mp3",
+      "start": 179.18,
+      "end": 183.12,
+      "text": "Well, I also like to socialise with other photographers.",
+      "blanks": [
+        {
+          "id": "t3s1-b013",
+          "kind": "keypoint",
+          "questionNo": 3,
+          "charStart": 21,
+          "charEnd": 30,
+          "answer": "socialise",
+          "accepted": [
+            "socialize"
+          ]
+        },
+        {
+          "id": "t3s1-b014",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 42,
+          "charEnd": 55,
+          "answer": "photographers",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "audio": "audio/t3s1/024.mp3",
+      "start": 183.12,
+      "end": 187.24,
+      "text": "That's great. So what type of membership would you like?",
+      "blanks": [
+        {
+          "id": "t3s1-b015",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 22,
+          "charEnd": 40,
+          "answer": "type of membership",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "audio": "audio/t3s1/025.mp3",
+      "start": 187.7,
+      "end": 189.31,
+      "text": "What are the options?",
+      "blanks": [
+        {
+          "id": "t3s1-b016",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 13,
+          "charEnd": 20,
+          "answer": "options",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "audio": "audio/t3s1/026.mp3",
+      "start": 189.31,
+      "end": 195.97,
+      "text": "It's £30 a year for full membership or £20 a year if you're an associate.",
+      "blanks": [
+        {
+          "id": "t3s1-b017",
+          "kind": "keypoint",
+          "questionNo": 4,
+          "charStart": 20,
+          "charEnd": 24,
+          "answer": "full",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "audio": "audio/t3s1/027.mp3",
+      "start": 195.97,
+      "end": 199.36,
+      "text": "I think I'll go for the full membership, then.",
+      "blanks": [
+        {
+          "id": "t3s1-b018",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 13,
+          "charEnd": 19,
+          "answer": "go for",
+          "accepted": []
+        },
+        {
+          "id": "t3s1-b019",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 24,
+          "charEnd": 39,
+          "answer": "full membership",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "audio": "audio/t3s1/028.mp3",
+      "start": 199.76,
+      "end": 205.14,
+      "text": "That's a good idea because you can't vote in meetings with an associate membership.",
+      "blanks": [
+        {
+          "id": "t3s1-b020",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 37,
+          "charEnd": 41,
+          "answer": "vote",
+          "accepted": []
+        },
+        {
+          "id": "t3s1-b021",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 62,
+          "charEnd": 82,
+          "answer": "associate membership",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "audio": "audio/t3s1/029.mp3",
+      "start": 251.99,
+      "end": 254.85,
+      "text": "If I could just find out a bit more about you...",
+      "blanks": [
+        {
+          "id": "t3s1-b022",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 16,
+          "charEnd": 24,
+          "answer": "find out",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "audio": "audio/t3s1/030.mp3",
+      "start": 255.15,
+      "end": 255.47,
+      "text": "OK.",
+      "blanks": []
+    },
+    {
+      "index": 31,
+      "audio": "audio/t3s1/031.mp3",
+      "start": 256.05,
+      "end": 262.28,
+      "text": "So you said you wanted to compete- have you ever won any photography competitions?",
+      "blanks": [
+        {
+          "id": "t3s1-b023",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 57,
+          "charEnd": 81,
+          "answer": "photography competitions",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "audio": "audio/t3s1/032.mp3",
+      "start": 262.28,
+      "end": 266.37,
+      "text": "Not yet, but I have entered three in the past.",
+      "blanks": [
+        {
+          "id": "t3s1-b024",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 20,
+          "charEnd": 27,
+          "answer": "entered",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 33,
+      "audio": "audio/t3s1/033.mp3",
+      "start": 266.83,
+      "end": 273.81,
+      "text": "Oh, that's interesting. So why don't you tell me something about those? Let's start with the first one.",
+      "blanks": []
+    },
+    {
+      "index": 34,
+      "audio": "audio/t3s1/034.mp3",
+      "start": 274.23,
+      "end": 278.6,
+      "text": "Well, the theme was entitled 'Domestic Life'.",
+      "blanks": [
+        {
+          "id": "t3s1-b025",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 10,
+          "charEnd": 15,
+          "answer": "theme",
+          "accepted": []
+        },
+        {
+          "id": "t3s1-b026",
+          "kind": "keypoint",
+          "questionNo": 5,
+          "charStart": 30,
+          "charEnd": 43,
+          "answer": "Domestic Life",
+          "accepted": [
+            "domestic life"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 35,
+      "audio": "audio/t3s1/035.mp3",
+      "start": 278.6,
+      "end": 282.87,
+      "text": "I see – so it had to be something related to the home?",
+      "blanks": [
+        {
+          "id": "t3s1-b027",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 34,
+          "charEnd": 44,
+          "answer": "related to",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 36,
+      "audio": "audio/t3s1/036.mp3",
+      "start": 283.15,
+      "end": 295.51,
+      "text": "Yeah. I chose to take a photo of a family sitting round the dinner table having a meal, and, urn, I didn't win, but I did get some feedback.",
+      "blanks": [
+        {
+          "id": "t3s1-b028",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 17,
+          "charEnd": 29,
+          "answer": "take a photo",
+          "accepted": []
+        },
+        {
+          "id": "t3s1-b029",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 131,
+          "charEnd": 139,
+          "answer": "feedback",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 37,
+      "audio": "audio/t3s1/037.mp3",
+      "start": 295.51,
+      "end": 297.51,
+      "text": "Oh, what did the judges say?",
+      "blanks": [
+        {
+          "id": "t3s1-b030",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 17,
+          "charEnd": 23,
+          "answer": "judges",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 38,
+      "audio": "audio/t3s1/038.mp3",
+      "start": 297.99,
+      "end": 300.41,
+      "text": "That it was too 'busy' as a picture.",
+      "blanks": []
+    },
+    {
+      "index": 39,
+      "audio": "audio/t3s1/039.mp3",
+      "start": 300.85,
+      "end": 306.31,
+      "text": "Aha - so it was the composition of the picture that they criticised?",
+      "blanks": [
+        {
+          "id": "t3s1-b031",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 20,
+          "charEnd": 31,
+          "answer": "composition",
+          "accepted": []
+        },
+        {
+          "id": "t3s1-b032",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 57,
+          "charEnd": 67,
+          "answer": "criticised",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 40,
+      "audio": "audio/t3s1/040.mp3",
+      "start": 306.31,
+      "end": 311.97,
+      "text": "That's right - and once they'd told me that, I could see my mistake.",
+      "blanks": []
+    },
+    {
+      "index": 41,
+      "audio": "audio/t3s1/041.mp3",
+      "start": 311.97,
+      "end": 315.49,
+      "text": "So what was the theme of the second competition?",
+      "blanks": []
+    },
+    {
+      "index": 42,
+      "audio": "audio/t3s1/042.mp3",
+      "start": 315.49,
+      "end": 324.59,
+      "text": "Well, my university was on the coast and that area gets a lot of beautiful sunsets so that was the theme.",
+      "blanks": [
+        {
+          "id": "t3s1-b033",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 24,
+          "charEnd": 36,
+          "answer": "on the coast",
+          "accepted": []
+        },
+        {
+          "id": "t3s1-b034",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 75,
+          "charEnd": 82,
+          "answer": "sunsets",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 43,
+      "audio": "audio/t3s1/043.mp3",
+      "start": 324.83,
+      "end": 328.16,
+      "text": "Oh, sunsets, that's a great theme.",
+      "blanks": []
+    },
+    {
+      "index": 44,
+      "audio": "audio/t3s1/044.mp3",
+      "start": 328.16,
+      "end": 336.33,
+      "text": "Yes. The instructions were to capture the clouds as well – it couldn't just be blue sky and a setting sun.",
+      "blanks": [
+        {
+          "id": "t3s1-b035",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 30,
+          "charEnd": 37,
+          "answer": "capture",
+          "accepted": []
+        },
+        {
+          "id": "t3s1-b036",
+          "kind": "keypoint",
+          "questionNo": 6,
+          "charStart": 42,
+          "charEnd": 48,
+          "answer": "clouds",
+          "accepted": [
+            "cloud"
+          ]
+        },
+        {
+          "id": "t3s1-b037",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 94,
+          "charEnd": 105,
+          "answer": "setting sun",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 45,
+      "audio": "audio/t3s1/045.mp3",
+      "start": 336.67,
+      "end": 340.67,
+      "text": "Sure, cause they give you all those amazing pinks and purples.",
+      "blanks": []
+    },
+    {
+      "index": 46,
+      "audio": "audio/t3s1/046.mp3",
+      "start": 340.97,
+      "end": 349.05,
+      "text": "Yeah – and I thought I'd done that well, but the feedback was that I should have waited a bit longer to get the shot.",
+      "blanks": [
+        {
+          "id": "t3s1-b038",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 104,
+          "charEnd": 116,
+          "answer": "get the shot",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 47,
+      "audio": "audio/t3s1/047.mp3",
+      "start": 349.49,
+      "end": 352.81,
+      "text": "I see. So the timing wasn't right.",
+      "blanks": [
+        {
+          "id": "t3s1-b039",
+          "kind": "keypoint",
+          "questionNo": 7,
+          "charStart": 14,
+          "charEnd": 20,
+          "answer": "timing",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 48,
+      "audio": "audio/t3s1/048.mp3",
+      "start": 353.03,
+      "end": 361.59,
+      "text": "Yes – I took it too soon, basically. And then the third competition I entered was called 'Animal Magic'.",
+      "blanks": [
+        {
+          "id": "t3s1-b040",
+          "kind": "keypoint",
+          "questionNo": 8,
+          "charStart": 90,
+          "charEnd": 102,
+          "answer": "Animal Magic",
+          "accepted": [
+            "animal magic"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 49,
+      "audio": "audio/t3s1/049.mp3",
+      "start": 361.59,
+      "end": 363.99,
+      "text": "Well, that's a difficult subject!",
+      "blanks": []
+    },
+    {
+      "index": 50,
+      "audio": "audio/t3s1/050.mp3",
+      "start": 364.47,
+      "end": 367.89,
+      "text": "I know! I had to take hundreds of shots.",
+      "blanks": []
+    },
+    {
+      "index": 51,
+      "audio": "audio/t3s1/051.mp3",
+      "start": 368.33,
+      "end": 371.41,
+      "text": "I'm sure – because animals move all the time.",
+      "blanks": []
+    },
+    {
+      "index": 52,
+      "audio": "audio/t3s1/052.mp3",
+      "start": 371.87,
+      "end": 377.07,
+      "text": "That's what we had to show – there had to be some movement in the scene.",
+      "blanks": [
+        {
+          "id": "t3s1-b041",
+          "kind": "keypoint",
+          "questionNo": 9,
+          "charStart": 50,
+          "charEnd": 58,
+          "answer": "movement",
+          "accepted": [
+            "animal movement"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 53,
+      "audio": "audio/t3s1/053.mp3",
+      "start": 377.07,
+      "end": 388.76,
+      "text": "I got a great shot of a fox in the end, but I took it at night and, well, I suspected that it was a bit dark, which is what I was told.",
+      "blanks": [
+        {
+          "id": "t3s1-b042",
+          "kind": "keypoint",
+          "questionNo": 10,
+          "charStart": 104,
+          "charEnd": 108,
+          "answer": "dark",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 54,
+      "audio": "audio/t3s1/054.mp3",
+      "start": 388.76,
+      "end": 398.69,
+      "text": "Well Dan – you seem to be really keen and we'd be delighted to have you in our club. I'm sure we can help with all those areas that you've outlined.",
+      "blanks": [
+        {
+          "id": "t3s1-b043",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 33,
+          "charEnd": 37,
+          "answer": "keen",
+          "accepted": []
+        },
+        {
+          "id": "t3s1-b044",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 139,
+          "charEnd": 147,
+          "answer": "outlined",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 55,
+      "audio": "audio/t3s1/055.mp3",
+      "start": 399.23,
+      "end": 400.25,
+      "text": "Thanks, that's great.",
+      "blanks": []
+    }
+  ]
+}

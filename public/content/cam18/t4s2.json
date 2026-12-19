@@ -1,0 +1,692 @@
+{
+  "id": "t4s2",
+  "test": 4,
+  "section": 2,
+  "title": "The museum building was originally",
+  "sentences": [
+    {
+      "index": 0,
+      "audio": "audio/t4s2/000.mp3",
+      "start": 49.29,
+      "end": 54.84,
+      "text": "Good morning everyone, and welcome to the Museum of Farming Life.",
+      "blanks": []
+    },
+    {
+      "index": 1,
+      "audio": "audio/t4s2/001.mp3",
+      "start": 54.84,
+      "end": 66.85,
+      "text": "I understand it's your first visit here, so I'd like to give you some background information about the museum and then explain a little about what you can see during your visit.",
+      "blanks": [
+        {
+          "id": "t4s2-b001",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 70,
+          "charEnd": 92,
+          "answer": "background information",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "audio": "audio/t4s2/002.mp3",
+      "start": 66.85,
+      "end": 78.0,
+      "text": "So, where we're standing at the moment is the entrance to a large building that was constructed in 1880 as the home of a local businessman.",
+      "blanks": [
+        {
+          "id": "t4s2-b002",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 46,
+          "charEnd": 54,
+          "answer": "entrance",
+          "accepted": []
+        },
+        {
+          "id": "t4s2-b003",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 84,
+          "charEnd": 95,
+          "answer": "constructed",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "audio": "audio/t4s2/003.mp3",
+      "start": 78.0,
+      "end": 82.3,
+      "text": "Alfred Palmer, of the Palmer biscuit factory.",
+      "blanks": []
+    },
+    {
+      "index": 4,
+      "audio": "audio/t4s2/004.mp3",
+      "start": 82.3,
+      "end": 92.31,
+      "text": "It was later sold and became a hall of residence for students in 1911, and a museum in 1951.",
+      "blanks": [
+        {
+          "id": "t4s2-b004",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 31,
+          "charEnd": 48,
+          "answer": "hall of residence",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "audio": "audio/t4s2/005.mp3",
+      "start": 92.31,
+      "end": 100.08,
+      "text": "In 2005, a modern extension was built to accommodate the museum's collections.",
+      "blanks": [
+        {
+          "id": "t4s2-b005",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 11,
+          "charEnd": 27,
+          "answer": "modern extension",
+          "accepted": []
+        },
+        {
+          "id": "t4s2-b006",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 41,
+          "charEnd": 52,
+          "answer": "accommodate",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "audio": "audio/t4s2/006.mp3",
+      "start": 100.08,
+      "end": 111.41,
+      "text": "The museum's owned by the university, and apart from two rooms that are our offices, the university uses the main part of the building.",
+      "blanks": []
+    },
+    {
+      "index": 7,
+      "audio": "audio/t4s2/007.mp3",
+      "start": 111.41,
+      "end": 118.82,
+      "text": "You may see students going into the building for lessons, but it's not open to museum visitors, I'm afraid.",
+      "blanks": []
+    },
+    {
+      "index": 8,
+      "audio": "audio/t4s2/008.mp3",
+      "start": 118.82,
+      "end": 128.13,
+      "text": "It's a shame because the interior architectural features are outstanding, especially the room that used to be the library.",
+      "blanks": [
+        {
+          "id": "t4s2-b007",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 34,
+          "charEnd": 56,
+          "answer": "architectural features",
+          "accepted": []
+        },
+        {
+          "id": "t4s2-b008",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 61,
+          "charEnd": 72,
+          "answer": "outstanding",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "audio": "audio/t4s2/009.mp3",
+      "start": 128.13,
+      "end": 133.48,
+      "text": "Luckily, we've managed to keep entry to the museum free.",
+      "blanks": []
+    },
+    {
+      "index": 10,
+      "audio": "audio/t4s2/010.mp3",
+      "start": 133.48,
+      "end": 141.47,
+      "text": "This includes access to all the galleries, outdoor areas and the rooms for special exhibitions.",
+      "blanks": [
+        {
+          "id": "t4s2-b009",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 43,
+          "charEnd": 56,
+          "answer": "outdoor areas",
+          "accepted": []
+        },
+        {
+          "id": "t4s2-b010",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 75,
+          "charEnd": 94,
+          "answer": "special exhibitions",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "audio": "audio/t4s2/011.mp3",
+      "start": 141.47,
+      "end": 150.26,
+      "text": "We run activities for children and students, such as the museum club, for which there's no charge.",
+      "blanks": [
+        {
+          "id": "t4s2-b011",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 3,
+          "charEnd": 17,
+          "answer": "run activities",
+          "accepted": []
+        },
+        {
+          "id": "t4s2-b012",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 88,
+          "charEnd": 97,
+          "answer": "no charge",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "audio": "audio/t4s2/012.mp3",
+      "start": 150.26,
+      "end": 159.12,
+      "text": "We do have a donation box just over there so feel free to give whatever amount you consider appropriate.",
+      "blanks": [
+        {
+          "id": "t4s2-b013",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 13,
+          "charEnd": 25,
+          "answer": "donation box",
+          "accepted": []
+        },
+        {
+          "id": "t4s2-b014",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 45,
+          "charEnd": 54,
+          "answer": "feel free",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "audio": "audio/t4s2/013.mp3",
+      "start": 159.12,
+      "end": 165.39,
+      "text": "We do have a cloakroom, if you'd like to leave your coats and bags somewhere.",
+      "blanks": [
+        {
+          "id": "t4s2-b015",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 13,
+          "charEnd": 22,
+          "answer": "cloakroom",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "audio": "audio/t4s2/014.mp3",
+      "start": 165.39,
+      "end": 173.89,
+      "text": "Unlike other museums, photography is allowed here, so you might like to keep your cameras with you.",
+      "blanks": [
+        {
+          "id": "t4s2-b016",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 22,
+          "charEnd": 33,
+          "answer": "photography",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "audio": "audio/t4s2/015.mp3",
+      "start": 173.89,
+      "end": 183.8,
+      "text": "You might be more comfortable not carrying around heavy rucksacks, though keep your coats and jackets on as it's quite cold in the museum garden today.",
+      "blanks": []
+    },
+    {
+      "index": 16,
+      "audio": "audio/t4s2/016.mp3",
+      "start": 231.05,
+      "end": 235.17,
+      "text": "I'd like to tell you about the different areas of the museum.",
+      "blanks": []
+    },
+    {
+      "index": 17,
+      "audio": "audio/t4s2/017.mp3",
+      "start": 235.17,
+      "end": 242.6,
+      "text": "Just inside, and outside the main gallery, we have an area called Four Seasons.",
+      "blanks": [
+        {
+          "id": "t4s2-b017",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 29,
+          "charEnd": 41,
+          "answer": "main gallery",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "audio": "audio/t4s2/018.mp3",
+      "start": 242.6,
+      "end": 247.5,
+      "text": "Here you can watch a four-minute animation of a woodland scene.",
+      "blanks": [
+        {
+          "id": "t4s2-b018",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 33,
+          "charEnd": 42,
+          "answer": "animation",
+          "accepted": []
+        },
+        {
+          "id": "t4s2-b019",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 48,
+          "charEnd": 62,
+          "answer": "woodland scene",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "audio": "audio/t4s2/019.mp3",
+      "start": 247.5,
+      "end": 255.19,
+      "text": "It was designed especially for the museum by a group of young people on a film studies course, and it's beautiful.",
+      "blanks": [
+        {
+          "id": "t4s2-b020",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 74,
+          "charEnd": 93,
+          "answer": "film studies course",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "audio": "audio/t4s2/020.mp3",
+      "start": 255.19,
+      "end": 259.59,
+      "text": "Children absolutely love it, but then, so do adults.",
+      "blanks": []
+    },
+    {
+      "index": 21,
+      "audio": "audio/t4s2/021.mp3",
+      "start": 259.59,
+      "end": 263.51,
+      "text": "The main gallery's called Town and Country.",
+      "blanks": []
+    },
+    {
+      "index": 22,
+      "audio": "audio/t4s2/022.mp3",
+      "start": 263.51,
+      "end": 269.19,
+      "text": "It includes a photographic collection of prize-winning sheep and shepherds.",
+      "blanks": [
+        {
+          "id": "t4s2-b021",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 14,
+          "charEnd": 37,
+          "answer": "photographic collection",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "audio": "audio/t4s2/023.mp3",
+      "start": 269.19,
+      "end": 276.78,
+      "text": "Leaving Town and Country, you enter Farmhouse Kitchen, which is... well, self-explanatory.",
+      "blanks": []
+    },
+    {
+      "index": 24,
+      "audio": "audio/t4s2/024.mp3",
+      "start": 276.78,
+      "end": 283.48,
+      "text": "Here we have the oldest collection of equipment for making butter and cheese in the country.",
+      "blanks": [
+        {
+          "id": "t4s2-b022",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 38,
+          "charEnd": 47,
+          "answer": "equipment",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "audio": "audio/t4s2/025.mp3",
+      "start": 283.48,
+      "end": 290.32,
+      "text": "And this morning, a specialist cheesemaker will be giving demonstrations of how it's produced.",
+      "blanks": [
+        {
+          "id": "t4s2-b023",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 58,
+          "charEnd": 72,
+          "answer": "demonstrations",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "audio": "audio/t4s2/026.mp3",
+      "start": 290.32,
+      "end": 292.53,
+      "text": "You may even get to try some.",
+      "blanks": []
+    },
+    {
+      "index": 27,
+      "audio": "audio/t4s2/027.mp3",
+      "start": 292.53,
+      "end": 296.83,
+      "text": "After that, you can go in two directions.",
+      "blanks": []
+    },
+    {
+      "index": 28,
+      "audio": "audio/t4s2/028.mp3",
+      "start": 296.83,
+      "end": 304.65,
+      "text": "To the right is a staircase that takes you up to a landing from where you can look down on the galleries.",
+      "blanks": [
+        {
+          "id": "t4s2-b024",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 18,
+          "charEnd": 27,
+          "answer": "staircase",
+          "accepted": []
+        },
+        {
+          "id": "t4s2-b025",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 51,
+          "charEnd": 58,
+          "answer": "landing",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "audio": "audio/t4s2/029.mp3",
+      "start": 304.65,
+      "end": 309.34,
+      "text": "To the left is a room called A Year on the Farm.",
+      "blanks": []
+    },
+    {
+      "index": 30,
+      "audio": "audio/t4s2/030.mp3",
+      "start": 309.34,
+      "end": 317.26,
+      "text": "There's lots of seating here as sometimes we use the room for school visits, so it's a good place to stop for a rest.",
+      "blanks": [
+        {
+          "id": "t4s2-b026",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 16,
+          "charEnd": 23,
+          "answer": "seating",
+          "accepted": []
+        },
+        {
+          "id": "t4s2-b027",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 62,
+          "charEnd": 75,
+          "answer": "school visits",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "audio": "audio/t4s2/031.mp3",
+      "start": 317.26,
+      "end": 326.57,
+      "text": "If you're feeling competitive, you can take our memory test in which you answer questions about things you've seen in the museum.",
+      "blanks": [
+        {
+          "id": "t4s2-b028",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 18,
+          "charEnd": 29,
+          "answer": "competitive",
+          "accepted": []
+        },
+        {
+          "id": "t4s2-b029",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 48,
+          "charEnd": 59,
+          "answer": "memory test",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "audio": "audio/t4s2/032.mp3",
+      "start": 326.57,
+      "end": 329.71,
+      "text": "The next area's called Wagon Walk.",
+      "blanks": []
+    },
+    {
+      "index": 33,
+      "audio": "audio/t4s2/033.mp3",
+      "start": 329.71,
+      "end": 335.02,
+      "text": "This contains farm carts from nearly every part of the country.",
+      "blanks": []
+    },
+    {
+      "index": 34,
+      "audio": "audio/t4s2/034.mp3",
+      "start": 335.02,
+      "end": 339.38,
+      "text": "It's surprising how much regional variation there was.",
+      "blanks": [
+        {
+          "id": "t4s2-b030",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 25,
+          "charEnd": 43,
+          "answer": "regional variation",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 35,
+      "audio": "audio/t4s2/035.mp3",
+      "start": 339.38,
+      "end": 344.72,
+      "text": "Beside the carts are display boards with information about each one.",
+      "blanks": [
+        {
+          "id": "t4s2-b031",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 21,
+          "charEnd": 35,
+          "answer": "display boards",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 36,
+      "audio": "audio/t4s2/036.mp3",
+      "start": 344.72,
+      "end": 354.13,
+      "text": "The carts are old and fragile, so we ask you to keep your children close to you and ensure they don't climb on the carts.",
+      "blanks": [
+        {
+          "id": "t4s2-b032",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 22,
+          "charEnd": 29,
+          "answer": "fragile",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 37,
+      "audio": "audio/t4s2/037.mp3",
+      "start": 354.13,
+      "end": 365.5,
+      "text": "From Wagon Walk, you can either make your way back to reception or go out into the garden – or even go back to take another look in the galleries.",
+      "blanks": [
+        {
+          "id": "t4s2-b033",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 54,
+          "charEnd": 63,
+          "answer": "reception",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 38,
+      "audio": "audio/t4s2/038.mp3",
+      "start": 365.5,
+      "end": 374.56,
+      "text": "In the far corner of the garden is Bees are Magic, but we're redeveloping this area so you can't visit that at the moment.",
+      "blanks": []
+    },
+    {
+      "index": 39,
+      "audio": "audio/t4s2/039.mp3",
+      "start": 374.56,
+      "end": 377.94,
+      "text": "You can still buy our honey in the shop, though.",
+      "blanks": []
+    },
+    {
+      "index": 40,
+      "audio": "audio/t4s2/040.mp3",
+      "start": 377.94,
+      "end": 384.45,
+      "text": "Finally, there's The Pond, which contains all kinds of interesting wildlife.",
+      "blanks": [
+        {
+          "id": "t4s2-b034",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 67,
+          "charEnd": 75,
+          "answer": "wildlife",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 41,
+      "audio": "audio/t4s2/041.mp3",
+      "start": 384.45,
+      "end": 390.25,
+      "text": "There are baby ducks that are only a few days old, as well as tiny frogs.",
+      "blanks": []
+    },
+    {
+      "index": 42,
+      "audio": "audio/t4s2/042.mp3",
+      "start": 390.25,
+      "end": 396.11,
+      "text": "The Pond isn't deep and there's a fence around it, so it's perfectly safe for children.",
+      "blanks": [
+        {
+          "id": "t4s2-b035",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 34,
+          "charEnd": 39,
+          "answer": "fence",
+          "accepted": []
+        }
+      ]
+    }
+  ]
+}

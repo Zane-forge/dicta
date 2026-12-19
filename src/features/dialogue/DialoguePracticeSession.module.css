@@ -1,0 +1,14 @@
+.status {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-md);
+}
+
+.message {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: var(--font-ui);
+}

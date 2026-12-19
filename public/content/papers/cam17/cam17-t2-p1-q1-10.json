@@ -1,0 +1,197 @@
+{
+  "id": "cam17-t2-p1-q1-10",
+  "bookId": "cam17",
+  "bookNumber": 17,
+  "test": 2,
+  "part": 1,
+  "firstQuestion": 1,
+  "lastQuestion": 10,
+  "audio": "cam17/audio/cam17-t2-p1.mp3",
+  "durationSec": 474.57,
+  "blocks": [
+    {
+      "kind": "completion",
+      "firstQuestion": 1,
+      "lastQuestion": 10,
+      "instruction": "ONE WORD ONLY",
+      "sections": [
+        {
+          "heading": "Library",
+          "questions": [
+            {
+              "number": 1,
+              "before": "Help with ",
+              "after": " books (times to be arranged)",
+              "answer": "collecting",
+              "accepted": [],
+              "clipStart": 119.12,
+              "clipEnd": 124.26,
+              "transcript": "one thing you could do is get involved in collecting them",
+              "trapDetail": "'get involved in collecting them' = 'Help with collecting books'.",
+              "distractors": [
+                "borrow"
+              ]
+            },
+            {
+              "number": 2,
+              "before": "Help needed to keep ",
+              "after": " of books up to date",
+              "answer": "records",
+              "accepted": [],
+              "clipStart": 133.4,
+              "clipEnd": 147.12,
+              "transcript": "records that we keep of the books we're given... help keep them up to date",
+              "trapDetail": "'keep records up to date'.",
+              "distractors": [
+                "books"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": null,
+          "questions": [
+            {
+              "number": 3,
+              "before": "Library is in the ",
+              "after": " Room in the village hall",
+              "answer": "West",
+              "accepted": [],
+              "clipStart": 159.92,
+              "clipEnd": 165.72,
+              "transcript": "room in the village hall, the West Room",
+              "trapDetail": "'the West Room'.",
+              "distractors": [
+                "village hall"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Lunch club",
+          "questions": [
+            {
+              "number": 4,
+              "before": "Help by providing ",
+              "after": "",
+              "answer": "transport",
+              "accepted": [],
+              "clipStart": 182.88,
+              "clipEnd": 186.44,
+              "transcript": "I could help with transport, if that's of any use",
+              "trapDetail": "'help with transport'.",
+              "distractors": [
+                "drivers"
+              ]
+            },
+            {
+              "number": 5,
+              "before": "Help with hobbies such as ",
+              "after": "",
+              "answer": "art",
+              "accepted": [],
+              "clipStart": 199.3,
+              "clipEnd": 204.96,
+              "transcript": "particularly if there are any art groups",
+              "trapDetail": "'hobbies such as art'.",
+              "distractors": [
+                "groups"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Help for individuals",
+          "questions": [
+            {
+              "number": 6,
+              "before": "Taking Mrs Carroll to ",
+              "after": "",
+              "answer": "hospital",
+              "accepted": [],
+              "clipStart": 222.93,
+              "clipEnd": 228.55,
+              "transcript": "She needs a lift to the hospital next week",
+              "trapDetail": "'lift to the hospital' = 'Taking Mrs Carroll to hospital'.",
+              "distractors": []
+            }
+          ]
+        },
+        {
+          "heading": null,
+          "questions": [
+            {
+              "number": 7,
+              "before": "Work in the ",
+              "after": " at Mr Selsbury's house",
+              "answer": "garden",
+              "accepted": [],
+              "clipStart": 248.65,
+              "clipEnd": 256.57,
+              "transcript": "some people to decorate his kitchen, but if you could do some weeding in his garden",
+              "trapDetail": "Kitchen being decorated by others (distractor); needs help in the 'garden'.",
+              "distractors": [
+                "kitchen"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "19 Oct",
+          "questions": [
+            {
+              "number": 8,
+              "before": "Event ",
+              "after": " Village hall providing refreshments",
+              "answer": "quiz",
+              "accepted": [],
+              "clipStart": 308.85,
+              "clipEnd": 315.25,
+              "transcript": "on the 19th of October, we're holding a quiz",
+              "trapDetail": "Event name: 'quiz'.",
+              "distractors": [
+                "refreshments"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "18 Nov dance",
+          "questions": [
+            {
+              "number": 9,
+              "before": "checking ",
+              "after": "",
+              "answer": "tickets",
+              "accepted": [],
+              "clipStart": 363.79,
+              "clipEnd": 373.21,
+              "transcript": "sell tickets in advance... checking tickets at the door",
+              "trapDetail": "'checking tickets'.",
+              "distractors": [
+                "dance"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "31 Dec New Year's Eve party",
+          "questions": [
+            {
+              "number": 10,
+              "before": "designing the ",
+              "after": "",
+              "answer": "poster",
+              "accepted": [],
+              "clipStart": 412.59,
+              "clipEnd": 416.41,
+              "transcript": "The one thing we haven't got yet is a poster",
+              "trapDetail": "'designing the poster'.",
+              "distractors": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

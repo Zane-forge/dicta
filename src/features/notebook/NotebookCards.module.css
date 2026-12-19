@@ -1,0 +1,303 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+  padding-bottom: var(--space-lg);
+  border-bottom: var(--glass-rule) solid var(--home-divider);
+  min-width: 0;
+}
+
+.card:last-child {
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+.metaRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-sm);
+  flex-wrap: wrap;
+}
+
+.originGroup {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-xs);
+  min-width: 0;
+  flex-wrap: wrap;
+}
+
+.originIcon {
+  flex: none;
+  display: inline-flex;
+  font-size: var(--notebook-icon-size);
+  color: var(--text-secondary);
+}
+
+.originText {
+  margin: 0;
+  font-size: var(--font-meta);
+  font-weight: var(--notebook-meta-weight);
+  color: var(--text-secondary);
+}
+
+.cardActions {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-xs);
+}
+
+.linkBtn {
+  color: var(--text-secondary) !important;
+  font-size: var(--font-meta) !important;
+  padding-inline: var(--space-xs) !important;
+  box-shadow: none !important;
+}
+
+.iconAction {
+  width: var(--btn-height-sm) !important;
+  min-width: var(--btn-height-sm) !important;
+  padding: 0 !important;
+  color: var(--text-secondary) !important;
+  font-size: var(--notebook-icon-size) !important;
+  box-shadow: none !important;
+}
+
+:global(html[data-visual="minimal"]) .linkBtn,
+:global(html[data-visual="minimal"]) .iconAction {
+  background: transparent;
+}
+
+.line {
+  margin: 0;
+  color: var(--text-primary);
+  font-size: var(--font-body);
+  font-weight: var(--notebook-meta-weight);
+  line-height: var(--notebook-line-height);
+  overflow-wrap: anywhere;
+}
+
+.mark {
+  display: inline;
+  padding: var(--notebook-mark-pad-y) var(--notebook-mark-pad-x);
+  border-radius: var(--notebook-badge-radius);
+  background: var(--notebook-mark-bg);
+  color: var(--text-primary);
+}
+
+.wroteRow {
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-xs);
+  color: var(--text-secondary);
+  font-size: var(--font-ui);
+}
+
+.wrongInput {
+  color: var(--status-wrong);
+  font-weight: var(--notebook-label-weight);
+}
+
+.correctInput {
+  color: var(--status-correct);
+  font-weight: var(--notebook-label-weight);
+}
+
+.missing {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: var(--font-ui);
+}
+
+.practiceBox {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.blankSlot {
+  display: inline-grid;
+  align-items: baseline;
+  min-width: var(--blank-min-width);
+  max-width: 100%;
+  margin-inline: var(--space-xs);
+  border-bottom: var(--blank-rule) solid var(--blank-line);
+  transition:
+    border-color var(--motion-fast) var(--ease-out),
+    border-bottom-width var(--motion-fast) var(--ease-out);
+}
+
+.blankSlot:hover,
+.blankSlot:focus-within {
+  border-bottom-width: var(--blank-rule-strong);
+  border-bottom-color: var(--blank-line-focus);
+}
+
+.blankMirror,
+.blankInput {
+  grid-area: 1 / 1;
+  font: inherit;
+  font-size: var(--font-body);
+  font-weight: var(--notebook-label-weight);
+  line-height: 1.3;
+  padding: 0 var(--blank-pad-x) var(--blank-pad-bottom);
+}
+
+.blankMirror {
+  visibility: hidden;
+  white-space: pre;
+}
+
+.blankInput {
+  width: 100%;
+  min-width: 0;
+  border: none;
+  background: transparent;
+  color: var(--text-primary);
+  caret-color: var(--text-primary);
+  outline: none;
+}
+
+.practiceActions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.resultBanner {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+  padding: var(--space-sm) var(--space-md);
+  border-radius: var(--radius-md);
+  border: var(--glass-border-width) solid var(--home-divider);
+  background: var(--home-row-hover);
+}
+
+.sectionBlock {
+  display: flex;
+  flex-direction: column;
+  gap: var(--notebook-list-gap);
+  padding-top: var(--space-sm);
+  border-top: var(--glass-rule) solid var(--home-divider);
+}
+
+.sectionHeading {
+  margin: 0;
+  font-size: var(--font-meta);
+  font-weight: var(--notebook-label-weight);
+  color: var(--text-secondary);
+}
+
+.optionList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+}
+
+.optionRow {
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-sm);
+  padding: var(--space-xs) var(--space-sm);
+  border-radius: var(--radius-sm);
+  font-size: var(--font-ui);
+  line-height: 1.45;
+  color: var(--text-primary);
+  background: var(--home-row-hover);
+}
+
+.optionRight {
+  background: var(--status-correct-soft);
+}
+
+.optionKey {
+  flex: none;
+  font-weight: var(--notebook-title-weight);
+  min-width: 1.5ch;
+}
+
+.historyRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-sm);
+  flex-wrap: wrap;
+  padding: var(--space-xs) var(--space-sm);
+  border-radius: var(--radius-sm);
+  background: var(--home-row-hover);
+}
+
+.historyMeta {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-xs);
+  font-size: var(--font-meta);
+  color: var(--text-secondary);
+}
+
+.analysis {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+}
+
+.analysisLine {
+  margin: 0;
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-sm);
+  font-size: var(--font-meta);
+  line-height: 1.5;
+  color: var(--text-secondary);
+}
+
+.analysisLabel {
+  flex: none;
+  font-weight: var(--notebook-label-weight);
+  color: var(--text-muted);
+}
+
+.analysisQuote {
+  color: var(--text-primary);
+}
+
+.hiddenText {
+  margin: 0;
+  padding: var(--space-md);
+  border-radius: var(--radius-md);
+  background: var(--home-row-hover);
+  color: var(--text-muted);
+  font-size: var(--font-body);
+  letter-spacing: 0.2em;
+  text-align: center;
+}
+
+.instruction {
+  margin: 0;
+  font-size: var(--font-meta);
+  font-weight: var(--notebook-label-weight);
+  color: var(--text-secondary);
+}
+
+:global(html[data-visual="minimal"]) .resultBanner,
+:global(html[data-visual="minimal"]) .hiddenText {
+  background: var(--neu-selected);
+  border-color: transparent;
+  box-shadow: var(--shadow-inset);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .blankSlot {
+    transition: none;
+  }
+}

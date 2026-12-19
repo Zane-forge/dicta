@@ -1,0 +1,386 @@
+{
+  "id": "cet4y202512-t2-p1-q1-7",
+  "bookId": "cet4y202512",
+  "bookNumber": 202512,
+  "exam": "cet4",
+  "year": 2025,
+  "month": 12,
+  "variant": 2,
+  "materialType": "news",
+  "test": 2,
+  "part": 1,
+  "firstQuestion": 1,
+  "lastQuestion": 7,
+  "audio": "cet4y202512/audio/cet4y202512-t2-p1.mp3",
+  "durationSec": 401.95,
+  "blocks": [
+    {
+      "kind": "choice",
+      "firstQuestion": 1,
+      "lastQuestion": 2,
+      "instruction": "News Report 1 · Questions 1–2",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 0,
+        "end": 140.36
+      },
+      "questions": [
+        {
+          "numbers": [
+            1
+          ],
+          "selectCount": 1,
+          "prompt": "What do we learn from the news report about the egg price in the U.S.?",
+          "options": [
+            {
+              "key": "A",
+              "text": "It has gone up sharply."
+            },
+            {
+              "key": "B",
+              "text": "It has been fluctuating."
+            },
+            {
+              "key": "C",
+              "text": "It has risen because of bird flu."
+            },
+            {
+              "key": "D",
+              "text": "It has been consumers' concern."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 3.0,
+          "clipEnd": 26.47,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 3.0,
+              "end": 26.47
+            }
+          ],
+          "transcript": "That's more than double their $1.78 price in December, 2023.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202512",
+              "sectionId": "t2s1",
+              "sentenceIndex": 2
+            }
+          ]
+        },
+        {
+          "numbers": [
+            2
+          ],
+          "selectCount": 1,
+          "prompt": "What does the news report say about most people arriving at American borders with eggs?",
+          "options": [
+            {
+              "key": "A",
+              "text": "They don't want to abandon their eggs."
+            },
+            {
+              "key": "B",
+              "text": "They don't know they will be heavily fined."
+            },
+            {
+              "key": "C",
+              "text": "They don't know they are forbidden to bring eggs."
+            },
+            {
+              "key": "D",
+              "text": "They don't declare their eggs during the inspection."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 53.28,
+          "clipEnd": 67.61,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 53.28,
+              "end": 67.61
+            }
+          ],
+          "transcript": "They simply don't know bringing eggs is not allowed.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202512",
+              "sectionId": "t2s1",
+              "sentenceIndex": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "firstQuestion": 3,
+      "lastQuestion": 4,
+      "instruction": "News Report 2 · Questions 3–4",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 140.36,
+        "end": 251.95
+      },
+      "questions": [
+        {
+          "numbers": [
+            3
+          ],
+          "selectCount": 1,
+          "prompt": "What do we learn from the news report about the restaurant Nettie's House?",
+          "options": [
+            {
+              "key": "A",
+              "text": "It is no longer critical of younger customers."
+            },
+            {
+              "key": "B",
+              "text": "It has banned kids under 10 from dining there."
+            },
+            {
+              "key": "C",
+              "text": "It is no longer as noisy and crowded as before."
+            },
+            {
+              "key": "D",
+              "text": "It has implemented a decision to expand business."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 143.14,
+          "clipEnd": 152.71,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 143.14,
+              "end": 152.71
+            }
+          ],
+          "transcript": "Nettie's House, a restaurant in America, has been hit with criticism after announcing on the website that children under the age of 10 are no longer welcome.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202512",
+              "sectionId": "t2s1",
+              "sentenceIndex": 14
+            }
+          ]
+        },
+        {
+          "numbers": [
+            4
+          ],
+          "selectCount": 1,
+          "prompt": "What do supporters say in response to the restaurant's new policy?",
+          "options": [
+            {
+              "key": "A",
+              "text": "It is fully aware of frequent customers' feelings."
+            },
+            {
+              "key": "B",
+              "text": "It caters to the tastes of different customers."
+            },
+            {
+              "key": "C",
+              "text": "It is entitled to adopt any rules it wants."
+            },
+            {
+              "key": "D",
+              "text": "It should announce its decisions online."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 192.42,
+          "clipEnd": 202.61,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 192.42,
+              "end": 202.61
+            }
+          ],
+          "transcript": "They said it has the right to implement any rules it wants.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202512",
+              "sectionId": "t2s1",
+              "sentenceIndex": 24
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "firstQuestion": 5,
+      "lastQuestion": 7,
+      "instruction": "News Report 3 · Questions 5–7",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 251.95,
+        "end": 401.95
+      },
+      "questions": [
+        {
+          "numbers": [
+            5
+          ],
+          "selectCount": 1,
+          "prompt": "What does the report say security officers were searching for?",
+          "options": [
+            {
+              "key": "A",
+              "text": "A missing pet."
+            },
+            {
+              "key": "B",
+              "text": "A grown-up snake."
+            },
+            {
+              "key": "C",
+              "text": "A huge animal skin."
+            },
+            {
+              "key": "D",
+              "text": "A snake specialist."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 254.34,
+          "clipEnd": 265.17,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 254.34,
+              "end": 265.17
+            }
+          ],
+          "transcript": "Security officers were searching a suburb in Australia where an adult snake was believed to be wandering after the discovery of a huge, \"freshly shed\" snake skin.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202512",
+              "sectionId": "t2s1",
+              "sentenceIndex": 25
+            }
+          ]
+        },
+        {
+          "numbers": [
+            6
+          ],
+          "selectCount": 1,
+          "prompt": "Where does the report say the discovery was made?",
+          "options": [
+            {
+              "key": "A",
+              "text": "In a government office."
+            },
+            {
+              "key": "B",
+              "text": "In a deserted house."
+            },
+            {
+              "key": "C",
+              "text": "At a local zoo."
+            },
+            {
+              "key": "D",
+              "text": "At a construction site."
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "clipStart": 254.34,
+          "clipEnd": 271.67,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 254.34,
+              "end": 271.67
+            }
+          ],
+          "transcript": "The skin was found at a construction site, and the government wrote to residents to warn them.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202512",
+              "sectionId": "t2s1",
+              "sentenceIndex": 26
+            }
+          ]
+        },
+        {
+          "numbers": [
+            7
+          ],
+          "selectCount": 1,
+          "prompt": "What did the government say would be done if security officers found what they were searching for?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Figuring out where it came from."
+            },
+            {
+              "key": "B",
+              "text": "Curing it of any possible diseases."
+            },
+            {
+              "key": "C",
+              "text": "Protecting its babies against harm."
+            },
+            {
+              "key": "D",
+              "text": "Determining how to catch it safely."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 307.62,
+          "clipEnd": 332.55,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 307.62,
+              "end": 332.55
+            }
+          ],
+          "transcript": "If caught, the snake would be examined to determine where it came from, how long it had been in the area, what it had been eating, whether it was carrying any diseases of concern and whether it had produced babies.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202512",
+              "sectionId": "t2s1",
+              "sentenceIndex": 35
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,737 @@
+{
+  "id": "t4s4",
+  "test": 4,
+  "section": 4,
+  "title": "Invasive species are often in [31]... with native species",
+  "sentences": [
+    {
+      "index": 0,
+      "audio": "audio/t4s4/000.mp3",
+      "start": 71.32,
+      "end": 85.63,
+      "text": "Tree planting now dominates political and popular agendas and is often presented as an easy answer to the climate crisis, as well as a way for business corporations to offset their carbon emissions.",
+      "blanks": [
+        {
+          "id": "t4s4-b001",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 106,
+          "charEnd": 120,
+          "answer": "climate crisis",
+          "accepted": []
+        },
+        {
+          "id": "t4s4-b002",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 181,
+          "charEnd": 197,
+          "answer": "carbon emissions",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "audio": "audio/t4s4/001.mp3",
+      "start": 85.63,
+      "end": 91.47,
+      "text": "But unfortunately, tree planting isn't as straightforward as some people think.",
+      "blanks": [
+        {
+          "id": "t4s4-b003",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 42,
+          "charEnd": 57,
+          "answer": "straightforward",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "audio": "audio/t4s4/002.mp3",
+      "start": 91.47,
+      "end": 102.76,
+      "text": "When the wrong trees are planted in the wrong place, it can do considerably more damage than good, failing to help either people or the environment.",
+      "blanks": [
+        {
+          "id": "t4s4-b004",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 63,
+          "charEnd": 75,
+          "answer": "considerably",
+          "accepted": []
+        },
+        {
+          "id": "t4s4-b005",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 136,
+          "charEnd": 147,
+          "answer": "environment",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "audio": "audio/t4s4/003.mp3",
+      "start": 102.76,
+      "end": 113.74,
+      "text": "Reforestation projects are currently being undertaken on a huge scale in many countries and it's crucial that the right trees are selected.",
+      "blanks": [
+        {
+          "id": "t4s4-b006",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 43,
+          "charEnd": 53,
+          "answer": "undertaken",
+          "accepted": []
+        },
+        {
+          "id": "t4s4-b007",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 97,
+          "charEnd": 104,
+          "answer": "crucial",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "audio": "audio/t4s4/004.mp3",
+      "start": 113.74,
+      "end": 127.78,
+      "text": "A mix of species should always be planted, typical of the local natural forest ecosystem and including rare and endangered species in order to create a rich ecosystem.",
+      "blanks": [
+        {
+          "id": "t4s4-b008",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 112,
+          "charEnd": 130,
+          "answer": "endangered species",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "audio": "audio/t4s4/005.mp3",
+      "start": 127.78,
+      "end": 133.56,
+      "text": "It's important to avoid non-native species that could become invasive.",
+      "blanks": []
+    },
+    {
+      "index": 6,
+      "audio": "audio/t4s4/006.mp3",
+      "start": 133.56,
+      "end": 149.03,
+      "text": "Invasive species are a significant contributor to the current global biodiversity crisis and are often in competition with native species and may threaten their long-term survival.",
+      "blanks": [
+        {
+          "id": "t4s4-b009",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 0,
+          "charEnd": 16,
+          "answer": "Invasive species",
+          "accepted": []
+        },
+        {
+          "id": "t4s4-b010",
+          "kind": "keypoint",
+          "questionNo": 31,
+          "charStart": 106,
+          "charEnd": 117,
+          "answer": "competition",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "audio": "audio/t4s4/007.mp3",
+      "start": 149.03,
+      "end": 163.58,
+      "text": "Restoring biodiversity that will maximise carbon capture is key when reforesting an area, but ideally any reforestation project should have several goals.",
+      "blanks": [
+        {
+          "id": "t4s4-b011",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 42,
+          "charEnd": 56,
+          "answer": "carbon capture",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "audio": "audio/t4s4/008.mp3",
+      "start": 163.58,
+      "end": 177.71,
+      "text": "These could include selecting trees that can contribute to wildlife conservation, improve the availability of food for the local community and maintain the stability of soil systems.",
+      "blanks": [
+        {
+          "id": "t4s4-b012",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 59,
+          "charEnd": 80,
+          "answer": "wildlife conservation",
+          "accepted": []
+        },
+        {
+          "id": "t4s4-b013",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 94,
+          "charEnd": 106,
+          "answer": "availability",
+          "accepted": []
+        },
+        {
+          "id": "t4s4-b014",
+          "kind": "keypoint",
+          "questionNo": 32,
+          "charStart": 110,
+          "charEnd": 114,
+          "answer": "food",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "audio": "audio/t4s4/009.mp3",
+      "start": 177.71,
+      "end": 193.45,
+      "text": "Meeting as many of these goals as possible, whilst doing no harm to local communities, native ecosystems and vulnerable species, is the sign of a highly successful tree-planting scheme.",
+      "blanks": [
+        {
+          "id": "t4s4-b015",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 109,
+          "charEnd": 127,
+          "answer": "vulnerable species",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "audio": "audio/t4s4/010.mp3",
+      "start": 193.45,
+      "end": 211.66,
+      "text": "To ensure the survival and resilience of a planted forest, it's vital to use tree seeds with appropriate levels of genetic diversity: the amount of genetic variation found within a species essential for their survival.",
+      "blanks": [
+        {
+          "id": "t4s4-b016",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 27,
+          "charEnd": 37,
+          "answer": "resilience",
+          "accepted": []
+        },
+        {
+          "id": "t4s4-b017",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 115,
+          "charEnd": 132,
+          "answer": "genetic diversity",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "audio": "audio/t4s4/011.mp3",
+      "start": 211.66,
+      "end": 226.89,
+      "text": "Using seeds with low genetic diversity generally lowers the resilience of restored forests, which can make them vulnerable to disease and unable to adapt to climate change.",
+      "blanks": [
+        {
+          "id": "t4s4-b018",
+          "kind": "keypoint",
+          "questionNo": 33,
+          "charStart": 126,
+          "charEnd": 133,
+          "answer": "disease",
+          "accepted": [
+            "diseases"
+          ]
+        },
+        {
+          "id": "t4s4-b019",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 148,
+          "charEnd": 156,
+          "answer": "adapt to",
+          "accepted": []
+        },
+        {
+          "id": "t4s4-b020",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 157,
+          "charEnd": 171,
+          "answer": "climate change",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "audio": "audio/t4s4/012.mp3",
+      "start": 226.89,
+      "end": 235.29,
+      "text": "Choosing the right location for reforestation projects is as important as choosing the right trees.",
+      "blanks": []
+    },
+    {
+      "index": 13,
+      "audio": "audio/t4s4/013.mp3",
+      "start": 235.29,
+      "end": 244.89,
+      "text": "Ultimately, the best area for planting trees would be in formerly forested areas that are in poor condition.",
+      "blanks": [
+        {
+          "id": "t4s4-b021",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 93,
+          "charEnd": 107,
+          "answer": "poor condition",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "audio": "audio/t4s4/014.mp3",
+      "start": 244.89,
+      "end": 259.36,
+      "text": "It's better to avoid non-forested landscapes such as natural grasslands, savannas or wetlands as these ecosystems already contribute greatly to capturing carbon.",
+      "blanks": [
+        {
+          "id": "t4s4-b022",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 85,
+          "charEnd": 93,
+          "answer": "wetlands",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "audio": "audio/t4s4/015.mp3",
+      "start": 259.36,
+      "end": 269.05,
+      "text": "It would also be advantageous to choose an area where trees could provide other benefits, such as recreational spaces.",
+      "blanks": [
+        {
+          "id": "t4s4-b023",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 98,
+          "charEnd": 117,
+          "answer": "recreational spaces",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "audio": "audio/t4s4/016.mp3",
+      "start": 269.05,
+      "end": 282.64,
+      "text": "Reforesting areas which are currently exploited for agriculture should be avoided as this often leads to other areas being deforested.",
+      "blanks": [
+        {
+          "id": "t4s4-b024",
+          "kind": "keypoint",
+          "questionNo": 34,
+          "charStart": 52,
+          "charEnd": 63,
+          "answer": "agriculture",
+          "accepted": [
+            "farming"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "audio": "audio/t4s4/017.mp3",
+      "start": 282.64,
+      "end": 290.45,
+      "text": "Large-scale reforestation projects require careful planning.",
+      "blanks": [
+        {
+          "id": "t4s4-b025",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 43,
+          "charEnd": 59,
+          "answer": "careful planning",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "audio": "audio/t4s4/018.mp3",
+      "start": 290.45,
+      "end": 297.82,
+      "text": "Making the right decisions about where to plant trees depends on having the right information.",
+      "blanks": []
+    },
+    {
+      "index": 19,
+      "audio": "audio/t4s4/019.mp3",
+      "start": 297.82,
+      "end": 307.52,
+      "text": "Having detailed and up-to-date maps identifying high-prioritv areas for intervention is essential.",
+      "blanks": [
+        {
+          "id": "t4s4-b026",
+          "kind": "keypoint",
+          "questionNo": 35,
+          "charStart": 31,
+          "charEnd": 35,
+          "answer": "maps",
+          "accepted": [
+            "map"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "audio": "audio/t4s4/020.mp3",
+      "start": 307.52,
+      "end": 317.78,
+      "text": "Drone technology is a useful tool in helping to prioritise and monitor areas of degraded forest for restoration.",
+      "blanks": [
+        {
+          "id": "t4s4-b027",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 0,
+          "charEnd": 16,
+          "answer": "Drone technology",
+          "accepted": []
+        },
+        {
+          "id": "t4s4-b028",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 63,
+          "charEnd": 70,
+          "answer": "monitor",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "audio": "audio/t4s4/021.mp3",
+      "start": 317.78,
+      "end": 332.92,
+      "text": "In Brazil, it's being used to identify and quantify how parts of the Amazon are being devastated by human activities such as rearing cattle and illegal logging.",
+      "blanks": [
+        {
+          "id": "t4s4-b029",
+          "kind": "keypoint",
+          "questionNo": 36,
+          "charStart": 133,
+          "charEnd": 139,
+          "answer": "cattle",
+          "accepted": []
+        },
+        {
+          "id": "t4s4-b030",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 144,
+          "charEnd": 159,
+          "answer": "illegal logging",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "audio": "audio/t4s4/022.mp3",
+      "start": 332.92,
+      "end": 342.91,
+      "text": "A good example of where the right trees were picked to achieve a restored forest is in Lampang Province in Northern Thailand.",
+      "blanks": []
+    },
+    {
+      "index": 23,
+      "audio": "audio/t4s4/023.mp3",
+      "start": 342.91,
+      "end": 355.06,
+      "text": "A previously forested site which had been degraded through mining was reforested by a cement company together with Chiang Mai University.",
+      "blanks": []
+    },
+    {
+      "index": 24,
+      "audio": "audio/t4s4/024.mp3",
+      "start": 355.06,
+      "end": 367.31,
+      "text": "After spreading 60 cm of topsoil, they planted 14 different native tree species which included several species of fig.",
+      "blanks": []
+    },
+    {
+      "index": 25,
+      "audio": "audio/t4s4/025.mp3",
+      "start": 367.31,
+      "end": 376.22,
+      "text": "Figs are a keystone species because of the critical role they play in maintaining wildlife populations.",
+      "blanks": [
+        {
+          "id": "t4s4-b031",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 43,
+          "charEnd": 56,
+          "answer": "critical role",
+          "accepted": []
+        },
+        {
+          "id": "t4s4-b032",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 82,
+          "charEnd": 102,
+          "answer": "wildlife populations",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "audio": "audio/t4s4/026.mp3",
+      "start": 376.22,
+      "end": 390.89,
+      "text": "They are central to tropical reforestation projects as they accelerate the speed of the recovery process by attracting animals and birds which act as natural seed dispersers.",
+      "blanks": [
+        {
+          "id": "t4s4-b033",
+          "kind": "keypoint",
+          "questionNo": 37,
+          "charStart": 75,
+          "charEnd": 80,
+          "answer": "speed",
+          "accepted": []
+        },
+        {
+          "id": "t4s4-b034",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 88,
+          "charEnd": 104,
+          "answer": "recovery process",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "audio": "audio/t4s4/027.mp3",
+      "start": 390.89,
+      "end": 399.27,
+      "text": "This helps to promote diversity through the healthy regrowth of a wide range of plant species.",
+      "blanks": []
+    },
+    {
+      "index": 28,
+      "audio": "audio/t4s4/028.mp3",
+      "start": 399.27,
+      "end": 409.57,
+      "text": "Unlike the majority of fruit trees, figs bear fruit all year round, providing a reliable food source for many species.",
+      "blanks": [
+        {
+          "id": "t4s4-b035",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 41,
+          "charEnd": 51,
+          "answer": "bear fruit",
+          "accepted": []
+        },
+        {
+          "id": "t4s4-b036",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 52,
+          "charEnd": 66,
+          "answer": "all year round",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "audio": "audio/t4s4/029.mp3",
+      "start": 409.57,
+      "end": 422.53,
+      "text": "At this site, for example, after only three rainy seasons, monkeys started visiting to eat the fig fruits, naturally dispersing seeds through defecation.",
+      "blanks": [
+        {
+          "id": "t4s4-b037",
+          "kind": "keypoint",
+          "questionNo": 38,
+          "charStart": 59,
+          "charEnd": 66,
+          "answer": "monkeys",
+          "accepted": [
+            "monkey"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "audio": "audio/t4s4/030.mp3",
+      "start": 422.53,
+      "end": 433.55,
+      "text": "Reforestation projects should always aim to make sure that local communities are consulted and involved in the decision-making process.",
+      "blanks": []
+    },
+    {
+      "index": 31,
+      "audio": "audio/t4s4/031.mp3",
+      "start": 433.55,
+      "end": 444.66,
+      "text": "The restoration of mangrove forests in Madagascar is an example of a project which has succeeded in creating real benefits for the community.",
+      "blanks": []
+    },
+    {
+      "index": 32,
+      "audio": "audio/t4s4/032.mp3",
+      "start": 444.66,
+      "end": 461.42,
+      "text": "Destruction of the mangrove forests had a terrible impact on plant and animal life, and also badly affected the fishing industry, which was a major source of employment for local people living in coastal areas.",
+      "blanks": [
+        {
+          "id": "t4s4-b038",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 0,
+          "charEnd": 11,
+          "answer": "Destruction",
+          "accepted": []
+        },
+        {
+          "id": "t4s4-b039",
+          "kind": "keypoint",
+          "questionNo": 39,
+          "charStart": 112,
+          "charEnd": 119,
+          "answer": "fishing",
+          "accepted": []
+        },
+        {
+          "id": "t4s4-b040",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 148,
+          "charEnd": 168,
+          "answer": "source of employment",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 33,
+      "audio": "audio/t4s4/033.mp3",
+      "start": 461.42,
+      "end": 470.8,
+      "text": "The reforestation project involved hiring local people to plant and care for the new mangrove trees.",
+      "blanks": []
+    },
+    {
+      "index": 34,
+      "audio": "audio/t4s4/034.mp3",
+      "start": 470.8,
+      "end": 480.04,
+      "text": "Millions of mangrove trees have now been planted which has resulted in the return of a healthy aquatic ecosystem.",
+      "blanks": [
+        {
+          "id": "t4s4-b041",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 95,
+          "charEnd": 112,
+          "answer": "aquatic ecosystem",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 35,
+      "audio": "audio/t4s4/035.mp3",
+      "start": 480.04,
+      "end": 488.28,
+      "text": "The mangroves also act as a defence against the increased threat of flooding caused by climate change.",
+      "blanks": [
+        {
+          "id": "t4s4-b042",
+          "kind": "keypoint",
+          "questionNo": 40,
+          "charStart": 68,
+          "charEnd": 76,
+          "answer": "flooding",
+          "accepted": [
+            "flood",
+            "floods"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 36,
+      "audio": "audio/t4s4/036.mp3",
+      "start": 488.28,
+      "end": 498.88,
+      "text": "What's more, the local economy is more stable and thousands more Madagascans are now able to send their children to school.",
+      "blanks": [
+        {
+          "id": "t4s4-b043",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 17,
+          "charEnd": 30,
+          "answer": "local economy",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 37,
+      "audio": "audio/t4s4/037.mp3",
+      "start": 498.88,
+      "end": 501.58,
+      "text": "One other important point to consider...",
+      "blanks": []
+    }
+  ]
+}

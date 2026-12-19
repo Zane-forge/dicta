@@ -1,0 +1,119 @@
+{
+  "id": "cam17-t3-p3-q25-30",
+  "bookId": "cam17",
+  "bookNumber": 17,
+  "test": 3,
+  "part": 3,
+  "firstQuestion": 25,
+  "lastQuestion": 30,
+  "audio": "cam17/audio/cam17-t3-p3.mp3",
+  "durationSec": 452.75,
+  "blocks": [
+    {
+      "kind": "matching",
+      "firstQuestion": 25,
+      "lastQuestion": 30,
+      "instruction": "Choose SIX answers from the box and write the correct letter, A–H, next to Questions 25–30.",
+      "boxTitle": "Important aspects",
+      "allowReuse": false,
+      "options": [
+        {
+          "key": "A",
+          "text": "being flexible"
+        },
+        {
+          "key": "B",
+          "text": "focusing on details"
+        },
+        {
+          "key": "C",
+          "text": "having a smart appearance"
+        },
+        {
+          "key": "D",
+          "text": "hiding your emotions"
+        },
+        {
+          "key": "E",
+          "text": "relying on experts"
+        },
+        {
+          "key": "F",
+          "text": "trusting your own views"
+        },
+        {
+          "key": "G",
+          "text": "doing one thing at a time"
+        },
+        {
+          "key": "H",
+          "text": "thinking of the future"
+        }
+      ],
+      "questions": [
+        {
+          "number": 25,
+          "prompt": "Communication",
+          "answer": "C",
+          "clipStart": 267.07,
+          "clipEnd": 275.81,
+          "transcript": "isn't only about what you say. If you meet someone face-to-face and want to persuade them",
+          "trapDetail": "'how you look / face-to-face impression' = 'having a smart appearance' (C).",
+          "distractors": []
+        },
+        {
+          "number": 26,
+          "prompt": "Organisation",
+          "answer": "A",
+          "clipStart": 289.56,
+          "clipEnd": 293.12,
+          "transcript": "being prepared to make changes that matters",
+          "trapDetail": "'prepared to make changes' = 'being flexible' (A).",
+          "distractors": []
+        },
+        {
+          "number": 27,
+          "prompt": "Time management",
+          "answer": "D",
+          "clipStart": 311.9,
+          "clipEnd": 319.56,
+          "transcript": "how you respond as that deadline approaches... keep calm",
+          "trapDetail": "'keep calm / don't panic under pressure' = 'hiding your emotions' (D).",
+          "distractors": []
+        },
+        {
+          "number": 28,
+          "prompt": "Creativity",
+          "answer": "B",
+          "clipStart": 332.08,
+          "clipEnd": 341.66,
+          "transcript": "up to the events manager to think of all the fine points that go to making it work",
+          "trapDetail": "'think of all the fine points' = 'focusing on details' (B).",
+          "distractors": []
+        },
+        {
+          "number": 29,
+          "prompt": "Leadership",
+          "answer": "F",
+          "clipStart": 372.09,
+          "clipEnd": 375.15,
+          "transcript": "believe in what you think best",
+          "trapDetail": "'believe in what you think best' = 'trusting your own views' (F).",
+          "distractors": []
+        },
+        {
+          "number": 30,
+          "prompt": "Networking",
+          "answer": "H",
+          "clipStart": 401.97,
+          "clipEnd": 405.43,
+          "transcript": "help me when I apply for a real job",
+          "trapDetail": "'help for future job' = 'thinking of the future' (H).",
+          "distractors": []
+        }
+      ],
+      "leadPrompt": "What do Holly and her tutor agree is an important aspect of each of the following events management skills?"
+    }
+  ],
+  "audioStartSec": 239.1
+}

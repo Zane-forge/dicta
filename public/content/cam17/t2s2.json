@@ -1,0 +1,544 @@
+{
+  "id": "t2s2",
+  "test": 2,
+  "section": 2,
+  "title": "Many past owners made changes to",
+  "sentences": [
+    {
+      "index": 0,
+      "audio": "audio/t2s2/000.mp3",
+      "start": 50.53,
+      "end": 57.38,
+      "text": "Good morning, and welcome to Oniton Hall, one of the largest estates in the area.",
+      "blanks": [
+        {
+          "id": "t2s2-b001",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 61,
+          "charEnd": 68,
+          "answer": "estates",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "audio": "audio/t2s2/001.mp3",
+      "start": 57.38,
+      "end": 60.94,
+      "text": "My name's Nick, and I'm one of the guides.",
+      "blanks": []
+    },
+    {
+      "index": 2,
+      "audio": "audio/t2s2/002.mp3",
+      "start": 60.94,
+      "end": 68.12,
+      "text": "I'll give you a brief introduction to the estate while you're sitting down, and then we'll walk round.",
+      "blanks": [
+        {
+          "id": "t2s2-b002",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 16,
+          "charEnd": 34,
+          "answer": "brief introduction",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "audio": "audio/t2s2/003.mp3",
+      "start": 68.12,
+      "end": 77.99,
+      "text": "The estate consists of the house, gardens, parkland and farm, and it dates back to the fourteenth century.",
+      "blanks": [
+        {
+          "id": "t2s2-b003",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 11,
+          "charEnd": 22,
+          "answer": "consists of",
+          "accepted": []
+        },
+        {
+          "id": "t2s2-b004",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 69,
+          "charEnd": 82,
+          "answer": "dates back to",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "audio": "audio/t2s2/004.mp3",
+      "start": 77.99,
+      "end": 86.9,
+      "text": "The original house was replaced in the late seventeenth century, and of course it has had a large number of owners.",
+      "blanks": []
+    },
+    {
+      "index": 5,
+      "audio": "audio/t2s2/005.mp3",
+      "start": 86.9,
+      "end": 99.4,
+      "text": "Almost all of them have left their mark, generally by adding new rooms, like the ballroom and conservatory, or by demolishing others.",
+      "blanks": [
+        {
+          "id": "t2s2-b005",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 24,
+          "charEnd": 39,
+          "answer": "left their mark",
+          "accepted": []
+        },
+        {
+          "id": "t2s2-b006",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 81,
+          "charEnd": 89,
+          "answer": "ballroom",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "audio": "audio/t2s2/006.mp3",
+      "start": 99.4,
+      "end": 108.79,
+      "text": "The farm looks much as it's always done, although the current owner has done a great deal of work to the flower beds.",
+      "blanks": [
+        {
+          "id": "t2s2-b007",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 105,
+          "charEnd": 116,
+          "answer": "flower beds",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "audio": "audio/t2s2/007.mp3",
+      "start": 108.79,
+      "end": 117.27,
+      "text": "In the seventeenth century, the estate was owned by a very wealthy man called Sir Edward Downes.",
+      "blanks": []
+    },
+    {
+      "index": 8,
+      "audio": "audio/t2s2/008.mp3",
+      "start": 117.27,
+      "end": 133.57,
+      "text": "His intention was to escape from the world of politics, after years as an active politician, and to build a new house worthy of his big collection of books, paintings and sculptures.",
+      "blanks": [
+        {
+          "id": "t2s2-b008",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 171,
+          "charEnd": 181,
+          "answer": "sculptures",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "audio": "audio/t2s2/009.mp3",
+      "start": 133.57,
+      "end": 145.03,
+      "text": "He broke off contact with his former political allies, and hosted meeting of creative and literary people, like painters and poets.",
+      "blanks": [
+        {
+          "id": "t2s2-b009",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 3,
+          "charEnd": 20,
+          "answer": "broke off contact",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "audio": "audio/t2s2/010.mp3",
+      "start": 145.03,
+      "end": 154.95,
+      "text": "Unusually for his time, he didn't care whether his guests were rich or poor, as long as they had talent.",
+      "blanks": []
+    },
+    {
+      "index": 11,
+      "audio": "audio/t2s2/011.mp3",
+      "start": 154.95,
+      "end": 167.9,
+      "text": "Big houses like Oniton had dozens of servants until the 1920s or 30s, and we've tried to show what their working lives were like.",
+      "blanks": [
+        {
+          "id": "t2s2-b010",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 37,
+          "charEnd": 45,
+          "answer": "servants",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "audio": "audio/t2s2/012.mp3",
+      "start": 167.9,
+      "end": 183.54,
+      "text": "Photographs of course don't give much of an idea, so instead, as you go round the house, you'll see volunteers dressed up as nineteenth-century servants, going about their work.",
+      "blanks": [
+        {
+          "id": "t2s2-b011",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 111,
+          "charEnd": 121,
+          "answer": "dressed up",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "audio": "audio/t2s2/013.mp3",
+      "start": 183.54,
+      "end": 191.66,
+      "text": "They'll explain what they're doing, and tell you their recipes, or what tools they're using.",
+      "blanks": [
+        {
+          "id": "t2s2-b012",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 55,
+          "charEnd": 62,
+          "answer": "recipes",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "audio": "audio/t2s2/014.mp3",
+      "start": 191.66,
+      "end": 199.51,
+      "text": "We've just introduced this feature to replace the audio guide we used to have available.",
+      "blanks": [
+        {
+          "id": "t2s2-b013",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 50,
+          "charEnd": 61,
+          "answer": "audio guide",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "audio": "audio/t2s2/015.mp3",
+      "start": 199.51,
+      "end": 203.39,
+      "text": "I see there are a number of children here with you today.",
+      "blanks": []
+    },
+    {
+      "index": 16,
+      "audio": "audio/t2s2/016.mp3",
+      "start": 203.39,
+      "end": 222.15,
+      "text": "Well, we have several activities specially for children, like dressing up in the sorts of clothes that children wore in the past, and as it's a fine day, some of you will probably want to play in the adventure playground.",
+      "blanks": [
+        {
+          "id": "t2s2-b014",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 200,
+          "charEnd": 220,
+          "answer": "adventure playground",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "audio": "audio/t2s2/017.mp3",
+      "start": 222.15,
+      "end": 228.97,
+      "text": "Our latest addition is child-sized tractors, that you can drive around the grounds.",
+      "blanks": [
+        {
+          "id": "t2s2-b015",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 4,
+          "charEnd": 19,
+          "answer": "latest addition",
+          "accepted": []
+        },
+        {
+          "id": "t2s2-b016",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 35,
+          "charEnd": 43,
+          "answer": "tractors",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "audio": "audio/t2s2/018.mp3",
+      "start": 276.45,
+      "end": 283.62,
+      "text": "We'll also be going into the farm that's part of the estate, where there's plenty to do.",
+      "blanks": []
+    },
+    {
+      "index": 19,
+      "audio": "audio/t2s2/019.mp3",
+      "start": 283.62,
+      "end": 292.7,
+      "text": "Most of the buildings date from the eighteenth century, so you can really step back into an agricultural past.",
+      "blanks": []
+    },
+    {
+      "index": 20,
+      "audio": "audio/t2s2/020.mp3",
+      "start": 292.7,
+      "end": 301.87,
+      "text": "Until recently, the dairy was where milk from the cows was turned into cheese.",
+      "blanks": [
+        {
+          "id": "t2s2-b017",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 20,
+          "charEnd": 25,
+          "answer": "dairy",
+          "accepted": []
+        },
+        {
+          "id": "t2s2-b018",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 59,
+          "charEnd": 70,
+          "answer": "turned into",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "audio": "audio/t2s2/021.mp3",
+      "start": 301.87,
+      "end": 311.12,
+      "text": "It's now the place to go for lunch, or afternoon tea, or just a cup of coffee and a slice of homemade cake.",
+      "blanks": [
+        {
+          "id": "t2s2-b019",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 39,
+          "charEnd": 52,
+          "answer": "afternoon tea",
+          "accepted": []
+        },
+        {
+          "id": "t2s2-b020",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 93,
+          "charEnd": 106,
+          "answer": "homemade cake",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "audio": "audio/t2s2/022.mp3",
+      "start": 311.12,
+      "end": 321.51,
+      "text": "The big stone building that dominates the farm is the large barn, and in here is our collection of agricultural tools.",
+      "blanks": [
+        {
+          "id": "t2s2-b021",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 60,
+          "charEnd": 64,
+          "answer": "barn",
+          "accepted": []
+        },
+        {
+          "id": "t2s2-b022",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 99,
+          "charEnd": 117,
+          "answer": "agricultural tools",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "audio": "audio/t2s2/023.mp3",
+      "start": 321.51,
+      "end": 329.84,
+      "text": "These were used in the past to plough the earth, sow seeds, make gates, and much more.",
+      "blanks": []
+    },
+    {
+      "index": 24,
+      "audio": "audio/t2s2/024.mp3",
+      "start": 329.84,
+      "end": 338.73,
+      "text": "There's a small barn, also made of stone, where you can groom the donkeys and horses, to keep their coats clean.",
+      "blanks": []
+    },
+    {
+      "index": 25,
+      "audio": "audio/t2s2/025.mp3",
+      "start": 338.73,
+      "end": 345.03,
+      "text": "They really seem to enjoy having it done, and children love grooming them.",
+      "blanks": []
+    },
+    {
+      "index": 26,
+      "audio": "audio/t2s2/026.mp3",
+      "start": 345.03,
+      "end": 360.44,
+      "text": "The horses no longer live in the stables, which instead is the place to go to buy gifts, books, our own jams and pickles, and clothes and blankets made of wool from our sheep.",
+      "blanks": [
+        {
+          "id": "t2s2-b023",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 33,
+          "charEnd": 40,
+          "answer": "stables",
+          "accepted": []
+        },
+        {
+          "id": "t2s2-b024",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 155,
+          "charEnd": 159,
+          "answer": "wool",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "audio": "audio/t2s2/027.mp3",
+      "start": 360.44,
+      "end": 372.36,
+      "text": "Outside the shed, which is the only brick building, you can climb into a horse-drawn carriage for a lovely, relaxing tour of the park and farm.",
+      "blanks": []
+    },
+    {
+      "index": 28,
+      "audio": "audio/t2s2/028.mp3",
+      "start": 372.36,
+      "end": 377.06,
+      "text": "The carriages are well over a hundred years old.",
+      "blanks": []
+    },
+    {
+      "index": 29,
+      "audio": "audio/t2s2/029.mp3",
+      "start": 377.06,
+      "end": 387.65,
+      "text": "And finally, the parkland, which was laid out in the eighteenth century, with a lake and trees that are now well established.",
+      "blanks": [
+        {
+          "id": "t2s2-b025",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 37,
+          "charEnd": 45,
+          "answer": "laid out",
+          "accepted": []
+        },
+        {
+          "id": "t2s2-b026",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 108,
+          "charEnd": 124,
+          "answer": "well established",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "audio": "audio/t2s2/030.mp3",
+      "start": 387.65,
+      "end": 393.95,
+      "text": "You'll see types of cattle and sheep that are hardly ever found on farms these days.",
+      "blanks": [
+        {
+          "id": "t2s2-b027",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 20,
+          "charEnd": 26,
+          "answer": "cattle",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "audio": "audio/t2s2/031.mp3",
+      "start": 393.95,
+      "end": 399.28,
+      "text": "We're helping to preserve them, to stop their numbers falling further.",
+      "blanks": [
+        {
+          "id": "t2s2-b028",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 17,
+          "charEnd": 25,
+          "answer": "preserve",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "audio": "audio/t2s2/032.mp3",
+      "start": 399.28,
+      "end": 403.08,
+      "text": "OK, well if you'd like to come with me …",
+      "blanks": []
+    }
+  ]
+}

@@ -1,0 +1,930 @@
+{
+  "id": "t4s3",
+  "test": 4,
+  "section": 3,
+  "title": "Kieran thinks the packing advice given by Jane's grandfat...",
+  "sentences": [
+    {
+      "index": 0,
+      "audio": "audio/t4s3/000.mp3",
+      "start": 56.55,
+      "end": 59.87,
+      "text": "So Jane – you'll be off to Denmark soon to do your work placement.",
+      "blanks": [
+        {
+          "id": "t4s3-b001",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 51,
+          "charEnd": 65,
+          "answer": "work placement",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "audio": "audio/t4s3/001.mp3",
+      "start": 60.33,
+      "end": 67.79,
+      "text": "Yes, I'm really looking forward to it and I've just started packing up all my books to put in storage.",
+      "blanks": [
+        {
+          "id": "t4s3-b002",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 16,
+          "charEnd": 34,
+          "answer": "looking forward to",
+          "accepted": []
+        },
+        {
+          "id": "t4s3-b003",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 60,
+          "charEnd": 70,
+          "answer": "packing up",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "audio": "audio/t4s3/002.mp3",
+      "start": 67.79,
+      "end": 69.93,
+      "text": "Well, I hope they don't get spoilt.",
+      "blanks": []
+    },
+    {
+      "index": 3,
+      "audio": "audio/t4s3/003.mp3",
+      "start": 69.93,
+      "end": 75.51,
+      "text": "It's OK – my grandfather works in a bookshop and he told me how to pack them.",
+      "blanks": []
+    },
+    {
+      "index": 4,
+      "audio": "audio/t4s3/004.mp3",
+      "start": 75.81,
+      "end": 77.15,
+      "text": "Oh, that's helpful.",
+      "blanks": []
+    },
+    {
+      "index": 5,
+      "audio": "audio/t4s3/005.mp3",
+      "start": 77.15,
+      "end": 82.63,
+      "text": "He says you have to support the spine otherwise the paper can come away from the cover.",
+      "blanks": [
+        {
+          "id": "t4s3-b004",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 32,
+          "charEnd": 37,
+          "answer": "spine",
+          "accepted": []
+        },
+        {
+          "id": "t4s3-b005",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 62,
+          "charEnd": 76,
+          "answer": "come away from",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "audio": "audio/t4s3/006.mp3",
+      "start": 82.97,
+      "end": 84.46,
+      "text": "Yeah – that's obvious.",
+      "blanks": []
+    },
+    {
+      "index": 7,
+      "audio": "audio/t4s3/007.mp3",
+      "start": 84.46,
+      "end": 98.59,
+      "text": "He also told me to pack them flat in the box not on their side – again because they can bend and if you leave them like that for, say, a year, it's quite hard to get them back to their normal shape.",
+      "blanks": []
+    },
+    {
+      "index": 8,
+      "audio": "audio/t4s3/008.mp3",
+      "start": 98.99,
+      "end": 104.43,
+      "text": "Well, it's pretty clear that ruins them, but a lot of people just can't be bothered to protect their books.",
+      "blanks": [
+        {
+          "id": "t4s3-b006",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 66,
+          "charEnd": 83,
+          "answer": "can't be bothered",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "audio": "audio/t4s3/009.mp3",
+      "start": 105.03,
+      "end": 109.59,
+      "text": "He always says it's such a shame that publishers don't use better-quality paper.",
+      "blanks": [
+        {
+          "id": "t4s3-b007",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 38,
+          "charEnd": 48,
+          "answer": "publishers",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "audio": "audio/t4s3/010.mp3",
+      "start": 110.17,
+      "end": 113.23,
+      "text": "It's the acid in the paper that causes the problem, isn't it?",
+      "blanks": [
+        {
+          "id": "t4s3-b008",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 9,
+          "charEnd": 13,
+          "answer": "acid",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "audio": "audio/t4s3/011.mp3",
+      "start": 113.51,
+      "end": 121.4,
+      "text": "Yeah – that's why old books go yellow. You know some of the books my grandfather's given me are like that already.",
+      "blanks": [
+        {
+          "id": "t4s3-b009",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 28,
+          "charEnd": 37,
+          "answer": "go yellow",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "audio": "audio/t4s3/012.mp3",
+      "start": 121.4,
+      "end": 121.93,
+      "text": "Oh...",
+      "blanks": []
+    },
+    {
+      "index": 13,
+      "audio": "audio/t4s3/013.mp3",
+      "start": 122.35,
+      "end": 132.13,
+      "text": "I should dump them really if they're going to deteriorate further, but I'd feel bad. They'll always remind me of him. He's quite a collector, you know.",
+      "blanks": [
+        {
+          "id": "t4s3-b010",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 100,
+          "charEnd": 112,
+          "answer": "remind me of",
+          "accepted": []
+        },
+        {
+          "id": "t4s3-b011",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 131,
+          "charEnd": 140,
+          "answer": "collector",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "audio": "audio/t4s3/014.mp3",
+      "start": 132.53,
+      "end": 134.21,
+      "text": "Well, if they're important to you...",
+      "blanks": []
+    },
+    {
+      "index": 15,
+      "audio": "audio/t4s3/015.mp3",
+      "start": 134.37,
+      "end": 137.23,
+      "text": "Yeah – I'd regret just throwing them away.",
+      "blanks": [
+        {
+          "id": "t4s3-b012",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 23,
+          "charEnd": 41,
+          "answer": "throwing them away",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "audio": "audio/t4s3/016.mp3",
+      "start": 137.23,
+      "end": 148.12,
+      "text": "You know, maybe it's because I was taught to treasure books... but I hate seeing students force open the pages – of paperbacks. They press so hard they end up breaking the spine.",
+      "blanks": [
+        {
+          "id": "t4s3-b013",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 90,
+          "charEnd": 100,
+          "answer": "force open",
+          "accepted": []
+        },
+        {
+          "id": "t4s3-b014",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 116,
+          "charEnd": 126,
+          "answer": "paperbacks",
+          "accepted": []
+        },
+        {
+          "id": "t4s3-b015",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 152,
+          "charEnd": 158,
+          "answer": "end up",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "audio": "audio/t4s3/017.mp3",
+      "start": 148.12,
+      "end": 157.81,
+      "text": "I know, but unfortunately, paperbacks aren't designed to last a long time and people know that. Hardbacks aren't quite as weak.",
+      "blanks": [
+        {
+          "id": "t4s3-b016",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 45,
+          "charEnd": 61,
+          "answer": "designed to last",
+          "accepted": []
+        },
+        {
+          "id": "t4s3-b017",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 96,
+          "charEnd": 105,
+          "answer": "Hardbacks",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "audio": "audio/t4s3/018.mp3",
+      "start": 158.23,
+      "end": 163.99,
+      "text": "Yeah, they're different, I suppose. But I still don't think people value hardbacks like they used to.",
+      "blanks": []
+    },
+    {
+      "index": 19,
+      "audio": "audio/t4s3/019.mp3",
+      "start": 164.29,
+      "end": 174.31,
+      "text": "Well, they aren't decorative, are they, like other objects. Plus, nowadays, people don't keep them out on shelves as much as they used to.",
+      "blanks": [
+        {
+          "id": "t4s3-b018",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 18,
+          "charEnd": 28,
+          "answer": "decorative",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "audio": "audio/t4s3/020.mp3",
+      "start": 174.77,
+      "end": 182.69,
+      "text": "That's such a pity. When I visit someone – if they have, say, a colorful book on a table, it's the first thing I'm drawn to.",
+      "blanks": [
+        {
+          "id": "t4s3-b019",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 115,
+          "charEnd": 123,
+          "answer": "drawn to",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "audio": "audio/t4s3/021.mp3",
+      "start": 182.89,
+      "end": 190.94,
+      "text": "I agree – and book covers can be a work of art in themselves. Some are really eye-catching.",
+      "blanks": [
+        {
+          "id": "t4s3-b020",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 35,
+          "charEnd": 46,
+          "answer": "work of art",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "audio": "audio/t4s3/022.mp3",
+      "start": 190.94,
+      "end": 198.23,
+      "text": "I've always been taught to handle books carefully. If you watch someone take a book off a shelf, well, they usually do it wrong.",
+      "blanks": [
+        {
+          "id": "t4s3-b021",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 27,
+          "charEnd": 33,
+          "answer": "handle",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "audio": "audio/t4s3/023.mp3",
+      "start": 198.77,
+      "end": 211.91,
+      "text": "Ah, my grandfather says, you should put your hand right over the top of the book... or if you can't do that, pull the other books on the shelf aside so that you can hold the whole cover.",
+      "blanks": []
+    },
+    {
+      "index": 24,
+      "audio": "audio/t4s3/024.mp3",
+      "start": 211.91,
+      "end": 213.31,
+      "text": "When did you learn all this?",
+      "blanks": []
+    },
+    {
+      "index": 25,
+      "audio": "audio/t4s3/025.mp3",
+      "start": 213.89,
+      "end": 220.59,
+      "text": "He watched me pull a heavy book off the shelf when I was small, and it fell on the floor and broke apart.",
+      "blanks": [
+        {
+          "id": "t4s3-b022",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 93,
+          "charEnd": 104,
+          "answer": "broke apart",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "audio": "audio/t4s3/026.mp3",
+      "start": 220.87,
+      "end": 221.37,
+      "text": "Oh dear!",
+      "blanks": []
+    },
+    {
+      "index": 27,
+      "audio": "audio/t4s3/027.mp3",
+      "start": 221.75,
+      "end": 224.17,
+      "text": "I can still remember it!",
+      "blanks": []
+    },
+    {
+      "index": 28,
+      "audio": "audio/t4s3/028.mp3",
+      "start": 224.47,
+      "end": 225.81,
+      "text": "You know what I really like?",
+      "blanks": []
+    },
+    {
+      "index": 29,
+      "audio": "audio/t4s3/029.mp3",
+      "start": 226.17,
+      "end": 226.42,
+      "text": "What?",
+      "blanks": []
+    },
+    {
+      "index": 30,
+      "audio": "audio/t4s3/030.mp3",
+      "start": 226.79,
+      "end": 228.31,
+      "text": "The smell of new books.",
+      "blanks": []
+    },
+    {
+      "index": 31,
+      "audio": "audio/t4s3/031.mp3",
+      "start": 228.79,
+      "end": 229.74,
+      "text": "Me too.",
+      "blanks": []
+    },
+    {
+      "index": 32,
+      "audio": "audio/t4s3/032.mp3",
+      "start": 229.74,
+      "end": 235.93,
+      "text": "My parents used to laugh at me when I was a kid because I loved putting books up to my nose. Almost as much as reading them!",
+      "blanks": []
+    },
+    {
+      "index": 33,
+      "audio": "audio/t4s3/033.mp3",
+      "start": 236.23,
+      "end": 238.43,
+      "text": "New books aren't cheap, though, are they?",
+      "blanks": []
+    },
+    {
+      "index": 34,
+      "audio": "audio/t4s3/034.mp3",
+      "start": 239.01,
+      "end": 240.55,
+      "text": "I guess we're lucky we can buy them.",
+      "blanks": []
+    },
+    {
+      "index": 35,
+      "audio": "audio/t4s3/035.mp3",
+      "start": 241.01,
+      "end": 247.03,
+      "text": "My grandfather stocks second-hand books as well as new ones and they don't smell quite as good.",
+      "blanks": []
+    },
+    {
+      "index": 36,
+      "audio": "audio/t4s3/036.mp3",
+      "start": 290.24,
+      "end": 294.34,
+      "text": "I'd love to have a bookshop like your grandfather. What's it like?",
+      "blanks": []
+    },
+    {
+      "index": 37,
+      "audio": "audio/t4s3/037.mp3",
+      "start": 294.92,
+      "end": 303.41,
+      "text": "Well, it's quite big – it's got two floors and an attic, and he stocks all kinds of books really.",
+      "blanks": [
+        {
+          "id": "t4s3-b023",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 50,
+          "charEnd": 55,
+          "answer": "attic",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 38,
+      "audio": "audio/t4s3/038.mp3",
+      "start": 303.41,
+      "end": 307.35,
+      "text": "I guess he treasures things like first editions and other rare books.",
+      "blanks": [
+        {
+          "id": "t4s3-b024",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 33,
+          "charEnd": 47,
+          "answer": "first editions",
+          "accepted": []
+        },
+        {
+          "id": "t4s3-b025",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 58,
+          "charEnd": 68,
+          "answer": "rare books",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 39,
+      "audio": "audio/t4s3/039.mp3",
+      "start": 307.35,
+      "end": 311.62,
+      "text": "Yeah – you might think he'd keep those in the attic or somewhere.",
+      "blanks": []
+    },
+    {
+      "index": 40,
+      "audio": "audio/t4s3/040.mp3",
+      "start": 311.62,
+      "end": 313.24,
+      "text": "... so they'd be hidden?",
+      "blanks": []
+    },
+    {
+      "index": 41,
+      "audio": "audio/t4s3/041.mp3",
+      "start": 313.56,
+      "end": 322.54,
+      "text": "Yeah. But he likes people to know that he has them. So, he puts them out in the shop but makes sure you need a ladder to get them.",
+      "blanks": [
+        {
+          "id": "t4s3-b026",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 111,
+          "charEnd": 117,
+          "answer": "ladder",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 42,
+      "audio": "audio/t4s3/042.mp3",
+      "start": 322.84,
+      "end": 324.58,
+      "text": "Right. That would prevent any thefts!",
+      "blanks": [
+        {
+          "id": "t4s3-b027",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 30,
+          "charEnd": 36,
+          "answer": "thefts",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 43,
+      "audio": "audio/t4s3/043.mp3",
+      "start": 324.58,
+      "end": 325.02,
+      "text": "Uhuh.",
+      "blanks": []
+    },
+    {
+      "index": 44,
+      "audio": "audio/t4s3/044.mp3",
+      "start": 325.02,
+      "end": 327.3,
+      "text": "Does he stock books for children?",
+      "blanks": [
+        {
+          "id": "t4s3-b028",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 8,
+          "charEnd": 13,
+          "answer": "stock",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 45,
+      "audio": "audio/t4s3/045.mp3",
+      "start": 327.72,
+      "end": 339.15,
+      "text": "He does. He particularly likes to encourage kids to read; he always says that he used to sit under the stairs as a child with a pile of books and read them all.",
+      "blanks": [
+        {
+          "id": "t4s3-b029",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 34,
+          "charEnd": 43,
+          "answer": "encourage",
+          "accepted": []
+        },
+        {
+          "id": "t4s3-b030",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 128,
+          "charEnd": 141,
+          "answer": "pile of books",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 46,
+      "audio": "audio/t4s3/046.mp3",
+      "start": 339.15,
+      "end": 340.68,
+      "text": "Is that where he keeps them, then?",
+      "blanks": []
+    },
+    {
+      "index": 47,
+      "audio": "audio/t4s3/047.mp3",
+      "start": 340.9,
+      "end": 352.34,
+      "text": "Not exactly – he's got a dedicated area on the ground floor with cushions so that parents can enter with their toddlers, go there and spend some time reading to them.",
+      "blanks": [
+        {
+          "id": "t4s3-b031",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 25,
+          "charEnd": 39,
+          "answer": "dedicated area",
+          "accepted": []
+        },
+        {
+          "id": "t4s3-b032",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 47,
+          "charEnd": 59,
+          "answer": "ground floor",
+          "accepted": []
+        },
+        {
+          "id": "t4s3-b033",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 111,
+          "charEnd": 119,
+          "answer": "toddlers",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 48,
+      "audio": "audio/t4s3/048.mp3",
+      "start": 352.46,
+      "end": 353.76,
+      "text": "Oh cool.",
+      "blanks": []
+    },
+    {
+      "index": 49,
+      "audio": "audio/t4s3/049.mp3",
+      "start": 353.76,
+      "end": 360.0,
+      "text": "And then there's a place for pushchairs by the front door. And a café if anyone needs refreshments.",
+      "blanks": [
+        {
+          "id": "t4s3-b034",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 29,
+          "charEnd": 39,
+          "answer": "pushchairs",
+          "accepted": []
+        },
+        {
+          "id": "t4s3-b035",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 47,
+          "charEnd": 57,
+          "answer": "front door",
+          "accepted": []
+        },
+        {
+          "id": "t4s3-b036",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 86,
+          "charEnd": 98,
+          "answer": "refreshments",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 50,
+      "audio": "audio/t4s3/050.mp3",
+      "start": 360.46,
+      "end": 361.22,
+      "text": "That's good to know.",
+      "blanks": []
+    },
+    {
+      "index": 51,
+      "audio": "audio/t4s3/051.mp3",
+      "start": 361.48,
+      "end": 366.88,
+      "text": "As I said, it's a big shop and there's a storage area out the back as well.",
+      "blanks": [
+        {
+          "id": "t4s3-b037",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 41,
+          "charEnd": 53,
+          "answer": "storage area",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 52,
+      "audio": "audio/t4s3/052.mp3",
+      "start": 367.26,
+      "end": 370.46,
+      "text": "Oh, what does he keep there? Books he wants to throw away?",
+      "blanks": []
+    },
+    {
+      "index": 53,
+      "audio": "audio/t4s3/053.mp3",
+      "start": 370.88,
+      "end": 377.96,
+      "text": "He hardly ever throws anything away – he just leaves unwanted books by the front door for customers to take.",
+      "blanks": [
+        {
+          "id": "t4s3-b038",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 53,
+          "charEnd": 67,
+          "answer": "unwanted books",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 54,
+      "audio": "audio/t4s3/054.mp3",
+      "start": 378.42,
+      "end": 379.88,
+      "text": "Well, that's very nice.",
+      "blanks": []
+    },
+    {
+      "index": 55,
+      "audio": "audio/t4s3/055.mp3",
+      "start": 380.26,
+      "end": 386.72,
+      "text": "Yeah – and books people or institutions have requested, they all go at the far end.",
+      "blanks": [
+        {
+          "id": "t4s3-b039",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 27,
+          "charEnd": 39,
+          "answer": "institutions",
+          "accepted": []
+        },
+        {
+          "id": "t4s3-b040",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 75,
+          "charEnd": 82,
+          "answer": "far end",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 56,
+      "audio": "audio/t4s3/056.mp3",
+      "start": 387.24,
+      "end": 387.58,
+      "text": "Oh.",
+      "blanks": []
+    },
+    {
+      "index": 57,
+      "audio": "audio/t4s3/057.mp3",
+      "start": 388.08,
+      "end": 393.35,
+      "text": "He thinks it's best to keep these out of the main shopping area as they're boxed and new.",
+      "blanks": [
+        {
+          "id": "t4s3-b041",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 50,
+          "charEnd": 63,
+          "answer": "shopping area",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 58,
+      "audio": "audio/t4s3/058.mp3",
+      "start": 393.35,
+      "end": 395.48,
+      "text": "Did you get your coursebooks from him?",
+      "blanks": []
+    },
+    {
+      "index": 59,
+      "audio": "audio/t4s3/059.mp3",
+      "start": 395.9,
+      "end": 409.88,
+      "text": "Naturally. He stocks books for a lot of the colleges. He used to keep these books on the first floor, but now there's a new university in my hometown, he's moved them downstairs to attract the students.",
+      "blanks": [
+        {
+          "id": "t4s3-b042",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 89,
+          "charEnd": 100,
+          "answer": "first floor",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 60,
+      "audio": "audio/t4s3/060.mp3",
+      "start": 409.88,
+      "end": 414.04,
+      "text": "They're actually part of the coffee shop, on low shelves all around it.",
+      "blanks": [
+        {
+          "id": "t4s3-b043",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 29,
+          "charEnd": 40,
+          "answer": "coffee shop",
+          "accepted": []
+        },
+        {
+          "id": "t4s3-b044",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 45,
+          "charEnd": 56,
+          "answer": "low shelves",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 61,
+      "audio": "audio/t4s3/061.mp3",
+      "start": 414.42,
+      "end": 424.66,
+      "text": "Pretty central then. You'll have to take me there some time!",
+      "blanks": []
+    }
+  ]
+}

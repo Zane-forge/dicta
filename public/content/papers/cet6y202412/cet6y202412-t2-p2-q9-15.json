@@ -1,0 +1,373 @@
+{
+  "id": "cet6y202412-t2-p2-q9-15",
+  "bookId": "cet6y202412",
+  "bookNumber": 202412,
+  "exam": "cet6",
+  "year": 2024,
+  "month": 12,
+  "variant": 2,
+  "materialType": "passage",
+  "test": 2,
+  "part": 2,
+  "firstQuestion": 9,
+  "lastQuestion": 15,
+  "audio": "cet6y202412/audio/cet6y202412-t2-p2.mp3",
+  "durationSec": 411.79,
+  "blocks": [
+    {
+      "kind": "choice",
+      "firstQuestion": 9,
+      "lastQuestion": 11,
+      "instruction": "Passage 1 · Questions 9–11",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 0,
+        "end": 198.13
+      },
+      "questions": [
+        {
+          "numbers": [
+            9
+          ],
+          "selectCount": 1,
+          "prompt": "What do we learn from a new study about young children?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Parents' talking with them during TV time raises their curiosity levels."
+            },
+            {
+              "key": "B",
+              "text": "Their daily television exposure cuts parent-child conversation time."
+            },
+            {
+              "key": "C",
+              "text": "The more TV they watch the poorer their progress in development."
+            },
+            {
+              "key": "D",
+              "text": "Their socioeconomic levels impact their academic achievement."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 10.05,
+          "clipEnd": 28.16,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 10.05,
+              "end": 28.16
+            }
+          ],
+          "transcript": "As a new study suggests, the more parents engaged in conversation with preschoolers during TV time, the more likely those children were to have higher curiosity levels when they reached kindergarten.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202412",
+              "sectionId": "t2s2",
+              "sentenceIndex": 2
+            }
+          ]
+        },
+        {
+          "numbers": [
+            10
+          ],
+          "selectCount": 1,
+          "prompt": "What did Prachi Shah's study specifically focus on?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Kids' enhanced learning."
+            },
+            {
+              "key": "B",
+              "text": "Kids' curiosity levels."
+            },
+            {
+              "key": "C",
+              "text": "Kids' reading and math."
+            },
+            {
+              "key": "D",
+              "text": "Kids' behavioral development."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 50.91,
+          "clipEnd": 83.4,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 50.91,
+              "end": 83.4
+            }
+          ],
+          "transcript": "The study specifically focused on curiosity levels, which are associated with enhanced learning and higher academic achievement in reading and math at kindergarten, and behavioral-developmental benefits, especially for children from families with lower socioeconomic status.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202412",
+              "sectionId": "t2s2",
+              "sentenceIndex": 7
+            }
+          ]
+        },
+        {
+          "numbers": [
+            11
+          ],
+          "selectCount": 1,
+          "prompt": "What does the passage say about excessive media exposure?",
+          "options": [
+            {
+              "key": "A",
+              "text": "It can hinder kids from getting on with their peers."
+            },
+            {
+              "key": "B",
+              "text": "It can cut into kids' time on exploratory activities."
+            },
+            {
+              "key": "C",
+              "text": "It can arouse kids' interest in how people interact in real life."
+            },
+            {
+              "key": "D",
+              "text": "It can widen the gap between kids from different economic statuses."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 99.79,
+          "clipEnd": 121.68,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 99.79,
+              "end": 121.68
+            }
+          ],
+          "transcript": "Excessive media exposure, including television, can displace exploratory activities such as play and parent-child interactions, which are believed to be key to cultivating curiosity in kids.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202412",
+              "sectionId": "t2s2",
+              "sentenceIndex": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "firstQuestion": 12,
+      "lastQuestion": 15,
+      "instruction": "Passage 2 · Questions 12–15",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 198.13,
+        "end": 411.79
+      },
+      "questions": [
+        {
+          "numbers": [
+            12
+          ],
+          "selectCount": 1,
+          "prompt": "What is the dark side of our inborn drive to acquire?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Exerting ourselves too hard in order to attain our life's goals."
+            },
+            {
+              "key": "B",
+              "text": "Being possessed with a single thought of professional success."
+            },
+            {
+              "key": "C",
+              "text": "Trying every means to beat others in terms of personal aspirations."
+            },
+            {
+              "key": "D",
+              "text": "Being mindlessly driven to possess more and more material things."
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "clipStart": 204.43,
+          "clipEnd": 223.26,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 204.43,
+              "end": 223.26
+            }
+          ],
+          "transcript": "The \"dark side\" of this drive to acquire is being mindlessly driven to possess more and more \"things\" and to socially compare our \"stuff\" with all the stuff other people have in their lives.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202412",
+              "sectionId": "t2s2",
+              "sentenceIndex": 14
+            }
+          ]
+        },
+        {
+          "numbers": [
+            13
+          ],
+          "selectCount": 1,
+          "prompt": "What might happen if we do not harness our inborn drive to acquire?",
+          "options": [
+            {
+              "key": "A",
+              "text": "We might isolate ourselves from our fellow beings."
+            },
+            {
+              "key": "B",
+              "text": "We might acquire an incorrect sense of well-being."
+            },
+            {
+              "key": "C",
+              "text": "We might end up pursuing all the wrong things."
+            },
+            {
+              "key": "D",
+              "text": "We might make a mess of our personal lives."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 248.95,
+          "clipEnd": 272.06,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 248.95,
+              "end": 272.06
+            }
+          ],
+          "transcript": "If you're not consciously, mindfully and intentionally harnessing this inborn drive to acquire, you might be mindlessly pursuing all the wrong things.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202412",
+              "sectionId": "t2s2",
+              "sentenceIndex": 19
+            }
+          ]
+        },
+        {
+          "numbers": [
+            14
+          ],
+          "selectCount": 1,
+          "prompt": "What does the passage say about our intentional aspirational goals?",
+          "options": [
+            {
+              "key": "A",
+              "text": "They should be based on solid theoretical concepts."
+            },
+            {
+              "key": "B",
+              "text": "They should take personal interests into account."
+            },
+            {
+              "key": "C",
+              "text": "They should include goals to help other people."
+            },
+            {
+              "key": "D",
+              "text": "They should increase our sense of worthiness."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 259.05,
+          "clipEnd": 287.86,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 259.05,
+              "end": 287.86
+            }
+          ],
+          "transcript": "While your intentional aspirational goals will include pursuit of acquiring things that will increase your sense of well-being, they ought to also include goals to help other people in your various life roles.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202412",
+              "sectionId": "t2s2",
+              "sentenceIndex": 20
+            }
+          ]
+        },
+        {
+          "numbers": [
+            15
+          ],
+          "selectCount": 1,
+          "prompt": "What will you end up doing without pursuing intentional aspirational goals?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Drifting through life aimlessly."
+            },
+            {
+              "key": "B",
+              "text": "Giving up the chance to fulfill yourself."
+            },
+            {
+              "key": "C",
+              "text": "Abandoning all that life has to offer."
+            },
+            {
+              "key": "D",
+              "text": "Spoiling your character and integrity."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 306.49,
+          "clipEnd": 328.08,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 306.49,
+              "end": 328.08
+            }
+          ],
+          "transcript": "If you have nothing to strive for, you're putting yourself in the dangerous position of simply drifting through life, and you will not be able to experience, live and enjoy all that life has to offer.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202412",
+              "sectionId": "t2s2",
+              "sentenceIndex": 24
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

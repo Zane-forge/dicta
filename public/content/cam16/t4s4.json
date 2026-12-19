@@ -1,0 +1,690 @@
+{
+  "id": "t4s4",
+  "test": 4,
+  "section": 4,
+  "title": "1507 – Portuguese ships transporting [31]... stopped at i...",
+  "sentences": [
+    {
+      "index": 0,
+      "audio": "audio/t4s4/000.mp3",
+      "start": 71.78,
+      "end": 77.6,
+      "text": "One of the most famous cases of extinction is that of a bird known as the dodo.",
+      "blanks": [
+        {
+          "id": "t4s4-b001",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 32,
+          "charEnd": 42,
+          "answer": "extinction",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "audio": "audio/t4s4/001.mp3",
+      "start": 78.16,
+      "end": 87.3,
+      "text": "In fact there's even a saying in English, 'as dead as the dodo', used to refer to something which no longer exists.",
+      "blanks": []
+    },
+    {
+      "index": 2,
+      "audio": "audio/t4s4/002.mp3",
+      "start": 87.3,
+      "end": 97.98,
+      "text": "But for many centuries the dodo was alive and well, although it could only be found in one place, the island of Mauritius in the Indian Ocean.",
+      "blanks": []
+    },
+    {
+      "index": 3,
+      "audio": "audio/t4s4/003.mp3",
+      "start": 97.98,
+      "end": 111.29,
+      "text": "It was a very large bird, about one metre tall, and over the centuries it had lost the ability to fly, but it survived happily under the trees that covered the island.",
+      "blanks": [
+        {
+          "id": "t4s4-b002",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 87,
+          "charEnd": 101,
+          "answer": "ability to fly",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "audio": "audio/t4s4/004.mp3",
+      "start": 111.29,
+      "end": 119.31,
+      "text": "Then in the year 1507 the first Portuguese ships stopped at the island.",
+      "blanks": []
+    },
+    {
+      "index": 5,
+      "audio": "audio/t4s4/005.mp3",
+      "start": 119.31,
+      "end": 135.28,
+      "text": "The sailors were carrying spices back to Europe, and found the island a convenient stopping place where they could stock up with food and water for the rest of the voyage, but they didn't settle on Mauritius.",
+      "blanks": [
+        {
+          "id": "t4s4-b003",
+          "kind": "keypoint",
+          "questionNo": 31,
+          "charStart": 26,
+          "charEnd": 32,
+          "answer": "spices",
+          "accepted": [
+            "spice"
+          ]
+        },
+        {
+          "id": "t4s4-b004",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 115,
+          "charEnd": 123,
+          "answer": "stock up",
+          "accepted": []
+        },
+        {
+          "id": "t4s4-b005",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 164,
+          "charEnd": 170,
+          "answer": "voyage",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "audio": "audio/t4s4/006.mp3",
+      "start": 135.28,
+      "end": 143.98,
+      "text": "However, in 1683 the Dutch arrived and set up a colony there.",
+      "blanks": [
+        {
+          "id": "t4s4-b006",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 39,
+          "charEnd": 45,
+          "answer": "set up",
+          "accepted": []
+        },
+        {
+          "id": "t4s4-b007",
+          "kind": "keypoint",
+          "questionNo": 32,
+          "charStart": 48,
+          "charEnd": 54,
+          "answer": "colony",
+          "accepted": [
+            "settlement"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "audio": "audio/t4s4/007.mp3",
+      "start": 143.98,
+      "end": 155.4,
+      "text": "These first human inhabitants of the island found the dodo birds a convenient source of meat, although not everyone liked the taste.",
+      "blanks": [
+        {
+          "id": "t4s4-b008",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 18,
+          "charEnd": 29,
+          "answer": "inhabitants",
+          "accepted": []
+        },
+        {
+          "id": "t4s4-b009",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 78,
+          "charEnd": 92,
+          "answer": "source of meat",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "audio": "audio/t4s4/008.mp3",
+      "start": 155.4,
+      "end": 161.51,
+      "text": "It's hard to get an accurate description of what the dodo actually looked like.",
+      "blanks": [
+        {
+          "id": "t4s4-b010",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 20,
+          "charEnd": 40,
+          "answer": "accurate description",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "audio": "audio/t4s4/009.mp3",
+      "start": 161.51,
+      "end": 170.72,
+      "text": "We do have some written records from sailors, and a few pictures, but we don't know how reliable these are.",
+      "blanks": [
+        {
+          "id": "t4s4-b011",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 16,
+          "charEnd": 31,
+          "answer": "written records",
+          "accepted": []
+        },
+        {
+          "id": "t4s4-b012",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 88,
+          "charEnd": 96,
+          "answer": "reliable",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "audio": "audio/t4s4/010.mp3",
+      "start": 170.72,
+      "end": 186.49,
+      "text": "The best-known picture is a Dutch painting in which the bird appears to be extremely fat, but this may not be accurate - an Indian painting done at the same time shows a much thinner bird.",
+      "blanks": [
+        {
+          "id": "t4s4-b013",
+          "kind": "keypoint",
+          "questionNo": 33,
+          "charStart": 85,
+          "charEnd": 88,
+          "answer": "fat",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "audio": "audio/t4s4/011.mp3",
+      "start": 186.49,
+      "end": 195.35,
+      "text": "Although attempts were made to preserve the bodies of some of the birds, no complete specimen survives.",
+      "blanks": [
+        {
+          "id": "t4s4-b014",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 31,
+          "charEnd": 39,
+          "answer": "preserve",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "audio": "audio/t4s4/012.mp3",
+      "start": 195.35,
+      "end": 213.54,
+      "text": "In the early 17th century four dried parts of a bird were known to exist - of these, three have disappeared, so only one example of soft tissue from the dodo survives, a dodo head.",
+      "blanks": [
+        {
+          "id": "t4s4-b015",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 132,
+          "charEnd": 143,
+          "answer": "soft tissue",
+          "accepted": []
+        },
+        {
+          "id": "t4s4-b016",
+          "kind": "keypoint",
+          "questionNo": 34,
+          "charStart": 175,
+          "charEnd": 179,
+          "answer": "head",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "audio": "audio/t4s4/013.mp3",
+      "start": 213.54,
+      "end": 221.74,
+      "text": "Bones have also found, but there's only one complete skeleton in existence.",
+      "blanks": [
+        {
+          "id": "t4s4-b017",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 44,
+          "charEnd": 61,
+          "answer": "complete skeleton",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "audio": "audio/t4s4/014.mp3",
+      "start": 221.74,
+      "end": 237.37,
+      "text": "This single dodo skeleton has recently been the subject of scientific research which suggests that many of the earlier beliefs about dodos may have been incorrect.",
+      "blanks": [
+        {
+          "id": "t4s4-b018",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 59,
+          "charEnd": 78,
+          "answer": "scientific research",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "audio": "audio/t4s4/015.mp3",
+      "start": 237.37,
+      "end": 257.52,
+      "text": "For example, early accounts of the birds mention how slow and clumsy it was, but scientists now believe the bird's strong knee joints would have made it capable of movement which was not slow, but actually quite fast.",
+      "blanks": [
+        {
+          "id": "t4s4-b019",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 13,
+          "charEnd": 27,
+          "answer": "early accounts",
+          "accepted": []
+        },
+        {
+          "id": "t4s4-b020",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 122,
+          "charEnd": 133,
+          "answer": "knee joints",
+          "accepted": []
+        },
+        {
+          "id": "t4s4-b021",
+          "kind": "keypoint",
+          "questionNo": 35,
+          "charStart": 164,
+          "charEnd": 172,
+          "answer": "movement",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "audio": "audio/t4s4/016.mp3",
+      "start": 257.52,
+      "end": 265.99,
+      "text": "In fact, one 17th century sailor wrote that he found the birds hard to catch.",
+      "blanks": []
+    },
+    {
+      "index": 17,
+      "audio": "audio/t4s4/017.mp3",
+      "start": 265.99,
+      "end": 281.67,
+      "text": "It's true that the dodo's small wings wouldn't have allowed it to leave the ground, but the scientists suggest that these were probably employed for balance while going over uneven ground.",
+      "blanks": [
+        {
+          "id": "t4s4-b022",
+          "kind": "keypoint",
+          "questionNo": 36,
+          "charStart": 149,
+          "charEnd": 156,
+          "answer": "balance",
+          "accepted": [
+            "balancing"
+          ]
+        },
+        {
+          "id": "t4s4-b023",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 174,
+          "charEnd": 187,
+          "answer": "uneven ground",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "audio": "audio/t4s4/018.mp3",
+      "start": 281.67,
+      "end": 288.26,
+      "text": "Another group of scientists carried out analysis of the dodo's skull.",
+      "blanks": [
+        {
+          "id": "t4s4-b024",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 28,
+          "charEnd": 39,
+          "answer": "carried out",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "audio": "audio/t4s4/019.mp3",
+      "start": 288.26,
+      "end": 303.62,
+      "text": "They found that the reports of the lack of intelligence of the dodo were not borne out by their research, which suggested the bird's brain was not small, but average in size.",
+      "blanks": [
+        {
+          "id": "t4s4-b025",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 35,
+          "charEnd": 55,
+          "answer": "lack of intelligence",
+          "accepted": []
+        },
+        {
+          "id": "t4s4-b026",
+          "kind": "keypoint",
+          "questionNo": 37,
+          "charStart": 133,
+          "charEnd": 138,
+          "answer": "brain",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "audio": "audio/t4s4/020.mp3",
+      "start": 303.62,
+      "end": 316.91,
+      "text": "In fact, in relation to its body size, it was similar to that of the pigeon, which is known to be a highly intelligent bird.",
+      "blanks": []
+    },
+    {
+      "index": 21,
+      "audio": "audio/t4s4/021.mp3",
+      "start": 316.91,
+      "end": 325.95,
+      "text": "The researchers also found that the structure of the bird's skull suggested that one sense which was particularly well-developed was that of smell.",
+      "blanks": [
+        {
+          "id": "t4s4-b027",
+          "kind": "keypoint",
+          "questionNo": 38,
+          "charStart": 141,
+          "charEnd": 146,
+          "answer": "smell",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "audio": "audio/t4s4/022.mp3",
+      "start": 325.95,
+      "end": 338.32,
+      "text": "So the dodo may also have been particularly good at locating ripe fruit and other food in the island's thick vegetation.",
+      "blanks": [
+        {
+          "id": "t4s4-b028",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 61,
+          "charEnd": 71,
+          "answer": "ripe fruit",
+          "accepted": []
+        },
+        {
+          "id": "t4s4-b029",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 103,
+          "charEnd": 119,
+          "answer": "thick vegetation",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "audio": "audio/t4s4/023.mp3",
+      "start": 338.32,
+      "end": 348.3,
+      "text": "So it looks as if the dodo was better able to survive and defend itself than was originally believed.",
+      "blanks": []
+    },
+    {
+      "index": 24,
+      "audio": "audio/t4s4/024.mp3",
+      "start": 348.3,
+      "end": 357.92,
+      "text": "Yet less than 200 years after Europeans first arrived on the island, they had become extinct.",
+      "blanks": []
+    },
+    {
+      "index": 25,
+      "audio": "audio/t4s4/025.mp3",
+      "start": 357.92,
+      "end": 360.17,
+      "text": "So what was the reason for this?",
+      "blanks": []
+    },
+    {
+      "index": 26,
+      "audio": "audio/t4s4/026.mp3",
+      "start": 360.69,
+      "end": 372.65,
+      "text": "For a long time, it was believed that the dodos were hunted to extinction, but scientists now believe the situation was more complicated than this.",
+      "blanks": [
+        {
+          "id": "t4s4-b030",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 53,
+          "charEnd": 73,
+          "answer": "hunted to extinction",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "audio": "audio/t4s4/027.mp3",
+      "start": 372.65,
+      "end": 379.75,
+      "text": "Another factor may have been the new species brought to the island by the sailors.",
+      "blanks": []
+    },
+    {
+      "index": 28,
+      "audio": "audio/t4s4/028.mp3",
+      "start": 379.75,
+      "end": 391.8,
+      "text": "These included dogs, which would have been a threat to the dodos, and also monkeys, which ate the fruit that was the main part of the dodos' diet.",
+      "blanks": [
+        {
+          "id": "t4s4-b031",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 45,
+          "charEnd": 54,
+          "answer": "threat to",
+          "accepted": []
+        },
+        {
+          "id": "t4s4-b032",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 141,
+          "charEnd": 145,
+          "answer": "diet",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "audio": "audio/t4s4/029.mp3",
+      "start": 391.8,
+      "end": 406.68,
+      "text": "These were brought to the island deliberately, but the ships also brought another type of creature - rats, which came to land from the ships and rapidly overran the island.",
+      "blanks": [
+        {
+          "id": "t4s4-b033",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 33,
+          "charEnd": 45,
+          "answer": "deliberately",
+          "accepted": []
+        },
+        {
+          "id": "t4s4-b034",
+          "kind": "keypoint",
+          "questionNo": 39,
+          "charStart": 101,
+          "charEnd": 105,
+          "answer": "rats",
+          "accepted": [
+            "rat"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "audio": "audio/t4s4/030.mp3",
+      "start": 406.68,
+      "end": 414.67,
+      "text": "These upset the ecology of the island, not just the dodos but other species too.",
+      "blanks": [
+        {
+          "id": "t4s4-b035",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 16,
+          "charEnd": 23,
+          "answer": "ecology",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "audio": "audio/t4s4/031.mp3",
+      "start": 414.67,
+      "end": 432.04,
+      "text": "However, they were a particular danger to the dodos because they consumed their eggs, and since each dodo only laid one at a time, this probably had a devastating effect on populations.",
+      "blanks": [
+        {
+          "id": "t4s4-b036",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 65,
+          "charEnd": 73,
+          "answer": "consumed",
+          "accepted": []
+        },
+        {
+          "id": "t4s4-b037",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 151,
+          "charEnd": 169,
+          "answer": "devastating effect",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "audio": "audio/t4s4/032.mp3",
+      "start": 432.04,
+      "end": 446.56,
+      "text": "However, we now think that probably the main cause of the birds' extinction was not the introduction of non-native species, but the introduction of agriculture.",
+      "blanks": [
+        {
+          "id": "t4s4-b038",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 148,
+          "charEnd": 159,
+          "answer": "agriculture",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 33,
+      "audio": "audio/t4s4/033.mp3",
+      "start": 446.56,
+      "end": 461.33,
+      "text": "This meant that the forest that has once covered all the island, and that had provided a perfect home for the dodo, was cut down so that crops such as sugar could be grown.",
+      "blanks": [
+        {
+          "id": "t4s4-b039",
+          "kind": "keypoint",
+          "questionNo": 40,
+          "charStart": 20,
+          "charEnd": 26,
+          "answer": "forest",
+          "accepted": []
+        },
+        {
+          "id": "t4s4-b040",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 120,
+          "charEnd": 128,
+          "answer": "cut down",
+          "accepted": []
+        },
+        {
+          "id": "t4s4-b041",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 137,
+          "charEnd": 142,
+          "answer": "crops",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 34,
+      "audio": "audio/t4s4/034.mp3",
+      "start": 461.33,
+      "end": 468.96,
+      "text": "So although the dodo had survived for thousands of years, suddenly it was gone.",
+      "blanks": []
+    }
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "id": "cam17-t3-p1-q1-10",
+  "bookId": "cam17",
+  "bookNumber": 17,
+  "test": 3,
+  "part": 1,
+  "firstQuestion": 1,
+  "lastQuestion": 10,
+  "audio": "cam17/audio/cam17-t3-p1.mp3",
+  "durationSec": 415.32,
+  "blocks": [
+    {
+      "kind": "completion",
+      "firstQuestion": 1,
+      "lastQuestion": 10,
+      "instruction": "ONE WORD AND/OR A NUMBER",
+      "sections": [
+        {
+          "heading": "Jack's advice",
+          "questions": [
+            {
+              "number": 1,
+              "before": "Recommends surfing for ",
+              "after": " holidays in summer",
+              "answer": "family",
+              "accepted": [],
+              "clipStart": 106.19,
+              "clipEnd": 110.57,
+              "transcript": "kind of holiday all the family can enjoy together",
+              "trapDetail": "'all the family can enjoy' = 'family holidays'.",
+              "distractors": [
+                "kids"
+              ]
+            },
+            {
+              "number": 2,
+              "before": "Need to be quite ",
+              "after": "",
+              "answer": "fit",
+              "accepted": [],
+              "clipStart": 123.99,
+              "clipEnd": 131.25,
+              "transcript": "I've heard you need to be pretty fit. Yes",
+              "trapDetail": "'need to be pretty fit' -> 'quite fit'.",
+              "distractors": []
+            }
+          ]
+        },
+        {
+          "heading": "County Clare",
+          "questions": [
+            {
+              "number": 3,
+              "before": "Lahinch has some good quality ",
+              "after": " and surf schools",
+              "answer": "hotels",
+              "accepted": [],
+              "clipStart": 172.77,
+              "clipEnd": 181.61,
+              "transcript": "Are there good hotels there? Yes – some very nice ones and there are also a few basic hostels",
+              "trapDetail": "Hostels/campsites are basic (distractor); good quality is 'hotels'.",
+              "distractors": [
+                "hostels",
+                "campsites"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "County Mayo",
+          "questions": [
+            {
+              "number": 4,
+              "before": "Good surf school at ",
+              "after": " beach",
+              "answer": "Carrowniskey",
+              "accepted": [],
+              "clipStart": 207.73,
+              "clipEnd": 211.13,
+              "transcript": "There's a good surf school at Caronnisky Beach",
+              "trapDetail": "Spelling: C-A-double R-O-W-N-I-S-K-E-Y.",
+              "distractors": []
+            },
+            {
+              "number": 5,
+              "before": "Surf camp lasts for one ",
+              "after": "",
+              "answer": "week",
+              "accepted": [],
+              "clipStart": 233.32,
+              "clipEnd": 236.06,
+              "transcript": "Three hours every day for a week",
+              "trapDetail": "3 hours daily (distractor); total camp duration is 'one week'.",
+              "distractors": [
+                "three hours",
+                "summer"
+              ]
+            },
+            {
+              "number": 6,
+              "before": "Can also explore the local ",
+              "after": " by kayak",
+              "answer": "bay",
+              "accepted": [],
+              "clipStart": 241.46,
+              "clipEnd": 248.78,
+              "transcript": "rent some kayaks to have a look around the bay which is nearby",
+              "trapDetail": "'look around the bay' = 'explore the local bay'.",
+              "distractors": [
+                "beach"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Weather",
+          "questions": [
+            {
+              "number": 7,
+              "before": "Best month to go: ",
+              "after": "",
+              "answer": "September",
+              "accepted": [],
+              "clipStart": 302.14,
+              "clipEnd": 316.16,
+              "transcript": "September's my favourite month because the water is warmer then",
+              "trapDetail": "Best/favourite month: 'September'.",
+              "distractors": [
+                "summer"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Average temperature in summer",
+          "questions": [
+            {
+              "number": 8,
+              "before": "approx. ",
+              "after": " degrees",
+              "answer": "19",
+              "accepted": [],
+              "clipStart": 325.82,
+              "clipEnd": 333.34,
+              "transcript": "average temperature is about 19 degrees and it usually doesn't go above 25",
+              "trapDetail": "25 is maximum limit (distractor); average is '19' degrees.",
+              "distractors": [
+                "25"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Equipment",
+          "questions": [
+            {
+              "number": 9,
+              "before": "Wetsuit and surfboard: ",
+              "after": " euros per day",
+              "answer": "30",
+              "accepted": [],
+              "clipStart": 343.38,
+              "clipEnd": 354.85,
+              "transcript": "pay a daily rate of about 30 euros for the hire of a wetsuit and board",
+              "trapDetail": "Daily hire price: '30' euros.",
+              "distractors": []
+            },
+            {
+              "number": 10,
+              "before": "Also advisable to hire ",
+              "after": " for warmth",
+              "answer": "boots",
+              "accepted": [],
+              "clipStart": 361.11,
+              "clipEnd": 371.25,
+              "transcript": "make sure you also get boots. They keep your feet warm",
+              "trapDetail": "'get boots... keep your feet warm' = 'hire boots for warmth'.",
+              "distractors": [
+                "wetsuit"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

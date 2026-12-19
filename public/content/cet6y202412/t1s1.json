@@ -1,0 +1,1138 @@
+{
+  "id": "t1s1",
+  "test": 1,
+  "section": 1,
+  "title": "Section A · 长对话",
+  "sentences": [
+    {
+      "index": 0,
+      "audio": "audio/t1s1/000.mp3",
+      "start": 1.85,
+      "end": 6.53,
+      "text": "OK then, this here is your yearly performance review.",
+      "blanks": [
+        {
+          "id": "t1s1-b001",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 34,
+          "charEnd": 52,
+          "answer": "performance review",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "audio": "audio/t1s1/001.mp3",
+      "start": 6.91,
+      "end": 12.03,
+      "text": "You've been with the company for 3 years and under my direct supervision for the past 12 months.",
+      "blanks": [
+        {
+          "id": "t1s1-b002",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 54,
+          "charEnd": 72,
+          "answer": "direct supervision",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "audio": "audio/t1s1/002.mp3",
+      "start": 12.75,
+      "end": 14.59,
+      "text": "Your report is mostly good.",
+      "blanks": []
+    },
+    {
+      "index": 3,
+      "audio": "audio/t1s1/003.mp3",
+      "start": 14.59,
+      "end": 17.41,
+      "text": "But there are a couple of issues we must discuss.",
+      "blanks": [
+        {
+          "id": "t1s1-b003",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 26,
+          "charEnd": 32,
+          "answer": "issues",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "audio": "audio/t1s1/004.mp3",
+      "start": 18.15,
+      "end": 20.35,
+      "text": "The report is yours to take with you.",
+      "blanks": []
+    },
+    {
+      "index": 5,
+      "audio": "audio/t1s1/005.mp3",
+      "start": 20.65,
+      "end": 23.39,
+      "text": "We'll go through the main points together now.",
+      "blanks": [
+        {
+          "id": "t1s1-b004",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 6,
+          "charEnd": 16,
+          "answer": "go through",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b005",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 21,
+          "charEnd": 32,
+          "answer": "main points",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "audio": "audio/t1s1/006.mp3",
+      "start": 23.39,
+      "end": 25.57,
+      "text": "And you can come through it in greater detail later.",
+      "blanks": [
+        {
+          "id": "t1s1-b006",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 31,
+          "charEnd": 45,
+          "answer": "greater detail",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "audio": "audio/t1s1/007.mp3",
+      "start": 28.05,
+      "end": 29.41,
+      "text": "Do you have any questions before we start?",
+      "blanks": []
+    },
+    {
+      "index": 8,
+      "audio": "audio/t1s1/008.mp3",
+      "start": 30.05,
+      "end": 30.33,
+      "text": "No, sir.",
+      "blanks": []
+    },
+    {
+      "index": 9,
+      "audio": "audio/t1s1/009.mp3",
+      "start": 31.13,
+      "end": 32.35,
+      "text": "I'll get straight to it then.",
+      "blanks": [
+        {
+          "id": "t1s1-b007",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 5,
+          "charEnd": 20,
+          "answer": "get straight to",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "audio": "audio/t1s1/010.mp3",
+      "start": 33.01,
+      "end": 35.93,
+      "text": "It is evident that you are a hard worker.",
+      "blanks": [
+        {
+          "id": "t1s1-b008",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 29,
+          "charEnd": 40,
+          "answer": "hard worker",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "audio": "audio/t1s1/011.mp3",
+      "start": 36.83,
+      "end": 38.97,
+      "text": "You are punctual and industrious.",
+      "blanks": [
+        {
+          "id": "t1s1-b009",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 8,
+          "charEnd": 16,
+          "answer": "punctual",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b010",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 21,
+          "charEnd": 32,
+          "answer": "industrious",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "audio": "audio/t1s1/012.mp3",
+      "start": 39.89,
+      "end": 43.95,
+      "text": "Furthermore, you have strong analytical skills and attention to detail.",
+      "blanks": [
+        {
+          "id": "t1s1-b011",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 29,
+          "charEnd": 46,
+          "answer": "analytical skills",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b012",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 51,
+          "charEnd": 70,
+          "answer": "attention to detail",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "audio": "audio/t1s1/013.mp3",
+      "start": 44.55,
+      "end": 49.79,
+      "text": "The company, myself included, is happy with your productivity and overall performance.",
+      "blanks": [
+        {
+          "id": "t1s1-b013",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 49,
+          "charEnd": 61,
+          "answer": "productivity",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b014",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 66,
+          "charEnd": 85,
+          "answer": "overall performance",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "audio": "audio/t1s1/014.mp3",
+      "start": 50.51,
+      "end": 51.19,
+      "text": "Thank you.",
+      "blanks": []
+    },
+    {
+      "index": 15,
+      "audio": "audio/t1s1/015.mp3",
+      "start": 51.23,
+      "end": 52.69,
+      "text": "I appreciate the recognition.",
+      "blanks": [
+        {
+          "id": "t1s1-b015",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 2,
+          "charEnd": 12,
+          "answer": "appreciate",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b016",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 17,
+          "charEnd": 28,
+          "answer": "recognition",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "audio": "audio/t1s1/016.mp3",
+      "start": 53.35,
+      "end": 56.73,
+      "text": "Do you agree, then, with this depiction so far?",
+      "blanks": []
+    },
+    {
+      "index": 17,
+      "audio": "audio/t1s1/017.mp3",
+      "start": 58.05,
+      "end": 60.11,
+      "text": "Yeah, it's a little simplistic perhaps.",
+      "blanks": []
+    },
+    {
+      "index": 18,
+      "audio": "audio/t1s1/018.mp3",
+      "start": 60.77,
+      "end": 63.31,
+      "text": "But that's to be expected from this kind of evaluation.",
+      "blanks": [
+        {
+          "id": "t1s1-b017",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 44,
+          "charEnd": 54,
+          "answer": "evaluation",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "audio": "audio/t1s1/019.mp3",
+      "start": 63.89,
+      "end": 64.45,
+      "text": "Sure.",
+      "blanks": []
+    },
+    {
+      "index": 20,
+      "audio": "audio/t1s1/020.mp3",
+      "start": 65.47,
+      "end": 66.93,
+      "text": "Would you want to add anything?",
+      "blanks": []
+    },
+    {
+      "index": 21,
+      "audio": "audio/t1s1/021.mp3",
+      "start": 67.75,
+      "end": 71.31,
+      "text": "Your comments can be added to the report if you wish.",
+      "blanks": [
+        {
+          "id": "t1s1-b018",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 5,
+          "charEnd": 13,
+          "answer": "comments",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b019",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 34,
+          "charEnd": 40,
+          "answer": "report",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "audio": "audio/t1s1/022.mp3",
+      "start": 71.95,
+      "end": 72.97,
+      "text": "Oh, there's no need.",
+      "blanks": []
+    },
+    {
+      "index": 23,
+      "audio": "audio/t1s1/023.mp3",
+      "start": 73.29,
+      "end": 74.99,
+      "text": "It's a flattering portrayal really.",
+      "blanks": [
+        {
+          "id": "t1s1-b020",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 7,
+          "charEnd": 27,
+          "answer": "flattering portrayal",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "audio": "audio/t1s1/024.mp3",
+      "start": 75.45,
+      "end": 75.99,
+      "text": "Thank you, though.",
+      "blanks": []
+    },
+    {
+      "index": 25,
+      "audio": "audio/t1s1/025.mp3",
+      "start": 77.06,
+      "end": 77.44,
+      "text": "OK.",
+      "blanks": []
+    },
+    {
+      "index": 26,
+      "audio": "audio/t1s1/026.mp3",
+      "start": 78.47,
+      "end": 81.47,
+      "text": "This leads me to the not-so-good part.",
+      "blanks": []
+    },
+    {
+      "index": 27,
+      "audio": "audio/t1s1/027.mp3",
+      "start": 82.45,
+      "end": 89.09,
+      "text": "This mostly centers around one behavioral aspect—your ability to work with others.",
+      "blanks": [
+        {
+          "id": "t1s1-b021",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 31,
+          "charEnd": 48,
+          "answer": "behavioral aspect",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b022",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 65,
+          "charEnd": 81,
+          "answer": "work with others",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "audio": "audio/t1s1/028.mp3",
+      "start": 89.59,
+      "end": 89.91,
+      "text": "I see.",
+      "blanks": []
+    },
+    {
+      "index": 29,
+      "audio": "audio/t1s1/029.mp3",
+      "start": 91.09,
+      "end": 91.25,
+      "text": "Yes.",
+      "blanks": []
+    },
+    {
+      "index": 30,
+      "audio": "audio/t1s1/030.mp3",
+      "start": 91.97,
+      "end": 99.31,
+      "text": "As you already know, over the last several months, there have been some complaints raised about your communication style.",
+      "blanks": [
+        {
+          "id": "t1s1-b023",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 72,
+          "charEnd": 82,
+          "answer": "complaints",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b024",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 101,
+          "charEnd": 120,
+          "answer": "communication style",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "audio": "audio/t1s1/031.mp3",
+      "start": 99.99,
+      "end": 103.35,
+      "text": "Of course, we already had like three meetings about this.",
+      "blanks": []
+    },
+    {
+      "index": 32,
+      "audio": "audio/t1s1/032.mp3",
+      "start": 103.89,
+      "end": 108.59,
+      "text": "Look, all I'm going to say is that it was never my intention to offend anyone.",
+      "blanks": [
+        {
+          "id": "t1s1-b025",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 51,
+          "charEnd": 60,
+          "answer": "intention",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b026",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 64,
+          "charEnd": 70,
+          "answer": "offend",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 33,
+      "audio": "audio/t1s1/033.mp3",
+      "start": 113.55,
+      "end": 115.07,
+      "text": "Simply put, I don't like to write long emails, because, frankly, I think they're a waste of time.",
+      "blanks": [
+        {
+          "id": "t1s1-b027",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 81,
+          "charEnd": 91,
+          "answer": "a waste of",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 34,
+      "audio": "audio/t1s1/034.mp3",
+      "start": 115.99,
+      "end": 117.62,
+      "text": "Conciseness is efficiency.",
+      "blanks": [
+        {
+          "id": "t1s1-b028",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 15,
+          "charEnd": 25,
+          "answer": "efficiency",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 35,
+      "audio": "audio/t1s1/035.mp3",
+      "start": 118.47,
+      "end": 124.15,
+      "text": "I feel that writing long emails hurts that same productivity you praised me for just a minute ago.",
+      "blanks": [
+        {
+          "id": "t1s1-b029",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 48,
+          "charEnd": 60,
+          "answer": "productivity",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b030",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 65,
+          "charEnd": 72,
+          "answer": "praised",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 36,
+      "audio": "audio/t1s1/036.mp3",
+      "start": 124.91,
+      "end": 127.65,
+      "text": "And I already apologized if anyone was offended.",
+      "blanks": []
+    },
+    {
+      "index": 37,
+      "audio": "audio/t1s1/037.mp3",
+      "start": 128.45,
+      "end": 133.89,
+      "text": "But to be perfectly honest, I think anyone who was offended was being a little too sensitive.",
+      "blanks": [
+        {
+          "id": "t1s1-b031",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 10,
+          "charEnd": 26,
+          "answer": "perfectly honest",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b032",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 83,
+          "charEnd": 92,
+          "answer": "sensitive",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 38,
+      "audio": "audio/t1s1/038.mp3",
+      "start": 215.35,
+      "end": 218.75,
+      "text": "So tell me, why do you wish to study medicine?",
+      "blanks": []
+    },
+    {
+      "index": 39,
+      "audio": "audio/t1s1/039.mp3",
+      "start": 219.85,
+      "end": 221.27,
+      "text": "I've always wanted to be a doctor.",
+      "blanks": []
+    },
+    {
+      "index": 40,
+      "audio": "audio/t1s1/040.mp3",
+      "start": 221.89,
+      "end": 225.17,
+      "text": "I come from a small town where healthcare was never the best.",
+      "blanks": [
+        {
+          "id": "t1s1-b033",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 31,
+          "charEnd": 41,
+          "answer": "healthcare",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 41,
+      "audio": "audio/t1s1/041.mp3",
+      "start": 225.57,
+      "end": 227.89,
+      "text": "And I think that had a profound effect on me.",
+      "blanks": [
+        {
+          "id": "t1s1-b034",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 23,
+          "charEnd": 38,
+          "answer": "profound effect",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 42,
+      "audio": "audio/t1s1/042.mp3",
+      "start": 228.53,
+      "end": 233.81,
+      "text": "As a child, I remember thinking how great it would be to serve the community and cure people!",
+      "blanks": [
+        {
+          "id": "t1s1-b035",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 57,
+          "charEnd": 76,
+          "answer": "serve the community",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b036",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 81,
+          "charEnd": 92,
+          "answer": "cure people",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 43,
+      "audio": "audio/t1s1/043.mp3",
+      "start": 234.75,
+      "end": 239.27,
+      "text": "What other people or events in your life have shaped your interest in becoming a doctor?",
+      "blanks": [
+        {
+          "id": "t1s1-b037",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 46,
+          "charEnd": 66,
+          "answer": "shaped your interest",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 44,
+      "audio": "audio/t1s1/044.mp3",
+      "start": 240.99,
+      "end": 241.61,
+      "text": "Well, that's hard to say.",
+      "blanks": []
+    },
+    {
+      "index": 45,
+      "audio": "audio/t1s1/045.mp3",
+      "start": 241.91,
+      "end": 244.97,
+      "text": "I would certainly say my parents have been a key factor.",
+      "blanks": [
+        {
+          "id": "t1s1-b038",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 45,
+          "charEnd": 55,
+          "answer": "key factor",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 46,
+      "audio": "audio/t1s1/046.mp3",
+      "start": 245.33,
+      "end": 247.31,
+      "text": "They always pushed me to study hard.",
+      "blanks": [
+        {
+          "id": "t1s1-b039",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 25,
+          "charEnd": 35,
+          "answer": "study hard",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 47,
+      "audio": "audio/t1s1/047.mp3",
+      "start": 247.71,
+      "end": 250.03,
+      "text": "And I certainly wouldn't be here without their support.",
+      "blanks": [
+        {
+          "id": "t1s1-b040",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 47,
+          "charEnd": 54,
+          "answer": "support",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 48,
+      "audio": "audio/t1s1/048.mp3",
+      "start": 250.95,
+      "end": 255.55,
+      "text": "I guess I was also immensely fortunate to have good teachers and friends around me.",
+      "blanks": [
+        {
+          "id": "t1s1-b041",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 19,
+          "charEnd": 38,
+          "answer": "immensely fortunate",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 49,
+      "audio": "audio/t1s1/049.mp3",
+      "start": 256.15,
+      "end": 263.49,
+      "text": "At the end of the day, I've always been surrounded by a positive environment conducive to my working hard and pursuing my dreams.",
+      "blanks": [
+        {
+          "id": "t1s1-b042",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 56,
+          "charEnd": 76,
+          "answer": "positive environment",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b043",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 77,
+          "charEnd": 89,
+          "answer": "conducive to",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b044",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 110,
+          "charEnd": 128,
+          "answer": "pursuing my dreams",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 50,
+      "audio": "audio/t1s1/050.mp3",
+      "start": 264.13,
+      "end": 267.73,
+      "text": "Is there any medical branch that you would like to specialize in?",
+      "blanks": [
+        {
+          "id": "t1s1-b045",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 13,
+          "charEnd": 27,
+          "answer": "medical branch",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b046",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 51,
+          "charEnd": 64,
+          "answer": "specialize in",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 51,
+      "audio": "audio/t1s1/051.mp3",
+      "start": 267.73,
+      "end": 269.39,
+      "text": "I haven't decided yet.",
+      "blanks": []
+    },
+    {
+      "index": 52,
+      "audio": "audio/t1s1/052.mp3",
+      "start": 269.95,
+      "end": 271.21,
+      "text": "It's still early days.",
+      "blanks": []
+    },
+    {
+      "index": 53,
+      "audio": "audio/t1s1/053.mp3",
+      "start": 271.95,
+      "end": 275.31,
+      "text": "However, if I had to say, internal medicine.",
+      "blanks": [
+        {
+          "id": "t1s1-b047",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 26,
+          "charEnd": 43,
+          "answer": "internal medicine",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 54,
+      "audio": "audio/t1s1/054.mp3",
+      "start": 276.09,
+      "end": 277.43,
+      "text": "Why internal medicine?",
+      "blanks": []
+    },
+    {
+      "index": 55,
+      "audio": "audio/t1s1/055.mp3",
+      "start": 278.19,
+      "end": 279.25,
+      "text": "I know it's no picnic.",
+      "blanks": []
+    },
+    {
+      "index": 56,
+      "audio": "audio/t1s1/056.mp3",
+      "start": 279.67,
+      "end": 285.91,
+      "text": "But I find it the most intriguing, because it covers so much and ties together so many other specialties.",
+      "blanks": [
+        {
+          "id": "t1s1-b048",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 23,
+          "charEnd": 33,
+          "answer": "intriguing",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b049",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 65,
+          "charEnd": 78,
+          "answer": "ties together",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b050",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 93,
+          "charEnd": 104,
+          "answer": "specialties",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 57,
+      "audio": "audio/t1s1/057.mp3",
+      "start": 286.71,
+      "end": 287.15,
+      "text": "Thank you.",
+      "blanks": []
+    },
+    {
+      "index": 58,
+      "audio": "audio/t1s1/058.mp3",
+      "start": 287.61,
+      "end": 290.85,
+      "text": "Now I'd like to address your academic history and projected grades.",
+      "blanks": [
+        {
+          "id": "t1s1-b051",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 29,
+          "charEnd": 45,
+          "answer": "academic history",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b052",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 50,
+          "charEnd": 66,
+          "answer": "projected grades",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 59,
+      "audio": "audio/t1s1/059.mp3",
+      "start": 290.85,
+      "end": 299.41,
+      "text": "We like to think of ourselves as a prestigious institution with a highly competitive and promising student body.",
+      "blanks": [
+        {
+          "id": "t1s1-b053",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 35,
+          "charEnd": 58,
+          "answer": "prestigious institution",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b054",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 66,
+          "charEnd": 84,
+          "answer": "highly competitive",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b055",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 89,
+          "charEnd": 98,
+          "answer": "promising",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 60,
+      "audio": "audio/t1s1/060.mp3",
+      "start": 300.61,
+      "end": 306.11,
+      "text": "As you know, to get into our programmes, you need at least 85% score in the entrance exam.",
+      "blanks": []
+    },
+    {
+      "index": 61,
+      "audio": "audio/t1s1/061.mp3",
+      "start": 306.93,
+      "end": 308.23,
+      "text": "Do you think you can attain this?",
+      "blanks": []
+    },
+    {
+      "index": 62,
+      "audio": "audio/t1s1/062.mp3",
+      "start": 308.89,
+      "end": 309.83,
+      "text": "I think so.",
+      "blanks": []
+    },
+    {
+      "index": 63,
+      "audio": "audio/t1s1/063.mp3",
+      "start": 309.97,
+      "end": 310.23,
+      "text": "Yes.",
+      "blanks": []
+    },
+    {
+      "index": 64,
+      "audio": "audio/t1s1/064.mp3",
+      "start": 311.03,
+      "end": 314.23,
+      "text": "I'm looking at your school grades now and I'll be honest.",
+      "blanks": []
+    },
+    {
+      "index": 65,
+      "audio": "audio/t1s1/065.mp3",
+      "start": 314.79,
+      "end": 316.83,
+      "text": "It's a bit of a mixed bag.",
+      "blanks": []
+    },
+    {
+      "index": 66,
+      "audio": "audio/t1s1/066.mp3",
+      "start": 316.83,
+      "end": 322.95,
+      "text": "You do get top grades here and there, but you are not very… Shall we say \"consistent\"?",
+      "blanks": [
+        {
+          "id": "t1s1-b056",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 11,
+          "charEnd": 21,
+          "answer": "top grades",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b057",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 22,
+          "charEnd": 36,
+          "answer": "here and there",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b058",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 74,
+          "charEnd": 84,
+          "answer": "consistent",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 67,
+      "audio": "audio/t1s1/067.mp3",
+      "start": 323.95,
+      "end": 333.99,
+      "text": "I see no problem in making you a conditional offer, but consider yourself warned, our entrance exam is, to use your own words, no picnic.",
+      "blanks": [
+        {
+          "id": "t1s1-b059",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 33,
+          "charEnd": 50,
+          "answer": "conditional offer",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b060",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 86,
+          "charEnd": 99,
+          "answer": "entrance exam",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b061",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 127,
+          "charEnd": 136,
+          "answer": "no picnic",
+          "accepted": []
+        }
+      ]
+    }
+  ]
+}

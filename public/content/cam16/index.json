@@ -1,0 +1,149 @@
+{
+  "book": "cam16",
+  "sections": [
+    {
+      "id": "t1s1",
+      "test": 1,
+      "section": 1,
+      "title": "Tiny Engineers",
+      "sentenceCount": 41,
+      "blankCount": 31,
+      "keyPointCount": 10
+    },
+    {
+      "id": "t1s2",
+      "test": 1,
+      "section": 2,
+      "title": "Stevenson's was founded in",
+      "sentenceCount": 36,
+      "blankCount": 32,
+      "keyPointCount": 0
+    },
+    {
+      "id": "t1s3",
+      "test": 1,
+      "section": 3,
+      "title": "Which TWO parts of the introductory stage to their art pr...",
+      "sentenceCount": 38,
+      "blankCount": 31,
+      "keyPointCount": 0
+    },
+    {
+      "id": "t1s4",
+      "test": 1,
+      "section": 4,
+      "title": "Stoicism is still relevant today because of its [31]... a...",
+      "sentenceCount": 31,
+      "blankCount": 41,
+      "keyPointCount": 10
+    },
+    {
+      "id": "t2s1",
+      "test": 2,
+      "section": 1,
+      "title": "Requirements",
+      "sentenceCount": 37,
+      "blankCount": 34,
+      "keyPointCount": 10
+    },
+    {
+      "id": "t2s2",
+      "test": 2,
+      "section": 2,
+      "title": "Dartfield House school used to be",
+      "sentenceCount": 38,
+      "blankCount": 35,
+      "keyPointCount": 0
+    },
+    {
+      "id": "t2s3",
+      "test": 2,
+      "section": 3,
+      "title": "Luke read that one reason why we often forget dreams is that",
+      "sentenceCount": 35,
+      "blankCount": 32,
+      "keyPointCount": 6
+    },
+    {
+      "id": "t2s4",
+      "test": 2,
+      "section": 4,
+      "title": "Experiment on uni students",
+      "sentenceCount": 37,
+      "blankCount": 39,
+      "keyPointCount": 10
+    },
+    {
+      "id": "t3s1",
+      "test": 3,
+      "section": 1,
+      "title": "Level 5",
+      "sentenceCount": 30,
+      "blankCount": 35,
+      "keyPointCount": 10
+    },
+    {
+      "id": "t3s2",
+      "test": 3,
+      "section": 2,
+      "title": "According to Megan, what are the TWO main advantages of w...",
+      "sentenceCount": 32,
+      "blankCount": 30,
+      "keyPointCount": 0
+    },
+    {
+      "id": "t3s3",
+      "test": 3,
+      "section": 3,
+      "title": "Which TWO points does Adam make about his experiment on a...",
+      "sentenceCount": 34,
+      "blankCount": 33,
+      "keyPointCount": 0
+    },
+    {
+      "id": "t3s4",
+      "test": 3,
+      "section": 4,
+      "title": "Interest",
+      "sentenceCount": 29,
+      "blankCount": 39,
+      "keyPointCount": 10
+    },
+    {
+      "id": "t4s1",
+      "test": 4,
+      "section": 1,
+      "title": "Granary Cottage",
+      "sentenceCount": 41,
+      "blankCount": 32,
+      "keyPointCount": 10
+    },
+    {
+      "id": "t4s2",
+      "test": 4,
+      "section": 2,
+      "title": "A survey found people's main concern about traffic was",
+      "sentenceCount": 28,
+      "blankCount": 29,
+      "keyPointCount": 0
+    },
+    {
+      "id": "t4s3",
+      "test": 4,
+      "section": 3,
+      "title": "Which TWO benefits of city bike-sharing schemes do the st...",
+      "sentenceCount": 38,
+      "blankCount": 30,
+      "keyPointCount": 0
+    },
+    {
+      "id": "t4s4",
+      "test": 4,
+      "section": 4,
+      "title": "1507 – Portuguese ships transporting [31]... stopped at i...",
+      "sentenceCount": 35,
+      "blankCount": 41,
+      "keyPointCount": 10
+    }
+  ]
+}

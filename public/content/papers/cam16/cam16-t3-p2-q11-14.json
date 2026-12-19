@@ -1,0 +1,123 @@
+{
+  "id": "cam16-t3-p2-q11-14",
+  "bookId": "cam16",
+  "bookNumber": 16,
+  "test": 3,
+  "part": 2,
+  "firstQuestion": 11,
+  "lastQuestion": 14,
+  "audio": "cam16/audio/cam16-t3-p2.mp3",
+  "durationSec": 408.45,
+  "blocks": [
+    {
+      "kind": "choice",
+      "firstQuestion": 11,
+      "lastQuestion": 14,
+      "instruction": "Choose TWO letters, A–E.",
+      "questions": [
+        {
+          "numbers": [
+            11,
+            12
+          ],
+          "selectCount": 2,
+          "prompt": "According to Megan, what are the TWO main advantages of working in agriculture and horticulture?",
+          "options": [
+            {
+              "key": "A",
+              "text": "the active lifestyle"
+            },
+            {
+              "key": "B",
+              "text": "the above-average salaries"
+            },
+            {
+              "key": "C",
+              "text": "the flexible working opportunities"
+            },
+            {
+              "key": "D",
+              "text": "the opportunities for overseas travel"
+            },
+            {
+              "key": "E",
+              "text": "the chance to be in a natural environment"
+            }
+          ],
+          "answers": [
+            "A",
+            "C"
+          ],
+          "clipStart": 71.18,
+          "clipEnd": 106.47,
+          "transcript": "opportunities for those who don't want to be stuck with a 40-hour week, but need to juggle work [C] ... health benefits, especially in jobs where you're not sitting all day [A]",
+          "trapDetail": "'not stuck with 40h / juggle work' = flexible working (C); 'not sitting all day / health benefits' = active lifestyle (A).",
+          "distractors": [],
+          "clips": [
+            {
+              "label": "答案 C",
+              "start": 71.18,
+              "end": 86.32
+            },
+            {
+              "label": "答案 A",
+              "start": 96.33,
+              "end": 106.47
+            }
+          ]
+        },
+        {
+          "numbers": [
+            13,
+            14
+          ],
+          "selectCount": 2,
+          "prompt": "Which TWO of the following are likely to be disadvantages for people working outdoors?",
+          "options": [
+            {
+              "key": "A",
+              "text": "the increasing risk of accidents"
+            },
+            {
+              "key": "B",
+              "text": "being in a very quiet location"
+            },
+            {
+              "key": "C",
+              "text": "difficult weather conditions at times"
+            },
+            {
+              "key": "D",
+              "text": "the cost of housing"
+            },
+            {
+              "key": "E",
+              "text": "the level of physical fitness required"
+            }
+          ],
+          "answers": [
+            "B",
+            "C"
+          ],
+          "clipStart": 128.46,
+          "clipEnd": 161.72,
+          "transcript": "extremely unpleasant when it's cold and windy [C] ... surrounded by lots of people, these jobs are probably not for you – they're often in pretty remote areas [B]",
+          "trapDetail": "'cold and windy' = difficult weather conditions (C); 'pretty remote areas' = being in very quiet location (B).",
+          "distractors": [],
+          "clips": [
+            {
+              "label": "答案 C",
+              "start": 128.46,
+              "end": 134.38
+            },
+            {
+              "label": "答案 B",
+              "start": 150.84,
+              "end": 161.72
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

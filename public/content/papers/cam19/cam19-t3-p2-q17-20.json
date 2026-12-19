@@ -1,0 +1,124 @@
+{
+  "id": "cam19-t3-p2-q17-20",
+  "bookId": "cam19",
+  "bookNumber": 19,
+  "test": 3,
+  "part": 2,
+  "firstQuestion": 17,
+  "lastQuestion": 20,
+  "audio": "cam19/audio/cam19-t3-p2.mp3",
+  "durationSec": 371.8,
+  "blocks": [
+    {
+      "kind": "choice",
+      "firstQuestion": 17,
+      "lastQuestion": 20,
+      "instruction": "Choose TWO letters, A–E.",
+      "questions": [
+        {
+          "numbers": [
+            17,
+            18
+          ],
+          "selectCount": 2,
+          "prompt": "Which TWO reasons does the speaker give for recommending Alive and Kicking?",
+          "options": [
+            {
+              "key": "A",
+              "text": "It will appeal to both boys and girls."
+            },
+            {
+              "key": "B",
+              "text": "The author is well known."
+            },
+            {
+              "key": "C",
+              "text": "It has colourful illustrations."
+            },
+            {
+              "key": "D",
+              "text": "It is funny."
+            },
+            {
+              "key": "E",
+              "text": "It deals with an important topic."
+            }
+          ],
+          "answers": [
+            "D",
+            "E"
+          ],
+          "clipStart": 260.44,
+          "clipEnd": 275.9,
+          "transcript": "made me cry with laughter [D] ... It deals with the serious issue of immigration [E]",
+          "trapDetail": "'cry with laughter' = funny (D); 'serious issue of immigration' = important topic (E).",
+          "distractors": [],
+          "clips": [
+            {
+              "label": "答案 D",
+              "start": 260.44,
+              "end": 275.9
+            },
+            {
+              "label": "答案 E",
+              "start": 260.44,
+              "end": 275.9
+            }
+          ]
+        },
+        {
+          "numbers": [
+            19,
+            20
+          ],
+          "selectCount": 2,
+          "prompt": "Which TWO pieces of advice does the speaker give to parents about reading?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Encourage children to write down new vocabulary."
+            },
+            {
+              "key": "B",
+              "text": "Allow children to listen to audio books."
+            },
+            {
+              "key": "C",
+              "text": "Get recommendations from librarians."
+            },
+            {
+              "key": "D",
+              "text": "Give children a choice about what they read."
+            },
+            {
+              "key": "E",
+              "text": "Only read aloud to children until they can read independently."
+            }
+          ],
+          "answers": [
+            "B",
+            "C"
+          ],
+          "clipStart": 323.42,
+          "clipEnd": 353.87,
+          "transcript": "let them listen to audio books [B] ... Librarians should be able to help you with this [C]",
+          "trapDetail": "'listen to audio books' (B); 'librarians can help' (C).",
+          "distractors": [],
+          "clips": [
+            {
+              "label": "答案 B",
+              "start": 323.42,
+              "end": 333.06
+            },
+            {
+              "label": "答案 C",
+              "start": 351.55,
+              "end": 353.87
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "audioStartSec": 226.38
+}

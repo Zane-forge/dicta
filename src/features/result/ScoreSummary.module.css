@@ -1,0 +1,26 @@
+.summary {
+  display: flex;
+  justify-content: center;
+  gap: clamp(1.5rem, 6vw, 5rem);
+}
+
+.figure {
+  text-align: center;
+}
+
+.number,
+.label {
+  margin: 0;
+}
+
+.number {
+  font-size: var(--font-title);
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+}
+
+.label {
+  margin-top: var(--space-xs);
+  color: var(--text-secondary);
+  font-size: var(--font-meta);
+}

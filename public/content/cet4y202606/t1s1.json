@@ -1,0 +1,481 @@
+{
+  "id": "t1s1",
+  "test": 1,
+  "section": 1,
+  "title": "Section A · 短篇新闻",
+  "sentences": [
+    {
+      "index": 0,
+      "audio": "audio/t1s1/000.mp3",
+      "start": 2.25,
+      "end": 11.21,
+      "text": "A man was left with a $1,000 bill, after his 6-year-old son ordered a virtual buffet of food from several restaurants last weekend.",
+      "blanks": [
+        {
+          "id": "t1s1-b001",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 118,
+          "charEnd": 130,
+          "answer": "last weekend",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "audio": "audio/t1s1/001.mp3",
+      "start": 12.07,
+      "end": 19.59,
+      "text": "This led to a string of unexpected deliveries, and maybe a starring role in an advertisement campaign.",
+      "blanks": [
+        {
+          "id": "t1s1-b002",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 24,
+          "charEnd": 45,
+          "answer": "unexpected deliveries",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b003",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 79,
+          "charEnd": 101,
+          "answer": "advertisement campaign",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "audio": "audio/t1s1/002.mp3",
+      "start": 20.73,
+      "end": 29.67,
+      "text": "Keith Stonehouse said the food piled up quickly at his home Saturday night, after he let his son use his cell phone to play a game before bed.",
+      "blanks": [
+        {
+          "id": "t1s1-b004",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 31,
+          "charEnd": 39,
+          "answer": "piled up",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b005",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 105,
+          "charEnd": 115,
+          "answer": "cell phone",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "audio": "audio/t1s1/003.mp3",
+      "start": 30.43,
+      "end": 38.79,
+      "text": "He said the youngster instead used his father's online food ordering account to order food from one restaurant after another.",
+      "blanks": [
+        {
+          "id": "t1s1-b006",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 80,
+          "charEnd": 90,
+          "answer": "order food",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "audio": "audio/t1s1/004.mp3",
+      "start": 38.79,
+      "end": 49.51,
+      "text": "The boy's mother, Christine Stonehouse, said that the online food app has reached out to the family and offered them a $1,000 gift card.",
+      "blanks": []
+    },
+    {
+      "index": 5,
+      "audio": "audio/t1s1/005.mp3",
+      "start": 50.45,
+      "end": 56.57,
+      "text": "The company also is considering using the family in an online promotional campaign.",
+      "blanks": [
+        {
+          "id": "t1s1-b007",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 62,
+          "charEnd": 82,
+          "answer": "promotional campaign",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "audio": "audio/t1s1/006.mp3",
+      "start": 57.61,
+      "end": 60.85,
+      "text": "Most of the food went into the family's refrigerators.",
+      "blanks": []
+    },
+    {
+      "index": 7,
+      "audio": "audio/t1s1/007.mp3",
+      "start": 61.33,
+      "end": 64.51,
+      "text": "They also invited some neighbors over to eat some of it.",
+      "blanks": []
+    },
+    {
+      "index": 8,
+      "audio": "audio/t1s1/008.mp3",
+      "start": 64.51,
+      "end": 67.73,
+      "text": "The father is planning to change his password.",
+      "blanks": [
+        {
+          "id": "t1s1-b008",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 26,
+          "charEnd": 45,
+          "answer": "change his password",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "audio": "audio/t1s1/009.mp3",
+      "start": 117.79,
+      "end": 122.49,
+      "text": "Animal behaviour experts looked at more than 100 research papers.",
+      "blanks": [
+        {
+          "id": "t1s1-b009",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 49,
+          "charEnd": 64,
+          "answer": "research papers",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "audio": "audio/t1s1/010.mp3",
+      "start": 124.51,
+      "end": 128.93,
+      "text": "They examined how visitors affected the behaviour of more than 250 species in zoos.",
+      "blanks": [
+        {
+          "id": "t1s1-b010",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 40,
+          "charEnd": 49,
+          "answer": "behaviour",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b011",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 67,
+          "charEnd": 74,
+          "answer": "species",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "audio": "audio/t1s1/011.mp3",
+      "start": 129.71,
+      "end": 134.89,
+      "text": "They found that elephants socialised more with each other during public feeding times.",
+      "blanks": []
+    },
+    {
+      "index": 12,
+      "audio": "audio/t1s1/012.mp3",
+      "start": 135.79,
+      "end": 141.41,
+      "text": "After public feeding times, they were more likely to search for food and less likely to be inactive.",
+      "blanks": [
+        {
+          "id": "t1s1-b012",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 53,
+          "charEnd": 68,
+          "answer": "search for food",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "audio": "audio/t1s1/013.mp3",
+      "start": 142.53,
+      "end": 149.51,
+      "text": "In the presence of many visitors, elephants were less likely to use repetitive behaviours which often indicate boredom.",
+      "blanks": [
+        {
+          "id": "t1s1-b013",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 68,
+          "charEnd": 89,
+          "answer": "repetitive behaviours",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b014",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 102,
+          "charEnd": 118,
+          "answer": "indicate boredom",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "audio": "audio/t1s1/014.mp3",
+      "start": 149.51,
+      "end": 159.91,
+      "text": "Visitors had a similar effect on some other species too, including polar bears, certain jungle cats and black-tailed plain dogs.",
+      "blanks": []
+    },
+    {
+      "index": 15,
+      "audio": "audio/t1s1/015.mp3",
+      "start": 161.03,
+      "end": 167.63,
+      "text": "Some animal species have been born and raised in zoos, and so have likely become used to the presence of humans.",
+      "blanks": [
+        {
+          "id": "t1s1-b015",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 30,
+          "charEnd": 45,
+          "answer": "born and raised",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b016",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 74,
+          "charEnd": 88,
+          "answer": "become used to",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "audio": "audio/t1s1/016.mp3",
+      "start": 168.57,
+      "end": 182.81,
+      "text": "Zoo visitors are often aspects of a zoo animal's environment that animals cannot control, and as such can be stressful, although some species appear to show good adaptability to the changing conditions of visitors.",
+      "blanks": []
+    },
+    {
+      "index": 17,
+      "audio": "audio/t1s1/017.mp3",
+      "start": 235.53,
+      "end": 239.57,
+      "text": "Denver is suspending its popular electric bike incentive program.",
+      "blanks": [
+        {
+          "id": "t1s1-b017",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 33,
+          "charEnd": 46,
+          "answer": "electric bike",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b018",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 47,
+          "charEnd": 64,
+          "answer": "incentive program",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "audio": "audio/t1s1/018.mp3",
+      "start": 240.39,
+      "end": 242.29,
+      "text": "The program was launched in April.",
+      "blanks": []
+    },
+    {
+      "index": 19,
+      "audio": "audio/t1s1/019.mp3",
+      "start": 242.29,
+      "end": 252.29,
+      "text": "It allowed Denver residents to apply for $400 in government funds before buying an electric bike from a participating shop.",
+      "blanks": [
+        {
+          "id": "t1s1-b019",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 49,
+          "charEnd": 65,
+          "answer": "government funds",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "audio": "audio/t1s1/020.mp3",
+      "start": 253.39,
+      "end": 259.45,
+      "text": "Residents who met certain income qualifications could qualify for $1,200.",
+      "blanks": [
+        {
+          "id": "t1s1-b020",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 26,
+          "charEnd": 47,
+          "answer": "income qualifications",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b021",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 54,
+          "charEnd": 65,
+          "answer": "qualify for",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "audio": "audio/t1s1/021.mp3",
+      "start": 260.59,
+      "end": 266.39,
+      "text": "More than 3,000 Denver residents applied for incentives within the first 3 weeks.",
+      "blanks": []
+    },
+    {
+      "index": 22,
+      "audio": "audio/t1s1/022.mp3",
+      "start": 266.39,
+      "end": 271.77,
+      "text": "The city then changed the program to limit the number of applications each month.",
+      "blanks": [
+        {
+          "id": "t1s1-b022",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 57,
+          "charEnd": 69,
+          "answer": "applications",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "audio": "audio/t1s1/023.mp3",
+      "start": 272.43,
+      "end": 275.09,
+      "text": "On Monday, the city announced the pause.",
+      "blanks": []
+    },
+    {
+      "index": 24,
+      "audio": "audio/t1s1/024.mp3",
+      "start": 276.97,
+      "end": 284.33,
+      "text": "\"We're honored to be a part of transforming the way Denver wants to move around,\" said Grace Rink, Denver's chief climate officer.",
+      "blanks": []
+    },
+    {
+      "index": 25,
+      "audio": "audio/t1s1/025.mp3",
+      "start": 284.87,
+      "end": 288.55,
+      "text": "\"We exhausted three years' worth of funding in six months.",
+      "blanks": []
+    },
+    {
+      "index": 26,
+      "audio": "audio/t1s1/026.mp3",
+      "start": 289.37,
+      "end": 299.97,
+      "text": "The city said the program has put 4,400 electric bikes on the streets of Denver and invested $8.6 million into the local economy.",
+      "blanks": []
+    },
+    {
+      "index": 27,
+      "audio": "audio/t1s1/027.mp3",
+      "start": 300.85,
+      "end": 309.87,
+      "text": "The city has provided 2,200 incentives to lower-income residents that represent 68% of the program funding.",
+      "blanks": []
+    },
+    {
+      "index": 28,
+      "audio": "audio/t1s1/028.mp3",
+      "start": 310.73,
+      "end": 314.89,
+      "text": "The city expects to resume the program early next year.",
+      "blanks": [
+        {
+          "id": "t1s1-b023",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 20,
+          "charEnd": 38,
+          "answer": "resume the program",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "audio": "audio/t1s1/029.mp3",
+      "start": 315.51,
+      "end": 322.39,
+      "text": "It also plans design changes to make participation easier and increase access to the program.",
+      "blanks": [
+        {
+          "id": "t1s1-b024",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 62,
+          "charEnd": 77,
+          "answer": "increase access",
+          "accepted": []
+        }
+      ]
+    }
+  ]
+}

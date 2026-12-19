@@ -1,0 +1,115 @@
+{
+  "id": "cam18-t3-p3-q25-30",
+  "bookId": "cam18",
+  "bookNumber": 18,
+  "test": 3,
+  "part": 3,
+  "firstQuestion": 25,
+  "lastQuestion": 30,
+  "audio": "cam18/audio/cam18-t3-p3.mp3",
+  "durationSec": 355.22,
+  "blocks": [
+    {
+      "kind": "matching",
+      "firstQuestion": 25,
+      "lastQuestion": 30,
+      "instruction": "Choose SIX answers from the box and write the correct letter, A–G, next to Questions 25–30.",
+      "boxTitle": "Comments",
+      "allowReuse": false,
+      "options": [
+        {
+          "key": "A",
+          "text": "These jobs are likely to be at risk."
+        },
+        {
+          "key": "B",
+          "text": "Their role has become more interesting in recent years."
+        },
+        {
+          "key": "C",
+          "text": "The number of people working in this sector has fallen dramatically."
+        },
+        {
+          "key": "D",
+          "text": "This job will require more qualifications."
+        },
+        {
+          "key": "E",
+          "text": "Higher disposable income has led to a huge increase in jobs."
+        },
+        {
+          "key": "F",
+          "text": "There is likely to be a significant rise in demand for this service."
+        },
+        {
+          "key": "G",
+          "text": "Both employment and productivity have risen."
+        }
+      ],
+      "questions": [
+        {
+          "number": 25,
+          "prompt": "Accountants",
+          "answer": "G",
+          "clipStart": 197.16,
+          "clipEnd": 207.64,
+          "transcript": "more of them than ever. They're still really in demand and have become far more efficient",
+          "trapDetail": "'more than ever and far more efficient' = 'Both employment and productivity have risen' (G).",
+          "distractors": []
+        },
+        {
+          "number": 26,
+          "prompt": "Hairdressers",
+          "answer": "E",
+          "clipStart": 227.74,
+          "clipEnd": 234.54,
+          "transcript": "people's earning power has gone up so they can afford to spend more on personal services",
+          "trapDetail": "'earning power gone up so spend more' = 'Higher disposable income has led to huge increase' (E).",
+          "distractors": []
+        },
+        {
+          "number": 27,
+          "prompt": "Administrative staff",
+          "answer": "B",
+          "clipStart": 254.52,
+          "clipEnd": 260.72,
+          "transcript": "Really boring compared to these days, when they're given much more responsibility and higher status",
+          "trapDetail": "'more responsibility and status vs boring past' = 'role has become more interesting' (B).",
+          "distractors": []
+        },
+        {
+          "number": 28,
+          "prompt": "Agricultural workers",
+          "answer": "C",
+          "clipStart": 276.96,
+          "clipEnd": 283.26,
+          "transcript": "I'd have assumed it would be more than 50%. Now it's less than 0.2%",
+          "trapDetail": "'dropped from 50% to less than 0.2%' = 'fallen dramatically' (C).",
+          "distractors": []
+        },
+        {
+          "number": 29,
+          "prompt": "Care workers",
+          "answer": "F",
+          "clipStart": 290.6,
+          "clipEnd": 294.0,
+          "transcript": "now of course this sector will see huge growth",
+          "trapDetail": "'see huge growth' = 'significant rise in demand for this service' (F).",
+          "distractors": []
+        },
+        {
+          "number": 30,
+          "prompt": "Bank clerks",
+          "answer": "A",
+          "clipStart": 304.55,
+          "clipEnd": 309.71,
+          "transcript": "technology will certainly make most of the jobs they do now redundant",
+          "trapDetail": "'jobs redundant' = 'jobs are likely to be at risk' (A).",
+          "distractors": []
+        }
+      ],
+      "leadPrompt": "What comment do the students make about each of the following jobs?"
+    }
+  ],
+  "audioStartSec": 179.17
+}

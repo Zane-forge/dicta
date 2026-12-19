@@ -1,0 +1,420 @@
+{
+  "id": "cet4y202506-t2-p2-q8-15",
+  "bookId": "cet4y202506",
+  "bookNumber": 202506,
+  "exam": "cet4",
+  "year": 2025,
+  "month": 6,
+  "variant": 2,
+  "materialType": "conversation",
+  "test": 2,
+  "part": 2,
+  "firstQuestion": 8,
+  "lastQuestion": 15,
+  "audio": "cet4y202506/audio/cet4y202506-t2-p2.mp3",
+  "durationSec": 375.9,
+  "blocks": [
+    {
+      "kind": "choice",
+      "firstQuestion": 8,
+      "lastQuestion": 11,
+      "instruction": "Conversation 1 · Questions 8–11",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 0,
+        "end": 182.85
+      },
+      "questions": [
+        {
+          "numbers": [
+            8
+          ],
+          "selectCount": 1,
+          "prompt": "What has the woman been thinking of doing next semester?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Sharing her room with friends."
+            },
+            {
+              "key": "B",
+              "text": "Cutting down her living expenses."
+            },
+            {
+              "key": "C",
+              "text": "Living off campus."
+            },
+            {
+              "key": "D",
+              "text": "Moving to the city center."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 1.08,
+          "clipEnd": 5.51,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 1.08,
+              "end": 5.51
+            }
+          ],
+          "transcript": "I've been thinking about moving off campus next semester.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202506",
+              "sectionId": "t2s2",
+              "sentenceIndex": 0
+            }
+          ]
+        },
+        {
+          "numbers": [
+            9
+          ],
+          "selectCount": 1,
+          "prompt": "What does the man suggest the woman take into consideration?",
+          "options": [
+            {
+              "key": "A",
+              "text": "The facilities available."
+            },
+            {
+              "key": "B",
+              "text": "Various costs involved."
+            },
+            {
+              "key": "C",
+              "text": "Changes in living conditions."
+            },
+            {
+              "key": "D",
+              "text": "The distance to her home."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 26.42,
+          "clipEnd": 39.15,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 26.42,
+              "end": 39.15
+            }
+          ],
+          "transcript": "Have you factored those in?",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202506",
+              "sectionId": "t2s2",
+              "sentenceIndex": 9
+            }
+          ]
+        },
+        {
+          "numbers": [
+            10
+          ],
+          "selectCount": 1,
+          "prompt": "What does the woman say she did during high school?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Went through much trouble."
+            },
+            {
+              "key": "B",
+              "text": "Commuted to save money."
+            },
+            {
+              "key": "C",
+              "text": "Studied on the bus."
+            },
+            {
+              "key": "D",
+              "text": "Lived on campus."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 54.26,
+          "clipEnd": 69.79,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 54.26,
+              "end": 69.79
+            }
+          ],
+          "transcript": "After all, I did that during high school and my commute was even longer then.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202506",
+              "sectionId": "t2s2",
+              "sentenceIndex": 15
+            }
+          ]
+        },
+        {
+          "numbers": [
+            11
+          ],
+          "selectCount": 1,
+          "prompt": "What does the man say he'll do at the end of the conversation?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Discuss the matter with the woman's mother."
+            },
+            {
+              "key": "B",
+              "text": "Make a decision within a few days."
+            },
+            {
+              "key": "C",
+              "text": "Try his best to persuade his wife."
+            },
+            {
+              "key": "D",
+              "text": "Weigh the benefits against the disadvantages."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 88.86,
+          "clipEnd": 97.93,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 88.86,
+              "end": 97.93
+            }
+          ],
+          "transcript": "I'm not convinced that the benefits are greater than the disadvantages, but I'll discuss this with your mother.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202506",
+              "sectionId": "t2s2",
+              "sentenceIndex": 22
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "firstQuestion": 12,
+      "lastQuestion": 15,
+      "instruction": "Conversation 2 · Questions 12–15",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 182.85,
+        "end": 375.9
+      },
+      "questions": [
+        {
+          "numbers": [
+            12
+          ],
+          "selectCount": 1,
+          "prompt": "What is the woman doing?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Interviewing the man."
+            },
+            {
+              "key": "B",
+              "text": "Looking for Lawrence."
+            },
+            {
+              "key": "C",
+              "text": "Choosing a present for her nephew."
+            },
+            {
+              "key": "D",
+              "text": "Helping the man with his shopping."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 184.24,
+          "clipEnd": 188.75,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 184.24,
+              "end": 188.75
+            }
+          ],
+          "transcript": "I'm looking for a present for my nephew, Lawrence.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202506",
+              "sectionId": "t2s2",
+              "sentenceIndex": 24
+            }
+          ]
+        },
+        {
+          "numbers": [
+            13
+          ],
+          "selectCount": 1,
+          "prompt": "How does the man describe Bobo Man, the action figure?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Quite educational."
+            },
+            {
+              "key": "B",
+              "text": "Incredibly popular."
+            },
+            {
+              "key": "C",
+              "text": "Driven by batteries."
+            },
+            {
+              "key": "D",
+              "text": "Obviously childish."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 194.46,
+          "clipEnd": 207.39,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 194.46,
+              "end": 207.39
+            }
+          ],
+          "transcript": "It's called Bobo Man, and it's incredibly popular.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202506",
+              "sectionId": "t2s2",
+              "sentenceIndex": 31
+            }
+          ]
+        },
+        {
+          "numbers": [
+            14
+          ],
+          "selectCount": 1,
+          "prompt": "What kind of game does the woman think would be good for Lawrence?",
+          "options": [
+            {
+              "key": "A",
+              "text": "One he loves for helping exercise his mind."
+            },
+            {
+              "key": "B",
+              "text": "One he can play together with his sister."
+            },
+            {
+              "key": "C",
+              "text": "One he finds interesting and challenging."
+            },
+            {
+              "key": "D",
+              "text": "One he can play either alone or in a group."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 239.4,
+          "clipEnd": 253.91,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 239.4,
+              "end": 253.91
+            }
+          ],
+          "transcript": "Lawrence has a sister who is slightly older, so maybe a game that they can play together would be good.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202506",
+              "sectionId": "t2s2",
+              "sentenceIndex": 45
+            }
+          ]
+        },
+        {
+          "numbers": [
+            15
+          ],
+          "selectCount": 1,
+          "prompt": "What do we learn from the conversation about the game Battleships?",
+          "options": [
+            {
+              "key": "A",
+              "text": "It has been enjoyed by kids for decades."
+            },
+            {
+              "key": "B",
+              "text": "It always reminds people of times of war."
+            },
+            {
+              "key": "C",
+              "text": "It has been played both indoors and outdoors."
+            },
+            {
+              "key": "D",
+              "text": "It distinguishes itself as one of the oldest games."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 262.3,
+          "clipEnd": 274.19,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 262.3,
+              "end": 274.19
+            }
+          ],
+          "transcript": "Some games just never get old.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202506",
+              "sectionId": "t2s2",
+              "sentenceIndex": 54
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "id": "cam19-t4-p2-q11-14",
+  "bookId": "cam19",
+  "bookNumber": 19,
+  "test": 4,
+  "part": 2,
+  "firstQuestion": 11,
+  "lastQuestion": 14,
+  "audio": "cam19/audio/cam19-t4-p2.mp3",
+  "durationSec": 389.09,
+  "blocks": [
+    {
+      "kind": "choice",
+      "firstQuestion": 11,
+      "lastQuestion": 14,
+      "instruction": "Choose TWO letters, A–E.",
+      "questions": [
+        {
+          "numbers": [
+            11,
+            12
+          ],
+          "selectCount": 2,
+          "prompt": "Which TWO problems with some training programmes for new runners does Liz mention?",
+          "options": [
+            {
+              "key": "A",
+              "text": "There is a risk of serious injury."
+            },
+            {
+              "key": "B",
+              "text": "They are unsuitable for certain age groups."
+            },
+            {
+              "key": "C",
+              "text": "They are unsuitable for people with health issues."
+            },
+            {
+              "key": "D",
+              "text": "It is difficult to stay motivated."
+            },
+            {
+              "key": "E",
+              "text": "There is a lack of individual support."
+            }
+          ],
+          "answers": [
+            "C",
+            "E"
+          ],
+          "clipStart": 78.51,
+          "clipEnd": 100.39,
+          "transcript": "especially if you suffer from something like a heart condition or asthma [C] ... if you have any specific questions related to your needs, there's no one to provide any answers [E]",
+          "trapDetail": "'heart condition or asthma' = health issues (C); 'no one to provide answers to specific needs' = lack of individual support (E).",
+          "distractors": [],
+          "clips": [
+            {
+              "label": "答案 C",
+              "start": 78.51,
+              "end": 90.35
+            },
+            {
+              "label": "答案 E",
+              "start": 90.73,
+              "end": 100.39
+            }
+          ]
+        },
+        {
+          "numbers": [
+            13,
+            14
+          ],
+          "selectCount": 2,
+          "prompt": "Which TWO tips does Liz recommend for new runners?",
+          "options": [
+            {
+              "key": "A",
+              "text": "doing two runs a week"
+            },
+            {
+              "key": "B",
+              "text": "running in the evening"
+            },
+            {
+              "key": "C",
+              "text": "going on runs with a friend"
+            },
+            {
+              "key": "D",
+              "text": "listening to music during runs"
+            },
+            {
+              "key": "E",
+              "text": "running very slowly"
+            }
+          ],
+          "answers": [
+            "A",
+            "D"
+          ],
+          "clipStart": 145.7,
+          "clipEnd": 226.14,
+          "transcript": "twice a week is enough to begin with [A] ... Listening to music can be very helpful- it takes your mind off things [D]",
+          "trapDetail": "'twice a week' = two runs a week (A); 'listening to music' (D).",
+          "distractors": [],
+          "clips": [
+            {
+              "label": "答案 A",
+              "start": 145.7,
+              "end": 157.64
+            },
+            {
+              "label": "答案 D",
+              "start": 204.96,
+              "end": 226.14
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

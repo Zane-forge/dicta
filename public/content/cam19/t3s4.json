@@ -1,0 +1,615 @@
+{
+  "id": "t3s4",
+  "test": 3,
+  "section": 4,
+  "title": "Where microplastics come from",
+  "sentences": [
+    {
+      "index": 0,
+      "audio": "audio/t3s4/000.mp3",
+      "start": 72.17,
+      "end": 77.51,
+      "text": "In today's lecture, I'm going to be talking about microplastics.",
+      "blanks": []
+    },
+    {
+      "index": 1,
+      "audio": "audio/t3s4/001.mp3",
+      "start": 77.51,
+      "end": 84.38,
+      "text": "Microplastics are tiny pieces of plastic smaller than five millimetres in size.",
+      "blanks": []
+    },
+    {
+      "index": 2,
+      "audio": "audio/t3s4/002.mp3",
+      "start": 84.38,
+      "end": 93.08,
+      "text": "Recently there's been a greater awareness that there are large quantities of plastic waste – big and small – in the environment.",
+      "blanks": [
+        {
+          "id": "t3s4-b001",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 57,
+          "charEnd": 73,
+          "answer": "large quantities",
+          "accepted": []
+        },
+        {
+          "id": "t3s4-b002",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 77,
+          "charEnd": 90,
+          "answer": "plastic waste",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "audio": "audio/t3s4/003.mp3",
+      "start": 93.08,
+      "end": 107.03,
+      "text": "The amount of plastic waste in the oceans has received widespread attention, but far less is known about the effects of microplastics in freshwater and particularly in soil.",
+      "blanks": [
+        {
+          "id": "t3s4-b003",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 46,
+          "charEnd": 75,
+          "answer": "received widespread attention",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "audio": "audio/t3s4/004.mp3",
+      "start": 107.03,
+      "end": 113.26,
+      "text": "Microplastics can enter the environment via a number of different sources.",
+      "blanks": []
+    },
+    {
+      "index": 5,
+      "audio": "audio/t3s4/005.mp3",
+      "start": 113.26,
+      "end": 124.44,
+      "text": "Threads and microfibres detach from synthetic clothing every time they're put in a washing machine, and these find their way into the water system.",
+      "blanks": [
+        {
+          "id": "t3s4-b004",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 24,
+          "charEnd": 35,
+          "answer": "detach from",
+          "accepted": []
+        },
+        {
+          "id": "t3s4-b005",
+          "kind": "keypoint",
+          "questionNo": 31,
+          "charStart": 46,
+          "charEnd": 54,
+          "answer": "clothing",
+          "accepted": [
+            "clothes"
+          ]
+        },
+        {
+          "id": "t3s4-b006",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 83,
+          "charEnd": 98,
+          "answer": "washing machine",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "audio": "audio/t3s4/006.mp3",
+      "start": 124.44,
+      "end": 135.57,
+      "text": "Other sources include big pieces of plastic waste that are already in the environment, and these break down into microscopic particles over a period of time.",
+      "blanks": [
+        {
+          "id": "t3s4-b007",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 97,
+          "charEnd": 107,
+          "answer": "break down",
+          "accepted": []
+        },
+        {
+          "id": "t3s4-b008",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 113,
+          "charEnd": 134,
+          "answer": "microscopic particles",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "audio": "audio/t3s4/007.mp3",
+      "start": 135.57,
+      "end": 148.76,
+      "text": "On a larger scale, factory waste is another route, as are tyres which wear down as cars, lorries and so on travel along road surfaces.",
+      "blanks": [
+        {
+          "id": "t3s4-b009",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 19,
+          "charEnd": 32,
+          "answer": "factory waste",
+          "accepted": []
+        },
+        {
+          "id": "t3s4-b010",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 70,
+          "charEnd": 79,
+          "answer": "wear down",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "audio": "audio/t3s4/008.mp3",
+      "start": 148.76,
+      "end": 157.34,
+      "text": "We already understand some of the impacts of microplastics from studies involving fish and other animals.",
+      "blanks": []
+    },
+    {
+      "index": 9,
+      "audio": "audio/t3s4/009.mp3",
+      "start": 157.34,
+      "end": 175.31,
+      "text": "There is evidence that microplastics harm small creatures in a variety of ways, such as by damaging their mouths,, or by impairing their ability to feed, for example when microplastics get lodged in their digestive system.",
+      "blanks": [
+        {
+          "id": "t3s4-b011",
+          "kind": "keypoint",
+          "questionNo": 32,
+          "charStart": 106,
+          "charEnd": 112,
+          "answer": "mouths",
+          "accepted": [
+            "mouth"
+          ]
+        },
+        {
+          "id": "t3s4-b012",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 205,
+          "charEnd": 221,
+          "answer": "digestive system",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "audio": "audio/t3s4/010.mp3",
+      "start": 175.31,
+      "end": 189.41,
+      "text": "Surprisingly perhaps, it is likely that humans consume microplastics, as these have been detected in a wide range of food and drink products, including bottled water, as well as in water that comes direct from the tap.",
+      "blanks": [
+        {
+          "id": "t3s4-b013",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 89,
+          "charEnd": 97,
+          "answer": "detected",
+          "accepted": []
+        },
+        {
+          "id": "t3s4-b014",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 103,
+          "charEnd": 116,
+          "answer": "wide range of",
+          "accepted": []
+        },
+        {
+          "id": "t3s4-b015",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 152,
+          "charEnd": 165,
+          "answer": "bottled water",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "audio": "audio/t3s4/011.mp3",
+      "start": 189.63,
+      "end": 197.96,
+      "text": "What's more, salt and many kinds of seafood have also been found to contain microplastics.",
+      "blanks": [
+        {
+          "id": "t3s4-b016",
+          "kind": "keypoint",
+          "questionNo": 33,
+          "charStart": 13,
+          "charEnd": 17,
+          "answer": "salt",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "audio": "audio/t3s4/012.mp3",
+      "start": 197.96,
+      "end": 207.53,
+      "text": "However, it's important to underline that there is not yet conclusive proof that microplastics cause significant harm to people.",
+      "blanks": [
+        {
+          "id": "t3s4-b017",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 59,
+          "charEnd": 75,
+          "answer": "conclusive proof",
+          "accepted": []
+        },
+        {
+          "id": "t3s4-b018",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 101,
+          "charEnd": 117,
+          "answer": "significant harm",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "audio": "audio/t3s4/013.mp3",
+      "start": 207.53,
+      "end": 221.28,
+      "text": "In many countries, including here in the UK, there is legislation which prevents manufacturers from adding plastic microbeads to shower gels, facial cleansers and toothpaste.",
+      "blanks": [
+        {
+          "id": "t3s4-b019",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 54,
+          "charEnd": 65,
+          "answer": "legislation",
+          "accepted": []
+        },
+        {
+          "id": "t3s4-b020",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 129,
+          "charEnd": 140,
+          "answer": "shower gels",
+          "accepted": []
+        },
+        {
+          "id": "t3s4-b021",
+          "kind": "keypoint",
+          "questionNo": 34,
+          "charStart": 163,
+          "charEnd": 173,
+          "answer": "toothpaste",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "audio": "audio/t3s4/014.mp3",
+      "start": 221.28,
+      "end": 236.68,
+      "text": "It is very difficult to accurately estimate the total amount of microplastic particles in the soil as they can be hard to detect, but we do know they are carried in the air and deposited in the soil by rain.",
+      "blanks": [
+        {
+          "id": "t3s4-b022",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 24,
+          "charEnd": 43,
+          "answer": "accurately estimate",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "audio": "audio/t3s4/015.mp3",
+      "start": 236.68,
+      "end": 247.06,
+      "text": "What's more, many of the fertilisers used by both farmers and gardeners contain microplastics.",
+      "blanks": [
+        {
+          "id": "t3s4-b023",
+          "kind": "keypoint",
+          "questionNo": 35,
+          "charStart": 25,
+          "charEnd": 36,
+          "answer": "fertilizers",
+          "accepted": [
+            "fertilisers",
+            "fertilizer",
+            "fertiliser"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "audio": "audio/t3s4/016.mp3",
+      "start": 247.06,
+      "end": 259.45,
+      "text": "A team from the Anglia Ruskin University in Cambridge has carried out a study of the effects of microplastics on the digestive tracts of earthworms.",
+      "blanks": [
+        {
+          "id": "t3s4-b024",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 58,
+          "charEnd": 69,
+          "answer": "carried out",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "audio": "audio/t3s4/017.mp3",
+      "start": 259.45,
+      "end": 267.02,
+      "text": "These worms, which live in topsoil, are an essential component of our agricultural system.",
+      "blanks": [
+        {
+          "id": "t3s4-b025",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 43,
+          "charEnd": 62,
+          "answer": "essential component",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "audio": "audio/t3s4/018.mp3",
+      "start": 267.02,
+      "end": 274.62,
+      "text": "By feeding on soil, they mix nutrients into it, thereby making it more fertile.",
+      "blanks": [
+        {
+          "id": "t3s4-b026",
+          "kind": "keypoint",
+          "questionNo": 36,
+          "charStart": 29,
+          "charEnd": 38,
+          "answer": "nutrients",
+          "accepted": [
+            "nutrient"
+          ]
+        },
+        {
+          "id": "t3s4-b027",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 71,
+          "charEnd": 78,
+          "answer": "fertile",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "audio": "audio/t3s4/019.mp3",
+      "start": 274.62,
+      "end": 288.82,
+      "text": "The researchers set out to discover whether the introduction of microplastics into the soil – and the subsequent ingestion of these by earthworms – would impact soil quality and ultimately inhibit plant growth.",
+      "blanks": [
+        {
+          "id": "t3s4-b028",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 16,
+          "charEnd": 26,
+          "answer": "set out to",
+          "accepted": []
+        },
+        {
+          "id": "t3s4-b029",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 161,
+          "charEnd": 173,
+          "answer": "soil quality",
+          "accepted": []
+        },
+        {
+          "id": "t3s4-b030",
+          "kind": "keypoint",
+          "questionNo": 37,
+          "charStart": 203,
+          "charEnd": 209,
+          "answer": "growth",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "audio": "audio/t3s4/020.mp3",
+      "start": 288.82,
+      "end": 291.32,
+      "text": "The short answer was, yes, it did.",
+      "blanks": []
+    },
+    {
+      "index": 21,
+      "audio": "audio/t3s4/021.mp3",
+      "start": 291.32,
+      "end": 299.47,
+      "text": "After placing three different types of microplastic particles into the soil, they planted perennial rye grass.",
+      "blanks": []
+    },
+    {
+      "index": 22,
+      "audio": "audio/t3s4/022.mp3",
+      "start": 299.47,
+      "end": 311.64,
+      "text": "The particles of microplastic, which included biodegradable PLA and conventional high-density polyethylene, or HDPE, were then ingested by the earthworms in the soil.",
+      "blanks": [
+        {
+          "id": "t3s4-b031",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 46,
+          "charEnd": 59,
+          "answer": "biodegradable",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "audio": "audio/t3s4/023.mp3",
+      "start": 311.64,
+      "end": 315.36,
+      "text": "The result was that the worms lost weight rapidly.",
+      "blanks": [
+        {
+          "id": "t3s4-b032",
+          "kind": "keypoint",
+          "questionNo": 38,
+          "charStart": 35,
+          "charEnd": 41,
+          "answer": "weight",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "audio": "audio/t3s4/024.mp3",
+      "start": 315.36,
+      "end": 329.91,
+      "text": "What's more, a lower percentage than normal of the rye grass seeds germinated, and the researchers concluded that this was a direct result of the earthworms being unable to fulfil their normal role in making soil more fertile.",
+      "blanks": [
+        {
+          "id": "t3s4-b033",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 125,
+          "charEnd": 138,
+          "answer": "direct result",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "audio": "audio/t3s4/025.mp3",
+      "start": 329.91,
+      "end": 343.26,
+      "text": "The team also discovered that there was an increase in the amount of acid found in the soil,, and this was attributed mainly to the microplastic particles from conventional HDPE plastic.",
+      "blanks": [
+        {
+          "id": "t3s4-b034",
+          "kind": "keypoint",
+          "questionNo": 39,
+          "charStart": 69,
+          "charEnd": 73,
+          "answer": "acid",
+          "accepted": [
+            "acidity"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "audio": "audio/t3s4/026.mp3",
+      "start": 343.26,
+      "end": 352.2,
+      "text": "The conclusions of the study make for very interesting reading – I've included the reference in the notes to give you at the end of this session.",
+      "blanks": []
+    },
+    {
+      "index": 27,
+      "audio": "audio/t3s4/027.mp3",
+      "start": 352.2,
+      "end": 361.84,
+      "text": "To summarise, the authors proposed the idea that we need to regard soil as we would regard any other process in nature.",
+      "blanks": []
+    },
+    {
+      "index": 28,
+      "audio": "audio/t3s4/028.mp3",
+      "start": 361.84,
+      "end": 371.68,
+      "text": "This means we should accept the implications of soil being dependent on decaying and dead matter constantly being passed through the bodies of earthworms.",
+      "blanks": [
+        {
+          "id": "t3s4-b035",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 59,
+          "charEnd": 71,
+          "answer": "dependent on",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "audio": "audio/t3s4/029.mp3",
+      "start": 371.68,
+      "end": 382.21,
+      "text": "That is, when soil becomes impoverished by the presence of microplastics, not only ecosystems but also the whole of society are negatively impacted.",
+      "blanks": [
+        {
+          "id": "t3s4-b036",
+          "kind": "keypoint",
+          "questionNo": 40,
+          "charStart": 116,
+          "charEnd": 123,
+          "answer": "society",
+          "accepted": []
+        },
+        {
+          "id": "t3s4-b037",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 128,
+          "charEnd": 147,
+          "answer": "negatively impacted",
+          "accepted": []
+        }
+      ]
+    }
+  ]
+}

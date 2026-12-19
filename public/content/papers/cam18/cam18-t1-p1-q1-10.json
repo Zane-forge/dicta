@@ -1,0 +1,203 @@
+{
+  "id": "cam18-t1-p1-q1-10",
+  "bookId": "cam18",
+  "bookNumber": 18,
+  "test": 1,
+  "part": 1,
+  "firstQuestion": 1,
+  "lastQuestion": 10,
+  "audio": "cam18/audio/cam18-t1-p1.mp3",
+  "durationSec": 422.12,
+  "blocks": [
+    {
+      "kind": "completion",
+      "firstQuestion": 1,
+      "lastQuestion": 10,
+      "instruction": "ONE WORD AND/OR A NUMBER",
+      "sections": [
+        {
+          "heading": "Postcode",
+          "questions": [
+            {
+              "number": 1,
+              "before": "",
+              "after": "",
+              "answer": "DW30 7YZ",
+              "accepted": [
+                "DW307YZ"
+              ],
+              "clipStart": 93.19,
+              "clipEnd": 96.11,
+              "transcript": "It's DW30 7YZ",
+              "trapDetail": "Postcode letter-digit combinations: DW30 7YZ.",
+              "distractors": [
+                "Wells",
+                "Harborne"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Date of bus journey",
+          "questions": [
+            {
+              "number": 2,
+              "before": "",
+              "after": "",
+              "answer": "24 April",
+              "accepted": [],
+              "clipStart": 148.37,
+              "clipEnd": 156.97,
+              "transcript": "It's the 24th of April, isn't it? Isn't it the 25th? No, actually, you're right",
+              "trapDetail": "Speaker 2 questions 25th, but confirms 24th April.",
+              "distractors": [
+                "25th"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Reason for trip",
+          "questions": [
+            {
+              "number": 3,
+              "before": "shopping and visit to the ",
+              "after": "",
+              "answer": "dentist",
+              "accepted": [],
+              "clipStart": 163.85,
+              "clipEnd": 171.07,
+              "transcript": "I did some shopping but the main reason I came here was to go to the dentist",
+              "trapDetail": "'shopping and visit to the dentist'.",
+              "distractors": [
+                "shopping"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": null,
+          "questions": [
+            {
+              "number": 4,
+              "before": "Travelled by bus because cost of ",
+              "after": " too high",
+              "answer": "parking",
+              "accepted": [],
+              "clipStart": 182.64,
+              "clipEnd": 192.4,
+              "transcript": "stopped driving in ages ago because parking was so difficult to find and it costs so much",
+              "trapDetail": "'parking costs so much' = 'cost of parking too high'.",
+              "distractors": [
+                "bus"
+              ]
+            },
+            {
+              "number": 5,
+              "before": "Got on bus at ",
+              "after": " Street",
+              "answer": "Claxby",
+              "accepted": [],
+              "clipStart": 202.44,
+              "clipEnd": 206.02,
+              "transcript": "At the bus stop on Claxby Street",
+              "trapDetail": "Street name: 'Claxby Street'.",
+              "distractors": []
+            }
+          ]
+        },
+        {
+          "heading": "Complaints",
+          "questions": [
+            {
+              "number": 6,
+              "before": "bus today was ",
+              "after": "",
+              "answer": "late",
+              "accepted": [],
+              "clipStart": 257.26,
+              "clipEnd": 266.22,
+              "transcript": "quick when it's on time, but this morning it was late",
+              "trapDetail": "'quick when on time, but this morning it was late'.",
+              "distractors": [
+                "on time"
+              ]
+            },
+            {
+              "number": 7,
+              "before": "frequency of buses in the ",
+              "after": "",
+              "answer": "evening",
+              "accepted": [],
+              "clipStart": 281.44,
+              "clipEnd": 293.98,
+              "transcript": "any time I've been in town in the evening... wait a long time for a bus – there aren't that many",
+              "trapDetail": "Day has frequent buses (distractor); in the 'evening' frequency is low.",
+              "distractors": [
+                "day"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Travelling by car",
+          "questions": [
+            {
+              "number": 8,
+              "before": "Goes to the ",
+              "after": " by car",
+              "answer": "supermarket",
+              "accepted": [],
+              "clipStart": 304.32,
+              "clipEnd": 306.94,
+              "transcript": "Mainly just to go to the supermarket",
+              "trapDetail": "'Goes to the supermarket by car'.",
+              "distractors": [
+                "city centre"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Travelling by bicycle",
+          "questions": [
+            {
+              "number": 9,
+              "before": "Dislikes travelling by bike in the city centre because of the ",
+              "after": "",
+              "answer": "pollution",
+              "accepted": [],
+              "clipStart": 323.04,
+              "clipEnd": 328.32,
+              "transcript": "not keen on cycling there because of all the pollution",
+              "trapDetail": "'not keen on cycling because of pollution' = 'dislikes travelling by bike because of pollution'.",
+              "distractors": [
+                "traffic"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": null,
+          "questions": [
+            {
+              "number": 10,
+              "before": "Doesn't own a bike because of a lack of ",
+              "after": "",
+              "answer": "storage",
+              "accepted": [],
+              "clipStart": 335.94,
+              "clipEnd": 342.7,
+              "transcript": "live in a flat... and it doesn't have any storage",
+              "trapDetail": "'doesn't have any storage' = 'lack of storage'.",
+              "distractors": [
+                "flat",
+                "hall"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,420 @@
+{
+  "id": "cet6y202512-t1-p1-q1-8",
+  "bookId": "cet6y202512",
+  "bookNumber": 202512,
+  "exam": "cet6",
+  "year": 2025,
+  "month": 12,
+  "variant": 1,
+  "materialType": "conversation",
+  "test": 1,
+  "part": 1,
+  "firstQuestion": 1,
+  "lastQuestion": 8,
+  "audio": "cet6y202512/audio/cet6y202512-t1-p1.mp3",
+  "durationSec": 385.07,
+  "blocks": [
+    {
+      "kind": "choice",
+      "firstQuestion": 1,
+      "lastQuestion": 4,
+      "instruction": "Conversation 1 · Questions 1–4",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 0,
+        "end": 199.03
+      },
+      "questions": [
+        {
+          "numbers": [
+            1
+          ],
+          "selectCount": 1,
+          "prompt": "What do we learn about the man from the conversation?",
+          "options": [
+            {
+              "key": "A",
+              "text": "He has distinguished himself in foreign service."
+            },
+            {
+              "key": "B",
+              "text": "He is his country's ambassador to Winopia."
+            },
+            {
+              "key": "C",
+              "text": "He is currently an electrical engineer."
+            },
+            {
+              "key": "D",
+              "text": "He craves attention from the media."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 1.1,
+          "clipEnd": 98.45,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 1.1,
+              "end": 98.45
+            }
+          ],
+          "transcript": "Then I went to law school, and upon obtaining a degree in international law, I joined the diplomatic corps where I have been for 22 years.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202512",
+              "sectionId": "t1s1",
+              "sentenceIndex": 16
+            }
+          ]
+        },
+        {
+          "numbers": [
+            2
+          ],
+          "selectCount": 1,
+          "prompt": "What does the man say the government of Winopia is probably undergoing?",
+          "options": [
+            {
+              "key": "A",
+              "text": "A government reshuffle."
+            },
+            {
+              "key": "B",
+              "text": "A fundamental reform."
+            },
+            {
+              "key": "C",
+              "text": "Some sort of political reorientation."
+            },
+            {
+              "key": "D",
+              "text": "Some sort of crisis of legitimacy."
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "clipStart": 28.02,
+          "clipEnd": 43.93,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 28.02,
+              "end": 43.93
+            }
+          ],
+          "transcript": "It looks like the government of Winopia seems to be undergoing some sort of crisis of legitimacy, and an interim administration has been transitionally established until a head of state is agreed on.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202512",
+              "sectionId": "t1s1",
+              "sentenceIndex": 7
+            }
+          ]
+        },
+        {
+          "numbers": [
+            3
+          ],
+          "selectCount": 1,
+          "prompt": "According to the man, how does one get a career in foreign relations?",
+          "options": [
+            {
+              "key": "A",
+              "text": "All diplomats have more or less similar stories to tell."
+            },
+            {
+              "key": "B",
+              "text": "It is a prerequisite to get some practice in diplomacy."
+            },
+            {
+              "key": "C",
+              "text": "Different people can take different paths."
+            },
+            {
+              "key": "D",
+              "text": "It is a must to first obtain a law degree."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 74.78,
+          "clipEnd": 83.41,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 74.78,
+              "end": 83.41
+            }
+          ],
+          "transcript": "There are many different paths one can take.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202512",
+              "sectionId": "t1s1",
+              "sentenceIndex": 13
+            }
+          ]
+        },
+        {
+          "numbers": [
+            4
+          ],
+          "selectCount": 1,
+          "prompt": "What do the speakers mainly discuss by the end of the conversation?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Key skills required of a diplomat."
+            },
+            {
+              "key": "B",
+              "text": "The making of an expert diplomat."
+            },
+            {
+              "key": "C",
+              "text": "Diplomatic discourse and rhetoric."
+            },
+            {
+              "key": "D",
+              "text": "Contributions by diplomatic envoys."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 90.6,
+          "clipEnd": 114.03,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 90.6,
+              "end": 114.03
+            }
+          ],
+          "transcript": "In addition, a diplomat needs to be very articulate in their discourse and rhetoric.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202512",
+              "sectionId": "t1s1",
+              "sentenceIndex": 21
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "firstQuestion": 5,
+      "lastQuestion": 8,
+      "instruction": "Conversation 2 · Questions 5–8",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 199.03,
+        "end": 385.07
+      },
+      "questions": [
+        {
+          "numbers": [
+            5
+          ],
+          "selectCount": 1,
+          "prompt": "Why does the man suggest they call it a day?",
+          "options": [
+            {
+              "key": "A",
+              "text": "They have got their work done."
+            },
+            {
+              "key": "B",
+              "text": "They both look tired"
+            },
+            {
+              "key": "C",
+              "text": "They can meet again tomorrow anyway."
+            },
+            {
+              "key": "D",
+              "text": "They are both anxious to go home."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 201.32,
+          "clipEnd": 208.85,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 201.32,
+              "end": 208.85
+            }
+          ],
+          "transcript": "I think we should call it a day and meet again tomorrow morning.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202512",
+              "sectionId": "t1s1",
+              "sentenceIndex": 24
+            }
+          ]
+        },
+        {
+          "numbers": [
+            6
+          ],
+          "selectCount": 1,
+          "prompt": "What does the woman say is a little tough?",
+          "options": [
+            {
+              "key": "A",
+              "text": "The board members' insufficient support."
+            },
+            {
+              "key": "B",
+              "text": "Two months devoted to the same contract."
+            },
+            {
+              "key": "C",
+              "text": "Working two months without any progress."
+            },
+            {
+              "key": "D",
+              "text": "The man's long concentration on the project."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 238.43,
+          "clipEnd": 243.17,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 238.43,
+              "end": 243.17
+            }
+          ],
+          "transcript": "Two months working on nothing but the same contract is a little tough.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202512",
+              "sectionId": "t1s1",
+              "sentenceIndex": 37
+            }
+          ]
+        },
+        {
+          "numbers": [
+            7
+          ],
+          "selectCount": 1,
+          "prompt": "What does the man say the woman must be in thinking they'll finish by next week?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Unprofessional."
+            },
+            {
+              "key": "B",
+              "text": "Inspirational."
+            },
+            {
+              "key": "C",
+              "text": "Exceptional."
+            },
+            {
+              "key": "D",
+              "text": "Delusional."
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "clipStart": 243.24,
+          "clipEnd": 250.27,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 243.24,
+              "end": 250.27
+            }
+          ],
+          "transcript": "Ha, you must be delusional.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202512",
+              "sectionId": "t1s1",
+              "sentenceIndex": 39
+            }
+          ]
+        },
+        {
+          "numbers": [
+            8
+          ],
+          "selectCount": 1,
+          "prompt": "What does the entire managerial hierarchy want to see according to the woman?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Fewer rectifications of the contract."
+            },
+            {
+              "key": "B",
+              "text": "More support from the board members."
+            },
+            {
+              "key": "C",
+              "text": "The early implementation of the project."
+            },
+            {
+              "key": "D",
+              "text": "The alignment of all sections of the contract."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 290.68,
+          "clipEnd": 302.83,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 290.68,
+              "end": 302.83
+            }
+          ],
+          "transcript": "You'll see, the entire managerial hierarchy wants to see this project implemented as soon as possible, and the board, too, is virtually unanimous in its support.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202512",
+              "sectionId": "t1s1",
+              "sentenceIndex": 53
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

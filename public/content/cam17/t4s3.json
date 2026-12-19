@@ -1,0 +1,732 @@
+{
+  "id": "t4s3",
+  "test": 4,
+  "section": 3,
+  "title": "Which TWO points do Thomas and Jeanne make about Thomas's...",
+  "sentences": [
+    {
+      "index": 0,
+      "audio": "audio/t4s3/000.mp3",
+      "start": 41.89,
+      "end": 45.05,
+      "text": "Hi Thomas, how are you enjoying the course so far?",
+      "blanks": []
+    },
+    {
+      "index": 1,
+      "audio": "audio/t4s3/001.mp3",
+      "start": 45.49,
+      "end": 46.69,
+      "text": "Yeah, I think it's good.",
+      "blanks": []
+    },
+    {
+      "index": 2,
+      "audio": "audio/t4s3/002.mp3",
+      "start": 47.13,
+      "end": 54.03,
+      "text": "Remind me – why did you decide to study sports science? Didn't you want to be a professional athlete when you were at school?",
+      "blanks": [
+        {
+          "id": "t4s3-b001",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 80,
+          "charEnd": 100,
+          "answer": "professional athlete",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "audio": "audio/t4s3/003.mp3",
+      "start": 54.45,
+      "end": 59.81,
+      "text": "Yeah – that was my goal, and all my classmates assumed I would achieve it; they thought I was brilliant.",
+      "blanks": [
+        {
+          "id": "t4s3-b002",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 47,
+          "charEnd": 54,
+          "answer": "assumed",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "audio": "audio/t4s3/004.mp3",
+      "start": 60.35,
+      "end": 61.85,
+      "text": "That must have been a nice feeling.",
+      "blanks": []
+    },
+    {
+      "index": 5,
+      "audio": "audio/t4s3/005.mp3",
+      "start": 62.39,
+      "end": 67.35,
+      "text": "Mm, I thought I could win anything. There was no one who could run faster than me.",
+      "blanks": []
+    },
+    {
+      "index": 6,
+      "audio": "audio/t4s3/006.mp3",
+      "start": 67.77,
+      "end": 73.0,
+      "text": "Exactly – so what happened? Did your mum and dad want you to be more 'academic'?",
+      "blanks": [
+        {
+          "id": "t4s3-b003",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 70,
+          "charEnd": 78,
+          "answer": "academic",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "audio": "audio/t4s3/007.mp3",
+      "start": 73.0,
+      "end": 77.77,
+      "text": "Not at all. Perhaps they should have pushed me harder, though.",
+      "blanks": []
+    },
+    {
+      "index": 8,
+      "audio": "audio/t4s3/008.mp3",
+      "start": 78.07,
+      "end": 78.81,
+      "text": "What do you mean?",
+      "blanks": []
+    },
+    {
+      "index": 9,
+      "audio": "audio/t4s3/009.mp3",
+      "start": 79.27,
+      "end": 81.13,
+      "text": "I think I should have practised more.",
+      "blanks": [
+        {
+          "id": "t4s3-b004",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 22,
+          "charEnd": 31,
+          "answer": "practised",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "audio": "audio/t4s3/010.mp3",
+      "start": 81.13,
+      "end": 82.75,
+      "text": "What makes you say that?",
+      "blanks": []
+    },
+    {
+      "index": 11,
+      "audio": "audio/t4s3/011.mp3",
+      "start": 83.13,
+      "end": 86.53,
+      "text": "Well, I went out to Kenya for a couple of weeks to train …",
+      "blanks": []
+    },
+    {
+      "index": 12,
+      "audio": "audio/t4s3/012.mp3",
+      "start": 86.87,
+      "end": 89.01,
+      "text": "Really! I didn't know that.",
+      "blanks": []
+    },
+    {
+      "index": 13,
+      "audio": "audio/t4s3/013.mp3",
+      "start": 89.57,
+      "end": 102.62,
+      "text": "I was chosen to go there out of loads of kids and run with some of the top teenage athletes in the world. And … I was so calm about it. I just kept thinking how fortunate I was.",
+      "blanks": [
+        {
+          "id": "t4s3-b005",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 75,
+          "charEnd": 91,
+          "answer": "teenage athletes",
+          "accepted": []
+        },
+        {
+          "id": "t4s3-b006",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 161,
+          "charEnd": 170,
+          "answer": "fortunate",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "audio": "audio/t4s3/014.mp3",
+      "start": 103.18,
+      "end": 112.64,
+      "text": "What a great chance this was! Everyone back home was so proud of me. But once we started competing, I very quickly realised I wasn't good enough.",
+      "blanks": [
+        {
+          "id": "t4s3-b007",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 81,
+          "charEnd": 98,
+          "answer": "started competing",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "audio": "audio/t4s3/015.mp3",
+      "start": 112.64,
+      "end": 115.13,
+      "text": "That must have been a huge shock.",
+      "blanks": [
+        {
+          "id": "t4s3-b008",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 22,
+          "charEnd": 32,
+          "answer": "huge shock",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "audio": "audio/t4s3/016.mp3",
+      "start": 115.63,
+      "end": 119.09,
+      "text": "I thought 'this can't be happening'! I was used to winning.",
+      "blanks": [
+        {
+          "id": "t4s3-b009",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 43,
+          "charEnd": 58,
+          "answer": "used to winning",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "audio": "audio/t4s3/017.mp3",
+      "start": 119.53,
+      "end": 120.79,
+      "text": "I'm sorry to hear that.",
+      "blanks": []
+    },
+    {
+      "index": 18,
+      "audio": "audio/t4s3/018.mp3",
+      "start": 121.17,
+      "end": 132.01,
+      "text": "It's OK. I'm over it now and I think it's much better to do a university course and this one has such a variety of sports-related areas. It's going to be good.",
+      "blanks": [
+        {
+          "id": "t4s3-b010",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 62,
+          "charEnd": 79,
+          "answer": "university course",
+          "accepted": []
+        },
+        {
+          "id": "t4s3-b011",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 104,
+          "charEnd": 114,
+          "answer": "variety of",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "audio": "audio/t4s3/019.mp3",
+      "start": 132.01,
+      "end": 134.93,
+      "text": "Oh, I agree – I chose it because of that.",
+      "blanks": []
+    },
+    {
+      "index": 20,
+      "audio": "audio/t4s3/020.mp3",
+      "start": 183.19,
+      "end": 189.05,
+      "text": "So Jeanne – have you thought of any ideas for the discussion session next week on technology and sport?",
+      "blanks": [
+        {
+          "id": "t4s3-b012",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 50,
+          "charEnd": 68,
+          "answer": "discussion session",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "audio": "audio/t4s3/021.mp3",
+      "start": 189.49,
+      "end": 192.39,
+      "text": "We have to cover more than one sport, don't we?",
+      "blanks": []
+    },
+    {
+      "index": 22,
+      "audio": "audio/t4s3/022.mp3",
+      "start": 192.67,
+      "end": 193.31,
+      "text": "Yeah.",
+      "blanks": []
+    },
+    {
+      "index": 23,
+      "audio": "audio/t4s3/023.mp3",
+      "start": 193.31,
+      "end": 201.9,
+      "text": "You know – we always think technology is about the future, but we could gather some ideas about past developments in sport.",
+      "blanks": [
+        {
+          "id": "t4s3-b013",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 96,
+          "charEnd": 113,
+          "answer": "past developments",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "audio": "audio/t4s3/024.mp3",
+      "start": 201.9,
+      "end": 213.07,
+      "text": "Look at early types of equipment perhaps? Uh, I remember reading something about table tennis bats once – how they ended up being covered with pimpled rubber.",
+      "blanks": [
+        {
+          "id": "t4s3-b014",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 23,
+          "charEnd": 32,
+          "answer": "equipment",
+          "accepted": []
+        },
+        {
+          "id": "t4s3-b015",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 81,
+          "charEnd": 98,
+          "answer": "table tennis bats",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "audio": "audio/t4s3/025.mp3",
+      "start": 213.07,
+      "end": 215.72,
+      "text": "Cos they were just wooden at first, I'd imagine.",
+      "blanks": []
+    },
+    {
+      "index": 26,
+      "audio": "audio/t4s3/026.mp3",
+      "start": 216.08,
+      "end": 223.9,
+      "text": "Yeah. In about the 1920s, a factory was making rolls of the rubber in bulk for something like horse harnesses.",
+      "blanks": [
+        {
+          "id": "t4s3-b016",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 67,
+          "charEnd": 74,
+          "answer": "in bulk",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "audio": "audio/t4s3/027.mp3",
+      "start": 224.14,
+      "end": 224.74,
+      "text": "Really!",
+      "blanks": []
+    },
+    {
+      "index": 28,
+      "audio": "audio/t4s3/028.mp3",
+      "start": 224.74,
+      "end": 229.72,
+      "text": "Yeah – and someone realised that it'd make a perfect covering for the wooden bats.",
+      "blanks": []
+    },
+    {
+      "index": 29,
+      "audio": "audio/t4s3/029.mp3",
+      "start": 230.26,
+      "end": 238.47,
+      "text": "So what about cricket – that's had a few innovative changes. Maybe the pads they were on their legs?",
+      "blanks": [
+        {
+          "id": "t4s3-b017",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 41,
+          "charEnd": 59,
+          "answer": "innovative changes",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "audio": "audio/t4s3/030.mp3",
+      "start": 238.47,
+      "end": 251.49,
+      "text": "I don't think they've changed much but, I'm just looking on the internet … and it says that when the first cricket helmet came in, in 1978, the Australian batsman who first wore it was booed and jeered by people watching because it was so ugly!",
+      "blanks": [
+        {
+          "id": "t4s3-b018",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 122,
+          "charEnd": 129,
+          "answer": "came in",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "audio": "audio/t4s3/031.mp3",
+      "start": 251.49,
+      "end": 263.11,
+      "text": "Wow, players have to protect themselves from getting hurt! I mean everyone wears one now.",
+      "blanks": [
+        {
+          "id": "t4s3-b019",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 45,
+          "charEnd": 57,
+          "answer": "getting hurt",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "audio": "audio/t4s3/032.mp3",
+      "start": 263.11,
+      "end": 265.15,
+      "text": "Mm, unlike the cycle helmet.",
+      "blanks": [
+        {
+          "id": "t4s3-b020",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 15,
+          "charEnd": 27,
+          "answer": "cycle helmet",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 33,
+      "audio": "audio/t4s3/033.mp3",
+      "start": 265.15,
+      "end": 271.97,
+      "text": "Well, unless you're a professional, but you're right, many ordinary bikers don't wear a helmet.",
+      "blanks": []
+    },
+    {
+      "index": 34,
+      "audio": "audio/t4s3/034.mp3",
+      "start": 271.97,
+      "end": 278.89,
+      "text": "Hey, look at these pictures of original helmet designs. This one looks like an upside-down bowl!",
+      "blanks": [
+        {
+          "id": "t4s3-b021",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 40,
+          "charEnd": 54,
+          "answer": "helmet designs",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 35,
+      "audio": "audio/t4s3/035.mp3",
+      "start": 279.39,
+      "end": 284.31,
+      "text": "Yet, the woman's laughing – she's so proud to be wearing it!",
+      "blanks": []
+    },
+    {
+      "index": 36,
+      "audio": "audio/t4s3/036.mp3",
+      "start": 284.31,
+      "end": 290.02,
+      "text": "It says serious cyclists ended up with wet hair from all the hard exercise.",
+      "blanks": [
+        {
+          "id": "t4s3-b022",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 25,
+          "charEnd": 38,
+          "answer": "ended up with",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 37,
+      "audio": "audio/t4s3/037.mp3",
+      "start": 290.02,
+      "end": 296.21,
+      "text": "I guess that's why they have large air vents in them now so that the skin can breathe more easily.",
+      "blanks": [
+        {
+          "id": "t4s3-b023",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 35,
+          "charEnd": 44,
+          "answer": "air vents",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 38,
+      "audio": "audio/t4s3/038.mp3",
+      "start": 296.21,
+      "end": 305.33,
+      "text": "OK, so we've done helmets. What about golf balls or better still golf clubs – they've changed a lot.",
+      "blanks": [
+        {
+          "id": "t4s3-b024",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 65,
+          "charEnd": 75,
+          "answer": "golf clubs",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 39,
+      "audio": "audio/t4s3/039.mp3",
+      "start": 305.65,
+      "end": 315.31,
+      "text": "Yeah – I remember my great grandfather telling me that because a club was made entirely of wood, it would easily break and players had to get another.",
+      "blanks": [
+        {
+          "id": "t4s3-b025",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 74,
+          "charEnd": 90,
+          "answer": "made entirely of",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 40,
+      "audio": "audio/t4s3/040.mp3",
+      "start": 315.71,
+      "end": 317.95,
+      "text": "There's no wood at all in them now, is there?",
+      "blanks": []
+    },
+    {
+      "index": 41,
+      "audio": "audio/t4s3/041.mp3",
+      "start": 318.27,
+      "end": 320.61,
+      "text": "No – they're much more powerful.",
+      "blanks": []
+    },
+    {
+      "index": 42,
+      "audio": "audio/t4s3/042.mp3",
+      "start": 320.61,
+      "end": 323.18,
+      "text": "The same must be true of hockey sticks.",
+      "blanks": [
+        {
+          "id": "t4s3-b026",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 25,
+          "charEnd": 38,
+          "answer": "hockey sticks",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 43,
+      "audio": "audio/t4s3/043.mp3",
+      "start": 323.18,
+      "end": 336.37,
+      "text": "I don't think so because players still use wooden sticks today. What it does say here, though, is that when the game started you had to produce a stick yourself.",
+      "blanks": [
+        {
+          "id": "t4s3-b027",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 136,
+          "charEnd": 143,
+          "answer": "produce",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 44,
+      "audio": "audio/t4s3/044.mp3",
+      "start": 336.37,
+      "end": 344.05,
+      "text": "I guess they just weren't being manufactured. So, one more perhaps. What about football?",
+      "blanks": [
+        {
+          "id": "t4s3-b028",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 32,
+          "charEnd": 44,
+          "answer": "manufactured",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 45,
+      "audio": "audio/t4s3/045.mp3",
+      "start": 344.05,
+      "end": 347.87,
+      "text": "Well, I know the first balls were made of animal skin.",
+      "blanks": [
+        {
+          "id": "t4s3-b029",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 42,
+          "charEnd": 53,
+          "answer": "animal skin",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 46,
+      "audio": "audio/t4s3/046.mp3",
+      "start": 348.25,
+      "end": 356.09,
+      "text": "Yeah, they covered them with pieces of leather that were stitched together, but … the balls let in water when it rained.",
+      "blanks": [
+        {
+          "id": "t4s3-b030",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 57,
+          "charEnd": 74,
+          "answer": "stitched together",
+          "accepted": []
+        },
+        {
+          "id": "t4s3-b031",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 92,
+          "charEnd": 98,
+          "answer": "let in",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 47,
+      "audio": "audio/t4s3/047.mp3",
+      "start": 356.53,
+      "end": 359.21,
+      "text": "Oh, that would have made them much heavier.",
+      "blanks": []
+    },
+    {
+      "index": 48,
+      "audio": "audio/t4s3/048.mp3",
+      "start": 359.21,
+      "end": 364.35,
+      "text": "That's right. You can imagine the damage to player's necks when the ball was headed.",
+      "blanks": []
+    },
+    {
+      "index": 49,
+      "audio": "audio/t4s3/049.mp3",
+      "start": 364.35,
+      "end": 366.29,
+      "text": "How painful that must have been!",
+      "blanks": []
+    },
+    {
+      "index": 50,
+      "audio": "audio/t4s3/050.mp3",
+      "start": 366.29,
+      "end": 378.46,
+      "text": "Yeah, well, I think we can put together some useful ideas …",
+      "blanks": [
+        {
+          "id": "t4s3-b032",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 27,
+          "charEnd": 39,
+          "answer": "put together",
+          "accepted": []
+        }
+      ]
+    }
+  ]
+}

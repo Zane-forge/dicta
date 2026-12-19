@@ -1,0 +1,105 @@
+{
+  "id": "cam18-t4-p3-q23-27",
+  "bookId": "cam18",
+  "bookNumber": 18,
+  "test": 4,
+  "part": 3,
+  "firstQuestion": 23,
+  "lastQuestion": 27,
+  "audio": "cam18/audio/cam18-t4-p3.mp3",
+  "durationSec": 418.06,
+  "blocks": [
+    {
+      "kind": "matching",
+      "firstQuestion": 23,
+      "lastQuestion": 27,
+      "instruction": "Choose FIVE answers from the box and write the correct letter, A–G, next to Questions 23–27.",
+      "boxTitle": "Comments",
+      "allowReuse": false,
+      "options": [
+        {
+          "key": "A",
+          "text": "demonstrated independence"
+        },
+        {
+          "key": "B",
+          "text": "asked for teacher support"
+        },
+        {
+          "key": "C",
+          "text": "developed a competitive attitude"
+        },
+        {
+          "key": "D",
+          "text": "seemed to find the activity calming"
+        },
+        {
+          "key": "E",
+          "text": "seemed pleased with the results"
+        },
+        {
+          "key": "F",
+          "text": "seemed confused"
+        },
+        {
+          "key": "G",
+          "text": "seemed to find the activity easy"
+        }
+      ],
+      "questions": [
+        {
+          "number": 23,
+          "prompt": "Sid",
+          "answer": "D",
+          "clipStart": 164.74,
+          "clipEnd": 168.38,
+          "transcript": "helped him to settle down and start concentrating",
+          "trapDetail": "'settle down and concentrate' = 'seemed to find the activity calming' (D).",
+          "distractors": []
+        },
+        {
+          "number": 24,
+          "prompt": "Jack",
+          "answer": "A",
+          "clipStart": 176.72,
+          "clipEnd": 182.48,
+          "transcript": "trying out different things rather than asking the teacher for help",
+          "trapDetail": "'rather than asking teacher for help' = 'demonstrated independence' (A).",
+          "distractors": []
+        },
+        {
+          "number": 25,
+          "prompt": "Naomi",
+          "answer": "C",
+          "clipStart": 185.37,
+          "clipEnd": 194.99,
+          "transcript": "wanted her mouse to be the best and that motivated her to try harder",
+          "trapDetail": "'wanted her mouse to be the best' = 'developed a competitive attitude' (C).",
+          "distractors": []
+        },
+        {
+          "number": 26,
+          "prompt": "Anya",
+          "answer": "G",
+          "clipStart": 202.49,
+          "clipEnd": 209.45,
+          "transcript": "produced the perfect bird with very little effort",
+          "trapDetail": "'very little effort' = 'seemed to find the activity easy' (G).",
+          "distractors": []
+        },
+        {
+          "number": 27,
+          "prompt": "Zara",
+          "answer": "F",
+          "clipStart": 223.01,
+          "clipEnd": 229.87,
+          "transcript": "She seemed unsure about what she was supposed to do",
+          "trapDetail": "'unsure about what supposed to do' = 'seemed confused' (F).",
+          "distractors": []
+        }
+      ],
+      "leadPrompt": "Which comment do the students make about each of the following children in the video?"
+    }
+  ],
+  "audioStartSec": 152.74
+}

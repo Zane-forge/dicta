@@ -1,0 +1,616 @@
+{
+  "id": "t3s2",
+  "test": 3,
+  "section": 2,
+  "title": "Which TWO warnings does Dan give about picking mushrooms?",
+  "sentences": [
+    {
+      "index": 0,
+      "audio": "audio/t3s2/000.mp3",
+      "start": 40.01,
+      "end": 50.29,
+      "text": "This evening we're delighted to welcome Dan Beagle, who's just written a book on looking for and finding food in the wild.",
+      "blanks": [
+        {
+          "id": "t3s2-b001",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 19,
+          "charEnd": 39,
+          "answer": "delighted to welcome",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "audio": "audio/t3s2/001.mp3",
+      "start": 50.29,
+      "end": 56.38,
+      "text": "He's going to tell us everything we need to know about picking wild mushrooms.",
+      "blanks": [
+        {
+          "id": "t3s2-b002",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 63,
+          "charEnd": 77,
+          "answer": "wild mushrooms",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "audio": "audio/t3s2/002.mp3",
+      "start": 56.38,
+      "end": 62.49,
+      "text": "Thank you very much. Well, I need to start by talking about safety.",
+      "blanks": []
+    },
+    {
+      "index": 3,
+      "audio": "audio/t3s2/003.mp3",
+      "start": 62.49,
+      "end": 69.25,
+      "text": "You really need to know what you're doing because some mushrooms are extremely poisonous.",
+      "blanks": [
+        {
+          "id": "t3s2-b003",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 69,
+          "charEnd": 88,
+          "answer": "extremely poisonous",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "audio": "audio/t3s2/004.mp3",
+      "start": 69.25,
+      "end": 81.37,
+      "text": "Having said that, once you know what to look for, it's really worth doing for the amazing variety of mushrooms available – which you can't get in the shops.",
+      "blanks": [
+        {
+          "id": "t3s2-b004",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 62,
+          "charEnd": 73,
+          "answer": "worth doing",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "audio": "audio/t3s2/005.mp3",
+      "start": 81.37,
+      "end": 102.72,
+      "text": "But of course, you have to be very careful and that's why I always say you should never consume mushrooms picked by friends or neighbours – always remember that some poisonous mushrooms look very similar to edible ones and it's easy for people to get confused.",
+      "blanks": [
+        {
+          "id": "t3s2-b005",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 88,
+          "charEnd": 95,
+          "answer": "consume",
+          "accepted": []
+        },
+        {
+          "id": "t3s2-b006",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 207,
+          "charEnd": 213,
+          "answer": "edible",
+          "accepted": []
+        },
+        {
+          "id": "t3s2-b007",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 247,
+          "charEnd": 259,
+          "answer": "get confused",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "audio": "audio/t3s2/006.mp3",
+      "start": 102.72,
+      "end": 110.15,
+      "text": "The other thing to avoid is mushrooms growing beside busy roads for obvious reasons.",
+      "blanks": [
+        {
+          "id": "t3s2-b008",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 53,
+          "charEnd": 63,
+          "answer": "busy roads",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "audio": "audio/t3s2/007.mp3",
+      "start": 110.15,
+      "end": 122.09,
+      "text": "But nothing beats the taste of freshly picked mushrooms – don't forget that the ones in the shops are often several days old and past their best.",
+      "blanks": [
+        {
+          "id": "t3s2-b009",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 31,
+          "charEnd": 45,
+          "answer": "freshly picked",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "audio": "audio/t3s2/008.mp3",
+      "start": 122.09,
+      "end": 128.88,
+      "text": "There are certain ideas about wild mushrooms that it's important to be aware of.",
+      "blanks": [
+        {
+          "id": "t3s2-b010",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 68,
+          "charEnd": 79,
+          "answer": "be aware of",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "audio": "audio/t3s2/009.mp3",
+      "start": 128.88,
+      "end": 140.59,
+      "text": "Don't listen to people who tell you that it's only OK to eat mushrooms that are pale or dull – this is completely untrue.",
+      "blanks": []
+    },
+    {
+      "index": 10,
+      "audio": "audio/t3s2/010.mp3",
+      "start": 140.59,
+      "end": 145.1,
+      "text": "Some edible mushrooms are bright red, for example.",
+      "blanks": []
+    },
+    {
+      "index": 11,
+      "audio": "audio/t3s2/011.mp3",
+      "start": 145.1,
+      "end": 156.64,
+      "text": "Personally, I prefer mushrooms cooked but it won't do you any harm to eat them uncooked in salads – it's not necessary to peel them.",
+      "blanks": [
+        {
+          "id": "t3s2-b011",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 79,
+          "charEnd": 87,
+          "answer": "uncooked",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "audio": "audio/t3s2/012.mp3",
+      "start": 156.64,
+      "end": 171.3,
+      "text": "Another thing you should remember is that you can't tell if a mushroom is safe to eat by its smell – some of the most deadly mushrooms have no smell and taste quite nice, apparently.",
+      "blanks": []
+    },
+    {
+      "index": 13,
+      "audio": "audio/t3s2/013.mp3",
+      "start": 171.3,
+      "end": 179.34,
+      "text": "Finally, just because deer or squirrels eat a particular mushroom doesn't mean that you can.",
+      "blanks": []
+    },
+    {
+      "index": 14,
+      "audio": "audio/t3s2/014.mp3",
+      "start": 241.54,
+      "end": 252.6,
+      "text": "Of course, mushroom picking is associated with the countryside but if you haven't got a car, your local park can be a great place to start.",
+      "blanks": [
+        {
+          "id": "t3s2-b012",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 31,
+          "charEnd": 46,
+          "answer": "associated with",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "audio": "audio/t3s2/015.mp3",
+      "start": 252.6,
+      "end": 261.39,
+      "text": "There are usually a range of habitats where mushrooms grow, such as playing fields and wooded areas.",
+      "blanks": [
+        {
+          "id": "t3s2-b013",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 29,
+          "charEnd": 37,
+          "answer": "habitats",
+          "accepted": []
+        },
+        {
+          "id": "t3s2-b014",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 68,
+          "charEnd": 82,
+          "answer": "playing fields",
+          "accepted": []
+        },
+        {
+          "id": "t3s2-b015",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 87,
+          "charEnd": 99,
+          "answer": "wooded areas",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "audio": "audio/t3s2/016.mp3",
+      "start": 261.39,
+      "end": 271.8,
+      "text": "But you need to be there first thing in the morning, as there's likely be a lot of competition – not just from people but wildlife too.",
+      "blanks": [
+        {
+          "id": "t3s2-b016",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 25,
+          "charEnd": 36,
+          "answer": "first thing",
+          "accepted": []
+        },
+        {
+          "id": "t3s2-b017",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 83,
+          "charEnd": 94,
+          "answer": "competition",
+          "accepted": []
+        },
+        {
+          "id": "t3s2-b018",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 122,
+          "charEnd": 130,
+          "answer": "wildlife",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "audio": "audio/t3s2/017.mp3",
+      "start": 271.8,
+      "end": 277.07,
+      "text": "The deer often get the best mushrooms in my local park.",
+      "blanks": []
+    },
+    {
+      "index": 18,
+      "audio": "audio/t3s2/018.mp3",
+      "start": 277.07,
+      "end": 288.39,
+      "text": "If you're a complete beginner, I wouldn't recommend going alone or relying on photos in a book, even the one I've written!",
+      "blanks": [
+        {
+          "id": "t3s2-b019",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 12,
+          "charEnd": 29,
+          "answer": "complete beginner",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "audio": "audio/t3s2/019.mp3",
+      "start": 288.39,
+      "end": 298.49,
+      "text": "There are some really good phone apps for identifying mushrooms, but you can't always rely on getting a good signal in the middle of a wood.",
+      "blanks": [
+        {
+          "id": "t3s2-b020",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 86,
+          "charEnd": 93,
+          "answer": "rely on",
+          "accepted": []
+        },
+        {
+          "id": "t3s2-b021",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 104,
+          "charEnd": 115,
+          "answer": "good signal",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "audio": "audio/t3s2/020.mp3",
+      "start": 298.49,
+      "end": 307.46,
+      "text": "If possible, you should go with a group led by an expert – you'll stay safe and learn a lot that way.",
+      "blanks": [
+        {
+          "id": "t3s2-b022",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 40,
+          "charEnd": 46,
+          "answer": "led by",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "audio": "audio/t3s2/021.mp3",
+      "start": 307.46,
+      "end": 314.94,
+      "text": "Conservation is a really important consideration and you must follow a few basic rules.",
+      "blanks": [
+        {
+          "id": "t3s2-b023",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 0,
+          "charEnd": 12,
+          "answer": "Conservation",
+          "accepted": []
+        },
+        {
+          "id": "t3s2-b024",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 75,
+          "charEnd": 86,
+          "answer": "basic rules",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "audio": "audio/t3s2/022.mp3",
+      "start": 314.94,
+      "end": 322.83,
+      "text": "You should never pick all the mushrooms in one area – collect only enough for your own needs.",
+      "blanks": []
+    },
+    {
+      "index": 23,
+      "audio": "audio/t3s2/023.mp3",
+      "start": 322.83,
+      "end": 329.38,
+      "text": "Be very careful that you don't trample on young mushrooms or other plants.",
+      "blanks": []
+    },
+    {
+      "index": 24,
+      "audio": "audio/t3s2/024.mp3",
+      "start": 329.38,
+      "end": 337.37,
+      "text": "And make sure you don't pick any mushrooms that are endangered and protected by law.",
+      "blanks": [
+        {
+          "id": "t3s2-b025",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 52,
+          "charEnd": 62,
+          "answer": "endangered",
+          "accepted": []
+        },
+        {
+          "id": "t3s2-b026",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 67,
+          "charEnd": 83,
+          "answer": "protected by law",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "audio": "audio/t3s2/025.mp3",
+      "start": 337.37,
+      "end": 344.21,
+      "text": "There's been a decline in some varieties of wild mushrooms in this part of the country.",
+      "blanks": [
+        {
+          "id": "t3s2-b027",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 15,
+          "charEnd": 25,
+          "answer": "decline in",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "audio": "audio/t3s2/026.mp3",
+      "start": 344.21,
+      "end": 358.23,
+      "text": "Restaurants are becoming more interested in locally sourced food like wild mushrooms, but the biggest problem is that so many new houses have been built in this area in the last ten years.",
+      "blanks": [
+        {
+          "id": "t3s2-b028",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 44,
+          "charEnd": 64,
+          "answer": "locally sourced food",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "audio": "audio/t3s2/027.mp3",
+      "start": 358.23,
+      "end": 368.28,
+      "text": "And more water is being taken from rivers and reservoirs because of this, and mushroom habitats have been destroyed.",
+      "blanks": [
+        {
+          "id": "t3s2-b029",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 46,
+          "charEnd": 56,
+          "answer": "reservoirs",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "audio": "audio/t3s2/028.mp3",
+      "start": 368.28,
+      "end": 373.4,
+      "text": "Anyway, a word of advice on storing mushrooms.",
+      "blanks": []
+    },
+    {
+      "index": 29,
+      "audio": "audio/t3s2/029.mp3",
+      "start": 373.4,
+      "end": 379.78,
+      "text": "Collect them in a brown paper bag and as soon as you get home, put them in the fridge.",
+      "blanks": [
+        {
+          "id": "t3s2-b030",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 18,
+          "charEnd": 33,
+          "answer": "brown paper bag",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "audio": "audio/t3s2/030.mp3",
+      "start": 379.78,
+      "end": 389.66,
+      "text": "They'll be fine for a couple of days, but it's best to cook them as soon as possible – after washing them really carefully first, of course.",
+      "blanks": []
+    },
+    {
+      "index": 31,
+      "audio": "audio/t3s2/031.mp3",
+      "start": 389.66,
+      "end": 394.73,
+      "text": "So everybody knows what a mushroom tastes like, right?",
+      "blanks": []
+    },
+    {
+      "index": 32,
+      "audio": "audio/t3s2/032.mp3",
+      "start": 394.73,
+      "end": 400.51,
+      "text": "Well, you'll be surprised by the huge variety of wild mushrooms there are.",
+      "blanks": [
+        {
+          "id": "t3s2-b031",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 33,
+          "charEnd": 45,
+          "answer": "huge variety",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 33,
+      "audio": "audio/t3s2/033.mp3",
+      "start": 400.51,
+      "end": 407.95,
+      "text": "Be adventurous! They're great in so many dishes – stir fries, risottos, pasta.",
+      "blanks": []
+    },
+    {
+      "index": 34,
+      "audio": "audio/t3s2/034.mp3",
+      "start": 407.95,
+      "end": 420.49,
+      "text": "But just be aware that some people can react badly to certain varieties so it's a good idea not to eat huge quantities to begin with.",
+      "blanks": [
+        {
+          "id": "t3s2-b032",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 39,
+          "charEnd": 53,
+          "answer": "react badly to",
+          "accepted": []
+        },
+        {
+          "id": "t3s2-b033",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 103,
+          "charEnd": 118,
+          "answer": "huge quantities",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 35,
+      "audio": "audio/t3s2/035.mp3",
+      "start": 420.49,
+      "end": 424.46,
+      "text": "OK, so now I'm going to show you...",
+      "blanks": []
+    }
+  ]
+}

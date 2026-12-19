@@ -1,0 +1,420 @@
+{
+  "id": "cet4y202506-t1-p2-q8-15",
+  "bookId": "cet4y202506",
+  "bookNumber": 202506,
+  "exam": "cet4",
+  "year": 2025,
+  "month": 6,
+  "variant": 1,
+  "materialType": "conversation",
+  "test": 1,
+  "part": 2,
+  "firstQuestion": 8,
+  "lastQuestion": 15,
+  "audio": "cet4y202506/audio/cet4y202506-t1-p2.mp3",
+  "durationSec": 369.35,
+  "blocks": [
+    {
+      "kind": "choice",
+      "firstQuestion": 8,
+      "lastQuestion": 11,
+      "instruction": "Conversation 1 · Questions 8–11",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 0,
+        "end": 187.22
+      },
+      "questions": [
+        {
+          "numbers": [
+            8
+          ],
+          "selectCount": 1,
+          "prompt": "Why is the woman complaining?",
+          "options": [
+            {
+              "key": "A",
+              "text": "The city's rush-hour traffic is intolerable."
+            },
+            {
+              "key": "B",
+              "text": "She cannot avoid rush-hour traffic."
+            },
+            {
+              "key": "C",
+              "text": "The local government is inefficient."
+            },
+            {
+              "key": "D",
+              "text": "The city is too big to move around easily."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 5.39,
+          "clipEnd": 9.38,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 5.39,
+              "end": 9.38
+            }
+          ],
+          "transcript": "Rush hour in this city is killing me.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202506",
+              "sectionId": "t1s2",
+              "sentenceIndex": 2
+            }
+          ]
+        },
+        {
+          "numbers": [
+            9
+          ],
+          "selectCount": 1,
+          "prompt": "What does the woman suggest doing?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Upgrading subway carriages."
+            },
+            {
+              "key": "B",
+              "text": "Increasing the number of bus routes."
+            },
+            {
+              "key": "C",
+              "text": "Air conditioning the city's subway."
+            },
+            {
+              "key": "D",
+              "text": "Learning from other big cities."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 31.63,
+          "clipEnd": 44.48,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 31.63,
+              "end": 44.48
+            }
+          ],
+          "transcript": "I know many cities in the world have air conditioning in their subway, so why can't we?",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202506",
+              "sectionId": "t1s2",
+              "sentenceIndex": 10
+            }
+          ]
+        },
+        {
+          "numbers": [
+            10
+          ],
+          "selectCount": 1,
+          "prompt": "What do we learn about the man from the conversation?",
+          "options": [
+            {
+              "key": "A",
+              "text": "He suffers from rush-hour crowding too."
+            },
+            {
+              "key": "B",
+              "text": "He is fortunate to live very near to work."
+            },
+            {
+              "key": "C",
+              "text": "He takes a half-hour bus ride to work."
+            },
+            {
+              "key": "D",
+              "text": "He is going to move closer to his office."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 71.59,
+          "clipEnd": 83.24,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 71.59,
+              "end": 83.24
+            }
+          ],
+          "transcript": "It's a 30-minute ride and I don't have to make any changes.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202506",
+              "sectionId": "t1s2",
+              "sentenceIndex": 21
+            }
+          ]
+        },
+        {
+          "numbers": [
+            11
+          ],
+          "selectCount": 1,
+          "prompt": "What does the woman ask the man to do at the end of the conversation?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Recommend to her a good house near his office."
+            },
+            {
+              "key": "B",
+              "text": "Send her his housing agent's telephone number."
+            },
+            {
+              "key": "C",
+              "text": "Tell her exactly what kind of property to look for."
+            },
+            {
+              "key": "D",
+              "text": "Make sure the agent finds something good for her."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 96.51,
+          "clipEnd": 100.38,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 96.51,
+              "end": 100.38
+            }
+          ],
+          "transcript": "Hmm, could you send me his number, please?",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202506",
+              "sectionId": "t1s2",
+              "sentenceIndex": 28
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "firstQuestion": 12,
+      "lastQuestion": 15,
+      "instruction": "Conversation 2 · Questions 12–15",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 187.22,
+        "end": 369.35
+      },
+      "questions": [
+        {
+          "numbers": [
+            12
+          ],
+          "selectCount": 1,
+          "prompt": "What does the man say about Johnny?",
+          "options": [
+            {
+              "key": "A",
+              "text": "He was remembered for the scar on his cheek."
+            },
+            {
+              "key": "B",
+              "text": "He received a heart operation a few days ago."
+            },
+            {
+              "key": "C",
+              "text": "He used to wear a sad face in school."
+            },
+            {
+              "key": "D",
+              "text": "He had some plastic surgery done."
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "clipStart": 192.11,
+          "clipEnd": 195.18,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 192.11,
+              "end": 195.18
+            }
+          ],
+          "transcript": "He had some plastic surgery done.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202506",
+              "sectionId": "t1s2",
+              "sentenceIndex": 35
+            }
+          ]
+        },
+        {
+          "numbers": [
+            13
+          ],
+          "selectCount": 1,
+          "prompt": "What does the woman find puzzling?",
+          "options": [
+            {
+              "key": "A",
+              "text": "The man's deep sympathy for Johnny."
+            },
+            {
+              "key": "B",
+              "text": "The man's use of the expression 'fixed'."
+            },
+            {
+              "key": "C",
+              "text": "The man's covering up of what happened."
+            },
+            {
+              "key": "D",
+              "text": "The man's good memory of his childhood."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 210.69,
+          "clipEnd": 214.2,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 210.69,
+              "end": 214.2
+            }
+          ],
+          "transcript": "You can't fix a scar.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202506",
+              "sectionId": "t1s2",
+              "sentenceIndex": 45
+            }
+          ]
+        },
+        {
+          "numbers": [
+            14
+          ],
+          "selectCount": 1,
+          "prompt": "What did the man think of Johnny's scar?",
+          "options": [
+            {
+              "key": "A",
+              "text": "It gave him a noticeable smartness."
+            },
+            {
+              "key": "B",
+              "text": "It made him appear even more manly."
+            },
+            {
+              "key": "C",
+              "text": "It seemed to give him a certain uniqueness."
+            },
+            {
+              "key": "D",
+              "text": "It seemed to make up for his physical defects."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 235.59,
+          "clipEnd": 247.0,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 235.59,
+              "end": 247.0
+            }
+          ],
+          "transcript": "In fact, I thought it added character… like it gave him a certain uniqueness.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202506",
+              "sectionId": "t1s2",
+              "sentenceIndex": 54
+            }
+          ]
+        },
+        {
+          "numbers": [
+            15
+          ],
+          "selectCount": 1,
+          "prompt": "How could we describe the speakers' attitude towards Johnny's girlfriend?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Liberal."
+            },
+            {
+              "key": "B",
+              "text": "Hostile."
+            },
+            {
+              "key": "C",
+              "text": "Indifferent."
+            },
+            {
+              "key": "D",
+              "text": "Critical."
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "clipStart": 267.51,
+          "clipEnd": 277.68,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 267.51,
+              "end": 277.68
+            }
+          ],
+          "transcript": "If Johnny's girlfriend doesn't like him for who he is, then she does not deserve to be his girlfriend.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202506",
+              "sectionId": "t1s2",
+              "sentenceIndex": 64
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

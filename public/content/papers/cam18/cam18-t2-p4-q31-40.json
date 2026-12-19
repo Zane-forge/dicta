@@ -1,0 +1,172 @@
+{
+  "id": "cam18-t2-p4-q31-40",
+  "bookId": "cam18",
+  "bookNumber": 18,
+  "test": 2,
+  "part": 4,
+  "firstQuestion": 31,
+  "lastQuestion": 40,
+  "audio": "cam18/audio/cam18-t2-p4.mp3",
+  "durationSec": 425.92,
+  "blocks": [
+    {
+      "kind": "completion",
+      "firstQuestion": 31,
+      "lastQuestion": 40,
+      "instruction": "ONE WORD ONLY",
+      "sections": [
+        {
+          "heading": "Reason",
+          "questions": [
+            {
+              "number": 31,
+              "before": "They are ",
+              "after": " but can be overlooked",
+              "answer": "convenient",
+              "accepted": [],
+              "clipStart": 90.59,
+              "clipEnd": 106.57,
+              "transcript": "nothing is quite as convenient as being able to pop your phone or credit card into your pocket",
+              "trapDetail": "'nothing is quite as convenient' -> 'They are convenient'.",
+              "distractors": [
+                "briefcases"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": null,
+          "questions": [
+            {
+              "number": 32,
+              "before": "Men started to wear ",
+              "after": " in the 18th century",
+              "answer": "suits",
+              "accepted": [],
+              "clipStart": 131.93,
+              "clipEnd": 139.23,
+              "transcript": "that was the time when suits became popular",
+              "trapDetail": "'suits became popular' = 'started to wear suits'.",
+              "distractors": [
+                "garments"
+              ]
+            },
+            {
+              "number": 33,
+              "before": "A ",
+              "after": " sewed pockets into the lining of garments",
+              "answer": "tailor",
+              "accepted": [],
+              "clipStart": 145.29,
+              "clipEnd": 158.49,
+              "transcript": "pockets were sewn into this cloth by whichever tailor the customer used",
+              "trapDetail": "'sewn into cloth by tailor' -> 'A tailor sewed pockets'.",
+              "distractors": [
+                "customer"
+              ]
+            },
+            {
+              "number": 34,
+              "before": "Bigger pockets made for men belonging to a certain type of ",
+              "after": "",
+              "answer": "profession",
+              "accepted": [],
+              "clipStart": 169.32,
+              "clipEnd": 187.76,
+              "transcript": "larger but plainer if the wearer was someone with a profession who needed to carry medical instruments",
+              "trapDetail": "'someone with a profession' -> 'belonged to a certain type of profession'.",
+              "distractors": [
+                "instruments"
+              ]
+            },
+            {
+              "number": 35,
+              "before": "Women's pockets were less ",
+              "after": " than men's",
+              "answer": "visible",
+              "accepted": [],
+              "clipStart": 197.72,
+              "clipEnd": 203.38,
+              "transcript": "they weren't nearly as visible or as easy to reach as men's",
+              "trapDetail": "'weren't nearly as visible' = 'less visible'.",
+              "distractors": [
+                "easy"
+              ]
+            },
+            {
+              "number": 36,
+              "before": "Pockets produced in pairs using ",
+              "after": " to link them together",
+              "answer": "string",
+              "accepted": [],
+              "clipStart": 223.38,
+              "clipEnd": 229.62,
+              "transcript": "have a pair of pockets made that were tied together with string",
+              "trapDetail": "'tied together with string' = 'using string to link them together'.",
+              "distractors": [
+                "pairs"
+              ]
+            },
+            {
+              "number": 37,
+              "before": "Pockets hung from the women's ",
+              "after": " under skirts",
+              "answer": "waist",
+              "accepted": [],
+              "clipStart": 244.02,
+              "clipEnd": 249.64,
+              "transcript": "Women tied the pockets around their waist so that they hung beneath their clothes",
+              "trapDetail": "'tied pockets around their waist so they hung'.",
+              "distractors": [
+                "skirts",
+                "petticoats"
+              ]
+            },
+            {
+              "number": 38,
+              "before": "Items such as ",
+              "after": " could be reached through a gap",
+              "answer": "perfume",
+              "accepted": [],
+              "clipStart": 261.19,
+              "clipEnd": 268.73,
+              "transcript": "reach whatever they needed, like their perfume",
+              "trapDetail": "'like their perfume' -> 'Items such as perfume'.",
+              "distractors": [
+                "personal possessions"
+              ]
+            },
+            {
+              "number": 39,
+              "before": "Negative effect on the ",
+              "after": " of women",
+              "answer": "image",
+              "accepted": [],
+              "clipStart": 308.64,
+              "clipEnd": 313.0,
+              "transcript": "stood out too much and detracted from the woman's image",
+              "trapDetail": "'detracted from the woman's image' = 'negative effect on the image of women'.",
+              "distractors": [
+                "dresses"
+              ]
+            },
+            {
+              "number": 40,
+              "before": "Bags called 'pouches' popular before women carried a ",
+              "after": "",
+              "answer": "handbag",
+              "accepted": [],
+              "clipStart": 313.63,
+              "clipEnd": 341.03,
+              "transcript": "inevitably led on to the handbag of more modern times",
+              "trapDetail": "'led on to the handbag'.",
+              "distractors": [
+                "pouches"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

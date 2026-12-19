@@ -1,0 +1,527 @@
+{
+  "id": "cet6y202512-t1-p3-q16-25",
+  "bookId": "cet6y202512",
+  "bookNumber": 202512,
+  "exam": "cet6",
+  "year": 2025,
+  "month": 12,
+  "variant": 1,
+  "materialType": "lecture",
+  "test": 1,
+  "part": 3,
+  "firstQuestion": 16,
+  "lastQuestion": 25,
+  "audio": "cet6y202512/audio/cet6y202512-t1-p3.mp3",
+  "durationSec": 706.14,
+  "blocks": [
+    {
+      "kind": "choice",
+      "firstQuestion": 16,
+      "lastQuestion": 18,
+      "instruction": "Recording 1 · Questions 16–18",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 0,
+        "end": 219.59
+      },
+      "questions": [
+        {
+          "numbers": [
+            16
+          ],
+          "selectCount": 1,
+          "prompt": "What is the number-one reason a bag ends up lost according to this talk?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Its owner's flight is delayed because of bad weather."
+            },
+            {
+              "key": "B",
+              "text": "Airlines cannot find its owner without an ID tag on it."
+            },
+            {
+              "key": "C",
+              "text": "Airline staff have not correctly coded its destination tag."
+            },
+            {
+              "key": "D",
+              "text": "Its owner has forgot to pick it up from the baggage claim."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 16.15,
+          "clipEnd": 32.32,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 16.15,
+              "end": 32.32
+            }
+          ],
+          "transcript": "But the number-one reason a bag ends up lost is that it has no ID tag, and airlines don't know to whom it belongs.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202512",
+              "sectionId": "t1s3",
+              "sentenceIndex": 2
+            }
+          ]
+        },
+        {
+          "numbers": [
+            17
+          ],
+          "selectCount": 1,
+          "prompt": "What may happen to your baggage even when there are sophisticated automated systems?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Its tag may get torn off on the conveyor belt."
+            },
+            {
+              "key": "B",
+              "text": "Its tag may get stuck in the sorting machine."
+            },
+            {
+              "key": "C",
+              "text": "It may be sent to a wrong destination."
+            },
+            {
+              "key": "D",
+              "text": "It may be picked up by someone else."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 57.49,
+          "clipEnd": 82.08,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 57.49,
+              "end": 82.08
+            }
+          ],
+          "transcript": "Even so, all that technology may not save your baggage tag from being torn off on the conveyor belt, making you the owner of a bag with no name.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202512",
+              "sectionId": "t1s3",
+              "sentenceIndex": 8
+            }
+          ]
+        },
+        {
+          "numbers": [
+            18
+          ],
+          "selectCount": 1,
+          "prompt": "What does the speaker advise us to do at the end of the talk?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Purchase irretrievably lost things at auction."
+            },
+            {
+              "key": "B",
+              "text": "Contact the airport staff to find our missing bag."
+            },
+            {
+              "key": "C",
+              "text": "Get the airline agent's phone number before boarding."
+            },
+            {
+              "key": "D",
+              "text": "Avoid packing valuable items in our checked baggage."
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "clipStart": 139.21,
+          "clipEnd": 151.64,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 139.21,
+              "end": 151.64
+            }
+          ],
+          "transcript": "So never pack anything of real value in your checked baggage.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202512",
+              "sectionId": "t1s3",
+              "sentenceIndex": 18
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "firstQuestion": 19,
+      "lastQuestion": 21,
+      "instruction": "Recording 2 · Questions 19–21",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 219.59,
+        "end": 462.36
+      },
+      "questions": [
+        {
+          "numbers": [
+            19
+          ],
+          "selectCount": 1,
+          "prompt": "What does the speaker say about using one's smartphone during a face-to- face conversation?",
+          "options": [
+            {
+              "key": "A",
+              "text": "It can be behaviorally hazardous."
+            },
+            {
+              "key": "B",
+              "text": "It can be especially disappointing."
+            },
+            {
+              "key": "C",
+              "text": "It can be socially harmful."
+            },
+            {
+              "key": "D",
+              "text": "It can be really embarrassing."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 231.13,
+          "clipEnd": 242.94,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 231.13,
+              "end": 242.94
+            }
+          ],
+          "transcript": "There's also evidence that this behavior is socially harmful.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202512",
+              "sectionId": "t1s3",
+              "sentenceIndex": 23
+            }
+          ]
+        },
+        {
+          "numbers": [
+            20
+          ],
+          "selectCount": 1,
+          "prompt": "How did the participants in the new study respond regarding phone use during social interactions?",
+          "options": [
+            {
+              "key": "A",
+              "text": "They considered it inevitable."
+            },
+            {
+              "key": "B",
+              "text": "They held a negative view towards it."
+            },
+            {
+              "key": "C",
+              "text": "They were concerned with its effects."
+            },
+            {
+              "key": "D",
+              "text": "They saw it as a sign of social evolution."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 318.61,
+          "clipEnd": 330.42,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 318.61,
+              "end": 330.42
+            }
+          ],
+          "transcript": "The participants had a negative view of phone use during social interactions.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202512",
+              "sectionId": "t1s3",
+              "sentenceIndex": 35
+            }
+          ]
+        },
+        {
+          "numbers": [
+            21
+          ],
+          "selectCount": 1,
+          "prompt": "What does the speaker say can result from the common behavior of using phones during face-to-face conversations?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Elaborate forms of social contact."
+            },
+            {
+              "key": "B",
+              "text": "Ill effects on one's sense of pride."
+            },
+            {
+              "key": "C",
+              "text": "Poor relationships with others."
+            },
+            {
+              "key": "D",
+              "text": "Vicious cycles of detachment."
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "clipStart": 380.3,
+          "clipEnd": 394.48,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 380.3,
+              "end": 394.48
+            }
+          ],
+          "transcript": "This common behavior can create vicious cycles of detachment even as we try to connect with others.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202512",
+              "sectionId": "t1s3",
+              "sentenceIndex": 43
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "firstQuestion": 22,
+      "lastQuestion": 25,
+      "instruction": "Recording 3 · Questions 22–25",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 462.36,
+        "end": 706.14
+      },
+      "questions": [
+        {
+          "numbers": [
+            22
+          ],
+          "selectCount": 1,
+          "prompt": "What does the speaker say travelers commonly complain about?",
+          "options": [
+            {
+              "key": "A",
+              "text": "The ill treatment they get as tourists."
+            },
+            {
+              "key": "B",
+              "text": "The nonprofessional business they see."
+            },
+            {
+              "key": "C",
+              "text": "The impersonal accommodations."
+            },
+            {
+              "key": "D",
+              "text": "The many adventures on their way."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 467.91,
+          "clipEnd": 479.66,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 467.91,
+              "end": 479.66
+            }
+          ],
+          "transcript": "Whatever the reason for traveling, a common complaint of travelers is the impersonal accommodations they find.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202512",
+              "sectionId": "t1s3",
+              "sentenceIndex": 46
+            }
+          ]
+        },
+        {
+          "numbers": [
+            23
+          ],
+          "selectCount": 1,
+          "prompt": "What is said about Bed and Breakfast arrangements?",
+          "options": [
+            {
+              "key": "A",
+              "text": "They have been the classic way to visit Europe."
+            },
+            {
+              "key": "B",
+              "text": "They attract tourists with location and decoration."
+            },
+            {
+              "key": "C",
+              "text": "They have long been competing with chain hotels."
+            },
+            {
+              "key": "D",
+              "text": "They are in fact a completely new idea in America."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 511.11,
+          "clipEnd": 529.14,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 511.11,
+              "end": 529.14
+            }
+          ],
+          "transcript": "For decades, B&Bs have been the classic way to visit Europe, especially the British Isles.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202512",
+              "sectionId": "t1s3",
+              "sentenceIndex": 50
+            }
+          ]
+        },
+        {
+          "numbers": [
+            24
+          ],
+          "selectCount": 1,
+          "prompt": "What is the first thing you have to consider if you want to start a B&B business?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Your financial status."
+            },
+            {
+              "key": "B",
+              "text": "Your family's consent."
+            },
+            {
+              "key": "C",
+              "text": "Your property."
+            },
+            {
+              "key": "D",
+              "text": "Your personality."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 546.05,
+          "clipEnd": 558.48,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 546.05,
+              "end": 558.48
+            }
+          ],
+          "transcript": "The first consideration is your property, not only the building itself, but the location.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202512",
+              "sectionId": "t1s3",
+              "sentenceIndex": 55
+            }
+          ]
+        },
+        {
+          "numbers": [
+            25
+          ],
+          "selectCount": 1,
+          "prompt": "What does the speaker say potential B&B hosts must be realistic about?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Costs for starting the business."
+            },
+            {
+              "key": "B",
+              "text": "The number of guests to receive."
+            },
+            {
+              "key": "C",
+              "text": "The facilities to provide."
+            },
+            {
+              "key": "D",
+              "text": "Opportunities for income."
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "clipStart": 589.41,
+          "clipEnd": 612.53,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 589.41,
+              "end": 612.53
+            }
+          ],
+          "transcript": "The final consideration is a financial one, potential B&B hosts must be realistic about opportunities for income.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202512",
+              "sectionId": "t1s3",
+              "sentenceIndex": 60
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

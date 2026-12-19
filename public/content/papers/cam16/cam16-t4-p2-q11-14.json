@@ -1,0 +1,137 @@
+{
+  "id": "cam16-t4-p2-q11-14",
+  "bookId": "cam16",
+  "bookNumber": 16,
+  "test": 4,
+  "part": 2,
+  "firstQuestion": 11,
+  "lastQuestion": 14,
+  "audio": "cam16/audio/cam16-t4-p2.mp3",
+  "durationSec": 385.1,
+  "blocks": [
+    {
+      "kind": "choice",
+      "firstQuestion": 11,
+      "lastQuestion": 14,
+      "instruction": "Choose the correct letter, A, B or C.",
+      "questions": [
+        {
+          "numbers": [
+            11
+          ],
+          "selectCount": 1,
+          "prompt": "A survey found people's main concern about traffic was",
+          "options": [
+            {
+              "key": "A",
+              "text": "cuts to public transport."
+            },
+            {
+              "key": "B",
+              "text": "poor maintenance of roads."
+            },
+            {
+              "key": "C",
+              "text": "changes in the type of traffic."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 68.27,
+          "clipEnd": 80.79,
+          "transcript": "complained about the increasing number of heavy vehicles using our local roads",
+          "trapDetail": "'increasing number of heavy vehicles' = 'changes in the type of traffic' (C).",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            12
+          ],
+          "selectCount": 1,
+          "prompt": "Which change will shortly be made to the cycle path next to the river?",
+          "options": [
+            {
+              "key": "A",
+              "text": "It will be widened."
+            },
+            {
+              "key": "B",
+              "text": "It will be extended."
+            },
+            {
+              "key": "C",
+              "text": "It will be resurfaced."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 100.45,
+          "clipEnd": 106.01,
+          "transcript": "overtaking can be a problem so we're going to add a bit on the side to make it wider",
+          "trapDetail": "'add a bit on side to make wider' = 'It will be widened' (A).",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            13
+          ],
+          "selectCount": 1,
+          "prompt": "Plans for a pedestrian crossing have been postponed because",
+          "options": [
+            {
+              "key": "A",
+              "text": "the Post Office has moved."
+            },
+            {
+              "key": "B",
+              "text": "the proposed location is unsafe."
+            },
+            {
+              "key": "C",
+              "text": "funding is not available at present."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 134.71,
+          "clipEnd": 148.99,
+          "transcript": "told us that it would be dangerous to have a pedestrian crossing where we'd originally planned it as there's a bend",
+          "trapDetail": "'dangerous where planned due to bend' = 'proposed location is unsafe' (B).",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            14
+          ],
+          "selectCount": 1,
+          "prompt": "On Station Road, notices have been erected",
+          "options": [
+            {
+              "key": "A",
+              "text": "telling cyclists not to leave their bikes outside the station ticket office."
+            },
+            {
+              "key": "B",
+              "text": "asking motorists to switch off engines when waiting at the level crossing."
+            },
+            {
+              "key": "C",
+              "text": "warning pedestrians to leave enough time when crossing the railway line."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 149.62,
+          "clipEnd": 162.96,
+          "transcript": "got signs up requesting them not to leave their engines running at that time",
+          "trapDetail": "'signs requesting not to leave engines running' = 'asking motorists to switch off engines' (B).",
+          "distractors": []
+        }
+      ]
+    }
+  ]
+}

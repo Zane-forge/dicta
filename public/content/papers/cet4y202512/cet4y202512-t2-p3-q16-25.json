@@ -1,0 +1,527 @@
+{
+  "id": "cet4y202512-t2-p3-q16-25",
+  "bookId": "cet4y202512",
+  "bookNumber": 202512,
+  "exam": "cet4",
+  "year": 2025,
+  "month": 12,
+  "variant": 2,
+  "materialType": "passage",
+  "test": 2,
+  "part": 3,
+  "firstQuestion": 16,
+  "lastQuestion": 25,
+  "audio": "cet4y202512/audio/cet4y202512-t2-p3.mp3",
+  "durationSec": 534.73,
+  "blocks": [
+    {
+      "kind": "choice",
+      "firstQuestion": 16,
+      "lastQuestion": 18,
+      "instruction": "Passage 1 · Questions 16–18",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 0,
+        "end": 181.15
+      },
+      "questions": [
+        {
+          "numbers": [
+            16
+          ],
+          "selectCount": 1,
+          "prompt": "What does the passage say is a major flaw of analytical decision-making?",
+          "options": [
+            {
+              "key": "A",
+              "text": "It is time consuming."
+            },
+            {
+              "key": "B",
+              "text": "It is unfit for crucial issues."
+            },
+            {
+              "key": "C",
+              "text": "It relies too much on solid data."
+            },
+            {
+              "key": "D",
+              "text": "It dulls a leader's sense of urgency."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 20.38,
+          "clipEnd": 33.45,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 20.38,
+              "end": 33.45
+            }
+          ],
+          "transcript": "A key flaw with analytical decision-making is that it takes time.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202512",
+              "sectionId": "t2s3",
+              "sentenceIndex": 3
+            }
+          ]
+        },
+        {
+          "numbers": [
+            17
+          ],
+          "selectCount": 1,
+          "prompt": "What does a leader tend to do when they are committed to analytical decision-making?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Depend on digital technology."
+            },
+            {
+              "key": "B",
+              "text": "Make assumptions and guesses."
+            },
+            {
+              "key": "C",
+              "text": "Ignore others' thoughts and ideas."
+            },
+            {
+              "key": "D",
+              "text": "Lay emphasis on thinking flexibly."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 69.88,
+          "clipEnd": 78.81,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 69.88,
+              "end": 78.81
+            }
+          ],
+          "transcript": "Inflexibility causes you to ignore or avoid listening to the thoughts and ideas of others.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202512",
+              "sectionId": "t2s3",
+              "sentenceIndex": 10
+            }
+          ]
+        },
+        {
+          "numbers": [
+            18
+          ],
+          "selectCount": 1,
+          "prompt": "What is a key strength of analytical decision-making?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Maximizing the advantage of available resources."
+            },
+            {
+              "key": "B",
+              "text": "Minimizing the possibility of a wrong decision."
+            },
+            {
+              "key": "C",
+              "text": "Discovering new potential markets."
+            },
+            {
+              "key": "D",
+              "text": "Perfecting promotional strategies."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 83.72,
+          "clipEnd": 93.89,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 83.72,
+              "end": 93.89
+            }
+          ],
+          "transcript": "By relying on facts and data, you minimize your potential for a wrong decision.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202512",
+              "sectionId": "t2s3",
+              "sentenceIndex": 13
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "firstQuestion": 19,
+      "lastQuestion": 21,
+      "instruction": "Passage 2 · Questions 19–21",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 181.15,
+        "end": 350.41
+      },
+      "questions": [
+        {
+          "numbers": [
+            19
+          ],
+          "selectCount": 1,
+          "prompt": "What do we learn about Branyas Morera?",
+          "options": [
+            {
+              "key": "A",
+              "text": "She is one of the world's best-known pianists."
+            },
+            {
+              "key": "B",
+              "text": "She celebrated her 110th birthday this April."
+            },
+            {
+              "key": "C",
+              "text": "She moved to the U.S. at a young age."
+            },
+            {
+              "key": "D",
+              "text": "She is the world's oldest individual."
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "clipStart": 186.4,
+          "clipEnd": 204.59,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 186.4,
+              "end": 204.59
+            }
+          ],
+          "transcript": "That means she's been alive longer than any other living individual.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202512",
+              "sectionId": "t2s3",
+              "sentenceIndex": 19
+            }
+          ]
+        },
+        {
+          "numbers": [
+            20
+          ],
+          "selectCount": 1,
+          "prompt": "What is one of Branyas Morera's secrets to living a long life?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Being always active on social media."
+            },
+            {
+              "key": "B",
+              "text": "Doing regular and vigorous exercise."
+            },
+            {
+              "key": "C",
+              "text": "Playing the piano from a young age."
+            },
+            {
+              "key": "D",
+              "text": "Following a specific diet every day."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 219.04,
+          "clipEnd": 234.55,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 219.04,
+              "end": 234.55
+            }
+          ],
+          "transcript": "These include playing the piano from a young age.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202512",
+              "sectionId": "t2s3",
+              "sentenceIndex": 25
+            }
+          ]
+        },
+        {
+          "numbers": [
+            21
+          ],
+          "selectCount": 1,
+          "prompt": "What does Branyas Morera think also contributes to a long life?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Eating as little as one can possibly manage."
+            },
+            {
+              "key": "B",
+              "text": "Having the ability to forget things selectively."
+            },
+            {
+              "key": "C",
+              "text": "Figuring out the positive properties of each food item."
+            },
+            {
+              "key": "D",
+              "text": "Knowing how to remember major events in one's life."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 263.18,
+          "clipEnd": 276.01,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 263.18,
+              "end": 276.01
+            }
+          ],
+          "transcript": "She has also said that the secret to a long life is \"knowing how to choose\" what to forget.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202512",
+              "sectionId": "t2s3",
+              "sentenceIndex": 32
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "firstQuestion": 22,
+      "lastQuestion": 25,
+      "instruction": "Passage 3 · Questions 22–25",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 350.41,
+        "end": 534.73
+      },
+      "questions": [
+        {
+          "numbers": [
+            22
+          ],
+          "selectCount": 1,
+          "prompt": "What is of great importance to students according to the speaker?",
+          "options": [
+            {
+              "key": "A",
+              "text": "The ability to learn."
+            },
+            {
+              "key": "B",
+              "text": "The first day of school."
+            },
+            {
+              "key": "C",
+              "text": "How teachers perceive them."
+            },
+            {
+              "key": "D",
+              "text": "Where they sit in the classroom."
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "clipStart": 359.94,
+          "clipEnd": 373.23,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 359.94,
+              "end": 373.23
+            }
+          ],
+          "transcript": "Studies report that where you sit in the classroom can impact your ability to learn and the way your teacher perceives you.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202512",
+              "sectionId": "t2s3",
+              "sentenceIndex": 39
+            }
+          ]
+        },
+        {
+          "numbers": [
+            23
+          ],
+          "selectCount": 1,
+          "prompt": "What did one study find about students seated in the middle of the classroom?",
+          "options": [
+            {
+              "key": "A",
+              "text": "They often received close attention from the instructors."
+            },
+            {
+              "key": "B",
+              "text": "They obtained the highest grade average in their class."
+            },
+            {
+              "key": "C",
+              "text": "They actually wanted a clear vision of the blackboard."
+            },
+            {
+              "key": "D",
+              "text": "They scored higher than students sitting behind them."
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "clipStart": 379.1,
+          "clipEnd": 397.67,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 379.1,
+              "end": 397.67
+            }
+          ],
+          "transcript": "Students sitting in the middle of the classroom also outscored students sitting behind them.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202512",
+              "sectionId": "t2s3",
+              "sentenceIndex": 45
+            }
+          ]
+        },
+        {
+          "numbers": [
+            24
+          ],
+          "selectCount": 1,
+          "prompt": "What can eye contact, visibility and more interaction probably bring about?",
+          "options": [
+            {
+              "key": "A",
+              "text": "A higher grade average among all students of a class."
+            },
+            {
+              "key": "B",
+              "text": "A better connection between instructors and students."
+            },
+            {
+              "key": "C",
+              "text": "A stronger support for a student-centered teaching approach."
+            },
+            {
+              "key": "D",
+              "text": "A more favorable atmosphere for effective classroom learning."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 405.78,
+          "clipEnd": 422.87,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 405.78,
+              "end": 422.87
+            }
+          ],
+          "transcript": "Perhaps the connection is made because of eye contact and visibility and more interaction.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202512",
+              "sectionId": "t2s3",
+              "sentenceIndex": 49
+            }
+          ]
+        },
+        {
+          "numbers": [
+            25
+          ],
+          "selectCount": 1,
+          "prompt": "What do we learn about extremely shy students sitting in the front row of the classroom?",
+          "options": [
+            {
+              "key": "A",
+              "text": "They may experience some unwanted stress."
+            },
+            {
+              "key": "B",
+              "text": "They may try hard to show their preparedness."
+            },
+            {
+              "key": "C",
+              "text": "They may receive extra attention from the instructor."
+            },
+            {
+              "key": "D",
+              "text": "They may feel helpless when called on by the instructor."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 423.68,
+          "clipEnd": 440.01,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 423.68,
+              "end": 440.01
+            }
+          ],
+          "transcript": "So for students who are not prepared and for those who are extremely shy, the attention could cause some unwanted stress.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202512",
+              "sectionId": "t2s3",
+              "sentenceIndex": 51
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

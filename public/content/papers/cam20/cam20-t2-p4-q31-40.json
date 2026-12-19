@@ -1,0 +1,190 @@
+{
+  "id": "cam20-t2-p4-q31-40",
+  "bookId": "cam20",
+  "bookNumber": 20,
+  "test": 2,
+  "part": 4,
+  "firstQuestion": 31,
+  "lastQuestion": 40,
+  "audio": "cam20/audio/cam20-t2-p4.mp3",
+  "durationSec": 571.42,
+  "blocks": [
+    {
+      "kind": "completion",
+      "firstQuestion": 31,
+      "lastQuestion": 40,
+      "instruction": "ONE WORD ONLY",
+      "sections": [
+        {
+          "heading": null,
+          "questions": [
+            {
+              "number": 31,
+              "before": "The growth in interest in food fashions started with ",
+              "after": " of food being shared on social media",
+              "answer": "photos",
+              "accepted": [],
+              "clipStart": 91.64,
+              "clipEnd": 105.68,
+              "transcript": "when people first began taking photos of their food and instantly sharing them with their friends",
+              "trapDetail": "'taking photos of their food' -> 'photos'.",
+              "distractors": [
+                "smartphone"
+              ]
+            },
+            {
+              "number": 32,
+              "before": "Sales of ",
+              "after": " food brands have grown rapidly this way",
+              "answer": "vegan",
+              "accepted": [],
+              "clipStart": 151.68,
+              "clipEnd": 160.32,
+              "transcript": "Companies which sell vegan produce were pioneers in being able to increase sales really quickly in this way",
+              "trapDetail": "'vegan produce' / 'vegan food brands'.",
+              "distractors": [
+                "different"
+              ]
+            },
+            {
+              "number": 33,
+              "before": "Famous ",
+              "after": " are influential",
+              "answer": "chefs",
+              "accepted": [],
+              "clipStart": 172.91,
+              "clipEnd": 187.77,
+              "transcript": "particularly interested in what well-known chefs are putting on their menus",
+              "trapDetail": "'well-known chefs' = 'Famous chefs'.",
+              "distractors": [
+                "supermarkets"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "The avocado",
+          "questions": [
+            {
+              "number": 34,
+              "before": "",
+              "after": " were invited to visit growers in South Africa",
+              "answer": "journalists",
+              "accepted": [],
+              "clipStart": 213.69,
+              "clipEnd": 221.67,
+              "transcript": "They paid for a group of journalists to travel out to South Africa to meet avocado farmers",
+              "trapDetail": "The ones who were invited to travel were 'journalists'; farmers were the ones being visited.",
+              "distractors": [
+                "growers",
+                "farmers"
+              ]
+            },
+            {
+              "number": 35,
+              "before": "Advertising focused on its ",
+              "after": " benefits",
+              "answer": "health",
+              "accepted": [],
+              "clipStart": 236.61,
+              "clipEnd": 246.99,
+              "transcript": "rich in nutrients and therefore beneficial for health",
+              "trapDetail": "'beneficial for health' = 'health benefits'.",
+              "distractors": [
+                "nutrients",
+                "superfood"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Oat milk",
+          "questions": [
+            {
+              "number": 36,
+              "before": "Promotion in the USA through ",
+              "after": " shops reduced the need for advertising",
+              "answer": "coffee",
+              "accepted": [],
+              "clipStart": 311.08,
+              "clipEnd": 324.64,
+              "transcript": "getting the product into coffee chains, which removed the need for a big advertising budget",
+              "trapDetail": "'coffee chains' = 'coffee shops'.",
+              "distractors": [
+                "supermarkets"
+              ]
+            },
+            {
+              "number": 37,
+              "before": "It appealed to consumers who are concerned about the ",
+              "after": "",
+              "answer": "environment",
+              "accepted": [],
+              "clipStart": 338.44,
+              "clipEnd": 343.84,
+              "transcript": "Many consumers prefer it because it has less of an impact on the environment",
+              "trapDetail": "'less of an impact on the environment' = 'concerned about the environment'.",
+              "distractors": [
+                "water",
+                "carbon footprint"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Norwegian skrei",
+          "questions": [
+            {
+              "number": 38,
+              "before": "has helped strengthen the ",
+              "after": " of Norwegian seafood",
+              "answer": "reputation",
+              "accepted": [],
+              "clipStart": 371.67,
+              "clipEnd": 401.06,
+              "transcript": "used by a food marketing agency to build the reputation of Norway's fisheries in general",
+              "trapDetail": "'build the reputation' = 'strengthen the reputation'.",
+              "distractors": [
+                "fisheries"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Ethical concerns",
+          "questions": [
+            {
+              "number": 39,
+              "before": "Quinoa: ",
+              "after": " rose dramatically, making it unaffordable for locals",
+              "answer": "price",
+              "accepted": [],
+              "clipStart": 418.75,
+              "clipEnd": 429.55,
+              "transcript": "when demand peaked some years ago, the price soared, making it unaffordable for local people",
+              "trapDetail": "Demand peaked (cause), but the 'price' soared (making it unaffordable).",
+              "distractors": [
+                "demand"
+              ]
+            },
+            {
+              "number": 40,
+              "before": "Continuous farming reduced ",
+              "after": " fertility",
+              "answer": "soil",
+              "accepted": [],
+              "clipStart": 447.31,
+              "clipEnd": 458.17,
+              "transcript": "One issue has been that the fertility of the soil decreased dramatically",
+              "trapDetail": "Prompt: '[soil] fertility'; Audio: 'fertility of the soil'.",
+              "distractors": [
+                "land",
+                "desertification"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

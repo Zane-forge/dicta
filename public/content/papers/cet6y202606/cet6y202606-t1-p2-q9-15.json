@@ -1,0 +1,378 @@
+{
+  "id": "cet6y202606-t1-p2-q9-15",
+  "bookId": "cet6y202606",
+  "bookNumber": 202606,
+  "exam": "cet6",
+  "year": 2026,
+  "month": 6,
+  "variant": 1,
+  "materialType": "passage",
+  "test": 1,
+  "part": 2,
+  "firstQuestion": 9,
+  "lastQuestion": 15,
+  "audio": "cet6y202606/audio/cet6y202606-t1-p2.mp3",
+  "durationSec": 360.59,
+  "blocks": [
+    {
+      "kind": "choice",
+      "firstQuestion": 9,
+      "lastQuestion": 11,
+      "instruction": "Passage 1 · Questions 9–11",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 0,
+        "end": 175.32
+      },
+      "questions": [
+        {
+          "numbers": [
+            9
+          ],
+          "selectCount": 1,
+          "prompt": "What can makeup do according to new research from the University of Stirling in Scotland?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Alter others' perceptions of the wearer."
+            },
+            {
+              "key": "B",
+              "text": "Win others' admiration for the wearer."
+            },
+            {
+              "key": "C",
+              "text": "Enhance the wearer's confidence."
+            },
+            {
+              "key": "D",
+              "text": "Change the wearer's appearance."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 1.46,
+          "clipEnd": 30.35,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 1.46,
+              "end": 30.35
+            }
+          ],
+          "transcript": "According to new research from the University of Stirling in Scotland, although both men and women perceive women who wear makeup as being of a higher status, men associate makeup with prestigious, positive qualities, while women view other women wearing makeup as being dominant and a potential threat.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202606",
+              "sectionId": "t1s2",
+              "sentenceIndex": 1
+            }
+          ]
+        },
+        {
+          "numbers": [
+            10
+          ],
+          "selectCount": 1,
+          "prompt": "How did both men and women rate the faces with cosmetics in the new research?",
+          "options": [
+            {
+              "key": "A",
+              "text": "As being a greater threat."
+            },
+            {
+              "key": "B",
+              "text": "As being of higher prestige."
+            },
+            {
+              "key": "C",
+              "text": "As being more dominant."
+            },
+            {
+              "key": "D",
+              "text": "As being more attractive."
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "clipStart": 10.57,
+          "clipEnd": 47.73,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 10.57,
+              "end": 47.73
+            }
+          ],
+          "transcript": "According to new research from the University of Stirling in Scotland, although both men and women perceive women who wear makeup as being of a higher status, men associate makeup with prestigious, positive qualities, while women view other women wearing makeup as being dominant and a potential threat. The research showed that men and women both rated the faces with cosmetics as being more attractive, but only women rated made-up faces as being more dominant, while only men rated made-up faces as being higher in prestige.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202606",
+              "sectionId": "t1s2",
+              "sentenceIndex": 1
+            },
+            {
+              "bookId": "cet6y202606",
+              "sectionId": "t1s2",
+              "sentenceIndex": 2
+            }
+          ]
+        },
+        {
+          "numbers": [
+            11
+          ],
+          "selectCount": 1,
+          "prompt": "Why does a female candidate need to know the gender of the hiring committee members?",
+          "options": [
+            {
+              "key": "A",
+              "text": "It might influence her way of introducing herself."
+            },
+            {
+              "key": "B",
+              "text": "It might impact her dressing style for the occasion."
+            },
+            {
+              "key": "C",
+              "text": "It might affect her decision on applying cosmetics."
+            },
+            {
+              "key": "D",
+              "text": "It might sway her view on the interviewers' questions."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 76.98,
+          "clipEnd": 99.25,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 76.98,
+              "end": 99.25
+            }
+          ],
+          "transcript": "At a job interview, knowing whether the hiring committee will consist of men or women might influence a female candidate's decision about wearing makeup.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202606",
+              "sectionId": "t1s2",
+              "sentenceIndex": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "firstQuestion": 12,
+      "lastQuestion": 15,
+      "instruction": "Passage 2 · Questions 12–15",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 175.32,
+        "end": 360.59
+      },
+      "questions": [
+        {
+          "numbers": [
+            12
+          ],
+          "selectCount": 1,
+          "prompt": "What methods do some advertisements trumpet about changing a habit?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Those involving no self-recognition."
+            },
+            {
+              "key": "B",
+              "text": "Those forcing us to clench our teeth."
+            },
+            {
+              "key": "C",
+              "text": "Those resisting various temptations."
+            },
+            {
+              "key": "D",
+              "text": "Those requiring no willpower at all."
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "clipStart": 176.86,
+          "clipEnd": 184.43,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 176.86,
+              "end": 184.43
+            }
+          ],
+          "transcript": "You may have seen advertisements trumpeting methods of changing a habit that require absolutely no willpower whatsoever.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202606",
+              "sectionId": "t1s2",
+              "sentenceIndex": 9
+            }
+          ]
+        },
+        {
+          "numbers": [
+            13
+          ],
+          "selectCount": 1,
+          "prompt": "What does the speaker define willpower as?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Regulating one's actions for the sake of good health."
+            },
+            {
+              "key": "B",
+              "text": "Controlling one's actions with a motivating thought."
+            },
+            {
+              "key": "C",
+              "text": "Using practical examples to guide one's behavior."
+            },
+            {
+              "key": "D",
+              "text": "Denying oneself any comfort to prevent diseases."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 206.52,
+          "clipEnd": 221.27,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 206.52,
+              "end": 221.27
+            }
+          ],
+          "transcript": "I define willpower as \"using only the thought of your motivators to control your actions.\" Let's say your motivators are \"prevent diabetes\" and \"reach a healthy weight\".",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202606",
+              "sectionId": "t1s2",
+              "sentenceIndex": 14
+            }
+          ]
+        },
+        {
+          "numbers": [
+            14
+          ],
+          "selectCount": 1,
+          "prompt": "What may sound amazing enough as regards willpower?",
+          "options": [
+            {
+              "key": "A",
+              "text": "It equips us with an expert skill."
+            },
+            {
+              "key": "B",
+              "text": "It exerts an enduring force on us."
+            },
+            {
+              "key": "C",
+              "text": "It leads to a burning goal."
+            },
+            {
+              "key": "D",
+              "text": "It begins with a bright idea."
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "clipStart": 221.64,
+          "clipEnd": 241.57,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 221.64,
+              "end": 241.57
+            }
+          ],
+          "transcript": "So, amazingly enough, willpower begins with a thought—a bright idea—some way to improve your life or contribute to others.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202606",
+              "sectionId": "t1s2",
+              "sentenceIndex": 16
+            }
+          ]
+        },
+        {
+          "numbers": [
+            15
+          ],
+          "selectCount": 1,
+          "prompt": "What does the speaker say may make for effective willpower?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Any cherished goal."
+            },
+            {
+              "key": "B",
+              "text": "Any positive mindset."
+            },
+            {
+              "key": "C",
+              "text": "Any personal instinct."
+            },
+            {
+              "key": "D",
+              "text": "Any valued role model."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 252.3,
+          "clipEnd": 268.95,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 252.3,
+              "end": 268.95
+            }
+          ],
+          "transcript": "In fact, any goal that you value strongly counts.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202606",
+              "sectionId": "t1s2",
+              "sentenceIndex": 21
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

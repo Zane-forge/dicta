@@ -1,0 +1,693 @@
+{
+  "id": "t3s4",
+  "test": 3,
+  "section": 4,
+  "title": "Inclusive design",
+  "sentences": [
+    {
+      "index": 0,
+      "audio": "audio/t3s4/000.mp3",
+      "start": 70.64,
+      "end": 77.4,
+      "text": "It's only relatively recently that designers have become aware of the need to be inclusive when designing products.",
+      "blanks": [
+        {
+          "id": "t3s4-b001",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 81,
+          "charEnd": 90,
+          "answer": "inclusive",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "audio": "audio/t3s4/001.mp3",
+      "start": 77.4,
+      "end": 80.95,
+      "text": "But what does that mean exactly?",
+      "blanks": []
+    },
+    {
+      "index": 2,
+      "audio": "audio/t3s4/002.mp3",
+      "start": 80.95,
+      "end": 88.12,
+      "text": "Well, it simply means designing products that span economic, social and cultural barriers.",
+      "blanks": [
+        {
+          "id": "t3s4-b002",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 72,
+          "charEnd": 89,
+          "answer": "cultural barriers",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "audio": "audio/t3s4/003.mp3",
+      "start": 88.12,
+      "end": 101.63,
+      "text": "It means making sure products are accessible, so that as many different types of people as possible can use them, without any type of adaptation having to be made to the original design.",
+      "blanks": [
+        {
+          "id": "t3s4-b003",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 34,
+          "charEnd": 44,
+          "answer": "accessible",
+          "accepted": []
+        },
+        {
+          "id": "t3s4-b004",
+          "kind": "keypoint",
+          "questionNo": 31,
+          "charStart": 134,
+          "charEnd": 144,
+          "answer": "adaptation",
+          "accepted": [
+            "adaptations"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "audio": "audio/t3s4/004.mp3",
+      "start": 101.63,
+      "end": 108.8,
+      "text": "Inclusive design is often linked with universal design, although they are not quite the same thing.",
+      "blanks": []
+    },
+    {
+      "index": 5,
+      "audio": "audio/t3s4/005.mp3",
+      "start": 108.8,
+      "end": 121.27,
+      "text": "Universal design aims to make products that work for everyone and that includes considering the needs of people who have cognitive difficulties, which can present quite a challenge.",
+      "blanks": [
+        {
+          "id": "t3s4-b005",
+          "kind": "keypoint",
+          "questionNo": 32,
+          "charStart": 121,
+          "charEnd": 130,
+          "answer": "cognitive",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "audio": "audio/t3s4/006.mp3",
+      "start": 121.27,
+      "end": 127.55,
+      "text": "Today examples of successful inclusive design can be seen all around us.",
+      "blanks": []
+    },
+    {
+      "index": 7,
+      "audio": "audio/t3s4/007.mp3",
+      "start": 127.55,
+      "end": 146.12,
+      "text": "In workplaces it is common to see desks which can be adjusted to suit people of different heights or for wheelchair users This still isn't always the case, however, and is one reason why office workers often suffer from back or neck problems.",
+      "blanks": [
+        {
+          "id": "t3s4-b006",
+          "kind": "keypoint",
+          "questionNo": 33,
+          "charStart": 34,
+          "charEnd": 39,
+          "answer": "desks",
+          "accepted": [
+            "desk"
+          ]
+        },
+        {
+          "id": "t3s4-b007",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 53,
+          "charEnd": 61,
+          "answer": "adjusted",
+          "accepted": []
+        },
+        {
+          "id": "t3s4-b008",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 105,
+          "charEnd": 121,
+          "answer": "wheelchair users",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "audio": "audio/t3s4/008.mp3",
+      "start": 146.12,
+      "end": 157.85,
+      "text": "You'll find another example in the public toilets of countless hotels, airports and offices.",
+      "blanks": []
+    },
+    {
+      "index": 9,
+      "audio": "audio/t3s4/009.mp3",
+      "start": 157.85,
+      "end": 160.63,
+      "text": "Taps that you activate by sensor require no pressing or twisting movements.",
+      "blanks": [
+        {
+          "id": "t3s4-b009",
+          "kind": "keypoint",
+          "questionNo": 34,
+          "charStart": 0,
+          "charEnd": 4,
+          "answer": "taps",
+          "accepted": [
+            "tap",
+            "Taps"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "audio": "audio/t3s4/010.mp3",
+      "start": 160.63,
+      "end": 168.49,
+      "text": "These are not only more hygienic, they're also easier for people with dexterity or mobility issues.",
+      "blanks": [
+        {
+          "id": "t3s4-b010",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 24,
+          "charEnd": 32,
+          "answer": "hygienic",
+          "accepted": []
+        },
+        {
+          "id": "t3s4-b011",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 83,
+          "charEnd": 98,
+          "answer": "mobility issues",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "audio": "audio/t3s4/011.mp3",
+      "start": 168.49,
+      "end": 177.9,
+      "text": "The tech industry has been criticised in the past for focusing too much on young consumers, but this is changing.",
+      "blanks": [
+        {
+          "id": "t3s4-b012",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 4,
+          "charEnd": 17,
+          "answer": "tech industry",
+          "accepted": []
+        },
+        {
+          "id": "t3s4-b013",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 81,
+          "charEnd": 90,
+          "answer": "consumers",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "audio": "audio/t3s4/012.mp3",
+      "start": 177.9,
+      "end": 182.16,
+      "text": "Many products are now designed with the elderly in mind.",
+      "blanks": [
+        {
+          "id": "t3s4-b014",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 40,
+          "charEnd": 47,
+          "answer": "elderly",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "audio": "audio/t3s4/013.mp3",
+      "start": 182.16,
+      "end": 201.26,
+      "text": "For example, it's well known that vision declines with age and that we also become worse at distinguishing between similar colours, in particular shades of blue, which is why software designers rarely create interfaces with this colour.",
+      "blanks": [
+        {
+          "id": "t3s4-b015",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 34,
+          "charEnd": 40,
+          "answer": "vision",
+          "accepted": []
+        },
+        {
+          "id": "t3s4-b016",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 92,
+          "charEnd": 114,
+          "answer": "distinguishing between",
+          "accepted": []
+        },
+        {
+          "id": "t3s4-b017",
+          "kind": "keypoint",
+          "questionNo": 35,
+          "charStart": 156,
+          "charEnd": 160,
+          "answer": "blue",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "audio": "audio/t3s4/014.mp3",
+      "start": 201.26,
+      "end": 211.39,
+      "text": "Motor skills also decline with age and some people have difficulty doing everyday things like picking up a cup or opening a door.",
+      "blanks": [
+        {
+          "id": "t3s4-b018",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 0,
+          "charEnd": 12,
+          "answer": "Motor skills",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "audio": "audio/t3s4/015.mp3",
+      "start": 211.39,
+      "end": 216.72,
+      "text": "This can also affect their ability to use a mouse or keyboard.",
+      "blanks": []
+    },
+    {
+      "index": 16,
+      "audio": "audio/t3s4/016.mp3",
+      "start": 216.72,
+      "end": 224.71,
+      "text": "So voice access is now a routine way of making commands.",
+      "blanks": [
+        {
+          "id": "t3s4-b019",
+          "kind": "keypoint",
+          "questionNo": 36,
+          "charStart": 3,
+          "charEnd": 8,
+          "answer": "voice",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "audio": "audio/t3s4/017.mp3",
+      "start": 224.71,
+      "end": 240.22,
+      "text": "It's worth looking at the problems non-inclusive designs cause when not enough consideration is given to a range of users, as it can have a serious impact on people's lives.",
+      "blanks": [
+        {
+          "id": "t3s4-b020",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 140,
+          "charEnd": 154,
+          "answer": "serious impact",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "audio": "audio/t3s4/018.mp3",
+      "start": 240.22,
+      "end": 248.7,
+      "text": "Access is one obvious example because it has such a huge impact on disabled people's independence.",
+      "blanks": [
+        {
+          "id": "t3s4-b021",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 85,
+          "charEnd": 97,
+          "answer": "independence",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "audio": "audio/t3s4/019.mp3",
+      "start": 248.7,
+      "end": 261.48,
+      "text": "Not being able to access public transport because buses or trains are not wheelchair means many disabled people can go out unless someone goes with them.",
+      "blanks": [
+        {
+          "id": "t3s4-b022",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 25,
+          "charEnd": 41,
+          "answer": "public transport",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "audio": "audio/t3s4/020.mp3",
+      "start": 261.48,
+      "end": 272.46,
+      "text": "Safety is another issue. Inexplicably, most cars are still crash-tested using a dummy based on an average-sized male.",
+      "blanks": []
+    },
+    {
+      "index": 21,
+      "audio": "audio/t3s4/021.mp3",
+      "start": 272.46,
+      "end": 284.15,
+      "text": "This has safety implications for all women, particularly those who are pregnant, as the seatbelts worn by the dummy are not adapted to accommodate them.",
+      "blanks": [
+        {
+          "id": "t3s4-b023",
+          "kind": "keypoint",
+          "questionNo": 37,
+          "charStart": 71,
+          "charEnd": 79,
+          "answer": "pregnant",
+          "accepted": []
+        },
+        {
+          "id": "t3s4-b024",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 135,
+          "charEnd": 146,
+          "answer": "accommodate",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "audio": "audio/t3s4/022.mp3",
+      "start": 284.15,
+      "end": 292.79,
+      "text": "Over the past 100 years, workplaces in the UK have, on the whole, become considerably safer.",
+      "blanks": []
+    },
+    {
+      "index": 23,
+      "audio": "audio/t3s4/023.mp3",
+      "start": 292.79,
+      "end": 306.44,
+      "text": "Employers are legally required to provide well-maintained personal protective equipment, or PPE, anything from goggles to full bodysuits, to workers who need it, free of charge.",
+      "blanks": [
+        {
+          "id": "t3s4-b025",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 14,
+          "charEnd": 30,
+          "answer": "legally required",
+          "accepted": []
+        },
+        {
+          "id": "t3s4-b026",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 58,
+          "charEnd": 87,
+          "answer": "personal protective equipment",
+          "accepted": []
+        },
+        {
+          "id": "t3s4-b027",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 162,
+          "charEnd": 176,
+          "answer": "free of charge",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "audio": "audio/t3s4/024.mp3",
+      "start": 306.44,
+      "end": 310.38,
+      "text": "But most PPE is designed to fit men.",
+      "blanks": []
+    },
+    {
+      "index": 25,
+      "audio": "audio/t3s4/025.mp3",
+      "start": 310.38,
+      "end": 324.66,
+      "text": "A recent report found that employers often think that when it comes to female workers, all they need to do to comply with this legal requirement is to buy jackets, for example, designed for a small man.",
+      "blanks": [
+        {
+          "id": "t3s4-b028",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 110,
+          "charEnd": 121,
+          "answer": "comply with",
+          "accepted": []
+        },
+        {
+          "id": "t3s4-b029",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 127,
+          "charEnd": 144,
+          "answer": "legal requirement",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "audio": "audio/t3s4/026.mp3",
+      "start": 324.66,
+      "end": 332.9,
+      "text": "The problem with this is that women can be tall and still have much smaller shoulders than the average man.",
+      "blanks": [
+        {
+          "id": "t3s4-b030",
+          "kind": "keypoint",
+          "questionNo": 38,
+          "charStart": 76,
+          "charEnd": 85,
+          "answer": "shoulders",
+          "accepted": [
+            "shoulder"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "audio": "audio/t3s4/027.mp3",
+      "start": 332.9,
+      "end": 341.32,
+      "text": "Ill-fitting PPE such as high-vis jackets, vests and body armour can put women at risk.",
+      "blanks": [
+        {
+          "id": "t3s4-b031",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 78,
+          "charEnd": 85,
+          "answer": "at risk",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "audio": "audio/t3s4/028.mp3",
+      "start": 341.32,
+      "end": 355.32,
+      "text": "The report found that 95% of women said that their PPE often hampered their work and that this problem was worst in the emergency services. particularly the police.",
+      "blanks": [
+        {
+          "id": "t3s4-b032",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 120,
+          "charEnd": 138,
+          "answer": "emergency services",
+          "accepted": []
+        },
+        {
+          "id": "t3s4-b033",
+          "kind": "keypoint",
+          "questionNo": 39,
+          "charStart": 157,
+          "charEnd": 163,
+          "answer": "police",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "audio": "audio/t3s4/029.mp3",
+      "start": 355.32,
+      "end": 359.3,
+      "text": "Another problem is related to comfort at work.",
+      "blanks": []
+    },
+    {
+      "index": 30,
+      "audio": "audio/t3s4/030.mp3",
+      "start": 359.3,
+      "end": 370.11,
+      "text": "A very common scenario in offices in summertime is to see women wrapped in blankets or wearing sweaters while the air conditioning is on high.",
+      "blanks": [
+        {
+          "id": "t3s4-b034",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 75,
+          "charEnd": 83,
+          "answer": "blankets",
+          "accepted": []
+        },
+        {
+          "id": "t3s4-b035",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 114,
+          "charEnd": 130,
+          "answer": "air conditioning",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "audio": "audio/t3s4/031.mp3",
+      "start": 370.11,
+      "end": 373.96,
+      "text": "Meanwhile, the men are in shorts and T-shirts.",
+      "blanks": []
+    },
+    {
+      "index": 32,
+      "audio": "audio/t3s4/032.mp3",
+      "start": 373.96,
+      "end": 378.91,
+      "text": "This is due to differences in metabolic rates for men and women.",
+      "blanks": [
+        {
+          "id": "t3s4-b036",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 30,
+          "charEnd": 45,
+          "answer": "metabolic rates",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 33,
+      "audio": "audio/t3s4/033.mp3",
+      "start": 378.91,
+      "end": 393.28,
+      "text": "There is a standard setting for air conditioning to be at a temperature of 21 degrees designed to suit men and in most modern offices it is not possible to turn the air conditioning up or down.",
+      "blanks": [
+        {
+          "id": "t3s4-b037",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 11,
+          "charEnd": 27,
+          "answer": "standard setting",
+          "accepted": []
+        },
+        {
+          "id": "t3s4-b038",
+          "kind": "keypoint",
+          "questionNo": 40,
+          "charStart": 60,
+          "charEnd": 71,
+          "answer": "temperature",
+          "accepted": [
+            "metabolic"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 34,
+      "audio": "audio/t3s4/034.mp3",
+      "start": 393.28,
+      "end": 401.78,
+      "text": "This means that many offices which mainly employ women are wasting energy by having the air conditioning set too high.",
+      "blanks": [
+        {
+          "id": "t3s4-b039",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 59,
+          "charEnd": 73,
+          "answer": "wasting energy",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 35,
+      "audio": "audio/t3s4/035.mp3",
+      "start": 401.78,
+      "end": 411.6,
+      "text": "As you can see from the examples I've just mentioned, there are serious consequences for designs which don't consider the needs of all users.",
+      "blanks": [
+        {
+          "id": "t3s4-b040",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 64,
+          "charEnd": 84,
+          "answer": "serious consequences",
+          "accepted": []
+        }
+      ]
+    }
+  ]
+}

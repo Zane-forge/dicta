@@ -1,0 +1,305 @@
+{
+  "id": "cam18-t1-p3-q21-30",
+  "bookId": "cam18",
+  "bookNumber": 18,
+  "test": 1,
+  "part": 3,
+  "firstQuestion": 21,
+  "lastQuestion": 30,
+  "audio": "cam18/audio/cam18-t1-p3.mp3",
+  "durationSec": 400.87,
+  "blocks": [
+    {
+      "kind": "choice",
+      "firstQuestion": 21,
+      "lastQuestion": 26,
+      "instruction": "Choose the correct letter, A, B or C.",
+      "questions": [
+        {
+          "numbers": [
+            21
+          ],
+          "selectCount": 1,
+          "prompt": "What problem did Chantal have at the start of the talk?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Her view of the speaker was blocked."
+            },
+            {
+              "key": "B",
+              "text": "She was unable to find an empty seat."
+            },
+            {
+              "key": "C",
+              "text": "The students next to her were talking."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 90.71,
+          "clipEnd": 93.77,
+          "transcript": "It's hard to see through people's heads, isn't it?",
+          "trapDetail": "'hard to see through people's heads' = 'view of speaker was blocked' (A).",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            22
+          ],
+          "selectCount": 1,
+          "prompt": "What were Hugo and Chantal surprised to hear about the job market?",
+          "options": [
+            {
+              "key": "A",
+              "text": "It has become more competitive than it used to be."
+            },
+            {
+              "key": "B",
+              "text": "There is more variety in it than they had realised."
+            },
+            {
+              "key": "C",
+              "text": "Some areas of it are more exciting than others."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 115.89,
+          "clipEnd": 124.43,
+          "transcript": "whole range of ... areas of work that we hadn't even thought of - like fashion journalism",
+          "trapDetail": "'whole range of areas we hadn't thought of' = 'more variety than realised' (B).",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            23
+          ],
+          "selectCount": 1,
+          "prompt": "Hugo and Chantal agree that the speaker's message was",
+          "options": [
+            {
+              "key": "A",
+              "text": "unfair to them at times."
+            },
+            {
+              "key": "B",
+              "text": "hard for them to follow."
+            },
+            {
+              "key": "C",
+              "text": "critical of the industry."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 149.37,
+          "clipEnd": 153.19,
+          "transcript": "and we're only first years, after all. We've got a lot to learn",
+          "trapDetail": "'we're only first years... felt harsh' = 'unfair to them at times' (A).",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            24
+          ],
+          "selectCount": 1,
+          "prompt": "What do Hugo and Chantal criticise about their school careers advice?",
+          "options": [
+            {
+              "key": "A",
+              "text": "when they received the advice"
+            },
+            {
+              "key": "B",
+              "text": "how much advice was given"
+            },
+            {
+              "key": "C",
+              "text": "who gave the advice"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 159.65,
+          "clipEnd": 169.23,
+          "transcript": "none of them were very inspiring. They could have asked more people like today's speaker to talk to us",
+          "trapDetail": "'could have asked more inspiring people to talk' = 'criticise who gave the advice' (C).",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            25
+          ],
+          "selectCount": 1,
+          "prompt": "When discussing their future, Hugo and Chantal disagree on",
+          "options": [
+            {
+              "key": "A",
+              "text": "which is the best career in fashion."
+            },
+            {
+              "key": "B",
+              "text": "when to choose a career in fashion."
+            },
+            {
+              "key": "C",
+              "text": "why they would like a career in fashion."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 184.29,
+          "clipEnd": 189.69,
+          "transcript": "I promised myself that I'd go through this course and keep an open mind till the end",
+          "trapDetail": "Hugo wants to decide early, Chantal keeps open mind till end = 'when to choose a career' (B).",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            26
+          ],
+          "selectCount": 1,
+          "prompt": "How does Hugo feel about being an unpaid assistant?",
+          "options": [
+            {
+              "key": "A",
+              "text": "He is realistic about the practice."
+            },
+            {
+              "key": "B",
+              "text": "He feels the practice is dishonest."
+            },
+            {
+              "key": "C",
+              "text": "He thinks others want to change the practice."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 206.69,
+          "clipEnd": 209.51,
+          "transcript": "I'm prepared for that, aren't you?",
+          "trapDetail": "'prepared for that' = 'He is realistic about the practice' (A).",
+          "distractors": []
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "firstQuestion": 27,
+      "lastQuestion": 30,
+      "instruction": "Choose TWO letters, A–E.",
+      "questions": [
+        {
+          "numbers": [
+            27,
+            28
+          ],
+          "selectCount": 2,
+          "prompt": "Which TWO mistakes did the speaker admit she made in her first job?",
+          "options": [
+            {
+              "key": "A",
+              "text": "being dishonest to her employer"
+            },
+            {
+              "key": "B",
+              "text": "paying too much attention to how she looked"
+            },
+            {
+              "key": "C",
+              "text": "expecting to become well known"
+            },
+            {
+              "key": "D",
+              "text": "trying to earn a lot of money"
+            },
+            {
+              "key": "E",
+              "text": "openly disliking her client"
+            }
+          ],
+          "answers": [
+            "B",
+            "E"
+          ],
+          "clipStart": 283.08,
+          "clipEnd": 310.74,
+          "transcript": "more interested in her own appearance than his [B] ... should have hidden her negative feelings about him, but she didn't [E]",
+          "trapDetail": "'interested in own appearance' (B); 'didn't hide negative feelings about client' (E).",
+          "distractors": [],
+          "clips": [
+            {
+              "label": "答案 B",
+              "start": 283.08,
+              "end": 289.08
+            },
+            {
+              "label": "答案 E",
+              "start": 304.32,
+              "end": 310.74
+            }
+          ]
+        },
+        {
+          "numbers": [
+            29,
+            30
+          ],
+          "selectCount": 2,
+          "prompt": "Which TWO pieces of retail information do Hugo and Chantal agree would be useful?",
+          "options": [
+            {
+              "key": "A",
+              "text": "the reasons people return fashion items"
+            },
+            {
+              "key": "B",
+              "text": "how much time people have to shop for clothes"
+            },
+            {
+              "key": "C",
+              "text": "fashion designs people want but can't find"
+            },
+            {
+              "key": "D",
+              "text": "the best time of year for fashion buying"
+            },
+            {
+              "key": "E",
+              "text": "the most popular fashion sizes"
+            }
+          ],
+          "answers": [
+            "A",
+            "C"
+          ],
+          "clipStart": 333.69,
+          "clipEnd": 357.33,
+          "transcript": "an item that no one's stocking but that consumers are looking for [C] ... garments sold there were being returned because they fell apart in the wash [A]",
+          "trapDetail": "'garments returned because they fell apart' = reasons people return items (A); 'item no one stocking but looking for' = designs people want but can't find (C).",
+          "distractors": [],
+          "clips": [
+            {
+              "label": "答案 C",
+              "start": 333.69,
+              "end": 342.13
+            },
+            {
+              "label": "答案 A",
+              "start": 349.51,
+              "end": 357.33
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

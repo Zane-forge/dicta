@@ -1,0 +1,645 @@
+{
+  "id": "t3s2",
+  "test": 3,
+  "section": 2,
+  "title": "Who was responsible for starting the community project?",
+  "sentences": [
+    {
+      "index": 0,
+      "audio": "audio/t3s2/000.mp3",
+      "start": 79.26,
+      "end": 85.53,
+      "text": "Hello, I'm Hayden. I'm one of the archaeologists investigating the site here at Bidcuster.",
+      "blanks": [
+        {
+          "id": "t3s2-b001",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 49,
+          "charEnd": 62,
+          "answer": "investigating",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "audio": "audio/t3s2/001.mp3",
+      "start": 85.53,
+      "end": 92.8,
+      "text": "This is the third summer for this community project, and most of the people digging here are volunteers.",
+      "blanks": [
+        {
+          "id": "t3s2-b002",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 34,
+          "charEnd": 51,
+          "answer": "community project",
+          "accepted": []
+        },
+        {
+          "id": "t3s2-b003",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 93,
+          "charEnd": 103,
+          "answer": "volunteers",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "audio": "audio/t3s2/002.mp3",
+      "start": 92.8,
+      "end": 104.39,
+      "text": "I'm a full-time archaeologist for the town council, but I was asked to join the project by NHA, a charity which sets up projects like this up and down the country.",
+      "blanks": [
+        {
+          "id": "t3s2-b004",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 98,
+          "charEnd": 105,
+          "answer": "charity",
+          "accepted": []
+        },
+        {
+          "id": "t3s2-b005",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 112,
+          "charEnd": 119,
+          "answer": "sets up",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "audio": "audio/t3s2/003.mp3",
+      "start": 104.39,
+      "end": 111.96,
+      "text": "As you can see, we're next to Bidcaster Castle, which is great because the owners let us use their facilities.",
+      "blanks": [
+        {
+          "id": "t3s2-b006",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 99,
+          "charEnd": 109,
+          "answer": "facilities",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "audio": "audio/t3s2/004.mp3",
+      "start": 111.96,
+      "end": 116.3,
+      "text": "So, how did we get to where we are today?",
+      "blanks": []
+    },
+    {
+      "index": 5,
+      "audio": "audio/t3s2/005.mp3",
+      "start": 116.3,
+      "end": 125.56,
+      "text": "Many archaeology projects happen when an ancient object is found, and in our case that object was a gold coin.",
+      "blanks": [
+        {
+          "id": "t3s2-b007",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 41,
+          "charEnd": 55,
+          "answer": "ancient object",
+          "accepted": []
+        },
+        {
+          "id": "t3s2-b008",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 100,
+          "charEnd": 109,
+          "answer": "gold coin",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "audio": "audio/t3s2/006.mp3",
+      "start": 125.56,
+      "end": 138.54,
+      "text": "Coins are often found by people using metal detectors to look for things buried in the ground or coins are uncovered when wild animals like rabbits have been digging tunnels.",
+      "blanks": [
+        {
+          "id": "t3s2-b009",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 38,
+          "charEnd": 53,
+          "answer": "metal detectors",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "audio": "audio/t3s2/007.mp3",
+      "start": 138.54,
+      "end": 146.14,
+      "text": "Here, a walker found it on the ground after a rainstorm washed away some of the earth and sand.",
+      "blanks": [
+        {
+          "id": "t3s2-b010",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 56,
+          "charEnd": 67,
+          "answer": "washed away",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "audio": "audio/t3s2/008.mp3",
+      "start": 146.14,
+      "end": 160.56,
+      "text": "When the story of the gold coin hit the news, Peter Swift, an amateur historian, contacted me to say he believed there had been a village on this site, centuries before the castle was built.",
+      "blanks": [
+        {
+          "id": "t3s2-b011",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 62,
+          "charEnd": 79,
+          "answer": "amateur historian",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "audio": "audio/t3s2/009.mp3",
+      "start": 160.56,
+      "end": 176.46,
+      "text": "Just by chance, the team found some old maps and documents in our library, which showed 500-year-old drawings of ruined buildings on the grassy area between the outer stone walls of the castle and the river.",
+      "blanks": [
+        {
+          "id": "t3s2-b012",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 113,
+          "charEnd": 129,
+          "answer": "ruined buildings",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "audio": "audio/t3s2/010.mp3",
+      "start": 176.46,
+      "end": 179.96,
+      "text": "We knew then we were onto something.",
+      "blanks": []
+    },
+    {
+      "index": 11,
+      "audio": "audio/t3s2/011.mp3",
+      "start": 179.96,
+      "end": 189.36,
+      "text": "Over the three summers the team has been here, we've found the remains of several buildings, and more broken pots than you can count.",
+      "blanks": [
+        {
+          "id": "t3s2-b013",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 63,
+          "charEnd": 70,
+          "answer": "remains",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "audio": "audio/t3s2/012.mp3",
+      "start": 189.36,
+      "end": 197.48,
+      "text": "Normally you'd expect to find brooches and other jewellery, but we're still waiting to uncover any such items.",
+      "blanks": []
+    },
+    {
+      "index": 13,
+      "audio": "audio/t3s2/013.mp3",
+      "start": 197.48,
+      "end": 206.19,
+      "text": "The people who once lived here were skilled at making tools from animal bones, as you'll see when you visit the exhibition.",
+      "blanks": [
+        {
+          "id": "t3s2-b014",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 65,
+          "charEnd": 77,
+          "answer": "animal bones",
+          "accepted": []
+        },
+        {
+          "id": "t3s2-b015",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 112,
+          "charEnd": 122,
+          "answer": "exhibition",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "audio": "audio/t3s2/014.mp3",
+      "start": 206.19,
+      "end": 214.23,
+      "text": "Besides the discovery of the village, we've also found evidence of human activity on the other side of the river.",
+      "blanks": [
+        {
+          "id": "t3s2-b016",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 55,
+          "charEnd": 63,
+          "answer": "evidence",
+          "accepted": []
+        },
+        {
+          "id": "t3s2-b017",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 67,
+          "charEnd": 81,
+          "answer": "human activity",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "audio": "audio/t3s2/015.mp3",
+      "start": 214.23,
+      "end": 221.24,
+      "text": "No other houses or huts so far, but we can see the borders of an ancient field system.",
+      "blanks": []
+    },
+    {
+      "index": 16,
+      "audio": "audio/t3s2/016.mp3",
+      "start": 221.24,
+      "end": 229.08,
+      "text": "At one point we found a long wall and thought it was an ancient palace, but it turned out to be a modern wall.",
+      "blanks": [
+        {
+          "id": "t3s2-b018",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 79,
+          "charEnd": 89,
+          "answer": "turned out",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "audio": "audio/t3s2/017.mp3",
+      "start": 229.08,
+      "end": 234.53,
+      "text": "This summer's work will end soon, but we'll be back next summer.",
+      "blanks": []
+    },
+    {
+      "index": 18,
+      "audio": "audio/t3s2/018.mp3",
+      "start": 234.53,
+      "end": 241.27,
+      "text": "In the meantime, we're putting on a series of guided tours for school groups this autumn.",
+      "blanks": [
+        {
+          "id": "t3s2-b019",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 46,
+          "charEnd": 58,
+          "answer": "guided tours",
+          "accepted": []
+        },
+        {
+          "id": "t3s2-b020",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 63,
+          "charEnd": 76,
+          "answer": "school groups",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "audio": "audio/t3s2/019.mp3",
+      "start": 241.27,
+      "end": 246.18,
+      "text": "Oh, and maybe you saw the TV documentary about our project.",
+      "blanks": [
+        {
+          "id": "t3s2-b021",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 26,
+          "charEnd": 40,
+          "answer": "TV documentary",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "audio": "audio/t3s2/020.mp3",
+      "start": 246.18,
+      "end": 253.66,
+      "text": "That suggests the objects we've found are going to the town's museum, but we don't know that for sure yet.",
+      "blanks": []
+    },
+    {
+      "index": 21,
+      "audio": "audio/t3s2/021.mp3",
+      "start": 300.8,
+      "end": 306.1,
+      "text": "When you enter the site, please make sure you keep to the paths at all times.",
+      "blanks": [
+        {
+          "id": "t3s2-b022",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 46,
+          "charEnd": 53,
+          "answer": "keep to",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "audio": "audio/t3s2/022.mp3",
+      "start": 306.7,
+      "end": 312.79,
+      "text": "There are a few other things, the highlights of the site if you like, that I want to mention.",
+      "blanks": []
+    },
+    {
+      "index": 23,
+      "audio": "audio/t3s2/023.mp3",
+      "start": 312.79,
+      "end": 314.85,
+      "text": "Take a look at the map.",
+      "blanks": []
+    },
+    {
+      "index": 24,
+      "audio": "audio/t3s2/024.mp3",
+      "start": 314.85,
+      "end": 318.89,
+      "text": "Our present location is marked at the bottom.",
+      "blanks": []
+    },
+    {
+      "index": 25,
+      "audio": "audio/t3s2/025.mp3",
+      "start": 318.89,
+      "end": 331.64,
+      "text": "This year, we've identified the foundations of an ancient bridge, and it's really exciting today because a team of divers are in the river searching for lost objects.",
+      "blanks": [
+        {
+          "id": "t3s2-b023",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 32,
+          "charEnd": 43,
+          "answer": "foundations",
+          "accepted": []
+        },
+        {
+          "id": "t3s2-b024",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 115,
+          "charEnd": 121,
+          "answer": "divers",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "audio": "audio/t3s2/026.mp3",
+      "start": 331.64,
+      "end": 341.32,
+      "text": "To reach the bridge, take the main path ahead of you, go straight on, and keep going till the path bends to the left.",
+      "blanks": [
+        {
+          "id": "t3s2-b025",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 54,
+          "charEnd": 68,
+          "answer": "go straight on",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "audio": "audio/t3s2/027.mp3",
+      "start": 341.32,
+      "end": 345.46,
+      "text": "You'll see a smaller track leading off to the right.",
+      "blanks": []
+    },
+    {
+      "index": 28,
+      "audio": "audio/t3s2/028.mp3",
+      "start": 345.46,
+      "end": 349.91,
+      "text": "Follow that to take you to the river, where the divers are.",
+      "blanks": []
+    },
+    {
+      "index": 29,
+      "audio": "audio/t3s2/029.mp3",
+      "start": 349.91,
+      "end": 353.57,
+      "text": "You might be interested to see the rubbish pit.",
+      "blanks": [
+        {
+          "id": "t3s2-b026",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 35,
+          "charEnd": 46,
+          "answer": "rubbish pit",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "audio": "audio/t3s2/030.mp3",
+      "start": 353.57,
+      "end": 359.23,
+      "text": "This is very near the castle walls in the north-west corner of the site.",
+      "blanks": []
+    },
+    {
+      "index": 31,
+      "audio": "audio/t3s2/031.mp3",
+      "start": 359.23,
+      "end": 364.31,
+      "text": "It actually dates to the time of the castle and not the ancient village.",
+      "blanks": []
+    },
+    {
+      "index": 32,
+      "audio": "audio/t3s2/032.mp3",
+      "start": 364.31,
+      "end": 372.48,
+      "text": "We found oyster shells and fish bones, and we assumed they were thrown from the castle kitchen above.",
+      "blanks": []
+    },
+    {
+      "index": 33,
+      "audio": "audio/t3s2/033.mp3",
+      "start": 372.48,
+      "end": 379.0,
+      "text": "One area we excavated in the first summer uncovered the site of a meeting hall.",
+      "blanks": [
+        {
+          "id": "t3s2-b027",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 66,
+          "charEnd": 78,
+          "answer": "meeting hall",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 34,
+      "audio": "audio/t3s2/034.mp3",
+      "start": 379.0,
+      "end": 387.58,
+      "text": "We knew it was an important building because it had two rows of post holes, deep enough to support a large roof.",
+      "blanks": []
+    },
+    {
+      "index": 35,
+      "audio": "audio/t3s2/035.mp3",
+      "start": 387.58,
+      "end": 394.89,
+      "text": "It is the largest structure in the central area of the site next to the current excavation area.",
+      "blanks": [
+        {
+          "id": "t3s2-b028",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 80,
+          "charEnd": 95,
+          "answer": "excavation area",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 36,
+      "audio": "audio/t3s2/036.mp3",
+      "start": 394.89,
+      "end": 399.24,
+      "text": "Last year we discovered a fish pond in the ancient village.",
+      "blanks": [
+        {
+          "id": "t3s2-b029",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 26,
+          "charEnd": 35,
+          "answer": "fish pond",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 37,
+      "audio": "audio/t3s2/037.mp3",
+      "start": 399.24,
+      "end": 402.28,
+      "text": "Normally these were beside a river.",
+      "blanks": []
+    },
+    {
+      "index": 38,
+      "audio": "audio/t3s2/038.mp3",
+      "start": 402.28,
+      "end": 408.47,
+      "text": "The pond here is further away, but it's possible the river has moved slightly.",
+      "blanks": []
+    },
+    {
+      "index": 39,
+      "audio": "audio/t3s2/039.mp3",
+      "start": 408.47,
+      "end": 418.88,
+      "text": "Anyway, to get there from here, you turn right at the first information board you come to and follow the path into the trees.",
+      "blanks": [
+        {
+          "id": "t3s2-b030",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 60,
+          "charEnd": 77,
+          "answer": "information board",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 40,
+      "audio": "audio/t3s2/040.mp3",
+      "start": 418.88,
+      "end": 423.39,
+      "text": "Before you come out of the trees, you'll see it on your right.",
+      "blanks": []
+    },
+    {
+      "index": 41,
+      "audio": "audio/t3s2/041.mp3",
+      "start": 423.39,
+      "end": 427.28,
+      "text": "If you reach the river, you've gone too far.",
+      "blanks": []
+    },
+    {
+      "index": 42,
+      "audio": "audio/t3s2/042.mp3",
+      "start": 427.28,
+      "end": 429.9,
+      "text": "So, does anyone have...",
+      "blanks": []
+    }
+  ]
+}

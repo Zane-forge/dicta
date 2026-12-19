@@ -1,0 +1,209 @@
+{
+  "id": "cam20-t3-p4-q31-40",
+  "bookId": "cam20",
+  "bookNumber": 20,
+  "test": 3,
+  "part": 4,
+  "firstQuestion": 31,
+  "lastQuestion": 40,
+  "audio": "cam20/audio/cam20-t3-p4.mp3",
+  "durationSec": 512.95,
+  "blocks": [
+    {
+      "kind": "completion",
+      "firstQuestion": 31,
+      "lastQuestion": 40,
+      "instruction": "ONE WORD ONLY",
+      "sections": [
+        {
+          "heading": "Inclusive design",
+          "questions": [
+            {
+              "number": 31,
+              "before": "accessible without the need for any ",
+              "after": "",
+              "answer": "adaptation",
+              "accepted": [],
+              "clipStart": 88.23,
+              "clipEnd": 101.33,
+              "transcript": "without any type of adaptation having to be made to the original design",
+              "trapDetail": "'without any type of adaptation'.",
+              "distractors": [
+                "design"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Universal design",
+          "questions": [
+            {
+              "number": 32,
+              "before": "catering for people with ",
+              "after": " problems",
+              "answer": "cognitive",
+              "accepted": [],
+              "clipStart": 108.87,
+              "clipEnd": 120.97,
+              "transcript": "considering the needs of people who have cognitive difficulties",
+              "trapDetail": "'cognitive difficulties' = 'cognitive problems'.",
+              "distractors": [
+                "universal"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Examples",
+          "questions": [
+            {
+              "number": 33,
+              "before": "",
+              "after": " which are adjustable, avoiding back or neck problems",
+              "answer": "desks",
+              "accepted": [],
+              "clipStart": 127.6,
+              "clipEnd": 136.92,
+              "transcript": "In workplaces it is common to see desks which can be adjusted to suit people of different heights",
+              "trapDetail": "'desks which can be adjusted' = 'desks which are adjustable'.",
+              "distractors": [
+                "workplaces",
+                "wheelchair"
+              ]
+            },
+            {
+              "number": 34,
+              "before": "",
+              "after": " in public toilets which are easier to use",
+              "answer": "taps",
+              "accepted": [],
+              "clipStart": 146.36,
+              "clipEnd": 168.06,
+              "transcript": "Taps that you activate by sensor require no pressing or twisting movements. These are not only more hygienic, they're also easier for people",
+              "trapDetail": "'Taps that you activate by sensor... easier for people' -> 'taps'.",
+              "distractors": [
+                "sensor"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "To assist the elderly",
+          "questions": [
+            {
+              "number": 35,
+              "before": "Designers avoid using ",
+              "after": " in interfaces",
+              "answer": "blue",
+              "accepted": [],
+              "clipStart": 182.21,
+              "clipEnd": 200.83,
+              "transcript": "worse at distinguishing between similar colours, in particular shades of blue, which is why software designers rarely create interfaces with this colour",
+              "trapDetail": "'shades of blue... designers rarely create interfaces with this colour' -> 'blue'.",
+              "distractors": [
+                "colours",
+                "shades"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": null,
+          "questions": [
+            {
+              "number": 36,
+              "before": "People can make commands using mouse, keyboard, or their ",
+              "after": "",
+              "answer": "voice",
+              "accepted": [],
+              "clipStart": 211.51,
+              "clipEnd": 222.01,
+              "transcript": "So voice access is now a routine way of making commands",
+              "trapDetail": "Parallel input methods: mouse, keyboard, voice.",
+              "distractors": [
+                "commands"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Car safety",
+          "questions": [
+            {
+              "number": 37,
+              "before": "Seatbelts problematic for women, especially ",
+              "after": " women",
+              "answer": "pregnant",
+              "accepted": [],
+              "clipStart": 272.55,
+              "clipEnd": 283.79,
+              "transcript": "safety implications for all women, particularly those who are pregnant, as the seatbelts worn by the dummy are not adapted to accommodate them",
+              "trapDetail": "'particularly those who are pregnant' = 'especially pregnant women'.",
+              "distractors": [
+                "dummy"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Clothing size",
+          "questions": [
+            {
+              "number": 38,
+              "before": "Tall women can have much smaller ",
+              "after": " than men",
+              "answer": "shoulders",
+              "accepted": [],
+              "clipStart": 324.91,
+              "clipEnd": 332.73,
+              "transcript": "women can be tall and still have much smaller shoulders than the average man",
+              "trapDetail": "'much smaller shoulders than the average man'.",
+              "distractors": [
+                "tall",
+                "men"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "PPE",
+          "questions": [
+            {
+              "number": 39,
+              "before": "Hampered work most severely in the ",
+              "after": "",
+              "answer": "police",
+              "accepted": [],
+              "clipStart": 341.6,
+              "clipEnd": 354.7,
+              "transcript": "problem was worst in the emergency services, particularly the police",
+              "trapDetail": "Emergency services is broad category (distractor); specifically 'worst in... particularly the police'.",
+              "distractors": [
+                "emergency services"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Office AC",
+          "questions": [
+            {
+              "number": 40,
+              "before": "Temperature fixed at standard 21° to suit men's ",
+              "after": "",
+              "answer": "temperature",
+              "accepted": [],
+              "clipStart": 378.92,
+              "clipEnd": 393.1,
+              "transcript": "standard setting for air conditioning to be at a temperature of 21 degrees designed to suit men",
+              "trapDetail": "'air conditioning to be at a temperature of 21 degrees'.",
+              "distractors": [
+                "metabolic rates"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "id": "cam17-t3-p2-q16-20",
+  "bookId": "cam17",
+  "bookNumber": 17,
+  "test": 3,
+  "part": 2,
+  "firstQuestion": 16,
+  "lastQuestion": 20,
+  "audio": "cam17/audio/cam17-t3-p2.mp3",
+  "durationSec": 450.38,
+  "blocks": [
+    {
+      "kind": "matching",
+      "firstQuestion": 16,
+      "lastQuestion": 20,
+      "instruction": "Choose FIVE answers from the box and write the correct letter, A–G, next to Questions 16–20.",
+      "boxTitle": "Information",
+      "allowReuse": false,
+      "options": [
+        {
+          "key": "A",
+          "text": "has limited availability"
+        },
+        {
+          "key": "B",
+          "text": "is no longer available"
+        },
+        {
+          "key": "C",
+          "text": "is for over 8s only"
+        },
+        {
+          "key": "D",
+          "text": "requires help from parents"
+        },
+        {
+          "key": "E",
+          "text": "involves an additional fee"
+        },
+        {
+          "key": "F",
+          "text": "is a new activity"
+        },
+        {
+          "key": "G",
+          "text": "was requested by children"
+        }
+      ],
+      "questions": [
+        {
+          "number": 16,
+          "prompt": "Spanish",
+          "answer": "E",
+          "clipStart": 318.76,
+          "clipEnd": 325.62,
+          "transcript": "only activity which we have to make an extra charge for",
+          "trapDetail": "'make an extra charge for' = 'involves an additional fee' (E).",
+          "distractors": []
+        },
+        {
+          "number": 17,
+          "prompt": "Music",
+          "answer": "D",
+          "clipStart": 339.87,
+          "clipEnd": 350.59,
+          "transcript": "rely on parental support for this, so if any of you sing or play an instrument",
+          "trapDetail": "'rely on parental support' = 'requires help from parents' (D).",
+          "distractors": []
+        },
+        {
+          "number": 18,
+          "prompt": "Painting",
+          "answer": "G",
+          "clipStart": 355.79,
+          "clipEnd": 366.83,
+          "transcript": "children kept asking if they could do some art and so we finally gave in",
+          "trapDetail": "'children kept asking' = 'was requested by children' (G).",
+          "distractors": []
+        },
+        {
+          "number": 19,
+          "prompt": "Yoga",
+          "answer": "F",
+          "clipStart": 373.3,
+          "clipEnd": 382.56,
+          "transcript": "meaning to introduce for some time... until now that is",
+          "trapDetail": "'introduced now for first time' = 'is a new activity' (F).",
+          "distractors": []
+        },
+        {
+          "number": 20,
+          "prompt": "Cooking",
+          "answer": "C",
+          "clipStart": 397.67,
+          "clipEnd": 409.77,
+          "transcript": "decided to restrict this to the over 8s",
+          "trapDetail": "'restrict to over 8s' = 'is for over 8s only' (C).",
+          "distractors": []
+        }
+      ],
+      "leadPrompt": "What information is given about each of the following activities on offer?"
+    }
+  ],
+  "audioStartSec": 277.28
+}

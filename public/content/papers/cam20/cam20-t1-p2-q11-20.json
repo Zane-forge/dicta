@@ -1,0 +1,305 @@
+{
+  "id": "cam20-t1-p2-q11-20",
+  "bookId": "cam20",
+  "bookNumber": 20,
+  "test": 1,
+  "part": 2,
+  "firstQuestion": 11,
+  "lastQuestion": 20,
+  "audio": "cam20/audio/cam20-t1-p2.mp3",
+  "durationSec": 514.51,
+  "blocks": [
+    {
+      "kind": "choice",
+      "firstQuestion": 11,
+      "lastQuestion": 16,
+      "instruction": "Choose the correct letter, A, B or C.",
+      "questions": [
+        {
+          "numbers": [
+            11
+          ],
+          "selectCount": 1,
+          "prompt": "Heather says pottery differs from other art forms because",
+          "options": [
+            {
+              "key": "A",
+              "text": "It lasts longer in the ground."
+            },
+            {
+              "key": "B",
+              "text": "It is practised by more people."
+            },
+            {
+              "key": "C",
+              "text": "It can be repaired more easily."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 109.44,
+          "clipEnd": 116.68,
+          "transcript": "Things like baskets and pictures don't survive in the earth in the same way that pots do",
+          "trapDetail": "'survive in the earth' paraphrased as 'lasts longer in the ground'.",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            12
+          ],
+          "selectCount": 1,
+          "prompt": "Archaeologists sometimes identify the use of ancient pottery from",
+          "options": [
+            {
+              "key": "A",
+              "text": "The clay it was made with."
+            },
+            {
+              "key": "B",
+              "text": "The marks that are on it."
+            },
+            {
+              "key": "C",
+              "text": "The basic shape of it."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 135.79,
+          "clipEnd": 157.13,
+          "transcript": "examining the impressions on the clay, the scratches from tools, and the clay itself can reveal where the pots came from",
+          "trapDetail": "Clay reveals 'where the pots came from' (origin distractor), but marks/impressions reveal 'use/function' (storage or cooking).",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            13
+          ],
+          "selectCount": 1,
+          "prompt": "Some people join Heather’s pottery class because they want to",
+          "options": [
+            {
+              "key": "A",
+              "text": "Create an item that looks very old."
+            },
+            {
+              "key": "B",
+              "text": "Find something that they are good at."
+            },
+            {
+              "key": "C",
+              "text": "Make something that will outlive them."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 166.33,
+          "clipEnd": 174.37,
+          "transcript": "hope that something they create will also last longer than they do",
+          "trapDetail": "'last longer than they do' is a direct paraphrase for 'outlive them'.",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            14
+          ],
+          "selectCount": 1,
+          "prompt": "What does Heather value most about being a potter?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Its calming effect"
+            },
+            {
+              "key": "B",
+              "text": "Its messy nature"
+            },
+            {
+              "key": "C",
+              "text": "Its physical benefits"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 188.94,
+          "clipEnd": 202.18,
+          "transcript": "what I love most is the concentration you need to make a good pot. That focus takes you away from the stresses of everyday life",
+          "trapDetail": "Audio anchors 'what I love most' to 'takes you away from the stresses of everyday life' (calming effect).",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            15
+          ],
+          "selectCount": 1,
+          "prompt": "Most of the visitors to Edelman Pottery",
+          "options": [
+            {
+              "key": "A",
+              "text": "Bring friends to join courses."
+            },
+            {
+              "key": "B",
+              "text": "Have never made a pot before."
+            },
+            {
+              "key": "C",
+              "text": "Try to learn techniques too quickly."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 227.94,
+          "clipEnd": 237.02,
+          "transcript": "Like nearly everyone who comes here, I'm sure this is the first time you will have tried the art",
+          "trapDetail": "'Like nearly everyone who comes here' = 'Most of the visitors'; 'first time you have tried' = 'Have never made a pot before'.",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            16
+          ],
+          "selectCount": 1,
+          "prompt": "Heather reminds her visitors that they should",
+          "options": [
+            {
+              "key": "A",
+              "text": "Put on their aprons."
+            },
+            {
+              "key": "B",
+              "text": "Change their clothes."
+            },
+            {
+              "key": "C",
+              "text": "Take off their jewellery."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 243.57,
+          "clipEnd": 252.59,
+          "transcript": "please remove any watches necklaces etc and put them somewhere safe",
+          "trapDetail": "'watches, necklaces etc.' are categorized under the umbrella term 'jewellery'; 'remove' = 'take off'.",
+          "distractors": []
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "firstQuestion": 17,
+      "lastQuestion": 20,
+      "instruction": "Choose TWO letters, A–E.",
+      "questions": [
+        {
+          "numbers": [
+            17,
+            18
+          ],
+          "selectCount": 2,
+          "prompt": "Which TWO things does Heather explain about kilns?",
+          "options": [
+            {
+              "key": "A",
+              "text": "What their function is"
+            },
+            {
+              "key": "B",
+              "text": "When they were invented"
+            },
+            {
+              "key": "C",
+              "text": "Ways of keeping them safe"
+            },
+            {
+              "key": "D",
+              "text": "Where to put one in your home"
+            },
+            {
+              "key": "E",
+              "text": "What some people use instead of one"
+            }
+          ],
+          "answers": [
+            "A",
+            "E"
+          ],
+          "clipStart": 310.8,
+          "clipEnd": 389.11,
+          "transcript": "a kiln, which is basically a very hot oven where you fire the pottery [A] ... Some people fire pottery in a fire pit outside [E]",
+          "trapDetail": "A is defined via 'what is basically a very hot oven'; E is given as 'fire pit outside'.",
+          "distractors": [],
+          "clips": [
+            {
+              "label": "答案 A",
+              "start": 310.8,
+              "end": 322.96
+            },
+            {
+              "label": "答案 E",
+              "start": 380.33,
+              "end": 389.11
+            }
+          ]
+        },
+        {
+          "numbers": [
+            19,
+            20
+          ],
+          "selectCount": 2,
+          "prompt": "Which points does Heather make about a potter’s tools?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Some are hard to hold."
+            },
+            {
+              "key": "B",
+              "text": "Some are worth buying."
+            },
+            {
+              "key": "C",
+              "text": "Some are essential items."
+            },
+            {
+              "key": "D",
+              "text": "Some have memorable names."
+            },
+            {
+              "key": "E",
+              "text": "Some are available for use by participants."
+            }
+          ],
+          "answers": [
+            "C",
+            "E"
+          ],
+          "clipStart": 438.15,
+          "clipEnd": 465.06,
+          "transcript": "some basic tools that you will need to handle the clay on the wheel [C] ... We can provide these and I wouldn't recommend spending money on them yet [E]",
+          "trapDetail": "Distractor B ('worth buying') is directly negated ('wouldn't recommend spending money on them yet'). Option C is 'tools that you will need' (essential) and E is 'We can provide these'.",
+          "distractors": [],
+          "clips": [
+            {
+              "label": "答案 C",
+              "start": 438.15,
+              "end": 445.01
+            },
+            {
+              "label": "答案 E",
+              "start": 459.74,
+              "end": 465.06
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

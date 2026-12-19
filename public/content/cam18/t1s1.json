@@ -1,0 +1,645 @@
+{
+  "id": "t1s1",
+  "test": 1,
+  "section": 1,
+  "title": "Postcode",
+  "sentences": [
+    {
+      "index": 0,
+      "audio": "audio/t1s1/000.mp3",
+      "start": 81.84,
+      "end": 88.4,
+      "text": "Excuse me. Would you mind if I asked you some questions? We're doing a survey on transport.",
+      "blanks": [
+        {
+          "id": "t1s1-b001",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 63,
+          "charEnd": 77,
+          "answer": "doing a survey",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b002",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 81,
+          "charEnd": 90,
+          "answer": "transport",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "audio": "audio/t1s1/001.mp3",
+      "start": 88.4,
+      "end": 90.48,
+      "text": "Yes, that's OK.",
+      "blanks": []
+    },
+    {
+      "index": 2,
+      "audio": "audio/t1s1/002.mp3",
+      "start": 90.48,
+      "end": 92.94,
+      "text": "First of all, can I take your name?",
+      "blanks": []
+    },
+    {
+      "index": 3,
+      "audio": "audio/t1s1/003.mp3",
+      "start": 93.44,
+      "end": 95.76,
+      "text": "Yes. It's Sadie Jones.",
+      "blanks": []
+    },
+    {
+      "index": 4,
+      "audio": "audio/t1s1/004.mp3",
+      "start": 96.36,
+      "end": 103.04,
+      "text": "Thanks very much. And could I have your date of birth – just the year will do, actually. Is that all right?",
+      "blanks": [
+        {
+          "id": "t1s1-b003",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 40,
+          "charEnd": 53,
+          "answer": "date of birth",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "audio": "audio/t1s1/005.mp3",
+      "start": 103.44,
+      "end": 108.44,
+      "text": "Yes, that's fine. It's 1991.",
+      "blanks": []
+    },
+    {
+      "index": 6,
+      "audio": "audio/t1s1/006.mp3",
+      "start": 108.44,
+      "end": 111.91,
+      "text": "So next your postcode, please.",
+      "blanks": [
+        {
+          "id": "t1s1-b004",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 13,
+          "charEnd": 21,
+          "answer": "postcode",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "audio": "audio/t1s1/007.mp3",
+      "start": 111.91,
+      "end": 118.18,
+      "text": "It's DW3Q 7YZ.",
+      "blanks": []
+    },
+    {
+      "index": 8,
+      "audio": "audio/t1s1/008.mp3",
+      "start": 118.18,
+      "end": 121.65,
+      "text": "Great. Thanks. Is that in Wells?",
+      "blanks": []
+    },
+    {
+      "index": 9,
+      "audio": "audio/t1s1/009.mp3",
+      "start": 121.65,
+      "end": 126.8,
+      "text": "No it's actually in Harborne- Wells isn't far from there, though.",
+      "blanks": []
+    },
+    {
+      "index": 10,
+      "audio": "audio/t1s1/010.mp3",
+      "start": 127.14,
+      "end": 131.42,
+      "text": "I really like that area. My grandmother lived there when I was a kid.",
+      "blanks": []
+    },
+    {
+      "index": 11,
+      "audio": "audio/t1s1/011.mp3",
+      "start": 132.0,
+      "end": 134.2,
+      "text": "Yes, it is nice.",
+      "blanks": []
+    },
+    {
+      "index": 12,
+      "audio": "audio/t1s1/012.mp3",
+      "start": 134.2,
+      "end": 142.94,
+      "text": "Right, so now I want to ask you some questions about how you travelled here today. Did you use public transport?",
+      "blanks": [
+        {
+          "id": "t1s1-b005",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 95,
+          "charEnd": 111,
+          "answer": "public transport",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "audio": "audio/t1s1/013.mp3",
+      "start": 142.94,
+      "end": 145.14,
+      "text": "Yes. I came by bus.",
+      "blanks": []
+    },
+    {
+      "index": 14,
+      "audio": "audio/t1s1/014.mp3",
+      "start": 145.54,
+      "end": 151.22,
+      "text": "OK. And that was today. It's the 24th of April, isn't it?",
+      "blanks": []
+    },
+    {
+      "index": 15,
+      "audio": "audio/t1s1/015.mp3",
+      "start": 151.56,
+      "end": 157.37,
+      "text": "Isn't it the 25th? No, actually, you're right.",
+      "blanks": []
+    },
+    {
+      "index": 16,
+      "audio": "audio/t1s1/016.mp3",
+      "start": 157.37,
+      "end": 163.78,
+      "text": "Ha ha. And what was the reason for your trip today? I can see you've got some shopping with you.",
+      "blanks": [
+        {
+          "id": "t1s1-b006",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 40,
+          "charEnd": 44,
+          "answer": "trip",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "audio": "audio/t1s1/017.mp3",
+      "start": 164.1,
+      "end": 171.47,
+      "text": "Yes. I did some shopping but the main reason I came here was to go to the dentist.",
+      "blanks": [
+        {
+          "id": "t1s1-b007",
+          "kind": "keypoint",
+          "questionNo": 3,
+          "charStart": 74,
+          "charEnd": 81,
+          "answer": "dentist",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "audio": "audio/t1s1/018.mp3",
+      "start": 171.47,
+      "end": 174.64,
+      "text": "That's not much fun. Hope it was nothing serious.",
+      "blanks": []
+    },
+    {
+      "index": 19,
+      "audio": "audio/t1s1/019.mp3",
+      "start": 175.2,
+      "end": 178.12,
+      "text": "No, it was just a check-up. It's fine.",
+      "blanks": []
+    },
+    {
+      "index": 20,
+      "audio": "audio/t1s1/020.mp3",
+      "start": 178.5,
+      "end": 182.41,
+      "text": "Good. Do you normally travel by bus into the city centre?",
+      "blanks": [
+        {
+          "id": "t1s1-b008",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 22,
+          "charEnd": 35,
+          "answer": "travel by bus",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b009",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 45,
+          "charEnd": 56,
+          "answer": "city centre",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "audio": "audio/t1s1/021.mp3",
+      "start": 182.89,
+      "end": 192.05,
+      "text": "Yes. I stopped driving in ages ago because parking was so difficult to find and it costs so much.",
+      "blanks": [
+        {
+          "id": "t1s1-b010",
+          "kind": "keypoint",
+          "questionNo": 4,
+          "charStart": 43,
+          "charEnd": 50,
+          "answer": "parking",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "audio": "audio/t1s1/022.mp3",
+      "start": 192.31,
+      "end": 192.71,
+      "text": "I see.",
+      "blanks": []
+    },
+    {
+      "index": 23,
+      "audio": "audio/t1s1/023.mp3",
+      "start": 193.23,
+      "end": 198.25,
+      "text": "The bus is much more convenient too. It only takes about 30 minutes.",
+      "blanks": [
+        {
+          "id": "t1s1-b011",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 21,
+          "charEnd": 31,
+          "answer": "convenient",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "audio": "audio/t1s1/024.mp3",
+      "start": 198.75,
+      "end": 202.38,
+      "text": "That's good. So where did you start your journey?",
+      "blanks": [
+        {
+          "id": "t1s1-b012",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 41,
+          "charEnd": 48,
+          "answer": "journey",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "audio": "audio/t1s1/025.mp3",
+      "start": 202.38,
+      "end": 206.17,
+      "text": "At the bus stop on Claxby Street.",
+      "blanks": [
+        {
+          "id": "t1s1-b013",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 7,
+          "charEnd": 15,
+          "answer": "bus stop",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b014",
+          "kind": "keypoint",
+          "questionNo": 5,
+          "charStart": 19,
+          "charEnd": 25,
+          "answer": "Claxby",
+          "accepted": [
+            "claxby"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "audio": "audio/t1s1/026.mp3",
+      "start": 206.17,
+      "end": 210.35,
+      "text": "Is that C-L-A-X-B-Y?",
+      "blanks": []
+    },
+    {
+      "index": 27,
+      "audio": "audio/t1s1/027.mp3",
+      "start": 210.79,
+      "end": 211.41,
+      "text": "That's right.",
+      "blanks": []
+    },
+    {
+      "index": 28,
+      "audio": "audio/t1s1/028.mp3",
+      "start": 252.69,
+      "end": 257.25,
+      "text": "And how satisfied with the service are you? Do you have any complaints?",
+      "blanks": [
+        {
+          "id": "t1s1-b015",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 8,
+          "charEnd": 17,
+          "answer": "satisfied",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b016",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 60,
+          "charEnd": 70,
+          "answer": "complaints",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "audio": "audio/t1s1/029.mp3",
+      "start": 257.25,
+      "end": 268.95,
+      "text": "Well, as I said, it's very convenient and quick when it's on time, but this morning it was late. Only about 10 minutes, but still.",
+      "blanks": [
+        {
+          "id": "t1s1-b017",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 58,
+          "charEnd": 65,
+          "answer": "on time",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b018",
+          "kind": "keypoint",
+          "questionNo": 6,
+          "charStart": 91,
+          "charEnd": 95,
+          "answer": "late",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "audio": "audio/t1s1/030.mp3",
+      "start": 269.37,
+      "end": 275.53,
+      "text": "Yes, I understand that's annoying. And what about the timetable? Do you have any comments about that?",
+      "blanks": [
+        {
+          "id": "t1s1-b019",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 54,
+          "charEnd": 63,
+          "answer": "timetable",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "audio": "audio/t1s1/031.mp3",
+      "start": 275.53,
+      "end": 277.09,
+      "text": "Mmm.",
+      "blanks": []
+    },
+    {
+      "index": 32,
+      "audio": "audio/t1s1/032.mp3",
+      "start": 277.09,
+      "end": 294.12,
+      "text": "I suppose I mainly use the bus during the day, but any time I've been in town in the evening – for dinner or at the cinema – I've noticed you have to wait a long time for a bus - there aren't that many.",
+      "blanks": [
+        {
+          "id": "t1s1-b020",
+          "kind": "keypoint",
+          "questionNo": 7,
+          "charStart": 85,
+          "charEnd": 92,
+          "answer": "evening",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b021",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 116,
+          "charEnd": 122,
+          "answer": "cinema",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 33,
+      "audio": "audio/t1s1/033.mp3",
+      "start": 294.12,
+      "end": 299.92,
+      "text": "OK, thanks. So now I'd like to ask you about your car use.",
+      "blanks": []
+    },
+    {
+      "index": 34,
+      "audio": "audio/t1s1/034.mp3",
+      "start": 299.92,
+      "end": 314.19,
+      "text": "Well, I have got a car but I don't use it that often. Mainly just to go to the supermarket. But that's about it really. My husband uses it at the weekends to go to the golf club.",
+      "blanks": [
+        {
+          "id": "t1s1-b022",
+          "kind": "keypoint",
+          "questionNo": 8,
+          "charStart": 79,
+          "charEnd": 90,
+          "answer": "supermarket",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b023",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 168,
+          "charEnd": 177,
+          "answer": "golf club",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 35,
+      "audio": "audio/t1s1/035.mp3",
+      "start": 314.65,
+      "end": 316.3,
+      "text": "And what about a bicycle?",
+      "blanks": [
+        {
+          "id": "t1s1-b024",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 17,
+          "charEnd": 24,
+          "answer": "bicycle",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 36,
+      "audio": "audio/t1s1/036.mp3",
+      "start": 316.3,
+      "end": 319.02,
+      "text": "I don't actually have one at the moment.",
+      "blanks": []
+    },
+    {
+      "index": 37,
+      "audio": "audio/t1s1/037.mp3",
+      "start": 319.02,
+      "end": 323.14,
+      "text": "What about the city bikes you can rent? Do you ever use those?",
+      "blanks": [
+        {
+          "id": "t1s1-b025",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 34,
+          "charEnd": 38,
+          "answer": "rent",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 38,
+      "audio": "audio/t1s1/038.mp3",
+      "start": 323.14,
+      "end": 333.39,
+      "text": "No - I'm not keen on cycling there because of all the pollution. But I would like to get a bike – it would be good to use it to get to work.",
+      "blanks": [
+        {
+          "id": "t1s1-b026",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 13,
+          "charEnd": 28,
+          "answer": "keen on cycling",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b027",
+          "kind": "keypoint",
+          "questionNo": 9,
+          "charStart": 54,
+          "charEnd": 63,
+          "answer": "pollution",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b028",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 128,
+          "charEnd": 139,
+          "answer": "get to work",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 39,
+      "audio": "audio/t1s1/039.mp3",
+      "start": 333.87,
+      "end": 335.75,
+      "text": "So why haven't you got one now?",
+      "blanks": []
+    },
+    {
+      "index": 40,
+      "audio": "audio/t1s1/040.mp3",
+      "start": 336.19,
+      "end": 346.91,
+      "text": "Well, I live in a flat - on the second floor and it doesn't have any storage – so we'd have to leave it in the hall outside the flat.",
+      "blanks": [
+        {
+          "id": "t1s1-b029",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 32,
+          "charEnd": 44,
+          "answer": "second floor",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b030",
+          "kind": "keypoint",
+          "questionNo": 10,
+          "charStart": 69,
+          "charEnd": 76,
+          "answer": "storage",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b031",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 111,
+          "charEnd": 115,
+          "answer": "hall",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 41,
+      "audio": "audio/t1s1/041.mp3",
+      "start": 347.29,
+      "end": 350.75,
+      "text": "I see. OK. Well, I think that's all...",
+      "blanks": []
+    }
+  ]
+}

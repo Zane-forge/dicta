@@ -1,0 +1,95 @@
+{
+  "id": "cam16-t4-p2-q15-20",
+  "bookId": "cam16",
+  "bookNumber": 16,
+  "test": 4,
+  "part": 2,
+  "firstQuestion": 15,
+  "lastQuestion": 20,
+  "audio": "cam16/audio/cam16-t4-p2.mp3",
+  "durationSec": 385.1,
+  "blocks": [
+    {
+      "kind": "map",
+      "firstQuestion": 15,
+      "lastQuestion": 20,
+      "instruction": "Label the map below. Write the correct letter, A–I, next to Questions 15–20.",
+      "mapTitle": "Recreation ground after proposed changes",
+      "image": "cam16/maps/cam16-t4-p2-q15-20.jpg",
+      "letterRange": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "I"
+      ],
+      "questions": [
+        {
+          "number": 15,
+          "prompt": "New car park",
+          "answer": "C",
+          "clipStart": 253.09,
+          "clipEnd": 268.15,
+          "transcript": "suggesting a new car park on the opposite side of the Community Hall, right next to it",
+          "trapDetail": "Opposite side of Community Hall, right next to it = 'C'.",
+          "distractors": []
+        },
+        {
+          "number": 16,
+          "prompt": "New cricket pitch",
+          "answer": "F",
+          "clipStart": 272.23,
+          "clipEnd": 286.39,
+          "transcript": "purchased additional space to the east of the recreation ground, beyond the trees",
+          "trapDetail": "East of recreation ground, beyond trees = 'F'.",
+          "distractors": []
+        },
+        {
+          "number": 17,
+          "prompt": "Children’s playground",
+          "answer": "A",
+          "clipStart": 292.19,
+          "clipEnd": 300.23,
+          "transcript": "accessible by a footpath from the Community Hall and will be alongside the river",
+          "trapDetail": "Footpath from Community Hall alongside river = 'A'.",
+          "distractors": []
+        },
+        {
+          "number": 18,
+          "prompt": "Skateboard ramp",
+          "answer": "I",
+          "clipStart": 312.53,
+          "clipEnd": 320.13,
+          "transcript": "decided to have it in the southeast corner near the road",
+          "trapDetail": "Southeast corner near the road = 'I'.",
+          "distractors": []
+        },
+        {
+          "number": 19,
+          "prompt": "Pavilion",
+          "answer": "E",
+          "clipStart": 326.07,
+          "clipEnd": 333.95,
+          "transcript": "stay where it is now – to the left of the line of trees and near to the river",
+          "trapDetail": "Left of line of trees, near river = 'E'.",
+          "distractors": []
+        },
+        {
+          "number": 20,
+          "prompt": "Notice board",
+          "answer": "H",
+          "clipStart": 334.71,
+          "clipEnd": 344.59,
+          "transcript": "directly on people's right as they go from the road into the recreation ground",
+          "trapDetail": "Directly on right entering from road = 'H'.",
+          "distractors": []
+        }
+      ]
+    }
+  ],
+  "audioStartSec": 218.76
+}

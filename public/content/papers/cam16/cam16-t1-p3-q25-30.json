@@ -1,0 +1,119 @@
+{
+  "id": "cam16-t1-p3-q25-30",
+  "bookId": "cam16",
+  "bookNumber": 16,
+  "test": 1,
+  "part": 3,
+  "firstQuestion": 25,
+  "lastQuestion": 30,
+  "audio": "cam16/audio/cam16-t1-p3.mp3",
+  "durationSec": 401.84,
+  "blocks": [
+    {
+      "kind": "matching",
+      "firstQuestion": 25,
+      "lastQuestion": 30,
+      "instruction": "Choose SIX answers from the box and write the correct letter, A–H, next to Questions 25–30.",
+      "boxTitle": "Personal meanings",
+      "allowReuse": false,
+      "options": [
+        {
+          "key": "A",
+          "text": "a childhood memory"
+        },
+        {
+          "key": "B",
+          "text": "hope for the future"
+        },
+        {
+          "key": "C",
+          "text": "fast movement"
+        },
+        {
+          "key": "D",
+          "text": "a potential threat"
+        },
+        {
+          "key": "E",
+          "text": "the power of colour"
+        },
+        {
+          "key": "F",
+          "text": "the continuity of life"
+        },
+        {
+          "key": "G",
+          "text": "protection of nature"
+        },
+        {
+          "key": "H",
+          "text": "a confused attitude to nature"
+        }
+      ],
+      "questions": [
+        {
+          "number": 25,
+          "prompt": "Falcon (Landseer)",
+          "answer": "D",
+          "clipStart": 242.07,
+          "clipEnd": 252.21,
+          "transcript": "talk about the possible danger suggested by the bird's look",
+          "trapDetail": "'possible danger suggested' = 'a potential threat' (D).",
+          "distractors": []
+        },
+        {
+          "number": 26,
+          "prompt": "Fish hawk (Audubon)",
+          "answer": "C",
+          "clipStart": 270.47,
+          "clipEnd": 276.59,
+          "transcript": "impression of rapid motion it gives",
+          "trapDetail": "'impression of rapid motion' = 'fast movement' (C).",
+          "distractors": []
+        },
+        {
+          "number": 27,
+          "prompt": "Kingfisher (van Gogh)",
+          "answer": "A",
+          "clipStart": 288.95,
+          "clipEnd": 299.43,
+          "transcript": "saw a real kingfisher once when I was little... with my grandfather, and I've never forgotten it",
+          "trapDetail": "'saw when little with grandfather' = 'a childhood memory' (A).",
+          "distractors": []
+        },
+        {
+          "number": 28,
+          "prompt": "Portrait of William Wells",
+          "answer": "H",
+          "clipStart": 319.43,
+          "clipEnd": 326.21,
+          "transcript": "how ambiguous people are in the way they exploit the natural world",
+          "trapDetail": "'ambiguous in how they exploit nature' = 'a confused attitude to nature' (H).",
+          "distractors": []
+        },
+        {
+          "number": 29,
+          "prompt": "Vairumati (Gauguin)",
+          "answer": "F",
+          "clipStart": 342.51,
+          "clipEnd": 346.75,
+          "transcript": "reference to the never-ending cycle of existence",
+          "trapDetail": "'never-ending cycle of existence' = 'the continuity of life' (F).",
+          "distractors": []
+        },
+        {
+          "number": 30,
+          "prompt": "Portrait of Giovanni de Medici",
+          "answer": "G",
+          "clipStart": 354.89,
+          "clipEnd": 360.25,
+          "transcript": "holding it carefully so he doesn't hurt it",
+          "trapDetail": "'holding carefully so doesn't hurt it' = 'protection of nature' (G).",
+          "distractors": []
+        }
+      ],
+      "leadPrompt": "Which personal meaning do the students decide to give to each of the following pictures?"
+    }
+  ],
+  "audioStartSec": 215.61
+}

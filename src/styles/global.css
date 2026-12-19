@@ -1,0 +1,51 @@
+@import "tailwindcss";
+@import "./tokens.css";
+@import "./minimal.css";
+/* 页面锁在浅色银灰。盖掉 Tailwind 的系统深色变体，避免玻璃回退样式变暗。 */
+@custom-variant dark (&:where(.light-only, .light-only *));
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100vh;
+  height: 100dvh;
+  margin: 0;
+  overflow: hidden;
+  background-color: var(--bg-page);
+}
+
+body {
+  color: var(--text-primary);
+  font-family: var(--font-family);
+  font-size: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* 只过渡页面底色。极简阴影不参与插值，避免按压时重绘一整套 box-shadow。 */
+@media (prefers-reduced-motion: no-preference) {
+  html,
+  body {
+    transition: background-color var(--motion-fast) var(--ease-out);
+  }
+}
+
+/* 玻璃画布出来之前的底色。就绪后交给引擎，避免挡住折射。 */
+html[data-theme="dark"] [data-glass-host] {
+  color: var(--text-primary);
+}
+
+html[data-theme="dark"] [data-glass-host]:not([data-glass-ready]) {
+  background-color: color-mix(in srgb, var(--home-surface) 78%, transparent);
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}

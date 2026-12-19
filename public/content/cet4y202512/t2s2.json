@@ -1,0 +1,903 @@
+{
+  "id": "t2s2",
+  "test": 2,
+  "section": 2,
+  "title": "Section B · 长对话",
+  "sentences": [
+    {
+      "index": 0,
+      "audio": "audio/t2s2/000.mp3",
+      "start": 1.14,
+      "end": 2.74,
+      "text": "Poor Hannah!",
+      "blanks": []
+    },
+    {
+      "index": 1,
+      "audio": "audio/t2s2/001.mp3",
+      "start": 3.52,
+      "end": 3.8,
+      "text": "Why?",
+      "blanks": []
+    },
+    {
+      "index": 2,
+      "audio": "audio/t2s2/002.mp3",
+      "start": 4.3,
+      "end": 4.78,
+      "text": "What happened?",
+      "blanks": []
+    },
+    {
+      "index": 3,
+      "audio": "audio/t2s2/003.mp3",
+      "start": 5.34,
+      "end": 6.14,
+      "text": "Didn't you hear?",
+      "blanks": []
+    },
+    {
+      "index": 4,
+      "audio": "audio/t2s2/004.mp3",
+      "start": 6.56,
+      "end": 10.46,
+      "text": "She won a TV competition and became a millionaire overnight.",
+      "blanks": [
+        {
+          "id": "t2s2-b001",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 29,
+          "charEnd": 49,
+          "answer": "became a millionaire",
+          "accepted": []
+        },
+        {
+          "id": "t2s2-b002",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 50,
+          "charEnd": 59,
+          "answer": "overnight",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "audio": "audio/t2s2/005.mp3",
+      "start": 11.2,
+      "end": 11.66,
+      "text": "No way.",
+      "blanks": []
+    },
+    {
+      "index": 6,
+      "audio": "audio/t2s2/006.mp3",
+      "start": 12.06,
+      "end": 12.74,
+      "text": "That's incredible.",
+      "blanks": [
+        {
+          "id": "t2s2-b003",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 7,
+          "charEnd": 17,
+          "answer": "incredible",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "audio": "audio/t2s2/007.mp3",
+      "start": 13.4,
+      "end": 13.92,
+      "text": "Are you kidding?",
+      "blanks": []
+    },
+    {
+      "index": 8,
+      "audio": "audio/t2s2/008.mp3",
+      "start": 14.56,
+      "end": 15.44,
+      "text": "No, I'm serious.",
+      "blanks": []
+    },
+    {
+      "index": 9,
+      "audio": "audio/t2s2/009.mp3",
+      "start": 15.44,
+      "end": 16.66,
+      "text": "I swear it.",
+      "blanks": []
+    },
+    {
+      "index": 10,
+      "audio": "audio/t2s2/010.mp3",
+      "start": 17.14,
+      "end": 22.36,
+      "text": "She went on a TV show where they quiz on general knowledge, and she won first prize.",
+      "blanks": [
+        {
+          "id": "t2s2-b004",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 41,
+          "charEnd": 58,
+          "answer": "general knowledge",
+          "accepted": []
+        },
+        {
+          "id": "t2s2-b005",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 72,
+          "charEnd": 83,
+          "answer": "first prize",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "audio": "audio/t2s2/011.mp3",
+      "start": 22.36,
+      "end": 23.14,
+      "text": "Wow.",
+      "blanks": []
+    },
+    {
+      "index": 12,
+      "audio": "audio/t2s2/012.mp3",
+      "start": 23.42,
+      "end": 24.9,
+      "text": "That's so lucky of her.",
+      "blanks": []
+    },
+    {
+      "index": 13,
+      "audio": "audio/t2s2/013.mp3",
+      "start": 25.08,
+      "end": 26.24,
+      "text": "How much did she win?",
+      "blanks": []
+    },
+    {
+      "index": 14,
+      "audio": "audio/t2s2/014.mp3",
+      "start": 26.68,
+      "end": 33.84,
+      "text": "I'm not sure of the exact figure, but it's a few million Euros, maybe five million Euros after tax.",
+      "blanks": [
+        {
+          "id": "t2s2-b006",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 20,
+          "charEnd": 32,
+          "answer": "exact figure",
+          "accepted": []
+        },
+        {
+          "id": "t2s2-b007",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 89,
+          "charEnd": 98,
+          "answer": "after tax",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "audio": "audio/t2s2/015.mp3",
+      "start": 34.6,
+      "end": 35.8,
+      "text": "I can't believe it.",
+      "blanks": []
+    },
+    {
+      "index": 16,
+      "audio": "audio/t2s2/016.mp3",
+      "start": 35.94,
+      "end": 37.8,
+      "text": "You're really not joking, are you?",
+      "blanks": [
+        {
+          "id": "t2s2-b008",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 18,
+          "charEnd": 24,
+          "answer": "joking",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "audio": "audio/t2s2/017.mp3",
+      "start": 38.08,
+      "end": 39.56,
+      "text": "Honestly, look at my face.",
+      "blanks": []
+    },
+    {
+      "index": 18,
+      "audio": "audio/t2s2/018.mp3",
+      "start": 39.58,
+      "end": 42.02,
+      "text": "Our friend Hannah won a ton of money.",
+      "blanks": [
+        {
+          "id": "t2s2-b009",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 22,
+          "charEnd": 30,
+          "answer": "a ton of",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "audio": "audio/t2s2/019.mp3",
+      "start": 42.96,
+      "end": 43.56,
+      "text": "Unbelievable.",
+      "blanks": []
+    },
+    {
+      "index": 20,
+      "audio": "audio/t2s2/020.mp3",
+      "start": 44.1,
+      "end": 46.44,
+      "text": "Then why were you saying \"poor Hannah\"?",
+      "blanks": []
+    },
+    {
+      "index": 21,
+      "audio": "audio/t2s2/021.mp3",
+      "start": 47.04,
+      "end": 50.28,
+      "text": "Well, it turns out that she's spent it all already.",
+      "blanks": [
+        {
+          "id": "t2s2-b010",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 9,
+          "charEnd": 18,
+          "answer": "turns out",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "audio": "audio/t2s2/022.mp3",
+      "start": 51.02,
+      "end": 52.0,
+      "text": "Five million Euros?",
+      "blanks": []
+    },
+    {
+      "index": 23,
+      "audio": "audio/t2s2/023.mp3",
+      "start": 52.64,
+      "end": 53.96,
+      "text": "How is that even possible?",
+      "blanks": []
+    },
+    {
+      "index": 24,
+      "audio": "audio/t2s2/024.mp3",
+      "start": 54.38,
+      "end": 61.94,
+      "text": "She bought a house for herself and her husband, a house for her parents, and then a house for each of her four brothers and sisters.",
+      "blanks": [
+        {
+          "id": "t2s2-b011",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 4,
+          "charEnd": 18,
+          "answer": "bought a house",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "audio": "audio/t2s2/025.mp3",
+      "start": 62.82,
+      "end": 67.0,
+      "text": "And then she bought her husband a ridiculously expensive sports car.",
+      "blanks": [
+        {
+          "id": "t2s2-b012",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 34,
+          "charEnd": 56,
+          "answer": "ridiculously expensive",
+          "accepted": []
+        },
+        {
+          "id": "t2s2-b013",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 57,
+          "charEnd": 67,
+          "answer": "sports car",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "audio": "audio/t2s2/026.mp3",
+      "start": 67.0,
+      "end": 67.96,
+      "text": "Wow.",
+      "blanks": []
+    },
+    {
+      "index": 27,
+      "audio": "audio/t2s2/027.mp3",
+      "start": 68.82,
+      "end": 69.8,
+      "text": "Are they all happy?",
+      "blanks": []
+    },
+    {
+      "index": 28,
+      "audio": "audio/t2s2/028.mp3",
+      "start": 70.34,
+      "end": 72.0,
+      "text": "Because that's what matters, isn't it?",
+      "blanks": [
+        {
+          "id": "t2s2-b014",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 20,
+          "charEnd": 27,
+          "answer": "matters",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "audio": "audio/t2s2/029.mp3",
+      "start": 72.5,
+      "end": 74.66,
+      "text": "I know for a fact Hannah isn't.",
+      "blanks": [
+        {
+          "id": "t2s2-b015",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 7,
+          "charEnd": 17,
+          "answer": "for a fact",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "audio": "audio/t2s2/030.mp3",
+      "start": 74.96,
+      "end": 79.06,
+      "text": "You see, she was planning to quit the job she hates and retire early.",
+      "blanks": [
+        {
+          "id": "t2s2-b016",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 29,
+          "charEnd": 41,
+          "answer": "quit the job",
+          "accepted": []
+        },
+        {
+          "id": "t2s2-b017",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 56,
+          "charEnd": 68,
+          "answer": "retire early",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "audio": "audio/t2s2/031.mp3",
+      "start": 79.7,
+      "end": 82.32,
+      "text": "But now that she ran out of money, she can't.",
+      "blanks": [
+        {
+          "id": "t2s2-b018",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 17,
+          "charEnd": 27,
+          "answer": "ran out of",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "audio": "audio/t2s2/032.mp3",
+      "start": 82.98,
+      "end": 89.58,
+      "text": "Basically, she miscalculated how fast she was burning through the money, and she's now full of regret.",
+      "blanks": [
+        {
+          "id": "t2s2-b019",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 15,
+          "charEnd": 28,
+          "answer": "miscalculated",
+          "accepted": []
+        },
+        {
+          "id": "t2s2-b020",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 46,
+          "charEnd": 61,
+          "answer": "burning through",
+          "accepted": []
+        },
+        {
+          "id": "t2s2-b021",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 87,
+          "charEnd": 101,
+          "answer": "full of regret",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 33,
+      "audio": "audio/t2s2/033.mp3",
+      "start": 90.22,
+      "end": 92.52,
+      "text": "Why don't they sell that flashy new car?",
+      "blanks": [
+        {
+          "id": "t2s2-b022",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 25,
+          "charEnd": 31,
+          "answer": "flashy",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 34,
+      "audio": "audio/t2s2/034.mp3",
+      "start": 92.52,
+      "end": 96.32,
+      "text": "She wants to, but her husband refuses to get rid of it.",
+      "blanks": [
+        {
+          "id": "t2s2-b023",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 41,
+          "charEnd": 51,
+          "answer": "get rid of",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 35,
+      "audio": "audio/t2s2/035.mp3",
+      "start": 96.76,
+      "end": 102.68,
+      "text": "He says the car is the best thing that has ever happened to him, and if she sells it, he will divorce her.",
+      "blanks": [
+        {
+          "id": "t2s2-b024",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 94,
+          "charEnd": 101,
+          "answer": "divorce",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 36,
+      "audio": "audio/t2s2/036.mp3",
+      "start": 190.44,
+      "end": 198.92,
+      "text": "If you have time right now, I think we need to sit down and discuss what exactly we are going to do for Jake's education next year.",
+      "blanks": [
+        {
+          "id": "t2s2-b025",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 47,
+          "charEnd": 55,
+          "answer": "sit down",
+          "accepted": []
+        },
+        {
+          "id": "t2s2-b026",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 60,
+          "charEnd": 67,
+          "answer": "discuss",
+          "accepted": []
+        },
+        {
+          "id": "t2s2-b027",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 111,
+          "charEnd": 120,
+          "answer": "education",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 37,
+      "audio": "audio/t2s2/037.mp3",
+      "start": 199.66,
+      "end": 203.46,
+      "text": "I've been thinking it over, and I'd like to send him to Westwood Elementary.",
+      "blanks": [
+        {
+          "id": "t2s2-b028",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 10,
+          "charEnd": 26,
+          "answer": "thinking it over",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 38,
+      "audio": "audio/t2s2/038.mp3",
+      "start": 204.42,
+      "end": 205.94,
+      "text": "You mean that boarding school?",
+      "blanks": [
+        {
+          "id": "t2s2-b029",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 14,
+          "charEnd": 29,
+          "answer": "boarding school",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 39,
+      "audio": "audio/t2s2/039.mp3",
+      "start": 206.38,
+      "end": 210.06,
+      "text": "I thought we agreed that we would not be sending him away at such a young age.",
+      "blanks": []
+    },
+    {
+      "index": 40,
+      "audio": "audio/t2s2/040.mp3",
+      "start": 210.52,
+      "end": 220.22,
+      "text": "I admit that their academic record is very strong with many outstanding awards for achievements in Science and Math, but he is just not mature enough to live on his own at this point.",
+      "blanks": [
+        {
+          "id": "t2s2-b030",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 19,
+          "charEnd": 34,
+          "answer": "academic record",
+          "accepted": []
+        },
+        {
+          "id": "t2s2-b031",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 136,
+          "charEnd": 149,
+          "answer": "mature enough",
+          "accepted": []
+        },
+        {
+          "id": "t2s2-b032",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 158,
+          "charEnd": 168,
+          "answer": "on his own",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 41,
+      "audio": "audio/t2s2/041.mp3",
+      "start": 220.96,
+      "end": 223.56,
+      "text": "What about enrolling him in Lakeview School?",
+      "blanks": []
+    },
+    {
+      "index": 42,
+      "audio": "audio/t2s2/042.mp3",
+      "start": 224.34,
+      "end": 231.18,
+      "text": "They do have a great outdoor campus where he could finally learn all those outdoor sports you have been wanting him to try.",
+      "blanks": [
+        {
+          "id": "t2s2-b033",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 21,
+          "charEnd": 35,
+          "answer": "outdoor campus",
+          "accepted": []
+        },
+        {
+          "id": "t2s2-b034",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 75,
+          "charEnd": 89,
+          "answer": "outdoor sports",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 43,
+      "audio": "audio/t2s2/043.mp3",
+      "start": 231.94,
+      "end": 237.94,
+      "text": "With so much greenery and fresh air, I think his current breathing problems would probably disappear.",
+      "blanks": [
+        {
+          "id": "t2s2-b035",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 26,
+          "charEnd": 35,
+          "answer": "fresh air",
+          "accepted": []
+        },
+        {
+          "id": "t2s2-b036",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 57,
+          "charEnd": 75,
+          "answer": "breathing problems",
+          "accepted": []
+        },
+        {
+          "id": "t2s2-b037",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 91,
+          "charEnd": 100,
+          "answer": "disappear",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 44,
+      "audio": "audio/t2s2/044.mp3",
+      "start": 239.14,
+      "end": 245.98,
+      "text": "They did just open, though, so I don't think I feel comfortable having our son in the first class of a brand-new school.",
+      "blanks": [
+        {
+          "id": "t2s2-b038",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 47,
+          "charEnd": 63,
+          "answer": "feel comfortable",
+          "accepted": []
+        },
+        {
+          "id": "t2s2-b039",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 103,
+          "charEnd": 119,
+          "answer": "brand-new school",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 45,
+      "audio": "audio/t2s2/045.mp3",
+      "start": 246.52,
+      "end": 252.3,
+      "text": "Yeah, the classrooms would probably smell like paint, making the air in the school all stuffy.",
+      "blanks": [
+        {
+          "id": "t2s2-b040",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 36,
+          "charEnd": 52,
+          "answer": "smell like paint",
+          "accepted": []
+        },
+        {
+          "id": "t2s2-b041",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 87,
+          "charEnd": 93,
+          "answer": "stuffy",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 46,
+      "audio": "audio/t2s2/046.mp3",
+      "start": 252.84,
+      "end": 254.7,
+      "text": "What about our local school then?",
+      "blanks": []
+    },
+    {
+      "index": 47,
+      "audio": "audio/t2s2/047.mp3",
+      "start": 255.04,
+      "end": 260.72,
+      "text": "They have a wonderful arts program that would really challenge Jake in terms of creativity and imagination.",
+      "blanks": [
+        {
+          "id": "t2s2-b042",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 22,
+          "charEnd": 34,
+          "answer": "arts program",
+          "accepted": []
+        },
+        {
+          "id": "t2s2-b043",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 80,
+          "charEnd": 90,
+          "answer": "creativity",
+          "accepted": []
+        },
+        {
+          "id": "t2s2-b044",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 95,
+          "charEnd": 106,
+          "answer": "imagination",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 48,
+      "audio": "audio/t2s2/048.mp3",
+      "start": 261.56,
+      "end": 262.84,
+      "text": "Being practically next door, one of us could take him to school every day before going to work.",
+      "blanks": [
+        {
+          "id": "t2s2-b045",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 18,
+          "charEnd": 27,
+          "answer": "next door",
+          "accepted": []
+        },
+        {
+          "id": "t2s2-b046",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 64,
+          "charEnd": 73,
+          "answer": "every day",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 49,
+      "audio": "audio/t2s2/049.mp3",
+      "start": 267.06,
+      "end": 268.16,
+      "text": "I don't know.",
+      "blanks": []
+    },
+    {
+      "index": 50,
+      "audio": "audio/t2s2/050.mp3",
+      "start": 268.42,
+      "end": 279.34,
+      "text": "They have a reputation of being overly strict with the students, not to mention the overwhelming amount of homework they assign, which would lead to a lot of pressure for Jake and me.",
+      "blanks": [
+        {
+          "id": "t2s2-b047",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 12,
+          "charEnd": 22,
+          "answer": "reputation",
+          "accepted": []
+        },
+        {
+          "id": "t2s2-b048",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 32,
+          "charEnd": 45,
+          "answer": "overly strict",
+          "accepted": []
+        },
+        {
+          "id": "t2s2-b049",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 65,
+          "charEnd": 79,
+          "answer": "not to mention",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 51,
+      "audio": "audio/t2s2/051.mp3",
+      "start": 280.06,
+      "end": 282.6,
+      "text": "What if we send him to the place near your mother's house?",
+      "blanks": [
+        {
+          "id": "t2s2-b050",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 43,
+          "charEnd": 57,
+          "answer": "mother's house",
+          "accepted": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,540 @@
+:root {
+  color-scheme: light;
+  /* 金属钛灰纯色底。色值只写在这里。 */
+  --bg-page: #dadde1;
+  --surface-raised: color-mix(in srgb, #f4f5f7 86%, transparent);
+
+  --text-primary: #24262b;
+  --text-secondary: #747a83;
+  --text-muted: #8a8f98;
+
+  /* 首页三栏工作台专用；不影响练习/成绩页布局。 */
+  --home-sidebar-bg: #e8eaed;
+  --home-surface: #f4f5f7;
+  --home-sidebar-width: clamp(11rem, 15vw, 15rem);
+  --home-aside-width: clamp(16rem, 28vw, 22rem);
+  --notebook-list-track: minmax(0, 0.92fr);
+  --notebook-detail-track: minmax(0, 1.52fr);
+  --notebook-toolbar-height: var(--btn-height-sm);
+  --notebook-search-width: clamp(9rem, 16vw, 14rem);
+  --notebook-icon-size: clamp(0.95rem, 1.15vw, 1.1rem);
+  --notebook-row-pad-y: clamp(0.65rem, 1.1vh, 0.9rem);
+  --notebook-row-pad-x: var(--space-sm);
+  --notebook-list-gap: var(--space-sm);
+  --notebook-list-pad-y: var(--space-xs);
+  --marquee-min-duration: 3.2s;
+  --notebook-card-pad: clamp(1rem, 1.8vw, 1.65rem);
+  --notebook-detail-title-size: clamp(1.5rem, 2.3vw, 2.15rem);
+  --notebook-entry-gap: var(--space-lg);
+  --notebook-mark-bg: color-mix(in srgb, var(--text-primary) 9%, transparent);
+  --notebook-mark-pad-x: clamp(0.28rem, 0.45vw, 0.42rem);
+  --notebook-mark-pad-y: clamp(0.06rem, 0.12vh, 0.12rem);
+  --notebook-badge-bg: color-mix(in srgb, var(--text-primary) 7%, transparent);
+  --notebook-badge-radius: var(--radius-sm);
+  --notebook-play-size: clamp(2.1rem, 3.6vh, 2.5rem);
+  --notebook-line-height: 1.6;
+  --notebook-title-weight: 700;
+  --notebook-label-weight: 600;
+  --notebook-meta-weight: 500;
+  --home-gap: clamp(0.75rem, 1.4vw, 1.25rem);
+  --home-pad: clamp(0.85rem, 1.6vw, 1.35rem);
+  /* 侧栏频道与错题本列表共用的条目间距。 */
+  --home-nav-gap: clamp(0.35rem, 0.6vw, 0.5rem);
+  /* 全部题库：分组折叠列表；列表区撑满至与右侧练习记录底对齐。 */
+  --home-practice-gap: var(--space-sm);
+  --home-library-gap: var(--space-sm);
+  --home-row-min-height: var(--control-height-lg);
+  --home-accordion-chevron: clamp(0.85rem, 1.1vw, 1rem);
+  --home-accordion-pad-y: clamp(0.55rem, 1.1vh, 0.8rem);
+  --home-bucket-icon: clamp(1.65rem, 2.2vw, 2rem);
+  --home-divider: color-mix(in srgb, var(--text-primary) 10%, transparent);
+  --home-row-hover: color-mix(in srgb, #ffffff 42%, transparent);
+  /* 选中底用淡灰，不掺进行中的蓝。 */
+  --nav-selected: color-mix(in srgb, var(--text-primary) 7%, var(--home-surface));
+  /* Logo 区：尺寸、间距、字阶全部 clamp，随视口缩放。 */
+  --home-logo-size: clamp(1.75rem, 2.4vw, 2.25rem);
+  --home-brand-gap: var(--space-sm);
+  --home-brand-text-gap: clamp(0.15rem, 0.28vw, 0.3rem);
+  --home-brand-title-size: var(--font-body);
+  --home-brand-title-weight: 700;
+  --home-brand-title-leading: 1.15;
+  --home-brand-title-tracking: -0.01em;
+  --home-brand-tagline-size: var(--font-meta);
+  --home-brand-tagline-weight: 500;
+  --home-brand-tagline-leading: 1.2;
+
+  --status-correct: #2f7d5b;
+  --status-wrong: #b55252;
+  --status-warn: #a8743c;
+  --status-active: #34383e;
+  --status-idle: #9a9aa1;
+  --status-correct-soft: color-mix(in srgb, var(--status-correct) 14%, transparent);
+  --status-wrong-soft: color-mix(in srgb, var(--status-wrong) 14%, transparent);
+  --status-warn-soft: color-mix(in srgb, var(--status-warn) 16%, transparent);
+  --status-active-soft: color-mix(in srgb, var(--status-active) 14%, transparent);
+
+  --glass-fill: color-mix(in srgb, #ffffff 58%, transparent);
+  --glass-fill-strong: color-mix(in srgb, #ffffff 82%, transparent);
+  --glass-droplet: color-mix(in srgb, #ffffff 94%, transparent);
+  --glass-sheen: color-mix(in srgb, #ffffff 86%, transparent);
+  --glass-highlight: color-mix(in srgb, #ffffff 96%, transparent);
+  --glass-glare: color-mix(in srgb, #ffffff 78%, transparent);
+  --glass-shade: color-mix(in srgb, #1c1c1e 11%, transparent);
+  --glass-stroke: color-mix(in srgb, #1c1c1e 14%, transparent);
+  --glass-stroke-hover: color-mix(in srgb, #1c1c1e 22%, transparent);
+  --glass-separator: color-mix(in srgb, #1c1c1e 18%, transparent);
+  --glass-item-hover: color-mix(in srgb, #ffffff 86%, transparent);
+  --glass-item-press: color-mix(in srgb, #1c1c1e 9%, transparent);
+  --glass-blur: 20px;
+  --glass-blur-soft: 12px;
+  --glass-saturate: 1.08;
+  --glass-border-width: 1px;
+  --glass-rule: 1px;
+  --glass-bg:
+    linear-gradient(165deg, var(--glass-sheen) 0%, transparent 45%),
+    linear-gradient(180deg, transparent 65%, var(--glass-shade) 100%),
+    var(--glass-fill);
+  --glass-bg-strong:
+    linear-gradient(165deg, var(--glass-highlight) 0%, transparent 48%),
+    linear-gradient(180deg, transparent 70%, var(--glass-shade) 100%),
+    var(--glass-fill-strong);
+  --glass-shadow:
+    0 1px 2px color-mix(in srgb, #1c1c1e 7%, transparent),
+    0 10px 26px color-mix(in srgb, #1c1c1e 10%, transparent);
+  --glass-shadow-strong:
+    0 2px 6px color-mix(in srgb, #1c1c1e 9%, transparent),
+    0 16px 34px color-mix(in srgb, #1c1c1e 14%, transparent);
+  --glass-shadow-press:
+    0 1px 2px color-mix(in srgb, #1c1c1e 8%, transparent),
+    0 4px 12px color-mix(in srgb, #1c1c1e 8%, transparent);
+  --glass-inset: inset 0 1px 0 var(--glass-highlight), inset 0 -1px 0 var(--glass-shade);
+  --glass-hover-scale: 1.05;
+  --glass-press-scale: 0.96;
+  --glass-nav-scale: 1.02;
+  --glass-nav-press-scale: 0.98;
+  --glass-lift: -1.5px;
+  --glass-disabled: 0.4;
+
+  /* 进度条一格一句：已提交为深灰，跳过为浅灰。悬停才看得出变厚。 */
+  --progress-thickness: 0.24rem;
+  --progress-gap: 1px;
+  --progress-hover-scale: 2.2;
+  --progress-fill: var(--text-primary);
+  --progress-fill-soft: color-mix(in srgb, var(--text-primary) 38%, transparent);
+  --progress-track: color-mix(in srgb, var(--text-primary) 10%, transparent);
+
+  /* 总体进度矩阵：固定列数，多出来的单元换行后在卡片内滚动，方块不随数量缩小。 */
+  --matrix-columns: 8;
+  --matrix-visible-rows: 2;
+  --matrix-done: #34383e;
+  --matrix-active: #a0a7b1;
+  --matrix-fresh: #d4d6dc;
+  --matrix-mark: #ffffff;
+  --matrix-gap: clamp(0.22rem, 0.3vw, 0.4rem);
+  --matrix-radius: clamp(0.2rem, 0.28vw, 0.32rem);
+  --matrix-check-size: 46%;
+  --matrix-dot-size: 16%;
+  --matrix-sheen-opacity: 0.72;
+  /* 局部滚动条。句子区、进度矩阵等共用，整页仍然不滚动。 */
+  --scrollbar-size: 0.3rem;
+  --scrollbar-thumb: color-mix(in srgb, var(--text-primary) 28%, transparent);
+  --font-progress-percent: clamp(1.25rem, 1.5vw, 1.65rem);
+  --progress-percent-weight: 500;
+
+  --font-family: "SF Pro Text", "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Segoe UI", sans-serif;
+  --font-stage: clamp(1.75rem, 3.1vw, 3rem);
+  --font-title: clamp(1.5rem, 2.4vw, 2.25rem);
+  --font-body: clamp(0.95rem, 1.15vw, 1.125rem);
+  --font-ui: clamp(0.8125rem, 0.95vw, 0.9375rem);
+  --font-meta: clamp(0.75rem, 0.85vw, 0.875rem);
+
+  --space-xs: clamp(0.25rem, 0.45vw, 0.5rem);
+  --space-sm: clamp(0.5rem, 0.8vw, 0.75rem);
+  --space-md: clamp(0.75rem, 1.3vw, 1.25rem);
+  --space-lg: clamp(1.25rem, 2.2vw, 2.25rem);
+  --space-xl: clamp(1.75rem, 3vw, 3rem);
+  --space-2xl: clamp(2.5rem, 4.5vw, 4.5rem);
+  --stage-max-width: min(68vw, 1040px);
+  /* 音波只用黑：已播实色，未播同一支黑变淡。不跟进行中的蓝灰。 */
+  --wave-ink: #000000;
+  --wave-played: var(--wave-ink);
+  --wave-rest: color-mix(in srgb, var(--wave-ink) 72%, transparent);
+  --wave-height: clamp(2.75rem, 8vh, 4.5rem);
+  --wave-height-dense: clamp(1.6rem, 4vh, 2.4rem);
+  --wave-gap: 0.14rem;
+  --wave-bar-min: 0.18rem;
+  --transport-size: var(--control-height);
+  /* 22.5rem 是桌面参考宽度 360px。 */
+  --blind-tabs-width: min(100%, 22.5rem);
+  --blind-transport-width: min(100%, 40rem);
+  --page-pad-x: clamp(1rem, 3vw, 2.5rem);
+  --page-pad-y: clamp(0.75rem, 2vh, 1.5rem);
+  /* 挖空统一最小宽度，不随答案字母数变化；颜色与粗细也只写在这里。 */
+  --blank-min-width: clamp(6.5ch, 9vw, 9ch);
+  --blank-letter-width: clamp(3.6ch, 4.5vw, 4.8ch);
+  --blank-pad-x: 0.45ch;
+  --blank-pad-bottom: 0.12em;
+  --blank-gap: 0.06em;
+  --blank-rule: max(1px, 0.045em);
+  --blank-rule-strong: max(2px, 0.08em);
+  --blank-line: var(--text-primary);
+  --blank-line-hover: var(--text-primary);
+  --blank-line-focus: var(--text-primary);
+  --blank-line-correct: var(--status-correct);
+  --blank-line-wrong: var(--status-wrong);
+  --control-next-min: clamp(8.5rem, 13vw, 12rem);
+  --control-group-cell: clamp(12rem, 16vw, 15rem);
+  --control-pair: calc(var(--control-group-cell) * 2);
+  --modal-width: 28rem;
+  /* 确认弹窗更大；实色面板（不用液态玻璃折射，避免中间发糊）。 */
+  --modal-alert-width: 38rem;
+  --modal-auth-width: min(92vw, 27.5rem);
+  --modal-legal-width: min(92vw, 40rem);
+  --modal-max-height: calc(100dvh - 2 * var(--page-pad-y));
+  --modal-legal-max-height: min(64dvh, 30rem);
+  --input-surface: color-mix(in srgb, var(--neu-page) 35%, var(--modal-surface));
+  --input-border: color-mix(in srgb, var(--text-primary) 18%, transparent);
+  --input-border-focus: var(--text-primary);
+  --input-height: var(--btn-height-md);
+  --input-pad-x: var(--space-sm);
+  --checkbox-size: 1.05rem;
+  --checkbox-radius: clamp(0.25rem, 0.35vw, 0.35rem);
+  --avatar-size-sm: clamp(1.75rem, 2.3vw, 2.1rem);
+  --avatar-size-md: clamp(2.5rem, 3.3vw, 3rem);
+  --avatar-size-lg: clamp(2.75rem, 3.6vw, 3.25rem);
+  --avatar-surface: color-mix(in srgb, var(--text-primary) 8%, var(--home-surface));
+  --avatar-ring: color-mix(in srgb, var(--text-primary) 18%, transparent);
+  --account-popover-width: clamp(12.5rem, 17vw, 15.5rem);
+  --account-dot-size: 0.45rem;
+  --paper-history-max-height: min(52dvh, 28rem);
+  --paper-map-surface: #ffffff;
+  --paper-map-filter: none;
+  --paper-map-max-height: clamp(18rem, 48dvh, 30rem);
+  --paper-map-review-max-height: clamp(12rem, 30dvh, 19rem);
+  --paper-map-zoom-max-width: min(92vw, 64rem);
+  --paper-map-zoom-max-height: 82dvh;
+  --modal-pad-x: clamp(1.5rem, 2.2vw, 2rem);
+  --modal-pad-top: clamp(1.5rem, 2.3vw, 2rem);
+  --modal-pad-bottom: clamp(1rem, 1.5vw, 1.25rem);
+  --modal-dim: 0.12;
+  --modal-scrim: color-mix(in srgb, var(--text-primary) calc(var(--modal-dim) * 100%), transparent);
+  --modal-surface: #f4f5f7;
+  --dialog-plain-surface: #ffffff;
+  /* 次要：白磨砂黑框黑字；主确认：黑底白字。弹窗按钮字比 UI 字大 20%。 */
+  --btn-frost-fill: color-mix(in srgb, #ffffff 90%, transparent);
+  --btn-frost-border: var(--text-primary);
+  --btn-accent-fill: var(--text-primary);
+  --btn-accent-text: #ffffff;
+  --btn-accent-border: var(--text-primary);
+  --btn-frame: max(1px, 0.09em);
+  /* 确认文案略小于页面标题，保证「清空…从第 1 句开始」等长句单行撑满。 */
+  --font-dialog-title: clamp(1.05rem, 1.55vw, 1.35rem);
+  --font-dialog-action: calc(var(--font-ui) * 1.2);
+  --control-height: clamp(2.25rem, 4.4vh, 2.75rem);
+  --control-height-lg: clamp(3rem, 6.5vh, 4rem);
+  /* 下拉菜单尺寸与间距全部变量化，随视口缩放；琉璃与新拟物共用同一套几何比例。 */
+  --menu-min-width: clamp(9.5rem, 13vw, 12.5rem);
+  --menu-max-width: min(20rem, calc(100vw - var(--space-lg)));
+  --menu-max-height: min(46dvh, 20rem);
+  --menu-pad: var(--space-xs);
+  --menu-item-height: clamp(2.15rem, 3.8vh, 2.55rem);
+  --menu-item-pad-x: var(--space-sm);
+  --menu-item-gap: var(--space-sm);
+  --menu-radius: var(--radius-lg);
+  --menu-item-radius: var(--radius-md);
+  --menu-offset: var(--space-xs);
+  --menu-item-hover: var(--glass-item-hover);
+  --menu-item-selected: var(--nav-selected);
+  --menu-destructive-hover: var(--status-wrong-soft);
+
+  --radius-sm: clamp(0.45rem, 0.6vw, 0.65rem);
+  --radius-md: clamp(0.85rem, 1vw, 1.15rem);
+  --radius-lg: clamp(1.15rem, 1.5vw, 1.625rem);
+  --radius-dialog: clamp(1.75rem, 2.4vw, 2.375rem);
+  --radius-pill: 999px;
+
+  --motion-fast: 160ms;
+  --motion-normal: 300ms;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-spring: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --focus-ring: 2px solid var(--text-primary);
+
+  /* 页面还在用旧名字，值全部指向上面的新变量。 */
+  --color-bg: var(--bg-page);
+  --color-surface: var(--surface-raised);
+  --color-line: var(--glass-stroke);
+  --color-text: var(--text-primary);
+  --color-text-muted: var(--text-muted);
+  --color-correct: var(--status-correct);
+  --color-wrong: var(--status-wrong);
+  --color-hint: var(--status-warn);
+  --color-progress: var(--status-active);
+  --color-unanswered: var(--status-idle);
+  --font-size-title: var(--font-title);
+  --font-size-sentence: var(--font-stage);
+  --font-size-body: var(--font-body);
+  --font-size-small: var(--font-meta);
+
+  /* 极简模式的新拟物参数，色板对齐参考图。动效模式不引用它们。 */
+  --neu-page: #e6e7ea;
+  --neu-surface: #f1f2f4;
+  --neu-surface-hover: #f7f8f9;
+  --neu-highlight: #ffffff;
+  --neu-shade: #9ea3aa;
+  --neu-track: #c9ccd2;
+  --neu-selected: #e4e6ea;
+  --neu-text: #25282c;
+  --neu-button: var(--neu-surface);
+  --neu-matrix-fresh: #e4e6ea;
+  --neu-matrix-active: #c5c8ce;
+  --neu-accent-hover: color-mix(in srgb, var(--btn-accent-fill) 86%, #ffffff);
+  /* 左上高光、右下暗影。模糊偏大、透明度偏低，才有参考图里的软粘土感。 */
+  --shadow-raised-sm:
+    -4px -4px 10px color-mix(in srgb, var(--neu-highlight) 82%, transparent),
+    5px 6px 12px color-mix(in srgb, var(--neu-shade) 28%, transparent);
+  --shadow-raised-md:
+    -6px -6px 14px color-mix(in srgb, var(--neu-highlight) 88%, transparent),
+    7px 9px 18px color-mix(in srgb, var(--neu-shade) 30%, transparent);
+  --shadow-raised-lg:
+    -10px -10px 22px color-mix(in srgb, var(--neu-highlight) 92%, transparent),
+    12px 16px 28px color-mix(in srgb, var(--neu-shade) 24%, transparent);
+  --shadow-raised-disabled:
+    -2px -2px 6px color-mix(in srgb, var(--neu-highlight) 50%, transparent),
+    3px 4px 8px color-mix(in srgb, var(--neu-shade) 16%, transparent);
+  --shadow-inset:
+    inset 4px 4px 8px color-mix(in srgb, var(--neu-shade) 32%, transparent),
+    inset -3px -3px 8px color-mix(in srgb, var(--neu-highlight) 80%, transparent);
+  --shadow-inset-deep:
+    inset 5px 5px 10px color-mix(in srgb, var(--neu-shade) 42%, transparent),
+    inset -2px -2px 6px color-mix(in srgb, var(--neu-highlight) 65%, transparent);
+  /* 进度条只有几像素高，大模糊内凹会糊成一条脏边。 */
+  --shadow-inset-thin:
+    inset 1px 1px 2px color-mix(in srgb, var(--neu-shade) 50%, transparent),
+    inset -1px -1px 2px color-mix(in srgb, var(--neu-highlight) 75%, transparent);
+  --shadow-matrix:
+    -2px -2px 4px color-mix(in srgb, var(--neu-highlight) 80%, transparent),
+    2px 3px 5px color-mix(in srgb, var(--neu-shade) 22%, transparent);
+  /* 与液态玻璃按钮的 h-8 / h-10 / h-12、分组内 h-8、分段 h-7 对齐，切换时高度不跳。 */
+  --btn-height-sm: 2rem;
+  --btn-height-md: 2.5rem;
+  --btn-height-lg: 3rem;
+  /* 首页月亮：直径跟现有圆形控件走，图标约为直径的 45%（约 20px / 44px）。 */
+  --appearance-toggle-size: var(--control-height);
+  --appearance-toggle-icon-size: calc(var(--appearance-toggle-size) * 0.45);
+  --appearance-toggle-radius: 50%;
+  --appearance-toggle-icon: #454545;
+  --btn-pad-sm: 1rem;
+  --btn-pad-md: 1.25rem;
+  --btn-pad-lg: 1.5rem;
+  --btn-group-item-height: 2rem;
+  --btn-group-pad: 0.25rem;
+  --tabs-height-sm: 1.75rem;
+  --tabs-height-md: 2rem;
+  --tabs-height-lg: 2.5rem;
+  --tabs-pad: 0.25rem;
+  /* 角标两种材质同尺寸。深石墨底、白字，主次弱于旁边的模式名。 */
+  --badge-font: clamp(0.5625rem, 0.62vw, 0.6875rem);
+  --badge-pad-y: 0.16rem;
+  --badge-pad-x: 0.42rem;
+  --badge-border: max(1px, 0.06em);
+  --badge-ink: #ffffff;
+  --badge-neu-fill: #2c2f35;
+  --badge-glass-fill: color-mix(in srgb, #2a2d33 78%, transparent);
+  --badge-glass-sheen: color-mix(in srgb, #ffffff 34%, transparent);
+  --badge-stroke: color-mix(in srgb, #ffffff 42%, transparent);
+  --badge-neu-shadow:
+    inset 0 1px 0 color-mix(in srgb, #ffffff 58%, transparent),
+    -1px -1px 3px color-mix(in srgb, #ffffff 24%, transparent),
+    2px 3px 6px color-mix(in srgb, #000000 30%, transparent);
+  --badge-glass-shadow:
+    inset 0 1px 0 var(--badge-glass-sheen),
+    inset 0 -1px 0 color-mix(in srgb, #000000 36%, transparent),
+    0 2px 6px color-mix(in srgb, #000000 24%, transparent);
+  --badge-glass-blur: 8px;
+  --motion-badge: 220ms;
+  /* 两条轻提示同时出现时，后来的一条整段抬到上面，避免盖住撤销。 */
+  --toast-stack-shift: calc(var(--control-height) + var(--space-xl));
+  /* 扫页玻璃波：焦墨、浓墨、淡墨、清墨。无彩色，波前偏纸色，波尾偏焦墨。 */
+  --sweep-ink-deep: #161616;
+  --sweep-ink-vivid: #3c3c3c;
+  --sweep-ink-light: #8d8d8d;
+  --sweep-ink-pale: #f5f5f5;
+  --motion-press-scale: 0.98;
+  --motion-press-y: 1px;
+  --motion-press: 80ms;
+  --motion-release: 120ms;
+  --motion-hover: 100ms;
+  --ease-press: ease-out;
+}
+
+/* 夜间：石墨灰。只换颜色和玻璃色调，不改模糊、缩放和按压曲线。极简块写在后面，以便盖回不透明材质。 */
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --bg-page: #242424;
+  --surface-raised: color-mix(in srgb, #2d2d2d 90%, transparent);
+  --text-primary: #e8e8e8;
+  --text-secondary: #acacac;
+  --text-muted: #909090;
+  --home-sidebar-bg: #2a2a2a;
+  --home-surface: #2d2d2d;
+  --home-divider: color-mix(in srgb, #ffffff 10%, transparent);
+  --home-row-hover: color-mix(in srgb, #ffffff 7%, transparent);
+  --nav-selected: color-mix(in srgb, #ffffff 10%, var(--home-surface));
+  --notebook-mark-bg: color-mix(in srgb, #ffffff 14%, transparent);
+  --notebook-badge-bg: color-mix(in srgb, #ffffff 11%, transparent);
+  --appearance-toggle-icon: #d0d0d0;
+
+  --status-correct: #6eae8c;
+  --status-wrong: #d98989;
+  --status-warn: #d4a574;
+  --status-active: #c7c7c7;
+  --status-idle: #8d8d93;
+  /* 夜间底是深灰，黑色音波会看不见，改成浅色，仍然不用蓝。 */
+  --wave-ink: #f2f2f2;
+
+  --neu-page: #242424;
+  --neu-surface: #2d2d2d;
+  --neu-button: #303030;
+  --neu-surface-hover: #383838;
+  --neu-highlight: #454545;
+  --neu-shade: #171717;
+  --neu-track: #191919;
+  --neu-selected: #222222;
+  --neu-text: #e8e8e8;
+  --neu-matrix-fresh: #3a3a3a;
+  --neu-matrix-active: #5c5c5c;
+
+  --glass-dark-tint: #2d2d2d;
+  --glass-dark-cover: 0.68;
+  --glass-dark-rim: #e8e8e8;
+  --glass-dark-rim-alpha: 0.16;
+  --glass-dark-outline: #000000;
+  --glass-dark-outline-alpha: 0.14;
+  --glass-tint: var(--glass-dark-tint);
+  --glass-fill: color-mix(in srgb, #2d2d2d 72%, transparent);
+  --glass-fill-strong: color-mix(in srgb, #303030 84%, transparent);
+  --glass-droplet: color-mix(in srgb, #3a3a3a 88%, transparent);
+  --glass-sheen: color-mix(in srgb, #ffffff 12%, transparent);
+  --glass-highlight: color-mix(in srgb, #ffffff 16%, transparent);
+  --glass-glare: color-mix(in srgb, #ffffff 8%, transparent);
+  --glass-shade: color-mix(in srgb, #000000 42%, transparent);
+  --glass-stroke: color-mix(in srgb, #ffffff 14%, transparent);
+  --glass-stroke-hover: color-mix(in srgb, #ffffff 22%, transparent);
+  --glass-separator: color-mix(in srgb, #ffffff 12%, transparent);
+  --glass-item-hover: color-mix(in srgb, #ffffff 8%, transparent);
+  --glass-item-press: color-mix(in srgb, #000000 28%, transparent);
+  --glass-shadow:
+    0 1px 2px color-mix(in srgb, #000000 36%, transparent),
+    0 12px 28px color-mix(in srgb, #000000 46%, transparent);
+  --glass-shadow-strong:
+    0 2px 6px color-mix(in srgb, #000000 40%, transparent),
+    0 18px 36px color-mix(in srgb, #000000 52%, transparent);
+  --glass-shadow-press:
+    0 1px 2px color-mix(in srgb, #000000 32%, transparent),
+    0 4px 12px color-mix(in srgb, #000000 36%, transparent);
+
+  --progress-fill: #c7c7c7;
+  --progress-fill-soft: color-mix(in srgb, #c7c7c7 42%, transparent);
+  --progress-track: #191919;
+  --matrix-done: #c7c7c7;
+  --matrix-active: #5c5c5c;
+  --matrix-fresh: #3a3a3a;
+  --matrix-mark: #d4d4d4;
+  --matrix-done-mark: #242424;
+
+  --modal-surface: #2d2d2d;
+  --dialog-plain-surface: #2d2d2d;
+  --modal-scrim: color-mix(in srgb, #000000 52%, transparent);
+  --paper-map-surface: #252525;
+  --paper-map-filter: invert(0.86) contrast(0.95);
+  --btn-frost-fill: color-mix(in srgb, #303030 92%, transparent);
+  --btn-frost-border: color-mix(in srgb, #e8e8e8 62%, transparent);
+  --btn-accent-fill: #e8e8e8;
+  --btn-accent-text: #242424;
+  --btn-accent-border: #e8e8e8;
+  --input-surface: color-mix(in srgb, var(--neu-track) 55%, var(--modal-surface));
+  --input-border: color-mix(in srgb, #ffffff 20%, transparent);
+  --avatar-surface: color-mix(in srgb, #ffffff 10%, var(--home-surface));
+  --avatar-ring: color-mix(in srgb, #ffffff 22%, transparent);
+
+  --badge-neu-fill: #4a4f57;
+  --badge-glass-fill: color-mix(in srgb, #121417 74%, transparent);
+  --badge-glass-sheen: color-mix(in srgb, #ffffff 42%, transparent);
+  --badge-stroke: color-mix(in srgb, #ffffff 46%, transparent);
+  --badge-neu-shadow:
+    inset 0 1px 0 color-mix(in srgb, #ffffff 50%, transparent),
+    -1px -1px 3px color-mix(in srgb, #ffffff 16%, transparent),
+    2px 3px 6px color-mix(in srgb, #000000 50%, transparent);
+  --badge-glass-shadow:
+    inset 0 1px 0 var(--badge-glass-sheen),
+    inset 0 -1px 0 color-mix(in srgb, #000000 46%, transparent),
+    0 2px 8px color-mix(in srgb, #000000 42%, transparent);
+}
+
+/* 极简模式只替换材质变量。布局、字号、状态色仍走上面的共用 token。 */
+html[data-visual="minimal"] {
+  --bg-page: var(--neu-page);
+  --surface-raised: var(--neu-surface);
+  --home-sidebar-bg: var(--neu-surface);
+  --home-surface: var(--neu-surface);
+  --text-primary: var(--neu-text);
+  --modal-surface: var(--neu-surface);
+  --glass-fill: var(--neu-surface);
+  --glass-fill-strong: var(--neu-surface);
+  --glass-bg: var(--neu-surface);
+  --glass-bg-strong: var(--neu-surface);
+  --glass-highlight: var(--neu-highlight);
+  --glass-shade: color-mix(in srgb, var(--neu-shade) 35%, transparent);
+  --glass-stroke: color-mix(in srgb, var(--neu-shade) 28%, transparent);
+  --glass-shadow: var(--shadow-raised-md);
+  --glass-shadow-strong: var(--shadow-raised-lg);
+  --glass-blur: 0px;
+  --glass-blur-soft: 0px;
+  --glass-hover-scale: 1;
+  --glass-press-scale: var(--motion-press-scale);
+  --progress-track: var(--neu-track);
+  --progress-thickness: 0.42rem;
+  --progress-hover-scale: 1;
+  --matrix-fresh: var(--neu-matrix-fresh);
+  --matrix-active: var(--neu-matrix-active);
+  --matrix-sheen-opacity: 0;
+  --home-row-hover: var(--neu-surface-hover);
+  --home-divider: color-mix(in srgb, var(--neu-shade) 16%, transparent);
+  --btn-frost-fill: var(--neu-button);
+  --btn-frost-border: transparent;
+  --menu-item-hover: var(--neu-surface-hover);
+  --menu-item-selected: var(--neu-selected);
+}
+
+/* 极简夜间：外凸光影会在滚动容器边缘被切成直角光斑。静态阴影关掉，层次只留表面明度；按压仍走内凹。 */
+html[data-theme="dark"][data-visual="minimal"] {
+  --neu-button: #363636;
+  --neu-surface-hover: #404040;
+  --shadow-raised-sm: none;
+  --shadow-raised-md: none;
+  --shadow-raised-lg: none;
+  --shadow-raised-disabled: none;
+  --shadow-matrix: none;
+  --shadow-inset-thin: none;
+  --shadow-inset: inset 3px 3px 6px color-mix(in srgb, #000000 55%, transparent);
+  --shadow-inset-deep: inset 4px 4px 8px color-mix(in srgb, #000000 62%, transparent);
+}
+
+:root {
+  --radio-travel: 520ms;
+  --radio-needle: #282828;
+  --radio-tick: #686868;
+}
+
+html[data-theme="dark"] {
+  --radio-needle: #f2f2f2;
+  --radio-tick: #aaa;
+}
+
+:root {
+  --ticket-stub: clamp(5.25rem, 11vw, 9rem);
+  --ticket-seal: clamp(2.8rem, 5.6vh, 3.6rem);
+  --ticket-date: clamp(1.55rem, 3.4vw, 2.65rem);
+  --ticket-notch: clamp(.23rem, .5vw, .42rem);
+  --ticket-line: color-mix(in srgb, currentColor 33%, transparent);
+}

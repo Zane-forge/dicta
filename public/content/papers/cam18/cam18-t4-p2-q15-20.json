@@ -1,0 +1,119 @@
+{
+  "id": "cam18-t4-p2-q15-20",
+  "bookId": "cam18",
+  "bookNumber": 18,
+  "test": 4,
+  "part": 2,
+  "firstQuestion": 15,
+  "lastQuestion": 20,
+  "audio": "cam18/audio/cam18-t4-p2.mp3",
+  "durationSec": 436.08,
+  "blocks": [
+    {
+      "kind": "matching",
+      "firstQuestion": 15,
+      "lastQuestion": 20,
+      "instruction": "Choose SIX answers from the box and write the correct letter, A–H, next to Questions 15–20.",
+      "boxTitle": "Information",
+      "allowReuse": false,
+      "options": [
+        {
+          "key": "A",
+          "text": "Parents must supervise their children."
+        },
+        {
+          "key": "B",
+          "text": "There are new things to see."
+        },
+        {
+          "key": "C",
+          "text": "It is closed today."
+        },
+        {
+          "key": "D",
+          "text": "This is only for school groups."
+        },
+        {
+          "key": "E",
+          "text": "There is a quiz for visitors."
+        },
+        {
+          "key": "F",
+          "text": "It features something created by students."
+        },
+        {
+          "key": "G",
+          "text": "An expert is here today."
+        },
+        {
+          "key": "H",
+          "text": "There is a one-way system."
+        }
+      ],
+      "questions": [
+        {
+          "number": 15,
+          "prompt": "Four Seasons",
+          "answer": "F",
+          "clipStart": 247.63,
+          "clipEnd": 254.77,
+          "transcript": "designed especially for the museum by a group of young people on a film studies course",
+          "trapDetail": "'group of young people on film course' = 'features something created by students' (F).",
+          "distractors": []
+        },
+        {
+          "number": 16,
+          "prompt": "Farmhouse Kitchen",
+          "answer": "G",
+          "clipStart": 276.82,
+          "clipEnd": 290.04,
+          "transcript": "specialist cheesemaker will be giving demonstrations",
+          "trapDetail": "'specialist cheesemaker giving demonstrations' = 'An expert is here today' (G).",
+          "distractors": []
+        },
+        {
+          "number": 17,
+          "prompt": "A Year on the Farm",
+          "answer": "E",
+          "clipStart": 317.52,
+          "clipEnd": 325.9,
+          "transcript": "take our memory test in which you answer questions about things you've seen",
+          "trapDetail": "'memory test answering questions' = 'There is a quiz for visitors' (E).",
+          "distractors": []
+        },
+        {
+          "number": 18,
+          "prompt": "Wagon Walk",
+          "answer": "A",
+          "clipStart": 345.01,
+          "clipEnd": 353.75,
+          "transcript": "keep your children close to you and ensure they don't climb on the carts",
+          "trapDetail": "'keep children close / don't let climb' = 'Parents must supervise their children' (A).",
+          "distractors": []
+        },
+        {
+          "number": 19,
+          "prompt": "Bees are Magic",
+          "answer": "C",
+          "clipStart": 365.8,
+          "clipEnd": 374.4,
+          "transcript": "redeveloping this area so you can't visit that at the moment",
+          "trapDetail": "'can't visit at the moment' = 'It is closed today' (C).",
+          "distractors": []
+        },
+        {
+          "number": 20,
+          "prompt": "The Pond",
+          "answer": "B",
+          "clipStart": 384.64,
+          "clipEnd": 389.8,
+          "transcript": "baby ducks that are only a few days old, as well as tiny frogs",
+          "trapDetail": "'baby ducks only a few days old' = 'There are new things to see' (B).",
+          "distractors": []
+        }
+      ],
+      "leadPrompt": "What information does the speaker give about each of the following areas of the museum?"
+    }
+  ],
+  "audioStartSec": 223.21
+}

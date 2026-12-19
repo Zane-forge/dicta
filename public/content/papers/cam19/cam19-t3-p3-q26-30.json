@@ -1,0 +1,109 @@
+{
+  "id": "cam19-t3-p3-q26-30",
+  "bookId": "cam19",
+  "bookNumber": 19,
+  "test": 3,
+  "part": 3,
+  "firstQuestion": 26,
+  "lastQuestion": 30,
+  "audio": "cam19/audio/cam19-t3-p3.mp3",
+  "durationSec": 422.14,
+  "blocks": [
+    {
+      "kind": "matching",
+      "firstQuestion": 26,
+      "lastQuestion": 30,
+      "instruction": "Complete the flowchart below. Choose FIVE answers from the box and write the correct letter, A–H, next to Questions 26–30.",
+      "boxTitle": null,
+      "allowReuse": false,
+      "options": [
+        {
+          "key": "A",
+          "text": "size"
+        },
+        {
+          "key": "B",
+          "text": "escape"
+        },
+        {
+          "key": "C",
+          "text": "age"
+        },
+        {
+          "key": "D",
+          "text": "water"
+        },
+        {
+          "key": "E",
+          "text": "cereal"
+        },
+        {
+          "key": "F",
+          "text": "calculations"
+        },
+        {
+          "key": "G",
+          "text": "changes"
+        },
+        {
+          "key": "H",
+          "text": "colour"
+        }
+      ],
+      "questions": [
+        {
+          "number": 26,
+          "prompt": "Choose mice which are all the same [26]",
+          "answer": "C",
+          "clipStart": 315.78,
+          "clipEnd": 321.92,
+          "transcript": "all young ones, not a mixture of old and young",
+          "trapDetail": "'all young ones' = 'same age' (C).",
+          "distractors": []
+        },
+        {
+          "number": 27,
+          "prompt": "Divide mice into two groups, each with a different [27]",
+          "answer": "H",
+          "clipStart": 337.3,
+          "clipEnd": 340.56,
+          "transcript": "You could use food colouring, that wouldn't hurt them",
+          "trapDetail": "'use food colouring' = 'different colour' (H).",
+          "distractors": []
+        },
+        {
+          "number": 28,
+          "prompt": "Feed group B the same, but also sugar contained in [28]",
+          "answer": "E",
+          "clipStart": 363.92,
+          "clipEnd": 367.64,
+          "transcript": "better to give them something like cereal with it",
+          "trapDetail": "'give them cereal' = 'cereal' (E).",
+          "distractors": []
+        },
+        {
+          "number": 29,
+          "prompt": "Place them in a weighing chamber to prevent [29]",
+          "answer": "B",
+          "clipStart": 380.42,
+          "clipEnd": 385.44,
+          "transcript": "weighing chamber to stop the mice from running away",
+          "trapDetail": "'stop mice running away' = 'prevent escape' (B).",
+          "distractors": []
+        },
+        {
+          "number": 30,
+          "prompt": "Do all necessary [30]",
+          "answer": "F",
+          "clipStart": 393.08,
+          "clipEnd": 400.92,
+          "transcript": "work out the average for each group, as well as the standard deviation",
+          "trapDetail": "'work out average and standard deviation' = 'calculations' (F).",
+          "distractors": []
+        }
+      ],
+      "leadPrompt": "Flowchart"
+    }
+  ],
+  "audioStartSec": 295.03
+}

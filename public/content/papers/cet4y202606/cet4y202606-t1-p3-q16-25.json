@@ -1,0 +1,527 @@
+{
+  "id": "cet4y202606-t1-p3-q16-25",
+  "bookId": "cet4y202606",
+  "bookNumber": 202606,
+  "exam": "cet4",
+  "year": 2026,
+  "month": 6,
+  "variant": 1,
+  "materialType": "passage",
+  "test": 1,
+  "part": 3,
+  "firstQuestion": 16,
+  "lastQuestion": 25,
+  "audio": "cet4y202606/audio/cet4y202606-t1-p3.mp3",
+  "durationSec": 556.41,
+  "blocks": [
+    {
+      "kind": "choice",
+      "firstQuestion": 16,
+      "lastQuestion": 18,
+      "instruction": "Passage 1 · Questions 16–18",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 0,
+        "end": 180.04
+      },
+      "questions": [
+        {
+          "numbers": [
+            16
+          ],
+          "selectCount": 1,
+          "prompt": "What does research indicate about many consumers when they evaluate a purchase?",
+          "options": [
+            {
+              "key": "A",
+              "text": "They do not tell marketers their feeling about a product."
+            },
+            {
+              "key": "B",
+              "text": "They do not compare competing brands and prices."
+            },
+            {
+              "key": "C",
+              "text": "They are not hesitant to contradict themselves."
+            },
+            {
+              "key": "D",
+              "text": "They are not sure what they really like to buy."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 0.93,
+          "clipEnd": 19.08,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 0.93,
+              "end": 19.08
+            }
+          ],
+          "transcript": "However, research indicates that this is not actually the case.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202606",
+              "sectionId": "t1s3",
+              "sentenceIndex": 2
+            }
+          ]
+        },
+        {
+          "numbers": [
+            17
+          ],
+          "selectCount": 1,
+          "prompt": "What do good marketers keep in mind all the time?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Consumers are often attracted by new products."
+            },
+            {
+              "key": "B",
+              "text": "Consumers tend to make decisions on the spot."
+            },
+            {
+              "key": "C",
+              "text": "Consumers find it hard to resist temptation."
+            },
+            {
+              "key": "D",
+              "text": "Consumers are actually driven by emotion."
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "clipStart": 25.19,
+          "clipEnd": 47.06,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 25.19,
+              "end": 47.06
+            }
+          ],
+          "transcript": "Good marketers keep in mind this important fact all the time, and examples of emotion-based campaigns are everywhere.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202606",
+              "sectionId": "t1s3",
+              "sentenceIndex": 6
+            }
+          ]
+        },
+        {
+          "numbers": [
+            18
+          ],
+          "selectCount": 1,
+          "prompt": "What should marketers do besides stressing the features of a product?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Draw consumers' attention to the luxury goods symbolizing quality life."
+            },
+            {
+              "key": "B",
+              "text": "Leave consumers the impression they are doing nothing manipulative."
+            },
+            {
+              "key": "C",
+              "text": "Highlight the emotional response it will trigger in the consumer."
+            },
+            {
+              "key": "D",
+              "text": "Remind consumers of the wide connections it can help to build."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 67.61,
+          "clipEnd": 88.96,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 67.61,
+              "end": 88.96
+            }
+          ],
+          "transcript": "The key is to highlight the emotional response a consumer will have by using the product.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202606",
+              "sectionId": "t1s3",
+              "sentenceIndex": 12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "firstQuestion": 19,
+      "lastQuestion": 21,
+      "instruction": "Passage 2 · Questions 19–21",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 180.04,
+        "end": 355.84
+      },
+      "questions": [
+        {
+          "numbers": [
+            19
+          ],
+          "selectCount": 1,
+          "prompt": "What does the passage say about Americans?",
+          "options": [
+            {
+              "key": "A",
+              "text": "They are taking in a lot of plastic."
+            },
+            {
+              "key": "B",
+              "text": "They are polluting the environment."
+            },
+            {
+              "key": "C",
+              "text": "They consume much processed food."
+            },
+            {
+              "key": "D",
+              "text": "They make everything with plastics."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 189.47,
+          "clipEnd": 200.8,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 189.47,
+              "end": 200.8
+            }
+          ],
+          "transcript": "Americans are consuming and breathing in a lot of plastic.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202606",
+              "sectionId": "t1s3",
+              "sentenceIndex": 19
+            }
+          ]
+        },
+        {
+          "numbers": [
+            20
+          ],
+          "selectCount": 1,
+          "prompt": "What counted as the biggest sources for Americans breathing in or consuming microplastics?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Beer, salts and added sugars."
+            },
+            {
+              "key": "B",
+              "text": "Tap water and take-away food."
+            },
+            {
+              "key": "C",
+              "text": "Food packages and plastic bags."
+            },
+            {
+              "key": "D",
+              "text": "Air, bottled water and seafood."
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "clipStart": 249.47,
+          "clipEnd": 262.18,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 249.47,
+              "end": 262.18
+            }
+          ],
+          "transcript": "Data shows that for Americans, air, bottled water and seafood were the biggest sources for breathed-in or consumed microplastics.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202606",
+              "sectionId": "t1s3",
+              "sentenceIndex": 27
+            }
+          ]
+        },
+        {
+          "numbers": [
+            21
+          ],
+          "selectCount": 1,
+          "prompt": "What does the passage say is still unknown?",
+          "options": [
+            {
+              "key": "A",
+              "text": "How much plastic there is in the remaining 85% of Americans' typical diet."
+            },
+            {
+              "key": "B",
+              "text": "What measures can be taken to prevent plastic objects from fragmenting."
+            },
+            {
+              "key": "C",
+              "text": "What harm microplastics may actually do to the average Americans."
+            },
+            {
+              "key": "D",
+              "text": "How many ways there are for microplastics to get into food and air."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 273.71,
+          "clipEnd": 285.68,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 273.71,
+              "end": 285.68
+            }
+          ],
+          "transcript": "It's not yet known how much plastic is contained in the remaining 85% of the typical diet.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202606",
+              "sectionId": "t1s3",
+              "sentenceIndex": 31
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "firstQuestion": 22,
+      "lastQuestion": 25,
+      "instruction": "Passage 3 · Questions 22–25",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 355.84,
+        "end": 556.41
+      },
+      "questions": [
+        {
+          "numbers": [
+            22
+          ],
+          "selectCount": 1,
+          "prompt": "What did over half of the respondents say in the survey?",
+          "options": [
+            {
+              "key": "A",
+              "text": "They planned to adopt a pet animal."
+            },
+            {
+              "key": "B",
+              "text": "They kept not only a dog but a cat."
+            },
+            {
+              "key": "C",
+              "text": "They had at least one pet."
+            },
+            {
+              "key": "D",
+              "text": "They liked cats more than dogs."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 358.11,
+          "clipEnd": 380.42,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 358.11,
+              "end": 380.42
+            }
+          ],
+          "transcript": "For the survey, researchers polled about 2,000 U.S. adults from ages 50 to 80. 55% said they owned at least one pet.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202606",
+              "sectionId": "t1s3",
+              "sentenceIndex": 33
+            }
+          ]
+        },
+        {
+          "numbers": [
+            23
+          ],
+          "selectCount": 1,
+          "prompt": "What did most older pet owners in the survey say their pets provided?",
+          "options": [
+            {
+              "key": "A",
+              "text": "A sense of pride."
+            },
+            {
+              "key": "B",
+              "text": "A sense of duty."
+            },
+            {
+              "key": "C",
+              "text": "A sense of purpose."
+            },
+            {
+              "key": "D",
+              "text": "A sense of security."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 385.15,
+          "clipEnd": 408.44,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 385.15,
+              "end": 408.44
+            }
+          ],
+          "transcript": "Nearly 90% of older pet owners said their animals helped them enjoy life and feel loved; roughly 80% said their pets reduced stress; and almost three-quarters said their pets provided a sense of purpose.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202606",
+              "sectionId": "t1s3",
+              "sentenceIndex": 36
+            }
+          ]
+        },
+        {
+          "numbers": [
+            24
+          ],
+          "selectCount": 1,
+          "prompt": "What does the passage say people did report in the survey?",
+          "options": [
+            {
+              "key": "A",
+              "text": "A few problems with keeping big animals."
+            },
+            {
+              "key": "B",
+              "text": "Some disadvantages related to pet ownership."
+            },
+            {
+              "key": "C",
+              "text": "A few cases of getting attacked by pet animals."
+            },
+            {
+              "key": "D",
+              "text": "Some conflicts with neighbors due to pet keeping."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 392.99,
+          "clipEnd": 413.68,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 392.99,
+              "end": 413.68
+            }
+          ],
+          "transcript": "However, people did report a few disadvantages to pet ownership.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202606",
+              "sectionId": "t1s3",
+              "sentenceIndex": 37
+            }
+          ]
+        },
+        {
+          "numbers": [
+            25
+          ],
+          "selectCount": 1,
+          "prompt": "What does research show interacting with pets can do?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Reduce as many symptoms of depression as medical help."
+            },
+            {
+              "key": "B",
+              "text": "Improve people's health as much as physical activities."
+            },
+            {
+              "key": "C",
+              "text": "Lower older people's stress as effectively as exercising."
+            },
+            {
+              "key": "D",
+              "text": "Bring many of the same benefits as human social support."
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "clipStart": 438.17,
+          "clipEnd": 465.92,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 438.17,
+              "end": 465.92
+            }
+          ],
+          "transcript": "Human social support comes with a host of health benefits—less stress, lower rates of long-term disease and more—and research shows that interacting with pets can bring many of the same benefits.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202606",
+              "sectionId": "t1s3",
+              "sentenceIndex": 41
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

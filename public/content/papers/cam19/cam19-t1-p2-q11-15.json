@@ -1,0 +1,166 @@
+{
+  "id": "cam19-t1-p2-q11-15",
+  "bookId": "cam19",
+  "bookNumber": 19,
+  "test": 1,
+  "part": 2,
+  "firstQuestion": 11,
+  "lastQuestion": 15,
+  "audio": "cam19/audio/cam19-t1-p2.mp3",
+  "durationSec": 437.21,
+  "blocks": [
+    {
+      "kind": "choice",
+      "firstQuestion": 11,
+      "lastQuestion": 15,
+      "instruction": "Choose the correct letter, A, B or C.",
+      "questions": [
+        {
+          "numbers": [
+            11
+          ],
+          "selectCount": 1,
+          "prompt": "During the visit to Malatte, in France, members especially enjoyed",
+          "options": [
+            {
+              "key": "A",
+              "text": "going to a theme park."
+            },
+            {
+              "key": "B",
+              "text": "experiencing a river trip."
+            },
+            {
+              "key": "C",
+              "text": "visiting a cheese factory."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 101.28,
+          "clipEnd": 111.56,
+          "transcript": "we all had a great time on the final boat trip down the river-that was the real highlight",
+          "trapDetail": "'boat trip down the river... real highlight' = 'especially enjoyed experiencing a river trip' (B).",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            12
+          ],
+          "selectCount": 1,
+          "prompt": "What will happen in Stanthorpe to mark the 25th anniversary of the Twinning Association?",
+          "options": [
+            {
+              "key": "A",
+              "text": "A tree will be planted."
+            },
+            {
+              "key": "B",
+              "text": "A garden seat will be bought."
+            },
+            {
+              "key": "C",
+              "text": "A footbridge will be built."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 126.59,
+          "clipEnd": 134.83,
+          "transcript": "we've decided to plant a poplar tree in the museum gardens",
+          "trapDetail": "'plant a poplar tree' = 'A tree will be planted' (A).",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            13
+          ],
+          "selectCount": 1,
+          "prompt": "Which event raised most funds this year?",
+          "options": [
+            {
+              "key": "A",
+              "text": "the film show"
+            },
+            {
+              "key": "B",
+              "text": "the pancake evening"
+            },
+            {
+              "key": "C",
+              "text": "the cookery demonstration"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 149.11,
+          "clipEnd": 154.53,
+          "transcript": "Our pancake evening was well attended and made record profits",
+          "trapDetail": "'made record profits' = 'raised most funds' (B).",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            14
+          ],
+          "selectCount": 1,
+          "prompt": "For the first evening with the French visitors host families are advised to",
+          "options": [
+            {
+              "key": "A",
+              "text": "take them for a walk round the town."
+            },
+            {
+              "key": "B",
+              "text": "go to a local restaurant."
+            },
+            {
+              "key": "C",
+              "text": "have a meal at home."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 186.98,
+          "clipEnd": 197.3,
+          "transcript": "have dinner in the house or garden rather than eating out",
+          "trapDetail": "'dinner in the house rather than eating out' = 'have a meal at home' (C).",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            15
+          ],
+          "selectCount": 1,
+          "prompt": "On Saturday evening there will be the chance to",
+          "options": [
+            {
+              "key": "A",
+              "text": "listen to a concert."
+            },
+            {
+              "key": "B",
+              "text": "watch a match."
+            },
+            {
+              "key": "C",
+              "text": "take part in a competition."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 211.91,
+          "clipEnd": 223.81,
+          "transcript": "Toby Sharp and his band performing English and Scottish country songs",
+          "trapDetail": "'band performing songs' = 'listen to a concert' (A).",
+          "distractors": []
+        }
+      ]
+    }
+  ]
+}

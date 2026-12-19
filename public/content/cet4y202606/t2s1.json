@@ -1,0 +1,393 @@
+{
+  "id": "t2s1",
+  "test": 2,
+  "section": 1,
+  "title": "Section A · 短篇新闻",
+  "sentences": [
+    {
+      "index": 0,
+      "audio": "audio/t2s1/000.mp3",
+      "start": 2.4,
+      "end": 8.06,
+      "text": "A 104-year-old woman is selling the house she has lived in since she was two years old.",
+      "blanks": []
+    },
+    {
+      "index": 1,
+      "audio": "audio/t2s1/001.mp3",
+      "start": 9.12,
+      "end": 19.2,
+      "text": "Nancy Gifford was born months after the end of the First World War, and spent 102 years living in her three-bedroom house in the Somerset Village of Street.",
+      "blanks": [
+        {
+          "id": "t2s1-b001",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 102,
+          "charEnd": 121,
+          "answer": "three-bedroom house",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "audio": "audio/t2s1/002.mp3",
+      "start": 20.42,
+      "end": 27.0,
+      "text": "She is now putting it on the market, having lived in it through the Second World War and the invention of television.",
+      "blanks": [
+        {
+          "id": "t2s1-b002",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 22,
+          "charEnd": 35,
+          "answer": "on the market",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "audio": "audio/t2s1/003.mp3",
+      "start": 28.46,
+      "end": 32.16,
+      "text": "Her family bought the house for £200 in 1921.",
+      "blanks": []
+    },
+    {
+      "index": 4,
+      "audio": "audio/t2s1/004.mp3",
+      "start": 32.16,
+      "end": 36.7,
+      "text": "And it is now priced at some £170,000.",
+      "blanks": []
+    },
+    {
+      "index": 5,
+      "audio": "audio/t2s1/005.mp3",
+      "start": 37.9,
+      "end": 47.2,
+      "text": "According to the Bank of England's inflation calculator, £200 in 1921 would be worth £7,750 today.",
+      "blanks": [
+        {
+          "id": "t2s1-b003",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 35,
+          "charEnd": 44,
+          "answer": "inflation",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "audio": "audio/t2s1/006.mp3",
+      "start": 48.48,
+      "end": 55.56,
+      "text": "According to the estate agent, the house was built in 1882 and originally featured a well for the entire road.",
+      "blanks": [
+        {
+          "id": "t2s1-b004",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 17,
+          "charEnd": 29,
+          "answer": "estate agent",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "audio": "audio/t2s1/007.mp3",
+      "start": 56.48,
+      "end": 61.34,
+      "text": "Except for some changes in the toilet and wash area, much of the house remains the same.",
+      "blanks": []
+    },
+    {
+      "index": 8,
+      "audio": "audio/t2s1/008.mp3",
+      "start": 61.9,
+      "end": 68.54,
+      "text": "Mrs. Gifford is selling the house and moving to a nursing home in nearby Glastonbury because of her health.",
+      "blanks": [
+        {
+          "id": "t2s1-b005",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 50,
+          "charEnd": 62,
+          "answer": "nursing home",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "audio": "audio/t2s1/009.mp3",
+      "start": 117.64,
+      "end": 126.36,
+      "text": "The navy rescued a man who survived 24 days floating in the sea on a boat by eating tomato sauce and vegetable powder.",
+      "blanks": [
+        {
+          "id": "t2s1-b006",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 27,
+          "charEnd": 35,
+          "answer": "survived",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "audio": "audio/t2s1/010.mp3",
+      "start": 126.36,
+      "end": 134.1,
+      "text": "The man, 47, wrote the word \"HELP\" in English on the boat, which was key to his rescue.",
+      "blanks": [
+        {
+          "id": "t2s1-b007",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 80,
+          "charEnd": 86,
+          "answer": "rescue",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "audio": "audio/t2s1/011.mp3",
+      "start": 135.32,
+      "end": 143.52,
+      "text": "The man told authorities that his experience began in December when currents swept the sailboat out to sea while he was making repairs.",
+      "blanks": [
+        {
+          "id": "t2s1-b008",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 120,
+          "charEnd": 134,
+          "answer": "making repairs",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "audio": "audio/t2s1/012.mp3",
+      "start": 144.72,
+      "end": 147.88,
+      "text": "To survive, the man collected rainwater with a cloth.",
+      "blanks": []
+    },
+    {
+      "index": 13,
+      "audio": "audio/t2s1/013.mp3",
+      "start": 148.72,
+      "end": 152.54,
+      "text": "He had to constantly remove water from the boat to prevent it from sinking.",
+      "blanks": []
+    },
+    {
+      "index": 14,
+      "audio": "audio/t2s1/014.mp3",
+      "start": 153.18,
+      "end": 157.98,
+      "text": "He also tried to light a fire to send a distress signal without success.",
+      "blanks": [
+        {
+          "id": "t2s1-b009",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 40,
+          "charEnd": 55,
+          "answer": "distress signal",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "audio": "audio/t2s1/015.mp3",
+      "start": 160.18,
+      "end": 163.16,
+      "text": "Finally, a plane passed by and he signaled with a mirror.",
+      "blanks": []
+    },
+    {
+      "index": 16,
+      "audio": "audio/t2s1/016.mp3",
+      "start": 163.96,
+      "end": 168.18,
+      "text": "He said the navy told him that he was spotted when the plane passed again.",
+      "blanks": []
+    },
+    {
+      "index": 17,
+      "audio": "audio/t2s1/017.mp3",
+      "start": 169.4,
+      "end": 174.2,
+      "text": "The sailboat was abandoned at sea when the man was picked up by a nearby merchant ship.",
+      "blanks": [
+        {
+          "id": "t2s1-b010",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 73,
+          "charEnd": 86,
+          "answer": "merchant ship",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "audio": "audio/t2s1/018.mp3",
+      "start": 174.9,
+      "end": 177.8,
+      "text": "He was found in good health but had lost weight.",
+      "blanks": [
+        {
+          "id": "t2s1-b011",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 36,
+          "charEnd": 47,
+          "answer": "lost weight",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "audio": "audio/t2s1/019.mp3",
+      "start": 226.58,
+      "end": 236.86,
+      "text": "The board of Denver public schools is set to close several elementary and middle schools to make up for a decreased budget caused by declining enrollment.",
+      "blanks": [
+        {
+          "id": "t2s1-b013",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 92,
+          "charEnd": 103,
+          "answer": "make up for",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b012",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 133,
+          "charEnd": 153,
+          "answer": "declining enrollment",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "audio": "audio/t2s1/020.mp3",
+      "start": 237.84,
+      "end": 242.8,
+      "text": "The specific schools will be announced in the coming days, a district spokesperson said.",
+      "blanks": []
+    },
+    {
+      "index": 21,
+      "audio": "audio/t2s1/021.mp3",
+      "start": 242.8,
+      "end": 256.24,
+      "text": "The school board approved criteria to close schools with fewer than 215 students, as well as schools with fewer than 275 students and a projected decline in enrollment.",
+      "blanks": [
+        {
+          "id": "t2s1-b014",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 136,
+          "charEnd": 153,
+          "answer": "projected decline",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "audio": "audio/t2s1/022.mp3",
+      "start": 257.3,
+      "end": 265.46,
+      "text": "In the next three years, the district expects to enroll 3,000 fewer elementary and middle school students, it said.",
+      "blanks": [
+        {
+          "id": "t2s1-b015",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 49,
+          "charEnd": 55,
+          "answer": "enroll",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "audio": "audio/t2s1/023.mp3",
+      "start": 267.34,
+      "end": 280.16,
+      "text": "\"3,000 students may not seem like that many students, but to a budget where you're receiving per-pupil funding, that's about 36 million dollars,\" district spokesperson Scott Pribble said.",
+      "blanks": []
+    },
+    {
+      "index": 24,
+      "audio": "audio/t2s1/024.mp3",
+      "start": 280.68,
+      "end": 285.26,
+      "text": "\"We know that there are impacts and it's heartbreaking and difficult work.",
+      "blanks": []
+    },
+    {
+      "index": 25,
+      "audio": "audio/t2s1/025.mp3",
+      "start": 285.74,
+      "end": 291.06,
+      "text": "But in order for the district to stay out of debt, it's a step that needs to be taken,\" he said.",
+      "blanks": [
+        {
+          "id": "t2s1-b016",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 45,
+          "charEnd": 49,
+          "answer": "debt",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "audio": "audio/t2s1/026.mp3",
+      "start": 291.06,
+      "end": 302.62,
+      "text": "The district said the decreased budget means it cannot provide the same mental health supports, social and emotional services or specialized programming to schools with lower enrollment.",
+      "blanks": [
+        {
+          "id": "t2s1-b017",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 72,
+          "charEnd": 85,
+          "answer": "mental health",
+          "accepted": []
+        }
+      ]
+    }
+  ]
+}

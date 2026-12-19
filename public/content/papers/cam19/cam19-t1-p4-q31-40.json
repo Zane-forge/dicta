@@ -1,0 +1,192 @@
+{
+  "id": "cam19-t1-p4-q31-40",
+  "bookId": "cam19",
+  "bookNumber": 19,
+  "test": 1,
+  "part": 4,
+  "firstQuestion": 31,
+  "lastQuestion": 40,
+  "audio": "cam19/audio/cam19-t1-p4.mp3",
+  "durationSec": 414.77,
+  "blocks": [
+    {
+      "kind": "completion",
+      "firstQuestion": 31,
+      "lastQuestion": 40,
+      "instruction": "ONE WORD ONLY",
+      "sections": [
+        {
+          "heading": null,
+          "questions": [
+            {
+              "number": 31,
+              "before": "In the 1930s, a local teacher realised that stones beneath the bog surface were once ",
+              "after": "",
+              "answer": "walls",
+              "accepted": [],
+              "clipStart": 122.72,
+              "clipEnd": 132.76,
+              "transcript": "He realised that these must be walls and that they must be thousands of years old",
+              "trapDetail": "'stones beneath the bog... must be walls'.",
+              "distractors": [
+                "stones",
+                "bog"
+              ]
+            },
+            {
+              "number": 32,
+              "before": "His ",
+              "after": " became an archaeologist and undertook an investigation of the site",
+              "answer": "son",
+              "accepted": [],
+              "clipStart": 140.22,
+              "clipEnd": 163.79,
+              "transcript": "Patrick Caulfield's son Seamus, who had become an archaeologist by then",
+              "trapDetail": "'Patrick Caulfield's son Seamus... become an archaeologist' -> 'His son'.",
+              "distractors": [
+                "teacher"
+              ]
+            },
+            {
+              "number": 33,
+              "before": "A traditional method used by local people to dig for ",
+              "after": " was used to identify where stones were located",
+              "answer": "fuel",
+              "accepted": [],
+              "clipStart": 150.85,
+              "clipEnd": 163.79,
+              "transcript": "traditional method which local people had always used for finding fuel buried in the bog",
+              "trapDetail": "'dig for fuel' / 'finding fuel buried in the bog'.",
+              "distractors": [
+                "stones",
+                "iron probes"
+              ]
+            },
+            {
+              "number": 34,
+              "before": "Items are well preserved in the bog because of a lack of ",
+              "after": "",
+              "answer": "oxygen",
+              "accepted": [],
+              "clipStart": 199.78,
+              "clipEnd": 206.88,
+              "transcript": "well preserved in these conditions because of the acidity of the peat and the deficiency of oxygen",
+              "trapDetail": "'deficiency of oxygen' = 'lack of oxygen'.",
+              "distractors": [
+                "acidity",
+                "peat"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Neolithic farmers",
+          "questions": [
+            {
+              "number": 35,
+              "before": "Houses were ",
+              "after": " in shape and had a hole in the roof",
+              "answer": "rectangular",
+              "accepted": [],
+              "clipStart": 246.11,
+              "clipEnd": 254.67,
+              "transcript": "These weren't round as people often assume, but rectangular with a small hole",
+              "trapDetail": "'weren't round' rejects round; 'but rectangular'.",
+              "distractors": [
+                "round"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Neolithic innovations",
+          "questions": [
+            {
+              "number": 36,
+              "before": "pots used for storage and to make ",
+              "after": "",
+              "answer": "lamps",
+              "accepted": [],
+              "clipStart": 274.57,
+              "clipEnd": 285.67,
+              "transcript": "filled with a small amount of fat and when this was set alight, they served as lamps",
+              "trapDetail": "'served as lamps' = 'make lamps'.",
+              "distractors": [
+                "food",
+                "fat"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": null,
+          "questions": [
+            {
+              "number": 37,
+              "before": "Each field at Céide was large enough to support a big ",
+              "after": "",
+              "answer": "family",
+              "accepted": [],
+              "clipStart": 293.48,
+              "clipEnd": 300.92,
+              "transcript": "suitable size to sustain an extended family",
+              "trapDetail": "'sustain an extended family' = 'support a big family'.",
+              "distractors": [
+                "plot",
+                "animals"
+              ]
+            },
+            {
+              "number": 38,
+              "before": "No evidence of structures to house animals during ",
+              "after": "",
+              "answer": "winter",
+              "accepted": [],
+              "clipStart": 311.06,
+              "clipEnd": 318.08,
+              "transcript": "used to shelter animals in the winter",
+              "trapDetail": "'shelter animals in the winter' = 'house them during winter'.",
+              "distractors": [
+                "year-round"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Decline in farming",
+          "questions": [
+            {
+              "number": 39,
+              "before": "a decline in ",
+              "after": " quality",
+              "answer": "soil",
+              "accepted": [],
+              "clipStart": 332.36,
+              "clipEnd": 337.3,
+              "transcript": "The soil would have become less productive and led to the abandonment of farming",
+              "trapDetail": "'soil became less productive' = 'decline in soil quality'.",
+              "distractors": [
+                "farming",
+                "crop"
+              ]
+            },
+            {
+              "number": 40,
+              "before": "an increase in ",
+              "after": "",
+              "answer": "rain",
+              "accepted": [],
+              "clipStart": 348.64,
+              "clipEnd": 358.66,
+              "transcript": "conditions became wetter as there was a lot more rain",
+              "trapDetail": "'a lot more rain' = 'increase in rain'.",
+              "distractors": [
+                "bog"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

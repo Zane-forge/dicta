@@ -1,0 +1,137 @@
+{
+  "id": "cam17-t3-p3-q21-24",
+  "bookId": "cam17",
+  "bookNumber": 17,
+  "test": 3,
+  "part": 3,
+  "firstQuestion": 21,
+  "lastQuestion": 24,
+  "audio": "cam17/audio/cam17-t3-p3.mp3",
+  "durationSec": 452.75,
+  "blocks": [
+    {
+      "kind": "choice",
+      "firstQuestion": 21,
+      "lastQuestion": 24,
+      "instruction": "Choose the correct letter, A, B or C.",
+      "questions": [
+        {
+          "numbers": [
+            21
+          ],
+          "selectCount": 1,
+          "prompt": "Holly has chosen the Orion Stadium placement because",
+          "options": [
+            {
+              "key": "A",
+              "text": "it involves children."
+            },
+            {
+              "key": "B",
+              "text": "it is outdoors."
+            },
+            {
+              "key": "C",
+              "text": "it sounds like fun."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 81.21,
+          "clipEnd": 90.13,
+          "transcript": "it's the fresh air that attracts me – organising something indoors doesn't have the same appeal",
+          "trapDetail": "'fresh air / not indoors' = 'it is outdoors' (B).",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            22
+          ],
+          "selectCount": 1,
+          "prompt": "Which aspect of safety does Dr Green emphasise most?",
+          "options": [
+            {
+              "key": "A",
+              "text": "ensuring children stay in the stadium"
+            },
+            {
+              "key": "B",
+              "text": "checking the equipment children will use"
+            },
+            {
+              "key": "C",
+              "text": "removing obstacles in changing rooms"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 114.19,
+          "clipEnd": 120.15,
+          "transcript": "include keeping everyone within the boundary once they're in their kit and on the field",
+          "trapDetail": "'keeping everyone within boundary' = 'ensuring children stay in the stadium' (A).",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            23
+          ],
+          "selectCount": 1,
+          "prompt": "What does Dr Green say about the spectators?",
+          "options": [
+            {
+              "key": "A",
+              "text": "They can be hard to manage."
+            },
+            {
+              "key": "B",
+              "text": "They make useful volunteers."
+            },
+            {
+              "key": "C",
+              "text": "They shouldn't take photographs."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 152.01,
+          "clipEnd": 160.45,
+          "transcript": "that's not always easy, especially when a proud parent's trying to get a snap",
+          "trapDetail": "'managing proud parents not always easy' = 'They can be hard to manage' (A).",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            24
+          ],
+          "selectCount": 1,
+          "prompt": "What has affected the schedule in the past?",
+          "options": [
+            {
+              "key": "A",
+              "text": "bad weather"
+            },
+            {
+              "key": "B",
+              "text": "an injury"
+            },
+            {
+              "key": "C",
+              "text": "extra time"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 174.83,
+          "clipEnd": 183.91,
+          "transcript": "what to do if someone got hurt... last year that caused a terrible delay",
+          "trapDetail": "'someone got hurt caused delay' = 'an injury' (B).",
+          "distractors": []
+        }
+      ]
+    }
+  ]
+}

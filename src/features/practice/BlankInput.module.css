@@ -1,0 +1,116 @@
+.slot {
+  display: inline-grid;
+  position: relative;
+  grid-template-columns: minmax(var(--blank-min-width), max-content);
+  align-items: baseline;
+  justify-items: stretch;
+  max-width: 100%;
+  margin-inline: var(--blank-gap);
+  vertical-align: baseline;
+  line-height: 1.2;
+  text-align: center;
+  border-bottom: var(--blank-rule) solid var(--blank-line);
+  transition:
+    border-color var(--motion-fast) var(--ease-out),
+    border-bottom-width var(--motion-fast) var(--ease-out);
+}
+
+.editing:hover {
+  border-bottom-width: var(--blank-rule-strong);
+  border-bottom-color: var(--blank-line-hover);
+}
+
+.editing:focus-within {
+  border-bottom-width: var(--blank-rule-strong);
+  border-bottom-color: var(--blank-line-focus);
+  outline: none;
+}
+
+.correct {
+  color: var(--status-correct);
+  border-bottom-color: var(--blank-line-correct);
+}
+
+.wrong {
+  color: var(--status-wrong);
+  border-bottom-color: var(--blank-line-wrong);
+}
+
+.mirror,
+.field,
+.filled {
+  grid-area: 1 / 1;
+  margin: 0;
+  padding: 0 var(--blank-pad-x) var(--blank-pad-bottom);
+  font: inherit;
+  font-size: 1em;
+  line-height: 1.2;
+  letter-spacing: inherit;
+  white-space: pre;
+  text-align: center;
+}
+
+.mirror {
+  visibility: hidden;
+  pointer-events: none;
+  user-select: none;
+}
+
+.field {
+  /* 输入框固有宽度不参与格子计算，宽度只跟着镜像文字走，长词才不会在框里滚动被挡住。 */
+  width: 0;
+  min-width: 100%;
+  appearance: none;
+  border: none;
+  background: transparent;
+  color: var(--text-primary);
+  caret-color: var(--text-primary);
+  outline: none;
+}
+
+.field:focus,
+.field:focus-visible {
+  outline: none;
+}
+
+.pick {
+  border: none;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+  border-radius: var(--radius-sm);
+}
+
+.picked {
+  background: var(--status-active-soft);
+}
+
+.struck {
+  text-decoration-line: line-through;
+  text-decoration-color: var(--blank-line-wrong);
+}
+
+.under {
+  position: absolute;
+  top: calc(100% + var(--space-xs));
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-xs);
+  white-space: nowrap;
+  font-size: var(--font-meta);
+  line-height: 1.2;
+}
+
+.answer {
+  color: var(--text-primary);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .slot {
+    transition: none;
+  }
+}

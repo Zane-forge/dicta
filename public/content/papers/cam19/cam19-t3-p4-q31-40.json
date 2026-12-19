@@ -1,0 +1,199 @@
+{
+  "id": "cam19-t3-p4-q31-40",
+  "bookId": "cam19",
+  "bookNumber": 19,
+  "test": 3,
+  "part": 4,
+  "firstQuestion": 31,
+  "lastQuestion": 40,
+  "audio": "cam19/audio/cam19-t3-p4.mp3",
+  "durationSec": 410.41,
+  "blocks": [
+    {
+      "kind": "completion",
+      "firstQuestion": 31,
+      "lastQuestion": 40,
+      "instruction": "ONE WORD ONLY",
+      "sections": [
+        {
+          "heading": "Where microplastics come from",
+          "questions": [
+            {
+              "number": 31,
+              "before": "fibres from some ",
+              "after": " during washing",
+              "answer": "clothing",
+              "accepted": [],
+              "clipStart": 113.27,
+              "clipEnd": 123.95,
+              "transcript": "Threads and microfibres detach from synthetic clothing every time they're put in a washing machine",
+              "trapDetail": "'synthetic clothing... during washing' -> 'clothing'.",
+              "distractors": [
+                "washing machine"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Effects",
+          "questions": [
+            {
+              "number": 32,
+              "before": "Cause injuries to the ",
+              "after": " of wildlife and affect digestive systems",
+              "answer": "mouths",
+              "accepted": [],
+              "clipStart": 157.49,
+              "clipEnd": 174.51,
+              "transcript": "damaging their mouths, or by impairing their ability to feed, for example when microplastics get lodged in their digestive system",
+              "trapDetail": "'damaging their mouths... digestive systems' -> 'mouths'.",
+              "distractors": [
+                "digestive system"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Food chain",
+          "questions": [
+            {
+              "number": 33,
+              "before": "bottled and tap water, ",
+              "after": " and seafood",
+              "answer": "salt",
+              "accepted": [],
+              "clipStart": 176.02,
+              "clipEnd": 197.18,
+              "transcript": "bottled water, as well as in water that comes direct from the tap. What's more, salt and many kinds of seafood",
+              "trapDetail": "'salt and seafood'.",
+              "distractors": [
+                "water",
+                "seafood"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": null,
+          "questions": [
+            {
+              "number": 34,
+              "before": "Banned in skin cleaning products and ",
+              "after": " in some countries",
+              "answer": "toothpaste",
+              "accepted": [],
+              "clipStart": 207.87,
+              "clipEnd": 220.71,
+              "transcript": "adding plastic microbeads to shower gels, facial cleansers and toothpaste",
+              "trapDetail": "Shower gels/facial cleansers categorized as skin cleaning products; additional item is 'toothpaste'.",
+              "distractors": [
+                "shower gels",
+                "facial cleansers"
+              ]
+            },
+            {
+              "number": 35,
+              "before": "Enter soil through air, rain and ",
+              "after": "",
+              "answer": "fertilizers",
+              "accepted": [],
+              "clipStart": 231.01,
+              "clipEnd": 244.51,
+              "transcript": "deposited in the soil by rain. What's more, many of the fertilisers used by both farmers and gardeners",
+              "trapDetail": "'air, rain and fertilisers'.",
+              "distractors": [
+                "farmers",
+                "gardeners"
+              ]
+            },
+            {
+              "number": 36,
+              "before": "Earthworms add ",
+              "after": " to the soil",
+              "answer": "nutrients",
+              "accepted": [],
+              "clipStart": 267.3,
+              "clipEnd": 273.94,
+              "transcript": "By feeding on soil, they mix nutrients into it, thereby making it more fertile",
+              "trapDetail": "'mix nutrients into it' = 'add nutrients to the soil'.",
+              "distractors": [
+                "topsoil"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Study",
+          "questions": [
+            {
+              "number": 37,
+              "before": "find whether microplastics affect the ",
+              "after": " of plants",
+              "answer": "growth",
+              "accepted": [],
+              "clipStart": 274.87,
+              "clipEnd": 288.51,
+              "transcript": "impact soil quality and ultimately inhibit plant growth",
+              "trapDetail": "'inhibit plant growth' = 'affect the growth of plants'.",
+              "distractors": [
+                "soil"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Results",
+          "questions": [
+            {
+              "number": 38,
+              "before": "Worms lost ",
+              "after": " rapidly",
+              "answer": "weight",
+              "accepted": [],
+              "clipStart": 311.7,
+              "clipEnd": 314.98,
+              "transcript": "The result was that the worms lost weight rapidly",
+              "trapDetail": "'worms lost weight rapidly'.",
+              "distractors": [
+                "soil"
+              ]
+            },
+            {
+              "number": 39,
+              "before": "Increase in the amount of ",
+              "after": " found in the soil",
+              "answer": "acid",
+              "accepted": [],
+              "clipStart": 330.18,
+              "clipEnd": 342.52,
+              "transcript": "there was an increase in the amount of acid found in the soil",
+              "trapDetail": "'increase in the amount of acid'.",
+              "distractors": [
+                "HDPE plastic"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Conclusion",
+          "questions": [
+            {
+              "number": 40,
+              "before": "Negative impact on ecosystems and ",
+              "after": "",
+              "answer": "society",
+              "accepted": [],
+              "clipStart": 371.74,
+              "clipEnd": 382.56,
+              "transcript": "not only ecosystems but also the whole of society are negatively impacted",
+              "trapDetail": "'not only ecosystems but also the whole of society'.",
+              "distractors": [
+                "ecosystems"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

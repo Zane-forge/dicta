@@ -1,0 +1,84 @@
+{
+  "id": "cam19-t1-p2-q16-20",
+  "bookId": "cam19",
+  "bookNumber": 19,
+  "test": 1,
+  "part": 2,
+  "firstQuestion": 16,
+  "lastQuestion": 20,
+  "audio": "cam19/audio/cam19-t1-p2.mp3",
+  "durationSec": 437.21,
+  "blocks": [
+    {
+      "kind": "map",
+      "firstQuestion": 16,
+      "lastQuestion": 20,
+      "instruction": "Label the map below. Write the correct letter, A–H, next to Questions 16–20.",
+      "mapTitle": "Farley House",
+      "image": "cam19/maps/cam19-t1-p2-q16-20.png",
+      "letterRange": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ],
+      "questions": [
+        {
+          "number": 16,
+          "prompt": "Farm shop",
+          "answer": "G",
+          "clipStart": 289.77,
+          "clipEnd": 300.99,
+          "transcript": "excellent farm shop in the grounds... in the old stables, which is the first building you come to",
+          "trapDetail": "First building at the entrance -> G.",
+          "distractors": []
+        },
+        {
+          "number": 17,
+          "prompt": "Disabled entry",
+          "answer": "C",
+          "clipStart": 312.32,
+          "clipEnd": 325.33,
+          "transcript": "visitors may not be all that mobile... disabled access",
+          "trapDetail": "Disabled entry on the side path -> C.",
+          "distractors": []
+        },
+        {
+          "number": 18,
+          "prompt": "Adventure playground",
+          "answer": "B",
+          "clipStart": 330.2,
+          "clipEnd": 342.64,
+          "transcript": "adventure playground. That's at the northern end of the larger lake, in a bend on the path",
+          "trapDetail": "Northern end of larger lake at path bend -> B.",
+          "distractors": []
+        },
+        {
+          "number": 19,
+          "prompt": "Kitchen gardens",
+          "answer": "D",
+          "clipStart": 350.04,
+          "clipEnd": 365.1,
+          "transcript": "kitchen gardens are rectangular and surrounded by a wall. They're to the north-east of the house, quite near the smaller lake",
+          "trapDetail": "Rectangular walled garden north-east of house near smaller lake -> D.",
+          "distractors": []
+        },
+        {
+          "number": 20,
+          "prompt": "The Temple of the Four Winds",
+          "answer": "A",
+          "clipStart": 379.48,
+          "clipEnd": 390.16,
+          "transcript": "path forks, take the right-hand path. Go up there with the woods on your left and the temple is right at the end",
+          "trapDetail": "Right fork, woods on left, temple at the end -> A.",
+          "distractors": []
+        }
+      ]
+    }
+  ],
+  "audioStartSec": 267.89
+}

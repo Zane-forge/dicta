@@ -1,0 +1,137 @@
+{
+  "id": "cam17-t2-p2-q11-14",
+  "bookId": "cam17",
+  "bookNumber": 17,
+  "test": 2,
+  "part": 2,
+  "firstQuestion": 11,
+  "lastQuestion": 14,
+  "audio": "cam17/audio/cam17-t2-p2.mp3",
+  "durationSec": 445.1,
+  "blocks": [
+    {
+      "kind": "choice",
+      "firstQuestion": 11,
+      "lastQuestion": 14,
+      "instruction": "Choose the correct letter, A, B or C.",
+      "questions": [
+        {
+          "numbers": [
+            11
+          ],
+          "selectCount": 1,
+          "prompt": "Many past owners made changes to",
+          "options": [
+            {
+              "key": "A",
+              "text": "the gardens."
+            },
+            {
+              "key": "B",
+              "text": "the house."
+            },
+            {
+              "key": "C",
+              "text": "the farm."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 86.96,
+          "clipEnd": 98.8,
+          "transcript": "left their mark, generally by adding new rooms, like the ballroom and conservatory, or by demolishing others",
+          "trapDetail": "'adding new rooms, ballroom, conservatory to house' = 'made changes to the house' (B).",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            12
+          ],
+          "selectCount": 1,
+          "prompt": "Sir Edward Downes built Oniton Hall because he wanted",
+          "options": [
+            {
+              "key": "A",
+              "text": "a place for discussing politics."
+            },
+            {
+              "key": "B",
+              "text": "a place to display his wealth."
+            },
+            {
+              "key": "C",
+              "text": "a place for artists and writers."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 133.9,
+          "clipEnd": 144.38,
+          "transcript": "hosted meeting of creative and literary people, like painters and poets",
+          "trapDetail": "'painters and poets' = 'artists and writers' (C).",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            13
+          ],
+          "selectCount": 1,
+          "prompt": "Visitors can learn about the work of servants in the past from",
+          "options": [
+            {
+              "key": "A",
+              "text": "audio guides."
+            },
+            {
+              "key": "B",
+              "text": "photographs."
+            },
+            {
+              "key": "C",
+              "text": "people in costume."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 168.56,
+          "clipEnd": 183.02,
+          "transcript": "volunteers dressed up as nineteenth-century servants, going about their work",
+          "trapDetail": "'volunteers dressed up' = 'people in costume' (C).",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            14
+          ],
+          "selectCount": 1,
+          "prompt": "What is new for children at Oniton Hall?",
+          "options": [
+            {
+              "key": "A",
+              "text": "clothes for dressing up"
+            },
+            {
+              "key": "B",
+              "text": "mini tractors"
+            },
+            {
+              "key": "C",
+              "text": "the adventure playground"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 222.7,
+          "clipEnd": 229.32,
+          "transcript": "Our latest addition is child-sized tractors, that you can drive around",
+          "trapDetail": "'latest addition is child-sized tractors' = 'mini tractors' (B).",
+          "distractors": []
+        }
+      ]
+    }
+  ]
+}

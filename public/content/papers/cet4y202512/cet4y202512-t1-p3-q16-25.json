@@ -1,0 +1,527 @@
+{
+  "id": "cet4y202512-t1-p3-q16-25",
+  "bookId": "cet4y202512",
+  "bookNumber": 202512,
+  "exam": "cet4",
+  "year": 2025,
+  "month": 12,
+  "variant": 1,
+  "materialType": "passage",
+  "test": 1,
+  "part": 3,
+  "firstQuestion": 16,
+  "lastQuestion": 25,
+  "audio": "cet4y202512/audio/cet4y202512-t1-p3.mp3",
+  "durationSec": 551.56,
+  "blocks": [
+    {
+      "kind": "choice",
+      "firstQuestion": 16,
+      "lastQuestion": 18,
+      "instruction": "Passage 1 · Questions 16–18",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 0,
+        "end": 171.28
+      },
+      "questions": [
+        {
+          "numbers": [
+            16
+          ],
+          "selectCount": 1,
+          "prompt": "What does the speaker think is the best way to get started in user experience design?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Learning from skilled designers."
+            },
+            {
+              "key": "B",
+              "text": "Obtaining real-world experience."
+            },
+            {
+              "key": "C",
+              "text": "Joining a 6-month training camp."
+            },
+            {
+              "key": "D",
+              "text": "Anticipating actual challenges."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 1.6,
+          "clipEnd": 14.19,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 1.6,
+              "end": 14.19
+            }
+          ],
+          "transcript": "The most common question I'm asked always centers around how to get started in user experience design, to which my response is always that nothing can substitute real-world experience.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202512",
+              "sectionId": "t1s3",
+              "sentenceIndex": 0
+            }
+          ]
+        },
+        {
+          "numbers": [
+            17
+          ],
+          "selectCount": 1,
+          "prompt": "What does the speaker say being effective requires?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Core skills."
+            },
+            {
+              "key": "B",
+              "text": "Higher education."
+            },
+            {
+              "key": "C",
+              "text": "Adaptability."
+            },
+            {
+              "key": "D",
+              "text": "Capability."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 41.84,
+          "clipEnd": 54.81,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 41.84,
+              "end": 54.81
+            }
+          ],
+          "transcript": "Being effective requires adaptability — something you don't really learn in school, much less in a 6-month training camp.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202512",
+              "sectionId": "t1s3",
+              "sentenceIndex": 5
+            }
+          ]
+        },
+        {
+          "numbers": [
+            18
+          ],
+          "selectCount": 1,
+          "prompt": "What can people do as long as they know their end goal and strive for it?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Start anywhere."
+            },
+            {
+              "key": "B",
+              "text": "Face challenges."
+            },
+            {
+              "key": "C",
+              "text": "Pursue roles in teams."
+            },
+            {
+              "key": "D",
+              "text": "Follow their own path."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 87.22,
+          "clipEnd": 101.41,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 87.22,
+              "end": 101.41
+            }
+          ],
+          "transcript": "You can start anywhere as long as you know your end goal and you commit to actively pursuing opportunities to learn and grow along the way.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202512",
+              "sectionId": "t1s3",
+              "sentenceIndex": 12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "firstQuestion": 19,
+      "lastQuestion": 21,
+      "instruction": "Passage 2 · Questions 19–21",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 171.28,
+        "end": 351.91
+      },
+      "questions": [
+        {
+          "numbers": [
+            19
+          ],
+          "selectCount": 1,
+          "prompt": "Why did the school principal ask what needed to change?",
+          "options": [
+            {
+              "key": "A",
+              "text": "To respond actively to students' requests."
+            },
+            {
+              "key": "B",
+              "text": "To engage students more in their learning."
+            },
+            {
+              "key": "C",
+              "text": "To enable teachers to interact more with their students."
+            },
+            {
+              "key": "D",
+              "text": "To allow students more freedom in their academic work."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 172.82,
+          "clipEnd": 180.79,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 172.82,
+              "end": 180.79
+            }
+          ],
+          "transcript": "When planning for this year, our principal asked what needed to change to engage students more in their learning.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202512",
+              "sectionId": "t1s3",
+              "sentenceIndex": 13
+            }
+          ]
+        },
+        {
+          "numbers": [
+            20
+          ],
+          "selectCount": 1,
+          "prompt": "What has flexible seating meant at the speaker's school?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Using new furniture to create a comfortable environment."
+            },
+            {
+              "key": "B",
+              "text": "Shifting from traditional teaching to task-based learning."
+            },
+            {
+              "key": "C",
+              "text": "Adopting a variety of different seating options."
+            },
+            {
+              "key": "D",
+              "text": "Rearranging most traditional chairs and desks."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 216.86,
+          "clipEnd": 234.17,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 216.86,
+              "end": 234.17
+            }
+          ],
+          "transcript": "For us, flexible seating has meant removing most of the traditional chairs and desks and introducing a variety of different seating options to promote student engagement.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202512",
+              "sectionId": "t1s3",
+              "sentenceIndex": 19
+            }
+          ]
+        },
+        {
+          "numbers": [
+            21
+          ],
+          "selectCount": 1,
+          "prompt": "What has flexible seating brought about at the speaker's school?",
+          "options": [
+            {
+              "key": "A",
+              "text": "A win for all people involved."
+            },
+            {
+              "key": "B",
+              "text": "A strengthened effect of its discipline."
+            },
+            {
+              "key": "C",
+              "text": "A harmonious relationship among its students."
+            },
+            {
+              "key": "D",
+              "text": "A change to teachers' opinion of their students."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 256.9,
+          "clipEnd": 284.29,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 256.9,
+              "end": 284.29
+            }
+          ],
+          "transcript": "It is a win for all concerned.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202512",
+              "sectionId": "t1s3",
+              "sentenceIndex": 24
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "firstQuestion": 22,
+      "lastQuestion": 25,
+      "instruction": "Passage 3 · Questions 22–25",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 351.91,
+        "end": 551.56
+      },
+      "questions": [
+        {
+          "numbers": [
+            22
+          ],
+          "selectCount": 1,
+          "prompt": "Why were dozens of British students sent home on Tuesday?",
+          "options": [
+            {
+              "key": "A",
+              "text": "They weren't informed of the school's updated rules."
+            },
+            {
+              "key": "B",
+              "text": "They arrived late for their first day of school."
+            },
+            {
+              "key": "C",
+              "text": "They answered their headteacher's email in an impolite way."
+            },
+            {
+              "key": "D",
+              "text": "They didn't wear the shoes required by the school's new policy."
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "clipStart": 353.88,
+          "clipEnd": 373.29,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 353.88,
+              "end": 373.29
+            }
+          ],
+          "transcript": "Headteacher, Dr Roger Harris, confirmed that this was due to a change in the school's uniform policy.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202512",
+              "sectionId": "t1s3",
+              "sentenceIndex": 27
+            }
+          ]
+        },
+        {
+          "numbers": [
+            23
+          ],
+          "selectCount": 1,
+          "prompt": "What can the price of school uniforms spark among families in financial difficulty?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Riots."
+            },
+            {
+              "key": "B",
+              "text": "Anger."
+            },
+            {
+              "key": "C",
+              "text": "Disputes."
+            },
+            {
+              "key": "D",
+              "text": "Panic."
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "clipStart": 374.36,
+          "clipEnd": 387.49,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 374.36,
+              "end": 387.49
+            }
+          ],
+          "transcript": "The price of school uniforms can spark panic among families struggling with the high cost of living.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202512",
+              "sectionId": "t1s3",
+              "sentenceIndex": 29
+            }
+          ]
+        },
+        {
+          "numbers": [
+            24
+          ],
+          "selectCount": 1,
+          "prompt": "What did the headteacher think of the school's new uniform rules?",
+          "options": [
+            {
+              "key": "A",
+              "text": "They strengthened the school's discipline and order."
+            },
+            {
+              "key": "B",
+              "text": "They improved student behavior and performance."
+            },
+            {
+              "key": "C",
+              "text": "They enhanced the positive image of the school."
+            },
+            {
+              "key": "D",
+              "text": "They rendered the school unique in the district."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 391.92,
+          "clipEnd": 413.61,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 391.92,
+              "end": 413.61
+            }
+          ],
+          "transcript": "According to the new rules, students of Taverham are required to wear smart black shoes appropriate for the workplace, Harris held that strengthened rules around school uniforms improved student outcomes and behavior.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202512",
+              "sectionId": "t1s3",
+              "sentenceIndex": 32
+            }
+          ]
+        },
+        {
+          "numbers": [
+            25
+          ],
+          "selectCount": 1,
+          "prompt": "What did Lucinda May have to do to buy her child the correct pair of shoes?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Turn to her parents for help."
+            },
+            {
+              "key": "B",
+              "text": "Tighten her monthly budget."
+            },
+            {
+              "key": "C",
+              "text": "Borrow £65 from her friend."
+            },
+            {
+              "key": "D",
+              "text": "Postpone paying her other bills."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 438.6,
+          "clipEnd": 451.45,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 438.6,
+              "end": 451.45
+            }
+          ],
+          "transcript": "Lucinda May, mum of a Taverham student, said that she had to ask her parents for £65 to buy her child the correct pair of shoes.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202512",
+              "sectionId": "t1s3",
+              "sentenceIndex": 37
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

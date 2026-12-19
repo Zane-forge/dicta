@@ -1,0 +1,122 @@
+.card {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+  width: 100%;
+  min-width: 0;
+  /* 额外内边距，躲开玻璃卡片圆角裁切区。 */
+  padding: var(--space-xs);
+  box-sizing: border-box;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-sm);
+  min-width: 0;
+}
+
+.title {
+  margin: 0;
+  flex: none;
+  min-width: 0;
+  color: var(--text-primary);
+  font-size: var(--font-body);
+  font-weight: 600;
+  line-height: 1.6;
+}
+
+.empty {
+  margin: 0;
+  padding-block: var(--space-sm);
+  color: var(--text-secondary);
+  font-size: var(--font-meta);
+  text-align: center;
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  width: 100%;
+  min-width: 0;
+  overflow: visible;
+}
+
+.item {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: var(--space-sm);
+  width: 100%;
+  min-width: 0;
+  min-height: var(--control-height);
+  box-sizing: border-box;
+}
+
+.icon {
+  display: grid;
+  place-items: center;
+  width: var(--control-height);
+  height: var(--control-height);
+  border-radius: var(--radius-pill);
+  background: color-mix(in srgb, var(--home-surface) 80%, transparent);
+  font-size: var(--font-meta);
+}
+
+.iconActive {
+  color: var(--text-primary);
+}
+
+.iconDone {
+  color: var(--text-primary);
+}
+
+:global(html[data-visual="minimal"]) .icon {
+  background: var(--neu-page);
+  box-shadow: var(--shadow-inset);
+}
+
+.meta {
+  display: flex;
+  flex-direction: column;
+  gap: 0.1em;
+  min-width: 0;
+}
+
+.book {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: var(--font-meta);
+  font-weight: 500;
+  line-height: 1.35;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.name {
+  margin: 0;
+  color: var(--text-primary);
+  font-size: var(--font-ui);
+  font-weight: 600;
+  line-height: 1.35;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.detail {
+  margin: 0.1em 0 0;
+  color: var(--text-secondary);
+  font-size: var(--font-meta);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}

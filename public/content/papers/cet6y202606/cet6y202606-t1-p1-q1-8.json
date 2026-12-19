@@ -1,0 +1,420 @@
+{
+  "id": "cet6y202606-t1-p1-q1-8",
+  "bookId": "cet6y202606",
+  "bookNumber": 202606,
+  "exam": "cet6",
+  "year": 2026,
+  "month": 6,
+  "variant": 1,
+  "materialType": "conversation",
+  "test": 1,
+  "part": 1,
+  "firstQuestion": 1,
+  "lastQuestion": 8,
+  "audio": "cet6y202606/audio/cet6y202606-t1-p1.mp3",
+  "durationSec": 371.72,
+  "blocks": [
+    {
+      "kind": "choice",
+      "firstQuestion": 1,
+      "lastQuestion": 4,
+      "instruction": "Conversation 1 · Questions 1–4",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 0,
+        "end": 180.81
+      },
+      "questions": [
+        {
+          "numbers": [
+            1
+          ],
+          "selectCount": 1,
+          "prompt": "What are the speakers mainly talking about?",
+          "options": [
+            {
+              "key": "A",
+              "text": "How to run one's business successfully."
+            },
+            {
+              "key": "B",
+              "text": "How to make progress in one's career."
+            },
+            {
+              "key": "C",
+              "text": "Why few people can fully display their capabilities."
+            },
+            {
+              "key": "D",
+              "text": "Why young people seldom get the expected promotion."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 1.26,
+          "clipEnd": 16.91,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 1.26,
+              "end": 16.91
+            }
+          ],
+          "transcript": "Today we have invited career development consultant Lucy Williams to talk about how to get ahead at work.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202606",
+              "sectionId": "t1s1",
+              "sentenceIndex": 1
+            }
+          ]
+        },
+        {
+          "numbers": [
+            2
+          ],
+          "selectCount": 1,
+          "prompt": "What does the woman say is one mistake people make?",
+          "options": [
+            {
+              "key": "A",
+              "text": "To mix and interact with peers within the organization."
+            },
+            {
+              "key": "B",
+              "text": "To restrict their connections exclusively to colleagues."
+            },
+            {
+              "key": "C",
+              "text": "To limit communication only to their superiors."
+            },
+            {
+              "key": "D",
+              "text": "To underestimate their role in the company."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 14.4,
+          "clipEnd": 25.87,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 14.4,
+              "end": 25.87
+            }
+          ],
+          "transcript": "One mistake people make is to limit communication only to their bosses.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202606",
+              "sectionId": "t1s1",
+              "sentenceIndex": 6
+            }
+          ]
+        },
+        {
+          "numbers": [
+            3
+          ],
+          "selectCount": 1,
+          "prompt": "What does the woman advise people to do in their work?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Put in quality time."
+            },
+            {
+              "key": "B",
+              "text": "Connect with managers."
+            },
+            {
+              "key": "C",
+              "text": "Make greater efforts."
+            },
+            {
+              "key": "D",
+              "text": "Demonstrate final results."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 55.36,
+          "clipEnd": 72.17,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 55.36,
+              "end": 72.17
+            }
+          ],
+          "transcript": "Yeah, it's better to make sure you are putting in quality time instead of just a large quantity of time.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202606",
+              "sectionId": "t1s1",
+              "sentenceIndex": 17
+            }
+          ]
+        },
+        {
+          "numbers": [
+            4
+          ],
+          "selectCount": 1,
+          "prompt": "Why does the man say one should not act like a know-it-all?",
+          "options": [
+            {
+              "key": "A",
+              "text": "To show their genius."
+            },
+            {
+              "key": "B",
+              "text": "To gain due respect."
+            },
+            {
+              "key": "C",
+              "text": "To guard against humiliation."
+            },
+            {
+              "key": "D",
+              "text": "To avoid appearing arrogant."
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "clipStart": 87.86,
+          "clipEnd": 99.79,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 87.86,
+              "end": 99.79
+            }
+          ],
+          "transcript": "But it goes without saying that you shouldn't act like a know-it-all, otherwise you'll appear arrogant.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202606",
+              "sectionId": "t1s1",
+              "sentenceIndex": 23
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "firstQuestion": 5,
+      "lastQuestion": 8,
+      "instruction": "Conversation 2 · Questions 5–8",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 180.81,
+        "end": 371.72
+      },
+      "questions": [
+        {
+          "numbers": [
+            5
+          ],
+          "selectCount": 1,
+          "prompt": "What does the woman say they first need to do?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Decide how to divide up the presentation tasks."
+            },
+            {
+              "key": "B",
+              "text": "Investigate the available background research."
+            },
+            {
+              "key": "C",
+              "text": "Complete the project design together."
+            },
+            {
+              "key": "D",
+              "text": "Find a suitable topic for their article."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 183.02,
+          "clipEnd": 187.29,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 183.02,
+              "end": 187.29
+            }
+          ],
+          "transcript": "I think we first need to decide how to divide up the presentation responsibilities.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202606",
+              "sectionId": "t1s1",
+              "sentenceIndex": 26
+            }
+          ]
+        },
+        {
+          "numbers": [
+            6
+          ],
+          "selectCount": 1,
+          "prompt": "Why does the man refuse to handle the background part?",
+          "options": [
+            {
+              "key": "A",
+              "text": "He wants to devote his time to other portions."
+            },
+            {
+              "key": "B",
+              "text": "He believes the woman is better able to handle it."
+            },
+            {
+              "key": "C",
+              "text": "He claims to have done most of the work already."
+            },
+            {
+              "key": "D",
+              "text": "He finds the woman more meticulous about details."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 219.2,
+          "clipEnd": 235.53,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 219.2,
+              "end": 235.53
+            }
+          ],
+          "transcript": "You want me, the one who did the bulk of the task, to also do the majority of the presentation?",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202606",
+              "sectionId": "t1s1",
+              "sentenceIndex": 35
+            }
+          ]
+        },
+        {
+          "numbers": [
+            7
+          ],
+          "selectCount": 1,
+          "prompt": "What does the woman urge the man to stop doing?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Questioning."
+            },
+            {
+              "key": "B",
+              "text": "Complaining."
+            },
+            {
+              "key": "C",
+              "text": "Arguing."
+            },
+            {
+              "key": "D",
+              "text": "Worrying."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 231.66,
+          "clipEnd": 238.35,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 231.66,
+              "end": 238.35
+            }
+          ],
+          "transcript": "Quit your moaning.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202606",
+              "sectionId": "t1s1",
+              "sentenceIndex": 40
+            }
+          ]
+        },
+        {
+          "numbers": [
+            8
+          ],
+          "selectCount": 1,
+          "prompt": "Why does the man suggest he present the conclusion and the woman do the introduction?",
+          "options": [
+            {
+              "key": "A",
+              "text": "To avoid sounding monotonous to the listeners."
+            },
+            {
+              "key": "B",
+              "text": "To make the division of labor more reasonable."
+            },
+            {
+              "key": "C",
+              "text": "To keep himself from being overburdened."
+            },
+            {
+              "key": "D",
+              "text": "To bring their capabilities fully into play."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 272.22,
+          "clipEnd": 292.87,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 272.22,
+              "end": 292.87
+            }
+          ],
+          "transcript": "This will make it so that we alternate presenting, so as to avoid sounding monotonous to the audience.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202606",
+              "sectionId": "t1s1",
+              "sentenceIndex": 50
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

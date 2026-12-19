@@ -1,0 +1,171 @@
+{
+  "id": "cam18-t3-p4-q31-40",
+  "bookId": "cam18",
+  "bookNumber": 18,
+  "test": 3,
+  "part": 4,
+  "firstQuestion": 31,
+  "lastQuestion": 40,
+  "audio": "cam18/audio/cam18-t3-p4.mp3",
+  "durationSec": 459.67,
+  "blocks": [
+    {
+      "kind": "completion",
+      "firstQuestion": 31,
+      "lastQuestion": 40,
+      "instruction": "ONE WORD ONLY",
+      "sections": [
+        {
+          "heading": "Aims",
+          "questions": [
+            {
+              "number": 31,
+              "before": "set up legal and ",
+              "after": " ways of improving safety",
+              "answer": "technical",
+              "accepted": [],
+              "clipStart": 116.46,
+              "clipEnd": 128.22,
+              "transcript": "need to have a set of legal measures, and we'd also have to develop the technical systems",
+              "trapDetail": "'legal measures and technical systems' -> 'legal and technical ways'.",
+              "distractors": [
+                "legal"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": null,
+          "questions": [
+            {
+              "number": 32,
+              "before": "Satellites are now quite ",
+              "after": " and therefore more widespread",
+              "answer": "cheap",
+              "accepted": [],
+              "clipStart": 142.58,
+              "clipEnd": 150.02,
+              "transcript": "satellites are relatively cheap these days, compared with how they were in the past",
+              "trapDetail": "'relatively cheap' -> 'quite cheap'.",
+              "distractors": [
+                "widespread"
+              ]
+            },
+            {
+              "number": 33,
+              "before": "Constellations made up of ",
+              "after": " of satellites",
+              "answer": "thousands",
+              "accepted": [],
+              "clipStart": 154.24,
+              "clipEnd": 166.78,
+              "transcript": "whole constellations, consisting of thousands of them designed to work together",
+              "trapDetail": "'consisting of thousands of them' -> 'made up of thousands'.",
+              "distractors": [
+                "single"
+              ]
+            },
+            {
+              "number": 34,
+              "before": "Not required to transmit info to help with their ",
+              "after": "",
+              "answer": "identification",
+              "accepted": [],
+              "clipStart": 171.69,
+              "clipEnd": 187.03,
+              "transcript": "doesn't have to send back any information to Earth to allow its identification",
+              "trapDetail": "'allow its identification' = 'help with their identification'.",
+              "distractors": [
+                "Earth"
+              ]
+            },
+            {
+              "number": 35,
+              "before": "There are few systems for ",
+              "after": " satellites",
+              "answer": "tracking",
+              "accepted": [],
+              "clipStart": 187.57,
+              "clipEnd": 205.96,
+              "transcript": "don't have anything like enough proper ways of tracking them",
+              "trapDetail": "'not enough ways of tracking' = 'few systems for tracking'.",
+              "distractors": [
+                "identifying"
+              ]
+            },
+            {
+              "number": 36,
+              "before": "Operators unwilling to share details if used for ",
+              "after": " or commercial reasons",
+              "answer": "military",
+              "accepted": [],
+              "clipStart": 237.9,
+              "clipEnd": 250.64,
+              "transcript": "satellite may be designed for military purposes",
+              "trapDetail": "'military purposes or commercial reasons'.",
+              "distractors": [
+                "commercial"
+              ]
+            },
+            {
+              "number": 37,
+              "before": "Hard to collect details of the object's ",
+              "after": " at a given time",
+              "answer": "location",
+              "accepted": [],
+              "clipStart": 258.38,
+              "clipEnd": 265.66,
+              "transcript": "about the object itself, as well as about its location at a particular time",
+              "trapDetail": "'its location at a particular time' -> 'object's location at a given time'.",
+              "distractors": [
+                "object"
+              ]
+            },
+            {
+              "number": 38,
+              "before": "Scientists can only make a ",
+              "after": " about where the satellite will go",
+              "answer": "prediction",
+              "accepted": [],
+              "clipStart": 273.98,
+              "clipEnd": 288.38,
+              "transcript": "all that the scientists can do is to put forward a prediction concerning where the satellite is heading next",
+              "trapDetail": "'put forward a prediction' = 'make a prediction'.",
+              "distractors": [
+                "sensors"
+              ]
+            },
+            {
+              "number": 39,
+              "before": "The information should be combined in one ",
+              "after": "",
+              "answer": "database",
+              "accepted": [],
+              "clipStart": 331.44,
+              "clipEnd": 343.7,
+              "transcript": "involve creating a single database on which it can be entered",
+              "trapDetail": "'creating a single database' = 'combined in one database'.",
+              "distractors": [
+                "information"
+              ]
+            },
+            {
+              "number": 40,
+              "before": "Coordinated system must create ",
+              "after": " in its users",
+              "answer": "trust",
+              "accepted": [],
+              "clipStart": 361.91,
+              "clipEnd": 371.57,
+              "transcript": "essential that this system is one that establishes trust in the people that use it",
+              "trapDetail": "'establishes trust in the people that use it' = 'create trust in its users'.",
+              "distractors": [
+                "users"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

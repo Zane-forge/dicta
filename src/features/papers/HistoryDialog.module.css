@@ -1,0 +1,37 @@
+.backdrop {
+  position: fixed;
+  z-index: 2;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--page-pad-y) var(--page-pad-x);
+  background: var(--modal-scrim);
+}
+
+.stage {
+  width: min(100%, var(--modal-alert-width));
+}
+
+.pane {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+  padding: var(--modal-pad-top) var(--modal-pad-x) var(--modal-pad-bottom);
+}
+
+.title {
+  margin: 0;
+  font-size: var(--font-dialog-title);
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+.list {
+  max-height: var(--paper-history-max-height);
+}
+
+.footer {
+  display: flex;
+  justify-content: flex-end;
+}

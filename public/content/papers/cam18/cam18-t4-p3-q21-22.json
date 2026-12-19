@@ -1,0 +1,72 @@
+{
+  "id": "cam18-t4-p3-q21-22",
+  "bookId": "cam18",
+  "bookNumber": 18,
+  "test": 4,
+  "part": 3,
+  "firstQuestion": 21,
+  "lastQuestion": 22,
+  "audio": "cam18/audio/cam18-t4-p3.mp3",
+  "durationSec": 418.06,
+  "blocks": [
+    {
+      "kind": "choice",
+      "firstQuestion": 21,
+      "lastQuestion": 22,
+      "instruction": "Choose TWO letters, A–E.",
+      "questions": [
+        {
+          "numbers": [
+            21,
+            22
+          ],
+          "selectCount": 2,
+          "prompt": "Which TWO educational skills were shown in the video of children doing origami?",
+          "options": [
+            {
+              "key": "A",
+              "text": "solving problems"
+            },
+            {
+              "key": "B",
+              "text": "following instructions"
+            },
+            {
+              "key": "C",
+              "text": "working cooperatively"
+            },
+            {
+              "key": "D",
+              "text": "learning through play"
+            },
+            {
+              "key": "E",
+              "text": "developing hand-eye coordination"
+            }
+          ],
+          "answers": [
+            "B",
+            "D"
+          ],
+          "clipStart": 93.98,
+          "clipEnd": 126.84,
+          "transcript": "listening hard to make sure they did all the steps in the right order [B] ... children were all having fun while being taught something new [D]",
+          "trapDetail": "'steps in right order' = following instructions (B); 'having fun while being taught' = learning through play (D).",
+          "distractors": [],
+          "clips": [
+            {
+              "label": "答案 B",
+              "start": 93.98,
+              "end": 101.86
+            },
+            {
+              "label": "答案 D",
+              "start": 120.04,
+              "end": 126.84
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

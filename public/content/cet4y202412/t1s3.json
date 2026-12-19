@@ -1,0 +1,462 @@
+{
+  "id": "t1s3",
+  "test": 1,
+  "section": 3,
+  "title": "Section C · 听力篇章",
+  "sentences": [
+    {
+      "index": 0,
+      "audio": "audio/t1s3/000.mp3",
+      "start": 0.95,
+      "end": 6.07,
+      "text": "Kids need time every day to run, jump, stretch and play.",
+      "blanks": []
+    },
+    {
+      "index": 1,
+      "audio": "audio/t1s3/001.mp3",
+      "start": 6.61,
+      "end": 16.43,
+      "text": "These experiences have been shown to build children's confidence and pleasure in physical activities, develop their motor skills, and even improve emotional well-being.",
+      "blanks": [
+        {
+          "id": "t1s3-b001",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 116,
+          "charEnd": 128,
+          "answer": "motor skills",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "audio": "audio/t1s3/002.mp3",
+      "start": 16.99,
+      "end": 24.03,
+      "text": "To begin with, children seem to have a natural desire to overcome challenges and take risks.",
+      "blanks": [
+        {
+          "id": "t1s3-b002",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 57,
+          "charEnd": 76,
+          "answer": "overcome challenges",
+          "accepted": []
+        },
+        {
+          "id": "t1s3-b003",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 81,
+          "charEnd": 91,
+          "answer": "take risks",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "audio": "audio/t1s3/003.mp3",
+      "start": 24.73,
+      "end": 33.75,
+      "text": "Taking healthy risks through physical movement builds children's confidence and ability to solve problems and persist through frustration.",
+      "blanks": [
+        {
+          "id": "t1s3-b004",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 91,
+          "charEnd": 105,
+          "answer": "solve problems",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "audio": "audio/t1s3/004.mp3",
+      "start": 35.09,
+      "end": 50.91,
+      "text": "Secondly, movement activities build children's big body skills such as coordination and balance, as well as the fine motor skills they need for tasks like writing, tying their shoes, or throwing and catching a ball.",
+      "blanks": [
+        {
+          "id": "t1s3-b005",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 71,
+          "charEnd": 95,
+          "answer": "coordination and balance",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "audio": "audio/t1s3/005.mp3",
+      "start": 51.95,
+      "end": 65.67,
+      "text": "Thirdly, according to the American Psychological Association, regular physical activity (and especially outdoor activity) reduces children's stress and depression, and improves their ability to focus and learn.",
+      "blanks": [
+        {
+          "id": "t1s3-b006",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 141,
+          "charEnd": 162,
+          "answer": "stress and depression",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "audio": "audio/t1s3/006.mp3",
+      "start": 65.67,
+      "end": 74.93,
+      "text": "Regular exercise can significantly improve self-regulation and decrease disciplinary consequences for negative behavior.",
+      "blanks": [
+        {
+          "id": "t1s3-b007",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 102,
+          "charEnd": 119,
+          "answer": "negative behavior",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "audio": "audio/t1s3/007.mp3",
+      "start": 76.57,
+      "end": 86.03,
+      "text": "Physical activity provides a positive outlet for frustration, anxiety, or anger and can become a healthy coping skill throughout life.",
+      "blanks": [
+        {
+          "id": "t1s3-b008",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 105,
+          "charEnd": 117,
+          "answer": "coping skill",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "audio": "audio/t1s3/008.mp3",
+      "start": 86.03,
+      "end": 96.49,
+      "text": "Finally, we know that physical activity is important for our physical and mental health, and cultivating the habit of physical activity starts early.",
+      "blanks": [
+        {
+          "id": "t1s3-b009",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 74,
+          "charEnd": 87,
+          "answer": "mental health",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "audio": "audio/t1s3/009.mp3",
+      "start": 97.35,
+      "end": 105.23,
+      "text": "Children are more likely to develop a lifelong love of physical activity from frequent positive early experiences.",
+      "blanks": [
+        {
+          "id": "t1s3-b010",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 87,
+          "charEnd": 113,
+          "answer": "positive early experiences",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "audio": "audio/t1s3/010.mp3",
+      "start": 106.05,
+      "end": 111.27,
+      "text": "Not every child enjoys competitive sports or playing with balls and that's OK.",
+      "blanks": []
+    },
+    {
+      "index": 11,
+      "audio": "audio/t1s3/011.mp3",
+      "start": 111.67,
+      "end": 121.33,
+      "text": "There are plenty of other options such as imaginative play, non-competitive games, and gardening or nature experiences.",
+      "blanks": []
+    },
+    {
+      "index": 12,
+      "audio": "audio/t1s3/012.mp3",
+      "start": 194.17,
+      "end": 203.93,
+      "text": "A new study finds that job seekers are even willing to explore jobs with lower salaries when companies are more diverse.",
+      "blanks": [
+        {
+          "id": "t1s3-b011",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 23,
+          "charEnd": 34,
+          "answer": "job seekers",
+          "accepted": []
+        },
+        {
+          "id": "t1s3-b012",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 73,
+          "charEnd": 87,
+          "answer": "lower salaries",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "audio": "audio/t1s3/013.mp3",
+      "start": 204.67,
+      "end": 212.81,
+      "text": "It finds that sharing information about diversity makes job postings more attractive to job seekers, even when pay is lower.",
+      "blanks": [
+        {
+          "id": "t1s3-b013",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 56,
+          "charEnd": 68,
+          "answer": "job postings",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "audio": "audio/t1s3/014.mp3",
+      "start": 213.91,
+      "end": 223.73,
+      "text": "To conduct the study, the team partnered with an online job listings platform which emails postings relevant to individuals and their job search criteria.",
+      "blanks": []
+    },
+    {
+      "index": 15,
+      "audio": "audio/t1s3/015.mp3",
+      "start": 224.41,
+      "end": 234.39,
+      "text": "For the course of the 11-week study, the platform emailed job listings to some 180,000 users placed in one of two conditions.",
+      "blanks": []
+    },
+    {
+      "index": 16,
+      "audio": "audio/t1s3/016.mp3",
+      "start": 235.35,
+      "end": 258.53,
+      "text": "In the baseline condition, participants saw emails in the normal format, with no information on diversity; in the diversity condition, participants saw a diversity score for each listing: information about the race, gender, education, and language skills of a company's workforce compared to others in the same sector and location.",
+      "blanks": [
+        {
+          "id": "t1s3-b014",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 239,
+          "charEnd": 254,
+          "answer": "language skills",
+          "accepted": []
+        },
+        {
+          "id": "t1s3-b015",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 270,
+          "charEnd": 279,
+          "answer": "workforce",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "audio": "audio/t1s3/017.mp3",
+      "start": 259.23,
+      "end": 266.61,
+      "text": "Information was then gathered on whether the email was opened, and which job listings were clicked on by each user.",
+      "blanks": []
+    },
+    {
+      "index": 18,
+      "audio": "audio/t1s3/018.mp3",
+      "start": 267.73,
+      "end": 286.99,
+      "text": "Participants in the diversity condition tended to click on job listings from companies with slightly higher diversity scores than those in the baseline condition: that is, participants seemed to be paying attention to information about diversity, and using this when deciding whether to click on the listing.",
+      "blanks": [
+        {
+          "id": "t1s3-b016",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 198,
+          "charEnd": 214,
+          "answer": "paying attention",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "audio": "audio/t1s3/019.mp3",
+      "start": 287.73,
+      "end": 296.77,
+      "text": "And the team also found that participants were willing to look at listings with lower salaries if they came from companies with a higher diversity score.",
+      "blanks": []
+    },
+    {
+      "index": 20,
+      "audio": "audio/t1s3/020.mp3",
+      "start": 369.79,
+      "end": 378.53,
+      "text": "A new study from Oregon State University found that dogs tend to match their behavior with the children in their family.",
+      "blanks": []
+    },
+    {
+      "index": 21,
+      "audio": "audio/t1s3/021.mp3",
+      "start": 379.43,
+      "end": 386.43,
+      "text": "The findings are important because there is a growing body of evidence that dogs can help children in many ways.",
+      "blanks": [
+        {
+          "id": "t1s3-b017",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 62,
+          "charEnd": 70,
+          "answer": "evidence",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "audio": "audio/t1s3/022.mp3",
+      "start": 387.11,
+      "end": 399.65,
+      "text": "These include helping with social development, increasing physical activity, managing anxiety or serving as a source of attachment in the face of changing family structures.",
+      "blanks": [
+        {
+          "id": "t1s3-b018",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 27,
+          "charEnd": 45,
+          "answer": "social development",
+          "accepted": []
+        },
+        {
+          "id": "t1s3-b019",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 77,
+          "charEnd": 93,
+          "answer": "managing anxiety",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "audio": "audio/t1s3/023.mp3",
+      "start": 400.35,
+      "end": 406.83,
+      "text": "Yet, very little research has focused on how dogs perceive and socially engage with children.",
+      "blanks": []
+    },
+    {
+      "index": 24,
+      "audio": "audio/t1s3/024.mp3",
+      "start": 407.55,
+      "end": 418.27,
+      "text": "\"The great news is that this study suggests dogs are paying a lot of attention to the kids that they live with,\" said Monique Udell, the lead author of the study.",
+      "blanks": [
+        {
+          "id": "t1s3-b020",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 69,
+          "charEnd": 78,
+          "answer": "attention",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "audio": "audio/t1s3/025.mp3",
+      "start": 419.03,
+      "end": 429.41,
+      "text": "\"One interesting thing we have observed is that dogs are matching children's behavior, but less frequently than what we have seen between dogs and adults.",
+      "blanks": []
+    },
+    {
+      "index": 26,
+      "audio": "audio/t1s3/026.mp3",
+      "start": 430.31,
+      "end": 438.91,
+      "text": "This suggests that while dogs may view children as social companions, there are also some differences that we need to understand better.\"",
+      "blanks": []
+    },
+    {
+      "index": 27,
+      "audio": "audio/t1s3/027.mp3",
+      "start": 438.91,
+      "end": 448.97,
+      "text": "While research has found dogs can have a lot of positive impacts on a child's life, there are also risks associated with the dog-child relationship.",
+      "blanks": []
+    },
+    {
+      "index": 28,
+      "audio": "audio/t1s3/028.mp3",
+      "start": 449.71,
+      "end": 456.01,
+      "text": "For example, other studies have found dogs are more likely to bite children versus adults.",
+      "blanks": []
+    },
+    {
+      "index": 29,
+      "audio": "audio/t1s3/029.mp3",
+      "start": 457.03,
+      "end": 461.97,
+      "text": "\"We still have a lot to learn about the dog-child relationship,\" Udell said.",
+      "blanks": []
+    },
+    {
+      "index": 30,
+      "audio": "audio/t1s3/030.mp3",
+      "start": 462.41,
+      "end": 467.49,
+      "text": "\"But research does show that kids are very capable of training dogs.\"",
+      "blanks": [
+        {
+          "id": "t1s3-b021",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 54,
+          "charEnd": 67,
+          "answer": "training dogs",
+          "accepted": []
+        }
+      ]
+    }
+  ]
+}

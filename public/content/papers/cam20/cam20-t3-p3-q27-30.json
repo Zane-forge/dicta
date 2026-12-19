@@ -1,0 +1,91 @@
+{
+  "id": "cam20-t3-p3-q27-30",
+  "bookId": "cam20",
+  "bookNumber": 20,
+  "test": 3,
+  "part": 3,
+  "firstQuestion": 27,
+  "lastQuestion": 30,
+  "audio": "cam20/audio/cam20-t3-p3.mp3",
+  "durationSec": 446.52,
+  "blocks": [
+    {
+      "kind": "matching",
+      "firstQuestion": 27,
+      "lastQuestion": 30,
+      "instruction": "Choose FOUR answers from the box and write the correct letter, A–F, next to Questions 27–30.",
+      "boxTitle": "Comments about programmes",
+      "allowReuse": false,
+      "options": [
+        {
+          "key": "A",
+          "text": "Its origin is somewhat controversial."
+        },
+        {
+          "key": "B",
+          "text": "It is historically significant for a country."
+        },
+        {
+          "key": "C",
+          "text": "It was effective at attracting audiences."
+        },
+        {
+          "key": "D",
+          "text": "It is included in a recent project."
+        },
+        {
+          "key": "E",
+          "text": "It contains insights into the show."
+        },
+        {
+          "key": "F",
+          "text": "It resembles an artwork."
+        }
+      ],
+      "questions": [
+        {
+          "number": 27,
+          "prompt": "Ruy Blas",
+          "answer": "F",
+          "clipStart": 345.05,
+          "clipEnd": 349.39,
+          "transcript": "But the programme looks very decorative",
+          "trapDetail": "'looks very decorative' = 'It resembles an artwork' (F).",
+          "distractors": []
+        },
+        {
+          "number": 28,
+          "prompt": "Man of La Mancha",
+          "answer": "E",
+          "clipStart": 360.86,
+          "clipEnd": 376.02,
+          "transcript": "contains articles written by members of the theatre company, so we can learn how the production was created and the thoughts and feelings of the cast",
+          "trapDetail": "'learn how production was created and thoughts/feelings' = 'It contains insights into the show' (E).",
+          "distractors": []
+        },
+        {
+          "number": 29,
+          "prompt": "The Tragedy of Jane Shore",
+          "answer": "B",
+          "clipStart": 380.76,
+          "clipEnd": 390.38,
+          "transcript": "said to be the earliest surviving document to have been printed on Australia's first printing press",
+          "trapDetail": "'earliest surviving document on Australia's first printing press' = 'historically significant for a country' (B).",
+          "distractors": []
+        },
+        {
+          "number": 30,
+          "prompt": "The Sailors' Festival",
+          "answer": "D",
+          "clipStart": 396.58,
+          "clipEnd": 402.64,
+          "transcript": "comes from the British Library's digitised collection of programmes that was started a few years ago",
+          "trapDetail": "'digitised collection started a few years ago' = 'included in a recent project' (D).",
+          "distractors": []
+        }
+      ],
+      "leadPrompt": "What comment is made about the programme for each of the following shows?"
+    }
+  ],
+  "audioStartSec": 322.07
+}

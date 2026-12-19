@@ -1,0 +1,616 @@
+{
+  "id": "t3s4",
+  "test": 3,
+  "section": 4,
+  "title": "Interest",
+  "sentences": [
+    {
+      "index": 0,
+      "audio": "audio/t3s4/000.mp3",
+      "start": 74.17,
+      "end": 82.93,
+      "text": "Good morning everyone. So today we're going to look at an important creative activity and that's hand knitting.",
+      "blanks": []
+    },
+    {
+      "index": 1,
+      "audio": "audio/t3s4/001.mp3",
+      "start": 82.93,
+      "end": 93.77,
+      "text": "Ancient knitted garments have been found in many different countries, showing that knitting is a global activity with a long history.",
+      "blanks": [
+        {
+          "id": "t3s4-b001",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 8,
+          "charEnd": 24,
+          "answer": "knitted garments",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "audio": "audio/t3s4/002.mp3",
+      "start": 93.77,
+      "end": 109.4,
+      "text": "When someone says the word 'knitting' we might well picture an elderly person - a grandmother perhaps - sitting by the fire knitting garments for themselves or other members of the family.",
+      "blanks": [
+        {
+          "id": "t3s4-b002",
+          "kind": "keypoint",
+          "questionNo": 31,
+          "charStart": 82,
+          "charEnd": 93,
+          "answer": "grandmother",
+          "accepted": [
+            "grandma"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "audio": "audio/t3s4/003.mp3",
+      "start": 109.4,
+      "end": 127.15,
+      "text": "It's a homely image, but one that may lead you to feel that knitting is an activity of the past - and, indeed, during the previous decade, it was one of the skills that was predicted to vanish from everyday life.",
+      "blanks": [
+        {
+          "id": "t3s4-b003",
+          "kind": "keypoint",
+          "questionNo": 32,
+          "charStart": 131,
+          "charEnd": 137,
+          "answer": "decade",
+          "accepted": []
+        },
+        {
+          "id": "t3s4-b004",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 186,
+          "charEnd": 192,
+          "answer": "vanish",
+          "accepted": []
+        },
+        {
+          "id": "t3s4-b005",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 198,
+          "charEnd": 211,
+          "answer": "everyday life",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "audio": "audio/t3s4/004.mp3",
+      "start": 127.15,
+      "end": 148.13,
+      "text": "For although humans have sewn and knitted their own clothing for a very long time, many of these craft-based skills went into decline when industrial machines took over - mainly because they were no longer passed down from one generation to another.",
+      "blanks": [
+        {
+          "id": "t3s4-b006",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 116,
+          "charEnd": 133,
+          "answer": "went into decline",
+          "accepted": []
+        },
+        {
+          "id": "t3s4-b007",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 159,
+          "charEnd": 168,
+          "answer": "took over",
+          "accepted": []
+        },
+        {
+          "id": "t3s4-b008",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 206,
+          "charEnd": 217,
+          "answer": "passed down",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "audio": "audio/t3s4/005.mp3",
+      "start": 148.13,
+      "end": 164.29,
+      "text": "However, that's all changing and interest in knitting classes in many countries is actually rising, as more and more people are seeking formal instruction in the skill.",
+      "blanks": [
+        {
+          "id": "t3s4-b009",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 45,
+          "charEnd": 61,
+          "answer": "knitting classes",
+          "accepted": []
+        },
+        {
+          "id": "t3s4-b010",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 136,
+          "charEnd": 154,
+          "answer": "formal instruction",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "audio": "audio/t3s4/006.mp3",
+      "start": 164.29,
+      "end": 172.25,
+      "text": "With that trend, we're also seeing an increase in the sales figures for knitting equipment.",
+      "blanks": [
+        {
+          "id": "t3s4-b011",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 54,
+          "charEnd": 67,
+          "answer": "sales figures",
+          "accepted": []
+        },
+        {
+          "id": "t3s4-b012",
+          "kind": "keypoint",
+          "questionNo": 33,
+          "charStart": 81,
+          "charEnd": 90,
+          "answer": "equipment",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "audio": "audio/t3s4/007.mp3",
+      "start": 172.25,
+      "end": 181.43,
+      "text": "So why do people want to be taught to knit at a time when a machine can readily do the job for them?",
+      "blanks": []
+    },
+    {
+      "index": 8,
+      "audio": "audio/t3s4/008.mp3",
+      "start": 181.43,
+      "end": 189.47,
+      "text": "The answer is that knitting, as a handicraft, has numerous benefits for those doing it.",
+      "blanks": [
+        {
+          "id": "t3s4-b013",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 50,
+          "charEnd": 67,
+          "answer": "numerous benefits",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "audio": "audio/t3s4/009.mp3",
+      "start": 189.47,
+      "end": 193.25,
+      "text": "Let's consider what some of these might be.",
+      "blanks": []
+    },
+    {
+      "index": 10,
+      "audio": "audio/t3s4/010.mp3",
+      "start": 193.25,
+      "end": 208.6,
+      "text": "While many people knitted garments in the past because they couldn't afford to buy clothes, it's still true today that knitting can be helpful if you're experiencing economic hardship.",
+      "blanks": [
+        {
+          "id": "t3s4-b014",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 69,
+          "charEnd": 82,
+          "answer": "afford to buy",
+          "accepted": []
+        },
+        {
+          "id": "t3s4-b015",
+          "kind": "keypoint",
+          "questionNo": 34,
+          "charStart": 166,
+          "charEnd": 174,
+          "answer": "economic",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "audio": "audio/t3s4/011.mp3",
+      "start": 208.6,
+      "end": 217.91,
+      "text": "If you have several children who all need warm winter clothes, knitting may save you a lot of money.",
+      "blanks": []
+    },
+    {
+      "index": 12,
+      "audio": "audio/t3s4/012.mp3",
+      "start": 217.91,
+      "end": 233.17,
+      "text": "And the results of knitting your own clothes can be very rewarding, even though the skills you need to get going are really quite basic and the financial outlay is minimal.",
+      "blanks": [
+        {
+          "id": "t3s4-b016",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 57,
+          "charEnd": 66,
+          "answer": "rewarding",
+          "accepted": []
+        },
+        {
+          "id": "t3s4-b017",
+          "kind": "keypoint",
+          "questionNo": 35,
+          "charStart": 130,
+          "charEnd": 135,
+          "answer": "basic",
+          "accepted": []
+        },
+        {
+          "id": "t3s4-b018",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 144,
+          "charEnd": 160,
+          "answer": "financial outlay",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "audio": "audio/t3s4/013.mp3",
+      "start": 233.17,
+      "end": 240.0,
+      "text": "But the more significant benefits in today's world are to do with well-being.",
+      "blanks": []
+    },
+    {
+      "index": 14,
+      "audio": "audio/t3s4/014.mp3",
+      "start": 240.0,
+      "end": 252.75,
+      "text": "In a world where it's estimated that we spend up to nine hours a day online, doing something with our hands that is craft-based makes us feel good.",
+      "blanks": []
+    },
+    {
+      "index": 15,
+      "audio": "audio/t3s4/015.mp3",
+      "start": 252.75,
+      "end": 261.37,
+      "text": "It releases us from the stress of a technological, fast-paced life.",
+      "blanks": [
+        {
+          "id": "t3s4-b019",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 24,
+          "charEnd": 30,
+          "answer": "stress",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "audio": "audio/t3s4/016.mp3",
+      "start": 261.37,
+      "end": 269.07,
+      "text": "Now, let's look back a bit to early knitting activities.",
+      "blanks": []
+    },
+    {
+      "index": 17,
+      "audio": "audio/t3s4/017.mp3",
+      "start": 269.07,
+      "end": 282.02,
+      "text": "In fact, no one really knows when knitting first began, but archaeological remains have disclosed plenty of information for us to think about.",
+      "blanks": [
+        {
+          "id": "t3s4-b020",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 60,
+          "charEnd": 82,
+          "answer": "archaeological remains",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "audio": "audio/t3s4/018.mp3",
+      "start": 282.02,
+      "end": 297.3,
+      "text": "One of the interesting things about knitting is that the earliest pieces of clothing that have been found suggest that most of the items produced were round rather than flat.",
+      "blanks": [
+        {
+          "id": "t3s4-b021",
+          "kind": "keypoint",
+          "questionNo": 36,
+          "charStart": 151,
+          "charEnd": 156,
+          "answer": "round",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "audio": "audio/t3s4/019.mp3",
+      "start": 297.3,
+      "end": 314.66,
+      "text": "Discoveries from the 3rd and 4th centuries in Egypt show that things like socks and gloves, that were needed to keep hands and feet warm, were knitted in one piece using four or five needles.",
+      "blanks": [
+        {
+          "id": "t3s4-b022",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 151,
+          "charEnd": 163,
+          "answer": "in one piece",
+          "accepted": []
+        },
+        {
+          "id": "t3s4-b023",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 183,
+          "charEnd": 190,
+          "answer": "needles",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "audio": "audio/t3s4/020.mp3",
+      "start": 314.66,
+      "end": 321.76,
+      "text": "That's very different from most knitting patterns today, which only require two.",
+      "blanks": [
+        {
+          "id": "t3s4-b024",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 32,
+          "charEnd": 49,
+          "answer": "knitting patterns",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "audio": "audio/t3s4/021.mp3",
+      "start": 321.76,
+      "end": 343.9,
+      "text": "What's more, the very first needles people used were hand carved out of wood and other natural materials, like bone, whereas today's needles are largely made of steel or plastic and make that characteristic clicking sound when someone's using them.",
+      "blanks": [
+        {
+          "id": "t3s4-b025",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 87,
+          "charEnd": 104,
+          "answer": "natural materials",
+          "accepted": []
+        },
+        {
+          "id": "t3s4-b026",
+          "kind": "keypoint",
+          "questionNo": 37,
+          "charStart": 111,
+          "charEnd": 115,
+          "answer": "bone",
+          "accepted": []
+        },
+        {
+          "id": "t3s4-b027",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 192,
+          "charEnd": 206,
+          "answer": "characteristic",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "audio": "audio/t3s4/022.mp3",
+      "start": 343.9,
+      "end": 355.84,
+      "text": "Ancient people knitted using yarns made from linen, hemp, cotton and wool, and these were often very rough on the skin.",
+      "blanks": [
+        {
+          "id": "t3s4-b028",
+          "kind": "keypoint",
+          "questionNo": 38,
+          "charStart": 101,
+          "charEnd": 106,
+          "answer": "rough",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "audio": "audio/t3s4/023.mp3",
+      "start": 355.84,
+      "end": 371.13,
+      "text": "The spinning wheel, which allowed people to make finer yarns and produce much greater quantities of them, led to the dominance of wool in the knitting industry - often favoured for its warmth.",
+      "blanks": [
+        {
+          "id": "t3s4-b029",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 78,
+          "charEnd": 96,
+          "answer": "greater quantities",
+          "accepted": []
+        },
+        {
+          "id": "t3s4-b030",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 117,
+          "charEnd": 126,
+          "answer": "dominance",
+          "accepted": []
+        },
+        {
+          "id": "t3s4-b031",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 168,
+          "charEnd": 176,
+          "answer": "favoured",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "audio": "audio/t3s4/024.mp3",
+      "start": 371.13,
+      "end": 386.05,
+      "text": "Another interesting fact about knitting is that because it was practised in so many parts of the world for so many purposes, regional differences in style developed.",
+      "blanks": [
+        {
+          "id": "t3s4-b032",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 125,
+          "charEnd": 145,
+          "answer": "regional differences",
+          "accepted": []
+        },
+        {
+          "id": "t3s4-b033",
+          "kind": "keypoint",
+          "questionNo": 39,
+          "charStart": 149,
+          "charEnd": 154,
+          "answer": "style",
+          "accepted": [
+            "styles"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "audio": "audio/t3s4/025.mp3",
+      "start": 386.05,
+      "end": 401.88,
+      "text": "This visual identity has allowed researchers to match bits of knitted clothing that have been unearthed over time to the region from which the wearer came or the job that he or she did.",
+      "blanks": [
+        {
+          "id": "t3s4-b034",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 5,
+          "charEnd": 20,
+          "answer": "visual identity",
+          "accepted": []
+        },
+        {
+          "id": "t3s4-b035",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 94,
+          "charEnd": 103,
+          "answer": "unearthed",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "audio": "audio/t3s4/026.mp3",
+      "start": 401.88,
+      "end": 411.82,
+      "text": "As I've mentioned, knitting offered people from poor communities a way of making extra money while doing other tasks.",
+      "blanks": [
+        {
+          "id": "t3s4-b036",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 74,
+          "charEnd": 92,
+          "answer": "making extra money",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "audio": "audio/t3s4/027.mp3",
+      "start": 411.82,
+      "end": 426.41,
+      "text": "For many centuries, it seems, men, women and children took every opportunity to knit, for example, while watching over sheep, walking to market or riding in boats.",
+      "blanks": [
+        {
+          "id": "t3s4-b037",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 54,
+          "charEnd": 76,
+          "answer": "took every opportunity",
+          "accepted": []
+        },
+        {
+          "id": "t3s4-b038",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 105,
+          "charEnd": 118,
+          "answer": "watching over",
+          "accepted": []
+        },
+        {
+          "id": "t3s4-b039",
+          "kind": "keypoint",
+          "questionNo": 40,
+          "charStart": 119,
+          "charEnd": 124,
+          "answer": "sheep",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "audio": "audio/t3s4/028.mp3",
+      "start": 426.41,
+      "end": 430.86,
+      "text": "So, let's move on to take a …",
+      "blanks": []
+    }
+  ]
+}

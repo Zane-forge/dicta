@@ -1,0 +1,420 @@
+{
+  "id": "cet4y202412-t1-p2-q8-15",
+  "bookId": "cet4y202412",
+  "bookNumber": 202412,
+  "exam": "cet4",
+  "year": 2024,
+  "month": 12,
+  "variant": 1,
+  "materialType": "conversation",
+  "test": 1,
+  "part": 2,
+  "firstQuestion": 8,
+  "lastQuestion": 15,
+  "audio": "cet4y202412/audio/cet4y202412-t1-p2.mp3",
+  "durationSec": 384.77,
+  "blocks": [
+    {
+      "kind": "choice",
+      "firstQuestion": 8,
+      "lastQuestion": 11,
+      "instruction": "Conversation 1 · Questions 8–11",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 0,
+        "end": 174.92
+      },
+      "questions": [
+        {
+          "numbers": [
+            8
+          ],
+          "selectCount": 1,
+          "prompt": "What does the woman say she was actually wondering about?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Why the man is so anxious to buy a new phone."
+            },
+            {
+              "key": "B",
+              "text": "How the man could possibly afford a new phone."
+            },
+            {
+              "key": "C",
+              "text": "How the man got into the habit of being wasteful."
+            },
+            {
+              "key": "D",
+              "text": "Why the man is so fond of using his credit card."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 12.3,
+          "clipEnd": 19.97,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 12.3,
+              "end": 19.97
+            }
+          ],
+          "transcript": "No, actually, I was wondering how you could possibly afford a new phone.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202412",
+              "sectionId": "t1s2",
+              "sentenceIndex": 4
+            }
+          ]
+        },
+        {
+          "numbers": [
+            9
+          ],
+          "selectCount": 1,
+          "prompt": "Why is the man a little embarrassed by the phone he's using now?",
+          "options": [
+            {
+              "key": "A",
+              "text": "It is not in fashion any more."
+            },
+            {
+              "key": "B",
+              "text": "It goes out of order frequently."
+            },
+            {
+              "key": "C",
+              "text": "It is not as fancy as his colleagues'."
+            },
+            {
+              "key": "D",
+              "text": "It lacks functions office work requires."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 20.18,
+          "clipEnd": 35.21,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 20.18,
+              "end": 35.21
+            }
+          ],
+          "transcript": "Maybe you're right, but the thing is, everyone at the office has a nice, expensive phone, and I'm a little embarrassed by mine.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202412",
+              "sectionId": "t1s2",
+              "sentenceIndex": 6
+            }
+          ]
+        },
+        {
+          "numbers": [
+            10
+          ],
+          "selectCount": 1,
+          "prompt": "What does the man say about the credit card he just got?",
+          "options": [
+            {
+              "key": "A",
+              "text": "It enables him to buy a new phone at a more favorable price."
+            },
+            {
+              "key": "B",
+              "text": "It is a special offer to recent college graduates working in offices."
+            },
+            {
+              "key": "C",
+              "text": "It is available to office workers who have a good enough credit score."
+            },
+            {
+              "key": "D",
+              "text": "It allows him to borrow money without paying interest for six months."
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "clipStart": 46.88,
+          "clipEnd": 61.51,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 46.88,
+              "end": 61.51
+            }
+          ],
+          "transcript": "Maybe you're right, but the credit card has a very good special offer, where I don't pay any interest for six months.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202412",
+              "sectionId": "t1s2",
+              "sentenceIndex": 11
+            }
+          ]
+        },
+        {
+          "numbers": [
+            11
+          ],
+          "selectCount": 1,
+          "prompt": "What do we learn about one of the woman's colleagues?",
+          "options": [
+            {
+              "key": "A",
+              "text": "She borrowed money to pay her debt."
+            },
+            {
+              "key": "B",
+              "text": "She developed a habit of overspending."
+            },
+            {
+              "key": "C",
+              "text": "She enjoys buying a lot of fancy things."
+            },
+            {
+              "key": "D",
+              "text": "She regrets ignoring the woman's advice."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 66.56,
+          "clipEnd": 80.13,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 66.56,
+              "end": 80.13
+            }
+          ],
+          "transcript": "One of my colleagues bought a lot of things on credit during her first year of work, and it became a bad habit, and she accumulated a lot of debt.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202412",
+              "sectionId": "t1s2",
+              "sentenceIndex": 14
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "firstQuestion": 12,
+      "lastQuestion": 15,
+      "instruction": "Conversation 2 · Questions 12–15",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 174.92,
+        "end": 384.77
+      },
+      "questions": [
+        {
+          "numbers": [
+            12
+          ],
+          "selectCount": 1,
+          "prompt": "What does the tiny home movement mainly advocate?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Blog writing and natural resources saving."
+            },
+            {
+              "key": "B",
+              "text": "Joint efforts to improve the local community."
+            },
+            {
+              "key": "C",
+              "text": "Audience participation in The Morning Show."
+            },
+            {
+              "key": "D",
+              "text": "Home ownership and environmental protection."
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "clipStart": 195.36,
+          "clipEnd": 203.67,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 195.36,
+              "end": 203.67
+            }
+          ],
+          "transcript": "Well, it's mainly about increasing home ownership and protecting the environment.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202412",
+              "sectionId": "t1s2",
+              "sentenceIndex": 24
+            }
+          ]
+        },
+        {
+          "numbers": [
+            13
+          ],
+          "selectCount": 1,
+          "prompt": "What does the woman say about houses as small as 20 square meters?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Not a realistic size for families."
+            },
+            {
+              "key": "B",
+              "text": "Not welcomed by most Americans."
+            },
+            {
+              "key": "C",
+              "text": "Only fit for families of four or less."
+            },
+            {
+              "key": "D",
+              "text": "Only suitable for renting to the poor."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 204.22,
+          "clipEnd": 215.51,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 204.22,
+              "end": 215.51
+            }
+          ],
+          "transcript": "That's not a realistic size for families.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202412",
+              "sectionId": "t1s2",
+              "sentenceIndex": 27
+            }
+          ]
+        },
+        {
+          "numbers": [
+            14
+          ],
+          "selectCount": 1,
+          "prompt": "What does the man think about the dream of owning a 150-square-meter house?",
+          "options": [
+            {
+              "key": "A",
+              "text": "It should be changed."
+            },
+            {
+              "key": "B",
+              "text": "It isn't easy to realize."
+            },
+            {
+              "key": "C",
+              "text": "It will come true sooner or later."
+            },
+            {
+              "key": "D",
+              "text": "It doesn't appeal to average families."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 244.58,
+          "clipEnd": 252.57,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 244.58,
+              "end": 252.57
+            }
+          ],
+          "transcript": "Yes, but I think that dream needs to change, considering the cost of housing.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202412",
+              "sectionId": "t1s2",
+              "sentenceIndex": 34
+            }
+          ]
+        },
+        {
+          "numbers": [
+            15
+          ],
+          "selectCount": 1,
+          "prompt": "What does the man say about tiny homes?",
+          "options": [
+            {
+              "key": "A",
+              "text": "They help to lower housing prices."
+            },
+            {
+              "key": "B",
+              "text": "They help to save up for larger houses."
+            },
+            {
+              "key": "C",
+              "text": "They are a good choice for many people."
+            },
+            {
+              "key": "D",
+              "text": "They are vital to reducing waste worldwide."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 276.02,
+          "clipEnd": 283.97,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 276.02,
+              "end": 283.97
+            }
+          ],
+          "transcript": "So, tiny homes might not be for everyone, but they're a good option for many.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202412",
+              "sectionId": "t1s2",
+              "sentenceIndex": 40
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,207 @@
+{
+  "id": "cam18-t3-p1-q1-10",
+  "bookId": "cam18",
+  "bookNumber": 18,
+  "test": 3,
+  "part": 1,
+  "firstQuestion": 1,
+  "lastQuestion": 10,
+  "audio": "cam18/audio/cam18-t3-p1.mp3",
+  "durationSec": 470.54,
+  "blocks": [
+    {
+      "kind": "completion",
+      "firstQuestion": 1,
+      "lastQuestion": 10,
+      "instruction": "NO MORE THAN TWO WORDS",
+      "sections": [
+        {
+          "heading": "Home address",
+          "questions": [
+            {
+              "number": 1,
+              "before": "52 ",
+              "after": " Street, Peacetown",
+              "answer": "Marrowfield",
+              "accepted": [],
+              "clipStart": 124.39,
+              "clipEnd": 128.09,
+              "transcript": "It's 52 Marrowfield Street",
+              "trapDetail": "Spelling: M-A double R-O-W-F-I-E-L-D.",
+              "distractors": [
+                "Peacetown"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Heard about us",
+          "questions": [
+            {
+              "number": 2,
+              "before": "from a ",
+              "after": "",
+              "answer": "relative",
+              "accepted": [],
+              "clipStart": 148.77,
+              "clipEnd": 157.67,
+              "transcript": "talking to a relative the other day and he suggested it",
+              "trapDetail": "Internet is what he usually does (distractor); heard from a 'relative'.",
+              "distractors": [
+                "internet"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Reasons for joining",
+          "questions": [
+            {
+              "number": 3,
+              "before": "to enter competitions to ",
+              "after": "",
+              "answer": "socialise",
+              "accepted": [],
+              "clipStart": 178.93,
+              "clipEnd": 182.87,
+              "transcript": "Well, I also like to socialise with other photographers",
+              "trapDetail": "'to enter competitions and to socialise'.",
+              "distractors": [
+                "competitions"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Type of membership",
+          "questions": [
+            {
+              "number": 4,
+              "before": "",
+              "after": " membership (£30)",
+              "answer": "full",
+              "accepted": [],
+              "clipStart": 189.25,
+              "clipEnd": 195.73,
+              "transcript": "It's £30 a year for full membership or £20 a year if you're an associate",
+              "trapDetail": "Associate is £20 (distractor); £30 gets 'full' membership.",
+              "distractors": [
+                "associate",
+                "20"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Title of competition",
+          "questions": [
+            {
+              "number": 5,
+              "before": "'",
+              "after": "'",
+              "answer": "Domestic Life",
+              "accepted": [],
+              "clipStart": 273.98,
+              "clipEnd": 278.56,
+              "transcript": "Well, the theme was entitled 'Domestic Life'",
+              "trapDetail": "Theme: 'Domestic Life'.",
+              "distractors": []
+            }
+          ]
+        },
+        {
+          "heading": "Beautiful Sunsets",
+          "questions": [
+            {
+              "number": 6,
+              "before": "Scene must show some ",
+              "after": "",
+              "answer": "clouds",
+              "accepted": [],
+              "clipStart": 328.86,
+              "clipEnd": 336.68,
+              "transcript": "capture the clouds as well – it couldn't just be blue sky and a setting sun",
+              "trapDetail": "Couldn't just be sky/sun; had to show 'clouds'.",
+              "distractors": [
+                "blue sky",
+                "setting sun"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Feedback",
+          "questions": [
+            {
+              "number": 7,
+              "before": "The ",
+              "after": " was wrong",
+              "answer": "timing",
+              "accepted": [],
+              "clipStart": 350.38,
+              "clipEnd": 353.16,
+              "transcript": "So the timing wasn't right",
+              "trapDetail": "'timing wasn't right' = 'The timing was wrong'.",
+              "distractors": [
+                "composition"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Third competition",
+          "questions": [
+            {
+              "number": 8,
+              "before": "'",
+              "after": "'",
+              "answer": "Animal Magic",
+              "accepted": [],
+              "clipStart": 356.26,
+              "clipEnd": 361.5,
+              "transcript": "third competition I entered was called 'Animal Magic'",
+              "trapDetail": "Competition title: 'Animal Magic'.",
+              "distractors": []
+            }
+          ]
+        },
+        {
+          "heading": null,
+          "questions": [
+            {
+              "number": 9,
+              "before": "Scene must show ",
+              "after": "",
+              "answer": "movement",
+              "accepted": [],
+              "clipStart": 373.62,
+              "clipEnd": 376.94,
+              "transcript": "there had to be some movement in the scene",
+              "trapDetail": "'had to be some movement'.",
+              "distractors": [
+                "animal"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Feedback",
+          "questions": [
+            {
+              "number": 10,
+              "before": "The photograph was too ",
+              "after": "",
+              "answer": "dark",
+              "accepted": [],
+              "clipStart": 382.44,
+              "clipEnd": 388.66,
+              "transcript": "I suspected that it was a bit dark, which is what I was told",
+              "trapDetail": "'it was a bit dark' = 'photograph was too dark'.",
+              "distractors": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

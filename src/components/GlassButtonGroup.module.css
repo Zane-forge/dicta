@@ -1,0 +1,45 @@
+.group {
+  width: var(--control-pair);
+  max-width: 100%;
+}
+
+.cell {
+  flex: 1 1 0% !important;
+  min-width: 0;
+  justify-content: center;
+  font-size: var(--font-ui) !important;
+}
+
+.plainGroup {
+  display: inline-flex;
+  align-items: center;
+  box-sizing: border-box;
+  padding: var(--btn-group-pad);
+  border-radius: var(--radius-pill);
+  background: var(--neu-surface);
+}
+
+.plainCell {
+  display: inline-flex;
+  align-items: center;
+  height: var(--btn-group-item-height);
+  padding-inline: 0.85rem;
+  border: 0;
+  border-radius: var(--radius-pill);
+  outline: none;
+  background: transparent;
+  color: var(--text-primary);
+  font-family: inherit;
+  font-weight: 600;
+  line-height: 1;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.rule {
+  flex: none;
+  align-self: stretch;
+  width: var(--glass-rule);
+  margin-block: 0.4rem;
+  background: color-mix(in srgb, var(--neu-shade) 50%, transparent);
+}

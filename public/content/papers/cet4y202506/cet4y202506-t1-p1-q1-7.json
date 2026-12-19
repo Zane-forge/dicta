@@ -1,0 +1,386 @@
+{
+  "id": "cet4y202506-t1-p1-q1-7",
+  "bookId": "cet4y202506",
+  "bookNumber": 202506,
+  "exam": "cet4",
+  "year": 2025,
+  "month": 6,
+  "variant": 1,
+  "materialType": "news",
+  "test": 1,
+  "part": 1,
+  "firstQuestion": 1,
+  "lastQuestion": 7,
+  "audio": "cet4y202506/audio/cet4y202506-t1-p1.mp3",
+  "durationSec": 389.99,
+  "blocks": [
+    {
+      "kind": "choice",
+      "firstQuestion": 1,
+      "lastQuestion": 2,
+      "instruction": "News Report 1 · Questions 1–2",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 0,
+        "end": 119.48
+      },
+      "questions": [
+        {
+          "numbers": [
+            1
+          ],
+          "selectCount": 1,
+          "prompt": "How did Tariq make corn taste better?",
+          "options": [
+            {
+              "key": "A",
+              "text": "By slapping some butter on it."
+            },
+            {
+              "key": "B",
+              "text": "By enhancing its nourishment."
+            },
+            {
+              "key": "C",
+              "text": "By growing it in South Dakota."
+            },
+            {
+              "key": "D",
+              "text": "By cooking it in vegetable oil."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 1.96,
+          "clipEnd": 11.71,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 1.96,
+              "end": 11.71
+            }
+          ],
+          "transcript": "He knew it tasted good, but butter made it better.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202506",
+              "sectionId": "t1s1",
+              "sentenceIndex": 1
+            }
+          ]
+        },
+        {
+          "numbers": [
+            2
+          ],
+          "selectCount": 1,
+          "prompt": "Why were Tariq and his family invited to South Dakota?",
+          "options": [
+            {
+              "key": "A",
+              "text": "To introduce their corn to tourists."
+            },
+            {
+              "key": "B",
+              "text": "To attend an honorary ceremony."
+            },
+            {
+              "key": "C",
+              "text": "To share experience with other corn growers."
+            },
+            {
+              "key": "D",
+              "text": "To exhibit their corn at the state's Corn Palace."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 43.54,
+          "clipEnd": 60.15,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 43.54,
+              "end": 60.15
+            }
+          ],
+          "transcript": "Tariq and his family were invited to South Dakota to attend the honorary ceremony at the state's Corn Palace.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202506",
+              "sectionId": "t1s1",
+              "sentenceIndex": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "firstQuestion": 3,
+      "lastQuestion": 4,
+      "instruction": "News Report 2 · Questions 3–4",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 119.48,
+        "end": 229.11
+      },
+      "questions": [
+        {
+          "numbers": [
+            3
+          ],
+          "selectCount": 1,
+          "prompt": "What did Jordan Jax and Tarod Goodman do according to a news release?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Stole mail several times."
+            },
+            {
+              "key": "B",
+              "text": "Forged postal keys illegally."
+            },
+            {
+              "key": "C",
+              "text": "Attacked postmen on multiple occasions."
+            },
+            {
+              "key": "D",
+              "text": "Broke a number of postal collection boxes."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 129.96,
+          "clipEnd": 152.65,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 129.96,
+              "end": 152.65
+            }
+          ],
+          "transcript": "Jordan Jax and Tarod Goodman, both 23, were arrested after evidence gathered in an investigation showed the pair stole mail on multiple occasions using a postal key, according to a news release.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202506",
+              "sectionId": "t1s1",
+              "sentenceIndex": 14
+            }
+          ]
+        },
+        {
+          "numbers": [
+            4
+          ],
+          "selectCount": 1,
+          "prompt": "What do Jordan Jax and Tarod Goodman face?",
+          "options": [
+            {
+              "key": "A",
+              "text": "A sentence for life."
+            },
+            {
+              "key": "B",
+              "text": "Loss of all their possessions."
+            },
+            {
+              "key": "C",
+              "text": "Twenty-three years' hard labor."
+            },
+            {
+              "key": "D",
+              "text": "Up to fifteen years in prison."
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "clipStart": 167.22,
+          "clipEnd": 183.13,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 167.22,
+              "end": 183.13
+            }
+          ],
+          "transcript": "Jax and Goodman each face up to five years in federal prison in the mail thefts and up to ten years for possession of the postal key.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202506",
+              "sectionId": "t1s1",
+              "sentenceIndex": 18
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "firstQuestion": 5,
+      "lastQuestion": 7,
+      "instruction": "News Report 3 · Questions 5–7",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 229.11,
+        "end": 389.99
+      },
+      "questions": [
+        {
+          "numbers": [
+            5
+          ],
+          "selectCount": 1,
+          "prompt": "Why has the clothing industry come under attack?",
+          "options": [
+            {
+              "key": "A",
+              "text": "It escapes regulation and misleads consumers."
+            },
+            {
+              "key": "B",
+              "text": "It ignores economically feasible recycling options."
+            },
+            {
+              "key": "C",
+              "text": "It creates waste and severely impacts the environment."
+            },
+            {
+              "key": "D",
+              "text": "It produces clothes affordable only to a tiny minority."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 237.24,
+          "clipEnd": 259.21,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 237.24,
+              "end": 259.21
+            }
+          ],
+          "transcript": "Recently, the clothing industry has come under attack for creating a waste problem with serious environmental consequences.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202506",
+              "sectionId": "t1s1",
+              "sentenceIndex": 22
+            }
+          ]
+        },
+        {
+          "numbers": [
+            6
+          ],
+          "selectCount": 1,
+          "prompt": "Why did the researchers put forth such policies as production tax?",
+          "options": [
+            {
+              "key": "A",
+              "text": "To cut consumers' expenses in buying quality clothes."
+            },
+            {
+              "key": "B",
+              "text": "To enable the whole fast-fashion industry to be sustainable."
+            },
+            {
+              "key": "C",
+              "text": "To incentivize manufacturers to be more consumer-friendly."
+            },
+            {
+              "key": "D",
+              "text": "To urge manufacturers and consumers to reduce waste."
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "clipStart": 260.28,
+          "clipEnd": 290.57,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 260.28,
+              "end": 290.57
+            }
+          ],
+          "transcript": "The researchers put forth policy contributions, ranging from sustainable disposal of leftover stock to production tax to incentivize both manufacturers and consumers to be more waste conscious.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202506",
+              "sectionId": "t1s1",
+              "sentenceIndex": 24
+            }
+          ]
+        },
+        {
+          "numbers": [
+            7
+          ],
+          "selectCount": 1,
+          "prompt": "What should be done first to eliminate the harm caused by the clothing industry?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Recognizing the impact on consumers."
+            },
+            {
+              "key": "B",
+              "text": "Identifying the source of the problem."
+            },
+            {
+              "key": "C",
+              "text": "Abandoning the current business model."
+            },
+            {
+              "key": "D",
+              "text": "Establishing powerful regulatory bodies."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 275.14,
+          "clipEnd": 302.65,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 275.14,
+              "end": 302.65
+            }
+          ],
+          "transcript": "In order to devise effective policies to curb the environmental impact of the clothing industry, it is important to identify the source of the problem in the supply chain.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202506",
+              "sectionId": "t1s1",
+              "sentenceIndex": 25
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

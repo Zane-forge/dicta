@@ -1,0 +1,247 @@
+{
+  "id": "cam16-t2-p3-q21-30",
+  "bookId": "cam16",
+  "bookNumber": 16,
+  "test": 2,
+  "part": 3,
+  "firstQuestion": 21,
+  "lastQuestion": 30,
+  "audio": "cam16/audio/cam16-t2-p3.mp3",
+  "durationSec": 416.68,
+  "blocks": [
+    {
+      "kind": "choice",
+      "firstQuestion": 21,
+      "lastQuestion": 24,
+      "instruction": "Choose the correct letter, A, B or C.",
+      "questions": [
+        {
+          "numbers": [
+            21
+          ],
+          "selectCount": 1,
+          "prompt": "Luke read that one reason why we often forget dreams is that",
+          "options": [
+            {
+              "key": "A",
+              "text": "our memories cannot cope with too much information."
+            },
+            {
+              "key": "B",
+              "text": "we might otherwise be confused about what is real."
+            },
+            {
+              "key": "C",
+              "text": "we do not think they are important."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 71.01,
+          "clipEnd": 79.03,
+          "transcript": "might get mixed up about what actually happened and what we dreamed",
+          "trapDetail": "'mixed up about what happened vs dreamed' = 'confused about what is real' (B).",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            22
+          ],
+          "selectCount": 1,
+          "prompt": "What do Luke and Susie agree about dreams predicting the future?",
+          "options": [
+            {
+              "key": "A",
+              "text": "It may just be due to chance."
+            },
+            {
+              "key": "B",
+              "text": "It only happens with certain types of event."
+            },
+            {
+              "key": "C",
+              "text": "It happens more often than some people think."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 99.57,
+          "clipEnd": 111.67,
+          "transcript": "for each dream that comes true, we have thousands that don't",
+          "trapDetail": "'thousands that don't for one that does' = 'due to chance / coincidence' (A).",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            23
+          ],
+          "selectCount": 1,
+          "prompt": "Susie says that a study on pre-school children having a short nap in the day",
+          "options": [
+            {
+              "key": "A",
+              "text": "had controversial results."
+            },
+            {
+              "key": "B",
+              "text": "used faulty research methodology."
+            },
+            {
+              "key": "C",
+              "text": "failed to reach any clear conclusions."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 157.72,
+          "clipEnd": 175.62,
+          "transcript": "didn't really find an answer... results didn't seem to show any obvious patterns",
+          "trapDetail": "'didn't find answer / no obvious patterns' = 'failed to reach clear conclusions' (C).",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            24
+          ],
+          "selectCount": 1,
+          "prompt": "In their last assignment, both students had problems with",
+          "options": [
+            {
+              "key": "A",
+              "text": "statistical analysis."
+            },
+            {
+              "key": "B",
+              "text": "making an action plan."
+            },
+            {
+              "key": "C",
+              "text": "self-assessment"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 179.82,
+          "clipEnd": 187.9,
+          "transcript": "problems with the final stage, where we had to describe and justify how successful we thought we'd been",
+          "trapDetail": "'justify how successful we thought we had been' = 'self-assessment' (C).",
+          "distractors": []
+        }
+      ]
+    },
+    {
+      "kind": "completion",
+      "firstQuestion": 25,
+      "lastQuestion": 30,
+      "instruction": "ONE WORD ONLY",
+      "sections": [
+        {
+          "heading": "Sample",
+          "questions": [
+            {
+              "number": 25,
+              "before": "Twelve students from the ",
+              "after": " department",
+              "answer": "history",
+              "accepted": [],
+              "clipStart": 278.93,
+              "clipEnd": 284.45,
+              "transcript": "people from a different department. What about history?",
+              "trapDetail": "Department selected: 'history'.",
+              "distractors": [
+                "psychology"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Procedure",
+          "questions": [
+            {
+              "number": 26,
+              "before": "Answers on ",
+              "after": "",
+              "answer": "paper",
+              "accepted": [],
+              "clipStart": 309.74,
+              "clipEnd": 316.66,
+              "transcript": "paper might be better as they'll be doing it straight after they wake up",
+              "trapDetail": "'answers on paper'.",
+              "distractors": [
+                "online"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": null,
+          "questions": [
+            {
+              "number": 27,
+              "before": "Check ethical guidelines for working with ",
+              "after": "",
+              "answer": "humans",
+              "accepted": [],
+              "clipStart": 321.13,
+              "clipEnd": 329.45,
+              "transcript": "check the ethical guidelines for this sort of research... working with humans",
+              "trapDetail": "'working with humans / people'.",
+              "distractors": [
+                "students"
+              ]
+            },
+            {
+              "number": 28,
+              "before": "Ensure that risk is assessed and ",
+              "after": " is kept to a minimum",
+              "answer": "stress",
+              "accepted": [],
+              "clipStart": 336.5,
+              "clipEnd": 344.84,
+              "transcript": "making sure they aren't put under any unnecessary stress",
+              "trapDetail": "'unnecessary stress' = 'stress kept to a minimum'.",
+              "distractors": [
+                "risk"
+              ]
+            },
+            {
+              "number": 29,
+              "before": "Calculate the correlation and make a ",
+              "after": "",
+              "answer": "graph",
+              "accepted": [],
+              "clipStart": 358.56,
+              "clipEnd": 365.96,
+              "transcript": "present our results visually in a graph",
+              "trapDetail": "'make a graph'.",
+              "distractors": [
+                "correlation"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Final step",
+          "questions": [
+            {
+              "number": 30,
+              "before": "",
+              "after": " the research",
+              "answer": "evaluate",
+              "accepted": [],
+              "clipStart": 366.58,
+              "clipEnd": 371.12,
+              "transcript": "final thing is to think about our research and evaluate it",
+              "trapDetail": "'evaluate the research'.",
+              "distractors": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

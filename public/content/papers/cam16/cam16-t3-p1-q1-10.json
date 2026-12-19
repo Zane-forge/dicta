@@ -1,0 +1,194 @@
+{
+  "id": "cam16-t3-p1-q1-10",
+  "bookId": "cam16",
+  "bookNumber": 16,
+  "test": 3,
+  "part": 1,
+  "firstQuestion": 1,
+  "lastQuestion": 10,
+  "audio": "cam16/audio/cam16-t3-p1.mp3",
+  "durationSec": 493.56,
+  "blocks": [
+    {
+      "kind": "completion",
+      "firstQuestion": 1,
+      "lastQuestion": 10,
+      "instruction": "ONE WORD AND/OR A NUMBER",
+      "sections": [
+        {
+          "heading": "Level 5",
+          "questions": [
+            {
+              "number": 1,
+              "before": "children are taken to practise in a ",
+              "after": "",
+              "answer": "park",
+              "accepted": [],
+              "clipStart": 136.76,
+              "clipEnd": 145.36,
+              "transcript": "first they're taken to ride in the park, away from the traffic",
+              "trapDetail": "'practise on site' -> 'ride in the park'.",
+              "distractors": [
+                "site",
+                "road"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": null,
+          "questions": [
+            {
+              "number": 2,
+              "before": "Instructors wear ",
+              "after": " shirts",
+              "answer": "blue",
+              "accepted": [],
+              "clipStart": 156.47,
+              "clipEnd": 178.91,
+              "transcript": "supervisors, and they have red shirts... Then the instructors themselves are in blue shirts",
+              "trapDetail": "Supervisors wear red (distractor); instructors wear 'blue'.",
+              "distractors": [
+                "red"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Instructors",
+          "questions": [
+            {
+              "number": 3,
+              "before": "A ",
+              "after": " is required and training is given",
+              "answer": "reference",
+              "accepted": [],
+              "clipStart": 180.35,
+              "clipEnd": 191.01,
+              "transcript": "instructors have to submit a reference from someone who's seen them work with children",
+              "trapDetail": "'submit a reference' = 'a reference is required'.",
+              "distractors": [
+                "training"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Classes",
+          "questions": [
+            {
+              "number": 4,
+              "before": "quiet times during the morning for a ",
+              "after": " or a game",
+              "answer": "story",
+              "accepted": [],
+              "clipStart": 230.78,
+              "clipEnd": 247.0,
+              "transcript": "instructor might tell them a story that's got something to do with cycling, or get them to play a game",
+              "trapDetail": "'a story or a game'.",
+              "distractors": [
+                "game"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": null,
+          "questions": [
+            {
+              "number": 5,
+              "before": "Classes are held even if there is ",
+              "after": "",
+              "answer": "rain",
+              "accepted": [],
+              "clipStart": 250.79,
+              "clipEnd": 258.65,
+              "transcript": "what happens if there's rain? Do the classes still run? Oh yes",
+              "trapDetail": "'even if there is rain'.",
+              "distractors": []
+            }
+          ]
+        },
+        {
+          "heading": "What to bring",
+          "questions": [
+            {
+              "number": 6,
+              "before": "a change of clothing, a ",
+              "after": "",
+              "answer": "snack",
+              "accepted": [],
+              "clipStart": 312.15,
+              "clipEnd": 322.71,
+              "transcript": "spare clothes, especially if the weather's not so good. And a snack for break time",
+              "trapDetail": "Drinks provided by camp (distractor); bring a 'snack'.",
+              "distractors": [
+                "drink"
+              ]
+            },
+            {
+              "number": 7,
+              "before": "Charlie's ",
+              "after": "",
+              "answer": "medication",
+              "accepted": [],
+              "clipStart": 333.09,
+              "clipEnd": 342.89,
+              "transcript": "Charlie has to take medication every few hours, so I'll make sure he has that",
+              "trapDetail": "Charlie's 'medication'.",
+              "distractors": []
+            }
+          ]
+        },
+        {
+          "heading": "Day 1",
+          "questions": [
+            {
+              "number": 8,
+              "before": "Before class, his ",
+              "after": " will be checked",
+              "answer": "helmet",
+              "accepted": [],
+              "clipStart": 382.36,
+              "clipEnd": 392.14,
+              "transcript": "very careful check to make sure that every child's helmet fits properly",
+              "trapDetail": "'helmet will be checked'.",
+              "distractors": [
+                "bike"
+              ]
+            },
+            {
+              "number": 9,
+              "before": "He should then go to the ",
+              "after": " to meet his class instructor",
+              "answer": "tent",
+              "accepted": [],
+              "clipStart": 405.16,
+              "clipEnd": 414.24,
+              "transcript": "all the instructors will be waiting to meet their classes, and they'll meet up in the tent",
+              "trapDetail": "'meet up in the tent'.",
+              "distractors": []
+            }
+          ]
+        },
+        {
+          "heading": "Cost",
+          "questions": [
+            {
+              "number": 10,
+              "before": "The course costs $ ",
+              "after": " per week",
+              "answer": "199",
+              "accepted": [],
+              "clipStart": 456.3,
+              "clipEnd": 458.88,
+              "transcript": "One hundred ninety-nine dollars",
+              "trapDetail": "Cost: '$199' per week.",
+              "distractors": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

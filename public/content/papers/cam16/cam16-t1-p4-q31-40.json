@@ -1,0 +1,191 @@
+{
+  "id": "cam16-t1-p4-q31-40",
+  "bookId": "cam16",
+  "bookNumber": 16,
+  "test": 1,
+  "part": 4,
+  "firstQuestion": 31,
+  "lastQuestion": 40,
+  "audio": "cam16/audio/cam16-t1-p4.mp3",
+  "durationSec": 505.6,
+  "blocks": [
+    {
+      "kind": "completion",
+      "firstQuestion": 31,
+      "lastQuestion": 40,
+      "instruction": "ONE WORD ONLY",
+      "sections": [
+        {
+          "heading": null,
+          "questions": [
+            {
+              "number": 31,
+              "before": "Stoicism is still relevant today because of its ",
+              "after": " appeal",
+              "answer": "practical",
+              "accepted": [],
+              "clipStart": 89.83,
+              "clipEnd": 100.61,
+              "transcript": "most practical of all philosophies and therefore the most appealing",
+              "trapDetail": "'practical appeal'.",
+              "distractors": [
+                "appealing"
+              ]
+            },
+            {
+              "number": 32,
+              "before": "Ideas well known, despite not being intended for ",
+              "after": "",
+              "answer": "publication",
+              "accepted": [],
+              "clipStart": 116.12,
+              "clipEnd": 125.0,
+              "transcript": "never wrote anything down for publication",
+              "trapDetail": "'not intended for publication'.",
+              "distractors": []
+            }
+          ]
+        },
+        {
+          "heading": "Epictetus",
+          "questions": [
+            {
+              "number": 33,
+              "before": "external events cannot be controlled but ",
+              "after": " people make can be controlled",
+              "answer": "choices",
+              "accepted": [],
+              "clipStart": 173.02,
+              "clipEnd": 182.14,
+              "transcript": "external events I cannot control, but the choices I make with regard to them, I do control",
+              "trapDetail": "'choices people make'.",
+              "distractors": [
+                "events"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": null,
+          "questions": [
+            {
+              "number": 34,
+              "before": "Different view on experiences which others would consider as ",
+              "after": "",
+              "answer": "negative",
+              "accepted": [],
+              "clipStart": 182.08,
+              "clipEnd": 197.27,
+              "transcript": "different perspective on experience which most of us would see as wholly negative",
+              "trapDetail": "'consider as negative'.",
+              "distractors": [
+                "wholly negative"
+              ]
+            },
+            {
+              "number": 35,
+              "before": "George Washington organised a ",
+              "after": " about Cato to motivate his men",
+              "answer": "play",
+              "accepted": [],
+              "clipStart": 236.21,
+              "clipEnd": 247.63,
+              "transcript": "put on a play based on the life of Cato to inspire his men",
+              "trapDetail": "'put on a play' = 'organised a play'.",
+              "distractors": [
+                "Cato"
+              ]
+            },
+            {
+              "number": 36,
+              "before": "Adam Smith's ideas on ",
+              "after": " were influenced by Stoicism",
+              "answer": "capitalism",
+              "accepted": [],
+              "clipStart": 272.62,
+              "clipEnd": 286.32,
+              "transcript": "theories on capitalism were significantly influenced by the Stoicism",
+              "trapDetail": "'theories on capitalism'.",
+              "distractors": [
+                "Stoicism"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "CBT",
+          "questions": [
+            {
+              "number": 37,
+              "before": "treatment for ",
+              "after": " is based on ideas from Stoicism",
+              "answer": "depression",
+              "accepted": [],
+              "clipStart": 335.53,
+              "clipEnd": 338.69,
+              "transcript": "most commonly used to treat depression",
+              "trapDetail": "'treatment for depression'.",
+              "distractors": [
+                "behaviours"
+              ]
+            },
+            {
+              "number": 38,
+              "before": "people learn to base their thinking on ",
+              "after": "",
+              "answer": "logic",
+              "accepted": [],
+              "clipStart": 339.19,
+              "clipEnd": 351.39,
+              "transcript": "challenging the irrational belief... using logic instead",
+              "trapDetail": "'base thinking on logic'.",
+              "distractors": [
+                "symptoms"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "In business",
+          "questions": [
+            {
+              "number": 39,
+              "before": "benefit by identifying obstacles as ",
+              "after": "",
+              "answer": "opportunity",
+              "accepted": [],
+              "clipStart": 356.81,
+              "clipEnd": 367.19,
+              "transcript": "teach turning obstacles into opportunity",
+              "trapDetail": "'obstacles as opportunity'.",
+              "distractors": [
+                "setbacks"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Relevance",
+          "questions": [
+            {
+              "number": 40,
+              "before": "requires a lot of ",
+              "after": " but helps lead a good life",
+              "answer": "practice",
+              "accepted": [
+                "practise"
+              ],
+              "clipStart": 372.61,
+              "clipEnd": 384.75,
+              "transcript": "how to lead a good life... requires continuous practice",
+              "trapDetail": "'requires a lot of practice'.",
+              "distractors": [
+                "study"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,511 @@
+{
+  "id": "t4s2",
+  "test": 4,
+  "section": 2,
+  "title": "A survey found people's main concern about traffic was",
+  "sentences": [
+    {
+      "index": 0,
+      "audio": "audio/t4s2/000.mp3",
+      "start": 50.28,
+      "end": 54.71,
+      "text": "Right. Next on the agenda we have traffic and highways.",
+      "blanks": []
+    },
+    {
+      "index": 1,
+      "audio": "audio/t4s2/001.mp3",
+      "start": 54.71,
+      "end": 57.33,
+      "text": "Councillor Thornton. Thank you.",
+      "blanks": []
+    },
+    {
+      "index": 2,
+      "audio": "audio/t4s2/002.mp3",
+      "start": 57.33,
+      "end": 64.7,
+      "text": "Well, we now have the results of the survey carried out last month about traffic and road transport in the town.",
+      "blanks": [
+        {
+          "id": "t4s2-b001",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 44,
+          "charEnd": 55,
+          "answer": "carried out",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "audio": "audio/t4s2/003.mp3",
+      "start": 64.7,
+      "end": 68.28,
+      "text": "People were generally satisfied with the state of the roads.",
+      "blanks": [
+        {
+          "id": "t4s2-b002",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 22,
+          "charEnd": 36,
+          "answer": "satisfied with",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "audio": "audio/t4s2/004.mp3",
+      "start": 68.28,
+      "end": 81.35,
+      "text": "There were one or two complaints about potholes which will be addressed, but a significant number of people complained about the increasing number of heavy vehicles using our local roads to avoid traffic elsewhere.",
+      "blanks": [
+        {
+          "id": "t4s2-b003",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 79,
+          "charEnd": 97,
+          "answer": "significant number",
+          "accepted": []
+        },
+        {
+          "id": "t4s2-b004",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 150,
+          "charEnd": 164,
+          "answer": "heavy vehicles",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "audio": "audio/t4s2/005.mp3",
+      "start": 81.35,
+      "end": 90.44,
+      "text": "We'd expected more complaints by commuters about the reduction in the train service, but it doesn't seem to have affected people too much.",
+      "blanks": [
+        {
+          "id": "t4s2-b005",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 33,
+          "charEnd": 42,
+          "answer": "commuters",
+          "accepted": []
+        },
+        {
+          "id": "t4s2-b006",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 70,
+          "charEnd": 83,
+          "answer": "train service",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "audio": "audio/t4s2/006.mp3",
+      "start": 90.44,
+      "end": 106.27,
+      "text": "The cycle path that runs alongside the river is very well used by both cyclists and pedestrians since the surface was improved last year, but overtaking can be a problem so we're going to add a bit on the side to make it wider.",
+      "blanks": [
+        {
+          "id": "t4s2-b007",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 4,
+          "charEnd": 14,
+          "answer": "cycle path",
+          "accepted": []
+        },
+        {
+          "id": "t4s2-b008",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 84,
+          "charEnd": 95,
+          "answer": "pedestrians",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "audio": "audio/t4s2/007.mp3",
+      "start": 106.27,
+      "end": 114.96,
+      "text": "At some stage, we'd like to extend the path so that it goes all the way through the town, but that won't be happening in the immediate future.",
+      "blanks": [
+        {
+          "id": "t4s2-b009",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 125,
+          "charEnd": 141,
+          "answer": "immediate future",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "audio": "audio/t4s2/008.mp3",
+      "start": 114.96,
+      "end": 124.35,
+      "text": "The plans to have a pedestrian crossing next to the Post Office have unfortunately had to be put on hold for the time being.",
+      "blanks": [
+        {
+          "id": "t4s2-b010",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 20,
+          "charEnd": 39,
+          "answer": "pedestrian crossing",
+          "accepted": []
+        },
+        {
+          "id": "t4s2-b011",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 93,
+          "charEnd": 104,
+          "answer": "put on hold",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "audio": "audio/t4s2/009.mp3",
+      "start": 124.35,
+      "end": 134.7,
+      "text": "We'd budgeted for this to be done this financial year, but then there were rumours that the Post Office was going to move, which would have meant there wasn't really a need for a crossing.",
+      "blanks": [
+        {
+          "id": "t4s2-b012",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 5,
+          "charEnd": 17,
+          "answer": "budgeted for",
+          "accepted": []
+        },
+        {
+          "id": "t4s2-b013",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 39,
+          "charEnd": 53,
+          "answer": "financial year",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "audio": "audio/t4s2/010.mp3",
+      "start": 134.7,
+      "end": 146.8,
+      "text": "Now they've confirmed that they're staying where they are, but the Highways Department have told us that it would be dangerous to have a pedestrian crossing where we'd originally planned it as there's a bend in the road there.",
+      "blanks": []
+    },
+    {
+      "index": 11,
+      "audio": "audio/t4s2/011.mp3",
+      "start": 147.26,
+      "end": 149.39,
+      "text": "So that'll need some more thought.",
+      "blanks": []
+    },
+    {
+      "index": 12,
+      "audio": "audio/t4s2/012.mp3",
+      "start": 149.39,
+      "end": 162.98,
+      "text": "On Station Road near the station and level crossing, drivers can face quite long waits if the level crossing's closed, and we've now got signs up requesting them not to leave their engines running at that time.",
+      "blanks": [
+        {
+          "id": "t4s2-b014",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 37,
+          "charEnd": 51,
+          "answer": "level crossing",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "audio": "audio/t4s2/013.mp3",
+      "start": 162.98,
+      "end": 169.74,
+      "text": "This means pedestrians waiting on the pavement to cross the railway line don't have to breathe in car fumes.",
+      "blanks": [
+        {
+          "id": "t4s2-b015",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 60,
+          "charEnd": 72,
+          "answer": "railway line",
+          "accepted": []
+        },
+        {
+          "id": "t4s2-b016",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 98,
+          "charEnd": 107,
+          "answer": "car fumes",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "audio": "audio/t4s2/014.mp3",
+      "start": 169.74,
+      "end": 179.3,
+      "text": "We've had some problems with cyclists leaving their bikes chained to the railings outside the ticket office, but the station has agreed to provide bike racks there.",
+      "blanks": [
+        {
+          "id": "t4s2-b017",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 94,
+          "charEnd": 107,
+          "answer": "ticket office",
+          "accepted": []
+        },
+        {
+          "id": "t4s2-b018",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 147,
+          "charEnd": 157,
+          "answer": "bike racks",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "audio": "audio/t4s2/015.mp3",
+      "start": 226.18,
+      "end": 233.94,
+      "text": "So next on the agenda is 'Proposals for improvements to the recreation ground'.",
+      "blanks": [
+        {
+          "id": "t4s2-b019",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 26,
+          "charEnd": 52,
+          "answer": "Proposals for improvements",
+          "accepted": []
+        },
+        {
+          "id": "t4s2-b020",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 60,
+          "charEnd": 77,
+          "answer": "recreation ground",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "audio": "audio/t4s2/016.mp3",
+      "start": 233.94,
+      "end": 244.46,
+      "text": "Councillor Thornton again. Well, since we managed to extend the recreation ground, we've spent some time talking to local people about how it could be made a more attractive and useful space.",
+      "blanks": []
+    },
+    {
+      "index": 17,
+      "audio": "audio/t4s2/017.mp3",
+      "start": 244.46,
+      "end": 253.04,
+      "text": "If you have a look at the map up on the screen, you can see the river up in the north, and the Community Hall near the entrance from the road.",
+      "blanks": [
+        {
+          "id": "t4s2-b021",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 95,
+          "charEnd": 109,
+          "answer": "Community Hall",
+          "accepted": []
+        },
+        {
+          "id": "t4s2-b022",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 119,
+          "charEnd": 127,
+          "answer": "entrance",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "audio": "audio/t4s2/018.mp3",
+      "start": 253.04,
+      "end": 268.41,
+      "text": "At present, cars can park between the Community Hall and that line of trees to the east, but this is quite dangerous for pedestrians so we're suggesting a new car park on the opposite side of the Community Hall, right next to it.",
+      "blanks": [
+        {
+          "id": "t4s2-b023",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 159,
+          "charEnd": 167,
+          "answer": "car park",
+          "accepted": []
+        },
+        {
+          "id": "t4s2-b024",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 175,
+          "charEnd": 188,
+          "answer": "opposite side",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "audio": "audio/t4s2/019.mp3",
+      "start": 268.41,
+      "end": 272.21,
+      "text": "We also have a new location for the cricket pitch.",
+      "blanks": []
+    },
+    {
+      "index": 20,
+      "audio": "audio/t4s2/020.mp3",
+      "start": 272.21,
+      "end": 286.65,
+      "text": "As we've now purchased additional space to the east of the recreation ground, beyond the trees, we plan to move it away from its current location, which is rather near the road, into this new area beyond the line of trees.",
+      "blanks": []
+    },
+    {
+      "index": 21,
+      "audio": "audio/t4s2/021.mp3",
+      "start": 286.65,
+      "end": 291.91,
+      "text": "This means there's less danger of stray balls hitting cars or pedestrians.",
+      "blanks": []
+    },
+    {
+      "index": 22,
+      "audio": "audio/t4s2/022.mp3",
+      "start": 291.91,
+      "end": 300.33,
+      "text": "We've got plans for a children's playground which will be accessible by a footpath from the Community Hall and will be alongside the river.",
+      "blanks": [
+        {
+          "id": "t4s2-b025",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 22,
+          "charEnd": 43,
+          "answer": "children's playground",
+          "accepted": []
+        },
+        {
+          "id": "t4s2-b026",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 74,
+          "charEnd": 82,
+          "answer": "footpath",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "audio": "audio/t4s2/023.mp3",
+      "start": 300.33,
+      "end": 306.94,
+      "text": "We'd originally thought of having it close to the road, but we think this will be a more attractive location.",
+      "blanks": []
+    },
+    {
+      "index": 24,
+      "audio": "audio/t4s2/024.mp3",
+      "start": 306.94,
+      "end": 320.62,
+      "text": "The skateboard ramp is very popular with both younger and older children - we had considered moving this up towards the river, but in the end we decided to have it in the southeast corner near the road.",
+      "blanks": [
+        {
+          "id": "t4s2-b027",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 171,
+          "charEnd": 187,
+          "answer": "southeast corner",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "audio": "audio/t4s2/025.mp3",
+      "start": 320.62,
+      "end": 326.09,
+      "text": "The pavilion is very well used at present by both football players and cricketers.",
+      "blanks": [
+        {
+          "id": "t4s2-b028",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 4,
+          "charEnd": 12,
+          "answer": "pavilion",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "audio": "audio/t4s2/026.mp3",
+      "start": 326.09,
+      "end": 334.43,
+      "text": "It will stay where it is now - to the left of the line of trees and near to the river - handy for both the football and cricket pitches.",
+      "blanks": []
+    },
+    {
+      "index": 27,
+      "audio": "audio/t4s2/027.mp3",
+      "start": 334.43,
+      "end": 344.24,
+      "text": "And finally, we'll be getting a new notice board for local information, and that will be directly on people's right as they go from the road into the recreation ground.",
+      "blanks": [
+        {
+          "id": "t4s2-b029",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 36,
+          "charEnd": 48,
+          "answer": "notice board",
+          "accepted": []
+        }
+      ]
+    }
+  ]
+}

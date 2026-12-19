@@ -1,0 +1,140 @@
+.frame {
+  container-type: inline-size;
+  min-width: 0;
+}
+
+.matrix {
+  display: grid;
+  grid-template-columns: repeat(var(--matrix-columns), minmax(0, 1fr));
+  gap: var(--matrix-gap);
+  align-content: start;
+  min-width: 0;
+  overflow-x: hidden;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  /* 只露出固定行数。更多练习单元在这里滚动，方块不缩小，卡片也不再长高。 */
+  max-height: calc(
+    ((100cqw - (var(--matrix-columns) - 1) * var(--matrix-gap)) / var(--matrix-columns)) * var(--matrix-visible-rows) +
+      (var(--matrix-visible-rows) - 1) * var(--matrix-gap) + 1px
+  );
+  scrollbar-width: thin;
+  scrollbar-color: var(--scrollbar-thumb) transparent;
+}
+
+.matrix::-webkit-scrollbar {
+  width: var(--scrollbar-size);
+}
+
+.matrix::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.matrix::-webkit-scrollbar-thumb {
+  border-radius: var(--radius-pill);
+  background: var(--scrollbar-thumb);
+}
+
+.cell {
+  position: relative;
+  z-index: 0;
+  display: block;
+  aspect-ratio: 1;
+  min-width: 0;
+  border-radius: var(--matrix-radius);
+  background: var(--matrix-fresh);
+  color: var(--matrix-mark);
+  cursor: default;
+  user-select: none;
+  transform-origin: center;
+  transition:
+    background-color var(--motion-normal) var(--ease-out),
+    transform var(--motion-fast) var(--ease-spring);
+}
+
+.done {
+  background: var(--matrix-done);
+  color: var(--matrix-done-mark, var(--matrix-mark));
+}
+
+.active {
+  background: var(--matrix-active);
+}
+
+.fresh {
+  background: var(--matrix-fresh);
+}
+
+.cell::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  border-radius: inherit;
+  background: linear-gradient(165deg, var(--glass-highlight) 0%, transparent 55%);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity var(--motion-fast) var(--ease-out);
+}
+
+.cell:hover {
+  z-index: 1;
+  transform: scale(var(--glass-hover-scale));
+}
+
+.cell:hover::after {
+  opacity: var(--matrix-sheen-opacity);
+}
+
+.mark {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  margin: auto;
+  pointer-events: none;
+  transition: opacity var(--motion-normal) var(--ease-out);
+}
+
+.check {
+  width: var(--matrix-check-size);
+  height: var(--matrix-check-size);
+}
+
+.dot {
+  width: var(--matrix-dot-size);
+  height: var(--matrix-dot-size);
+  border-radius: var(--radius-pill);
+  background: currentColor;
+}
+
+.markOn {
+  opacity: 1;
+}
+
+.markOff {
+  opacity: 0;
+}
+
+:global(html[data-visual="minimal"]) .cell {
+  box-shadow: var(--shadow-matrix);
+  transition: none;
+}
+
+:global(html[data-visual="minimal"]) .cell::after {
+  content: none;
+}
+
+:global(html[data-visual="minimal"]) .cell:hover {
+  transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cell,
+  .cell::after,
+  .mark {
+    transition: none;
+  }
+
+  .cell:hover {
+    transform: none;
+  }
+}

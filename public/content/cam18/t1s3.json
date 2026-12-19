@@ -1,0 +1,653 @@
+{
+  "id": "t1s3",
+  "test": 1,
+  "section": 3,
+  "title": "What problem did Chantal have at the start of the talk?",
+  "sentences": [
+    {
+      "index": 0,
+      "audio": "audio/t1s3/000.mp3",
+      "start": 69.64,
+      "end": 72.32,
+      "text": "Hi Chantal. What did you think of the talk, then?",
+      "blanks": []
+    },
+    {
+      "index": 1,
+      "audio": "audio/t1s3/001.mp3",
+      "start": 72.32,
+      "end": 77.14,
+      "text": "Hi Hugo. I thought it was good once I'd moved seats.",
+      "blanks": []
+    },
+    {
+      "index": 2,
+      "audio": "audio/t1s3/002.mp3",
+      "start": 77.14,
+      "end": 80.1,
+      "text": "Oh- were the people beside you chatting or something?",
+      "blanks": []
+    },
+    {
+      "index": 3,
+      "audio": "audio/t1s3/003.mp3",
+      "start": 80.56,
+      "end": 90.75,
+      "text": "It wasn't that. I went early so that I'd get a seat and not have to stand, but then this guy sat right in front of me and he was so tall!",
+      "blanks": []
+    },
+    {
+      "index": 4,
+      "audio": "audio/t1s3/004.mp3",
+      "start": 90.75,
+      "end": 93.42,
+      "text": "It's hard to see through people's heads, isn't it?",
+      "blanks": []
+    },
+    {
+      "index": 5,
+      "audio": "audio/t1s3/005.mp3",
+      "start": 93.8,
+      "end": 103.34,
+      "text": "Impossible! Anyway, to answer your question, I thought it was really interesting, especially what the speaker said about the job market.",
+      "blanks": [
+        {
+          "id": "t1s3-b001",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 125,
+          "charEnd": 135,
+          "answer": "job market",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "audio": "audio/t1s3/006.mp3",
+      "start": 103.74,
+      "end": 110.66,
+      "text": "Me too. I mean we know we're going into a really competitive field so it's obvious that we may struggle to get work.",
+      "blanks": [
+        {
+          "id": "t1s3-b002",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 49,
+          "charEnd": 66,
+          "answer": "competitive field",
+          "accepted": []
+        },
+        {
+          "id": "t1s3-b003",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 95,
+          "charEnd": 103,
+          "answer": "struggle",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "audio": "audio/t1s3/007.mp3",
+      "start": 111.1,
+      "end": 116.04,
+      "text": "That's right – and we know we can't all have that 'dream job'.",
+      "blanks": [
+        {
+          "id": "t1s3-b004",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 51,
+          "charEnd": 60,
+          "answer": "dream job",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "audio": "audio/t1s3/008.mp3",
+      "start": 116.04,
+      "end": 124.08,
+      "text": "Yeah, but it looks like there's a whole range of... areas of work that we hadn't even thought of – like fashion journalism, for instance.",
+      "blanks": [
+        {
+          "id": "t1s3-b005",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 104,
+          "charEnd": 122,
+          "answer": "fashion journalism",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "audio": "audio/t1s3/009.mp3",
+      "start": 124.62,
+      "end": 128.43,
+      "text": "Yeah – I wasn't expecting so many career options.",
+      "blanks": [
+        {
+          "id": "t1s3-b006",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 34,
+          "charEnd": 48,
+          "answer": "career options",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "audio": "audio/t1s3/010.mp3",
+      "start": 128.43,
+      "end": 132.32,
+      "text": "Mmm. Overall, she had quite a strong message, didn't she?",
+      "blanks": []
+    },
+    {
+      "index": 11,
+      "audio": "audio/t1s3/011.mp3",
+      "start": 132.6,
+      "end": 140.36,
+      "text": "She did. She kept saying things like 'I know you all think this, but...' and then she'd tell us how it really is.",
+      "blanks": []
+    },
+    {
+      "index": 12,
+      "audio": "audio/t1s3/012.mp3",
+      "start": 140.78,
+      "end": 144.48,
+      "text": "Perhaps she thinks students are a bit narrow-minded about the industry.",
+      "blanks": []
+    },
+    {
+      "index": 13,
+      "audio": "audio/t1s3/013.mp3",
+      "start": 144.48,
+      "end": 148.6,
+      "text": "It was a bit harsh, though! We know it's a tough industry.",
+      "blanks": [
+        {
+          "id": "t1s3-b007",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 43,
+          "charEnd": 57,
+          "answer": "tough industry",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "audio": "audio/t1s3/014.mp3",
+      "start": 148.6,
+      "end": 152.84,
+      "text": "Yeah – and we're only first years, after all. We've got a lot to learn.",
+      "blanks": []
+    },
+    {
+      "index": 15,
+      "audio": "audio/t1s3/015.mp3",
+      "start": 153.06,
+      "end": 159.67,
+      "text": "Exactly. Do you think our secondary-school education should have been more career-focused?",
+      "blanks": []
+    },
+    {
+      "index": 16,
+      "audio": "audio/t1s3/016.mp3",
+      "start": 159.67,
+      "end": 168.88,
+      "text": "Well, we had numerous talks on careers, which was good, but none of them were very inspiring. They could have asked more people like today's speaker to talk to us.",
+      "blanks": [
+        {
+          "id": "t1s3-b008",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 83,
+          "charEnd": 92,
+          "answer": "inspiring",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "audio": "audio/t1s3/017.mp3",
+      "start": 169.18,
+      "end": 179.13,
+      "text": "I agree. We were told about lots of different careers - just when we needed to be, but not by the experts who really know stuff.",
+      "blanks": [
+        {
+          "id": "t1s3-b009",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 98,
+          "charEnd": 105,
+          "answer": "experts",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "audio": "audio/t1s3/018.mp3",
+      "start": 179.13,
+      "end": 184.1,
+      "text": "So did today's talk influence your thoughts on what career you'd like to take up in the future?",
+      "blanks": [
+        {
+          "id": "t1s3-b010",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 20,
+          "charEnd": 29,
+          "answer": "influence",
+          "accepted": []
+        },
+        {
+          "id": "t1s3-b011",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 73,
+          "charEnd": 80,
+          "answer": "take up",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "audio": "audio/t1s3/019.mp3",
+      "start": 184.54,
+      "end": 189.78,
+      "text": "Well. I promised myself that I'd go through this course and keep an open mind till the end.",
+      "blanks": []
+    },
+    {
+      "index": 20,
+      "audio": "audio/t1s3/020.mp3",
+      "start": 189.78,
+      "end": 195.36,
+      "text": "But I think it's better to pick an area of the industry now and then aim to get better and better at it.",
+      "blanks": []
+    },
+    {
+      "index": 21,
+      "audio": "audio/t1s3/021.mp3",
+      "start": 195.74,
+      "end": 199.3,
+      "text": "Well, I think we'll just have to differ on that issue!",
+      "blanks": []
+    },
+    {
+      "index": 22,
+      "audio": "audio/t1s3/022.mp3",
+      "start": 199.88,
+      "end": 205.92,
+      "text": "One thing's for certain, though. From what she said, we'll be unpaid assistants in the industry for quite a long time.",
+      "blanks": [
+        {
+          "id": "t1s3-b012",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 62,
+          "charEnd": 68,
+          "answer": "unpaid",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "audio": "audio/t1s3/023.mp3",
+      "start": 205.92,
+      "end": 206.94,
+      "text": "Mmm.",
+      "blanks": []
+    },
+    {
+      "index": 24,
+      "audio": "audio/t1s3/024.mp3",
+      "start": 206.94,
+      "end": 209.16,
+      "text": "I'm prepared for that, aren't you?",
+      "blanks": []
+    },
+    {
+      "index": 25,
+      "audio": "audio/t1s3/025.mp3",
+      "start": 209.4,
+      "end": 212.72,
+      "text": "Actually, I'm not going to accept that view.",
+      "blanks": []
+    },
+    {
+      "index": 26,
+      "audio": "audio/t1s3/026.mp3",
+      "start": 212.72,
+      "end": 217.7,
+      "text": "Really? But she knows it's the case- and everyone else says the same.",
+      "blanks": []
+    },
+    {
+      "index": 27,
+      "audio": "audio/t1s3/027.mp3",
+      "start": 218.1,
+      "end": 220.26,
+      "text": "That doesn't mean it has to be true for me.",
+      "blanks": []
+    },
+    {
+      "index": 28,
+      "audio": "audio/t1s3/028.mp3",
+      "start": 220.8,
+      "end": 223.48,
+      "text": "OK. Well - I hope you're right!",
+      "blanks": []
+    },
+    {
+      "index": 29,
+      "audio": "audio/t1s3/029.mp3",
+      "start": 260.13,
+      "end": 264.25,
+      "text": "I thought the speaker's account of her first job was fascinating.",
+      "blanks": [
+        {
+          "id": "t1s3-b013",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 53,
+          "charEnd": 64,
+          "answer": "fascinating",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "audio": "audio/t1s3/030.mp3",
+      "start": 264.25,
+      "end": 274.25,
+      "text": "Yeah – she admitted she was lucky to get work being a personal dresser for a musician. She didn't even apply for the job and there she was getting paid to choose all his clothes.",
+      "blanks": [
+        {
+          "id": "t1s3-b014",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 103,
+          "charEnd": 112,
+          "answer": "apply for",
+          "accepted": []
+        },
+        {
+          "id": "t1s3-b015",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 139,
+          "charEnd": 151,
+          "answer": "getting paid",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "audio": "audio/t1s3/031.mp3",
+      "start": 274.65,
+      "end": 282.89,
+      "text": "It must have felt amazing – though she said all she was looking for back then was experience, not financial reward.",
+      "blanks": [
+        {
+          "id": "t1s3-b016",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 98,
+          "charEnd": 114,
+          "answer": "financial reward",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "audio": "audio/t1s3/032.mp3",
+      "start": 283.33,
+      "end": 289.4,
+      "text": "Mmm. And then he was so mean, telling her she was more interested in her own appearance than his!",
+      "blanks": [
+        {
+          "id": "t1s3-b017",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 77,
+          "charEnd": 87,
+          "answer": "appearance",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 33,
+      "audio": "audio/t1s3/033.mp3",
+      "start": 289.4,
+      "end": 301.88,
+      "text": "But – she did realise he was right about that, which really made me think. I'm always considering my own clothes but now I can see you should be focusing on your client!",
+      "blanks": [
+        {
+          "id": "t1s3-b018",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 145,
+          "charEnd": 156,
+          "answer": "focusing on",
+          "accepted": []
+        },
+        {
+          "id": "t1s3-b019",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 162,
+          "charEnd": 168,
+          "answer": "client",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 34,
+      "audio": "audio/t1s3/034.mp3",
+      "start": 301.88,
+      "end": 304.05,
+      "text": "She obviously regretted losing the job.",
+      "blanks": [
+        {
+          "id": "t1s3-b020",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 14,
+          "charEnd": 23,
+          "answer": "regretted",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 35,
+      "audio": "audio/t1s3/035.mp3",
+      "start": 304.57,
+      "end": 310.8,
+      "text": "Well, as she said, she should have hidden her negative feelings about him, but she didn't.",
+      "blanks": [
+        {
+          "id": "t1s3-b021",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 46,
+          "charEnd": 63,
+          "answer": "negative feelings",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 36,
+      "audio": "audio/t1s3/036.mp3",
+      "start": 310.8,
+      "end": 317.38,
+      "text": "It was really brave the way she picked herself up and took that job in retail. Fancy working in a shop after that!",
+      "blanks": [
+        {
+          "id": "t1s3-b022",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 32,
+          "charEnd": 49,
+          "answer": "picked herself up",
+          "accepted": []
+        },
+        {
+          "id": "t1s3-b023",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 71,
+          "charEnd": 77,
+          "answer": "retail",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 37,
+      "audio": "audio/t1s3/037.mp3",
+      "start": 317.84,
+      "end": 330.35,
+      "text": "Yeah – well, she recommended we all do it at some point. I guess as a designer you'd get to find out some useful information, like how big or small the average shopper is.",
+      "blanks": [
+        {
+          "id": "t1s3-b024",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 17,
+          "charEnd": 28,
+          "answer": "recommended",
+          "accepted": []
+        },
+        {
+          "id": "t1s3-b025",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 152,
+          "charEnd": 167,
+          "answer": "average shopper",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 38,
+      "audio": "audio/t1s3/038.mp3",
+      "start": 330.35,
+      "end": 341.78,
+      "text": "I think that's an issue for manufacturers, not designers. However, it would be useful to know if there's a gap in the market - you know, an item that no one's stocking but that consumers are looking for.",
+      "blanks": [
+        {
+          "id": "t1s3-b026",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 28,
+          "charEnd": 41,
+          "answer": "manufacturers",
+          "accepted": []
+        },
+        {
+          "id": "t1s3-b027",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 159,
+          "charEnd": 167,
+          "answer": "stocking",
+          "accepted": []
+        },
+        {
+          "id": "t1s3-b028",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 177,
+          "charEnd": 186,
+          "answer": "consumers",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 39,
+      "audio": "audio/t1s3/039.mp3",
+      "start": 341.98,
+      "end": 348.36,
+      "text": "Yeah, people don't give up searching. They also take things back to the store if they aren't right.",
+      "blanks": [
+        {
+          "id": "t1s3-b029",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 19,
+          "charEnd": 26,
+          "answer": "give up",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 40,
+      "audio": "audio/t1s3/040.mp3",
+      "start": 348.76,
+      "end": 356.98,
+      "text": "Yeah. Imagine you worked in an expensive shop and you found out the garments sold there were being returned because they... fell apart in the wash!",
+      "blanks": [
+        {
+          "id": "t1s3-b030",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 68,
+          "charEnd": 76,
+          "answer": "garments",
+          "accepted": []
+        },
+        {
+          "id": "t1s3-b031",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 124,
+          "charEnd": 134,
+          "answer": "fell apart",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 41,
+      "audio": "audio/t1s3/041.mp3",
+      "start": 357.42,
+      "end": 359.92,
+      "text": "Yeah, it would be good to know that kind of thing.",
+      "blanks": []
+    },
+    {
+      "index": 42,
+      "audio": "audio/t1s3/042.mp3",
+      "start": 360.2,
+      "end": 367.59,
+      "text": "Yeah.",
+      "blanks": []
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+.bar {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+}
+
+.controls,
+.tail {
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: var(--space-xs);
+}
+
+.scrubber {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.time {
+  flex: none;
+  min-width: 5ch;
+  font-size: var(--font-meta);
+  font-variant-numeric: tabular-nums;
+  color: var(--text-secondary);
+  text-align: center;
+}
+
+.range {
+  flex: 1;
+  min-width: 0;
+  height: var(--progress-thickness);
+  appearance: none;
+  border-radius: var(--radius-pill);
+  background: linear-gradient(
+    to right,
+    var(--progress-fill) 0%,
+    var(--progress-fill) var(--paper-audio-pct, 0%),
+    var(--progress-track) var(--paper-audio-pct, 0%),
+    var(--progress-track) 100%
+  );
+  cursor: pointer;
+}
+
+.range::-webkit-slider-thumb {
+  appearance: none;
+  width: var(--space-md);
+  height: var(--space-md);
+  border-radius: var(--radius-pill);
+  background: var(--text-primary);
+  border: var(--btn-frame) solid var(--bg-page);
+}
+
+.range::-moz-range-thumb {
+  width: var(--space-md);
+  height: var(--space-md);
+  border-radius: var(--radius-pill);
+  background: var(--text-primary);
+  border: var(--btn-frame) solid var(--bg-page);
+}
+
+.range:focus-visible {
+  outline: var(--focus-ring);
+  outline-offset: var(--space-xs);
+}
+
+.error {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-sm);
+  padding-top: var(--space-sm);
+  font-size: var(--font-meta);
+  color: var(--status-wrong);
+}

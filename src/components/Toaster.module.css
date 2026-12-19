@@ -1,0 +1,87 @@
+.dock {
+  position: fixed;
+  z-index: 4;
+  left: 0;
+  right: 0;
+  bottom: calc(var(--space-xl) + var(--control-height) + var(--space-sm));
+  display: flex;
+  justify-content: center;
+  padding-inline: var(--page-pad-x);
+  pointer-events: none;
+}
+
+/* 锚点提示还在视口里时，另一条整段抬上去，撤销按钮和各自的计时都留着。 */
+:global(html:has([data-toast-anchor])) .dock:not([data-toast-anchor]) {
+  transform: translateY(calc(-1 * var(--toast-stack-shift)));
+}
+
+.plain,
+.glass {
+  pointer-events: auto;
+  max-width: min(36rem, 100%);
+}
+
+.plain {
+  border-radius: var(--radius-pill);
+  background: var(--neu-button);
+  box-shadow: var(--shadow-raised-md);
+  border: 1px solid color-mix(in srgb, var(--text-primary) 16%, transparent);
+}
+
+.card {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-sm);
+  padding: var(--space-sm) var(--space-lg);
+  animation: toast-in var(--motion-normal) var(--ease-out);
+}
+
+.message,
+.error {
+  margin: 0;
+  font-size: var(--font-ui);
+  line-height: 1.4;
+  text-align: center;
+}
+
+.message {
+  color: var(--text-primary);
+}
+
+.error {
+  color: var(--status-wrong);
+}
+
+.out {
+  animation: toast-out var(--motion-fast) var(--ease-out) forwards;
+}
+
+@keyframes toast-in {
+  from {
+    opacity: 0;
+    transform: translateY(0.75rem);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes toast-out {
+  from {
+    opacity: 1;
+    transform: none;
+  }
+  to {
+    opacity: 0;
+    transform: translateY(0.5rem);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card,
+  .out {
+    animation: none;
+  }
+}

@@ -1,0 +1,588 @@
+{
+  "id": "t3s4",
+  "test": 3,
+  "section": 4,
+  "title": "Aims",
+  "sentences": [
+    {
+      "index": 0,
+      "audio": "audio/t3s4/000.mp3",
+      "start": 74.12,
+      "end": 85.5,
+      "text": "In today's astronomy lecture, I'm going to talk about the need for a system to manage the movement of satellites and other objects in orbit around the Earth.",
+      "blanks": [
+        {
+          "id": "t3s4-b001",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 131,
+          "charEnd": 139,
+          "answer": "in orbit",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "audio": "audio/t3s4/001.mp3",
+      "start": 85.5,
+      "end": 89.82,
+      "text": "In other words, a Space Traffic Management system.",
+      "blanks": []
+    },
+    {
+      "index": 2,
+      "audio": "audio/t3s4/002.mp3",
+      "start": 89.82,
+      "end": 99.49,
+      "text": "We already have effective Air Traffic Control systems that are used internationally to ensure that planes navigate our skies safely.",
+      "blanks": [
+        {
+          "id": "t3s4-b002",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 26,
+          "charEnd": 45,
+          "answer": "Air Traffic Control",
+          "accepted": []
+        },
+        {
+          "id": "t3s4-b003",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 106,
+          "charEnd": 114,
+          "answer": "navigate",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "audio": "audio/t3s4/003.mp3",
+      "start": 99.49,
+      "end": 106.85,
+      "text": "Well, Space Traffic Management is a similar concept, but focusing on the control of satellites.",
+      "blanks": []
+    },
+    {
+      "index": 4,
+      "audio": "audio/t3s4/004.mp3",
+      "start": 106.85,
+      "end": 116.44,
+      "text": "The aim of such a system would be to prevent the danger of collisions in space between the objects in orbit around the Earth.",
+      "blanks": [
+        {
+          "id": "t3s4-b004",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 59,
+          "charEnd": 69,
+          "answer": "collisions",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "audio": "audio/t3s4/005.mp3",
+      "start": 116.44,
+      "end": 128.7,
+      "text": "In order to do this, we'd need to have a set of legal measures, and we'd also have to develop the technical systems to enable us to prevent such accidents.",
+      "blanks": [
+        {
+          "id": "t3s4-b005",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 48,
+          "charEnd": 62,
+          "answer": "legal measures",
+          "accepted": []
+        },
+        {
+          "id": "t3s4-b006",
+          "kind": "keypoint",
+          "questionNo": 31,
+          "charStart": 98,
+          "charEnd": 107,
+          "answer": "technical",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "audio": "audio/t3s4/006.mp3",
+      "start": 128.7,
+      "end": 136.49,
+      "text": "But unfortunately, at present we don't actually have a Space Traffic Management system that works.",
+      "blanks": []
+    },
+    {
+      "index": 7,
+      "audio": "audio/t3s4/007.mp3",
+      "start": 136.49,
+      "end": 142.51,
+      "text": "So why not? What are the problems in developing such a system?",
+      "blanks": []
+    },
+    {
+      "index": 8,
+      "audio": "audio/t3s4/008.mp3",
+      "start": 142.51,
+      "end": 154.29,
+      "text": "Well, for one thing, satellites are relatively cheap these days, compared with how they were in the past, meaning that more people can afford to put them into space.",
+      "blanks": [
+        {
+          "id": "t3s4-b007",
+          "kind": "keypoint",
+          "questionNo": 32,
+          "charStart": 47,
+          "charEnd": 52,
+          "answer": "cheap",
+          "accepted": [
+            "inexpensive"
+          ]
+        },
+        {
+          "id": "t3s4-b008",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 135,
+          "charEnd": 141,
+          "answer": "afford",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "audio": "audio/t3s4/009.mp3",
+      "start": 154.29,
+      "end": 167.01,
+      "text": "So there's a lot more of them out there, and people aren't just launching single satellites but whole constellations, consisting of thousands of them designed to work together.",
+      "blanks": [
+        {
+          "id": "t3s4-b009",
+          "kind": "keypoint",
+          "questionNo": 33,
+          "charStart": 132,
+          "charEnd": 141,
+          "answer": "thousands",
+          "accepted": [
+            "thousand"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "audio": "audio/t3s4/010.mp3",
+      "start": 167.01,
+      "end": 171.3,
+      "text": "So space is getting more crowded every day.",
+      "blanks": [
+        {
+          "id": "t3s4-b010",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 25,
+          "charEnd": 32,
+          "answer": "crowded",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "audio": "audio/t3s4/011.mp3",
+      "start": 171.3,
+      "end": 187.69,
+      "text": "But in spite of this, one thing you may be surprised to learn is that you can launch a satellite into space and, once it's out there, it doesn't have to send back any information to Earth to allow its identification.",
+      "blanks": [
+        {
+          "id": "t3s4-b011",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 78,
+          "charEnd": 96,
+          "answer": "launch a satellite",
+          "accepted": []
+        },
+        {
+          "id": "t3s4-b012",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 153,
+          "charEnd": 162,
+          "answer": "send back",
+          "accepted": []
+        },
+        {
+          "id": "t3s4-b013",
+          "kind": "keypoint",
+          "questionNo": 34,
+          "charStart": 201,
+          "charEnd": 215,
+          "answer": "identification",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "audio": "audio/t3s4/012.mp3",
+      "start": 187.69,
+      "end": 206.12,
+      "text": "So while we have international systems for ensuring we know where the planes in our skies are, and to prevent them from colliding with one another, when it comes to the safety of satellites, at present we don't have anything like enough proper ways of tracking them.",
+      "blanks": [
+        {
+          "id": "t3s4-b014",
+          "kind": "keypoint",
+          "questionNo": 35,
+          "charStart": 252,
+          "charEnd": 260,
+          "answer": "tracking",
+          "accepted": [
+            "track"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "audio": "audio/t3s4/013.mp3",
+      "start": 206.12,
+      "end": 210.63,
+      "text": "And it isn't just entire satellites that we need to consider.",
+      "blanks": []
+    },
+    {
+      "index": 14,
+      "audio": "audio/t3s4/014.mp3",
+      "start": 210.63,
+      "end": 221.78,
+      "text": "A greater threat is the huge amount of space debris in orbit around the Earth - broken bits of satellite and junk from space stations and so on.",
+      "blanks": [
+        {
+          "id": "t3s4-b015",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 39,
+          "charEnd": 51,
+          "answer": "space debris",
+          "accepted": []
+        },
+        {
+          "id": "t3s4-b016",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 119,
+          "charEnd": 133,
+          "answer": "space stations",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "audio": "audio/t3s4/015.mp3",
+      "start": 221.78,
+      "end": 230.46,
+      "text": "And some of these are so small that they can be very hard to identify, but they can still be very dangerous.",
+      "blanks": []
+    },
+    {
+      "index": 16,
+      "audio": "audio/t3s4/016.mp3",
+      "start": 230.46,
+      "end": 237.95,
+      "text": "In addition, some operators may be unwilling to share information about the satellites they've launched.",
+      "blanks": [
+        {
+          "id": "t3s4-b017",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 35,
+          "charEnd": 44,
+          "answer": "unwilling",
+          "accepted": []
+        },
+        {
+          "id": "t3s4-b018",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 48,
+          "charEnd": 65,
+          "answer": "share information",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "audio": "audio/t3s4/017.mp3",
+      "start": 237.95,
+      "end": 250.95,
+      "text": "For example, a satellite may be designed for military purposes, or it may have been launched for commercial reasons, and the operators don't want competitors to have information about it.",
+      "blanks": [
+        {
+          "id": "t3s4-b019",
+          "kind": "keypoint",
+          "questionNo": 36,
+          "charStart": 45,
+          "charEnd": 53,
+          "answer": "military",
+          "accepted": []
+        },
+        {
+          "id": "t3s4-b020",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 97,
+          "charEnd": 115,
+          "answer": "commercial reasons",
+          "accepted": []
+        },
+        {
+          "id": "t3s4-b021",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 146,
+          "charEnd": 157,
+          "answer": "competitors",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "audio": "audio/t3s4/018.mp3",
+      "start": 250.95,
+      "end": 258.34,
+      "text": "And even if the operators are willing to provide it, the information isn't easy to collect.",
+      "blanks": []
+    },
+    {
+      "index": 19,
+      "audio": "audio/t3s4/019.mp3",
+      "start": 258.34,
+      "end": 273.94,
+      "text": "Details are needed about the object itself, as well as about its location at a particular time – and remember that a satellite isn't very big, and it's likely to be moving at thousands of kilometres an hour.",
+      "blanks": [
+        {
+          "id": "t3s4-b022",
+          "kind": "keypoint",
+          "questionNo": 37,
+          "charStart": 65,
+          "charEnd": 73,
+          "answer": "location",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "audio": "audio/t3s4/020.mp3",
+      "start": 273.94,
+      "end": 290.93,
+      "text": "We don't have any sensors that can constantly follow something moving so fast, so all that the scientists can do is to put forward a prediction concerning where the satellite is heading next.",
+      "blanks": [
+        {
+          "id": "t3s4-b023",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 18,
+          "charEnd": 25,
+          "answer": "sensors",
+          "accepted": []
+        },
+        {
+          "id": "t3s4-b024",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 119,
+          "charEnd": 130,
+          "answer": "put forward",
+          "accepted": []
+        },
+        {
+          "id": "t3s4-b025",
+          "kind": "keypoint",
+          "questionNo": 38,
+          "charStart": 133,
+          "charEnd": 143,
+          "answer": "prediction",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "audio": "audio/t3s4/021.mp3",
+      "start": 290.93,
+      "end": 297.37,
+      "text": "So those are some of the problems that we're facing.",
+      "blanks": []
+    },
+    {
+      "index": 22,
+      "audio": "audio/t3s4/022.mp3",
+      "start": 297.37,
+      "end": 302.31,
+      "text": "Let's consider now some of the solutions that have been suggested.",
+      "blanks": []
+    },
+    {
+      "index": 23,
+      "audio": "audio/t3s4/023.mp3",
+      "start": 302.31,
+      "end": 307.5,
+      "text": "One key issue is the way in which information is dealt with.",
+      "blanks": [
+        {
+          "id": "t3s4-b026",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 4,
+          "charEnd": 13,
+          "answer": "key issue",
+          "accepted": []
+        },
+        {
+          "id": "t3s4-b027",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 49,
+          "charEnd": 59,
+          "answer": "dealt with",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "audio": "audio/t3s4/024.mp3",
+      "start": 307.5,
+      "end": 322.5,
+      "text": "We need more information, but it also needs to be accessible at a global level, so we need to establish shared standards that we can all agree on for the way in which this information is presented.",
+      "blanks": [
+        {
+          "id": "t3s4-b028",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 50,
+          "charEnd": 60,
+          "answer": "accessible",
+          "accepted": []
+        },
+        {
+          "id": "t3s4-b029",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 104,
+          "charEnd": 120,
+          "answer": "shared standards",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "audio": "audio/t3s4/025.mp3",
+      "start": 322.5,
+      "end": 331.31,
+      "text": "We already do this in other areas of science, so although this is a challenge, it's not an impossible task.",
+      "blanks": []
+    },
+    {
+      "index": 26,
+      "audio": "audio/t3s4/026.mp3",
+      "start": 331.31,
+      "end": 344.1,
+      "text": "Then, as all this information's collected, it needs to be put together so it can be used, and that will involve creating a single database on which it can be entered.",
+      "blanks": [
+        {
+          "id": "t3s4-b030",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 58,
+          "charEnd": 70,
+          "answer": "put together",
+          "accepted": []
+        },
+        {
+          "id": "t3s4-b031",
+          "kind": "keypoint",
+          "questionNo": 39,
+          "charStart": 130,
+          "charEnd": 138,
+          "answer": "database",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "audio": "audio/t3s4/027.mp3",
+      "start": 344.1,
+      "end": 352.34,
+      "text": "As we continue to push forward new developments, congestion of the space environment is only going to increase.",
+      "blanks": [
+        {
+          "id": "t3s4-b032",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 49,
+          "charEnd": 59,
+          "answer": "congestion",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "audio": "audio/t3s4/028.mp3",
+      "start": 352.34,
+      "end": 371.76,
+      "text": "To cope with this, we need to develop a system like the one I've described to coordinate the work of the numerous spacecraft operators, but i t's also essential that this system is one that establishes trust in the people that use it, both nationally and at a global level.",
+      "blanks": [
+        {
+          "id": "t3s4-b033",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 3,
+          "charEnd": 12,
+          "answer": "cope with",
+          "accepted": []
+        },
+        {
+          "id": "t3s4-b034",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 78,
+          "charEnd": 88,
+          "answer": "coordinate",
+          "accepted": []
+        },
+        {
+          "id": "t3s4-b035",
+          "kind": "keypoint",
+          "questionNo": 40,
+          "charStart": 202,
+          "charEnd": 207,
+          "answer": "trust",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "audio": "audio/t3s4/029.mp3",
+      "start": 371.76,
+      "end": 446.08,
+      "text": "One interesting development...",
+      "blanks": []
+    }
+  ]
+}

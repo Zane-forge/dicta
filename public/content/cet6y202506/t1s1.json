@@ -1,0 +1,862 @@
+{
+  "id": "t1s1",
+  "test": 1,
+  "section": 1,
+  "title": "Section A · 长对话",
+  "sentences": [
+    {
+      "index": 0,
+      "audio": "audio/t1s1/000.mp3",
+      "start": 1.59,
+      "end": 2.75,
+      "text": "Good morning.",
+      "blanks": []
+    },
+    {
+      "index": 1,
+      "audio": "audio/t1s1/001.mp3",
+      "start": 3.13,
+      "end": 4.63,
+      "text": "My name is Bob Fetterman.",
+      "blanks": []
+    },
+    {
+      "index": 2,
+      "audio": "audio/t1s1/002.mp3",
+      "start": 4.85,
+      "end": 6.17,
+      "text": "I'm the computer technician.",
+      "blanks": [
+        {
+          "id": "t1s1-b001",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 8,
+          "charEnd": 27,
+          "answer": "computer technician",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "audio": "audio/t1s1/003.mp3",
+      "start": 6.95,
+      "end": 8.63,
+      "text": "Didn't I call for you last week?",
+      "blanks": []
+    },
+    {
+      "index": 4,
+      "audio": "audio/t1s1/004.mp3",
+      "start": 9.53,
+      "end": 9.61,
+      "text": "Maybe?",
+      "blanks": []
+    },
+    {
+      "index": 5,
+      "audio": "audio/t1s1/005.mp3",
+      "start": 10.05,
+      "end": 11.25,
+      "text": "I work for Alpha Maintenance.",
+      "blanks": []
+    },
+    {
+      "index": 6,
+      "audio": "audio/t1s1/006.mp3",
+      "start": 12.01,
+      "end": 17.23,
+      "text": "I imagine someone from your office called our central office and I'm the engineer designated to your case.",
+      "blanks": [
+        {
+          "id": "t1s1-b002",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 46,
+          "charEnd": 60,
+          "answer": "central office",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "audio": "audio/t1s1/007.mp3",
+      "start": 17.89,
+      "end": 22.19,
+      "text": "Yeah, I spoke to a lady there last Tuesday, which is now 10 days ago.",
+      "blanks": [
+        {
+          "id": "t1s1-b003",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 8,
+          "charEnd": 13,
+          "answer": "spoke",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "audio": "audio/t1s1/008.mp3",
+      "start": 22.53,
+      "end": 27.77,
+      "text": "I made it clear it was an urgent matter and please send someone as soon as possible.",
+      "blanks": [
+        {
+          "id": "t1s1-b004",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 26,
+          "charEnd": 39,
+          "answer": "urgent matter",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "audio": "audio/t1s1/009.mp3",
+      "start": 28.67,
+      "end": 30.67,
+      "text": "Couldn't you or someone else have come sooner?",
+      "blanks": []
+    },
+    {
+      "index": 10,
+      "audio": "audio/t1s1/010.mp3",
+      "start": 31.39,
+      "end": 34.47,
+      "text": "I'm sorry, but I'm not in charge of scheduling all logistics.",
+      "blanks": [
+        {
+          "id": "t1s1-b005",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 23,
+          "charEnd": 35,
+          "answer": "in charge of",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "audio": "audio/t1s1/011.mp3",
+      "start": 34.89,
+      "end": 36.01,
+      "text": "I simply do not know.",
+      "blanks": []
+    },
+    {
+      "index": 12,
+      "audio": "audio/t1s1/012.mp3",
+      "start": 36.33,
+      "end": 40.37,
+      "text": "All I can tell you is I got the call this week and came as soon as I could.",
+      "blanks": [
+        {
+          "id": "t1s1-b006",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 24,
+          "charEnd": 36,
+          "answer": "got the call",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "audio": "audio/t1s1/013.mp3",
+      "start": 40.81,
+      "end": 41.29,
+      "text": "I see.",
+      "blanks": []
+    },
+    {
+      "index": 14,
+      "audio": "audio/t1s1/014.mp3",
+      "start": 41.83,
+      "end": 46.93,
+      "text": "Well, I'll have you know, my manager is rather indignant that it's taken you this long to come.",
+      "blanks": [
+        {
+          "id": "t1s1-b007",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 47,
+          "charEnd": 56,
+          "answer": "indignant",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "audio": "audio/t1s1/015.mp3",
+      "start": 47.25,
+      "end": 53.23,
+      "text": "I understand it might not be your fault, but nevertheless, you should know what the feeling is around here.",
+      "blanks": [
+        {
+          "id": "t1s1-b008",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 29,
+          "charEnd": 39,
+          "answer": "your fault",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "audio": "audio/t1s1/016.mp3",
+      "start": 53.73,
+      "end": 56.11,
+      "text": "I understand, and I'm sorry for any inconvenience.",
+      "blanks": [
+        {
+          "id": "t1s1-b009",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 36,
+          "charEnd": 49,
+          "answer": "inconvenience",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "audio": "audio/t1s1/017.mp3",
+      "start": 56.73,
+      "end": 60.83,
+      "text": "I will try to resolve your computer problem as swiftly and optimally as I can.",
+      "blanks": [
+        {
+          "id": "t1s1-b010",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 14,
+          "charEnd": 21,
+          "answer": "resolve",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "audio": "audio/t1s1/018.mp3",
+      "start": 61.31,
+      "end": 62.77,
+      "text": "What and where is the issue?",
+      "blanks": []
+    },
+    {
+      "index": 19,
+      "audio": "audio/t1s1/019.mp3",
+      "start": 63.39,
+      "end": 64.63,
+      "text": "It's this machine right here.",
+      "blanks": []
+    },
+    {
+      "index": 20,
+      "audio": "audio/t1s1/020.mp3",
+      "start": 64.89,
+      "end": 69.19,
+      "text": "It was running slow for a while, I guess, and gradually got worse and worse.",
+      "blanks": [
+        {
+          "id": "t1s1-b011",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 46,
+          "charEnd": 55,
+          "answer": "gradually",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "audio": "audio/t1s1/021.mp3",
+      "start": 69.87,
+      "end": 72.43,
+      "text": "Last Tuesday, it just stopped working altogether.",
+      "blanks": [
+        {
+          "id": "t1s1-b012",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 22,
+          "charEnd": 37,
+          "answer": "stopped working",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "audio": "audio/t1s1/022.mp3",
+      "start": 72.95,
+      "end": 75.25,
+      "text": "If you switch it on, you will see what I mean.",
+      "blanks": [
+        {
+          "id": "t1s1-b013",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 7,
+          "charEnd": 19,
+          "answer": "switch it on",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "audio": "audio/t1s1/023.mp3",
+      "start": 75.89,
+      "end": 76.17,
+      "text": "Okay.",
+      "blanks": []
+    },
+    {
+      "index": 24,
+      "audio": "audio/t1s1/024.mp3",
+      "start": 76.93,
+      "end": 78.49,
+      "text": "Do you know if it's backed up?",
+      "blanks": [
+        {
+          "id": "t1s1-b014",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 20,
+          "charEnd": 29,
+          "answer": "backed up",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "audio": "audio/t1s1/025.mp3",
+      "start": 78.99,
+      "end": 79.53,
+      "text": "Backed up?",
+      "blanks": []
+    },
+    {
+      "index": 26,
+      "audio": "audio/t1s1/026.mp3",
+      "start": 79.85,
+      "end": 83.67,
+      "text": "I mean, do you know if its contents have been copied and saved somewhere else?",
+      "blanks": [
+        {
+          "id": "t1s1-b015",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 46,
+          "charEnd": 62,
+          "answer": "copied and saved",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "audio": "audio/t1s1/027.mp3",
+      "start": 84.11,
+      "end": 85.01,
+      "text": "I don't know.",
+      "blanks": []
+    },
+    {
+      "index": 28,
+      "audio": "audio/t1s1/028.mp3",
+      "start": 85.01,
+      "end": 99.73,
+      "text": "Well, depending on the ensuing operative scenario, if I need to wipe the system directories clean in order to reconfigure default protocols, then my first intervention should be to intricately retrieve all inventories that I can.",
+      "blanks": []
+    },
+    {
+      "index": 29,
+      "audio": "audio/t1s1/029.mp3",
+      "start": 100.37,
+      "end": 104.59,
+      "text": "Otherwise, all data that was stored on its hard drive will be forever lost.",
+      "blanks": [
+        {
+          "id": "t1s1-b016",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 43,
+          "charEnd": 53,
+          "answer": "hard drive",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "audio": "audio/t1s1/030.mp3",
+      "start": 105.05,
+      "end": 106.47,
+      "text": "My manager would know.",
+      "blanks": [
+        {
+          "id": "t1s1-b017",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 3,
+          "charEnd": 10,
+          "answer": "manager",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "audio": "audio/t1s1/031.mp3",
+      "start": 106.67,
+      "end": 107.57,
+      "text": "Let me go get him.",
+      "blanks": []
+    },
+    {
+      "index": 32,
+      "audio": "audio/t1s1/032.mp3",
+      "start": 186.53,
+      "end": 188.85,
+      "text": "Have you given more thought to studying law?",
+      "blanks": [
+        {
+          "id": "t1s1-b018",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 31,
+          "charEnd": 43,
+          "answer": "studying law",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 33,
+      "audio": "audio/t1s1/033.mp3",
+      "start": 189.51,
+      "end": 191.59,
+      "text": "I've been thinking about it a lot, yes.",
+      "blanks": []
+    },
+    {
+      "index": 34,
+      "audio": "audio/t1s1/034.mp3",
+      "start": 192.15,
+      "end": 194.65,
+      "text": "In fact, this is why I wished to speak to you.",
+      "blanks": []
+    },
+    {
+      "index": 35,
+      "audio": "audio/t1s1/035.mp3",
+      "start": 195.31,
+      "end": 197.57,
+      "text": "I wanted to hear more about what it's like.",
+      "blanks": []
+    },
+    {
+      "index": 36,
+      "audio": "audio/t1s1/036.mp3",
+      "start": 197.69,
+      "end": 200.65,
+      "text": "A career in law is a beautiful thing in my opinion.",
+      "blanks": [
+        {
+          "id": "t1s1-b019",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 2,
+          "charEnd": 15,
+          "answer": "career in law",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 37,
+      "audio": "audio/t1s1/037.mp3",
+      "start": 201.07,
+      "end": 204.43,
+      "text": "Many people will say it's a boring field, but I disagree.",
+      "blanks": [
+        {
+          "id": "t1s1-b020",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 28,
+          "charEnd": 40,
+          "answer": "boring field",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 38,
+      "audio": "audio/t1s1/038.mp3",
+      "start": 204.99,
+      "end": 209.03,
+      "text": "The thing is there are many different branches of law and many different jobs.",
+      "blanks": [
+        {
+          "id": "t1s1-b021",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 38,
+          "charEnd": 53,
+          "answer": "branches of law",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 39,
+      "audio": "audio/t1s1/039.mp3",
+      "start": 209.73,
+      "end": 212.93,
+      "text": "You are involved with buildings and construction, right?",
+      "blanks": [
+        {
+          "id": "t1s1-b022",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 22,
+          "charEnd": 48,
+          "answer": "buildings and construction",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 40,
+      "audio": "audio/t1s1/040.mp3",
+      "start": 213.27,
+      "end": 213.65,
+      "text": "Correct.",
+      "blanks": []
+    },
+    {
+      "index": 41,
+      "audio": "audio/t1s1/041.mp3",
+      "start": 214.32,
+      "end": 216.94,
+      "text": "I'm a solicitor, specializing in real estate.",
+      "blanks": [
+        {
+          "id": "t1s1-b023",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 33,
+          "charEnd": 44,
+          "answer": "real estate",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 42,
+      "audio": "audio/t1s1/042.mp3",
+      "start": 217.28,
+      "end": 220.01,
+      "text": "Most of my work involves mediating land disputes.",
+      "blanks": [
+        {
+          "id": "t1s1-b024",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 35,
+          "charEnd": 48,
+          "answer": "land disputes",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 43,
+      "audio": "audio/t1s1/043.mp3",
+      "start": 220.43,
+      "end": 222.11,
+      "text": "Do you mind giving me an example?",
+      "blanks": []
+    },
+    {
+      "index": 44,
+      "audio": "audio/t1s1/044.mp3",
+      "start": 222.11,
+      "end": 222.95,
+      "text": "Sure.",
+      "blanks": []
+    },
+    {
+      "index": 45,
+      "audio": "audio/t1s1/045.mp3",
+      "start": 224.29,
+      "end": 228.83,
+      "text": "So in many cases I am employed to arbitrate between two clashing parties.",
+      "blanks": [
+        {
+          "id": "t1s1-b025",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 56,
+          "charEnd": 72,
+          "answer": "clashing parties",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 46,
+      "audio": "audio/t1s1/046.mp3",
+      "start": 229.35,
+      "end": 236.89,
+      "text": "Let's say for example, there are two landowners who are in a thorny disagreement about something like the borders of their adjacent plots.",
+      "blanks": [
+        {
+          "id": "t1s1-b026",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 61,
+          "charEnd": 80,
+          "answer": "thorny disagreement",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 47,
+      "audio": "audio/t1s1/047.mp3",
+      "start": 237.71,
+      "end": 241.29,
+      "text": "Someone may employ me to break the deadlock and resolve the dispute.",
+      "blanks": [
+        {
+          "id": "t1s1-b027",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 25,
+          "charEnd": 43,
+          "answer": "break the deadlock",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 48,
+      "audio": "audio/t1s1/048.mp3",
+      "start": 241.97,
+      "end": 245.65,
+      "text": "Often my work involves negotiating agreements, plain and simple.",
+      "blanks": [
+        {
+          "id": "t1s1-b028",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 23,
+          "charEnd": 45,
+          "answer": "negotiating agreements",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 49,
+      "audio": "audio/t1s1/049.mp3",
+      "start": 246.27,
+      "end": 256.71,
+      "text": "So you are saying that a lot of what you do is fix people's legal issues, like you try to find a solution that benefits everyone and that prevents a problem from escalating.",
+      "blanks": [
+        {
+          "id": "t1s1-b029",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 90,
+          "charEnd": 105,
+          "answer": "find a solution",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 50,
+      "audio": "audio/t1s1/050.mp3",
+      "start": 257.73,
+      "end": 258.81,
+      "text": "Exactly, well put.",
+      "blanks": []
+    },
+    {
+      "index": 51,
+      "audio": "audio/t1s1/051.mp3",
+      "start": 259.41,
+      "end": 265.99,
+      "text": "You need to remember that courts, like all bureaucracies really, can be very messy, frustrating, and expensive.",
+      "blanks": [
+        {
+          "id": "t1s1-b030",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 84,
+          "charEnd": 95,
+          "answer": "frustrating",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 52,
+      "audio": "audio/t1s1/052.mp3",
+      "start": 266.29,
+      "end": 271.47,
+      "text": "For this reason, it's usually better to resolve problems outside of court whenever possible.",
+      "blanks": [
+        {
+          "id": "t1s1-b031",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 40,
+          "charEnd": 56,
+          "answer": "resolve problems",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 53,
+      "audio": "audio/t1s1/053.mp3",
+      "start": 271.93,
+      "end": 272.31,
+      "text": "I see.",
+      "blanks": []
+    },
+    {
+      "index": 54,
+      "audio": "audio/t1s1/054.mp3",
+      "start": 272.81,
+      "end": 277.17,
+      "text": "So besides knowing the law inside out, you need good people skills, right?",
+      "blanks": [
+        {
+          "id": "t1s1-b032",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 53,
+          "charEnd": 66,
+          "answer": "people skills",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 55,
+      "audio": "audio/t1s1/055.mp3",
+      "start": 277.57,
+      "end": 277.93,
+      "text": "Of course.",
+      "blanks": []
+    },
+    {
+      "index": 56,
+      "audio": "audio/t1s1/056.mp3",
+      "start": 278.57,
+      "end": 287.07,
+      "text": "Any job that involves people requires good interpersonal skills, and any law professional needs to be very eloquent at articulating that argument.",
+      "blanks": [
+        {
+          "id": "t1s1-b033",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 43,
+          "charEnd": 63,
+          "answer": "interpersonal skills",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 57,
+      "audio": "audio/t1s1/057.mp3",
+      "start": 287.65,
+      "end": 287.91,
+      "text": "Right.",
+      "blanks": []
+    },
+    {
+      "index": 58,
+      "audio": "audio/t1s1/058.mp3",
+      "start": 288.41,
+      "end": 291.09,
+      "text": "So I've been thinking about studying criminal law.",
+      "blanks": [
+        {
+          "id": "t1s1-b034",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 37,
+          "charEnd": 49,
+          "answer": "criminal law",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 59,
+      "audio": "audio/t1s1/059.mp3",
+      "start": 291.37,
+      "end": 292.89,
+      "text": "I think it sounds very interesting.",
+      "blanks": []
+    },
+    {
+      "index": 60,
+      "audio": "audio/t1s1/060.mp3",
+      "start": 293.61,
+      "end": 294.39,
+      "text": "Mm-hmm, yes.",
+      "blanks": []
+    },
+    {
+      "index": 61,
+      "audio": "audio/t1s1/061.mp3",
+      "start": 295.15,
+      "end": 299.47,
+      "text": "I'd say there's more money in property law, but the stakes are higher in criminal law.",
+      "blanks": [
+        {
+          "id": "t1s1-b035",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 52,
+          "charEnd": 69,
+          "answer": "stakes are higher",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 62,
+      "audio": "audio/t1s1/062.mp3",
+      "start": 299.85,
+      "end": 301.89,
+      "text": "I can see how you would find it more interesting.",
+      "blanks": []
+    }
+  ]
+}

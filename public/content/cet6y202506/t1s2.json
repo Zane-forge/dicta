@@ -1,0 +1,437 @@
+{
+  "id": "t1s2",
+  "test": 1,
+  "section": 2,
+  "title": "Section B · 听力篇章",
+  "sentences": [
+    {
+      "index": 0,
+      "audio": "audio/t1s2/000.mp3",
+      "start": 0.89,
+      "end": 9.49,
+      "text": "When a person tries to access a memory, their brains quickly examine everything stored in it to find the relevant information.",
+      "blanks": [
+        {
+          "id": "t1s2-b001",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 105,
+          "charEnd": 125,
+          "answer": "relevant information",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "audio": "audio/t1s2/001.mp3",
+      "start": 11.05,
+      "end": 14.25,
+      "text": "But as we age, many of us have difficulty retrieving memories.",
+      "blanks": [
+        {
+          "id": "t1s2-b002",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 42,
+          "charEnd": 61,
+          "answer": "retrieving memories",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "audio": "audio/t1s2/002.mp3",
+      "start": 15.37,
+      "end": 35.19,
+      "text": "In a review published in the journal *Trends in Cognitive Sciences* on February 11th, researchers propose an explanation for why this might be happening: the brains of older adults allocate more space to accumulated knowledge and have more material to navigate when attempting to access memories.",
+      "blanks": [
+        {
+          "id": "t1s2-b003",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 204,
+          "charEnd": 225,
+          "answer": "accumulated knowledge",
+          "accepted": []
+        },
+        {
+          "id": "t1s2-b004",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 280,
+          "charEnd": 295,
+          "answer": "access memories",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "audio": "audio/t1s2/003.mp3",
+      "start": 36.07,
+      "end": 47.37,
+      "text": "While this wealth of prior knowledge can make memory retrieval challenging, the researchers say it has its upsides—this life experience can aid with creativity and decision-making.",
+      "blanks": []
+    },
+    {
+      "index": 4,
+      "audio": "audio/t1s2/004.mp3",
+      "start": 48.59,
+      "end": 70.83,
+      "text": "Researchers Tarek Amer, Jordana Wynn and Lynn Hasher looked at several behavioral and brain imaging studies, which show that older adults have difficulty suppressing information that is no longer relevant and that when searching for a specific memory, they often retrieve other, irrelevant memories along with it.",
+      "blanks": [
+        {
+          "id": "t1s2-b005",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 154,
+          "charEnd": 177,
+          "answer": "suppressing information",
+          "accepted": []
+        },
+        {
+          "id": "t1s2-b006",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 235,
+          "charEnd": 250,
+          "answer": "specific memory",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "audio": "audio/t1s2/005.mp3",
+      "start": 71.75,
+      "end": 80.03,
+      "text": "The studies also showed that when given a cognitive task, older adults rely more heavily on previous knowledge than younger adults do.",
+      "blanks": [
+        {
+          "id": "t1s2-b007",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 92,
+          "charEnd": 110,
+          "answer": "previous knowledge",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "audio": "audio/t1s2/006.mp3",
+      "start": 81.27,
+      "end": 93.97,
+      "text": "While the researchers focus primarily on the difficulties that these disorderly, crowded memories may pose, they also highlight a few situations in which these same memory patterns may be useful.",
+      "blanks": []
+    },
+    {
+      "index": 7,
+      "audio": "audio/t1s2/007.mp3",
+      "start": 95.25,
+      "end": 105.09,
+      "text": "\"Evidence suggests that older adults show preserved, and at times enhanced, creativity as a function of enriched memories,\" the researchers write.",
+      "blanks": [
+        {
+          "id": "t1s2-b008",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 104,
+          "charEnd": 121,
+          "answer": "enriched memories",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "audio": "audio/t1s2/008.mp3",
+      "start": 105.79,
+      "end": 116.11,
+      "text": "They further hypothesize that older adults may be well served by their prior knowledge when it comes to decision-making, where they can pull on their accumulated wisdom.",
+      "blanks": [
+        {
+          "id": "t1s2-b009",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 150,
+          "charEnd": 168,
+          "answer": "accumulated wisdom",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "audio": "audio/t1s2/009.mp3",
+      "start": 180.03,
+      "end": 184.83,
+      "text": "There are at least four major problems with work in America today.",
+      "blanks": []
+    },
+    {
+      "index": 10,
+      "audio": "audio/t1s2/010.mp3",
+      "start": 185.59,
+      "end": 188.25,
+      "text": "First, work can be alienating.",
+      "blanks": []
+    },
+    {
+      "index": 11,
+      "audio": "audio/t1s2/011.mp3",
+      "start": 189.27,
+      "end": 199.29,
+      "text": "Workers are often not in control of how they work, when they work, what is done with the goods and services they produce, and what is done with the profits made from their work.",
+      "blanks": [
+        {
+          "id": "t1s2-b010",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 89,
+          "charEnd": 107,
+          "answer": "goods and services",
+          "accepted": []
+        },
+        {
+          "id": "t1s2-b011",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 148,
+          "charEnd": 155,
+          "answer": "profits",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "audio": "audio/t1s2/012.mp3",
+      "start": 200.99,
+      "end": 203.79,
+      "text": "Second, workers are not paid the full value of their labor.",
+      "blanks": []
+    },
+    {
+      "index": 13,
+      "audio": "audio/t1s2/013.mp3",
+      "start": 204.85,
+      "end": 212.23,
+      "text": "Real wages have not kept pace with productivity, driving economic inequality and a decline in labor's share of income.",
+      "blanks": [
+        {
+          "id": "t1s2-b012",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 20,
+          "charEnd": 29,
+          "answer": "kept pace",
+          "accepted": []
+        },
+        {
+          "id": "t1s2-b013",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 35,
+          "charEnd": 47,
+          "answer": "productivity",
+          "accepted": []
+        },
+        {
+          "id": "t1s2-b014",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 57,
+          "charEnd": 76,
+          "answer": "economic inequality",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "audio": "audio/t1s2/014.mp3",
+      "start": 213.67,
+      "end": 215.67,
+      "text": "Third, people are time poor.",
+      "blanks": []
+    },
+    {
+      "index": 15,
+      "audio": "audio/t1s2/015.mp3",
+      "start": 216.29,
+      "end": 224.89,
+      "text": "In the U.S., full time employees work an average of 8.72 hours per day despite productivity increases.",
+      "blanks": []
+    },
+    {
+      "index": 16,
+      "audio": "audio/t1s2/016.mp3",
+      "start": 225.61,
+      "end": 233.45,
+      "text": "Long working hours contribute to the feeling of \"time poverty\", which has an adverse effect on psychological well-being.",
+      "blanks": [
+        {
+          "id": "t1s2-b015",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 19,
+          "charEnd": 32,
+          "answer": "contribute to",
+          "accepted": []
+        },
+        {
+          "id": "t1s2-b016",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 77,
+          "charEnd": 91,
+          "answer": "adverse effect",
+          "accepted": []
+        },
+        {
+          "id": "t1s2-b017",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 95,
+          "charEnd": 119,
+          "answer": "psychological well-being",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "audio": "audio/t1s2/017.mp3",
+      "start": 235.05,
+      "end": 239.07,
+      "text": "Fourth, automation puts jobs and wages at risk.",
+      "blanks": []
+    },
+    {
+      "index": 18,
+      "audio": "audio/t1s2/018.mp3",
+      "start": 239.79,
+      "end": 243.83,
+      "text": "Technological innovation could in theory liberate people from the 40-hour work week.",
+      "blanks": []
+    },
+    {
+      "index": 19,
+      "audio": "audio/t1s2/019.mp3",
+      "start": 244.69,
+      "end": 253.79,
+      "text": "But unless changes are made to the structure of work, automation will simply exert downward pressure on wages and further diminish work opportunities.",
+      "blanks": [
+        {
+          "id": "t1s2-b018",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 83,
+          "charEnd": 100,
+          "answer": "downward pressure",
+          "accepted": []
+        },
+        {
+          "id": "t1s2-b019",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 131,
+          "charEnd": 149,
+          "answer": "work opportunities",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "audio": "audio/t1s2/020.mp3",
+      "start": 255.07,
+      "end": 258.45,
+      "text": "So, what can be done to alleviate these problems?",
+      "blanks": []
+    },
+    {
+      "index": 21,
+      "audio": "audio/t1s2/021.mp3",
+      "start": 259.31,
+      "end": 262.93,
+      "text": "There are competing visions of the best way to arrive at a solution.",
+      "blanks": []
+    },
+    {
+      "index": 22,
+      "audio": "audio/t1s2/022.mp3",
+      "start": 264.27,
+      "end": 267.31,
+      "text": "One vision is what's known as the \"post-work\" position.",
+      "blanks": []
+    },
+    {
+      "index": 23,
+      "audio": "audio/t1s2/023.mp3",
+      "start": 268.13,
+      "end": 275.77,
+      "text": "The post-work theorists believe that work should not hold a central position in our lives or take up so much of our time.",
+      "blanks": [
+        {
+          "id": "t1s2-b020",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 60,
+          "charEnd": 76,
+          "answer": "central position",
+          "accepted": []
+        },
+        {
+          "id": "t1s2-b021",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 93,
+          "charEnd": 100,
+          "answer": "take up",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "audio": "audio/t1s2/024.mp3",
+      "start": 276.39,
+      "end": 287.65,
+      "text": "They assert that although doing some work might be necessary, meaning, purpose and social value reside in the communities and relationships built and sustained outside of the workplace.",
+      "blanks": [
+        {
+          "id": "t1s2-b022",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 83,
+          "charEnd": 95,
+          "answer": "social value",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "audio": "audio/t1s2/025.mp3",
+      "start": 287.59,
+      "end": 292.01,
+      "text": "Thus, life should be seen as an end in itself.",
+      "blanks": [
+        {
+          "id": "t1s2-b023",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 32,
+          "charEnd": 45,
+          "answer": "end in itself",
+          "accepted": []
+        }
+      ]
+    }
+  ]
+}

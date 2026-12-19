@@ -1,0 +1,298 @@
+{
+  "id": "cam17-t1-p2-q11-20",
+  "bookId": "cam17",
+  "bookNumber": 17,
+  "test": 1,
+  "part": 2,
+  "firstQuestion": 11,
+  "lastQuestion": 20,
+  "audio": "cam17/audio/cam17-t1-p2.mp3",
+  "durationSec": 413.44,
+  "blocks": [
+    {
+      "kind": "choice",
+      "firstQuestion": 11,
+      "lastQuestion": 14,
+      "instruction": "Choose the correct letter, A, B or C.",
+      "questions": [
+        {
+          "numbers": [
+            11
+          ],
+          "selectCount": 1,
+          "prompt": "What is the maximum number of people who can stand on each side of the boat?",
+          "options": [
+            {
+              "key": "A",
+              "text": "9"
+            },
+            {
+              "key": "B",
+              "text": "15"
+            },
+            {
+              "key": "C",
+              "text": "18"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 88.91,
+          "clipEnd": 99.61,
+          "transcript": "if there are more than nine people on either side of the boat, we'll move some of you over, otherwise all eighteen of us will end up in the sea",
+          "trapDetail": "18 total on boat (distractor C); maximum on each side is '9' (A).",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            12
+          ],
+          "selectCount": 1,
+          "prompt": "What colour are the tour boats?",
+          "options": [
+            {
+              "key": "A",
+              "text": "dark red"
+            },
+            {
+              "key": "B",
+              "text": "jet black"
+            },
+            {
+              "key": "C",
+              "text": "light green"
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 100.2,
+          "clipEnd": 115.92,
+          "transcript": "used to be jet black, but our new ones now have these comfortable dark red seats and a light-green exterior",
+          "trapDetail": "Jet black is old (distractor B); seats are red (A); boat exterior is 'light green' (C).",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            13
+          ],
+          "selectCount": 1,
+          "prompt": "Which lunchbox is suitable for someone who doesn't eat meat or fish?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Lunchbox 1"
+            },
+            {
+              "key": "B",
+              "text": "Lunchbox 2"
+            },
+            {
+              "key": "C",
+              "text": "Lunchbox 3"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 130.6,
+          "clipEnd": 140.48,
+          "transcript": "Lunchbox 2 contains a cheddar cheese roll and Lunchbox 3 is salad-based and also contains eggs and tuna",
+          "trapDetail": "Lunchbox 3 has tuna/fish (distractor); vegetarian is Lunchbox 2 (B).",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            14
+          ],
+          "selectCount": 1,
+          "prompt": "What should people do with their litter?",
+          "options": [
+            {
+              "key": "A",
+              "text": "take it home"
+            },
+            {
+              "key": "B",
+              "text": "hand it to a member of staff"
+            },
+            {
+              "key": "C",
+              "text": "put it in the bins provided on the boat"
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 151.21,
+          "clipEnd": 168.37,
+          "transcript": "myself or Ray, our other guide, will collect it from you after lunch and put it all in a large plastic sack",
+          "trapDetail": "'guide will collect it from you' = 'hand it to a member of staff' (B).",
+          "distractors": []
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "firstQuestion": 15,
+      "lastQuestion": 20,
+      "instruction": "Choose TWO letters, A–E.",
+      "questions": [
+        {
+          "numbers": [
+            15,
+            16
+          ],
+          "selectCount": 2,
+          "prompt": "Which TWO features of the lighthouse does Lou mention?",
+          "options": [
+            {
+              "key": "A",
+              "text": "why it was built"
+            },
+            {
+              "key": "B",
+              "text": "who built it"
+            },
+            {
+              "key": "C",
+              "text": "how long it took to build"
+            },
+            {
+              "key": "D",
+              "text": "who staffed it"
+            },
+            {
+              "key": "E",
+              "text": "what it was built with"
+            }
+          ],
+          "answers": [
+            "A",
+            "D"
+          ],
+          "clipStart": 231.96,
+          "clipEnd": 277.09,
+          "transcript": "built in 1838 to protect sailors as a number of shipwrecks had led to significant loss of life [A] ... workers were mainly prison convicts until ordinary families took over [D]",
+          "trapDetail": "'protect sailors after shipwrecks' = why built (A); 'convicts and families staffed it' = who staffed it (D).",
+          "distractors": [],
+          "clips": [
+            {
+              "label": "答案 A",
+              "start": 231.96,
+              "end": 240.28
+            },
+            {
+              "label": "答案 D",
+              "start": 266.67,
+              "end": 277.09
+            }
+          ]
+        },
+        {
+          "numbers": [
+            17,
+            18
+          ],
+          "selectCount": 2,
+          "prompt": "Which TWO types of creature might come close to the boat?",
+          "options": [
+            {
+              "key": "A",
+              "text": "sea eagles"
+            },
+            {
+              "key": "B",
+              "text": "fur seals"
+            },
+            {
+              "key": "C",
+              "text": "dolphins"
+            },
+            {
+              "key": "D",
+              "text": "whales"
+            },
+            {
+              "key": "E",
+              "text": "penguins"
+            }
+          ],
+          "answers": [
+            "B",
+            "C"
+          ],
+          "clipStart": 299.31,
+          "clipEnd": 330.08,
+          "transcript": "fur seals... pops up right in front of you [B] ... Dolphins, on the other hand, can sometimes approach on their own [C]",
+          "trapDetail": "'fur seals pop up right in front' (B); 'dolphins approach and ride waves' (C).",
+          "distractors": [],
+          "clips": [
+            {
+              "label": "答案 B",
+              "start": 299.31,
+              "end": 313.93
+            },
+            {
+              "label": "答案 C",
+              "start": 322.16,
+              "end": 330.08
+            }
+          ]
+        },
+        {
+          "numbers": [
+            19,
+            20
+          ],
+          "selectCount": 2,
+          "prompt": "Which TWO points does Lou make about the caves?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Only large tourist boats can visit them."
+            },
+            {
+              "key": "B",
+              "text": "The entrances to them are often blocked."
+            },
+            {
+              "key": "C",
+              "text": "It is too dangerous for individuals to go near them."
+            },
+            {
+              "key": "D",
+              "text": "Someone will explain what is inside them."
+            },
+            {
+              "key": "E",
+              "text": "They cannot be reached on foot."
+            }
+          ],
+          "answers": [
+            "D",
+            "E"
+          ],
+          "clipStart": 342.97,
+          "clipEnd": 373.33,
+          "transcript": "can only be approached by sea [E] ... at that point we'll talk to you about what lies beyond [D]",
+          "trapDetail": "'only approached by sea' = cannot be reached on foot (E); 'talk to you about what lies beyond' = explain what is inside (D).",
+          "distractors": [],
+          "clips": [
+            {
+              "label": "答案 E",
+              "start": 342.97,
+              "end": 358.33
+            },
+            {
+              "label": "答案 D",
+              "start": 358.45,
+              "end": 373.33
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

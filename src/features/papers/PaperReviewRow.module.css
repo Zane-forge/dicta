@@ -1,0 +1,113 @@
+.item {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+  padding: var(--space-md) var(--space-sm);
+  border-bottom: var(--glass-rule) solid var(--home-divider);
+}
+
+.item:last-child {
+  border-bottom: none;
+}
+
+.head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-md);
+}
+
+.promptWrap {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-sm);
+}
+
+.num {
+  flex: none;
+  min-width: 2.2ch;
+  font-size: var(--font-meta);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+
+.correctNum {
+  color: var(--status-correct);
+}
+
+.wrongNum {
+  color: var(--status-wrong);
+}
+
+.prompt {
+  margin: 0;
+  flex: 1;
+  min-width: 0;
+  font-size: var(--font-body);
+  line-height: 1.65;
+  color: var(--text-primary);
+}
+
+.goodBlank {
+  display: inline;
+  padding-inline: var(--blank-pad-x);
+  margin-inline: var(--space-xs);
+  font-weight: 600;
+  color: var(--status-correct);
+  border-bottom: var(--blank-rule-strong) solid var(--blank-line-correct);
+}
+
+.badBlank {
+  display: inline;
+  padding-inline: var(--blank-pad-x);
+  margin-inline: var(--space-xs);
+  color: var(--status-wrong);
+  text-decoration: line-through;
+  text-decoration-color: var(--blank-line-wrong);
+}
+
+.answerInline {
+  display: inline;
+  padding-inline: var(--blank-pad-x);
+  margin-right: var(--space-xs);
+  font-weight: 600;
+  color: var(--status-correct);
+  border-bottom: var(--blank-rule) solid var(--blank-line-correct);
+}
+
+.controls {
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: var(--space-xs);
+}
+
+.details {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+  padding-left: calc(2.2ch + var(--space-sm));
+}
+
+.meta {
+  margin: 0;
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-sm);
+  font-size: var(--font-meta);
+  line-height: 1.5;
+  color: var(--text-secondary);
+}
+
+.label {
+  flex: none;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.quote {
+  color: var(--text-primary);
+}

@@ -1,0 +1,420 @@
+{
+  "id": "cet4y202512-t1-p2-q8-15",
+  "bookId": "cet4y202512",
+  "bookNumber": 202512,
+  "exam": "cet4",
+  "year": 2025,
+  "month": 12,
+  "variant": 1,
+  "materialType": "conversation",
+  "test": 1,
+  "part": 2,
+  "firstQuestion": 8,
+  "lastQuestion": 15,
+  "audio": "cet4y202512/audio/cet4y202512-t1-p2.mp3",
+  "durationSec": 362.51,
+  "blocks": [
+    {
+      "kind": "choice",
+      "firstQuestion": 8,
+      "lastQuestion": 11,
+      "instruction": "Conversation 1 · Questions 8–11",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 0,
+        "end": 176.31
+      },
+      "questions": [
+        {
+          "numbers": [
+            8
+          ],
+          "selectCount": 1,
+          "prompt": "What does the man request the woman to do?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Return the handbook to him."
+            },
+            {
+              "key": "B",
+              "text": "Make a vegetable dish."
+            },
+            {
+              "key": "C",
+              "text": "Pass a book to him."
+            },
+            {
+              "key": "D",
+              "text": "Meet his sister's boyfriend."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 2.7,
+          "clipEnd": 5.39,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 2.7,
+              "end": 5.39
+            }
+          ],
+          "transcript": "Can you please hand me that book over there?",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202512",
+              "sectionId": "t1s2",
+              "sentenceIndex": 0
+            }
+          ]
+        },
+        {
+          "numbers": [
+            9
+          ],
+          "selectCount": 1,
+          "prompt": "What does the woman say about eating vegetables only?",
+          "options": [
+            {
+              "key": "A",
+              "text": "It doesn't seem to be a balanced diet."
+            },
+            {
+              "key": "B",
+              "text": "It would reduce one's protein intake."
+            },
+            {
+              "key": "C",
+              "text": "It would do harm to one's muscles."
+            },
+            {
+              "key": "D",
+              "text": "It doesn't sound practical for her."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 12.28,
+          "clipEnd": 20.65,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 12.28,
+              "end": 20.65
+            }
+          ],
+          "transcript": "That doesn't sound like a very balanced diet.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202512",
+              "sectionId": "t1s2",
+              "sentenceIndex": 5
+            }
+          ]
+        },
+        {
+          "numbers": [
+            10
+          ],
+          "selectCount": 1,
+          "prompt": "Why does the boyfriend of the man's sister choose to be a vegetarian?",
+          "options": [
+            {
+              "key": "A",
+              "text": "To improve his health."
+            },
+            {
+              "key": "B",
+              "text": "To protect animal rights."
+            },
+            {
+              "key": "C",
+              "text": "To follow a trendy lifestyle."
+            },
+            {
+              "key": "D",
+              "text": "To stick to his religious belief."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 44.28,
+          "clipEnd": 53.41,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 44.28,
+              "end": 53.41
+            }
+          ],
+          "transcript": "He's always been very sensitive and sympathizes with animals.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202512",
+              "sectionId": "t1s2",
+              "sentenceIndex": 15
+            }
+          ]
+        },
+        {
+          "numbers": [
+            11
+          ],
+          "selectCount": 1,
+          "prompt": "On what point does the man agree with the woman at the end of the conversation?",
+          "options": [
+            {
+              "key": "A",
+              "text": "The torture and distress dolphins suffer in parks."
+            },
+            {
+              "key": "B",
+              "text": "The necessity of having zoos and eating meat."
+            },
+            {
+              "key": "C",
+              "text": "The gloomy environments animals are kept in."
+            },
+            {
+              "key": "D",
+              "text": "The urgency of joining an animal rights group."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 63.36,
+          "clipEnd": 82.47,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 63.36,
+              "end": 82.47
+            }
+          ],
+          "transcript": "Besides, I don't think I could ever give up a good hot dog at a baseball game.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202512",
+              "sectionId": "t1s2",
+              "sentenceIndex": 20
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "firstQuestion": 12,
+      "lastQuestion": 15,
+      "instruction": "Conversation 2 · Questions 12–15",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 176.31,
+        "end": 362.51
+      },
+      "questions": [
+        {
+          "numbers": [
+            12
+          ],
+          "selectCount": 1,
+          "prompt": "What part of the TV program does the man say was interesting?",
+          "options": [
+            {
+              "key": "A",
+              "text": "The part about getting over jetlag."
+            },
+            {
+              "key": "B",
+              "text": "The part about air travel in the past."
+            },
+            {
+              "key": "C",
+              "text": "The part about not eating on board the plane."
+            },
+            {
+              "key": "D",
+              "text": "The part about avoiding sleeping on the plane."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 182.88,
+          "clipEnd": 186.19,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 182.88,
+              "end": 186.19
+            }
+          ],
+          "transcript": "The part about overcoming jetlag was interesting.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202512",
+              "sectionId": "t1s2",
+              "sentenceIndex": 25
+            }
+          ]
+        },
+        {
+          "numbers": [
+            13
+          ],
+          "selectCount": 1,
+          "prompt": "What does the man say he will do next time he flies a long distance?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Take a nap to adjust to a new time zone."
+            },
+            {
+              "key": "B",
+              "text": "Have meals as usual to stay away from hunger."
+            },
+            {
+              "key": "C",
+              "text": "Concentrate on reading articles recommended by experts."
+            },
+            {
+              "key": "D",
+              "text": "Try following the advice given by the expert on the show."
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "clipStart": 199.9,
+          "clipEnd": 216.27,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 199.9,
+              "end": 216.27
+            }
+          ],
+          "transcript": "Well, the expert on the show did cite research supporting her recommendations, so I guess I'll give it a try next time I fly a long distance.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202512",
+              "sectionId": "t1s2",
+              "sentenceIndex": 29
+            }
+          ]
+        },
+        {
+          "numbers": [
+            14
+          ],
+          "selectCount": 1,
+          "prompt": "Why does the woman think she is lucky?",
+          "options": [
+            {
+              "key": "A",
+              "text": "She does not have any problem flying."
+            },
+            {
+              "key": "B",
+              "text": "She can spend a lot of time vacationing."
+            },
+            {
+              "key": "C",
+              "text": "She does not have to worry about jetlag."
+            },
+            {
+              "key": "D",
+              "text": "She has been well treated when traveling."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 217.28,
+          "clipEnd": 233.75,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 217.28,
+              "end": 233.75
+            }
+          ],
+          "transcript": "Well, she did say that jetlag often becomes more of a problem after 40, so I guess I'm lucky that I can still adjust to different time zones well.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202512",
+              "sectionId": "t1s2",
+              "sentenceIndex": 31
+            }
+          ]
+        },
+        {
+          "numbers": [
+            15
+          ],
+          "selectCount": 1,
+          "prompt": "Why does the woman think the problem of being afraid to fly deserves attention?",
+          "options": [
+            {
+              "key": "A",
+              "text": "It has caused heavy losses to many airlines."
+            },
+            {
+              "key": "B",
+              "text": "It impacts female travelers more seriously."
+            },
+            {
+              "key": "C",
+              "text": "It has long been ignored by many experts."
+            },
+            {
+              "key": "D",
+              "text": "It affects twenty-five percent of people."
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "clipStart": 265.02,
+          "clipEnd": 274.61,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 265.02,
+              "end": 274.61
+            }
+          ],
+          "transcript": "Actually, it was a quarter of people, so the problem really is widespread and deserves attention.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202512",
+              "sectionId": "t1s2",
+              "sentenceIndex": 40
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

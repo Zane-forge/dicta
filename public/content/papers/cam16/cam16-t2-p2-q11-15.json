@@ -1,0 +1,166 @@
+{
+  "id": "cam16-t2-p2-q11-15",
+  "bookId": "cam16",
+  "bookNumber": 16,
+  "test": 2,
+  "part": 2,
+  "firstQuestion": 11,
+  "lastQuestion": 15,
+  "audio": "cam16/audio/cam16-t2-p2.mp3",
+  "durationSec": 464.2,
+  "blocks": [
+    {
+      "kind": "choice",
+      "firstQuestion": 11,
+      "lastQuestion": 15,
+      "instruction": "Choose the correct letter, A, B or C.",
+      "questions": [
+        {
+          "numbers": [
+            11
+          ],
+          "selectCount": 1,
+          "prompt": "Dartfield House school used to be",
+          "options": [
+            {
+              "key": "A",
+              "text": "a tourist information centre."
+            },
+            {
+              "key": "B",
+              "text": "a private home."
+            },
+            {
+              "key": "C",
+              "text": "a local council building."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 87.41,
+          "clipEnd": 92.43,
+          "transcript": "sell it to the local council, who turned it into offices",
+          "trapDetail": "'local council offices' = 'a local council building' (C).",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            12
+          ],
+          "selectCount": 1,
+          "prompt": "What is planned with regard to the lower school?",
+          "options": [
+            {
+              "key": "A",
+              "text": "All buildings on the main site will be improved."
+            },
+            {
+              "key": "B",
+              "text": "The lower school site will be used for new homes."
+            },
+            {
+              "key": "C",
+              "text": "Additional school buildings will be constructed on the lower school site."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 131.45,
+          "clipEnd": 136.41,
+          "transcript": "Developers will construct houses on the existing lower school site",
+          "trapDetail": "'construct houses on site' = 'used for new homes' (B).",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            13
+          ],
+          "selectCount": 1,
+          "prompt": "The catering has been changed because of",
+          "options": [
+            {
+              "key": "A",
+              "text": "long queuing times."
+            },
+            {
+              "key": "B",
+              "text": "changes to the school timetable."
+            },
+            {
+              "key": "C",
+              "text": "dissatisfaction with the menus."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 160.99,
+          "clipEnd": 168.49,
+          "transcript": "most pupils have to wait a considerable time to be served",
+          "trapDetail": "'wait considerable time to be served' = 'long queuing times' (A).",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            14
+          ],
+          "selectCount": 1,
+          "prompt": "Parents are asked to",
+          "options": [
+            {
+              "key": "A",
+              "text": "help their children to decide in advance which serving point to use."
+            },
+            {
+              "key": "B",
+              "text": "make sure their children have enough money for food."
+            },
+            {
+              "key": "C",
+              "text": "advise their children on healthy food to eat."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 190.16,
+          "clipEnd": 205.08,
+          "transcript": "discuss with your children each morning which type of food they want to eat that day",
+          "trapDetail": "'discuss each morning which food they want' = 'decide in advance which serving point to use' (A).",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            15
+          ],
+          "selectCount": 1,
+          "prompt": "What does the speaker say about the existing canteen?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Food will still be served there."
+            },
+            {
+              "key": "B",
+              "text": "Only staff will have access to it."
+            },
+            {
+              "key": "C",
+              "text": "Pupils can take their food into it."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 223.68,
+          "clipEnd": 231.76,
+          "transcript": "pupils can eat food from the Food Hall or lunch they've brought from home",
+          "trapDetail": "'eat food from Food Hall or home inside canteen' = 'take food into it' (C).",
+          "distractors": []
+        }
+      ]
+    }
+  ]
+}

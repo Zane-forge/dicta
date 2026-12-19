@@ -1,0 +1,210 @@
+{
+  "id": "cam19-t1-p1-q1-10",
+  "bookId": "cam19",
+  "bookNumber": 19,
+  "test": 1,
+  "part": 1,
+  "firstQuestion": 1,
+  "lastQuestion": 10,
+  "audio": "cam19/audio/cam19-t1-p1.mp3",
+  "durationSec": 472.63,
+  "blocks": [
+    {
+      "kind": "completion",
+      "firstQuestion": 1,
+      "lastQuestion": 10,
+      "instruction": "ONE WORD AND/OR A NUMBER",
+      "sections": [
+        {
+          "heading": "The park",
+          "questions": [
+            {
+              "number": 1,
+              "before": "Area: ",
+              "after": " hectares",
+              "answer": "69",
+              "accepted": [],
+              "clipStart": 130.93,
+              "clipEnd": 137.57,
+              "transcript": "Altogether the park covers 170 acres, that's 69 hectares",
+              "trapDetail": "Speaker mentions 170 acres first (distractor), followed by 69 hectares.",
+              "distractors": [
+                "170"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Wetland",
+          "questions": [
+            {
+              "number": 2,
+              "before": "lakes, ponds and a ",
+              "after": "",
+              "answer": "stream",
+              "accepted": [],
+              "clipStart": 169.01,
+              "clipEnd": 176.13,
+              "transcript": "There are also several smaller ones, ponds and a stream that flows through the park",
+              "trapDetail": "'ponds and a stream' satisfies 'lakes, ponds and a [stream]'.",
+              "distractors": [
+                "gravel pits",
+                "lakes",
+                "ponds"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Science",
+          "questions": [
+            {
+              "number": 3,
+              "before": "Children look at ",
+              "after": " about plants, etc.",
+              "answer": "data",
+              "accepted": [],
+              "clipStart": 218.19,
+              "clipEnd": 223.21,
+              "transcript": "They also collect and analyse data about the things they see",
+              "trapDetail": "'collect and analyse data' = 'look at data'.",
+              "distractors": [
+                "trees",
+                "insects"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Geography",
+          "questions": [
+            {
+              "number": 4,
+              "before": "includes learning to use a ",
+              "after": " and compass",
+              "answer": "map",
+              "accepted": [],
+              "clipStart": 226.95,
+              "clipEnd": 235.69,
+              "transcript": "learn and practice reading a map and using a compass to navigate",
+              "trapDetail": "'reading a map and using a compass' -> 'use a map and compass'.",
+              "distractors": [
+                "compass"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Leisure and tourism",
+          "questions": [
+            {
+              "number": 5,
+              "before": "mostly concentrates on the park’s ",
+              "after": "",
+              "answer": "visitors",
+              "accepted": [],
+              "clipStart": 250.21,
+              "clipEnd": 254.33,
+              "transcript": "That focuses on your visitors, I would imagine",
+              "trapDetail": "'focuses on your visitors' = 'concentrates on the park's visitors'.",
+              "distractors": [
+                "park"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Music",
+          "questions": [
+            {
+              "number": 6,
+              "before": "Children make ",
+              "after": " with natural materials, and experiment with rhythm and speed",
+              "answer": "sounds",
+              "accepted": [],
+              "clipStart": 267.93,
+              "clipEnd": 275.73,
+              "transcript": "children experiment with natural materials to create sounds and explore rhythm and tempo",
+              "trapDetail": "'create sounds' = 'make sounds'.",
+              "distractors": [
+                "rhythm",
+                "tempo"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Benefits",
+          "questions": [
+            {
+              "number": 7,
+              "before": "They give children a feeling of ",
+              "after": " that they may not have elsewhere",
+              "answer": "freedom",
+              "accepted": [],
+              "clipStart": 329.27,
+              "clipEnd": 335.73,
+              "transcript": "they get a sense of freedom that might not be a normal part of their lives",
+              "trapDetail": "'sense of freedom' = 'feeling of freedom'.",
+              "distractors": [
+                "lives"
+              ]
+            },
+            {
+              "number": 8,
+              "before": "Children learn new ",
+              "after": " and gain self-confidence",
+              "answer": "skills",
+              "accepted": [],
+              "clipStart": 336.97,
+              "clipEnd": 344.99,
+              "transcript": "they didn't know they could do, and they develop new skills",
+              "trapDetail": "'develop new skills' = 'learn new skills'.",
+              "distractors": [
+                "self-confidence"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Cost per child",
+          "questions": [
+            {
+              "number": 9,
+              "before": "£ ",
+              "after": "",
+              "answer": "4.95",
+              "accepted": [],
+              "clipStart": 362.68,
+              "clipEnd": 371.06,
+              "transcript": "If there are over 30, it costs £4.95 for each child who attends on the day",
+              "trapDetail": "30 is child group minimum (distractor); price is '£4.95'.",
+              "distractors": [
+                "30"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": null,
+          "questions": [
+            {
+              "number": 10,
+              "before": "Adults, such as ",
+              "after": ", free",
+              "answer": "leaders",
+              "accepted": [],
+              "clipStart": 378.85,
+              "clipEnd": 384.81,
+              "transcript": "There's no charge for leaders and other adults",
+              "trapDetail": "'no charge for leaders' = 'leaders free'.",
+              "distractors": [
+                "adults"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

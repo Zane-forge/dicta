@@ -1,0 +1,801 @@
+{
+  "id": "t3s1",
+  "test": 3,
+  "section": 1,
+  "title": "Where to go",
+  "sentences": [
+    {
+      "index": 0,
+      "audio": "audio/t3s1/000.mp3",
+      "start": 92.89,
+      "end": 96.29,
+      "text": "Hi Shannon – how are you settling into your new flat?",
+      "blanks": [
+        {
+          "id": "t3s1-b001",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 25,
+          "charEnd": 38,
+          "answer": "settling into",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "audio": "audio/t3s1/001.mp3",
+      "start": 96.83,
+      "end": 98.13,
+      "text": "Really well, thanks.",
+      "blanks": []
+    },
+    {
+      "index": 2,
+      "audio": "audio/t3s1/002.mp3",
+      "start": 98.43,
+      "end": 99.85,
+      "text": "You look like you're going shopping.",
+      "blanks": []
+    },
+    {
+      "index": 3,
+      "audio": "audio/t3s1/003.mp3",
+      "start": 100.41,
+      "end": 106.71,
+      "text": "Yes, I am. My cousins are coming to stay for a couple of days, and I have to cook for them.",
+      "blanks": []
+    },
+    {
+      "index": 4,
+      "audio": "audio/t3s1/004.mp3",
+      "start": 106.99,
+      "end": 113.57,
+      "text": "Well, there are plenty of places to buy food in Kite Place – it's the area by the harbour.",
+      "blanks": [
+        {
+          "id": "t3s1-b002",
+          "kind": "keypoint",
+          "questionNo": 1,
+          "charStart": 82,
+          "charEnd": 89,
+          "answer": "harbour",
+          "accepted": [
+            "harbor"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "audio": "audio/t3s1/005.mp3",
+      "start": 114.15,
+      "end": 118.39,
+      "text": "Oh. OK, I'll find that on the map. Thanks.",
+      "blanks": []
+    },
+    {
+      "index": 6,
+      "audio": "audio/t3s1/006.mp3",
+      "start": 118.95,
+      "end": 121.07,
+      "text": "What sort of food do you need to get?",
+      "blanks": []
+    },
+    {
+      "index": 7,
+      "audio": "audio/t3s1/007.mp3",
+      "start": 121.45,
+      "end": 125.09,
+      "text": "Well, neither of them eats meat but they both like fish.",
+      "blanks": []
+    },
+    {
+      "index": 8,
+      "audio": "audio/t3s1/008.mp3",
+      "start": 125.69,
+      "end": 128.45,
+      "text": "Well, there's a really good fish market there.",
+      "blanks": [
+        {
+          "id": "t3s1-b003",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 28,
+          "charEnd": 39,
+          "answer": "fish market",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "audio": "audio/t3s1/009.mp3",
+      "start": 128.67,
+      "end": 131.55,
+      "text": "Oh great – where is it exactly?",
+      "blanks": []
+    },
+    {
+      "index": 10,
+      "audio": "audio/t3s1/010.mp3",
+      "start": 131.55,
+      "end": 139.24,
+      "text": "It's at the far end of Kite Place, so you have to go over the bridge and then it's on the right.",
+      "blanks": [
+        {
+          "id": "t3s1-b004",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 12,
+          "charEnd": 19,
+          "answer": "far end",
+          "accepted": []
+        },
+        {
+          "id": "t3s1-b005",
+          "kind": "keypoint",
+          "questionNo": 2,
+          "charStart": 62,
+          "charEnd": 68,
+          "answer": "bridge",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "audio": "audio/t3s1/011.mp3",
+      "start": 139.24,
+      "end": 142.51,
+      "text": "OK – is it open all day?",
+      "blanks": [
+        {
+          "id": "t3s1-b006",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 11,
+          "charEnd": 23,
+          "answer": "open all day",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "audio": "audio/t3s1/012.mp3",
+      "start": 142.51,
+      "end": 149.96,
+      "text": "It doesn't close until four, but I'd recommend going earlier than that – it does run out of some things.",
+      "blanks": [
+        {
+          "id": "t3s1-b007",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 37,
+          "charEnd": 46,
+          "answer": "recommend",
+          "accepted": []
+        },
+        {
+          "id": "t3s1-b008",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 81,
+          "charEnd": 91,
+          "answer": "run out of",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "audio": "audio/t3s1/013.mp3",
+      "start": 150.32,
+      "end": 151.96,
+      "text": "Oh, I don't want that to happen.",
+      "blanks": []
+    },
+    {
+      "index": 14,
+      "audio": "audio/t3s1/014.mp3",
+      "start": 152.32,
+      "end": 159.66,
+      "text": "As long as you get there by 3.30. you should be fine. It's only 11 now, so plenty of time.",
+      "blanks": [
+        {
+          "id": "t3s1-b009",
+          "kind": "keypoint",
+          "questionNo": 3,
+          "charStart": 28,
+          "charEnd": 32,
+          "answer": "3.30",
+          "accepted": [
+            "3:30",
+            "three thirty",
+            "half past three"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "audio": "audio/t3s1/015.mp3",
+      "start": 159.84,
+      "end": 160.43,
+      "text": "Right.",
+      "blanks": []
+    },
+    {
+      "index": 16,
+      "audio": "audio/t3s1/016.mp3",
+      "start": 160.43,
+      "end": 163.12,
+      "text": "Do you need to buy vegetables too?",
+      "blanks": [
+        {
+          "id": "t3s1-b010",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 19,
+          "charEnd": 29,
+          "answer": "vegetables",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "audio": "audio/t3s1/017.mp3",
+      "start": 163.56,
+      "end": 168.29,
+      "text": "I do, and I want to avoid all the plastic packaging in the supermarket!",
+      "blanks": [
+        {
+          "id": "t3s1-b011",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 34,
+          "charEnd": 51,
+          "answer": "plastic packaging",
+          "accepted": []
+        },
+        {
+          "id": "t3s1-b012",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 59,
+          "charEnd": 70,
+          "answer": "supermarket",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "audio": "audio/t3s1/018.mp3",
+      "start": 168.29,
+      "end": 178.59,
+      "text": "Well, there's a really nice organic shop there. Now what's it called … it's the name of a flower. I know, it's ' Rose '.",
+      "blanks": [
+        {
+          "id": "t3s1-b013",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 28,
+          "charEnd": 40,
+          "answer": "organic shop",
+          "accepted": []
+        },
+        {
+          "id": "t3s1-b014",
+          "kind": "keypoint",
+          "questionNo": 4,
+          "charStart": 113,
+          "charEnd": 117,
+          "answer": "Rose",
+          "accepted": [
+            "rose"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "audio": "audio/t3s1/019.mp3",
+      "start": 178.59,
+      "end": 179.78,
+      "text": "That's a nice name.",
+      "blanks": []
+    },
+    {
+      "index": 20,
+      "audio": "audio/t3s1/020.mp3",
+      "start": 180.02,
+      "end": 183.82,
+      "text": "Yeah – it sells vegetables and quite a lot of other stuff.",
+      "blanks": []
+    },
+    {
+      "index": 21,
+      "audio": "audio/t3s1/021.mp3",
+      "start": 184.1,
+      "end": 184.9,
+      "text": "And where's that?",
+      "blanks": []
+    },
+    {
+      "index": 22,
+      "audio": "audio/t3s1/022.mp3",
+      "start": 185.34,
+      "end": 192.93,
+      "text": "Well, as you reach the market, you'll see a big grey building on your left – I think it used to be a warehouse.",
+      "blanks": [
+        {
+          "id": "t3s1-b015",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 101,
+          "charEnd": 110,
+          "answer": "warehouse",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "audio": "audio/t3s1/023.mp3",
+      "start": 192.93,
+      "end": 202.72,
+      "text": "Anyway, now it's a restaurant upstairs, but the ground floor has two shops either side of the entrance and it's the one on the left.",
+      "blanks": [
+        {
+          "id": "t3s1-b016",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 48,
+          "charEnd": 60,
+          "answer": "ground floor",
+          "accepted": []
+        },
+        {
+          "id": "t3s1-b017",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 94,
+          "charEnd": 102,
+          "answer": "entrance",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "audio": "audio/t3s1/024.mp3",
+      "start": 203.24,
+      "end": 204.3,
+      "text": "That's easy enough.",
+      "blanks": []
+    },
+    {
+      "index": 25,
+      "audio": "audio/t3s1/025.mp3",
+      "start": 204.7,
+      "end": 210.84,
+      "text": "You can't miss it – there's also a big sign on the pavement so you can look for that.",
+      "blanks": [
+        {
+          "id": "t3s1-b018",
+          "kind": "keypoint",
+          "questionNo": 5,
+          "charStart": 39,
+          "charEnd": 43,
+          "answer": "sign",
+          "accepted": []
+        },
+        {
+          "id": "t3s1-b019",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 51,
+          "charEnd": 59,
+          "answer": "pavement",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "audio": "audio/t3s1/026.mp3",
+      "start": 211.32,
+      "end": 216.62,
+      "text": "Fine! I guess if I need anything else, I'll have to go to the supermarket.",
+      "blanks": []
+    },
+    {
+      "index": 27,
+      "audio": "audio/t3s1/027.mp3",
+      "start": 216.62,
+      "end": 229.3,
+      "text": "Yeah – you should be able to get everything you need, but there's a minibus that goes to the supermarket if you need it. It's purple and the number is 289.",
+      "blanks": [
+        {
+          "id": "t3s1-b020",
+          "kind": "keypoint",
+          "questionNo": 6,
+          "charStart": 126,
+          "charEnd": 132,
+          "answer": "purple",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "audio": "audio/t3s1/028.mp3",
+      "start": 229.3,
+      "end": 231.26,
+      "text": "Thanks, that's great.",
+      "blanks": []
+    },
+    {
+      "index": 29,
+      "audio": "audio/t3s1/029.mp3",
+      "start": 268.09,
+      "end": 275.27,
+      "text": "So what do you need to get at the fish market? The salmon is always very good and the shellfish.",
+      "blanks": [
+        {
+          "id": "t3s1-b021",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 51,
+          "charEnd": 57,
+          "answer": "salmon",
+          "accepted": []
+        },
+        {
+          "id": "t3s1-b022",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 86,
+          "charEnd": 95,
+          "answer": "shellfish",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "audio": "audio/t3s1/030.mp3",
+      "start": 275.27,
+      "end": 280.57,
+      "text": "I'm going to make a curry, I think, and I need about 12 prawns for that.",
+      "blanks": [
+        {
+          "id": "t3s1-b023",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 56,
+          "charEnd": 62,
+          "answer": "prawns",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "audio": "audio/t3s1/031.mp3",
+      "start": 281.01,
+      "end": 282.25,
+      "text": "They'll have plenty of those.",
+      "blanks": []
+    },
+    {
+      "index": 32,
+      "audio": "audio/t3s1/032.mp3",
+      "start": 282.57,
+      "end": 283.25,
+      "text": "OK.",
+      "blanks": []
+    },
+    {
+      "index": 33,
+      "audio": "audio/t3s1/033.mp3",
+      "start": 283.25,
+      "end": 285.85,
+      "text": "Have you ever tried samphire?",
+      "blanks": [
+        {
+          "id": "t3s1-b024",
+          "kind": "keypoint",
+          "questionNo": 7,
+          "charStart": 20,
+          "charEnd": 28,
+          "answer": "samphire",
+          "accepted": [
+            "Samphire"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 34,
+      "audio": "audio/t3s1/034.mp3",
+      "start": 285.85,
+      "end": 287.86,
+      "text": "No – what's that?",
+      "blanks": []
+    },
+    {
+      "index": 35,
+      "audio": "audio/t3s1/035.mp3",
+      "start": 287.86,
+      "end": 295.35,
+      "text": "It's a type of seaweed. I just ask for a handful and you fry it in butter. It's delicious!",
+      "blanks": [
+        {
+          "id": "t3s1-b025",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 15,
+          "charEnd": 22,
+          "answer": "seaweed",
+          "accepted": []
+        },
+        {
+          "id": "t3s1-b026",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 41,
+          "charEnd": 48,
+          "answer": "handful",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 36,
+      "audio": "audio/t3s1/036.mp3",
+      "start": 295.89,
+      "end": 299.49,
+      "text": "Oh, I might try that- how do you spell it?",
+      "blanks": []
+    },
+    {
+      "index": 37,
+      "audio": "audio/t3s1/037.mp3",
+      "start": 300.03,
+      "end": 309.12,
+      "text": "It's S-A-M-P-H-l-R-E.",
+      "blanks": []
+    },
+    {
+      "index": 38,
+      "audio": "audio/t3s1/038.mp3",
+      "start": 309.58,
+      "end": 312.56,
+      "text": "Great – it's always good to try something different.",
+      "blanks": []
+    },
+    {
+      "index": 39,
+      "audio": "audio/t3s1/039.mp3",
+      "start": 312.56,
+      "end": 314.22,
+      "text": "Yeah.",
+      "blanks": []
+    },
+    {
+      "index": 40,
+      "audio": "audio/t3s1/040.mp3",
+      "start": 314.22,
+      "end": 320.6,
+      "text": "I'll see what beans they have in the organic shop and I think I'll get something for dessert there.",
+      "blanks": [
+        {
+          "id": "t3s1-b027",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 85,
+          "charEnd": 92,
+          "answer": "dessert",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 41,
+      "audio": "audio/t3s1/041.mp3",
+      "start": 321.2,
+      "end": 323.02,
+      "text": "How about a mango?",
+      "blanks": [
+        {
+          "id": "t3s1-b028",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 12,
+          "charEnd": 17,
+          "answer": "mango",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 42,
+      "audio": "audio/t3s1/042.mp3",
+      "start": 323.02,
+      "end": 329.68,
+      "text": "I'm not sure – they're not always ripe. I'd prefer a melon – it's bigger too.",
+      "blanks": [
+        {
+          "id": "t3s1-b029",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 34,
+          "charEnd": 38,
+          "answer": "ripe",
+          "accepted": []
+        },
+        {
+          "id": "t3s1-b030",
+          "kind": "keypoint",
+          "questionNo": 8,
+          "charStart": 53,
+          "charEnd": 58,
+          "answer": "melon",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 43,
+      "audio": "audio/t3s1/043.mp3",
+      "start": 330.12,
+      "end": 338.96,
+      "text": "Good idea. The owner also sells a lot of spices there that you can put in a curry, and things like coconut.",
+      "blanks": [
+        {
+          "id": "t3s1-b031",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 41,
+          "charEnd": 47,
+          "answer": "spices",
+          "accepted": []
+        },
+        {
+          "id": "t3s1-b032",
+          "kind": "keypoint",
+          "questionNo": 9,
+          "charStart": 99,
+          "charEnd": 106,
+          "answer": "coconut",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 44,
+      "audio": "audio/t3s1/044.mp3",
+      "start": 339.56,
+      "end": 342.58,
+      "text": "Oh, that's very helpful. I'll have a look.",
+      "blanks": []
+    },
+    {
+      "index": 45,
+      "audio": "audio/t3s1/045.mp3",
+      "start": 342.88,
+      "end": 343.99,
+      "text": "No problem.",
+      "blanks": []
+    },
+    {
+      "index": 46,
+      "audio": "audio/t3s1/046.mp3",
+      "start": 343.99,
+      "end": 349.86,
+      "text": "I know bread doesn't really go with curry but I always like to have some in case.",
+      "blanks": [
+        {
+          "id": "t3s1-b033",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 28,
+          "charEnd": 35,
+          "answer": "go with",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 47,
+      "audio": "audio/t3s1/047.mp3",
+      "start": 350.14,
+      "end": 357.28,
+      "text": "As I said – all the bread is home-made and there's lots of variety. I like the brown bread myself.",
+      "blanks": [
+        {
+          "id": "t3s1-b034",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 79,
+          "charEnd": 90,
+          "answer": "brown bread",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 48,
+      "audio": "audio/t3s1/048.mp3",
+      "start": 357.88,
+      "end": 359.65,
+      "text": "Mm, sounds good.",
+      "blanks": []
+    },
+    {
+      "index": 49,
+      "audio": "audio/t3s1/049.mp3",
+      "start": 359.65,
+      "end": 361.54,
+      "text": "They sell other things there too.",
+      "blanks": []
+    },
+    {
+      "index": 50,
+      "audio": "audio/t3s1/050.mp3",
+      "start": 361.94,
+      "end": 365.26,
+      "text": "Like cakes? I love chocolate cake.",
+      "blanks": [
+        {
+          "id": "t3s1-b035",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 19,
+          "charEnd": 33,
+          "answer": "chocolate cake",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 51,
+      "audio": "audio/t3s1/051.mp3",
+      "start": 365.72,
+      "end": 373.8,
+      "text": "Well – not that, but they have a whole range of tarts and the best are the strawberry ones.",
+      "blanks": [
+        {
+          "id": "t3s1-b036",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 33,
+          "charEnd": 47,
+          "answer": "whole range of",
+          "accepted": []
+        },
+        {
+          "id": "t3s1-b037",
+          "kind": "keypoint",
+          "questionNo": 10,
+          "charStart": 75,
+          "charEnd": 85,
+          "answer": "strawberry",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 52,
+      "audio": "audio/t3s1/052.mp3",
+      "start": 374.26,
+      "end": 378.22,
+      "text": "Perfect – hopefully I won t even have to go to the supermarket!",
+      "blanks": []
+    }
+  ]
+}

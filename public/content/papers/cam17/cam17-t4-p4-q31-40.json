@@ -1,0 +1,183 @@
+{
+  "id": "cam17-t4-p4-q31-40",
+  "bookId": "cam17",
+  "bookNumber": 17,
+  "test": 4,
+  "part": 4,
+  "firstQuestion": 31,
+  "lastQuestion": 40,
+  "audio": "cam17/audio/cam17-t4-p4.mp3",
+  "durationSec": 515.89,
+  "blocks": [
+    {
+      "kind": "completion",
+      "firstQuestion": 31,
+      "lastQuestion": 40,
+      "instruction": "ONE WORD ONLY",
+      "sections": [
+        {
+          "heading": "What is maple syrup",
+          "questions": [
+            {
+              "number": 31,
+              "before": "colour described as ",
+              "after": "",
+              "answer": "golden",
+              "accepted": [],
+              "clipStart": 98.63,
+              "clipEnd": 113.81,
+              "transcript": "Maple syrup is a thick, golden",
+              "trapDetail": "'thick, golden syrup'.",
+              "distractors": [
+                "thick"
+              ]
+            },
+            {
+              "number": 32,
+              "before": "very ",
+              "after": " compared to refined sugar",
+              "answer": "healthy",
+              "accepted": [],
+              "clipStart": 114.17,
+              "clipEnd": 122.61,
+              "transcript": "provides a healthy alternative to refined sugar",
+              "trapDetail": "'healthy alternative to refined sugar'.",
+              "distractors": [
+                "refined"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": null,
+          "questions": [
+            {
+              "number": 33,
+              "before": "Best growing conditions and ",
+              "after": " are in Canada and North America",
+              "answer": "climate",
+              "accepted": [],
+              "clipStart": 173.04,
+              "clipEnd": 177.6,
+              "transcript": "In these areas, the climate suits the trees perfectly",
+              "trapDetail": "'conditions and climate'.",
+              "distractors": [
+                "conditions"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Early producers",
+          "questions": [
+            {
+              "number": 34,
+              "before": "used hot ",
+              "after": " to heat the sap",
+              "answer": "rocks",
+              "accepted": [],
+              "clipStart": 224.5,
+              "clipEnd": 232.26,
+              "transcript": "placing pieces of rock that had become scorching hot from the sun into the sap",
+              "trapDetail": "'pieces of rock... scorching hot'.",
+              "distractors": [
+                "sun"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": null,
+          "questions": [
+            {
+              "number": 35,
+              "before": "Trunks may not have correct ",
+              "after": " until growing for 40 years",
+              "answer": "diameter",
+              "accepted": [],
+              "clipStart": 265.97,
+              "clipEnd": 276.05,
+              "transcript": "until the trunks reach a diameter of around 25 centimetres",
+              "trapDetail": "'reach a diameter of 25cm'.",
+              "distractors": [
+                "centimetres"
+              ]
+            },
+            {
+              "number": 36,
+              "before": "A tap drilled into trunk and a ",
+              "after": " carries sap into bucket",
+              "answer": "tube",
+              "accepted": [],
+              "clipStart": 319.59,
+              "clipEnd": 331.11,
+              "transcript": "inserting a tube into it that ends in a bucket",
+              "trapDetail": "'inserting a tube... into a bucket'.",
+              "distractors": [
+                "bucket"
+              ]
+            },
+            {
+              "number": 37,
+              "before": "Evaporators are heated by means of a ",
+              "after": "",
+              "answer": "fire",
+              "accepted": [],
+              "clipStart": 366.52,
+              "clipEnd": 374.16,
+              "transcript": "sap is poured into these, a fire is built and the pans are then heated",
+              "trapDetail": "'a fire is built to heat pans'.",
+              "distractors": [
+                "pans"
+              ]
+            },
+            {
+              "number": 38,
+              "before": "A lot of ",
+              "after": " is produced during evaporation process",
+              "answer": "steam",
+              "accepted": [],
+              "clipStart": 381.05,
+              "clipEnd": 397.05,
+              "transcript": "evaporation process creates large quantities of steam",
+              "trapDetail": "'large quantities of steam' = 'a lot of steam'.",
+              "distractors": [
+                "syrup"
+              ]
+            },
+            {
+              "number": 39,
+              "before": "'Sugar sand' removed because makes syrup look ",
+              "after": " and affects taste",
+              "answer": "cloudy",
+              "accepted": [],
+              "clipStart": 397.57,
+              "clipEnd": 410.21,
+              "transcript": "gives the syrup a cloudy appearance and a slightly gritty taste",
+              "trapDetail": "Gritty is taste (distractor); appearance is 'cloudy'.",
+              "distractors": [
+                "gritty"
+              ]
+            },
+            {
+              "number": 40,
+              "before": "Huge quantity of sap needed to make a ",
+              "after": " of maple syrup",
+              "answer": "litre",
+              "accepted": [
+                "liter"
+              ],
+              "clipStart": 418.77,
+              "clipEnd": 428.57,
+              "transcript": "takes 40 litres of sap to produce one litre of maple syrup",
+              "trapDetail": "40 litres sap needed for 'one litre' of syrup.",
+              "distractors": [
+                "40 litres"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,203 @@
+{
+  "id": "cam19-t4-p1-q1-10",
+  "bookId": "cam19",
+  "bookNumber": 19,
+  "test": 4,
+  "part": 1,
+  "firstQuestion": 1,
+  "lastQuestion": 10,
+  "audio": "cam19/audio/cam19-t4-p1.mp3",
+  "durationSec": 405.13,
+  "blocks": [
+    {
+      "kind": "completion",
+      "firstQuestion": 1,
+      "lastQuestion": 10,
+      "instruction": "ONE WORD AND/OR A NUMBER",
+      "sections": [
+        {
+          "heading": "Name of supervisor",
+          "questions": [
+            {
+              "number": 1,
+              "before": "",
+              "after": "",
+              "answer": "KAEDEN",
+              "accepted": [],
+              "clipStart": 94.69,
+              "clipEnd": 96.97,
+              "transcript": "I'm Kaeden, one of the supervisors",
+              "trapDetail": "Supervisor introduces himself: 'I'm Kaeden'.",
+              "distractors": [
+                "Charlotte"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Where to leave coat and bag",
+          "questions": [
+            {
+              "number": 2,
+              "before": "use ",
+              "after": " in staffroom",
+              "answer": "locker",
+              "accepted": [],
+              "clipStart": 143.47,
+              "clipEnd": 146.57,
+              "transcript": "Put your coat and rucksack in one of the lockers there",
+              "trapDetail": "'coat and rucksack in one of the lockers' -> 'use locker / lockers'.",
+              "distractors": [
+                "staffroom"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "See Tiffany in HR",
+          "questions": [
+            {
+              "number": 3,
+              "before": "to give ",
+              "after": " number",
+              "answer": "passport",
+              "accepted": [],
+              "clipStart": 163.85,
+              "clipEnd": 170.37,
+              "transcript": "I was told to bring my passport with me. HR need to take a note of the number in it",
+              "trapDetail": "'note of the number in passport' -> 'give passport number'.",
+              "distractors": [
+                "HR"
+              ]
+            },
+            {
+              "number": 4,
+              "before": "to collect ",
+              "after": "",
+              "answer": "uniform",
+              "accepted": [],
+              "clipStart": 175.65,
+              "clipEnd": 182.11,
+              "transcript": "Tiffany will give you a uniform. They have lots in different sizes",
+              "trapDetail": "'Tiffany will give you a uniform' = 'collect uniform'.",
+              "distractors": [
+                "sizes"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Location of HR office",
+          "questions": [
+            {
+              "number": 5,
+              "before": "on ",
+              "after": " floor",
+              "answer": "third",
+              "accepted": [],
+              "clipStart": 192.07,
+              "clipEnd": 197.89,
+              "transcript": "staffroom's on the first floor, and HR are a couple of floors above that, on the third floor",
+              "trapDetail": "First floor is staffroom (distractor); HR is on the 'third floor'.",
+              "distractors": [
+                "first",
+                "1st"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Supervisor's mobile number",
+          "questions": [
+            {
+              "number": 6,
+              "before": "",
+              "after": "",
+              "answer": "0412665903",
+              "accepted": [
+                "0412 665 903"
+              ],
+              "clipStart": 218.3,
+              "clipEnd": 225.36,
+              "transcript": "It's oh-four-one-two double-six-five nine-oh-three",
+              "trapDetail": "Phone digits with 'double-six' (66).",
+              "distractors": []
+            }
+          ]
+        },
+        {
+          "heading": "Bakery section",
+          "questions": [
+            {
+              "number": 7,
+              "before": "Use ",
+              "after": " labels",
+              "answer": "yellow",
+              "accepted": [],
+              "clipStart": 293.72,
+              "clipEnd": 299.48,
+              "transcript": "put a yellow one on the package, next to the original price",
+              "trapDetail": "'put a yellow one' -> 'Use yellow labels'.",
+              "distractors": [
+                "original"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Sushi counter",
+          "questions": [
+            {
+              "number": 8,
+              "before": "Re-stock with ",
+              "after": " boxes if needed",
+              "answer": "plastic",
+              "accepted": [],
+              "clipStart": 315.62,
+              "clipEnd": 323.28,
+              "transcript": "Beneath those is where we keep the plastic boxes -we run out of those really quickly",
+              "trapDetail": "'plastic boxes'.",
+              "distractors": [
+                "storeroom"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Fish counter",
+          "questions": [
+            {
+              "number": 9,
+              "before": "Collect ",
+              "after": " for the fish from the cold-room",
+              "answer": "ice",
+              "accepted": [],
+              "clipStart": 369.58,
+              "clipEnd": 375.32,
+              "transcript": "The fish is laid on ice, but when that starts to melt, you'll need to get more from the cold-room",
+              "trapDetail": "'laid on ice... get more from cold-room' -> 'Collect ice'.",
+              "distractors": [
+                "fish",
+                "cold-room"
+              ]
+            },
+            {
+              "number": 10,
+              "before": "Must wear special ",
+              "after": "",
+              "answer": "gloves",
+              "accepted": [],
+              "clipStart": 381.54,
+              "clipEnd": 389.14,
+              "transcript": "make sure you put on thermal gloves when you take anything out of the cold-room",
+              "trapDetail": "'thermal gloves' -> 'special gloves'.",
+              "distractors": [
+                "thermal"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

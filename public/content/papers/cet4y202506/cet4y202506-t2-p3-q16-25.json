@@ -1,0 +1,527 @@
+{
+  "id": "cet4y202506-t2-p3-q16-25",
+  "bookId": "cet4y202506",
+  "bookNumber": 202506,
+  "exam": "cet4",
+  "year": 2025,
+  "month": 6,
+  "variant": 2,
+  "materialType": "passage",
+  "test": 2,
+  "part": 3,
+  "firstQuestion": 16,
+  "lastQuestion": 25,
+  "audio": "cet4y202506/audio/cet4y202506-t2-p3.mp3",
+  "durationSec": 551.89,
+  "blocks": [
+    {
+      "kind": "choice",
+      "firstQuestion": 16,
+      "lastQuestion": 18,
+      "instruction": "Passage 1 · Questions 16–18",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 0,
+        "end": 170.3
+      },
+      "questions": [
+        {
+          "numbers": [
+            16
+          ],
+          "selectCount": 1,
+          "prompt": "What do we learn from the passage about the paradox of choice?",
+          "options": [
+            {
+              "key": "A",
+              "text": "A display of a variety of products increases consumers' interest."
+            },
+            {
+              "key": "B",
+              "text": "Too many choices decrease one's desire to buy."
+            },
+            {
+              "key": "C",
+              "text": "Fewer choices lead to lower customer satisfaction."
+            },
+            {
+              "key": "D",
+              "text": "Customers given more choices are more likely to get confused."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 2.22,
+          "clipEnd": 17.71,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 2.22,
+              "end": 17.71
+            }
+          ],
+          "transcript": "But here's the paradox of choice: if a person is presented with too many choices, they are actually less likely to buy.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202506",
+              "sectionId": "t2s3",
+              "sentenceIndex": 1
+            }
+          ]
+        },
+        {
+          "numbers": [
+            17
+          ],
+          "selectCount": 1,
+          "prompt": "What did the psychologists want to find out in their 2012 study about jams?",
+          "options": [
+            {
+              "key": "A",
+              "text": "What kind of display results in more sales."
+            },
+            {
+              "key": "B",
+              "text": "What kind of display creates more interest."
+            },
+            {
+              "key": "C",
+              "text": "What kind of display attracts a greater crowd of customers."
+            },
+            {
+              "key": "D",
+              "text": "What kind of display leads to greater customer satisfaction."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 31.36,
+          "clipEnd": 42.89,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 31.36,
+              "end": 42.89
+            }
+          ],
+          "transcript": "Guess which display table led to more sales?",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202506",
+              "sectionId": "t2s3",
+              "sentenceIndex": 5
+            }
+          ]
+        },
+        {
+          "numbers": [
+            18
+          ],
+          "selectCount": 1,
+          "prompt": "What is the finding of an extensive study published in 2015?",
+          "options": [
+            {
+              "key": "A",
+              "text": "There are situations where customers buy nothing."
+            },
+            {
+              "key": "B",
+              "text": "There are tricks to increase customer satisfaction."
+            },
+            {
+              "key": "C",
+              "text": "There are ways to predict customer preferences."
+            },
+            {
+              "key": "D",
+              "text": "There are rules that motivate customers to buy."
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "clipStart": 66.28,
+          "clipEnd": 96.35,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 66.28,
+              "end": 96.35
+            }
+          ],
+          "transcript": "They found four rules that motivate consumers to buy: when people want to make a quick and easy choice, when the product is complex, when it's difficult to compare alternatives, and when consumers don't have clear preferences.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202506",
+              "sectionId": "t2s3",
+              "sentenceIndex": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "firstQuestion": 19,
+      "lastQuestion": 21,
+      "instruction": "Passage 2 · Questions 19–21",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 170.3,
+        "end": 350.93
+      },
+      "questions": [
+        {
+          "numbers": [
+            19
+          ],
+          "selectCount": 1,
+          "prompt": "What do many Americans think of volunteering?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Stressful."
+            },
+            {
+              "key": "B",
+              "text": "Burdensome."
+            },
+            {
+              "key": "C",
+              "text": "Worthwhile."
+            },
+            {
+              "key": "D",
+              "text": "Energy-boosting."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 186.7,
+          "clipEnd": 206.73,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 186.7,
+              "end": 206.73
+            }
+          ],
+          "transcript": "According to one survey, only 26% of Americans volunteered, despite reports that many Americans view volunteering as worthwhile.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202506",
+              "sectionId": "t2s3",
+              "sentenceIndex": 15
+            }
+          ]
+        },
+        {
+          "numbers": [
+            20
+          ],
+          "selectCount": 1,
+          "prompt": "How could companies ensure both employees and employers benefit from volunteering?",
+          "options": [
+            {
+              "key": "A",
+              "text": "By linking it with employees' salary."
+            },
+            {
+              "key": "B",
+              "text": "By taking it as the New Year resolution."
+            },
+            {
+              "key": "C",
+              "text": "By improving work schedules."
+            },
+            {
+              "key": "D",
+              "text": "By making it part of the job."
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "clipStart": 206.56,
+          "clipEnd": 221.97,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 206.56,
+              "end": 221.97
+            }
+          ],
+          "transcript": "Most people cite time and conflicting work schedules as major barriers, but employees and employers would actually benefit if companies made employee volunteering part of the job.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202506",
+              "sectionId": "t2s3",
+              "sentenceIndex": 17
+            }
+          ]
+        },
+        {
+          "numbers": [
+            21
+          ],
+          "selectCount": 1,
+          "prompt": "What did 75% of employees say about volunteering in a survey?",
+          "options": [
+            {
+              "key": "A",
+              "text": "It was very important to their well-being."
+            },
+            {
+              "key": "B",
+              "text": "It had taken little of their spare time."
+            },
+            {
+              "key": "C",
+              "text": "It was an outlet for their personal fulfillment."
+            },
+            {
+              "key": "D",
+              "text": "It helped improve their working environment."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 255.6,
+          "clipEnd": 281.71,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 255.6,
+              "end": 281.71
+            }
+          ],
+          "transcript": "In one survey, 89% of employees perceived companies that sponsored volunteer activities as creating a better working environment, and 75% said volunteering was critical to their well-being.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202506",
+              "sectionId": "t2s3",
+              "sentenceIndex": 23
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "firstQuestion": 22,
+      "lastQuestion": 25,
+      "instruction": "Passage 3 · Questions 22–25",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 350.93,
+        "end": 551.89
+      },
+      "questions": [
+        {
+          "numbers": [
+            22
+          ],
+          "selectCount": 1,
+          "prompt": "What do we learn about the UK's retail sector food waste?",
+          "options": [
+            {
+              "key": "A",
+              "text": "It amounts to 2,000 tons daily."
+            },
+            {
+              "key": "B",
+              "text": "It mostly comes from supermarkets."
+            },
+            {
+              "key": "C",
+              "text": "It is estimated at 11% of the UK's total food supply."
+            },
+            {
+              "key": "D",
+              "text": "It has a lot to do with independent luxury food suppliers."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 351.94,
+          "clipEnd": 360.21,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 351.94,
+              "end": 360.21
+            }
+          ],
+          "transcript": "The vast majority of the UK's 200,000 tonnes of retail sector's annual food waste comes from supermarkets.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202506",
+              "sectionId": "t2s3",
+              "sentenceIndex": 24
+            }
+          ]
+        },
+        {
+          "numbers": [
+            23
+          ],
+          "selectCount": 1,
+          "prompt": "What does Sophie André's business do in London?",
+          "options": [
+            {
+              "key": "A",
+              "text": "It rents bicycles to deliver food."
+            },
+            {
+              "key": "B",
+              "text": "It sells sought-after coffee beans."
+            },
+            {
+              "key": "C",
+              "text": "It delivers luxury hand-made food."
+            },
+            {
+              "key": "D",
+              "text": "It recycles waste food from the city."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 386.48,
+          "clipEnd": 400.79,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 386.48,
+              "end": 400.79
+            }
+          ],
+          "transcript": "In 2016 she moved to London and began by setting up a business delivering luxury hand-made food across the city.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202506",
+              "sectionId": "t2s3",
+              "sentenceIndex": 31
+            }
+          ]
+        },
+        {
+          "numbers": [
+            24
+          ],
+          "selectCount": 1,
+          "prompt": "In what way does Sophie André's business differ from many food waste projects?",
+          "options": [
+            {
+              "key": "A",
+              "text": "It pays special attention to the size and shape of its products."
+            },
+            {
+              "key": "B",
+              "text": "It tries to escape the constraints of the current food system."
+            },
+            {
+              "key": "C",
+              "text": "It cooperates closely with local producers."
+            },
+            {
+              "key": "D",
+              "text": "It aims to provide high-quality products."
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "clipStart": 409.08,
+          "clipEnd": 431.77,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 409.08,
+              "end": 431.77
+            }
+          ],
+          "transcript": "Unlike many food waste projects that have sprung up in recent years, the idea is not simply to redistribute waste food, but to provide a high-quality product.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202506",
+              "sectionId": "t2s3",
+              "sentenceIndex": 35
+            }
+          ]
+        },
+        {
+          "numbers": [
+            25
+          ],
+          "selectCount": 1,
+          "prompt": "Why will suppliers always have a certain amount of surplus?",
+          "options": [
+            {
+              "key": "A",
+              "text": "To ensure a regular supply."
+            },
+            {
+              "key": "B",
+              "text": "To maintain a unique menu."
+            },
+            {
+              "key": "C",
+              "text": "To make up for the waste products."
+            },
+            {
+              "key": "D",
+              "text": "To meet customers' urgent demand."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 439.46,
+          "clipEnd": 458.43,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 439.46,
+              "end": 458.43
+            }
+          ],
+          "transcript": "So the menus remain regular too.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202506",
+              "sectionId": "t2s3",
+              "sentenceIndex": 40
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

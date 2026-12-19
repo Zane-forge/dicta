@@ -1,0 +1,543 @@
+{
+  "id": "t4s2",
+  "test": 4,
+  "section": 2,
+  "title": "Which TWO things does the speaker say about visiting the ...",
+  "sentences": [
+    {
+      "index": 0,
+      "audio": "audio/t4s2/000.mp3",
+      "start": 55.89,
+      "end": 60.2,
+      "text": "Good morning and welcome to City Football Club.",
+      "blanks": []
+    },
+    {
+      "index": 1,
+      "audio": "audio/t4s2/001.mp3",
+      "start": 60.2,
+      "end": 71.9,
+      "text": "I'd like to give you some useful information about your visit to the stadium today and then we'll start the tour of the areas of the stadium that are open to visitors.",
+      "blanks": [
+        {
+          "id": "t4s2-b001",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 26,
+          "charEnd": 44,
+          "answer": "useful information",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "audio": "audio/t4s2/002.mp3",
+      "start": 71.9,
+      "end": 79.77,
+      "text": "I can see lots of children here today, so just to let mums and dads know a few things before we start.",
+      "blanks": []
+    },
+    {
+      "index": 3,
+      "audio": "audio/t4s2/003.mp3",
+      "start": 79.77,
+      "end": 84.68,
+      "text": "The stadium has lots of stairs and the players' tunnel is very dark.",
+      "blanks": [
+        {
+          "id": "t4s2-b002",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 24,
+          "charEnd": 30,
+          "answer": "stairs",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "audio": "audio/t4s2/004.mp3",
+      "start": 85.24,
+      "end": 89.86,
+      "text": "Please don't let your children wander off on their own, even for a minute.",
+      "blanks": [
+        {
+          "id": "t4s2-b003",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 31,
+          "charEnd": 41,
+          "answer": "wander off",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "audio": "audio/t4s2/005.mp3",
+      "start": 90.4,
+      "end": 94.52,
+      "text": "We don't want any accidents or anyone getting frightened.",
+      "blanks": [
+        {
+          "id": "t4s2-b004",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 18,
+          "charEnd": 27,
+          "answer": "accidents",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "audio": "audio/t4s2/006.mp3",
+      "start": 94.52,
+      "end": 102.1,
+      "text": "Cameras are permitted everywhere and you can take pictures of your child shooting a penalty.",
+      "blanks": [
+        {
+          "id": "t4s2-b005",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 12,
+          "charEnd": 21,
+          "answer": "permitted",
+          "accepted": []
+        },
+        {
+          "id": "t4s2-b006",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 45,
+          "charEnd": 58,
+          "answer": "take pictures",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "audio": "audio/t4s2/007.mp3",
+      "start": 102.1,
+      "end": 108.63,
+      "text": "Assistants are helping to organise this and hopefully the queue won't be too long.",
+      "blanks": []
+    },
+    {
+      "index": 8,
+      "audio": "audio/t4s2/008.mp3",
+      "start": 108.63,
+      "end": 111.7,
+      "text": "It's very hot and sunny out on the pitch today.",
+      "blanks": []
+    },
+    {
+      "index": 9,
+      "audio": "audio/t4s2/009.mp3",
+      "start": 112.26,
+      "end": 145.87,
+      "text": "You can get food and drink at the cafe and I really recommend the healthy lunch boxes for children Also in the cafe children are invited to do a football drawing We pick the best one at the end of the afternoon so don't forget to put your name and contact details on the back That way if you've left the stadium before then, we'll send your prize, but sadly we can't return drawings.",
+      "blanks": [
+        {
+          "id": "t4s2-b007",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 248,
+          "charEnd": 263,
+          "answer": "contact details",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "audio": "audio/t4s2/010.mp3",
+      "start": 145.87,
+      "end": 150.18,
+      "text": "I'd like to mention some features of the tour.",
+      "blanks": []
+    },
+    {
+      "index": 11,
+      "audio": "audio/t4s2/011.mp3",
+      "start": 150.18,
+      "end": 166.85,
+      "text": "We'll start with the 360 cinema experience, which has been very popular over the years, and then I'll take you to the players' dressing rooms, before going outside to the seating area and the pitch.",
+      "blanks": [
+        {
+          "id": "t4s2-b008",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 127,
+          "charEnd": 141,
+          "answer": "dressing rooms",
+          "accepted": []
+        },
+        {
+          "id": "t4s2-b009",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 171,
+          "charEnd": 183,
+          "answer": "seating area",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "audio": "audio/t4s2/012.mp3",
+      "start": 166.85,
+      "end": 181.0,
+      "text": "I should say, if you'd prefer your visit to be self-guided, please collect headphones from the reception, and then you can listen to the pre-recorded information at your own speed.",
+      "blanks": [
+        {
+          "id": "t4s2-b010",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 75,
+          "charEnd": 85,
+          "answer": "headphones",
+          "accepted": []
+        },
+        {
+          "id": "t4s2-b011",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 95,
+          "charEnd": 104,
+          "answer": "reception",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "audio": "audio/t4s2/013.mp3",
+      "start": 181.0,
+      "end": 187.17,
+      "text": "We've only just introduced this feature and would appreciate your feedback.",
+      "blanks": [
+        {
+          "id": "t4s2-b012",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 66,
+          "charEnd": 74,
+          "answer": "feedback",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "audio": "audio/t4s2/014.mp3",
+      "start": 187.17,
+      "end": 196.9,
+      "text": "We're thinking of offering tours in other languages in future, so if you have any thoughts on that, we'd welcome those too.",
+      "blanks": []
+    },
+    {
+      "index": 15,
+      "audio": "audio/t4s2/015.mp3",
+      "start": 196.9,
+      "end": 204.21,
+      "text": "If you plan to return another time, you might like to book one of our VIP tours.",
+      "blanks": []
+    },
+    {
+      "index": 16,
+      "audio": "audio/t4s2/016.mp3",
+      "start": 204.21,
+      "end": 209.15,
+      "text": "We've only just started offering these and they can be booked online.",
+      "blanks": [
+        {
+          "id": "t4s2-b013",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 55,
+          "charEnd": 68,
+          "answer": "booked online",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "audio": "audio/t4s2/017.mp3",
+      "start": 254.28,
+      "end": 269.75,
+      "text": "Now listen and answer questions 15 to 20 Now, the stadium you see today was built in 1989 as part of a three-year redevelopment project.",
+      "blanks": [
+        {
+          "id": "t4s2-b014",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 114,
+          "charEnd": 135,
+          "answer": "redevelopment project",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "audio": "audio/t4s2/018.mp3",
+      "start": 270.17,
+      "end": 277.51,
+      "text": "While that project was going on, the team had to play its matches at the ground of another club.",
+      "blanks": []
+    },
+    {
+      "index": 19,
+      "audio": "audio/t4s2/019.mp3",
+      "start": 277.51,
+      "end": 283.09,
+      "text": "Apart from that, the club has been here on this site since 1870.",
+      "blanks": []
+    },
+    {
+      "index": 20,
+      "audio": "audio/t4s2/020.mp3",
+      "start": 283.09,
+      "end": 293.05,
+      "text": "As some of you may know, that was the start of a really important decade in the history of football in this country.",
+      "blanks": []
+    },
+    {
+      "index": 21,
+      "audio": "audio/t4s2/021.mp3",
+      "start": 293.05,
+      "end": 304.03,
+      "text": "For example, 1870 was also the year that football teams started to include a player whose role it was to guard the goal.",
+      "blanks": []
+    },
+    {
+      "index": 22,
+      "audio": "audio/t4s2/022.mp3",
+      "start": 304.03,
+      "end": 310.66,
+      "text": "It's hard to imagine what the game must have been like without someone in that position, isn't it?",
+      "blanks": []
+    },
+    {
+      "index": 23,
+      "audio": "audio/t4s2/023.mp3",
+      "start": 310.66,
+      "end": 320.1,
+      "text": "In 1872 and 73, many other clubs were established, both here and abroad.",
+      "blanks": [
+        {
+          "id": "t4s2-b015",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 38,
+          "charEnd": 49,
+          "answer": "established",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "audio": "audio/t4s2/024.mp3",
+      "start": 320.1,
+      "end": 336.18,
+      "text": "And the following year, in 1874, referees were allowed to send players off if they committed certain offences. and also in that year teams started having to swap ends at half-time.",
+      "blanks": [
+        {
+          "id": "t4s2-b016",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 58,
+          "charEnd": 74,
+          "answer": "send players off",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "audio": "audio/t4s2/025.mp3",
+      "start": 336.18,
+      "end": 353.47,
+      "text": "One fact I was interested to discover was that in early football games the aim was for the scorer to get the ball between two flag posts and later between sticks joined at the top with a piece of tape.",
+      "blanks": []
+    },
+    {
+      "index": 26,
+      "audio": "audio/t4s2/026.mp3",
+      "start": 353.47,
+      "end": 366.82,
+      "text": "In 1875, that tape was replaced with the solid crossbar that we're familiar with today.",
+      "blanks": [
+        {
+          "id": "t4s2-b017",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 23,
+          "charEnd": 36,
+          "answer": "replaced with",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "audio": "audio/t4s2/027.mp3",
+      "start": 366.82,
+      "end": 395.56,
+      "text": "1877 saw the founding of further new clubs and the history books tell us that in the same year all the clubs decided to set a limit of 90 minutes for each match Before that it was a more casual arrangement and this sometimes caused huge arguments and sometimes fights during matches when one team called the end of the game and the other team wanted to play on to try and score a winning goal.",
+      "blanks": [
+        {
+          "id": "t4s2-b018",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 120,
+          "charEnd": 131,
+          "answer": "set a limit",
+          "accepted": []
+        },
+        {
+          "id": "t4s2-b019",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 187,
+          "charEnd": 205,
+          "answer": "casual arrangement",
+          "accepted": []
+        },
+        {
+          "id": "t4s2-b020",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 380,
+          "charEnd": 392,
+          "answer": "winning goal",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "audio": "audio/t4s2/028.mp3",
+      "start": 395.56,
+      "end": 403.5,
+      "text": "By 1878, the number of teams in the Football League increased again.",
+      "blanks": []
+    },
+    {
+      "index": 29,
+      "audio": "audio/t4s2/029.mp3",
+      "start": 403.5,
+      "end": 411.88,
+      "text": "In addition, referees started using whistles and electric lamps were installed on certain pitches.",
+      "blanks": [
+        {
+          "id": "t4s2-b021",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 49,
+          "charEnd": 63,
+          "answer": "electric lamps",
+          "accepted": []
+        },
+        {
+          "id": "t4s2-b022",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 69,
+          "charEnd": 78,
+          "answer": "installed",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "audio": "audio/t4s2/030.mp3",
+      "start": 411.88,
+      "end": 419.11,
+      "text": "This was a significant change, as games could then be played in the evenings all year round.",
+      "blanks": [
+        {
+          "id": "t4s2-b023",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 11,
+          "charEnd": 29,
+          "answer": "significant change",
+          "accepted": []
+        },
+        {
+          "id": "t4s2-b024",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 77,
+          "charEnd": 91,
+          "answer": "all year round",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "audio": "audio/t4s2/031.mp3",
+      "start": 419.11,
+      "end": 431.85,
+      "text": "In 1880, clubs began to charge fans for admission to games, even though players were still amateurs and had other proper jobs.",
+      "blanks": [
+        {
+          "id": "t4s2-b025",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 40,
+          "charEnd": 49,
+          "answer": "admission",
+          "accepted": []
+        },
+        {
+          "id": "t4s2-b026",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 91,
+          "charEnd": 99,
+          "answer": "amateurs",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "audio": "audio/t4s2/032.mp3",
+      "start": 431.85,
+      "end": 441.83,
+      "text": "That's hard to imagine in the modern professional game. where top players earn significant sums of money from both playing and commercial activities.",
+      "blanks": [
+        {
+          "id": "t4s2-b027",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 37,
+          "charEnd": 54,
+          "answer": "professional game",
+          "accepted": []
+        },
+        {
+          "id": "t4s2-b028",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 127,
+          "charEnd": 148,
+          "answer": "commercial activities",
+          "accepted": []
+        }
+      ]
+    }
+  ]
+}

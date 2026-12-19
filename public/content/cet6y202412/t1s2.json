@@ -1,0 +1,506 @@
+{
+  "id": "t1s2",
+  "test": 1,
+  "section": 2,
+  "title": "Section B · 听力篇章",
+  "sentences": [
+    {
+      "index": 0,
+      "audio": "audio/t1s2/000.mp3",
+      "start": 1.84,
+      "end": 6.84,
+      "text": "Logging into your email account can sometimes feel like trying to hack into the Pentagon.",
+      "blanks": [
+        {
+          "id": "t1s2-b001",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 18,
+          "charEnd": 31,
+          "answer": "email account",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "audio": "audio/t1s2/001.mp3",
+      "start": 7.88,
+      "end": 25.8,
+      "text": "If you follow all of the guidelines, you need to use a different password for every one of your accounts; use an incomprehensible variety of letters, numbers, and symbols; sign up for two-step verification; and change every password every time one of them is compromised.",
+      "blanks": [
+        {
+          "id": "t1s2-b002",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 184,
+          "charEnd": 205,
+          "answer": "two-step verification",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "audio": "audio/t1s2/002.mp3",
+      "start": 26.64,
+      "end": 38.64,
+      "text": "More often than not, you then have to choose photos that include a street sign, as this apparently provides solid evidence to your computer that you are, in fact, a human being.",
+      "blanks": [
+        {
+          "id": "t1s2-b003",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 108,
+          "charEnd": 122,
+          "answer": "solid evidence",
+          "accepted": []
+        },
+        {
+          "id": "t1s2-b004",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 165,
+          "charEnd": 176,
+          "answer": "human being",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "audio": "audio/t1s2/003.mp3",
+      "start": 39.84,
+      "end": 44.86,
+      "text": "It's no small wonder most of us forget our passwords more often than our keys.",
+      "blanks": []
+    },
+    {
+      "index": 4,
+      "audio": "audio/t1s2/004.mp3",
+      "start": 45.98,
+      "end": 59.18,
+      "text": "Now a new peer-reviewed study by researchers at Aalto University in Finland is attempting to figure out why we forget our passwords in order to help put an end to this frustrating phenomenon.",
+      "blanks": [
+        {
+          "id": "t1s2-b005",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 168,
+          "charEnd": 190,
+          "answer": "frustrating phenomenon",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "audio": "audio/t1s2/005.mp3",
+      "start": 60.62,
+      "end": 72.24,
+      "text": "Their findings suggest that how likely you are to remember your password has less to do with the password itself and more to do with how often you anticipate using it.",
+      "blanks": [
+        {
+          "id": "t1s2-b006",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 147,
+          "charEnd": 157,
+          "answer": "anticipate",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "audio": "audio/t1s2/006.mp3",
+      "start": 74.86,
+      "end": 87.92,
+      "text": "Which is to say: you are far more likely to remember a complicated password if you know you'll frequently be using it to log into an account than you are to remember a simple password for an account that you don't expect to log into very often.",
+      "blanks": [
+        {
+          "id": "t1s2-b007",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 55,
+          "charEnd": 75,
+          "answer": "complicated password",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "audio": "audio/t1s2/007.mp3",
+      "start": 89.28,
+      "end": 99.26,
+      "text": "The researchers advise websites to include more of an incentive for users to log in more often in order to help them remember their secret codes.",
+      "blanks": [
+        {
+          "id": "t1s2-b008",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 54,
+          "charEnd": 63,
+          "answer": "incentive",
+          "accepted": []
+        },
+        {
+          "id": "t1s2-b009",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 132,
+          "charEnd": 144,
+          "answer": "secret codes",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "audio": "audio/t1s2/008.mp3",
+      "start": 165.78,
+      "end": 172.22,
+      "text": "Four years ago, Jenny Weiner was in a fitness slump.",
+      "blanks": []
+    },
+    {
+      "index": 9,
+      "audio": "audio/t1s2/009.mp3",
+      "start": 172.74,
+      "end": 175.62,
+      "text": "She wanted to improve her physical and mental health.",
+      "blanks": [
+        {
+          "id": "t1s2-b010",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 39,
+          "charEnd": 52,
+          "answer": "mental health",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "audio": "audio/t1s2/010.mp3",
+      "start": 176.36,
+      "end": 181.4,
+      "text": "However, her workouts lacked intensity without a proper training programme to follow.",
+      "blanks": [
+        {
+          "id": "t1s2-b011",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 22,
+          "charEnd": 38,
+          "answer": "lacked intensity",
+          "accepted": []
+        },
+        {
+          "id": "t1s2-b012",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 56,
+          "charEnd": 74,
+          "answer": "training programme",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "audio": "audio/t1s2/011.mp3",
+      "start": 182.14,
+      "end": 193.42,
+      "text": "When she went to the gym, her daily ritual predominantly involved easy exercise options like jogging; she avoided more formidable exercises like lifting weights.",
+      "blanks": [
+        {
+          "id": "t1s2-b013",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 145,
+          "charEnd": 160,
+          "answer": "lifting weights",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "audio": "audio/t1s2/012.mp3",
+      "start": 194.06,
+      "end": 197.48,
+      "text": "A personal trainer who might push her was out of the question.",
+      "blanks": [
+        {
+          "id": "t1s2-b014",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 2,
+          "charEnd": 18,
+          "answer": "personal trainer",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "audio": "audio/t1s2/013.mp3",
+      "start": 198.34,
+      "end": 200.88,
+      "text": "The extravagant cost was just unaffordable.",
+      "blanks": []
+    },
+    {
+      "index": 14,
+      "audio": "audio/t1s2/014.mp3",
+      "start": 201.92,
+      "end": 204.48,
+      "text": "She then discovered the fitness phone app Slimmeretics.",
+      "blanks": []
+    },
+    {
+      "index": 15,
+      "audio": "audio/t1s2/015.mp3",
+      "start": 206.12,
+      "end": 214.42,
+      "text": "To use the app, you first input your profile about your previous training experiences and preferences, as well as your desired goals.",
+      "blanks": [
+        {
+          "id": "t1s2-b015",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 90,
+          "charEnd": 101,
+          "answer": "preferences",
+          "accepted": []
+        },
+        {
+          "id": "t1s2-b016",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 119,
+          "charEnd": 132,
+          "answer": "desired goals",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "audio": "audio/t1s2/016.mp3",
+      "start": 214.36,
+      "end": 221.72,
+      "text": "A virtual coach then uses that information to suggest a personalised training regime.",
+      "blanks": [
+        {
+          "id": "t1s2-b017",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 2,
+          "charEnd": 15,
+          "answer": "virtual coach",
+          "accepted": []
+        },
+        {
+          "id": "t1s2-b018",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 69,
+          "charEnd": 84,
+          "answer": "training regime",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "audio": "audio/t1s2/017.mp3",
+      "start": 223.14,
+      "end": 229.32,
+      "text": "After the workout, the app's artificial intelligence software system gives feedback from Ms.",
+      "blanks": []
+    },
+    {
+      "index": 18,
+      "audio": "audio/t1s2/018.mp3",
+      "start": 230.02,
+      "end": 236.04,
+      "text": "Weiner and its other 53 million users around the world to adjust future training sessions.",
+      "blanks": []
+    },
+    {
+      "index": 19,
+      "audio": "audio/t1s2/019.mp3",
+      "start": 237.36,
+      "end": 237.68,
+      "text": "Now Ms.",
+      "blanks": []
+    },
+    {
+      "index": 20,
+      "audio": "audio/t1s2/020.mp3",
+      "start": 238.4,
+      "end": 240.18,
+      "text": "Weiner finds the workouts exciting.",
+      "blanks": []
+    },
+    {
+      "index": 21,
+      "audio": "audio/t1s2/021.mp3",
+      "start": 240.23,
+      "end": 243.52,
+      "text": "This is because no two are ever the same.",
+      "blanks": [
+        {
+          "id": "t1s2-b019",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 32,
+          "charEnd": 40,
+          "answer": "the same",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "audio": "audio/t1s2/022.mp3",
+      "start": 244.42,
+      "end": 248.7,
+      "text": "As a result, the app has helped her to lose more than 25 kilograms.",
+      "blanks": []
+    },
+    {
+      "index": 23,
+      "audio": "audio/t1s2/023.mp3",
+      "start": 249.74,
+      "end": 254.7,
+      "text": "The app's mathematical approach can arrange a more meticulous workout schedule.",
+      "blanks": [
+        {
+          "id": "t1s2-b020",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 10,
+          "charEnd": 31,
+          "answer": "mathematical approach",
+          "accepted": []
+        },
+        {
+          "id": "t1s2-b021",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 62,
+          "charEnd": 78,
+          "answer": "workout schedule",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "audio": "audio/t1s2/024.mp3",
+      "start": 255.42,
+      "end": 257.66,
+      "text": "This has led to optimal results.",
+      "blanks": []
+    },
+    {
+      "index": 25,
+      "audio": "audio/t1s2/025.mp3",
+      "start": 258.64,
+      "end": 264.16,
+      "text": "However, some experts think that apps cannot replace human personal trainers.",
+      "blanks": []
+    },
+    {
+      "index": 26,
+      "audio": "audio/t1s2/026.mp3",
+      "start": 264.76,
+      "end": 266.92,
+      "text": "An app cannot understand human behavior.",
+      "blanks": [
+        {
+          "id": "t1s2-b022",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 25,
+          "charEnd": 39,
+          "answer": "human behavior",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "audio": "audio/t1s2/027.mp3",
+      "start": 268.08,
+      "end": 272.86,
+      "text": "It will not comprehend that there are competing interests outside of health and fitness.",
+      "blanks": []
+    },
+    {
+      "index": 28,
+      "audio": "audio/t1s2/028.mp3",
+      "start": 274.42,
+      "end": 278.4,
+      "text": "Additionally, a human trainer can add compassion to the workout.",
+      "blanks": [
+        {
+          "id": "t1s2-b023",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 38,
+          "charEnd": 48,
+          "answer": "compassion",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "audio": "audio/t1s2/029.mp3",
+      "start": 279.16,
+      "end": 282.08,
+      "text": "He can also make exercise fun and sustainable.",
+      "blanks": [
+        {
+          "id": "t1s2-b024",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 34,
+          "charEnd": 45,
+          "answer": "sustainable",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "audio": "audio/t1s2/030.mp3",
+      "start": 283.26,
+      "end": 287.14,
+      "text": "Trainers can monitor whether a person is doing exercises correctly.",
+      "blanks": []
+    },
+    {
+      "index": 31,
+      "audio": "audio/t1s2/031.mp3",
+      "start": 288.22,
+      "end": 290.34,
+      "text": "This can safeguard against injuries.",
+      "blanks": []
+    },
+    {
+      "index": 32,
+      "audio": "audio/t1s2/032.mp3",
+      "start": 291.08,
+      "end": 294.72,
+      "text": "An app cannot perceive such subtleties.",
+      "blanks": []
+    }
+  ]
+}

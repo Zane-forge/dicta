@@ -1,0 +1,420 @@
+{
+  "id": "cet4y202606-t1-p2-q8-15",
+  "bookId": "cet4y202606",
+  "bookNumber": 202606,
+  "exam": "cet4",
+  "year": 2026,
+  "month": 6,
+  "variant": 1,
+  "materialType": "conversation",
+  "test": 1,
+  "part": 2,
+  "firstQuestion": 8,
+  "lastQuestion": 15,
+  "audio": "cet4y202606/audio/cet4y202606-t1-p2.mp3",
+  "durationSec": 375.97,
+  "blocks": [
+    {
+      "kind": "choice",
+      "firstQuestion": 8,
+      "lastQuestion": 11,
+      "instruction": "Conversation 1 · Questions 8–11",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 0,
+        "end": 184.76
+      },
+      "questions": [
+        {
+          "numbers": [
+            8
+          ],
+          "selectCount": 1,
+          "prompt": "What exhibits does the man like best in the museum he visited?",
+          "options": [
+            {
+              "key": "A",
+              "text": "The coin collection."
+            },
+            {
+              "key": "B",
+              "text": "The primitive tools."
+            },
+            {
+              "key": "C",
+              "text": "The ancient ornaments."
+            },
+            {
+              "key": "D",
+              "text": "The 2,000-year-old clothes."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 9.2,
+          "clipEnd": 19.47,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 9.2,
+              "end": 19.47
+            }
+          ],
+          "transcript": "The primitive tools early humans used tell a lot about their life, but my favorite is the coin collection.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202606",
+              "sectionId": "t1s2",
+              "sentenceIndex": 4
+            }
+          ]
+        },
+        {
+          "numbers": [
+            9
+          ],
+          "selectCount": 1,
+          "prompt": "What does the woman say about the old city centre?",
+          "options": [
+            {
+              "key": "A",
+              "text": "It is charming with narrow but beautiful streets."
+            },
+            {
+              "key": "B",
+              "text": "It attracts visitors from every corner of the world."
+            },
+            {
+              "key": "C",
+              "text": "It has flowers displayed around the Trevi Fountain."
+            },
+            {
+              "key": "D",
+              "text": "It is more attractive than the pictures in guidebooks."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 26.52,
+          "clipEnd": 33.97,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 26.52,
+              "end": 33.97
+            }
+          ],
+          "transcript": "The streets are narrow but beautiful with plenty of charm.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202606",
+              "sectionId": "t1s2",
+              "sentenceIndex": 9
+            }
+          ]
+        },
+        {
+          "numbers": [
+            10
+          ],
+          "selectCount": 1,
+          "prompt": "What does the man say about the square with the Spanish steps?",
+          "options": [
+            {
+              "key": "A",
+              "text": "It is covered with wild grass."
+            },
+            {
+              "key": "B",
+              "text": "It is very famous and pretty."
+            },
+            {
+              "key": "C",
+              "text": "It is located away from an old church."
+            },
+            {
+              "key": "D",
+              "text": "It is surrounded by Spanish-style houses."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 67.9,
+          "clipEnd": 80.35,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 67.9,
+              "end": 80.35
+            }
+          ],
+          "transcript": "It's very famous and pretty.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202606",
+              "sectionId": "t1s2",
+              "sentenceIndex": 24
+            }
+          ]
+        },
+        {
+          "numbers": [
+            11
+          ],
+          "selectCount": 1,
+          "prompt": "What does the woman say she is going to do first?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Ask Kathy what her plan is."
+            },
+            {
+              "key": "B",
+              "text": "Tell Kathy Mike will join them."
+            },
+            {
+              "key": "C",
+              "text": "Ask Kathy if she'd like to see the square."
+            },
+            {
+              "key": "D",
+              "text": "Tell Kathy Mike would like to have a change."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 91.5,
+          "clipEnd": 98.21,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 91.5,
+              "end": 98.21
+            }
+          ],
+          "transcript": "Let me ask her first, but I'm sure she'll be up for it.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202606",
+              "sectionId": "t1s2",
+              "sentenceIndex": 31
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "firstQuestion": 12,
+      "lastQuestion": 15,
+      "instruction": "Conversation 2 · Questions 12–15",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 184.76,
+        "end": 375.97
+      },
+      "questions": [
+        {
+          "numbers": [
+            12
+          ],
+          "selectCount": 1,
+          "prompt": "What advice does the man want to get from the woman?",
+          "options": [
+            {
+              "key": "A",
+              "text": "How to fit into the bigger picture."
+            },
+            {
+              "key": "B",
+              "text": "How to get on with colleagues."
+            },
+            {
+              "key": "C",
+              "text": "How to create a solid first impression."
+            },
+            {
+              "key": "D",
+              "text": "How to succeed in a new job."
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "clipStart": 186.72,
+          "clipEnd": 192.27,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 186.72,
+              "end": 192.27
+            }
+          ],
+          "transcript": "I start mine next week.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202606",
+              "sectionId": "t1s2",
+              "sentenceIndex": 33
+            }
+          ]
+        },
+        {
+          "numbers": [
+            13
+          ],
+          "selectCount": 1,
+          "prompt": "What does the woman say is the most important thing for the man to do at first?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Get familiar with all the details of his job description."
+            },
+            {
+              "key": "B",
+              "text": "Learn about the relations within the organization."
+            },
+            {
+              "key": "C",
+              "text": "Recognize his own limitations and weaknesses."
+            },
+            {
+              "key": "D",
+              "text": "Understand his role from various perspectives."
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "clipStart": 211.52,
+          "clipEnd": 224.09,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 211.52,
+              "end": 224.09
+            }
+          ],
+          "transcript": "The most important thing for you to do at first is to understand your role from multiple perspectives.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202606",
+              "sectionId": "t1s2",
+              "sentenceIndex": 39
+            }
+          ]
+        },
+        {
+          "numbers": [
+            14
+          ],
+          "selectCount": 1,
+          "prompt": "What does the man say he is feeling a bit uneasy about?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Learning history."
+            },
+            {
+              "key": "B",
+              "text": "Meeting his boss."
+            },
+            {
+              "key": "C",
+              "text": "Creating reports for other departments to use."
+            },
+            {
+              "key": "D",
+              "text": "Leaving his coworkers in the present company."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 267.3,
+          "clipEnd": 271.69,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 267.3,
+              "end": 271.69
+            }
+          ],
+          "transcript": "I'm feeling a bit uneasy about meeting my boss as well.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202606",
+              "sectionId": "t1s2",
+              "sentenceIndex": 51
+            }
+          ]
+        },
+        {
+          "numbers": [
+            15
+          ],
+          "selectCount": 1,
+          "prompt": "What does the woman suggest the man do to gain insight about the running of the business?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Get to know the decision-makers."
+            },
+            {
+              "key": "B",
+              "text": "Acquire decision-making authority."
+            },
+            {
+              "key": "C",
+              "text": "Promote its products and services."
+            },
+            {
+              "key": "D",
+              "text": "Observe its overall management."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 272.23,
+          "clipEnd": 282.89,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 272.23,
+              "end": 282.89
+            }
+          ],
+          "transcript": "However, it's crucial that you get to know the people who have decision-making authority to gain insight regarding how the business is run and decisions are made.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202606",
+              "sectionId": "t1s2",
+              "sentenceIndex": 53
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

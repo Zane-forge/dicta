@@ -1,0 +1,123 @@
+{
+  "id": "cam17-t4-p3-q21-24",
+  "bookId": "cam17",
+  "bookNumber": 17,
+  "test": 4,
+  "part": 3,
+  "firstQuestion": 21,
+  "lastQuestion": 24,
+  "audio": "cam17/audio/cam17-t4-p3.mp3",
+  "durationSec": 411.61,
+  "blocks": [
+    {
+      "kind": "choice",
+      "firstQuestion": 21,
+      "lastQuestion": 24,
+      "instruction": "Choose TWO letters, A–E.",
+      "questions": [
+        {
+          "numbers": [
+            21,
+            22
+          ],
+          "selectCount": 2,
+          "prompt": "Which TWO points do Thomas and Jeanne make about Thomas's sporting activities at school?",
+          "options": [
+            {
+              "key": "A",
+              "text": "He should have felt more positive about them."
+            },
+            {
+              "key": "B",
+              "text": "The training was too challenging for him."
+            },
+            {
+              "key": "C",
+              "text": "He could have worked harder at them."
+            },
+            {
+              "key": "D",
+              "text": "His parents were disappointed in him."
+            },
+            {
+              "key": "E",
+              "text": "His fellow students admired him."
+            }
+          ],
+          "answers": [
+            "C",
+            "E"
+          ],
+          "clipStart": 54.2,
+          "clipEnd": 78.12,
+          "transcript": "all my classmates assumed I would achieve it; they thought I was brilliant [E] ... Perhaps they should have pushed me harder [C]",
+          "trapDetail": "'classmates thought I was brilliant' = students admired him (E); 'pushed me harder / worked harder' (C).",
+          "distractors": [],
+          "clips": [
+            {
+              "label": "答案 E",
+              "start": 54.2,
+              "end": 60.16
+            },
+            {
+              "label": "答案 C",
+              "start": 75.18,
+              "end": 78.12
+            }
+          ]
+        },
+        {
+          "numbers": [
+            23,
+            24
+          ],
+          "selectCount": 2,
+          "prompt": "Which TWO feelings did Thomas experience when he was in Kenya?",
+          "options": [
+            {
+              "key": "A",
+              "text": "disbelief"
+            },
+            {
+              "key": "B",
+              "text": "relief"
+            },
+            {
+              "key": "C",
+              "text": "stress"
+            },
+            {
+              "key": "D",
+              "text": "gratitude"
+            },
+            {
+              "key": "E",
+              "text": "homesickness"
+            }
+          ],
+          "answers": [
+            "A",
+            "D"
+          ],
+          "clipStart": 100.15,
+          "clipEnd": 117.88,
+          "transcript": "how fortunate I was. What a great chance this was [D] ... I thought 'this can't be happening' [A]",
+          "trapDetail": "'how fortunate I was' = gratitude (D); 'this can't be happening' = disbelief (A).",
+          "distractors": [],
+          "clips": [
+            {
+              "label": "答案 D",
+              "start": 100.15,
+              "end": 104.93
+            },
+            {
+              "label": "答案 A",
+              "start": 115.38,
+              "end": 117.88
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

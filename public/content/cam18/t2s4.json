@@ -1,0 +1,522 @@
+{
+  "id": "t2s4",
+  "test": 2,
+  "section": 4,
+  "title": "Reason",
+  "sentences": [
+    {
+      "index": 0,
+      "audio": "audio/t2s4/000.mp3",
+      "start": 71.04,
+      "end": 80.83,
+      "text": "Good morning. Now, we've been asked to choose an aspect of European clothing or fashion and to talk about its development over time.",
+      "blanks": [
+        {
+          "id": "t2s4-b001",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 110,
+          "charEnd": 131,
+          "answer": "development over time",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "audio": "audio/t2s4/001.mp3",
+      "start": 80.83,
+      "end": 87.06,
+      "text": "I decided to focus on a rather small area of clothing and that's pockets.",
+      "blanks": [
+        {
+          "id": "t2s4-b002",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 13,
+          "charEnd": 21,
+          "answer": "focus on",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "audio": "audio/t2s4/002.mp3",
+      "start": 87.06,
+      "end": 90.49,
+      "text": "I chose pockets for two reasons, really.",
+      "blanks": []
+    },
+    {
+      "index": 3,
+      "audio": "audio/t2s4/003.mp3",
+      "start": 90.49,
+      "end": 106.81,
+      "text": "We all have them – in jeans, jackets, coats, for example – and even though we often carry bags or briefcases as well, nothing is quite as convenient as being able to pop your phone or credit card into your pocket.",
+      "blanks": [
+        {
+          "id": "t2s4-b003",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 98,
+          "charEnd": 108,
+          "answer": "briefcases",
+          "accepted": []
+        },
+        {
+          "id": "t2s4-b004",
+          "kind": "keypoint",
+          "questionNo": 31,
+          "charStart": 138,
+          "charEnd": 148,
+          "answer": "convenient",
+          "accepted": []
+        },
+        {
+          "id": "t2s4-b005",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 184,
+          "charEnd": 195,
+          "answer": "credit card",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "audio": "audio/t2s4/004.mp3",
+      "start": 106.81,
+      "end": 116.85,
+      "text": "Yet, I suspect that, other than that, people don't really think about pockets too much and they're rather overlooked as a fashion item.",
+      "blanks": [
+        {
+          "id": "t2s4-b006",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 106,
+          "charEnd": 116,
+          "answer": "overlooked",
+          "accepted": []
+        },
+        {
+          "id": "t2s4-b007",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 122,
+          "charEnd": 134,
+          "answer": "fashion item",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "audio": "audio/t2s4/005.mp3",
+      "start": 116.85,
+      "end": 124.04,
+      "text": "It's certainly very interesting to go back in time and see how pockets developed for men and women.",
+      "blanks": []
+    },
+    {
+      "index": 6,
+      "audio": "audio/t2s4/006.mp3",
+      "start": 124.04,
+      "end": 131.7,
+      "text": "In the 18th century, fashions were quite different from the way they are now, and pockets were too.",
+      "blanks": []
+    },
+    {
+      "index": 7,
+      "audio": "audio/t2s4/007.mp3",
+      "start": 131.7,
+      "end": 139.57,
+      "text": "If we think about male fashion first... that was the time when suits became popular.",
+      "blanks": [
+        {
+          "id": "t2s4-b008",
+          "kind": "keypoint",
+          "questionNo": 32,
+          "charStart": 63,
+          "charEnd": 68,
+          "answer": "suits",
+          "accepted": [
+            "suit"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "audio": "audio/t2s4/008.mp3",
+      "start": 139.57,
+      "end": 159.1,
+      "text": "Trousers were knee-length only and referred to as 'breeches', the waistcoats were short and the jackets were long, but all three garments were lined with material and pockets were sewn into this cloth by whichever tailor the customer used.",
+      "blanks": [
+        {
+          "id": "t2s4-b009",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 35,
+          "charEnd": 49,
+          "answer": "referred to as",
+          "accepted": []
+        },
+        {
+          "id": "t2s4-b010",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 129,
+          "charEnd": 137,
+          "answer": "garments",
+          "accepted": []
+        },
+        {
+          "id": "t2s4-b011",
+          "kind": "keypoint",
+          "questionNo": 33,
+          "charStart": 214,
+          "charEnd": 220,
+          "answer": "tailor",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "audio": "audio/t2s4/009.mp3",
+      "start": 159.1,
+      "end": 169.12,
+      "text": "The wearer could then carry small objects such as pencils or coins on their person and reach them through a gap in the lining.",
+      "blanks": [
+        {
+          "id": "t2s4-b012",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 108,
+          "charEnd": 111,
+          "answer": "gap",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "audio": "audio/t2s4/010.mp3",
+      "start": 169.12,
+      "end": 190.39,
+      "text": "Coat pockets became increasingly decorative on the outside for men who wanted to look stylish, but they were often larger but plainer if the wearer was someone with a profession who needed to carry medical instruments – a doctor or physician, for example.",
+      "blanks": [
+        {
+          "id": "t2s4-b013",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 33,
+          "charEnd": 43,
+          "answer": "decorative",
+          "accepted": []
+        },
+        {
+          "id": "t2s4-b014",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 86,
+          "charEnd": 93,
+          "answer": "stylish",
+          "accepted": []
+        },
+        {
+          "id": "t2s4-b015",
+          "kind": "keypoint",
+          "questionNo": 34,
+          "charStart": 167,
+          "charEnd": 177,
+          "answer": "profession",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "audio": "audio/t2s4/011.mp3",
+      "start": 190.39,
+      "end": 197.57,
+      "text": "The development of women's pockets was a little different.",
+      "blanks": []
+    },
+    {
+      "index": 12,
+      "audio": "audio/t2s4/012.mp3",
+      "start": 197.57,
+      "end": 203.5,
+      "text": "For one thing, they weren't nearly as visible or as easy to reach as men's.",
+      "blanks": [
+        {
+          "id": "t2s4-b016",
+          "kind": "keypoint",
+          "questionNo": 35,
+          "charStart": 38,
+          "charEnd": 45,
+          "answer": "visible",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "audio": "audio/t2s4/013.mp3",
+      "start": 203.5,
+      "end": 214.37,
+      "text": "In the 18th and 19th centuries, women carried numerous possessions on their person and some of these could be worth a lot of money.",
+      "blanks": []
+    },
+    {
+      "index": 14,
+      "audio": "audio/t2s4/014.mp3",
+      "start": 214.37,
+      "end": 223.13,
+      "text": "Women were more vulnerable to theft and wealthy women, in particular, worried constantly about pickpockets.",
+      "blanks": [
+        {
+          "id": "t2s4-b017",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 16,
+          "charEnd": 35,
+          "answer": "vulnerable to theft",
+          "accepted": []
+        },
+        {
+          "id": "t2s4-b018",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 95,
+          "charEnd": 106,
+          "answer": "pickpockets",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "audio": "audio/t2s4/015.mp3",
+      "start": 223.13,
+      "end": 229.86,
+      "text": "So – what they did was to have a pair of pockets made that were tied together with string.",
+      "blanks": [
+        {
+          "id": "t2s4-b019",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 64,
+          "charEnd": 77,
+          "answer": "tied together",
+          "accepted": []
+        },
+        {
+          "id": "t2s4-b020",
+          "kind": "keypoint",
+          "questionNo": 36,
+          "charStart": 83,
+          "charEnd": 89,
+          "answer": "string",
+          "accepted": [
+            "strings"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "audio": "audio/t2s4/016.mp3",
+      "start": 229.86,
+      "end": 243.84,
+      "text": "The pockets were made of fabric, which might be recycled cloth if the wearer had little money or something more expensive, such as linen, sometimes featuring very delicate embroidery.",
+      "blanks": [
+        {
+          "id": "t2s4-b021",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 25,
+          "charEnd": 31,
+          "answer": "fabric",
+          "accepted": []
+        },
+        {
+          "id": "t2s4-b022",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 48,
+          "charEnd": 62,
+          "answer": "recycled cloth",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "audio": "audio/t2s4/017.mp3",
+      "start": 243.84,
+      "end": 250.05,
+      "text": "Women tied the pockets around their waist so that they hung beneath their clothes.",
+      "blanks": [
+        {
+          "id": "t2s4-b023",
+          "kind": "keypoint",
+          "questionNo": 37,
+          "charStart": 36,
+          "charEnd": 41,
+          "answer": "waist",
+          "accepted": [
+            "waists"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "audio": "audio/t2s4/018.mp3",
+      "start": 250.05,
+      "end": 260.92,
+      "text": "Remember, skirts were long then and there was plenty of room to hide a whole range of small possessions between the layers of petticoats that were commonly worn.",
+      "blanks": []
+    },
+    {
+      "index": 19,
+      "audio": "audio/t2s4/019.mp3",
+      "start": 260.92,
+      "end": 269.26,
+      "text": "They would have an opening in the folds of their skirts through which they could reach whatever they needed, like their perfume.",
+      "blanks": [
+        {
+          "id": "t2s4-b024",
+          "kind": "keypoint",
+          "questionNo": 38,
+          "charStart": 120,
+          "charEnd": 127,
+          "answer": "perfume",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "audio": "audio/t2s4/020.mp3",
+      "start": 269.26,
+      "end": 290.0,
+      "text": "Working women, of course, also needed to carry around items that they might use for whatever job or trade they were involved in, but their pairs of pockets still remained on the inside of their clothing, they just got bigger or longer sometimes reaching down to their knees!",
+      "blanks": [
+        {
+          "id": "t2s4-b025",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 41,
+          "charEnd": 53,
+          "answer": "carry around",
+          "accepted": []
+        },
+        {
+          "id": "t2s4-b026",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 116,
+          "charEnd": 127,
+          "answer": "involved in",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "audio": "audio/t2s4/021.mp3",
+      "start": 290.0,
+      "end": 301.06,
+      "text": "So the tie-on pockets went well into the 19th century and only changed when fashion altered towards the end of that period.",
+      "blanks": []
+    },
+    {
+      "index": 22,
+      "audio": "audio/t2s4/022.mp3",
+      "start": 301.06,
+      "end": 313.38,
+      "text": "That's when dresses became tighter and less bulky, and the pairs of pockets became very noticeable – they stood out too much and detracted from the woman's image.",
+      "blanks": [
+        {
+          "id": "t2s4-b027",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 44,
+          "charEnd": 49,
+          "answer": "bulky",
+          "accepted": []
+        },
+        {
+          "id": "t2s4-b028",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 88,
+          "charEnd": 98,
+          "answer": "noticeable",
+          "accepted": []
+        },
+        {
+          "id": "t2s4-b029",
+          "kind": "keypoint",
+          "questionNo": 39,
+          "charStart": 156,
+          "charEnd": 161,
+          "answer": "image",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "audio": "audio/t2s4/023.mp3",
+      "start": 313.38,
+      "end": 324.28,
+      "text": "Women who had been used to carrying around a range of personal possessions – and still wanted to – needed somewhere to carry these items about their person.",
+      "blanks": [
+        {
+          "id": "t2s4-b030",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 54,
+          "charEnd": 74,
+          "answer": "personal possessions",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "audio": "audio/t2s4/024.mp3",
+      "start": 324.28,
+      "end": 340.68,
+      "text": "That was when small bags, or pouches as they were known, came into fashion and, of course, they inevitably led on to the handbag of more modern times, particularly when fashion removed pockets altogether.",
+      "blanks": [
+        {
+          "id": "t2s4-b031",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 57,
+          "charEnd": 74,
+          "answer": "came into fashion",
+          "accepted": []
+        },
+        {
+          "id": "t2s4-b032",
+          "kind": "keypoint",
+          "questionNo": 40,
+          "charStart": 121,
+          "charEnd": 128,
+          "answer": "handbag",
+          "accepted": [
+            "handbags"
+          ]
+        }
+      ]
+    }
+  ]
+}

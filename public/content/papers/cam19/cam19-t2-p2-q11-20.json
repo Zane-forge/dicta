@@ -1,0 +1,305 @@
+{
+  "id": "cam19-t2-p2-q11-20",
+  "bookId": "cam19",
+  "bookNumber": 19,
+  "test": 2,
+  "part": 2,
+  "firstQuestion": 11,
+  "lastQuestion": 20,
+  "audio": "cam19/audio/cam19-t2-p2.mp3",
+  "durationSec": 384.13,
+  "blocks": [
+    {
+      "kind": "choice",
+      "firstQuestion": 11,
+      "lastQuestion": 16,
+      "instruction": "Choose the correct letter, A, B or C.",
+      "questions": [
+        {
+          "numbers": [
+            11
+          ],
+          "selectCount": 1,
+          "prompt": "What made David leave London and move to Northsea?",
+          "options": [
+            {
+              "key": "A",
+              "text": "He was eager to develop a hobby."
+            },
+            {
+              "key": "B",
+              "text": "He wanted to work shorter hours."
+            },
+            {
+              "key": "C",
+              "text": "He found his job in website design unsatisfying"
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 81.89,
+          "clipEnd": 91.63,
+          "transcript": "keen on boats as a teenager, and I thought if I went to live by the sea, I might be able to pursue that interest a bit more in my free time",
+          "trapDetail": "'pursue that interest in my free time' = 'eager to develop a hobby' (A).",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            12
+          ],
+          "selectCount": 1,
+          "prompt": "The Lifeboat Institution in Northsea was built with money provided by",
+          "options": [
+            {
+              "key": "A",
+              "text": "a local organisation."
+            },
+            {
+              "key": "B",
+              "text": "a local resident."
+            },
+            {
+              "key": "C",
+              "text": "the local council."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 106.48,
+          "clipEnd": 113.3,
+          "transcript": "funds provided by a generous member of the public, who'd lived here all her life",
+          "trapDetail": "'generous member of the public who lived here all her life' = 'a local resident' (B).",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            13
+          ],
+          "selectCount": 1,
+          "prompt": "In his health assessment, the doctor was concerned about the fact that David",
+          "options": [
+            {
+              "key": "A",
+              "text": "might be colour blind."
+            },
+            {
+              "key": "B",
+              "text": "was rather short-sighted."
+            },
+            {
+              "key": "C",
+              "text": "had undergone eye surgery."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 139.83,
+          "clipEnd": 147.09,
+          "transcript": "They gave me tests for colour blindness and they thought I might have a problem there",
+          "trapDetail": "'tests for colour blindness... thought I might have a problem' = 'might be colour blind' (A).",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            14
+          ],
+          "selectCount": 1,
+          "prompt": "After arriving at the lifeboat station, they aim to launch the boat within",
+          "options": [
+            {
+              "key": "A",
+              "text": "five minutes."
+            },
+            {
+              "key": "B",
+              "text": "six to eight minutes."
+            },
+            {
+              "key": "C",
+              "text": "eight and a half minutes."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 157.93,
+          "clipEnd": 163.91,
+          "transcript": "then we try to get the boat off the dock and out to sea in another six to eight minutes",
+          "trapDetail": "5 mins to reach station (distractor A); 6-8 mins to launch boat out to sea (B).",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            15
+          ],
+          "selectCount": 1,
+          "prompt": "As a 'helmsman', David has the responsibility of deciding",
+          "options": [
+            {
+              "key": "A",
+              "text": "who will be the members of his crew."
+            },
+            {
+              "key": "B",
+              "text": "what equipment it will be necessary to take."
+            },
+            {
+              "key": "C",
+              "text": "if the lifeboat should be launched."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 172.49,
+          "clipEnd": 198.36,
+          "transcript": "helmsman', which means I have the ultimate responsibility for the lifeboat... whether to launch",
+          "trapDetail": "Ultimate responsibility for launching -> C.",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            16
+          ],
+          "selectCount": 1,
+          "prompt": "As well as going out on the lifeboat, David",
+          "options": [
+            {
+              "key": "A",
+              "text": "gives talks on safety at sea."
+            },
+            {
+              "key": "B",
+              "text": "helps with fundraising."
+            },
+            {
+              "key": "C",
+              "text": "recruits new volunteers."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 204.24,
+          "clipEnd": 218.78,
+          "transcript": "I speak to youth groups and sailing clubs in the area about the sorts of problems that sailors and swimmers can have",
+          "trapDetail": "'speak to youth groups about problems' = 'gives talks on safety at sea' (A).",
+          "distractors": []
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "firstQuestion": 17,
+      "lastQuestion": 20,
+      "instruction": "Choose TWO letters, A–E.",
+      "questions": [
+        {
+          "numbers": [
+            17,
+            18
+          ],
+          "selectCount": 2,
+          "prompt": "Which TWO things does David say about the lifeboat volunteer training?",
+          "options": [
+            {
+              "key": "A",
+              "text": "The residential course developed his leadership skills."
+            },
+            {
+              "key": "B",
+              "text": "The training in use of ropes and knots was quite brief."
+            },
+            {
+              "key": "C",
+              "text": "The training exercises have built up his mental strength."
+            },
+            {
+              "key": "D",
+              "text": "The casualty care activities were particularly challenging for him."
+            },
+            {
+              "key": "E",
+              "text": "The wave tank activities provided practice in survival techniques."
+            }
+          ],
+          "answers": [
+            "C",
+            "E"
+          ],
+          "clipStart": 264.24,
+          "clipEnd": 309.86,
+          "transcript": "given me the confidence to deal with extreme situations without panicking [C] ... wave-tank where we could experience an overturned lifeboat scenario... what to do if the boat turned over [E]",
+          "trapDetail": "'deal with extreme situations without panicking' = mental strength (C); 'wave-tank overturned boat experience' = survival techniques (E).",
+          "distractors": [],
+          "clips": [
+            {
+              "label": "答案 C",
+              "start": 264.24,
+              "end": 278.2
+            },
+            {
+              "label": "答案 E",
+              "start": 287.1,
+              "end": 309.86
+            }
+          ]
+        },
+        {
+          "numbers": [
+            19,
+            20
+          ],
+          "selectCount": 2,
+          "prompt": "Which TWO things does David find most motivating about the work he does?",
+          "options": [
+            {
+              "key": "A",
+              "text": "working as part of a team"
+            },
+            {
+              "key": "B",
+              "text": "experiences when working in winter"
+            },
+            {
+              "key": "C",
+              "text": "being thanked by those he has helped"
+            },
+            {
+              "key": "D",
+              "text": "the fact that it keeps him fit"
+            },
+            {
+              "key": "E",
+              "text": "the chance to develop new equipment"
+            }
+          ],
+          "answers": [
+            "A",
+            "B"
+          ],
+          "clipStart": 332.29,
+          "clipEnd": 345.84,
+          "transcript": "They're a great group-we're like a family really [A] ... colder months that can be the most rewarding time [B]",
+          "trapDetail": "'great group like family' = working as part of a team (A); 'colder months most rewarding' = working in winter (B).",
+          "distractors": [],
+          "clips": [
+            {
+              "label": "答案 A",
+              "start": 332.29,
+              "end": 345.84
+            },
+            {
+              "label": "答案 B",
+              "start": 334.09,
+              "end": 345.84
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "id": "cam19-t4-p2-q15-18",
+  "bookId": "cam19",
+  "bookNumber": 19,
+  "test": 4,
+  "part": 2,
+  "firstQuestion": 15,
+  "lastQuestion": 18,
+  "audio": "cam19/audio/cam19-t4-p2.mp3",
+  "durationSec": 389.09,
+  "blocks": [
+    {
+      "kind": "matching",
+      "firstQuestion": 15,
+      "lastQuestion": 18,
+      "instruction": "Write the correct letter, A, B, or C next to Questions 15–18. You may choose any letter more than once.",
+      "boxTitle": "Reasons",
+      "allowReuse": true,
+      "options": [
+        {
+          "key": "A",
+          "text": "a lack of confidence"
+        },
+        {
+          "key": "B",
+          "text": "a dislike of running"
+        },
+        {
+          "key": "C",
+          "text": "a lack of time"
+        }
+      ],
+      "questions": [
+        {
+          "number": 15,
+          "prompt": "Ceri",
+          "answer": "A",
+          "clipStart": 226.18,
+          "clipEnd": 230.6,
+          "transcript": "She was worried about being left behind and being the slowest runner",
+          "trapDetail": "'worried about being slowest runner' = 'a lack of confidence' (A).",
+          "distractors": []
+        },
+        {
+          "number": 16,
+          "prompt": "James",
+          "answer": "B",
+          "clipStart": 237.63,
+          "clipEnd": 246.59,
+          "transcript": "James had always hated the idea of running but a friend encouraged him",
+          "trapDetail": "'hated the idea of running' = 'a dislike of running' (B).",
+          "distractors": []
+        },
+        {
+          "number": 17,
+          "prompt": "Leo",
+          "answer": "C",
+          "clipStart": 252.7,
+          "clipEnd": 262.7,
+          "transcript": "wasn't sure he'd be able to fit training into his busy schedule",
+          "trapDetail": "'busy schedule' = 'a lack of time' (C).",
+          "distractors": []
+        },
+        {
+          "number": 18,
+          "prompt": "Mark",
+          "answer": "A",
+          "clipStart": 291.11,
+          "clipEnd": 303.21,
+          "transcript": "It took him months to find the courage to contact us",
+          "trapDetail": "'took months to find the courage' = 'a lack of confidence' (A).",
+          "distractors": []
+        }
+      ],
+      "leadPrompt": "Reason prevented joining"
+    }
+  ],
+  "audioStartSec": 197.38
+}

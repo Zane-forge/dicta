@@ -1,0 +1,420 @@
+{
+  "id": "cet4y202606-t2-p2-q8-15",
+  "bookId": "cet4y202606",
+  "bookNumber": 202606,
+  "exam": "cet4",
+  "year": 2026,
+  "month": 6,
+  "variant": 2,
+  "materialType": "conversation",
+  "test": 2,
+  "part": 2,
+  "firstQuestion": 8,
+  "lastQuestion": 15,
+  "audio": "cet4y202606/audio/cet4y202606-t2-p2.mp3",
+  "durationSec": 354.45,
+  "blocks": [
+    {
+      "kind": "choice",
+      "firstQuestion": 8,
+      "lastQuestion": 11,
+      "instruction": "Conversation 1 · Questions 8–11",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 0,
+        "end": 173.73
+      },
+      "questions": [
+        {
+          "numbers": [
+            8
+          ],
+          "selectCount": 1,
+          "prompt": "Why does the woman call the man?",
+          "options": [
+            {
+              "key": "A",
+              "text": "To book tickets for a musical."
+            },
+            {
+              "key": "B",
+              "text": "To enquire about the price of cats."
+            },
+            {
+              "key": "C",
+              "text": "To pay for her afternoon flight to London."
+            },
+            {
+              "key": "D",
+              "text": "To have her personal computer repaired."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 10.52,
+          "clipEnd": 21.7,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 10.52,
+              "end": 21.7
+            }
+          ],
+          "transcript": "I've been trying to book tickets for the musical Cats in London on the evening of May the 28th, but I can't get the computer to accept my card payment.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202606",
+              "sectionId": "t2s2",
+              "sentenceIndex": 5
+            }
+          ]
+        },
+        {
+          "numbers": [
+            9
+          ],
+          "selectCount": 1,
+          "prompt": "What do we learn about the woman's husband?",
+          "options": [
+            {
+              "key": "A",
+              "text": "He frequents the Lion Theatre."
+            },
+            {
+              "key": "B",
+              "text": "He knows how to sell things well."
+            },
+            {
+              "key": "C",
+              "text": "He is a computer science expert."
+            },
+            {
+              "key": "D",
+              "text": "He is away on a business trip."
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "clipStart": 33.07,
+          "clipEnd": 45.4,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 33.07,
+              "end": 45.4
+            }
+          ],
+          "transcript": "My husband usually does all of these things, but he is in Italy on a business trip until next Thursday, and I know how quickly these things can sell out.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202606",
+              "sectionId": "t2s2",
+              "sentenceIndex": 11
+            }
+          ]
+        },
+        {
+          "numbers": [
+            10
+          ],
+          "selectCount": 1,
+          "prompt": "What does the man say about the tickets at the front?",
+          "options": [
+            {
+              "key": "A",
+              "text": "They are sold at a discount."
+            },
+            {
+              "key": "B",
+              "text": "They are in low demand."
+            },
+            {
+              "key": "C",
+              "text": "They are no longer available."
+            },
+            {
+              "key": "D",
+              "text": "They are not too expensive."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 55.93,
+          "clipEnd": 65.7,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 55.93,
+              "end": 65.7
+            }
+          ],
+          "transcript": "Actually, all the tickets at the front are already sold out anyway.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202606",
+              "sectionId": "t2s2",
+              "sentenceIndex": 15
+            }
+          ]
+        },
+        {
+          "numbers": [
+            11
+          ],
+          "selectCount": 1,
+          "prompt": "What does the woman say she is scared of?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Heights."
+            },
+            {
+              "key": "B",
+              "text": "Circus."
+            },
+            {
+              "key": "C",
+              "text": "Wild animals."
+            },
+            {
+              "key": "D",
+              "text": "Dark nights."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 72.13,
+          "clipEnd": 78.54,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 72.13,
+              "end": 78.54
+            }
+          ],
+          "transcript": "I'm scared of heights, and you can never see anything if you are too high up anyway.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202606",
+              "sectionId": "t2s2",
+              "sentenceIndex": 19
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "firstQuestion": 12,
+      "lastQuestion": 15,
+      "instruction": "Conversation 2 · Questions 12–15",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 173.73,
+        "end": 354.45
+      },
+      "questions": [
+        {
+          "numbers": [
+            12
+          ],
+          "selectCount": 1,
+          "prompt": "Why hasn't the man answered the woman's text messages lately?",
+          "options": [
+            {
+              "key": "A",
+              "text": "He finds it bothersome to reply."
+            },
+            {
+              "key": "B",
+              "text": "He has switched off his phone."
+            },
+            {
+              "key": "C",
+              "text": "He hasn't got the time to text back."
+            },
+            {
+              "key": "D",
+              "text": "He doesn't know how to respond."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 175.99,
+          "clipEnd": 188.88,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 175.99,
+              "end": 188.88
+            }
+          ],
+          "transcript": "I turned off my phone almost a week ago and haven't turned it back on since then.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202606",
+              "sectionId": "t2s2",
+              "sentenceIndex": 24
+            }
+          ]
+        },
+        {
+          "numbers": [
+            13
+          ],
+          "selectCount": 1,
+          "prompt": "What was the man shocked to realize after he downloaded the APP?",
+          "options": [
+            {
+              "key": "A",
+              "text": "His lack of sufficient sleep at night."
+            },
+            {
+              "key": "B",
+              "text": "His addiction to mobile phone games."
+            },
+            {
+              "key": "C",
+              "text": "His excessive use of the mobile phone."
+            },
+            {
+              "key": "D",
+              "text": "His high frequency of surfing the net."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 189.39,
+          "clipEnd": 211.28,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 189.39,
+              "end": 211.28
+            }
+          ],
+          "transcript": "And I was shocked to realize I was using my phone an average of 8 hours a day, and on my worst day, I used it for 12 hours.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202606",
+              "sectionId": "t2s2",
+              "sentenceIndex": 27
+            }
+          ]
+        },
+        {
+          "numbers": [
+            14
+          ],
+          "selectCount": 1,
+          "prompt": "What did the man spend much time doing with his phone?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Shopping online and paying for his purchases."
+            },
+            {
+              "key": "B",
+              "text": "Communicating with friends on social media."
+            },
+            {
+              "key": "C",
+              "text": "Exploring whatever content to his liking."
+            },
+            {
+              "key": "D",
+              "text": "Sharing and posting pictures and videos."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 214.81,
+          "clipEnd": 228.58,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 214.81,
+              "end": 228.58
+            }
+          ],
+          "transcript": "No, my problem was I was spending too much time on social media, messaging friends and commenting on other people's posts.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202606",
+              "sectionId": "t2s2",
+              "sentenceIndex": 30
+            }
+          ]
+        },
+        {
+          "numbers": [
+            15
+          ],
+          "selectCount": 1,
+          "prompt": "Why does the woman say she has to use her mobile phone?",
+          "options": [
+            {
+              "key": "A",
+              "text": "She prefers chatting with others online to meeting them."
+            },
+            {
+              "key": "B",
+              "text": "There are few physical stores near where she lives."
+            },
+            {
+              "key": "C",
+              "text": "Ordering meals online is a great convenience to her."
+            },
+            {
+              "key": "D",
+              "text": "She needs to talk with her friends and family far away."
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "clipStart": 249.65,
+          "clipEnd": 263.22,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 249.65,
+              "end": 263.22
+            }
+          ],
+          "transcript": "That's great for you, but my friends and family don't live in this city, so we can't see each other often, and I don't have any choice but to chat with them online.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202606",
+              "sectionId": "t2s2",
+              "sentenceIndex": 36
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

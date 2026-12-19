@@ -1,0 +1,739 @@
+{
+  "id": "t2s3",
+  "test": 2,
+  "section": 3,
+  "title": "Section C · 讲座与报道",
+  "sentences": [
+    {
+      "index": 0,
+      "audio": "audio/t2s3/000.mp3",
+      "start": 2.05,
+      "end": 7.79,
+      "text": "Many people, myself included, have multiple areas of life they would like to improve.",
+      "blanks": []
+    },
+    {
+      "index": 1,
+      "audio": "audio/t2s3/001.mp3",
+      "start": 7.79,
+      "end": 17.63,
+      "text": "For example, I would like to reach more people with my writing, to lift heavier weights at the gym, and to start practising mindfulness more consistently.",
+      "blanks": []
+    },
+    {
+      "index": 2,
+      "audio": "audio/t2s3/002.mp3",
+      "start": 18.49,
+      "end": 24.05,
+      "text": "Those are just a few of the goals I find desirable, and you probably have a long list yourself.",
+      "blanks": []
+    },
+    {
+      "index": 3,
+      "audio": "audio/t2s3/003.mp3",
+      "start": 25.23,
+      "end": 33.95,
+      "text": "The problem is, even if we are committed to working hard on our goals, our natural tendency is to return to our old habits at some point.",
+      "blanks": [
+        {
+          "id": "t2s3-b001",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 75,
+          "charEnd": 91,
+          "answer": "natural tendency",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "audio": "audio/t2s3/004.mp3",
+      "start": 33.79,
+      "end": 37.95,
+      "text": "Making a permanent lifestyle change is really difficult.",
+      "blanks": [
+        {
+          "id": "t2s3-b002",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 9,
+          "charEnd": 35,
+          "answer": "permanent lifestyle change",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "audio": "audio/t2s3/005.mp3",
+      "start": 38.85,
+      "end": 44.67,
+      "text": "Recently I've come across a few studies that will make these difficult lifestyle changes a bit easier.",
+      "blanks": []
+    },
+    {
+      "index": 6,
+      "audio": "audio/t2s3/006.mp3",
+      "start": 45.27,
+      "end": 51.51,
+      "text": "As you'll see, however, the approach to mastering many areas of life is somewhat counterintuitive.",
+      "blanks": [
+        {
+          "id": "t2s3-b003",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 81,
+          "charEnd": 97,
+          "answer": "counterintuitive",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "audio": "audio/t2s3/007.mp3",
+      "start": 52.81,
+      "end": 63.37,
+      "text": "Research has shown that you are two to three times more likely to stick with your habits if you make a specific plan for when, where, and how you will perform the behavior.",
+      "blanks": [
+        {
+          "id": "t2s3-b004",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 66,
+          "charEnd": 76,
+          "answer": "stick with",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "audio": "audio/t2s3/008.mp3",
+      "start": 64.39,
+      "end": 81.31,
+      "text": "For example, in one study, scientists asked people to fill out a sentence to specify during the next week they would do at least 20 minutes of vigorous exercise on which day, at what time of day, and at or in what place.",
+      "blanks": [
+        {
+          "id": "t2s3-b005",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 143,
+          "charEnd": 160,
+          "answer": "vigorous exercise",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "audio": "audio/t2s3/009.mp3",
+      "start": 81.25,
+      "end": 93.05,
+      "text": "Researchers found that people who filled out this sentence were two to three times more likely to actually exercise compared to a control group who did not make plans for their future behavior.",
+      "blanks": [
+        {
+          "id": "t2s3-b006",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 130,
+          "charEnd": 143,
+          "answer": "control group",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "audio": "audio/t2s3/010.mp3",
+      "start": 94.55,
+      "end": 103.21,
+      "text": "Psychologists call these specific plans implementation intentions because they state when, where, and how you intend to implement a particular behavior.",
+      "blanks": []
+    },
+    {
+      "index": 11,
+      "audio": "audio/t2s3/011.mp3",
+      "start": 104.69,
+      "end": 112.89,
+      "text": "However, follow-up research has discovered implementation intentions only work when you focus on one thing at a time.",
+      "blanks": [
+        {
+          "id": "t2s3-b007",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 9,
+          "charEnd": 27,
+          "answer": "follow-up research",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "audio": "audio/t2s3/012.mp3",
+      "start": 113.49,
+      "end": 123.33,
+      "text": "In fact, researchers found that people who tried to accomplish multiple goals were less committed and less likely to succeed than those who focused on a single goal.",
+      "blanks": []
+    },
+    {
+      "index": 13,
+      "audio": "audio/t2s3/013.mp3",
+      "start": 124.19,
+      "end": 134.61,
+      "text": "Another science-based reason to focus on one thing at a time is that when you begin practising a new habit, it requires a lot of conscious effort to remember to do it.",
+      "blanks": [
+        {
+          "id": "t2s3-b008",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 129,
+          "charEnd": 145,
+          "answer": "conscious effort",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "audio": "audio/t2s3/014.mp3",
+      "start": 135.01,
+      "end": 138.59,
+      "text": "After a while, however, the pattern of behavior becomes easier.",
+      "blanks": []
+    },
+    {
+      "index": 15,
+      "audio": "audio/t2s3/015.mp3",
+      "start": 139.43,
+      "end": 145.53,
+      "text": "Eventually, your new habit becomes a normal routine, and the process is more or less mindless and automatic.",
+      "blanks": []
+    },
+    {
+      "index": 16,
+      "audio": "audio/t2s3/016.mp3",
+      "start": 146.55,
+      "end": 153.65,
+      "text": "The most important thing to note is that there is some tipping point at which new habits become more or less automatic.",
+      "blanks": [
+        {
+          "id": "t2s3-b009",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 55,
+          "charEnd": 68,
+          "answer": "tipping point",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "audio": "audio/t2s3/017.mp3",
+      "start": 153.65,
+      "end": 162.47,
+      "text": "The time it takes to build a habit depends on many factors, including how difficult the habit is, your genetics, and more.",
+      "blanks": []
+    },
+    {
+      "index": 18,
+      "audio": "audio/t2s3/018.mp3",
+      "start": 228.81,
+      "end": 242.45,
+      "text": "It was a lazy, hazy, crazy day on the dwarf planet Pluto when New Horizons, a spacecraft from Earth, flew by at a speed of 31,000 mph (miles per hour) two years ago.",
+      "blanks": []
+    },
+    {
+      "index": 19,
+      "audio": "audio/t2s3/019.mp3",
+      "start": 243.43,
+      "end": 257.13,
+      "text": "The spacecraft took a bunch of photos, made some quick measurements of Pluto's atmosphere, and sent them all back here, giving planetary scientists their first up-close look of the distant dwarf planet.",
+      "blanks": [
+        {
+          "id": "t2s3-b010",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 55,
+          "charEnd": 67,
+          "answer": "measurements",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "audio": "audio/t2s3/020.mp3",
+      "start": 258.23,
+      "end": 266.05,
+      "text": "One of the more bizarre things they found was that the haze in Pluto's atmosphere was much thicker than previously thought.",
+      "blanks": [
+        {
+          "id": "t2s3-b011",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 104,
+          "charEnd": 114,
+          "answer": "previously",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "audio": "audio/t2s3/021.mp3",
+      "start": 266.89,
+      "end": 275.75,
+      "text": "The planet also had an atmosphere much cooler than earlier estimates, topping out at −333.4°F.",
+      "blanks": [
+        {
+          "id": "t2s3-b012",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 51,
+          "charEnd": 68,
+          "answer": "earlier estimates",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "audio": "audio/t2s3/022.mp3",
+      "start": 277.67,
+      "end": 281.59,
+      "text": "Now, a study published in Nature links those two atmospheric observations.",
+      "blanks": []
+    },
+    {
+      "index": 23,
+      "audio": "audio/t2s3/023.mp3",
+      "start": 283.49,
+      "end": 298.69,
+      "text": "A computer model developed by planetary scientist Xi Zhang and colleagues shows the haze of tiny droplets in the upper atmosphere is likely scattering light from the Sun, preventing heat from reaching the planet below.",
+      "blanks": [
+        {
+          "id": "t2s3-b013",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 113,
+          "charEnd": 129,
+          "answer": "upper atmosphere",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "audio": "audio/t2s3/024.mp3",
+      "start": 298.69,
+      "end": 313.75,
+      "text": "We see hazy skies on Earth too, from time to time, whenever solid particles get suspended in the air—from water-based fogs, to ash from fires, to the toxic droplets that make up a thick smog.",
+      "blanks": [
+        {
+          "id": "t2s3-b014",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 60,
+          "charEnd": 75,
+          "answer": "solid particles",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "audio": "audio/t2s3/025.mp3",
+      "start": 314.41,
+      "end": 320.83,
+      "text": "But on Earth, the overall temperature of the planet is dominated by the distribution of gases in our atmosphere.",
+      "blanks": [
+        {
+          "id": "t2s3-b015",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 72,
+          "charEnd": 84,
+          "answer": "distribution",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "audio": "audio/t2s3/026.mp3",
+      "start": 321.63,
+      "end": 326.09,
+      "text": "On Pluto, the authors suggest, haze might be more influential.",
+      "blanks": []
+    },
+    {
+      "index": 27,
+      "audio": "audio/t2s3/027.mp3",
+      "start": 328.69,
+      "end": 337.71,
+      "text": "Particles can reflect light from the Sun here on Earth: It happens after volcanoes erupt, emitting clouds of particles that reflect the Sun's rays into the atmosphere.",
+      "blanks": [
+        {
+          "id": "t2s3-b016",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 14,
+          "charEnd": 27,
+          "answer": "reflect light",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "audio": "audio/t2s3/028.mp3",
+      "start": 338.75,
+      "end": 344.85,
+      "text": "Some people even propose imitating this phenomenon to alleviate the effects of climate change.",
+      "blanks": [
+        {
+          "id": "t2s3-b017",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 79,
+          "charEnd": 93,
+          "answer": "climate change",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "audio": "audio/t2s3/029.mp3",
+      "start": 345.73,
+      "end": 351.91,
+      "text": "But our planet isn't dominated by that process, or at least it hasn't been for a few billion years.",
+      "blanks": []
+    },
+    {
+      "index": 30,
+      "audio": "audio/t2s3/030.mp3",
+      "start": 352.83,
+      "end": 363.63,
+      "text": "If Pluto's atmosphere is very different from ours and from that of other nearby planets, it could help scientists expand their understanding of planetary atmospheres.",
+      "blanks": []
+    },
+    {
+      "index": 31,
+      "audio": "audio/t2s3/031.mp3",
+      "start": 364.57,
+      "end": 375.45,
+      "text": "But right now, this is just a good guess based on data from New Horizons and a sophisticated computer model, not direct observations of the haze's composition.",
+      "blanks": [
+        {
+          "id": "t2s3-b018",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 113,
+          "charEnd": 132,
+          "answer": "direct observations",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "audio": "audio/t2s3/032.mp3",
+      "start": 376.69,
+      "end": 385.51,
+      "text": "There are other theories floating around to explain Pluto's cool temperatures, including blaming the cold air on gases in the atmosphere.",
+      "blanks": []
+    },
+    {
+      "index": 33,
+      "audio": "audio/t2s3/033.mp3",
+      "start": 386.57,
+      "end": 393.53,
+      "text": "Luckily, the authors will get a chance to test their notions when the James Webb Space Telescope launches later.",
+      "blanks": []
+    },
+    {
+      "index": 34,
+      "audio": "audio/t2s3/034.mp3",
+      "start": 394.37,
+      "end": 404.15,
+      "text": "That observatory can detect different spectrums of light, which the hazy Plutonian atmosphere would be positively glowing with as it scattered sunlight.",
+      "blanks": []
+    },
+    {
+      "index": 35,
+      "audio": "audio/t2s3/035.mp3",
+      "start": 404.95,
+      "end": 411.71,
+      "text": "The researchers just have to wait and see if the light from the telescope validates their bright idea.",
+      "blanks": [
+        {
+          "id": "t2s3-b019",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 74,
+          "charEnd": 83,
+          "answer": "validates",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 36,
+      "audio": "audio/t2s3/036.mp3",
+      "start": 477.18,
+      "end": 484.01,
+      "text": "Parents have a small window where they can influence their 8- to 10-year-old children's music taste, researchers have concluded.",
+      "blanks": [
+        {
+          "id": "t2s3-b020",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 43,
+          "charEnd": 52,
+          "answer": "influence",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 37,
+      "audio": "audio/t2s3/037.mp3",
+      "start": 484.05,
+      "end": 496.43,
+      "text": "The 24-month time frame comes at an age when youngsters are old enough to appreciate poetic lyrics and snappy tunes, but have not yet started to be embarrassed by their mother and father's preferences.",
+      "blanks": [
+        {
+          "id": "t2s3-b021",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 13,
+          "charEnd": 23,
+          "answer": "time frame",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 38,
+      "audio": "audio/t2s3/038.mp3",
+      "start": 497.49,
+      "end": 497.71,
+      "text": "Dr.",
+      "blanks": []
+    },
+    {
+      "index": 39,
+      "audio": "audio/t2s3/039.mp3",
+      "start": 499.03,
+      "end": 508.31,
+      "text": "Hauke Egermann, a lecturer in music at the University of York, carried out a literature review into more than a dozen studies looking at parental musical influence.",
+      "blanks": [
+        {
+          "id": "t2s3-b022",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 77,
+          "charEnd": 94,
+          "answer": "literature review",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 40,
+      "audio": "audio/t2s3/040.mp3",
+      "start": 509.13,
+      "end": 518.31,
+      "text": "\"Children have an openness to new music, and this means parents have an important role to play in developing the musical preferences of their kids,\" he said.",
+      "blanks": []
+    },
+    {
+      "index": 41,
+      "audio": "audio/t2s3/041.mp3",
+      "start": 520.31,
+      "end": 527.17,
+      "text": "However, time is of the essence as parental influence is most likely to be effective during the critical time period before age ten.",
+      "blanks": [
+        {
+          "id": "t2s3-b023",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 35,
+          "charEnd": 53,
+          "answer": "parental influence",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 42,
+      "audio": "audio/t2s3/042.mp3",
+      "start": 528.45,
+      "end": 535.35,
+      "text": "During adolescence, children tend to gravitate away from their parents' choices and are more influenced by their peers.",
+      "blanks": [
+        {
+          "id": "t2s3-b024",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 7,
+          "charEnd": 18,
+          "answer": "adolescence",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b025",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 113,
+          "charEnd": 118,
+          "answer": "peers",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 43,
+      "audio": "audio/t2s3/043.mp3",
+      "start": 536.09,
+      "end": 548.73,
+      "text": "A separate survey of 2,000 British parents by music streaming service Deezer also found that nearly four-fifths of parents agreed that their children were far more receptive to their musical suggestions before the age of ten.",
+      "blanks": [
+        {
+          "id": "t2s3-b026",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 164,
+          "charEnd": 173,
+          "answer": "receptive",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 44,
+      "audio": "audio/t2s3/044.mp3",
+      "start": 550.73,
+      "end": 558.71,
+      "text": "In contrast, just 10 percent of parents reported positive reactions from their teenage children when they shared their favorite music.",
+      "blanks": []
+    },
+    {
+      "index": 45,
+      "audio": "audio/t2s3/045.mp3",
+      "start": 559.57,
+      "end": 567.47,
+      "text": "Some 79 percent of fathers said they had tried to influence their children's music, but just 69 percent of mothers.",
+      "blanks": []
+    },
+    {
+      "index": 46,
+      "audio": "audio/t2s3/046.mp3",
+      "start": 568.31,
+      "end": 581.41,
+      "text": "However, mothers were more effective, with 38 percent reporting that their kids loved the tunes they shared, compared to 30 percent of dads who, in some cases, said their children cried or even fell asleep.",
+      "blanks": []
+    },
+    {
+      "index": 47,
+      "audio": "audio/t2s3/047.mp3",
+      "start": 582.41,
+      "end": 582.49,
+      "text": "Dr.",
+      "blanks": []
+    },
+    {
+      "index": 48,
+      "audio": "audio/t2s3/048.mp3",
+      "start": 582.91,
+      "end": 590.43,
+      "text": "Egermann claims introducing children to a variety of musical styles is the key to fostering good taste in later life.",
+      "blanks": [
+        {
+          "id": "t2s3-b027",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 82,
+          "charEnd": 91,
+          "answer": "fostering",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 49,
+      "audio": "audio/t2s3/049.mp3",
+      "start": 591.29,
+      "end": 601.97,
+      "text": "\"By playing children a variety of genres before this critical period, research on familiarization suggests they will enjoy lots of different types of music as adults,\" he added.",
+      "blanks": [
+        {
+          "id": "t2s3-b028",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 53,
+          "charEnd": 68,
+          "answer": "critical period",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 50,
+      "audio": "audio/t2s3/050.mp3",
+      "start": 604.61,
+      "end": 615.65,
+      "text": "The benefits of having a wider taste in music include the ability to manage their emotions more effectively, socialize and bond with others more easily, and to have a better understanding of other cultures as well.",
+      "blanks": [
+        {
+          "id": "t2s3-b029",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 69,
+          "charEnd": 90,
+          "answer": "manage their emotions",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 51,
+      "audio": "audio/t2s3/051.mp3",
+      "start": 616.83,
+      "end": 616.91,
+      "text": "Dr.",
+      "blanks": []
+    },
+    {
+      "index": 52,
+      "audio": "audio/t2s3/052.mp3",
+      "start": 617.31,
+      "end": 626.51,
+      "text": "Egermann advises parents not to push their favorite music too hard on their children, but instead play it as background music while a child is playing.",
+      "blanks": []
+    },
+    {
+      "index": 53,
+      "audio": "audio/t2s3/053.mp3",
+      "start": 627.17,
+      "end": 634.25,
+      "text": "They can also help create positive memories about artists and bands by going to concerts and live music events together.",
+      "blanks": [
+        {
+          "id": "t2s3-b030",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 93,
+          "charEnd": 110,
+          "answer": "live music events",
+          "accepted": []
+        }
+      ]
+    }
+  ]
+}

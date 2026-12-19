@@ -1,0 +1,420 @@
+{
+  "id": "cet6y202412-t2-p1-q1-8",
+  "bookId": "cet6y202412",
+  "bookNumber": 202412,
+  "exam": "cet6",
+  "year": 2024,
+  "month": 12,
+  "variant": 2,
+  "materialType": "conversation",
+  "test": 2,
+  "part": 1,
+  "firstQuestion": 1,
+  "lastQuestion": 8,
+  "audio": "cet6y202412/audio/cet6y202412-t2-p1.mp3",
+  "durationSec": 395.8,
+  "blocks": [
+    {
+      "kind": "choice",
+      "firstQuestion": 1,
+      "lastQuestion": 4,
+      "instruction": "Conversation 1 · Questions 1–4",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 0,
+        "end": 195.09
+      },
+      "questions": [
+        {
+          "numbers": [
+            1
+          ],
+          "selectCount": 1,
+          "prompt": "What did the man want to discuss with the woman?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Changing his major."
+            },
+            {
+              "key": "B",
+              "text": "His family situation."
+            },
+            {
+              "key": "C",
+              "text": "Revising his graduation thesis."
+            },
+            {
+              "key": "D",
+              "text": "His passion for Art History."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 5.85,
+          "clipEnd": 25.28,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 5.85,
+              "end": 25.28
+            }
+          ],
+          "transcript": "With my family situation getting more complicated and the end of my university education nearing, persisting with Art History just doesn't seem the right choice.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202412",
+              "sectionId": "t2s1",
+              "sentenceIndex": 4
+            }
+          ]
+        },
+        {
+          "numbers": [
+            2
+          ],
+          "selectCount": 1,
+          "prompt": "Why does the man want to give up Art History?",
+          "options": [
+            {
+              "key": "A",
+              "text": "He doesn't think it legitimate to depend on his father."
+            },
+            {
+              "key": "B",
+              "text": "He thinks his financial situation has now changed."
+            },
+            {
+              "key": "C",
+              "text": "He doesn't think it will provide him with a living."
+            },
+            {
+              "key": "D",
+              "text": "He thinks it nourishes the financially secure only."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 42.71,
+          "clipEnd": 59.84,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 42.71,
+              "end": 59.84
+            }
+          ],
+          "transcript": "Art History nourishes my soul, but does nothing to put food on my plate.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202412",
+              "sectionId": "t2s1",
+              "sentenceIndex": 9
+            }
+          ]
+        },
+        {
+          "numbers": [
+            3
+          ],
+          "selectCount": 1,
+          "prompt": "What does the woman advise the man to do?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Try his best to socialize and build a network in the art industry."
+            },
+            {
+              "key": "B",
+              "text": "Seek financially viable employment opportunities after graduation."
+            },
+            {
+              "key": "C",
+              "text": "Investigate all possible ways to become a celebrity in the art world."
+            },
+            {
+              "key": "D",
+              "text": "Strike a balance between intellectual pursuits and financial security."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 64.78,
+          "clipEnd": 87.56,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 64.78,
+              "end": 87.56
+            }
+          ],
+          "transcript": "Networking is key if you want to become a celebrity in the world of museums and galleries.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202412",
+              "sectionId": "t2s1",
+              "sentenceIndex": 14
+            }
+          ]
+        },
+        {
+          "numbers": [
+            4
+          ],
+          "selectCount": 1,
+          "prompt": "What does the man say he really lacks right now?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Money."
+            },
+            {
+              "key": "B",
+              "text": "Time."
+            },
+            {
+              "key": "C",
+              "text": "Determination."
+            },
+            {
+              "key": "D",
+              "text": "Optimism."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 82.51,
+          "clipEnd": 105.68,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 82.51,
+              "end": 105.68
+            }
+          ],
+          "transcript": "When can I find time to research jobs when I have so much to do as it is?",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202412",
+              "sectionId": "t2s1",
+              "sentenceIndex": 18
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "firstQuestion": 5,
+      "lastQuestion": 8,
+      "instruction": "Conversation 2 · Questions 5–8",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 195.09,
+        "end": 395.8
+      },
+      "questions": [
+        {
+          "numbers": [
+            5
+          ],
+          "selectCount": 1,
+          "prompt": "What are the speakers mainly talking about in the conversation?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Their decision on investigating beef consumption."
+            },
+            {
+              "key": "B",
+              "text": "Their original ideas about the domestic market."
+            },
+            {
+              "key": "C",
+              "text": "Their different approaches to a case study."
+            },
+            {
+              "key": "D",
+              "text": "Their end-of-semester business projects."
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "clipStart": 197.77,
+          "clipEnd": 280.18,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 197.77,
+              "end": 280.18
+            }
+          ],
+          "transcript": "I was thinking about a car wash, but it now seems like such a boring notion after hearing your brilliant idea.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202412",
+              "sectionId": "t2s1",
+              "sentenceIndex": 52
+            }
+          ]
+        },
+        {
+          "numbers": [
+            6
+          ],
+          "selectCount": 1,
+          "prompt": "What does the man say makes perfect sense?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Expanding farmland out west."
+            },
+            {
+              "key": "B",
+              "text": "Importing most of the beef."
+            },
+            {
+              "key": "C",
+              "text": "Raising cattle domestically."
+            },
+            {
+              "key": "D",
+              "text": "Continuing to boost economic growth."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 246.48,
+          "clipEnd": 259.38,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 246.48,
+              "end": 259.38
+            }
+          ],
+          "transcript": "Makes perfect sense.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202412",
+              "sectionId": "t2s1",
+              "sentenceIndex": 43
+            }
+          ]
+        },
+        {
+          "numbers": [
+            7
+          ],
+          "selectCount": 1,
+          "prompt": "What business does the woman say has a vast and continual market?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Technical equipment."
+            },
+            {
+              "key": "B",
+              "text": "Business consultancy."
+            },
+            {
+              "key": "C",
+              "text": "Beef."
+            },
+            {
+              "key": "D",
+              "text": "Carwashing."
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "clipStart": 271.4,
+          "clipEnd": 295.64,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 271.4,
+              "end": 295.64
+            }
+          ],
+          "transcript": "You got yourself a vast and continual market.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202412",
+              "sectionId": "t2s1",
+              "sentenceIndex": 57
+            }
+          ]
+        },
+        {
+          "numbers": [
+            8
+          ],
+          "selectCount": 1,
+          "prompt": "Who would the man's imagined business cater to?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Car owners of all walks of life."
+            },
+            {
+              "key": "B",
+              "text": "High-end customers in big cities."
+            },
+            {
+              "key": "C",
+              "text": "Consumers craving for professional service."
+            },
+            {
+              "key": "D",
+              "text": "Well-off dealers seeking a profitable markup."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 297.11,
+          "clipEnd": 318.24,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 297.11,
+              "end": 318.24
+            }
+          ],
+          "transcript": "I was thinking of having it cater to high-end consumers in large cities.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202412",
+              "sectionId": "t2s1",
+              "sentenceIndex": 60
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

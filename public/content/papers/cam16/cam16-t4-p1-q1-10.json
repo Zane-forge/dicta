@@ -1,0 +1,170 @@
+{
+  "id": "cam16-t4-p1-q1-10",
+  "bookId": "cam16",
+  "bookNumber": 16,
+  "test": 4,
+  "part": 1,
+  "firstQuestion": 1,
+  "lastQuestion": 10,
+  "audio": "cam16/audio/cam16-t4-p1.mp3",
+  "durationSec": 426.29,
+  "blocks": [
+    {
+      "kind": "completion",
+      "firstQuestion": 1,
+      "lastQuestion": 10,
+      "instruction": "ONE WORD AND/OR A NUMBER",
+      "sections": [
+        {
+          "heading": "Granary Cottage",
+          "questions": [
+            {
+              "number": 1,
+              "before": "available for week beginning ",
+              "after": " May",
+              "answer": "28th",
+              "accepted": [],
+              "clipStart": 123.01,
+              "clipEnd": 130.01,
+              "transcript": "already booked that week. It's free the week beginning the 28th",
+              "trapDetail": "14th is fully booked (distractor); available week of '28th'.",
+              "distractors": [
+                "14th"
+              ]
+            },
+            {
+              "number": 2,
+              "before": "cost for the week: £ ",
+              "after": "",
+              "answer": "550",
+              "accepted": [],
+              "clipStart": 143.24,
+              "clipEnd": 149.64,
+              "transcript": "beginning of high season, so it'd be £550 for the week",
+              "trapDetail": "Cost: '£550'.",
+              "distractors": [
+                "480"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": null,
+          "questions": [
+            {
+              "number": 3,
+              "before": "",
+              "after": " Cottage: cost for the week: £480",
+              "answer": "Chervil",
+              "accepted": [],
+              "clipStart": 158.26,
+              "clipEnd": 166.54,
+              "transcript": "which we're calling Chervil Cottage",
+              "trapDetail": "Cottage name: 'Chervil'.",
+              "distractors": [
+                "Granary"
+              ]
+            },
+            {
+              "number": 4,
+              "before": "building was originally a ",
+              "after": "",
+              "answer": "garage",
+              "accepted": [],
+              "clipStart": 193.16,
+              "clipEnd": 196.32,
+              "transcript": "The building was built as a garage",
+              "trapDetail": "'originally a garage'.",
+              "distractors": []
+            },
+            {
+              "number": 5,
+              "before": "walk through doors from living room into a ",
+              "after": "",
+              "answer": "garden",
+              "accepted": [],
+              "clipStart": 205.02,
+              "clipEnd": 213.42,
+              "transcript": "french doors from the living room into the garden",
+              "trapDetail": "'into a garden'.",
+              "distractors": [
+                "farmyard"
+              ]
+            },
+            {
+              "number": 6,
+              "before": "several ",
+              "after": " spaces at the front",
+              "answer": "parking",
+              "accepted": [],
+              "clipStart": 221.44,
+              "clipEnd": 229.94,
+              "transcript": "parking isn't a problem – there's plenty of room at the front",
+              "trapDetail": "'parking spaces'.",
+              "distractors": []
+            },
+            {
+              "number": 7,
+              "before": "stove that burns ",
+              "after": "",
+              "answer": "wood",
+              "accepted": [],
+              "clipStart": 310.97,
+              "clipEnd": 319.35,
+              "transcript": "there's a stove. We can provide all the wood you need for it",
+              "trapDetail": "'stove that burns wood'.",
+              "distractors": [
+                "fire"
+              ]
+            },
+            {
+              "number": 8,
+              "before": "views of old ",
+              "after": " from living room",
+              "answer": "bridge",
+              "accepted": [],
+              "clipStart": 341.05,
+              "clipEnd": 348.65,
+              "transcript": "famous stone bridge – it's one of the oldest in the region, and you can see it from the living room",
+              "trapDetail": "'views of old stone bridge'.",
+              "distractors": []
+            },
+            {
+              "number": 9,
+              "before": "view of hilltop ",
+              "after": " from the bedroom",
+              "answer": "monument",
+              "accepted": [],
+              "clipStart": 350.89,
+              "clipEnd": 358.39,
+              "transcript": "lovely view of the hills and the monument at the top",
+              "trapDetail": "'hilltop monument'.",
+              "distractors": [
+                "hills"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Payment",
+          "questions": [
+            {
+              "number": 10,
+              "before": "deadline for final payment: end of ",
+              "after": "",
+              "answer": "March",
+              "accepted": [],
+              "clipStart": 376.32,
+              "clipEnd": 380.94,
+              "transcript": "You're coming in May, so the last day of March, please",
+              "trapDetail": "Holiday in May (distractor); final payment deadline is end of 'March'.",
+              "distractors": [
+                "May"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

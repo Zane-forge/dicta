@@ -1,0 +1,29 @@
+.row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  min-width: 0;
+}
+
+.label {
+  flex: none;
+  font-size: var(--font-meta);
+  font-weight: var(--notebook-meta-weight);
+  color: var(--text-secondary);
+}
+
+.play {
+  flex: none;
+  width: var(--notebook-play-size) !important;
+  height: var(--notebook-play-size) !important;
+  min-width: var(--notebook-play-size) !important;
+  padding: 0 !important;
+  border-radius: var(--radius-pill) !important;
+}
+
+.time {
+  flex: none;
+  font-size: var(--font-meta);
+  font-variant-numeric: tabular-nums;
+  color: var(--text-secondary);
+}

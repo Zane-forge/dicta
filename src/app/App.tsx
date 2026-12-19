@@ -1,0 +1,65 @@
+import { HashRouter, Route, Routes } from "react-router-dom";
+import { AuthSyncProvider, useAuthSync } from "../components/AuthSyncProvider";
+import { ExamProvider } from "../components/ExamProvider";
+import { FullScreenLayout } from "../components/FullScreenLayout";
+import { GlassIntroToast } from "../components/GlassIntroToast";
+import { VisualModeProvider } from "../components/VisualModeProvider";
+import { AuthDialogs } from "../features/auth/AuthDialogs";
+import { DialoguePracticePage } from "../pages/DialoguePracticePage/DialoguePracticePage";
+import { HomePage } from "../pages/HomePage/HomePage";
+import { NotebookPage } from "../pages/NotebookPage/NotebookPage";
+import { PaperPracticePage } from "../pages/PapersPage/PaperPracticePage";
+import { PaperReviewPage } from "../pages/PapersPage/PaperReviewPage";
+import { PapersPage } from "../pages/PapersPage/PapersPage";
+import { PracticePage } from "../pages/PracticePage/PracticePage";
+import { ResultPage } from "../pages/ResultPage/ResultPage";
+
+function AppShell() {
+  const { authReady, activeDialog } = useAuthSync();
+  if (!authReady) {
+    return <FullScreenLayout fill>{null}</FullScreenLayout>;
+  }
+  const hiddenByStandaloneAuth = activeDialog !== null;
+  return (
+    <>
+      <div
+        aria-hidden={hiddenByStandaloneAuth || undefined}
+        style={
+          hiddenByStandaloneAuth
+            ? { height: "100%", visibility: "hidden", pointerEvents: "none" }
+            : { height: "100%" }
+        }
+      >
+        <HashRouter>
+          <Routes>
+            <Route path="/" element={<HomePage />} />
+            <Route path="/papers" element={<PapersPage />} />
+            <Route path="/papers/:groupId" element={<PaperPracticePage />} />
+            <Route path="/papers/:groupId/review/:attemptId" element={<PaperReviewPage />} />
+            <Route path="/papers/:groupId/review" element={<PaperReviewPage />} />
+            <Route path="/notebook" element={<NotebookPage />} />
+            <Route path="/notebook/practice/:jobId/:partNo" element={<DialoguePracticePage />} />
+            <Route path="/practice/:bookId/:sectionId" element={<PracticePage />} />
+            <Route path="/practice/:sectionId" element={<PracticePage />} />
+            <Route path="/result/:bookId/:sectionId" element={<ResultPage />} />
+            <Route path="/result/:sectionId" element={<ResultPage />} />
+          </Routes>
+        </HashRouter>
+      </div>
+      <AuthDialogs />
+      <GlassIntroToast />
+    </>
+  );
+}
+
+export function App() {
+  return (
+    <VisualModeProvider>
+      <ExamProvider>
+        <AuthSyncProvider>
+          <AppShell />
+        </AuthSyncProvider>
+      </ExamProvider>
+    </VisualModeProvider>
+  );
+}

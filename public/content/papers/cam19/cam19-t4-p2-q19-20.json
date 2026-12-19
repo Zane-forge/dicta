@@ -1,0 +1,80 @@
+{
+  "id": "cam19-t4-p2-q19-20",
+  "bookId": "cam19",
+  "bookNumber": 19,
+  "test": 4,
+  "part": 2,
+  "firstQuestion": 19,
+  "lastQuestion": 20,
+  "audio": "cam19/audio/cam19-t4-p2.mp3",
+  "durationSec": 389.09,
+  "blocks": [
+    {
+      "kind": "choice",
+      "firstQuestion": 19,
+      "lastQuestion": 20,
+      "instruction": "Choose the correct letter, A, B or C.",
+      "questions": [
+        {
+          "numbers": [
+            19
+          ],
+          "selectCount": 1,
+          "prompt": "What does Liz say about running her first marathon?",
+          "options": [
+            {
+              "key": "A",
+              "text": "It had always been her ambition."
+            },
+            {
+              "key": "B",
+              "text": "Her husband persuaded her to do it."
+            },
+            {
+              "key": "C",
+              "text": "She nearly gave up before the end."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 319.89,
+          "clipEnd": 330.55,
+          "transcript": "I felt like giving up halfway through -it was only the support of the spectators that kept me going",
+          "trapDetail": "'felt like giving up halfway through' = 'nearly gave up before the end' (C).",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            20
+          ],
+          "selectCount": 1,
+          "prompt": "Liz says new runners should sign up for a race",
+          "options": [
+            {
+              "key": "A",
+              "text": "every six months."
+            },
+            {
+              "key": "B",
+              "text": "within a few weeks of taking up running."
+            },
+            {
+              "key": "C",
+              "text": "after completing several practice runs."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 344.51,
+          "clipEnd": 358.95,
+          "transcript": "after you've been training for a few weeks, it's worth putting your name down for a 5K",
+          "trapDetail": "'after training for a few weeks, put name down' = 'within a few weeks of taking up running' (B).",
+          "distractors": []
+        }
+      ]
+    }
+  ],
+  "audioStartSec": 307.89
+}

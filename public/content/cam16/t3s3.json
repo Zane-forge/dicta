@@ -1,0 +1,594 @@
+{
+  "id": "t3s3",
+  "test": 3,
+  "section": 3,
+  "title": "Which TWO points does Adam make about his experiment on a...",
+  "sentences": [
+    {
+      "index": 0,
+      "audio": "audio/t3s3/000.mp3",
+      "start": 43.14,
+      "end": 49.22,
+      "text": "OK Rosie, shall we try to get some ideas together for our presentation on diet and obesity?",
+      "blanks": [
+        {
+          "id": "t3s3-b001",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 58,
+          "charEnd": 70,
+          "answer": "presentation",
+          "accepted": []
+        },
+        {
+          "id": "t3s3-b002",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 83,
+          "charEnd": 90,
+          "answer": "obesity",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "audio": "audio/t3s3/001.mp3",
+      "start": 49.64,
+      "end": 50.66,
+      "text": "Sure.",
+      "blanks": []
+    },
+    {
+      "index": 2,
+      "audio": "audio/t3s3/002.mp3",
+      "start": 50.66,
+      "end": 57.78,
+      "text": "I can talk about the experiment I did to see if people can tell the difference between real sugar and artificial sweeteners.",
+      "blanks": [
+        {
+          "id": "t3s3-b003",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 21,
+          "charEnd": 31,
+          "answer": "experiment",
+          "accepted": []
+        },
+        {
+          "id": "t3s3-b004",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 59,
+          "charEnd": 78,
+          "answer": "tell the difference",
+          "accepted": []
+        },
+        {
+          "id": "t3s3-b005",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 102,
+          "charEnd": 123,
+          "answer": "artificial sweeteners",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "audio": "audio/t3s3/003.mp3",
+      "start": 58.06,
+      "end": 64.4,
+      "text": "Where you have people drinks with either sugar or artificial sweeteners and they had to say which they thought it was?",
+      "blanks": []
+    },
+    {
+      "index": 4,
+      "audio": "audio/t3s3/004.mp3",
+      "start": 64.86,
+      "end": 73.92,
+      "text": "Yeah. It took me ages to decide exactly how I'd organise it, especially how I could make sure that people didn't know which drink I was giving them.",
+      "blanks": []
+    },
+    {
+      "index": 5,
+      "audio": "audio/t3s3/005.mp3",
+      "start": 74.28,
+      "end": 83.98,
+      "text": "It was hard to keep track of it all, especially as I had so many people doing it - I had to make sure I kept a proper record of what each person had had.",
+      "blanks": [
+        {
+          "id": "t3s3-b006",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 15,
+          "charEnd": 28,
+          "answer": "keep track of",
+          "accepted": []
+        },
+        {
+          "id": "t3s3-b007",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 111,
+          "charEnd": 124,
+          "answer": "proper record",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "audio": "audio/t3s3/006.mp3",
+      "start": 84.46,
+      "end": 86.8,
+      "text": "So could most people tell the difference?",
+      "blanks": []
+    },
+    {
+      "index": 7,
+      "audio": "audio/t3s3/007.mp3",
+      "start": 87.38,
+      "end": 91.64,
+      "text": "Yeah - I hadn't thought they would be able to, but most people could.",
+      "blanks": []
+    },
+    {
+      "index": 8,
+      "audio": "audio/t3s3/008.mp3",
+      "start": 92.16,
+      "end": 101.54,
+      "text": "Then there's that experiment I did measuring the fat content of nuts, to see if the nutritional information given on the packet was accurate.",
+      "blanks": [
+        {
+          "id": "t3s3-b008",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 49,
+          "charEnd": 60,
+          "answer": "fat content",
+          "accepted": []
+        },
+        {
+          "id": "t3s3-b009",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 84,
+          "charEnd": 107,
+          "answer": "nutritional information",
+          "accepted": []
+        },
+        {
+          "id": "t3s3-b010",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 132,
+          "charEnd": 140,
+          "answer": "accurate",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "audio": "audio/t3s3/009.mp3",
+      "start": 101.54,
+      "end": 106.8,
+      "text": "The one where you ground up the nuts and mixed them with a chemical to absorb the fat?",
+      "blanks": [
+        {
+          "id": "t3s3-b011",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 18,
+          "charEnd": 27,
+          "answer": "ground up",
+          "accepted": []
+        },
+        {
+          "id": "t3s3-b012",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 71,
+          "charEnd": 77,
+          "answer": "absorb",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "audio": "audio/t3s3/010.mp3",
+      "start": 107.08,
+      "end": 119.23,
+      "text": "Yes. My results were a bit problematic - the fat content for that type of nut seemed much lower than it said on the package. But I reckon the package information was right.",
+      "blanks": []
+    },
+    {
+      "index": 11,
+      "audio": "audio/t3s3/011.mp3",
+      "start": 119.23,
+      "end": 138.13,
+      "text": "I think I should probably have ground up the nuts more than I did. It's possible that the scales for weighing the fat weren't accurate enough, too. I'd really like to try the experiment again some time.",
+      "blanks": [
+        {
+          "id": "t3s3-b013",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 90,
+          "charEnd": 96,
+          "answer": "scales",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "audio": "audio/t3s3/012.mp3",
+      "start": 193.52,
+      "end": 211.04,
+      "text": "So what can we say about helping people to lose weight? There's a lot we could say about what restaurants could do to reduce obesity. I read that the items at the start of a menu and the items at the end of a menu are much more likely to be chosen than the items in the middle.",
+      "blanks": [
+        {
+          "id": "t3s3-b014",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 43,
+          "charEnd": 54,
+          "answer": "lose weight",
+          "accepted": []
+        },
+        {
+          "id": "t3s3-b015",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 118,
+          "charEnd": 132,
+          "answer": "reduce obesity",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "audio": "audio/t3s3/013.mp3",
+      "start": 211.04,
+      "end": 222.42,
+      "text": "So, if you put the low-calorie items at the beginning and end of the menu, people will probably go for the food with fewer calories, without even realising what they're doing.",
+      "blanks": [
+        {
+          "id": "t3s3-b016",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 96,
+          "charEnd": 102,
+          "answer": "go for",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "audio": "audio/t3s3/014.mp3",
+      "start": 222.42,
+      "end": 227.2,
+      "text": "I think food manufacturers could do more to encourage healthy eating.",
+      "blanks": [
+        {
+          "id": "t3s3-b017",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 8,
+          "charEnd": 26,
+          "answer": "food manufacturers",
+          "accepted": []
+        },
+        {
+          "id": "t3s3-b018",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 54,
+          "charEnd": 68,
+          "answer": "healthy eating",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "audio": "audio/t3s3/015.mp3",
+      "start": 227.58,
+      "end": 227.84,
+      "text": "How?",
+      "blanks": []
+    },
+    {
+      "index": 16,
+      "audio": "audio/t3s3/016.mp3",
+      "start": 228.24,
+      "end": 242.44,
+      "text": "Well, when manufacturers put calorie counts of a food on the label, they're sometimes really confusing and I suspect they do it on purpose. Because food that's high in calories tastes better, and so they'll sell more.",
+      "blanks": [
+        {
+          "id": "t3s3-b019",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 29,
+          "charEnd": 43,
+          "answer": "calorie counts",
+          "accepted": []
+        },
+        {
+          "id": "t3s3-b020",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 128,
+          "charEnd": 138,
+          "answer": "on purpose",
+          "accepted": []
+        },
+        {
+          "id": "t3s3-b021",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 160,
+          "charEnd": 176,
+          "answer": "high in calories",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "audio": "audio/t3s3/017.mp3",
+      "start": 242.9,
+      "end": 254.76,
+      "text": "Yeah, so if you look at the amount of calories in a pizza, they'll give you the calories per quarter pizza and you think, oh that's not too bad. But who's going to eat a quarter pizza?",
+      "blanks": []
+    },
+    {
+      "index": 18,
+      "audio": "audio/t3s3/018.mp3",
+      "start": 255.12,
+      "end": 256.24,
+      "text": "Exactly.",
+      "blanks": []
+    },
+    {
+      "index": 19,
+      "audio": "audio/t3s3/019.mp3",
+      "start": 256.24,
+      "end": 261.36,
+      "text": "I suppose another approach to this problem is to get people to exercise more.",
+      "blanks": []
+    },
+    {
+      "index": 20,
+      "audio": "audio/t3s3/020.mp3",
+      "start": 261.58,
+      "end": 269.4,
+      "text": "Right. In England, the current guidelines are for at least 30 minutes of brisk walking, five days a week.",
+      "blanks": [
+        {
+          "id": "t3s3-b022",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 23,
+          "charEnd": 41,
+          "answer": "current guidelines",
+          "accepted": []
+        },
+        {
+          "id": "t3s3-b023",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 73,
+          "charEnd": 86,
+          "answer": "brisk walking",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "audio": "audio/t3s3/021.mp3",
+      "start": 269.4,
+      "end": 288.83,
+      "text": "Now when you ask them, about 40% of men and 30% of women say they do this, but when you objectively measure the amount of walking they do with motion sensors, you find that only 6% of men and 4% of women do the recommended amount of exercise.",
+      "blanks": [
+        {
+          "id": "t3s3-b024",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 88,
+          "charEnd": 107,
+          "answer": "objectively measure",
+          "accepted": []
+        },
+        {
+          "id": "t3s3-b025",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 211,
+          "charEnd": 229,
+          "answer": "recommended amount",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "audio": "audio/t3s3/022.mp3",
+      "start": 289.37,
+      "end": 292.46,
+      "text": "Mm, so you can see why obesity is growing.",
+      "blanks": []
+    },
+    {
+      "index": 23,
+      "audio": "audio/t3s3/023.mp3",
+      "start": 292.46,
+      "end": 297.13,
+      "text": "So how can people be encouraged to take more exercise?",
+      "blanks": [
+        {
+          "id": "t3s3-b026",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 35,
+          "charEnd": 53,
+          "answer": "take more exercise",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "audio": "audio/t3s3/024.mp3",
+      "start": 297.13,
+      "end": 311.19,
+      "text": "Well, for example, think of the location of stairs station. if people reach the stairs before they reach the escalator when they're leaving the station, they're more likely to take the stairs.",
+      "blanks": [
+        {
+          "id": "t3s3-b027",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 109,
+          "charEnd": 118,
+          "answer": "escalator",
+          "accepted": []
+        },
+        {
+          "id": "t3s3-b028",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 176,
+          "charEnd": 191,
+          "answer": "take the stairs",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "audio": "audio/t3s3/025.mp3",
+      "start": 311.19,
+      "end": 323.17,
+      "text": "And if you increase the width of the stairs, you'll get more people using them at the same time. It's an unconscious process and influenced by minor modifications in their environment.",
+      "blanks": [
+        {
+          "id": "t3s3-b029",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 24,
+          "charEnd": 29,
+          "answer": "width",
+          "accepted": []
+        },
+        {
+          "id": "t3s3-b030",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 143,
+          "charEnd": 162,
+          "answer": "minor modifications",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "audio": "audio/t3s3/026.mp3",
+      "start": 323.49,
+      "end": 329.65,
+      "text": "Right. And it might not be a big change, but if it happens every day, it all adds up.",
+      "blanks": [
+        {
+          "id": "t3s3-b031",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 77,
+          "charEnd": 84,
+          "answer": "adds up",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "audio": "audio/t3s3/027.mp3",
+      "start": 329.95,
+      "end": 336.73,
+      "text": "Yes. But actually, I'm not sure if we should be talking about exercise in our presentation.",
+      "blanks": []
+    },
+    {
+      "index": 28,
+      "audio": "audio/t3s3/028.mp3",
+      "start": 336.73,
+      "end": 338.47,
+      "text": "Well, we've done quite a bit of reading about it.",
+      "blanks": []
+    },
+    {
+      "index": 29,
+      "audio": "audio/t3s3/029.mp3",
+      "start": 338.95,
+      "end": 349.15,
+      "text": "I know, but it's going to mean we have a very wide focus, and our tutor did say that we need to focus on causes and solutions in terms of nutrition.",
+      "blanks": [
+        {
+          "id": "t3s3-b032",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 105,
+          "charEnd": 125,
+          "answer": "causes and solutions",
+          "accepted": []
+        },
+        {
+          "id": "t3s3-b033",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 138,
+          "charEnd": 147,
+          "answer": "nutrition",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "audio": "audio/t3s3/030.mp3",
+      "start": 349.15,
+      "end": 357.28,
+      "text": "I suppose so. And we've got plenty of information about that. OK, well that will be simpler.",
+      "blanks": []
+    },
+    {
+      "index": 31,
+      "audio": "audio/t3s3/031.mp3",
+      "start": 357.28,
+      "end": 362.47,
+      "text": "So what shall we do now? We've still got half an hour before our next lecture.",
+      "blanks": []
+    },
+    {
+      "index": 32,
+      "audio": "audio/t3s3/032.mp3",
+      "start": 362.81,
+      "end": 369.59,
+      "text": "Let's think about what we're going to include and what will go where. Then we can decide what slides we need.",
+      "blanks": []
+    },
+    {
+      "index": 33,
+      "audio": "audio/t3s3/033.mp3",
+      "start": 369.59,
+      "end": 378.16,
+      "text": "OK, fine.",
+      "blanks": []
+    }
+  ]
+}

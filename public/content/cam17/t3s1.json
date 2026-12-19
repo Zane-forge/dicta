@@ -1,0 +1,634 @@
+{
+  "id": "t3s1",
+  "test": 3,
+  "section": 1,
+  "title": "Jack's advice",
+  "sentences": [
+    {
+      "index": 0,
+      "audio": "audio/t3s1/000.mp3",
+      "start": 87.2,
+      "end": 98.75,
+      "text": "Jack, I'm thinking of taking the kids to the seaside on a surfing holiday this summer and I wanted to ask your advice – as I know you're such an expert.",
+      "blanks": [
+        {
+          "id": "t3s1-b001",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 58,
+          "charEnd": 73,
+          "answer": "surfing holiday",
+          "accepted": []
+        },
+        {
+          "id": "t3s1-b002",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 102,
+          "charEnd": 117,
+          "answer": "ask your advice",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "audio": "audio/t3s1/001.mp3",
+      "start": 98.75,
+      "end": 110.82,
+      "text": "Well, I don't know about that, but yes, I've done a bit of surfing over the years. I'd thoroughly recommend it. I think it's the kind of holiday all the family can enjoy together.",
+      "blanks": [
+        {
+          "id": "t3s1-b003",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 87,
+          "charEnd": 107,
+          "answer": "thoroughly recommend",
+          "accepted": []
+        },
+        {
+          "id": "t3s1-b004",
+          "kind": "keypoint",
+          "questionNo": 1,
+          "charStart": 153,
+          "charEnd": 159,
+          "answer": "family",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "audio": "audio/t3s1/002.mp3",
+      "start": 110.82,
+      "end": 118.6,
+      "text": "The thing about surfing is that it's great for all ages and all abilities. My youngest started when he was only three!",
+      "blanks": [
+        {
+          "id": "t3s1-b005",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 60,
+          "charEnd": 73,
+          "answer": "all abilities",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "audio": "audio/t3s1/003.mp3",
+      "start": 119.0,
+      "end": 126.28,
+      "text": "Wow! But it's quite physically demanding, isn't it? I've heard you need to be pretty fit.",
+      "blanks": [
+        {
+          "id": "t3s1-b006",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 20,
+          "charEnd": 40,
+          "answer": "physically demanding",
+          "accepted": []
+        },
+        {
+          "id": "t3s1-b007",
+          "kind": "keypoint",
+          "questionNo": 2,
+          "charStart": 85,
+          "charEnd": 88,
+          "answer": "fit",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "audio": "audio/t3s1/004.mp3",
+      "start": 126.74,
+      "end": 130.9,
+      "text": "Yes. You'll certainly learn more quickly and won't tire as easily.",
+      "blanks": []
+    },
+    {
+      "index": 5,
+      "audio": "audio/t3s1/005.mp3",
+      "start": 131.46,
+      "end": 137.68,
+      "text": "Well – that should be OK for us. You've been surfing a few times in Ireland, haven't you?",
+      "blanks": []
+    },
+    {
+      "index": 6,
+      "audio": "audio/t3s1/006.mp3",
+      "start": 137.94,
+      "end": 143.21,
+      "text": "Yes. There's some great surfing there, which people don't always realise.",
+      "blanks": []
+    },
+    {
+      "index": 7,
+      "audio": "audio/t3s1/007.mp3",
+      "start": 143.21,
+      "end": 148.3,
+      "text": "And which locations would you recommend? – there seem to be quite a few.",
+      "blanks": [
+        {
+          "id": "t3s1-b008",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 10,
+          "charEnd": 19,
+          "answer": "locations",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "audio": "audio/t3s1/008.mp3",
+      "start": 148.7,
+      "end": 155.9,
+      "text": "Yes, there are loads. Last year we went to County Donegal. There are several great places to surf there.",
+      "blanks": []
+    },
+    {
+      "index": 9,
+      "audio": "audio/t3s1/009.mp3",
+      "start": 155.9,
+      "end": 161.66,
+      "text": "What about in County Clare? I read that's also really good for surfing.",
+      "blanks": []
+    },
+    {
+      "index": 10,
+      "audio": "audio/t3s1/010.mp3",
+      "start": 162.22,
+      "end": 172.78,
+      "text": "Yes, it is. I've been there a few times. Most people go to Lahinch. My kids love it there. The waves aren't too challenging and the town is very lively.",
+      "blanks": [
+        {
+          "id": "t3s1-b009",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 112,
+          "charEnd": 123,
+          "answer": "challenging",
+          "accepted": []
+        },
+        {
+          "id": "t3s1-b010",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 145,
+          "charEnd": 151,
+          "answer": "lively",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "audio": "audio/t3s1/011.mp3",
+      "start": 172.78,
+      "end": 174.92,
+      "text": "Are there good hotels there?",
+      "blanks": [
+        {
+          "id": "t3s1-b011",
+          "kind": "keypoint",
+          "questionNo": 3,
+          "charStart": 15,
+          "charEnd": 21,
+          "answer": "hotels",
+          "accepted": [
+            "hotel"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "audio": "audio/t3s1/012.mp3",
+      "start": 175.36,
+      "end": 185.95,
+      "text": "Yes – some very nice ones and there are also a few basic hostels and campsites. It's great if you need lessons as the surf schools are excellent.",
+      "blanks": [
+        {
+          "id": "t3s1-b012",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 69,
+          "charEnd": 78,
+          "answer": "campsites",
+          "accepted": []
+        },
+        {
+          "id": "t3s1-b013",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 118,
+          "charEnd": 130,
+          "answer": "surf schools",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "audio": "audio/t3s1/013.mp3",
+      "start": 185.95,
+      "end": 187.24,
+      "text": "Sounds good.",
+      "blanks": []
+    },
+    {
+      "index": 14,
+      "audio": "audio/t3s1/014.mp3",
+      "start": 187.24,
+      "end": 193.82,
+      "text": "Yes and there's lots to see in the area – like those well-known cliffs – … I've forgotten the name of them …",
+      "blanks": [
+        {
+          "id": "t3s1-b014",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 64,
+          "charEnd": 70,
+          "answer": "cliffs",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "audio": "audio/t3s1/015.mp3",
+      "start": 194.2,
+      "end": 196.62,
+      "text": "Oh don't worry – I can look them up.",
+      "blanks": [
+        {
+          "id": "t3s1-b015",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 23,
+          "charEnd": 35,
+          "answer": "look them up",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "audio": "audio/t3s1/016.mp3",
+      "start": 197.2,
+      "end": 211.27,
+      "text": "I've also been surfing in County Mayo, which is less well-known for surfing, but we had a really good time. That was a few years ago when the kids were younger. There's a good surf school at Carrowniskey beach.",
+      "blanks": [
+        {
+          "id": "t3s1-b016",
+          "kind": "keypoint",
+          "questionNo": 4,
+          "charStart": 191,
+          "charEnd": 203,
+          "answer": "Carrowniskey",
+          "accepted": [
+            "carrowniskey"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "audio": "audio/t3s1/017.mp3",
+      "start": 211.27,
+      "end": 212.62,
+      "text": "How do you spell that?",
+      "blanks": []
+    },
+    {
+      "index": 18,
+      "audio": "audio/t3s1/018.mp3",
+      "start": 213.16,
+      "end": 223.03,
+      "text": "C-A-double R-O-W-N-I-S-K-E-Y",
+      "blanks": []
+    },
+    {
+      "index": 19,
+      "audio": "audio/t3s1/019.mp3",
+      "start": 223.61,
+      "end": 224.67,
+      "text": "OK.",
+      "blanks": []
+    },
+    {
+      "index": 20,
+      "audio": "audio/t3s1/020.mp3",
+      "start": 224.67,
+      "end": 229.87,
+      "text": "I put the kids into the surf camp they run during the summer for 10-16 year olds.",
+      "blanks": [
+        {
+          "id": "t3s1-b017",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 24,
+          "charEnd": 33,
+          "answer": "surf camp",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "audio": "audio/t3s1/021.mp3",
+      "start": 230.33,
+      "end": 233.17,
+      "text": "Oh right. How long was that for?",
+      "blanks": []
+    },
+    {
+      "index": 22,
+      "audio": "audio/t3s1/022.mp3",
+      "start": 233.57,
+      "end": 239.59,
+      "text": "Three hours every day for a week. It was perfect – they were so tired out after that.",
+      "blanks": [
+        {
+          "id": "t3s1-b018",
+          "kind": "keypoint",
+          "questionNo": 5,
+          "charStart": 28,
+          "charEnd": 32,
+          "answer": "week",
+          "accepted": [
+            "1 week"
+          ]
+        },
+        {
+          "id": "t3s1-b019",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 64,
+          "charEnd": 73,
+          "answer": "tired out",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "audio": "audio/t3s1/023.mp3",
+      "start": 240.11,
+      "end": 241.43,
+      "text": "I can imagine.",
+      "blanks": []
+    },
+    {
+      "index": 24,
+      "audio": "audio/t3s1/024.mp3",
+      "start": 241.43,
+      "end": 250.29,
+      "text": "One thing we did while the kids were surfing was to rent some kayaks to have a look around the bay which is nearby. It's really beautiful.",
+      "blanks": [
+        {
+          "id": "t3s1-b020",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 62,
+          "charEnd": 68,
+          "answer": "kayaks",
+          "accepted": []
+        },
+        {
+          "id": "t3s1-b021",
+          "kind": "keypoint",
+          "questionNo": 6,
+          "charStart": 95,
+          "charEnd": 98,
+          "answer": "bay",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "audio": "audio/t3s1/025.mp3",
+      "start": 250.85,
+      "end": 252.47,
+      "text": "Oh, I'd love to do that.",
+      "blanks": []
+    },
+    {
+      "index": 26,
+      "audio": "audio/t3s1/026.mp3",
+      "start": 289.06,
+      "end": 293.92,
+      "text": "Now the only time I went to Ireland it rained practically every day.",
+      "blanks": [
+        {
+          "id": "t3s1-b022",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 46,
+          "charEnd": 67,
+          "answer": "practically every day",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "audio": "audio/t3s1/027.mp3",
+      "start": 294.3,
+      "end": 299.19,
+      "text": "Mmm yes – that can be a problem – but you can surf in the rain, you know.",
+      "blanks": []
+    },
+    {
+      "index": 28,
+      "audio": "audio/t3s1/028.mp3",
+      "start": 299.19,
+      "end": 302.21,
+      "text": "It doesn't have the same appeal, somehow.",
+      "blanks": [
+        {
+          "id": "t3s1-b023",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 25,
+          "charEnd": 31,
+          "answer": "appeal",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "audio": "audio/t3s1/029.mp3",
+      "start": 302.21,
+      "end": 315.81,
+      "text": "Well, the weather's been fine the last couple of years when I've been there, but actually, it tends to rain more in August than in the spring or autumn. September's my favourite month because the water is warmer then.",
+      "blanks": [
+        {
+          "id": "t3s1-b024",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 94,
+          "charEnd": 107,
+          "answer": "tends to rain",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "audio": "audio/t3s1/030.mp3",
+      "start": 316.41,
+      "end": 319.73,
+      "text": "The only problem is that the kids are back to school then.",
+      "blanks": [
+        {
+          "id": "t3s1-b025",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 38,
+          "charEnd": 52,
+          "answer": "back to school",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "audio": "audio/t3s1/031.mp3",
+      "start": 320.11,
+      "end": 333.51,
+      "text": "I know. But one good thing about Irish summers is that it doesn't get too hot. The average temperature is about 19 degrees and it usually doesn't go above 25 degrees.",
+      "blanks": [
+        {
+          "id": "t3s1-b026",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 83,
+          "charEnd": 102,
+          "answer": "average temperature",
+          "accepted": []
+        },
+        {
+          "id": "t3s1-b027",
+          "kind": "keypoint",
+          "questionNo": 8,
+          "charStart": 112,
+          "charEnd": 114,
+          "answer": "19",
+          "accepted": [
+            "nineteen"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "audio": "audio/t3s1/032.mp3",
+      "start": 333.51,
+      "end": 337.51,
+      "text": "That sounds alright. Now what about costs?",
+      "blanks": []
+    },
+    {
+      "index": 33,
+      "audio": "audio/t3s1/033.mp3",
+      "start": 337.51,
+      "end": 343.35,
+      "text": "Surfing is a pretty cheap holiday really – the only cost is the hire of equipment.",
+      "blanks": [
+        {
+          "id": "t3s1-b028",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 72,
+          "charEnd": 81,
+          "answer": "equipment",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 34,
+      "audio": "audio/t3s1/034.mp3",
+      "start": 343.35,
+      "end": 354.5,
+      "text": "You can expect to pay a daily rate of about 30 euros for the hire of a wetsuit and board – but you can save about 40 euros if you hire by the week.",
+      "blanks": [
+        {
+          "id": "t3s1-b029",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 24,
+          "charEnd": 34,
+          "answer": "daily rate",
+          "accepted": []
+        },
+        {
+          "id": "t3s1-b030",
+          "kind": "keypoint",
+          "questionNo": 9,
+          "charStart": 44,
+          "charEnd": 46,
+          "answer": "30",
+          "accepted": [
+            "thirty"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 35,
+      "audio": "audio/t3s1/035.mp3",
+      "start": 354.96,
+      "end": 356.06,
+      "text": "That's not too bad.",
+      "blanks": []
+    },
+    {
+      "index": 36,
+      "audio": "audio/t3s1/036.mp3",
+      "start": 356.38,
+      "end": 371.3,
+      "text": "No. It's important to make sure you get good quality wetsuits – you'll all get too cold if you don't. And make sure you also get boots. They keep your feet warm and it's easier to surf with them on too.",
+      "blanks": [
+        {
+          "id": "t3s1-b031",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 40,
+          "charEnd": 61,
+          "answer": "good quality wetsuits",
+          "accepted": []
+        },
+        {
+          "id": "t3s1-b032",
+          "kind": "keypoint",
+          "questionNo": 10,
+          "charStart": 129,
+          "charEnd": 134,
+          "answer": "boots",
+          "accepted": [
+            "boot"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 37,
+      "audio": "audio/t3s1/037.mp3",
+      "start": 371.3,
+      "end": 373.88,
+      "text": "OK. Well, thanks very much …",
+      "blanks": []
+    }
+  ]
+}

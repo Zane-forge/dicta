@@ -1,0 +1,532 @@
+{
+  "id": "cet6y202606-t1-p3-q16-25",
+  "bookId": "cet6y202606",
+  "bookNumber": 202606,
+  "exam": "cet6",
+  "year": 2026,
+  "month": 6,
+  "variant": 1,
+  "materialType": "lecture",
+  "test": 1,
+  "part": 3,
+  "firstQuestion": 16,
+  "lastQuestion": 25,
+  "audio": "cet6y202606/audio/cet6y202606-t1-p3.mp3",
+  "durationSec": 670.01,
+  "blocks": [
+    {
+      "kind": "choice",
+      "firstQuestion": 16,
+      "lastQuestion": 18,
+      "instruction": "Recording 1 · Questions 16–18",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 0,
+        "end": 242.71
+      },
+      "questions": [
+        {
+          "numbers": [
+            16
+          ],
+          "selectCount": 1,
+          "prompt": "What does the speaker say about the federal government's advice on seafood safety?",
+          "options": [
+            {
+              "key": "A",
+              "text": "It has long been criticized as unclear."
+            },
+            {
+              "key": "B",
+              "text": "It has long been ignored by the public."
+            },
+            {
+              "key": "C",
+              "text": "It has caused much panic among women."
+            },
+            {
+              "key": "D",
+              "text": "It has resulted in different understandings."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 1.66,
+          "clipEnd": 43.65,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 1.66,
+              "end": 43.65
+            }
+          ],
+          "transcript": "In part, that's because the federal government's advice on the matter, first issued in 2004, has long been criticized as vague. But critics say the government advisory has done more harm than good, scaring many pregnant and breastfeeding women away from eating seafood altogether.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202606",
+              "sectionId": "t1s3",
+              "sentenceIndex": 1
+            },
+            {
+              "bookId": "cet6y202606",
+              "sectionId": "t1s3",
+              "sentenceIndex": 3
+            }
+          ]
+        },
+        {
+          "numbers": [
+            17
+          ],
+          "selectCount": 1,
+          "prompt": "What did the Food and Drug Administration do this week?",
+          "options": [
+            {
+              "key": "A",
+              "text": "It warned consumers not to eat fish from the Gulf of Mexico."
+            },
+            {
+              "key": "B",
+              "text": "It called on expectant mothers to pay attention to food safety."
+            },
+            {
+              "key": "C",
+              "text": "It issued an update to the advice on seafood consumption."
+            },
+            {
+              "key": "D",
+              "text": "It listed more than sixty species of fish as \"choices to avoid\"."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 70.84,
+          "clipEnd": 92.13,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 70.84,
+              "end": 92.13
+            }
+          ],
+          "transcript": "This week the FDA issued an update to the advice, listing more than sixty species in a chart that ranks fish as A Best Choice, Good Choice and Choices to Avoid.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202606",
+              "sectionId": "t1s3",
+              "sentenceIndex": 8
+            }
+          ]
+        },
+        {
+          "numbers": [
+            18
+          ],
+          "selectCount": 1,
+          "prompt": "According to the speaker, what are people concerned about regarding pregnant women and seafood?",
+          "options": [
+            {
+              "key": "A",
+              "text": "The impact of the FDA's analysis."
+            },
+            {
+              "key": "B",
+              "text": "Multiple factors including mercury."
+            },
+            {
+              "key": "C",
+              "text": "Critics' conclusions."
+            },
+            {
+              "key": "D",
+              "text": "The prices of seafood."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 135.34,
+          "clipEnd": 151.75,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 135.34,
+              "end": 151.75
+            }
+          ],
+          "transcript": "While mercury is of great concern when people are talking about pregnant women and seafood, it's not the only factor contributing to anxiety.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202606",
+              "sectionId": "t1s3",
+              "sentenceIndex": 14
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "firstQuestion": 19,
+      "lastQuestion": 21,
+      "instruction": "Recording 2 · Questions 19–21",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 242.71,
+        "end": 458.3
+      },
+      "questions": [
+        {
+          "numbers": [
+            19
+          ],
+          "selectCount": 1,
+          "prompt": "What does the speaker say about people not taking any vacation?",
+          "options": [
+            {
+              "key": "A",
+              "text": "They will suffer a breakdown soon."
+            },
+            {
+              "key": "B",
+              "text": "They will be losing both joy and life."
+            },
+            {
+              "key": "C",
+              "text": "They will be putting themselves and family at risk."
+            },
+            {
+              "key": "D",
+              "text": "They will make things worse for people around them."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 268.82,
+          "clipEnd": 289.85,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 268.82,
+              "end": 289.85
+            }
+          ],
+          "transcript": "So, not only are you killing your joy, you're possibly killing yourself.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202606",
+              "sectionId": "t1s3",
+              "sentenceIndex": 25
+            }
+          ]
+        },
+        {
+          "numbers": [
+            20
+          ],
+          "selectCount": 1,
+          "prompt": "What does the 9-year study recommend people do when planning vacations?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Spend 14 days for vacation every year."
+            },
+            {
+              "key": "B",
+              "text": "Aim for three separate vacations yearly."
+            },
+            {
+              "key": "C",
+              "text": "Space out their vacations evenly instead of taking one long vacation."
+            },
+            {
+              "key": "D",
+              "text": "Use all their days off for a long summer break to achieve full-on calm."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 323.98,
+          "clipEnd": 338.71,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 323.98,
+              "end": 338.71
+            }
+          ],
+          "transcript": "That above-mentioned study also recommends you space out your vacations evenly instead of using up all of your days at once.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202606",
+              "sectionId": "t1s3",
+              "sentenceIndex": 31
+            }
+          ]
+        },
+        {
+          "numbers": [
+            21
+          ],
+          "selectCount": 1,
+          "prompt": "Why is vacation frequency important according to the speaker?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Expecting to have more vacations in a year will boost one's work efficiency."
+            },
+            {
+              "key": "B",
+              "text": "Anticipating more vacations would reduce one's feelings of despair at work."
+            },
+            {
+              "key": "C",
+              "text": "Taking more than three vacations yearly would prolong one's excitement."
+            },
+            {
+              "key": "D",
+              "text": "Planning multiple breaks throughout the year will add to one's happiness."
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "clipStart": 360.18,
+          "clipEnd": 384.43,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 360.18,
+              "end": 384.43
+            }
+          ],
+          "transcript": "Planning things and the anticipation that comes with it tend to make us happier.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202606",
+              "sectionId": "t1s3",
+              "sentenceIndex": 37
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "firstQuestion": 22,
+      "lastQuestion": 25,
+      "instruction": "Recording 3 · Questions 22–25",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 458.3,
+        "end": 670.01
+      },
+      "questions": [
+        {
+          "numbers": [
+            22
+          ],
+          "selectCount": 1,
+          "prompt": "What are researchers doing in Sweden?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Surveying when drivers are caught in the heat of arguments."
+            },
+            {
+              "key": "B",
+              "text": "Designing devices to prevent drivers from being distracted."
+            },
+            {
+              "key": "C",
+              "text": "Testing models for monitoring drivers easily getting tired."
+            },
+            {
+              "key": "D",
+              "text": "Developing sensor-based systems for autonomous vehicles."
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "clipStart": 460.24,
+          "clipEnd": 482.37,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 460.24,
+              "end": 482.37
+            }
+          ],
+          "transcript": "Researchers working as part of the European Union's €77 billion research program are developing sensor-based systems that monitor whether a driver is distracted, anxious or tired.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202606",
+              "sectionId": "t1s3",
+              "sentenceIndex": 40
+            }
+          ]
+        },
+        {
+          "numbers": [
+            23
+          ],
+          "selectCount": 1,
+          "prompt": "What did the researchers' project aim to do according to Dr. Anna Anund?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Make sure the autonomous vehicle operates in the simplest manner."
+            },
+            {
+              "key": "B",
+              "text": "Ensure the transition from the driver to the vehicle is safely made."
+            },
+            {
+              "key": "C",
+              "text": "Alleviate the driver's pressure as much as possible."
+            },
+            {
+              "key": "D",
+              "text": "Record the driver's state as accurately as possible."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 492.4,
+          "clipEnd": 528.71,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 492.4,
+              "end": 528.71
+            }
+          ],
+          "transcript": "She said the aim was to really make sure that the transition from the driver to the vehicle is done in a safe way, so we can take into consideration the driver's state, and so we do not give control to a driver who is under pressure of fatigue, stress, anxiety, and so on.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202606",
+              "sectionId": "t1s3",
+              "sentenceIndex": 43
+            }
+          ]
+        },
+        {
+          "numbers": [
+            24
+          ],
+          "selectCount": 1,
+          "prompt": "What is thought to be responsible for a fifth of road accidents across the European Union?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Driver fatigue."
+            },
+            {
+              "key": "B",
+              "text": "Dreadful traffic."
+            },
+            {
+              "key": "C",
+              "text": "Drunk driving."
+            },
+            {
+              "key": "D",
+              "text": "Driving time."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 538.32,
+          "clipEnd": 556.19,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 538.32,
+              "end": 556.19
+            }
+          ],
+          "transcript": "Driver fatigue is thought to be responsible for as many as a fifth of road crashes across the EU, although there are certain times of the day when more accidents happen.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202606",
+              "sectionId": "t1s3",
+              "sentenceIndex": 46
+            }
+          ]
+        },
+        {
+          "numbers": [
+            25
+          ],
+          "selectCount": 1,
+          "prompt": "Why do drivers now view self-driving cars as less safe than they used to?",
+          "options": [
+            {
+              "key": "A",
+              "text": "There has been a strong debate on the feasibility of Level 3 cars."
+            },
+            {
+              "key": "B",
+              "text": "There have been few remarkable advances in auto technology."
+            },
+            {
+              "key": "C",
+              "text": "There has been a rise in attention-grabbing accidents recently."
+            },
+            {
+              "key": "D",
+              "text": "There have been few feasible ways to shift public sentiment."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 609.4,
+          "clipEnd": 624.25,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 609.4,
+              "end": 624.25
+            }
+          ],
+          "transcript": "With an increase in attention-grabbing accidents recently, drivers now view self-driving cars as less safe than they used to.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202606",
+              "sectionId": "t1s3",
+              "sentenceIndex": 51
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,527 @@
+{
+  "id": "cet6y202606-t2-p3-q16-25",
+  "bookId": "cet6y202606",
+  "bookNumber": 202606,
+  "exam": "cet6",
+  "year": 2026,
+  "month": 6,
+  "variant": 2,
+  "materialType": "lecture",
+  "test": 2,
+  "part": 3,
+  "firstQuestion": 16,
+  "lastQuestion": 25,
+  "audio": "cet6y202606/audio/cet6y202606-t2-p3.mp3",
+  "durationSec": 721.06,
+  "blocks": [
+    {
+      "kind": "choice",
+      "firstQuestion": 16,
+      "lastQuestion": 18,
+      "instruction": "Recording 1 · Questions 16–18",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 0,
+        "end": 226.51
+      },
+      "questions": [
+        {
+          "numbers": [
+            16
+          ],
+          "selectCount": 1,
+          "prompt": "What does the speaker say is really difficult?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Eliminating all the old habits at once."
+            },
+            {
+              "key": "B",
+              "text": "Making a permanent lifestyle change."
+            },
+            {
+              "key": "C",
+              "text": "Realizing all the life goals one has set."
+            },
+            {
+              "key": "D",
+              "text": "Improving multiple areas of one's life."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 18.42,
+          "clipEnd": 37.97,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 18.42,
+              "end": 37.97
+            }
+          ],
+          "transcript": "Making a permanent lifestyle change is really difficult.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202606",
+              "sectionId": "t2s3",
+              "sentenceIndex": 4
+            }
+          ]
+        },
+        {
+          "numbers": [
+            17
+          ],
+          "selectCount": 1,
+          "prompt": "What did researchers find about people with implementation intentions?",
+          "options": [
+            {
+              "key": "A",
+              "text": "They were more likely to implement a particular behavior."
+            },
+            {
+              "key": "B",
+              "text": "They were more likely to make plans for their future."
+            },
+            {
+              "key": "C",
+              "text": "They tended to be committed to a single goal."
+            },
+            {
+              "key": "D",
+              "text": "They tended to focus on one thing at a time."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 64.32,
+          "clipEnd": 93.57,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 64.32,
+              "end": 93.57
+            }
+          ],
+          "transcript": "Researchers found that people who filled out this sentence were two to three times more likely to actually exercise compared to a control group who did not make plans for their future behavior.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202606",
+              "sectionId": "t2s3",
+              "sentenceIndex": 9
+            }
+          ]
+        },
+        {
+          "numbers": [
+            18
+          ],
+          "selectCount": 1,
+          "prompt": "According to the speaker, what is required of you when you begin practising a new habit?",
+          "options": [
+            {
+              "key": "A",
+              "text": "The ability to make the process automatic."
+            },
+            {
+              "key": "B",
+              "text": "A practical timetable for implementation."
+            },
+            {
+              "key": "C",
+              "text": "A lot of conscious effort to remember to do it."
+            },
+            {
+              "key": "D",
+              "text": "Concentration on the benefits it will provide."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 113.42,
+          "clipEnd": 134.63,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 113.42,
+              "end": 134.63
+            }
+          ],
+          "transcript": "Another science-based reason to focus on one thing at a time is that when you begin practising a new habit, it requires a lot of conscious effort to remember to do it.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202606",
+              "sectionId": "t2s3",
+              "sentenceIndex": 13
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "firstQuestion": 19,
+      "lastQuestion": 21,
+      "instruction": "Recording 2 · Questions 19–21",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 226.51,
+        "end": 474.78
+      },
+      "questions": [
+        {
+          "numbers": [
+            19
+          ],
+          "selectCount": 1,
+          "prompt": "What was one of the more bizarre findings about Pluto's atmosphere?",
+          "options": [
+            {
+              "key": "A",
+              "text": "It resembles that of Earth in many inconceivable ways."
+            },
+            {
+              "key": "B",
+              "text": "It has a haze much thicker than previously believed."
+            },
+            {
+              "key": "C",
+              "text": "It is 333.4°F cooler than earlier estimates."
+            },
+            {
+              "key": "D",
+              "text": "It is far beyond any quick measurements."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 243.36,
+          "clipEnd": 275.75,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 243.36,
+              "end": 275.75
+            }
+          ],
+          "transcript": "The planet also had an atmosphere much cooler than earlier estimates, topping out at −333.4°F.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202606",
+              "sectionId": "t2s3",
+              "sentenceIndex": 21
+            }
+          ]
+        },
+        {
+          "numbers": [
+            20
+          ],
+          "selectCount": 1,
+          "prompt": "What is said to determine the overall temperature on Earth?",
+          "options": [
+            {
+              "key": "A",
+              "text": "The accumulation of solid particles in the air."
+            },
+            {
+              "key": "B",
+              "text": "The distribution of gases in its atmosphere."
+            },
+            {
+              "key": "C",
+              "text": "The clouds of particles reflecting sun rays."
+            },
+            {
+              "key": "D",
+              "text": "The aggravated effects of climate change."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 298.62,
+          "clipEnd": 320.85,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 298.62,
+              "end": 320.85
+            }
+          ],
+          "transcript": "But on Earth, the overall temperature of the planet is dominated by the distribution of gases in our atmosphere.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202606",
+              "sectionId": "t2s3",
+              "sentenceIndex": 25
+            }
+          ]
+        },
+        {
+          "numbers": [
+            21
+          ],
+          "selectCount": 1,
+          "prompt": "What does the speaker say the researchers have to wait and see?",
+          "options": [
+            {
+              "key": "A",
+              "text": "If spectrums of light can be better detected by telescope."
+            },
+            {
+              "key": "B",
+              "text": "If Pluto's hazy atmosphere can be more easily observed."
+            },
+            {
+              "key": "C",
+              "text": "If Pluto's hazy atmosphere scatters strong sunlight."
+            },
+            {
+              "key": "D",
+              "text": "If the light from the telescope confirms their idea."
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "clipStart": 394.3,
+          "clipEnd": 411.73,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 394.3,
+              "end": 411.73
+            }
+          ],
+          "transcript": "The researchers just have to wait and see if the light from the telescope validates their bright idea.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202606",
+              "sectionId": "t2s3",
+              "sentenceIndex": 35
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "firstQuestion": 22,
+      "lastQuestion": 25,
+      "instruction": "Recording 3 · Questions 22–25",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 474.78,
+        "end": 721.06
+      },
+      "questions": [
+        {
+          "numbers": [
+            22
+          ],
+          "selectCount": 1,
+          "prompt": "What do we learn from researchers' conclusion at the beginning of the talk?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Parents can play a decisive role in cultivating their children's musical talent."
+            },
+            {
+              "key": "B",
+              "text": "Children are embarrassed by parents' failure to appreciate their music."
+            },
+            {
+              "key": "C",
+              "text": "Parents can mould their 8- to 10-year-old children's music taste."
+            },
+            {
+              "key": "D",
+              "text": "Children aged 8 to 10 are old enough to produce poetic lyrics."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 477.18,
+          "clipEnd": 484.01,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 477.18,
+              "end": 484.01
+            }
+          ],
+          "transcript": "Parents have a small window where they can influence their 8- to 10-year-old children's music taste, researchers have concluded.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202606",
+              "sectionId": "t2s3",
+              "sentenceIndex": 36
+            }
+          ]
+        },
+        {
+          "numbers": [
+            23
+          ],
+          "selectCount": 1,
+          "prompt": "What does Dr. Hauke Egermann say about adolescents?",
+          "options": [
+            {
+              "key": "A",
+              "text": "They start to show their own musical preference."
+            },
+            {
+              "key": "B",
+              "text": "They tend to be more influenced by their peers."
+            },
+            {
+              "key": "C",
+              "text": "They tend to gravitate away from their homes."
+            },
+            {
+              "key": "D",
+              "text": "They are more open to new genres of music."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 519.31,
+          "clipEnd": 535.37,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 519.31,
+              "end": 535.37
+            }
+          ],
+          "transcript": "During adolescence, children tend to gravitate away from their parents' choices and are more influenced by their peers.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202606",
+              "sectionId": "t2s3",
+              "sentenceIndex": 42
+            }
+          ]
+        },
+        {
+          "numbers": [
+            24
+          ],
+          "selectCount": 1,
+          "prompt": "What is the key to fostering good taste in later life, according to Dr. Hauke Egermann?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Enabling children to be receptive to music experts' suggestions."
+            },
+            {
+              "key": "B",
+              "text": "Helping children develop the ability to manage their emotions."
+            },
+            {
+              "key": "C",
+              "text": "Familiarising children with different schools of music."
+            },
+            {
+              "key": "D",
+              "text": "Introducing children to a variety of musical styles."
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "clipStart": 568.24,
+          "clipEnd": 601.97,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 568.24,
+              "end": 601.97
+            }
+          ],
+          "transcript": "\"By playing children a variety of genres before this critical period, research on familiarization suggests they will enjoy lots of different types of music as adults,\" he added.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202606",
+              "sectionId": "t2s3",
+              "sentenceIndex": 49
+            }
+          ]
+        },
+        {
+          "numbers": [
+            25
+          ],
+          "selectCount": 1,
+          "prompt": "How can parents help children create positive memories about artists and bands?",
+          "options": [
+            {
+              "key": "A",
+              "text": "By enhancing children's appreciation of their music."
+            },
+            {
+              "key": "B",
+              "text": "By pushing their music hard enough upon children."
+            },
+            {
+              "key": "C",
+              "text": "By attending their concerts and live music events with children."
+            },
+            {
+              "key": "D",
+              "text": "By introducing their music to children as early as possible."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 616.76,
+          "clipEnd": 634.27,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 616.76,
+              "end": 634.27
+            }
+          ],
+          "transcript": "They can also help create positive memories about artists and bands by going to concerts and live music events together.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202606",
+              "sectionId": "t2s3",
+              "sentenceIndex": 53
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

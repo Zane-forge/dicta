@@ -1,0 +1,792 @@
+{
+  "id": "t2s1",
+  "test": 2,
+  "section": 1,
+  "title": "Guitar Group",
+  "sentences": [
+    {
+      "index": 0,
+      "audio": "audio/t2s1/000.mp3",
+      "start": 91.63,
+      "end": 93.81,
+      "text": "Hi Coleman, how are you?",
+      "blanks": []
+    },
+    {
+      "index": 1,
+      "audio": "audio/t2s1/001.mp3",
+      "start": 94.31,
+      "end": 95.45,
+      "text": "Good, thanks.",
+      "blanks": []
+    },
+    {
+      "index": 2,
+      "audio": "audio/t2s1/002.mp3",
+      "start": 95.45,
+      "end": 107.14,
+      "text": "I wanted to have a chat with you because our friend Josh told me that you've joined a guitar group and it sounds interesting. I'd really like to learn myself.",
+      "blanks": [
+        {
+          "id": "t2s1-b001",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 12,
+          "charEnd": 23,
+          "answer": "have a chat",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b002",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 86,
+          "charEnd": 98,
+          "answer": "guitar group",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "audio": "audio/t2s1/003.mp3",
+      "start": 107.14,
+      "end": 111.51,
+      "text": "Why don't you come along? I'm sure there's room for another person.",
+      "blanks": [
+        {
+          "id": "t2s1-b003",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 14,
+          "charEnd": 24,
+          "answer": "come along",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "audio": "audio/t2s1/004.mp3",
+      "start": 111.93,
+      "end": 116.22,
+      "text": "Really? So – who runs the classes?",
+      "blanks": [
+        {
+          "id": "t2s1-b004",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 17,
+          "charEnd": 33,
+          "answer": "runs the classes",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "audio": "audio/t2s1/005.mp3",
+      "start": 116.22,
+      "end": 121.81,
+      "text": "He's called a 'coordinator' – his name's Gary Mathieson.",
+      "blanks": [
+        {
+          "id": "t2s1-b005",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 15,
+          "charEnd": 26,
+          "answer": "coordinator",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b006",
+          "kind": "keypoint",
+          "questionNo": 1,
+          "charStart": 46,
+          "charEnd": 55,
+          "answer": "MATHIESON",
+          "accepted": [
+            "Mathieson",
+            "mathieson"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "audio": "audio/t2s1/006.mp3",
+      "start": 121.81,
+      "end": 128.29,
+      "text": "Let me note that down. Gary.... How do you spell his surname?",
+      "blanks": [
+        {
+          "id": "t2s1-b007",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 7,
+          "charEnd": 21,
+          "answer": "note that down",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b008",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 53,
+          "charEnd": 60,
+          "answer": "surname",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "audio": "audio/t2s1/007.mp3",
+      "start": 128.29,
+      "end": 139.15,
+      "text": "It's M-A-T-H-I-E-S-O-N.",
+      "blanks": []
+    },
+    {
+      "index": 8,
+      "audio": "audio/t2s1/008.mp3",
+      "start": 139.15,
+      "end": 141.29,
+      "text": "Right, thanks.",
+      "blanks": []
+    },
+    {
+      "index": 9,
+      "audio": "audio/t2s1/009.mp3",
+      "start": 141.29,
+      "end": 149.2,
+      "text": "He's retired, actually, but he's a really nice guy and he used to play in a lot of bands.",
+      "blanks": [
+        {
+          "id": "t2s1-b009",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 5,
+          "charEnd": 12,
+          "answer": "retired",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "audio": "audio/t2s1/010.mp3",
+      "start": 149.2,
+      "end": 154.37,
+      "text": "Thanks. So how long have you been going?",
+      "blanks": []
+    },
+    {
+      "index": 11,
+      "audio": "audio/t2s1/011.mp3",
+      "start": 154.37,
+      "end": 156.34,
+      "text": "About a month now.",
+      "blanks": []
+    },
+    {
+      "index": 12,
+      "audio": "audio/t2s1/012.mp3",
+      "start": 156.34,
+      "end": 160.35,
+      "text": "And could you play anything before you started?",
+      "blanks": []
+    },
+    {
+      "index": 13,
+      "audio": "audio/t2s1/013.mp3",
+      "start": 160.35,
+      "end": 163.44,
+      "text": "I knew a few chords, but that's all.",
+      "blanks": [
+        {
+          "id": "t2s1-b010",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 13,
+          "charEnd": 19,
+          "answer": "chords",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "audio": "audio/t2s1/014.mp3",
+      "start": 164.02,
+      "end": 166.26,
+      "text": "I'm sure everyone will be better than me.",
+      "blanks": []
+    },
+    {
+      "index": 15,
+      "audio": "audio/t2s1/015.mp3",
+      "start": 166.8,
+      "end": 181.1,
+      "text": "That's what I thought, too. When I first spoke to Gary on the phone, he said it was a class for beginners, but I was still worried that everyone would be better than me, but we were all equally hopeless!",
+      "blanks": [
+        {
+          "id": "t2s1-b011",
+          "kind": "keypoint",
+          "questionNo": 2,
+          "charStart": 96,
+          "charEnd": 105,
+          "answer": "beginners",
+          "accepted": [
+            "beginner"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "audio": "audio/t2s1/016.mp3",
+      "start": 181.7,
+      "end": 186.52,
+      "text": "Oh, that's reassuring. So where do you meet?",
+      "blanks": [
+        {
+          "id": "t2s1-b012",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 11,
+          "charEnd": 21,
+          "answer": "reassuring",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "audio": "audio/t2s1/017.mp3",
+      "start": 187.12,
+      "end": 199.44,
+      "text": "Well, when I joined the group, they were meeting in Gary's home, but as the group got bigger, he decided to book a room at the college in town. I prefer going there.",
+      "blanks": [
+        {
+          "id": "t2s1-b013",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 108,
+          "charEnd": 119,
+          "answer": "book a room",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b014",
+          "kind": "keypoint",
+          "questionNo": 3,
+          "charStart": 127,
+          "charEnd": 134,
+          "answer": "college",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "audio": "audio/t2s1/018.mp3",
+      "start": 200.04,
+      "end": 216.24,
+      "text": "I know that place. I used to go to tap dancing classes there when I was at secondary school. I haven't been since, though and I can't remember what road it's in… is it Lock Street?",
+      "blanks": [
+        {
+          "id": "t2s1-b015",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 35,
+          "charEnd": 46,
+          "answer": "tap dancing",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b016",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 75,
+          "charEnd": 91,
+          "answer": "secondary school",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "audio": "audio/t2s1/019.mp3",
+      "start": 216.24,
+      "end": 222.81,
+      "text": "It's just beyond there at the bottom of New Street near the city roundabout.",
+      "blanks": [
+        {
+          "id": "t2s1-b017",
+          "kind": "keypoint",
+          "questionNo": 4,
+          "charStart": 40,
+          "charEnd": 43,
+          "answer": "New",
+          "accepted": [
+            "new"
+          ]
+        },
+        {
+          "id": "t2s1-b018",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 65,
+          "charEnd": 75,
+          "answer": "roundabout",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "audio": "audio/t2s1/020.mp3",
+      "start": 223.31,
+      "end": 225.28,
+      "text": "Yes, of course.",
+      "blanks": []
+    },
+    {
+      "index": 21,
+      "audio": "audio/t2s1/021.mp3",
+      "start": 225.28,
+      "end": 231.96,
+      "text": "The guitar club is on the first floor in Room T347.",
+      "blanks": [
+        {
+          "id": "t2s1-b019",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 26,
+          "charEnd": 37,
+          "answer": "first floor",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "audio": "audio/t2s1/022.mp3",
+      "start": 231.96,
+      "end": 238.17,
+      "text": "Right. And when do you meet? Is it at the weekend?",
+      "blanks": [
+        {
+          "id": "t2s1-b020",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 35,
+          "charEnd": 49,
+          "answer": "at the weekend",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "audio": "audio/t2s1/023.mp3",
+      "start": 238.17,
+      "end": 255.24,
+      "text": "We meet on Thursdays. It used to be 10.30 and that suited me well, but now we meet at 11. The class that's in there before us asked if they could have the room for another 30 minutes.",
+      "blanks": [
+        {
+          "id": "t2s1-b021",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 51,
+          "charEnd": 60,
+          "answer": "suited me",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b022",
+          "kind": "keypoint",
+          "questionNo": 5,
+          "charStart": 86,
+          "charEnd": 88,
+          "answer": "11",
+          "accepted": [
+            "eleven",
+            "11.00",
+            "11:00"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "audio": "audio/t2s1/024.mp3",
+      "start": 255.24,
+      "end": 262.73,
+      "text": "Oh, I see. Well, I'd love to come, but I don't have a guitar.",
+      "blanks": []
+    },
+    {
+      "index": 25,
+      "audio": "audio/t2s1/025.mp3",
+      "start": 262.73,
+      "end": 277.18,
+      "text": "Well, you can always buy a second-hand one. There's a website called 'The perfect instrument ' that sells all kinds of guitars, violins and so on. I'm sure you'll find something there.",
+      "blanks": [
+        {
+          "id": "t2s1-b023",
+          "kind": "keypoint",
+          "questionNo": 6,
+          "charStart": 82,
+          "charEnd": 92,
+          "answer": "instrument",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "audio": "audio/t2s1/026.mp3",
+      "start": 313.94,
+      "end": 318.18,
+      "text": "So what's a typical lesson like with Gary?",
+      "blanks": [
+        {
+          "id": "t2s1-b024",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 12,
+          "charEnd": 26,
+          "answer": "typical lesson",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "audio": "audio/t2s1/027.mp3",
+      "start": 318.18,
+      "end": 325.8,
+      "text": "Well, he always starts by getting us to tune our guitars. That takes about five minutes.",
+      "blanks": [
+        {
+          "id": "t2s1-b025",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 40,
+          "charEnd": 56,
+          "answer": "tune our guitars",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "audio": "audio/t2s1/028.mp3",
+      "start": 325.8,
+      "end": 327.66,
+      "text": "Uhuh.",
+      "blanks": []
+    },
+    {
+      "index": 29,
+      "audio": "audio/t2s1/029.mp3",
+      "start": 327.66,
+      "end": 342.01,
+      "text": "Some people have an app they use, but others do it by ear. Gary goes round and helps them. And while he's doing that, he tells us what he's going to do during the lesson.",
+      "blanks": [
+        {
+          "id": "t2s1-b026",
+          "kind": "keypoint",
+          "questionNo": 7,
+          "charStart": 54,
+          "charEnd": 57,
+          "answer": "ear",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b027",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 64,
+          "charEnd": 74,
+          "answer": "goes round",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "audio": "audio/t2s1/030.mp3",
+      "start": 342.01,
+      "end": 343.47,
+      "text": "Right.",
+      "blanks": []
+    },
+    {
+      "index": 31,
+      "audio": "audio/t2s1/031.mp3",
+      "start": 343.47,
+      "end": 349.54,
+      "text": "First, we usually spend about ten minutes doing some strumming.",
+      "blanks": []
+    },
+    {
+      "index": 32,
+      "audio": "audio/t2s1/032.mp3",
+      "start": 349.54,
+      "end": 356.95,
+      "text": "So is that using... what are they called... plectrums?",
+      "blanks": []
+    },
+    {
+      "index": 33,
+      "audio": "audio/t2s1/033.mp3",
+      "start": 356.95,
+      "end": 360.71,
+      "text": "No – we just use our thumbs.",
+      "blanks": [
+        {
+          "id": "t2s1-b028",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 21,
+          "charEnd": 27,
+          "answer": "thumbs",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 34,
+      "audio": "audio/t2s1/034.mp3",
+      "start": 360.71,
+      "end": 362.63,
+      "text": "Much easier.",
+      "blanks": []
+    },
+    {
+      "index": 35,
+      "audio": "audio/t2s1/035.mp3",
+      "start": 362.63,
+      "end": 379.54,
+      "text": "Gary reminds us where to put our fingers for each chord and then we play them together. Sometimes we all just start laughing because we're so bad at keeping time, so Gary starts clapping to help us.",
+      "blanks": [
+        {
+          "id": "t2s1-b029",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 149,
+          "charEnd": 161,
+          "answer": "keeping time",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b030",
+          "kind": "keypoint",
+          "questionNo": 8,
+          "charStart": 178,
+          "charEnd": 186,
+          "answer": "clapping",
+          "accepted": [
+            "Clapping"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 36,
+      "audio": "audio/t2s1/036.mp3",
+      "start": 379.54,
+      "end": 382.58,
+      "text": "Do you learn to play any songs?",
+      "blanks": []
+    },
+    {
+      "index": 37,
+      "audio": "audio/t2s1/037.mp3",
+      "start": 382.58,
+      "end": 391.08,
+      "text": "Yes – we do at least one song with words and chords. I mean that's harder than you think.",
+      "blanks": []
+    },
+    {
+      "index": 38,
+      "audio": "audio/t2s1/038.mp3",
+      "start": 391.08,
+      "end": 393.41,
+      "text": "Oh, I'm sure it is!",
+      "blanks": []
+    },
+    {
+      "index": 39,
+      "audio": "audio/t2s1/039.mp3",
+      "start": 393.41,
+      "end": 403.96,
+      "text": "That part of the lesson takes about 15 minutes. He often brings a recording of the song and plays it to us first.",
+      "blanks": [
+        {
+          "id": "t2s1-b031",
+          "kind": "keypoint",
+          "questionNo": 9,
+          "charStart": 66,
+          "charEnd": 75,
+          "answer": "recording",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 40,
+      "audio": "audio/t2s1/040.mp3",
+      "start": 403.96,
+      "end": 414.93,
+      "text": "Then he hands out the song and if there's a new chord in it, we practise that before we play it together – but really slowly.",
+      "blanks": [
+        {
+          "id": "t2s1-b032",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 8,
+          "charEnd": 17,
+          "answer": "hands out",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 41,
+      "audio": "audio/t2s1/041.mp3",
+      "start": 414.93,
+      "end": 417.96,
+      "text": "Do you do any finger picking?",
+      "blanks": []
+    },
+    {
+      "index": 42,
+      "audio": "audio/t2s1/042.mp3",
+      "start": 417.96,
+      "end": 428.14,
+      "text": "That's the last ten minutes of the lesson, when we pick out the individual notes from a tune he's made up. It's always quite simple.",
+      "blanks": [
+        {
+          "id": "t2s1-b033",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 51,
+          "charEnd": 59,
+          "answer": "pick out",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b034",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 98,
+          "charEnd": 105,
+          "answer": "made up",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 43,
+      "audio": "audio/t2s1/043.mp3",
+      "start": 428.7,
+      "end": 430.67,
+      "text": "That must be hard, though.",
+      "blanks": []
+    },
+    {
+      "index": 44,
+      "audio": "audio/t2s1/044.mp3",
+      "start": 430.67,
+      "end": 449.86,
+      "text": "It is, but people like it because they can really concentrate and if we're all playing well, it sounds quite impressive. The only trouble is that he sometimes gets us to play one at a time – you know, alone.",
+      "blanks": [
+        {
+          "id": "t2s1-b035",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 50,
+          "charEnd": 61,
+          "answer": "concentrate",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b036",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 109,
+          "charEnd": 119,
+          "answer": "impressive",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b037",
+          "kind": "keypoint",
+          "questionNo": 10,
+          "charStart": 201,
+          "charEnd": 206,
+          "answer": "alone",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 45,
+      "audio": "audio/t2s1/045.mp3",
+      "start": 449.86,
+      "end": 451.88,
+      "text": "That's scary.",
+      "blanks": []
+    },
+    {
+      "index": 46,
+      "audio": "audio/t2s1/046.mp3",
+      "start": 451.88,
+      "end": 463.03,
+      "text": "It is, but I've got used to it now. At the end he spends about five minutes telling us what to practise for the following week.",
+      "blanks": [
+        {
+          "id": "t2s1-b038",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 16,
+          "charEnd": 27,
+          "answer": "got used to",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b039",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 112,
+          "charEnd": 126,
+          "answer": "following week",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 47,
+      "audio": "audio/t2s1/047.mp3",
+      "start": 463.03,
+      "end": 468.88,
+      "text": "Well, thanks Coleman. I'll go and have a look at that website, I think.",
+      "blanks": [
+        {
+          "id": "t2s1-b040",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 34,
+          "charEnd": 45,
+          "answer": "have a look",
+          "accepted": []
+        }
+      ]
+    }
+  ]
+}

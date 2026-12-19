@@ -1,0 +1,664 @@
+{
+  "id": "t1s2",
+  "test": 1,
+  "section": 2,
+  "title": "Heather says pottery differs from other art forms because",
+  "sentences": [
+    {
+      "index": 0,
+      "audio": "audio/t1s2/000.mp3",
+      "start": 70.3,
+      "end": 83.08,
+      "text": "Hello and welcome. My name's Heather McCallum and I'm one of the potters who work here at Edelman Pottery.",
+      "blanks": []
+    },
+    {
+      "index": 1,
+      "audio": "audio/t1s2/001.mp3",
+      "start": 83.08,
+      "end": 89.6,
+      "text": "Before we go into the workshop, I just want to say a bit about the craft of pottery.",
+      "blanks": [
+        {
+          "id": "t1s2-b001",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 22,
+          "charEnd": 30,
+          "answer": "workshop",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "audio": "audio/t1s2/002.mp3",
+      "start": 89.6,
+      "end": 95.83,
+      "text": "Then we'll have a look at the equipment and you can try making a pot of your own.",
+      "blanks": [
+        {
+          "id": "t1s2-b002",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 30,
+          "charEnd": 39,
+          "answer": "equipment",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "audio": "audio/t1s2/003.mp3",
+      "start": 95.83,
+      "end": 104.7,
+      "text": "Like many people, I'm sure you know that pottery as an art form is tens of thousands of years old.",
+      "blanks": [
+        {
+          "id": "t1s2-b003",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 55,
+          "charEnd": 63,
+          "answer": "art form",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "audio": "audio/t1s2/004.mp3",
+      "start": 104.7,
+      "end": 109.38,
+      "text": "And we know this because it stands the test of time.",
+      "blanks": []
+    },
+    {
+      "index": 5,
+      "audio": "audio/t1s2/005.mp3",
+      "start": 109.38,
+      "end": 126.11,
+      "text": "Things like baskets and pictures don't survive on the earth in the same way that pots do. and even if ancient pots are found in small pieces they still provide a lot of information about the past.",
+      "blanks": [
+        {
+          "id": "t1s2-b004",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 39,
+          "charEnd": 46,
+          "answer": "survive",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "audio": "audio/t1s2/006.mp3",
+      "start": 126.11,
+      "end": 157.68,
+      "text": "There no doubt that pottery has given archaeologists a fascinating insight into how ancient hills lived The shape of an artefact may have been lost but archaeologists can tell whether the pots were for, say, storage or cooking by examining the impressions on the clay, the scratches from tools, and the clay itself can reveal where the pots came from.",
+      "blanks": [
+        {
+          "id": "t1s2-b005",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 55,
+          "charEnd": 74,
+          "answer": "fascinating insight",
+          "accepted": []
+        },
+        {
+          "id": "t1s2-b006",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 208,
+          "charEnd": 215,
+          "answer": "storage",
+          "accepted": []
+        },
+        {
+          "id": "t1s2-b007",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 319,
+          "charEnd": 325,
+          "answer": "reveal",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "audio": "audio/t1s2/007.mp3",
+      "start": 157.68,
+      "end": 166.27,
+      "text": "When I ask people why they want to take a pottery class with me, they sometimes talk about these things.",
+      "blanks": [
+        {
+          "id": "t1s2-b008",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 42,
+          "charEnd": 55,
+          "answer": "pottery class",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "audio": "audio/t1s2/008.mp3",
+      "start": 166.27,
+      "end": 183.8,
+      "text": "Like our ancestors, they hope that something they create will also last longer than they do, that their work, whether it is good or not, might say something about humanity many years after their death.",
+      "blanks": [
+        {
+          "id": "t1s2-b009",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 9,
+          "charEnd": 18,
+          "answer": "ancestors",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "audio": "audio/t1s2/009.mp3",
+      "start": 183.8,
+      "end": 188.73,
+      "text": "Of course, you will all have your own reasons for coming here.",
+      "blanks": []
+    },
+    {
+      "index": 10,
+      "audio": "audio/t1s2/010.mp3",
+      "start": 189.19,
+      "end": 196.88,
+      "text": "As far as I'm concerned, what I love most is the concentration you need to make a good pot.",
+      "blanks": [
+        {
+          "id": "t1s2-b010",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 49,
+          "charEnd": 62,
+          "answer": "concentration",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "audio": "audio/t1s2/011.mp3",
+      "start": 196.88,
+      "end": 202.4,
+      "text": "That focus takes you away from the stresses of everyday life.",
+      "blanks": [
+        {
+          "id": "t1s2-b011",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 47,
+          "charEnd": 60,
+          "answer": "everyday life",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "audio": "audio/t1s2/012.mp3",
+      "start": 202.4,
+      "end": 209.83,
+      "text": "If you're elderly, it's also good exercise for hands and wrists and helps with arthritis.",
+      "blanks": [
+        {
+          "id": "t1s2-b012",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 10,
+          "charEnd": 17,
+          "answer": "elderly",
+          "accepted": []
+        },
+        {
+          "id": "t1s2-b013",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 57,
+          "charEnd": 63,
+          "answer": "wrists",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "audio": "audio/t1s2/013.mp3",
+      "start": 209.83,
+      "end": 215.61,
+      "text": "And of course, it's a fun activity for children because it's so messy.",
+      "blanks": [
+        {
+          "id": "t1s2-b014",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 64,
+          "charEnd": 69,
+          "answer": "messy",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "audio": "audio/t1s2/014.mp3",
+      "start": 215.61,
+      "end": 225.18,
+      "text": "Here at Edelman Pottery, we show you some of the basic pottery techniques so that you can use these to create whatever you wish.",
+      "blanks": [
+        {
+          "id": "t1s2-b015",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 49,
+          "charEnd": 73,
+          "answer": "basic pottery techniques",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "audio": "audio/t1s2/015.mp3",
+      "start": 225.18,
+      "end": 227.67,
+      "text": "A gift for a friend, perhaps.",
+      "blanks": []
+    },
+    {
+      "index": 16,
+      "audio": "audio/t1s2/016.mp3",
+      "start": 227.67,
+      "end": 237.38,
+      "text": "Like nearly everyone who comes here, I'm sure this is the first time you will have tried the art so we'll keep things simple today.",
+      "blanks": []
+    },
+    {
+      "index": 17,
+      "audio": "audio/t1s2/017.mp3",
+      "start": 237.38,
+      "end": 243.53,
+      "text": "Now, before we move on, can I just say a word about what you're wearing?",
+      "blanks": []
+    },
+    {
+      "index": 18,
+      "audio": "audio/t1s2/018.mp3",
+      "start": 243.53,
+      "end": 252.94,
+      "text": "As we said in our email please remove any watches, necklaces etc and put them somewhere safe.",
+      "blanks": [
+        {
+          "id": "t1s2-b016",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 31,
+          "charEnd": 37,
+          "answer": "remove",
+          "accepted": []
+        },
+        {
+          "id": "t1s2-b017",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 51,
+          "charEnd": 60,
+          "answer": "necklaces",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "audio": "audio/t1s2/019.mp3",
+      "start": 252.94,
+      "end": 257.57,
+      "text": "If you have long hair do tie it back now.",
+      "blanks": [
+        {
+          "id": "t1s2-b018",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 25,
+          "charEnd": 36,
+          "answer": "tie it back",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "audio": "audio/t1s2/020.mp3",
+      "start": 257.57,
+      "end": 266.04,
+      "text": "We provide aprons later but I trust your clothes are old but comfortable, not your favourite T-shirt or jeans.",
+      "blanks": [
+        {
+          "id": "t1s2-b019",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 61,
+          "charEnd": 72,
+          "answer": "comfortable",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "audio": "audio/t1s2/021.mp3",
+      "start": 296.71,
+      "end": 306.94,
+      "text": "So now we're in the workshop.",
+      "blanks": []
+    },
+    {
+      "index": 22,
+      "audio": "audio/t1s2/022.mp3",
+      "start": 306.94,
+      "end": 310.73,
+      "text": "Have a look around. There's a lot going on.",
+      "blanks": []
+    },
+    {
+      "index": 23,
+      "audio": "audio/t1s2/023.mp3",
+      "start": 310.73,
+      "end": 323.57,
+      "text": "To make pottery that will last, you need a potter's wheel, a kiln, which is basically a very hot oven where you fire the pottery, and some tools.",
+      "blanks": [
+        {
+          "id": "t1s2-b020",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 43,
+          "charEnd": 57,
+          "answer": "potter's wheel",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "audio": "audio/t1s2/024.mp3",
+      "start": 323.57,
+      "end": 331.8,
+      "text": "So, first, the kiln. If you look over in the far corner, you'll see one of ours.",
+      "blanks": []
+    },
+    {
+      "index": 25,
+      "audio": "audio/t1s2/025.mp3",
+      "start": 331.8,
+      "end": 342.38,
+      "text": "Since their invention, kilns have changed very little, though in the past 20 years a lot of progress has been made in temperature control.",
+      "blanks": [
+        {
+          "id": "t1s2-b021",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 118,
+          "charEnd": 137,
+          "answer": "temperature control",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "audio": "audio/t1s2/026.mp3",
+      "start": 342.38,
+      "end": 351.23,
+      "text": "Basically, a kiln removes the water from clay at temperatures of around 1000 degrees Celsius.",
+      "blanks": []
+    },
+    {
+      "index": 27,
+      "audio": "audio/t1s2/027.mp3",
+      "start": 351.23,
+      "end": 357.04,
+      "text": "This allows anything you've made to set permanently in shape.",
+      "blanks": []
+    },
+    {
+      "index": 28,
+      "audio": "audio/t1s2/028.mp3",
+      "start": 357.04,
+      "end": 365.6,
+      "text": "It's a pretty ugly heavy object that's hard to keep in a house or flat, so most people don't have one.",
+      "blanks": []
+    },
+    {
+      "index": 29,
+      "audio": "audio/t1s2/029.mp3",
+      "start": 365.6,
+      "end": 369.8,
+      "text": "You may think, can't I use my oven?",
+      "blanks": []
+    },
+    {
+      "index": 30,
+      "audio": "audio/t1s2/030.mp3",
+      "start": 369.8,
+      "end": 380.11,
+      "text": "Well, that's possible, but domestic ovens don't really get hot enough and eventually the clay will crack and fall apart.",
+      "blanks": [
+        {
+          "id": "t1s2-b022",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 27,
+          "charEnd": 41,
+          "answer": "domestic ovens",
+          "accepted": []
+        },
+        {
+          "id": "t1s2-b023",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 109,
+          "charEnd": 119,
+          "answer": "fall apart",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "audio": "audio/t1s2/031.mp3",
+      "start": 380.11,
+      "end": 389.58,
+      "text": "Some people fire pottery in a fire pit outside but bear in mind… that can be dangerous.",
+      "blanks": [
+        {
+          "id": "t1s2-b024",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 51,
+          "charEnd": 63,
+          "answer": "bear in mind",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "audio": "audio/t1s2/032.mp3",
+      "start": 389.58,
+      "end": 398.1,
+      "text": "You also need to know about safety procedures for kilns as they release toxic compounds into the air.",
+      "blanks": [
+        {
+          "id": "t1s2-b025",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 28,
+          "charEnd": 45,
+          "answer": "safety procedures",
+          "accepted": []
+        },
+        {
+          "id": "t1s2-b026",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 72,
+          "charEnd": 87,
+          "answer": "toxic compounds",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 33,
+      "audio": "audio/t1s2/033.mp3",
+      "start": 398.1,
+      "end": 402.74,
+      "text": "Every potter needs a potter's wheel.",
+      "blanks": []
+    },
+    {
+      "index": 34,
+      "audio": "audio/t1s2/034.mp3",
+      "start": 402.74,
+      "end": 412.59,
+      "text": "This machine is used to shape the clay into an object with circular walls or sides, such as a bowl.",
+      "blanks": [
+        {
+          "id": "t1s2-b027",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 59,
+          "charEnd": 73,
+          "answer": "circular walls",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 35,
+      "audio": "audio/t1s2/035.mp3",
+      "start": 412.59,
+      "end": 421.86,
+      "text": "Its invention revolutionised the pottery industry, allowing multiple items to be produced in a day.",
+      "blanks": [
+        {
+          "id": "t1s2-b028",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 33,
+          "charEnd": 49,
+          "answer": "pottery industry",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 36,
+      "audio": "audio/t1s2/036.mp3",
+      "start": 421.86,
+      "end": 430.01,
+      "text": "Lastly, there are a number of different tools that potters use, depending on what they want to make.",
+      "blanks": []
+    },
+    {
+      "index": 37,
+      "audio": "audio/t1s2/037.mp3",
+      "start": 430.01,
+      "end": 438.08,
+      "text": "When you start, your hands can make all kinds of shapes and curves without relying on a sculpting tool.",
+      "blanks": [
+        {
+          "id": "t1s2-b029",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 75,
+          "charEnd": 85,
+          "answer": "relying on",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 38,
+      "audio": "audio/t1s2/038.mp3",
+      "start": 438.08,
+      "end": 445.22,
+      "text": "However, there are some basic tools that you will need to handle the clay on the wheel.",
+      "blanks": [
+        {
+          "id": "t1s2-b030",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 58,
+          "charEnd": 64,
+          "answer": "handle",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 39,
+      "audio": "audio/t1s2/039.mp3",
+      "start": 445.22,
+      "end": 453.05,
+      "text": "Some look very strange and have even odder names that you may find hard to remember.",
+      "blanks": []
+    },
+    {
+      "index": 40,
+      "audio": "audio/t1s2/040.mp3",
+      "start": 453.05,
+      "end": 459.72,
+      "text": "Rather than go through them all now, I'll just name a few tools as we go along.",
+      "blanks": []
+    },
+    {
+      "index": 41,
+      "audio": "audio/t1s2/041.mp3",
+      "start": 459.72,
+      "end": 465.59,
+      "text": "We can provide these and I wouldn't recommend spending money on them yet.",
+      "blanks": [
+        {
+          "id": "t1s2-b031",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 46,
+          "charEnd": 60,
+          "answer": "spending money",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 42,
+      "audio": "audio/t1s2/042.mp3",
+      "start": 465.59,
+      "end": 469.94,
+      "text": "So, let's try making a pot of your own.",
+      "blanks": []
+    },
+    {
+      "index": 43,
+      "audio": "audio/t1s2/043.mp3",
+      "start": 469.94,
+      "end": 471.34,
+      "text": "If you sit down...",
+      "blanks": []
+    }
+  ]
+}

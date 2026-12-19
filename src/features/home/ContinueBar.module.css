@@ -1,0 +1,95 @@
+.wrap {
+  display: flex;
+  flex-direction: column;
+  flex: none;
+  min-width: 0;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+  width: 100%;
+  min-width: 0;
+  padding: var(--space-xs);
+  box-sizing: border-box;
+}
+
+.heading {
+  margin: 0;
+  flex: none;
+  color: var(--text-primary);
+  font-size: var(--font-body);
+  font-weight: 600;
+  line-height: 1.6;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: var(--space-md);
+  min-width: 0;
+}
+
+.play {
+  width: var(--control-height) !important;
+  height: var(--control-height) !important;
+  min-width: var(--control-height) !important;
+  min-height: var(--control-height) !important;
+  max-width: var(--control-height) !important;
+  max-height: var(--control-height) !important;
+  padding: 0 !important;
+  aspect-ratio: 1 !important;
+  border-radius: 50% !important;
+  align-self: center;
+  color: var(--text-primary) !important;
+}
+
+.meta {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+  min-width: 0;
+}
+
+.book {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: var(--font-meta);
+  font-weight: 500;
+  line-height: 1.35;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.title {
+  margin: 0;
+  color: var(--text-primary);
+  font-size: var(--font-body);
+  font-weight: 600;
+  line-height: 1.35;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.sub {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: var(--font-meta);
+}
+
+.subSplit {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-sm);
+}
+
+.caption {
+  color: var(--status-active);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}

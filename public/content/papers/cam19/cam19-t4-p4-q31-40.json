@@ -1,0 +1,189 @@
+{
+  "id": "cam19-t4-p4-q31-40",
+  "bookId": "cam19",
+  "bookNumber": 19,
+  "test": 4,
+  "part": 4,
+  "firstQuestion": 31,
+  "lastQuestion": 40,
+  "audio": "cam19/audio/cam19-t4-p4.mp3",
+  "durationSec": 518.9,
+  "blocks": [
+    {
+      "kind": "completion",
+      "firstQuestion": 31,
+      "lastQuestion": 40,
+      "instruction": "ONE WORD ONLY",
+      "sections": [
+        {
+          "heading": null,
+          "questions": [
+            {
+              "number": 31,
+              "before": "Invasive species are often in ",
+              "after": " with native species",
+              "answer": "competition",
+              "accepted": [],
+              "clipStart": 133.76,
+              "clipEnd": 148.34,
+              "transcript": "Invasive species... are often in competition with native species",
+              "trapDetail": "'in competition with native species'.",
+              "distractors": [
+                "crisis",
+                "survival"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Goals",
+          "questions": [
+            {
+              "number": 32,
+              "before": "improve the availability of ",
+              "after": " for local community",
+              "answer": "food",
+              "accepted": [],
+              "clipStart": 163.59,
+              "clipEnd": 177.41,
+              "transcript": "improve the availability of food for the local community",
+              "trapDetail": "'availability of food'.",
+              "distractors": [
+                "carbon",
+                "soil"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": null,
+          "questions": [
+            {
+              "number": 33,
+              "before": "Low genetic diversity makes forests vulnerable to ",
+              "after": "",
+              "answer": "disease",
+              "accepted": [],
+              "clipStart": 211.91,
+              "clipEnd": 226.21,
+              "transcript": "make them vulnerable to disease and unable to adapt to climate change",
+              "trapDetail": "'vulnerable to disease'.",
+              "distractors": [
+                "climate change"
+              ]
+            },
+            {
+              "number": 34,
+              "before": "Avoid reforesting areas exploited for ",
+              "after": "",
+              "answer": "agriculture",
+              "accepted": [],
+              "clipStart": 269.37,
+              "clipEnd": 280.45,
+              "transcript": "Reforesting areas which are currently exploited for agriculture should be avoided",
+              "trapDetail": "'exploited for agriculture'.",
+              "distractors": [
+                "areas"
+              ]
+            },
+            {
+              "number": 35,
+              "before": "Decisions depend on having detailed and up-to-date ",
+              "after": "",
+              "answer": "maps",
+              "accepted": [],
+              "clipStart": 298.05,
+              "clipEnd": 307.03,
+              "transcript": "Having detailed and up-to-date maps identifying high-priority areas",
+              "trapDetail": "'detailed and up-to-date maps'.",
+              "distractors": [
+                "information"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Drone tech",
+          "questions": [
+            {
+              "number": 36,
+              "before": "Amazon devastation by rearing ",
+              "after": " and illegal logging",
+              "answer": "cattle",
+              "accepted": [],
+              "clipStart": 317.91,
+              "clipEnd": 332.29,
+              "transcript": "devastated by human activities such as rearing cattle and illegal logging",
+              "trapDetail": "'rearing cattle and illegal logging'.",
+              "distractors": [
+                "logging"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": null,
+          "questions": [
+            {
+              "number": 37,
+              "before": "Figs accelerate the ",
+              "after": " of recovery process",
+              "answer": "speed",
+              "accepted": [],
+              "clipStart": 376.37,
+              "clipEnd": 390.77,
+              "transcript": "they accelerate the speed of the recovery process by attracting animals",
+              "trapDetail": "'accelerate the speed of the recovery process'.",
+              "distractors": [
+                "recovery"
+              ]
+            },
+            {
+              "number": 38,
+              "before": "After 3 rainy seasons, ",
+              "after": " visited to eat fig fruits",
+              "answer": "monkeys",
+              "accepted": [],
+              "clipStart": 409.74,
+              "clipEnd": 422.04,
+              "transcript": "after only three rainy seasons, monkeys started visiting to eat the fig fruits",
+              "trapDetail": "'monkeys started visiting to eat fig fruits'.",
+              "distractors": [
+                "animals",
+                "birds"
+              ]
+            },
+            {
+              "number": 39,
+              "before": "Mangrove loss badly affected the ",
+              "after": " industry",
+              "answer": "fishing",
+              "accepted": [],
+              "clipStart": 445.09,
+              "clipEnd": 461.17,
+              "transcript": "also badly affected the fishing industry, which was a major source of employment",
+              "trapDetail": "'badly affected the fishing industry'.",
+              "distractors": [
+                "mangrove"
+              ]
+            },
+            {
+              "number": 40,
+              "before": "Mangroves act as defence against increased threat of ",
+              "after": "",
+              "answer": "flooding",
+              "accepted": [],
+              "clipStart": 480.28,
+              "clipEnd": 487.94,
+              "transcript": "act as a defence against the increased threat of flooding caused by climate change",
+              "trapDetail": "'threat of flooding caused by climate change'.",
+              "distractors": [
+                "climate change"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+.dock {
+  position: fixed;
+  z-index: 4;
+  left: 0;
+  right: 0;
+  bottom: calc(var(--control-height) + var(--space-lg) + var(--space-md));
+  display: flex;
+  justify-content: center;
+  padding-inline: var(--page-pad-x);
+  pointer-events: none;
+}
+
+.bubble {
+  pointer-events: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-sm);
+  margin: 0;
+  font-size: var(--font-ui);
+  animation: note-in var(--motion-normal) var(--ease-out);
+}
+
+.noted {
+  color: var(--status-correct);
+}
+
+.failed {
+  color: var(--status-wrong);
+}
+
+.out {
+  animation: note-out var(--motion-normal) var(--ease-out) forwards;
+}
+
+@keyframes note-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes note-out {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bubble,
+  .out {
+    animation: none;
+  }
+}

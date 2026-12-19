@@ -1,0 +1,137 @@
+{
+  "id": "cam16-t1-p2-q11-14",
+  "bookId": "cam16",
+  "bookNumber": 16,
+  "test": 1,
+  "part": 2,
+  "firstQuestion": 11,
+  "lastQuestion": 14,
+  "audio": "cam16/audio/cam16-t1-p2.mp3",
+  "durationSec": 417.36,
+  "blocks": [
+    {
+      "kind": "choice",
+      "firstQuestion": 11,
+      "lastQuestion": 14,
+      "instruction": "Choose the correct letter, A, B or C.",
+      "questions": [
+        {
+          "numbers": [
+            11
+          ],
+          "selectCount": 1,
+          "prompt": "Stevenson's was founded in",
+          "options": [
+            {
+              "key": "A",
+              "text": "1923."
+            },
+            {
+              "key": "B",
+              "text": "1924."
+            },
+            {
+              "key": "C",
+              "text": "1926."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 81.25,
+          "clipEnd": 86.25,
+          "transcript": "set up this company when he finished his apprenticeship, in 1926",
+          "trapDetail": "Apprenticeship 1923/24 (distractor); company founded in '1926' (C).",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            12
+          ],
+          "selectCount": 1,
+          "prompt": "Originally, Stevenson's manufactured goods for",
+          "options": [
+            {
+              "key": "A",
+              "text": "the healthcare industry."
+            },
+            {
+              "key": "B",
+              "text": "the automotive industry."
+            },
+            {
+              "key": "C",
+              "text": "the machine tools industry."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 109.01,
+          "clipEnd": 125.09,
+          "transcript": "make goods for hospitals and other players in the healthcare industry",
+          "trapDetail": "'goods for hospitals / healthcare industry' (A).",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            13
+          ],
+          "selectCount": 1,
+          "prompt": "What does the speaker say about the company premises?",
+          "options": [
+            {
+              "key": "A",
+              "text": "The company has recently moved."
+            },
+            {
+              "key": "B",
+              "text": "The company has no plans to move."
+            },
+            {
+              "key": "C",
+              "text": "The company is going to move shortly."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 133.65,
+          "clipEnd": 140.19,
+          "transcript": "moving to a new location has never been necessary",
+          "trapDetail": "'never been necessary to move' = 'no plans to move' (B).",
+          "distractors": []
+        },
+        {
+          "numbers": [
+            14
+          ],
+          "selectCount": 1,
+          "prompt": "The programme for the work experience group includes",
+          "options": [
+            {
+              "key": "A",
+              "text": "time to do research."
+            },
+            {
+              "key": "B",
+              "text": "meetings with a teacher."
+            },
+            {
+              "key": "C",
+              "text": "talks by staff."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 161.43,
+          "clipEnd": 182.73,
+          "transcript": "have a presentation from one of the managers",
+          "trapDetail": "'presentation from managers' = 'talks by staff' (C).",
+          "distractors": []
+        }
+      ]
+    }
+  ]
+}

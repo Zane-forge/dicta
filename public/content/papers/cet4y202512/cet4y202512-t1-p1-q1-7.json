@@ -1,0 +1,386 @@
+{
+  "id": "cet4y202512-t1-p1-q1-7",
+  "bookId": "cet4y202512",
+  "bookNumber": 202512,
+  "exam": "cet4",
+  "year": 2025,
+  "month": 12,
+  "variant": 1,
+  "materialType": "news",
+  "test": 1,
+  "part": 1,
+  "firstQuestion": 1,
+  "lastQuestion": 7,
+  "audio": "cet4y202512/audio/cet4y202512-t1-p1.mp3",
+  "durationSec": 356.44,
+  "blocks": [
+    {
+      "kind": "choice",
+      "firstQuestion": 1,
+      "lastQuestion": 2,
+      "instruction": "News Report 1 · Questions 1–2",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 0,
+        "end": 104.44
+      },
+      "questions": [
+        {
+          "numbers": [
+            1
+          ],
+          "selectCount": 1,
+          "prompt": "Where was the black cat found?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Outside the office of a charity foundation."
+            },
+            {
+              "key": "B",
+              "text": "Inside the car of David King's neighbour."
+            },
+            {
+              "key": "C",
+              "text": "Under the engine cover of a man's car."
+            },
+            {
+              "key": "D",
+              "text": "At the gate of a grade school in Kent."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 1.81,
+          "clipEnd": 21.1,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 1.81,
+              "end": 21.1
+            }
+          ],
+          "transcript": "The black cat was found curled up under the engine cover of David King's car when he decided to do an oil check after dropping his grandson off at school in Kent.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202512",
+              "sectionId": "t1s1",
+              "sentenceIndex": 1
+            }
+          ]
+        },
+        {
+          "numbers": [
+            2
+          ],
+          "selectCount": 1,
+          "prompt": "What do we learn about the cat at the end of the news report?",
+          "options": [
+            {
+              "key": "A",
+              "text": "It got reunited with its owner."
+            },
+            {
+              "key": "B",
+              "text": "It was injured during the rescue."
+            },
+            {
+              "key": "C",
+              "text": "It became a pet of Mr King's grandson."
+            },
+            {
+              "key": "D",
+              "text": "It was placed in the care of a UK charity."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 43.65,
+          "clipEnd": 60.26,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 43.65,
+              "end": 60.26
+            }
+          ],
+          "transcript": "Following a rescue by UK charity Cats Protection, the four-year-old cat was later reunited with its owner, Mr King's neighbour.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202512",
+              "sectionId": "t1s1",
+              "sentenceIndex": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "firstQuestion": 3,
+      "lastQuestion": 4,
+      "instruction": "News Report 2 · Questions 3–4",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 104.44,
+        "end": 212.43
+      },
+      "questions": [
+        {
+          "numbers": [
+            3
+          ],
+          "selectCount": 1,
+          "prompt": "What will Fayetteville witness in less than a month?",
+          "options": [
+            {
+              "key": "A",
+              "text": "The 100th anniversary celebration of Methodist University."
+            },
+            {
+              "key": "B",
+              "text": "The first important political event in the next five years."
+            },
+            {
+              "key": "C",
+              "text": "The opening of the Special Olympics Spring Games."
+            },
+            {
+              "key": "D",
+              "text": "The reunion of this year's Olympic gold medalists."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 106.73,
+          "clipEnd": 111.94,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 106.73,
+              "end": 111.94
+            }
+          ],
+          "transcript": "In less than a month, the Special Olympics Spring Games will make a return to Fayetteville.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202512",
+              "sectionId": "t1s1",
+              "sentenceIndex": 7
+            }
+          ]
+        },
+        {
+          "numbers": [
+            4
+          ],
+          "selectCount": 1,
+          "prompt": "What did Benjamin Kowalczyk say is rewarding to see?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Volunteers visit the Games' website to sign up."
+            },
+            {
+              "key": "B",
+              "text": "Athletes with special needs triumph in the Games."
+            },
+            {
+              "key": "C",
+              "text": "Organizers devote their time and energy to the Games."
+            },
+            {
+              "key": "D",
+              "text": "Children play in a fun tent and enjoy themselves fully."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 141.63,
+          "clipEnd": 150.2,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 141.63,
+              "end": 150.2
+            }
+          ],
+          "transcript": "Kowalczyk said it's rewarding to see athletes with special needs triumph in the Games.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202512",
+              "sectionId": "t1s1",
+              "sentenceIndex": 14
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "firstQuestion": 5,
+      "lastQuestion": 7,
+      "instruction": "News Report 3 · Questions 5–7",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 212.43,
+        "end": 356.44
+      },
+      "questions": [
+        {
+          "numbers": [
+            5
+          ],
+          "selectCount": 1,
+          "prompt": "What has the German supermarket been ordered to do?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Destroy its imitation chocolate rabbits."
+            },
+            {
+              "key": "B",
+              "text": "Change the wrapping of its commodities."
+            },
+            {
+              "key": "C",
+              "text": "Compensate for the Swiss manufacturer's loss."
+            },
+            {
+              "key": "D",
+              "text": "Defend itself in the country's commercial court."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 214.17,
+          "clipEnd": 222.64,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 214.17,
+              "end": 222.64
+            }
+          ],
+          "transcript": "A German supermarket has been ordered to destroy its chocolate rabbits after it lost a court battle with a Swiss chocolate manufacturer.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202512",
+              "sectionId": "t1s1",
+              "sentenceIndex": 17
+            }
+          ]
+        },
+        {
+          "numbers": [
+            6
+          ],
+          "selectCount": 1,
+          "prompt": "What did Switzerland's highest court suggest about the chocolate in question?",
+          "options": [
+            {
+              "key": "A",
+              "text": "It could be rewrapped and sold by the budget supermarket."
+            },
+            {
+              "key": "B",
+              "text": "It could be reshaped into animals other than rabbits."
+            },
+            {
+              "key": "C",
+              "text": "It could be resold cheaper to avoid waste."
+            },
+            {
+              "key": "D",
+              "text": "It could be reused in other products."
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "clipStart": 234.17,
+          "clipEnd": 253.18,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 234.17,
+              "end": 253.18
+            }
+          ],
+          "transcript": "It could be melted for use in other products.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202512",
+              "sectionId": "t1s1",
+              "sentenceIndex": 21
+            }
+          ]
+        },
+        {
+          "numbers": [
+            7
+          ],
+          "selectCount": 1,
+          "prompt": "Why did Switzerland's highest court overturn the commercial court's ruling?",
+          "options": [
+            {
+              "key": "A",
+              "text": "To be fair to the German supermarkets."
+            },
+            {
+              "key": "B",
+              "text": "To protect chocolate retailers' interests."
+            },
+            {
+              "key": "C",
+              "text": "To boost the growth of the chocolate industry."
+            },
+            {
+              "key": "D",
+              "text": "To prevent consumers' possible confusion."
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "clipStart": 250.77,
+          "clipEnd": 261.4,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 250.77,
+              "end": 261.4
+            }
+          ],
+          "transcript": "It said even though there are some differences between the two products, there was still the possibility of confusion for consumers.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202512",
+              "sectionId": "t1s1",
+              "sentenceIndex": 22
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

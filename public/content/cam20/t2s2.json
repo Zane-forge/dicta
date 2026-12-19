@@ -1,0 +1,517 @@
+{
+  "id": "t2s2",
+  "test": 2,
+  "section": 2,
+  "title": "Role of volunteers",
+  "sentences": [
+    {
+      "index": 0,
+      "audio": "audio/t2s2/000.mp3",
+      "start": 57.46,
+      "end": 66.01,
+      "text": "Good morning everyone. I'm Steve Wainwright from Elmley Town Council and I organise the town's volunteer scheme.",
+      "blanks": [
+        {
+          "id": "t2s2-b001",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 95,
+          "charEnd": 111,
+          "answer": "volunteer scheme",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "audio": "audio/t2s2/001.mp3",
+      "start": 66.01,
+      "end": 69.94,
+      "text": "I'm delighted you're all interested in joining the scheme.",
+      "blanks": []
+    },
+    {
+      "index": 2,
+      "audio": "audio/t2s2/002.mp3",
+      "start": 69.94,
+      "end": 82.27,
+      "text": "Our volunteers help to create a sense of community among the many people who live in our historic town of Elmley and make residents and visitors feel welcome at local events.",
+      "blanks": [
+        {
+          "id": "t2s2-b002",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 32,
+          "charEnd": 50,
+          "answer": "sense of community",
+          "accepted": []
+        },
+        {
+          "id": "t2s2-b003",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 161,
+          "charEnd": 173,
+          "answer": "local events",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "audio": "audio/t2s2/003.mp3",
+      "start": 82.27,
+      "end": 88.07,
+      "text": "First, I'll mention just a few of the activities that volunteers carry out.",
+      "blanks": []
+    },
+    {
+      "index": 4,
+      "audio": "audio/t2s2/004.mp3",
+      "start": 88.07,
+      "end": 94.05,
+      "text": "One is to walk around the town centre streets wearing our volunteer T-shirt.",
+      "blanks": []
+    },
+    {
+      "index": 5,
+      "audio": "audio/t2s2/005.mp3",
+      "start": 94.05,
+      "end": 102.68,
+      "text": "Tourists often ask how to get to a particular shop, and they might also be grateful for recommendations about what to visit.",
+      "blanks": [
+        {
+          "id": "t2s2-b004",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 88,
+          "charEnd": 103,
+          "answer": "recommendations",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "audio": "audio/t2s2/006.mp3",
+      "start": 102.68,
+      "end": 114.09,
+      "text": "The town holds a large number of concerts each year and part of the volunteers' role is to get everyone in the audience to the right place as smoothly as possible.",
+      "blanks": []
+    },
+    {
+      "index": 7,
+      "audio": "audio/t2s2/007.mp3",
+      "start": 114.09,
+      "end": 121.36,
+      "text": "You'd be surprised how many people buy tickets, then don't check them, and head for the wrong section of the hall.",
+      "blanks": []
+    },
+    {
+      "index": 8,
+      "audio": "audio/t2s2/008.mp3",
+      "start": 121.36,
+      "end": 129.55,
+      "text": "Volunteers may get involved with community groups, such as sports clubs or gardeners' associations.",
+      "blanks": [
+        {
+          "id": "t2s2-b005",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 15,
+          "charEnd": 32,
+          "answer": "get involved with",
+          "accepted": []
+        },
+        {
+          "id": "t2s2-b006",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 33,
+          "charEnd": 49,
+          "answer": "community groups",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "audio": "audio/t2s2/009.mp3",
+      "start": 129.55,
+      "end": 134.25,
+      "text": "Here, the volunteers talk about how groups can help each other.",
+      "blanks": []
+    },
+    {
+      "index": 10,
+      "audio": "audio/t2s2/010.mp3",
+      "start": 134.25,
+      "end": 146.23,
+      "text": "For instance, a writing group might want to travel to another town to hear a talk by a well- known author, but may not know that another club has a coach they could travel in.",
+      "blanks": [
+        {
+          "id": "t2s2-b007",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 16,
+          "charEnd": 29,
+          "answer": "writing group",
+          "accepted": []
+        },
+        {
+          "id": "t2s2-b008",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 148,
+          "charEnd": 153,
+          "answer": "coach",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "audio": "audio/t2s2/011.mp3",
+      "start": 146.23,
+      "end": 153.4,
+      "text": "The town produces a monthly magazine, and anyone who lives in the town can send in articles.",
+      "blanks": [
+        {
+          "id": "t2s2-b009",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 20,
+          "charEnd": 36,
+          "answer": "monthly magazine",
+          "accepted": []
+        },
+        {
+          "id": "t2s2-b010",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 75,
+          "charEnd": 82,
+          "answer": "send in",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "audio": "audio/t2s2/012.mp3",
+      "start": 153.4,
+      "end": 162.29,
+      "text": "It's free to residents and is paid for by local businesses.",
+      "blanks": [
+        {
+          "id": "t2s2-b011",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 42,
+          "charEnd": 58,
+          "answer": "local businesses",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "audio": "audio/t2s2/013.mp3",
+      "start": 162.29,
+      "end": 192.32,
+      "text": "That's the responsibility of the council's advertising department we depend on volunteers though to find out what people think of events they've attended and any suggestions they have for the future the volunteers then send a summary to the editors there are a number of clubs for retired people and every year the council arranges lunch for all the members the volunteers welcome the guests and when everyone's sitting down and relaxing after the meal, some volunteers put on a show.",
+      "blanks": [
+        {
+          "id": "t2s2-b012",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 69,
+          "charEnd": 78,
+          "answer": "depend on",
+          "accepted": []
+        },
+        {
+          "id": "t2s2-b013",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 281,
+          "charEnd": 295,
+          "answer": "retired people",
+          "accepted": []
+        },
+        {
+          "id": "t2s2-b014",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 470,
+          "charEnd": 476,
+          "answer": "put on",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "audio": "audio/t2s2/014.mp3",
+      "start": 192.32,
+      "end": 202.0,
+      "text": "Usually around half an hour of songs and short plays, the club members really welcome the chance to chat to the volunteers at these events.",
+      "blanks": []
+    },
+    {
+      "index": 15,
+      "audio": "audio/t2s2/015.mp3",
+      "start": 202.0,
+      "end": 217.61,
+      "text": "The town council has a website, of course, and volunteers are asked to help by making sure residents know about it It updated every day with information about future activities and we want as many people as possible to use it.",
+      "blanks": [
+        {
+          "id": "t2s2-b015",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 118,
+          "charEnd": 125,
+          "answer": "updated",
+          "accepted": []
+        },
+        {
+          "id": "t2s2-b016",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 159,
+          "charEnd": 176,
+          "answer": "future activities",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "audio": "audio/t2s2/016.mp3",
+      "start": 272.91,
+      "end": 281.5,
+      "text": "As you probably know, the town arranges three major festivals every year, and they all depend on a large number of volunteers.",
+      "blanks": []
+    },
+    {
+      "index": 17,
+      "audio": "audio/t2s2/017.mp3",
+      "start": 281.5,
+      "end": 287.65,
+      "text": "The book festival lasts three days, and uses several venues which all need volunteers.",
+      "blanks": [
+        {
+          "id": "t2s2-b017",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 53,
+          "charEnd": 59,
+          "answer": "venues",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "audio": "audio/t2s2/018.mp3",
+      "start": 287.65,
+      "end": 297.4,
+      "text": "More are needed for the music festival because that lasts a whole week, and even more help is required for the science festival, even though it's only two days long.",
+      "blanks": []
+    },
+    {
+      "index": 19,
+      "audio": "audio/t2s2/019.mp3",
+      "start": 297.4,
+      "end": 300.49,
+      "text": "It involves quite a lot of venues, though.",
+      "blanks": []
+    },
+    {
+      "index": 20,
+      "audio": "audio/t2s2/020.mp3",
+      "start": 300.49,
+      "end": 307.79,
+      "text": "It's a good idea to help at the festival you're most interested in, because you can attend most of the events for free.",
+      "blanks": [
+        {
+          "id": "t2s2-b018",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 110,
+          "charEnd": 118,
+          "answer": "for free",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "audio": "audio/t2s2/021.mp3",
+      "start": 307.79,
+      "end": 334.91,
+      "text": "We try to use volunteers who are flexible, though, because some festival events are held outdoors and the weather may affect the size of the audience and even whether the event can take place so there can be changes at short notice What essential though is being able to get on well with other people and also to deal with someone who's behaving badly, as occasionally happens.",
+      "blanks": [
+        {
+          "id": "t2s2-b019",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 33,
+          "charEnd": 41,
+          "answer": "flexible",
+          "accepted": []
+        },
+        {
+          "id": "t2s2-b020",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 84,
+          "charEnd": 97,
+          "answer": "held outdoors",
+          "accepted": []
+        },
+        {
+          "id": "t2s2-b021",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 181,
+          "charEnd": 191,
+          "answer": "take place",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "audio": "audio/t2s2/022.mp3",
+      "start": 334.91,
+      "end": 347.36,
+      "text": "Our plan is to get you all working in September, after a week's training starting on the 2nd, so we'll be timetabling you for duties the following week from the 9th onward.",
+      "blanks": [
+        {
+          "id": "t2s2-b022",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 64,
+          "charEnd": 72,
+          "answer": "training",
+          "accepted": []
+        },
+        {
+          "id": "t2s2-b023",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 126,
+          "charEnd": 132,
+          "answer": "duties",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "audio": "audio/t2s2/023.mp3",
+      "start": 347.36,
+      "end": 358.66,
+      "text": "Later in the week beginning September 23rd we have a chat with each of you to find out how you feel about being a volunteer and what extra support you need.",
+      "blanks": [
+        {
+          "id": "t2s2-b024",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 133,
+          "charEnd": 146,
+          "answer": "extra support",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "audio": "audio/t2s2/024.mp3",
+      "start": 358.66,
+      "end": 363.63,
+      "text": "As a thank you to the volunteers we arrange an annual event.",
+      "blanks": [
+        {
+          "id": "t2s2-b025",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 47,
+          "charEnd": 59,
+          "answer": "annual event",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "audio": "audio/t2s2/025.mp3",
+      "start": 363.63,
+      "end": 371.34,
+      "text": "In recent years we've had a party in the Town Hall and last year a barbecue in Chamber Park.",
+      "blanks": []
+    },
+    {
+      "index": 26,
+      "audio": "audio/t2s2/026.mp3",
+      "start": 371.34,
+      "end": 376.85,
+      "text": "Our forthcoming event is a trip along the canal from here to Dewhurst and back.",
+      "blanks": [
+        {
+          "id": "t2s2-b026",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 4,
+          "charEnd": 21,
+          "answer": "forthcoming event",
+          "accepted": []
+        },
+        {
+          "id": "t2s2-b027",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 42,
+          "charEnd": 47,
+          "answer": "canal",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "audio": "audio/t2s2/027.mp3",
+      "start": 376.85,
+      "end": 379.7,
+      "text": "It's on Saturday, September the 28th.",
+      "blanks": []
+    },
+    {
+      "index": 28,
+      "audio": "audio/t2s2/028.mp3",
+      "start": 379.7,
+      "end": 383.31,
+      "text": "And if you'd like to attend, you can sign up once you start work.",
+      "blanks": [
+        {
+          "id": "t2s2-b028",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 37,
+          "charEnd": 44,
+          "answer": "sign up",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "audio": "audio/t2s2/029.mp3",
+      "start": 383.31,
+      "end": 387.35,
+      "text": "Now, this is the Volunteer's T-shirt.",
+      "blanks": []
+    }
+  ]
+}

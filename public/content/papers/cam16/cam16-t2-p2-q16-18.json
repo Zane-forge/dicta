@@ -1,0 +1,73 @@
+{
+  "id": "cam16-t2-p2-q16-18",
+  "bookId": "cam16",
+  "bookNumber": 16,
+  "test": 2,
+  "part": 2,
+  "firstQuestion": 16,
+  "lastQuestion": 18,
+  "audio": "cam16/audio/cam16-t2-p2.mp3",
+  "durationSec": 464.2,
+  "blocks": [
+    {
+      "kind": "matching",
+      "firstQuestion": 16,
+      "lastQuestion": 18,
+      "instruction": "Choose THREE answers from the box and write the correct letter, A–D, next to Questions 16–18.",
+      "boxTitle": "Comments",
+      "allowReuse": false,
+      "options": [
+        {
+          "key": "A",
+          "text": "pupils help to plan menus"
+        },
+        {
+          "key": "B",
+          "text": "only vegetarian food"
+        },
+        {
+          "key": "C",
+          "text": "different food every week"
+        },
+        {
+          "key": "D",
+          "text": "daily change in menu"
+        }
+      ],
+      "questions": [
+        {
+          "number": 16,
+          "prompt": "World Adventures",
+          "answer": "D",
+          "clipStart": 297.78,
+          "clipEnd": 306.1,
+          "transcript": "serve a different country's cuisine each day, maybe Chinese one day and Lebanese the next",
+          "trapDetail": "'different cuisine each day' = 'daily change in menu' (D).",
+          "distractors": []
+        },
+        {
+          "number": 17,
+          "prompt": "Street Life",
+          "answer": "A",
+          "clipStart": 322.91,
+          "clipEnd": 337.21,
+          "transcript": "We'll ask pupils to make suggestions",
+          "trapDetail": "'ask pupils to make suggestions' = 'pupils help to plan menus' (A).",
+          "distractors": []
+        },
+        {
+          "number": 18,
+          "prompt": "Speedy Italian",
+          "answer": "B",
+          "clipStart": 338.86,
+          "clipEnd": 346.76,
+          "transcript": "cater particularly for the many pupils who don't eat meat or fish",
+          "trapDetail": "'don't eat meat or fish' = 'only vegetarian food' (B).",
+          "distractors": []
+        }
+      ],
+      "leadPrompt": "Food Hall serving point"
+    }
+  ],
+  "audioStartSec": 274.86
+}

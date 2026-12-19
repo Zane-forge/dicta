@@ -1,0 +1,74 @@
+.surface {
+  min-width: 0;
+  color: var(--text-primary);
+}
+
+/* 覆盖 GlassCard 内联大模糊阴影：宽卡片会叠成一条黑带，统一用设计 token。 */
+.surface > span[aria-hidden] {
+  box-shadow: var(--glass-shadow) !important;
+}
+
+.none {
+  padding: 0;
+}
+
+.sm {
+  padding: var(--space-sm);
+}
+
+.md {
+  padding: var(--space-md);
+}
+
+.lg {
+  padding: var(--space-lg);
+}
+
+.active {
+  color: var(--status-active) !important;
+}
+
+.done {
+  color: var(--status-correct) !important;
+}
+
+.dialog {
+  position: relative;
+  z-index: 1;
+  width: min(100%, var(--modal-alert-width));
+  border-radius: var(--radius-dialog);
+  background: var(--modal-surface);
+  color: var(--text-primary);
+  box-shadow: var(--glass-shadow-strong);
+}
+
+.raised {
+  border-radius: var(--radius-lg);
+  background: var(--neu-surface);
+  box-shadow: var(--shadow-raised-lg);
+}
+
+.hostFill {
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+  min-height: 0;
+  box-sizing: border-box;
+}
+
+.body {
+  min-width: 0;
+  min-height: 0;
+}
+
+.fill {
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  /* 不在此层裁切：粗体中文标题笔画会略超出行盒，overflow 会切掉左上角。滚动交给子列表。 */
+  overflow: visible;
+}

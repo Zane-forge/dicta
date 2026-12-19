@@ -1,0 +1,482 @@
+{
+  "id": "t3s3",
+  "test": 3,
+  "section": 3,
+  "title": "Which TWO opinions about the Luddites do the students exp...",
+  "sentences": [
+    {
+      "index": 0,
+      "audio": "audio/t3s3/000.mp3",
+      "start": 40.42,
+      "end": 56.36,
+      "text": "That seminar yesterday on automation and the future of work was really good wasn't it? Looking at the first industrial revolution in Britain in the 19th century and seeing how people reacted to massive change was a real eye-opener.",
+      "blanks": [
+        {
+          "id": "t3s3-b001",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 5,
+          "charEnd": 12,
+          "answer": "seminar",
+          "accepted": []
+        },
+        {
+          "id": "t3s3-b002",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 26,
+          "charEnd": 36,
+          "answer": "automation",
+          "accepted": []
+        },
+        {
+          "id": "t3s3-b003",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 108,
+          "charEnd": 129,
+          "answer": "industrial revolution",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "audio": "audio/t3s3/001.mp3",
+      "start": 56.6,
+      "end": 67.3,
+      "text": "Yes. It was interesting to hear how people felt about automation then and what challenges they faced. I didn't know that first started with workers in the textile industry.",
+      "blanks": [
+        {
+          "id": "t3s3-b004",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 155,
+          "charEnd": 171,
+          "answer": "textile industry",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "audio": "audio/t3s3/002.mp3",
+      "start": 67.74,
+      "end": 75.64,
+      "text": "With those protesting workers called the Luddites destroying their knitting machines because they were so worried about losing their jobs.",
+      "blanks": []
+    },
+    {
+      "index": 3,
+      "audio": "audio/t3s3/003.mp3",
+      "start": 76.04,
+      "end": 83.38,
+      "text": "Yes, and ultimately, they didn't achieve anything. And anyway, industrialisation created more jobs than it destroyed.",
+      "blanks": []
+    },
+    {
+      "index": 4,
+      "audio": "audio/t3s3/004.mp3",
+      "start": 83.8,
+      "end": 91.2,
+      "text": "Yes, that's true – but it probably didn't seem a positive thing at the time. I can see why the Luddites felt so threatened.",
+      "blanks": []
+    },
+    {
+      "index": 5,
+      "audio": "audio/t3s3/005.mp3",
+      "start": 91.66,
+      "end": 99.66,
+      "text": "I know. I'm sure I would have felt the same. The discussion about the future of work was really optimistic for a change.",
+      "blanks": []
+    },
+    {
+      "index": 6,
+      "audio": "audio/t3s3/006.mp3",
+      "start": 99.66,
+      "end": 109.93,
+      "text": "I like the idea that work won't involve doing boring, repetitive tasks, as robots will do all that. Normally, you only hear negative stuff about the future.",
+      "blanks": [
+        {
+          "id": "t3s3-b005",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 54,
+          "charEnd": 70,
+          "answer": "repetitive tasks",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "audio": "audio/t3s3/007.mp3",
+      "start": 110.21,
+      "end": 120.97,
+      "text": "Bit too optimistic, don't you think? For example, I can't see how people are about to have more leisure time, when all the evidence shows people are spending longer than ever at work.",
+      "blanks": [
+        {
+          "id": "t3s3-b006",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 96,
+          "charEnd": 108,
+          "answer": "leisure time",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "audio": "audio/t3s3/008.mp3",
+      "start": 121.47,
+      "end": 127.07,
+      "text": "No – that's true. And what about lower unemployment? I'm not so sure about that.",
+      "blanks": [
+        {
+          "id": "t3s3-b007",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 33,
+          "charEnd": 51,
+          "answer": "lower unemployment",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "audio": "audio/t3s3/009.mp3",
+      "start": 127.39,
+      "end": 131.37,
+      "text": "Perhaps in the long term – but not in the foreseeable future.",
+      "blanks": [
+        {
+          "id": "t3s3-b008",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 15,
+          "charEnd": 24,
+          "answer": "long term",
+          "accepted": []
+        },
+        {
+          "id": "t3s3-b009",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 42,
+          "charEnd": 60,
+          "answer": "foreseeable future",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "audio": "audio/t3s3/010.mp3",
+      "start": 131.75,
+      "end": 138.05,
+      "text": "Mmm. And I expect most people will be expected to work until they're much older – as everyone's living much longer.",
+      "blanks": []
+    },
+    {
+      "index": 11,
+      "audio": "audio/t3s3/011.mp3",
+      "start": 138.47,
+      "end": 139.63,
+      "text": "That's already happening.",
+      "blanks": []
+    },
+    {
+      "index": 12,
+      "audio": "audio/t3s3/012.mp3",
+      "start": 186.72,
+      "end": 192.88,
+      "text": "I enjoyed all that stuff on how technology has changed some jobs and how they're likely to change in the near future.",
+      "blanks": []
+    },
+    {
+      "index": 13,
+      "audio": "audio/t3s3/013.mp3",
+      "start": 193.2,
+      "end": 207.29,
+      "text": "Yeah, incredible. Like accountants. You might think all the technological innovations would have put them out of a job, but in fact there are more of them than ever. They're still really in demand and have become far more efficient.",
+      "blanks": [
+        {
+          "id": "t3s3-b010",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 60,
+          "charEnd": 85,
+          "answer": "technological innovations",
+          "accepted": []
+        },
+        {
+          "id": "t3s3-b011",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 187,
+          "charEnd": 196,
+          "answer": "in demand",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "audio": "audio/t3s3/014.mp3",
+      "start": 207.73,
+      "end": 214.33,
+      "text": "Right. That was amazing. Twenty times more accountants in this country compared to the 19th century.",
+      "blanks": []
+    },
+    {
+      "index": 15,
+      "audio": "audio/t3s3/015.mp3",
+      "start": 214.51,
+      "end": 226.99,
+      "text": "I know. I'd never have thought that demand for hairdressing would have gone up so much in the last hundred years. One hairdresser for every 287 people now, compared to one for over 1,500.",
+      "blanks": []
+    },
+    {
+      "index": 16,
+      "audio": "audio/t3s3/016.mp3",
+      "start": 226.99,
+      "end": 234.19,
+      "text": "Yeah because people's earning power has gone up so they can afford to spend more on personal services like that.",
+      "blanks": [
+        {
+          "id": "t3s3-b012",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 22,
+          "charEnd": 35,
+          "answer": "earning power",
+          "accepted": []
+        },
+        {
+          "id": "t3s3-b013",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 84,
+          "charEnd": 101,
+          "answer": "personal services",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "audio": "audio/t3s3/017.mp3",
+      "start": 234.63,
+      "end": 237.75,
+      "text": "But technology hasn't changed the actual job that much.",
+      "blanks": []
+    },
+    {
+      "index": 18,
+      "audio": "audio/t3s3/018.mp3",
+      "start": 238.09,
+      "end": 253.65,
+      "text": "No, they've got hairdryers, etc. but it's one job where you don't depend on a computer... The kind of work that administrative staff do has changed enormously, thanks to technology. Even 20 years ago there were secretaries doing dictation and typing.",
+      "blanks": [
+        {
+          "id": "t3s3-b014",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 112,
+          "charEnd": 132,
+          "answer": "administrative staff",
+          "accepted": []
+        },
+        {
+          "id": "t3s3-b015",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 229,
+          "charEnd": 238,
+          "answer": "dictation",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "audio": "audio/t3s3/019.mp3",
+      "start": 253.91,
+      "end": 260.37,
+      "text": "Yes. Really boring compared to these days, when they're given much more responsibility and higher status.",
+      "blanks": [
+        {
+          "id": "t3s3-b016",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 72,
+          "charEnd": 86,
+          "answer": "responsibility",
+          "accepted": []
+        },
+        {
+          "id": "t3s3-b017",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 91,
+          "charEnd": 104,
+          "answer": "higher status",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "audio": "audio/t3s3/020.mp3",
+      "start": 260.85,
+      "end": 270.67,
+      "text": "Mmm. A lot of graduates go in for this kind of work now... I'd expected there to be a much bigger change in the number of agricultural workers in the 19th century.",
+      "blanks": [
+        {
+          "id": "t3s3-b018",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 14,
+          "charEnd": 23,
+          "answer": "graduates",
+          "accepted": []
+        },
+        {
+          "id": "t3s3-b019",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 122,
+          "charEnd": 142,
+          "answer": "agricultural workers",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "audio": "audio/t3s3/021.mp3",
+      "start": 270.67,
+      "end": 276.93,
+      "text": "But the 1871 census showed that roughly 25% of the population worked on the land.",
+      "blanks": [
+        {
+          "id": "t3s3-b020",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 13,
+          "charEnd": 19,
+          "answer": "census",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "audio": "audio/t3s3/022.mp3",
+      "start": 277.21,
+      "end": 282.86,
+      "text": "Yeah, I'd have assumed it would be more than 50%. Now it's less than 0.2%.",
+      "blanks": []
+    },
+    {
+      "index": 23,
+      "audio": "audio/t3s3/023.mp3",
+      "start": 282.86,
+      "end": 284.61,
+      "text": "What about care workers?",
+      "blanks": [
+        {
+          "id": "t3s3-b021",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 11,
+          "charEnd": 23,
+          "answer": "care workers",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "audio": "audio/t3s3/024.mp3",
+      "start": 285.15,
+      "end": 293.65,
+      "text": "They barely existed in the 19th century as people's lifespan was so much shorter. But now of course this sector will see huge growth.",
+      "blanks": [
+        {
+          "id": "t3s3-b022",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 52,
+          "charEnd": 60,
+          "answer": "lifespan",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "audio": "audio/t3s3/025.mp3",
+      "start": 293.65,
+      "end": 304.73,
+      "text": "Yeah- and it's hard enough to meet current demand. The future looks quite bleak for bank clerks. They've been in decline since ATMs were introduced in the eighties.",
+      "blanks": [
+        {
+          "id": "t3s3-b023",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 30,
+          "charEnd": 49,
+          "answer": "meet current demand",
+          "accepted": []
+        },
+        {
+          "id": "t3s3-b024",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 84,
+          "charEnd": 95,
+          "answer": "bank clerks",
+          "accepted": []
+        },
+        {
+          "id": "t3s3-b025",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 110,
+          "charEnd": 120,
+          "answer": "in decline",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "audio": "audio/t3s3/026.mp3",
+      "start": 304.73,
+      "end": 309.36,
+      "text": "And technology will certainly make most of the jobs they do now redundant, I think.",
+      "blanks": [
+        {
+          "id": "t3s3-b026",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 64,
+          "charEnd": 73,
+          "answer": "redundant",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "audio": "audio/t3s3/027.mp3",
+      "start": 309.6,
+      "end": 321.92,
+      "text": "I agree, although the situation may change. It's very hard to predict what will happen.",
+      "blanks": []
+    }
+  ]
+}

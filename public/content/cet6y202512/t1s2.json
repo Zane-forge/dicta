@@ -1,0 +1,561 @@
+{
+  "id": "t1s2",
+  "test": 1,
+  "section": 2,
+  "title": "Section B · 听力篇章",
+  "sentences": [
+    {
+      "index": 0,
+      "audio": "audio/t1s2/000.mp3",
+      "start": 0.72,
+      "end": 13.74,
+      "text": "One thing I've learned in a quarter-century of management is that there are ample gray areas in human behavior, and that there may not always be clear right-or-wrong solutions to employee disputes.",
+      "blanks": [
+        {
+          "id": "t1s2-b001",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 96,
+          "charEnd": 110,
+          "answer": "human behavior",
+          "accepted": []
+        },
+        {
+          "id": "t1s2-b002",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 179,
+          "charEnd": 196,
+          "answer": "employee disputes",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "audio": "audio/t1s2/001.mp3",
+      "start": 14.52,
+      "end": 20.12,
+      "text": "When two people have different versions of the same event, it can be hard to know whom to believe.",
+      "blanks": [
+        {
+          "id": "t1s2-b003",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 21,
+          "charEnd": 39,
+          "answer": "different versions",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "audio": "audio/t1s2/002.mp3",
+      "start": 20.76,
+      "end": 23.3,
+      "text": "One such circumstance always comes back to me.",
+      "blanks": []
+    },
+    {
+      "index": 3,
+      "audio": "audio/t1s2/003.mp3",
+      "start": 23.7,
+      "end": 34.24,
+      "text": "It happened years ago, and it's a measure of the forgettable nature of the conflict that I no longer even recall what the dispute was about, but I definitely recall the resolution.",
+      "blanks": [
+        {
+          "id": "t1s2-b004",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 91,
+          "charEnd": 100,
+          "answer": "no longer",
+          "accepted": []
+        },
+        {
+          "id": "t1s2-b005",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 165,
+          "charEnd": 179,
+          "answer": "the resolution",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "audio": "audio/t1s2/004.mp3",
+      "start": 35.06,
+      "end": 44.66,
+      "text": "Two talented young executives, one of whom I was managing, had vastly different accounts of the same event, and it seemed likely we'd never get to the truth.",
+      "blanks": [
+        {
+          "id": "t1s2-b006",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 140,
+          "charEnd": 146,
+          "answer": "get to",
+          "accepted": []
+        },
+        {
+          "id": "t1s2-b007",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 147,
+          "charEnd": 156,
+          "answer": "the truth",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "audio": "audio/t1s2/005.mp3",
+      "start": 45.24,
+      "end": 53.24,
+      "text": "We reached the deadlock, and the manager of the other individual said, \"Here's something I learned from an excellent manager I once worked for.",
+      "blanks": [
+        {
+          "id": "t1s2-b008",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 15,
+          "charEnd": 23,
+          "answer": "deadlock",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "audio": "audio/t1s2/006.mp3",
+      "start": 53.52,
+      "end": 60.7,
+      "text": "He used to say, 'When in doubt, assume positive intent.'\" And just like that, we had a path forward.",
+      "blanks": [
+        {
+          "id": "t1s2-b009",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 32,
+          "charEnd": 54,
+          "answer": "assume positive intent",
+          "accepted": []
+        },
+        {
+          "id": "t1s2-b010",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 85,
+          "charEnd": 99,
+          "answer": "a path forward",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "audio": "audio/t1s2/007.mp3",
+      "start": 61.44,
+      "end": 71.24,
+      "text": "My counterpart and I agreed we might never ascertain the actual facts of the matter; quite likely there were elements of truth in both employees' stories.",
+      "blanks": []
+    },
+    {
+      "index": 8,
+      "audio": "audio/t1s2/008.mp3",
+      "start": 72.22,
+      "end": 77.42,
+      "text": "We agreed to monitor their actions and relationship going forward, but to intervene no further.",
+      "blanks": [
+        {
+          "id": "t1s2-b011",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 13,
+          "charEnd": 34,
+          "answer": "monitor their actions",
+          "accepted": []
+        },
+        {
+          "id": "t1s2-b012",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 52,
+          "charEnd": 65,
+          "answer": "going forward",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "audio": "audio/t1s2/009.mp3",
+      "start": 77.98,
+      "end": 80.72,
+      "text": "We assumed the best about both of them and moved on.",
+      "blanks": [
+        {
+          "id": "t1s2-b013",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 3,
+          "charEnd": 19,
+          "answer": "assumed the best",
+          "accepted": []
+        },
+        {
+          "id": "t1s2-b014",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 43,
+          "charEnd": 51,
+          "answer": "moved on",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "audio": "audio/t1s2/010.mp3",
+      "start": 81.42,
+      "end": 84.74,
+      "text": "The result was that we were able to put the conflict behind us.",
+      "blanks": [
+        {
+          "id": "t1s2-b015",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 36,
+          "charEnd": 52,
+          "answer": "put the conflict",
+          "accepted": []
+        },
+        {
+          "id": "t1s2-b016",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 53,
+          "charEnd": 62,
+          "answer": "behind us",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "audio": "audio/t1s2/011.mp3",
+      "start": 85.08,
+      "end": 87.32,
+      "text": "In fact, their problems didn't recur.",
+      "blanks": []
+    },
+    {
+      "index": 12,
+      "audio": "audio/t1s2/012.mp3",
+      "start": 88.04,
+      "end": 90.8,
+      "text": "Over the years, this general approach has proved useful.",
+      "blanks": []
+    },
+    {
+      "index": 13,
+      "audio": "audio/t1s2/013.mp3",
+      "start": 91.58,
+      "end": 98.18,
+      "text": "Whenever the truth is obscure, assuming positive intent and agreeing to move on can be a constructive decision.",
+      "blanks": [
+        {
+          "id": "t1s2-b017",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 89,
+          "charEnd": 110,
+          "answer": "constructive decision",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "audio": "audio/t1s2/014.mp3",
+      "start": 163.86,
+      "end": 168.2,
+      "text": "For some Americans, going out to dinner is a treat, planned and budgeted for.",
+      "blanks": []
+    },
+    {
+      "index": 15,
+      "audio": "audio/t1s2/015.mp3",
+      "start": 168.86,
+      "end": 171.38,
+      "text": "For others, it's just a daily occurrence.",
+      "blanks": []
+    },
+    {
+      "index": 16,
+      "audio": "audio/t1s2/016.mp3",
+      "start": 172.1,
+      "end": 178.52,
+      "text": "And that second group of people is becoming the majority as the number of Americans who enjoy cooking is declining.",
+      "blanks": [
+        {
+          "id": "t1s2-b018",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 44,
+          "charEnd": 56,
+          "answer": "the majority",
+          "accepted": []
+        },
+        {
+          "id": "t1s2-b019",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 102,
+          "charEnd": 114,
+          "answer": "is declining",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "audio": "audio/t1s2/017.mp3",
+      "start": 179.92,
+      "end": 187.26,
+      "text": "In the early 2000s, researcher Eddie Yoon conducted a survey to ascertain Americans' attitudes to cooking.",
+      "blanks": []
+    },
+    {
+      "index": 18,
+      "audio": "audio/t1s2/018.mp3",
+      "start": 188.02,
+      "end": 198.46,
+      "text": "The survey found that 15% of Americans loved to cook, 50% said they hated to cook and 35% reported mixed feelings.",
+      "blanks": [
+        {
+          "id": "t1s2-b020",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 99,
+          "charEnd": 113,
+          "answer": "mixed feelings",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "audio": "audio/t1s2/019.mp3",
+      "start": 199.6,
+      "end": 213.02,
+      "text": "When Yoon conducted the same survey 15 years later, only 10% of respondents reported a love of cooking, 45% said they hated it and 45% had mixed feelings.",
+      "blanks": []
+    },
+    {
+      "index": 20,
+      "audio": "audio/t1s2/020.mp3",
+      "start": 214.22,
+      "end": 216.82,
+      "text": "Yoon asserts cooking is akin to sewing.",
+      "blanks": [
+        {
+          "id": "t1s2-b021",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 24,
+          "charEnd": 31,
+          "answer": "akin to",
+          "accepted": []
+        },
+        {
+          "id": "t1s2-b022",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 32,
+          "charEnd": 38,
+          "answer": "sewing",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "audio": "audio/t1s2/021.mp3",
+      "start": 217.4,
+      "end": 222.44,
+      "text": "As recently as the early 20th century, many Americans sewed their own clothing.",
+      "blanks": []
+    },
+    {
+      "index": 22,
+      "audio": "audio/t1s2/022.mp3",
+      "start": 223.44,
+      "end": 231.52,
+      "text": "Today, the vast majority of Americans buy clothing; only a tiny minority still sew, and they do it mainly as a hobby.",
+      "blanks": [
+        {
+          "id": "t1s2-b023",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 11,
+          "charEnd": 24,
+          "answer": "vast majority",
+          "accepted": []
+        },
+        {
+          "id": "t1s2-b024",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 59,
+          "charEnd": 72,
+          "answer": "tiny minority",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "audio": "audio/t1s2/023.mp3",
+      "start": 232.76,
+      "end": 236.72,
+      "text": "Yoon believes the number of home cooks will diminish in a similar fashion.",
+      "blanks": [
+        {
+          "id": "t1s2-b025",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 44,
+          "charEnd": 52,
+          "answer": "diminish",
+          "accepted": []
+        },
+        {
+          "id": "t1s2-b026",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 56,
+          "charEnd": 73,
+          "answer": "a similar fashion",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "audio": "audio/t1s2/024.mp3",
+      "start": 238.8,
+      "end": 244.32,
+      "text": "Currently, the average American household spends over $3,000 per year on dining out.",
+      "blanks": []
+    },
+    {
+      "index": 25,
+      "audio": "audio/t1s2/025.mp3",
+      "start": 244.98,
+      "end": 248.82,
+      "text": "However, what people save in convenience, they lose in cash.",
+      "blanks": [
+        {
+          "id": "t1s2-b027",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 29,
+          "charEnd": 40,
+          "answer": "convenience",
+          "accepted": []
+        },
+        {
+          "id": "t1s2-b028",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 55,
+          "charEnd": 59,
+          "answer": "cash",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "audio": "audio/t1s2/026.mp3",
+      "start": 249.7,
+      "end": 252.3,
+      "text": "Take buying lunch on workdays for example.",
+      "blanks": []
+    },
+    {
+      "index": 27,
+      "audio": "audio/t1s2/027.mp3",
+      "start": 252.24,
+      "end": 257.1,
+      "text": "People spend, on average, $10 per meal when they buy lunch.",
+      "blanks": []
+    },
+    {
+      "index": 28,
+      "audio": "audio/t1s2/028.mp3",
+      "start": 257.68,
+      "end": 260.28,
+      "text": "Making your own lunch, meanwhile, will cost less.",
+      "blanks": [
+        {
+          "id": "t1s2-b029",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 39,
+          "charEnd": 48,
+          "answer": "cost less",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "audio": "audio/t1s2/029.mp3",
+      "start": 260.96,
+      "end": 267.66,
+      "text": "One survey found people only spend on average $6.30 when they bring lunch prepared at home.",
+      "blanks": []
+    },
+    {
+      "index": 30,
+      "audio": "audio/t1s2/030.mp3",
+      "start": 268.6,
+      "end": 275.5,
+      "text": "Americans' growing aversion to spending time in the kitchen signifies a host of challenges for the grocery industry.",
+      "blanks": [
+        {
+          "id": "t1s2-b030",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 70,
+          "charEnd": 79,
+          "answer": "a host of",
+          "accepted": []
+        },
+        {
+          "id": "t1s2-b031",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 99,
+          "charEnd": 115,
+          "answer": "grocery industry",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "audio": "audio/t1s2/031.mp3",
+      "start": 276.08,
+      "end": 280.04,
+      "text": "It's likely to detrimentally impact family finances as well.",
+      "blanks": []
+    }
+  ]
+}

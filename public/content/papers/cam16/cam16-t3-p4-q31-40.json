@@ -1,0 +1,176 @@
+{
+  "id": "cam16-t3-p4-q31-40",
+  "bookId": "cam16",
+  "bookNumber": 16,
+  "test": 3,
+  "part": 4,
+  "firstQuestion": 31,
+  "lastQuestion": 40,
+  "audio": "cam16/audio/cam16-t3-p4.mp3",
+  "durationSec": 515.08,
+  "blocks": [
+    {
+      "kind": "completion",
+      "firstQuestion": 31,
+      "lastQuestion": 40,
+      "instruction": "ONE WORD ONLY",
+      "sections": [
+        {
+          "heading": "Interest",
+          "questions": [
+            {
+              "number": 31,
+              "before": "We imagine someone like a ",
+              "after": " knitting",
+              "answer": "grandmother",
+              "accepted": [],
+              "clipStart": 94.02,
+              "clipEnd": 109.34,
+              "transcript": "picture an elderly person – a grandmother perhaps – sitting by the fire knitting",
+              "trapDetail": "'a grandmother perhaps'.",
+              "distractors": [
+                "elderly person"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": null,
+          "questions": [
+            {
+              "number": 32,
+              "before": "A ",
+              "after": " ago, knitting was expected to disappear",
+              "answer": "decade",
+              "accepted": [],
+              "clipStart": 117.37,
+              "clipEnd": 126.89,
+              "transcript": "during the previous decade, it was one of the skills that was predicted to vanish",
+              "trapDetail": "'previous decade... predicted to vanish' = 'a decade ago... expected to disappear'.",
+              "distractors": []
+            },
+            {
+              "number": 33,
+              "before": "People are buying more ",
+              "after": " for knitting nowadays",
+              "answer": "equipment",
+              "accepted": [],
+              "clipStart": 164.56,
+              "clipEnd": 171.58,
+              "transcript": "seeing an increase in the sales figures for knitting equipment",
+              "trapDetail": "'increase in sales for knitting equipment'.",
+              "distractors": [
+                "classes"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Benefits",
+          "questions": [
+            {
+              "number": 34,
+              "before": "gives support in times of ",
+              "after": " difficulty",
+              "answer": "economic",
+              "accepted": [],
+              "clipStart": 200.49,
+              "clipEnd": 207.91,
+              "transcript": "knitting can be helpful if you're experiencing economic hardship",
+              "trapDetail": "'economic hardship' = 'economic difficulty'.",
+              "distractors": []
+            },
+            {
+              "number": 35,
+              "before": "requires only ",
+              "after": " skills and little money to start",
+              "answer": "basic",
+              "accepted": [],
+              "clipStart": 223.72,
+              "clipEnd": 232.58,
+              "transcript": "skills you need to get going are really quite basic and the financial outlay is minimal",
+              "trapDetail": "'skills are basic' -> 'basic skills'.",
+              "distractors": [
+                "minimal"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Early knitting",
+          "questions": [
+            {
+              "number": 36,
+              "before": "Findings show early items to be ",
+              "after": " in shape",
+              "answer": "round",
+              "accepted": [],
+              "clipStart": 282.49,
+              "clipEnd": 296.89,
+              "transcript": "suggest that most of the items produced were round rather than flat",
+              "trapDetail": "Not flat (distractor); early items were 'round'.",
+              "distractors": [
+                "flat"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": null,
+          "questions": [
+            {
+              "number": 37,
+              "before": "First needles made of natural materials such as wood and ",
+              "after": "",
+              "answer": "bone",
+              "accepted": [],
+              "clipStart": 321.94,
+              "clipEnd": 343.69,
+              "transcript": "carved out of wood and other natural materials, like bone",
+              "trapDetail": "'wood and bone'.",
+              "distractors": [
+                "wood"
+              ]
+            },
+            {
+              "number": 38,
+              "before": "Early yarns felt ",
+              "after": " to touch",
+              "answer": "rough",
+              "accepted": [],
+              "clipStart": 352.14,
+              "clipEnd": 355.36,
+              "transcript": "these were often very rough on the skin",
+              "trapDetail": "'rough on the skin' = 'felt rough to touch'.",
+              "distractors": []
+            },
+            {
+              "number": 39,
+              "before": "Geographical areas had their own ",
+              "after": " of knitting",
+              "answer": "style",
+              "accepted": [],
+              "clipStart": 371.58,
+              "clipEnd": 385.52,
+              "transcript": "regional differences in style developed",
+              "trapDetail": "'regional differences in style' = 'geographical areas had their own style'.",
+              "distractors": []
+            },
+            {
+              "number": 40,
+              "before": "Everyday tasks like looking after ",
+              "after": " were done while knitting",
+              "answer": "sheep",
+              "accepted": [],
+              "clipStart": 412.06,
+              "clipEnd": 426.76,
+              "transcript": "while watching over sheep, walking to market or riding in boats",
+              "trapDetail": "'watching over sheep' = 'looking after sheep'.",
+              "distractors": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

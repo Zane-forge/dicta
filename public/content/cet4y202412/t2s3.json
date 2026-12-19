@@ -1,0 +1,708 @@
+{
+  "id": "t2s3",
+  "test": 2,
+  "section": 3,
+  "title": "Section C · 听力篇章",
+  "sentences": [
+    {
+      "index": 0,
+      "audio": "audio/t2s3/000.mp3",
+      "start": 2.11,
+      "end": 12.01,
+      "text": "Lift-off is usually the most environmentally harmful stage of any space mission, with vast quantities of fuel burnt up in a matter of minutes.",
+      "blanks": [
+        {
+          "id": "t2s3-b001",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 29,
+          "charEnd": 52,
+          "answer": "environmentally harmful",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b002",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 86,
+          "charEnd": 101,
+          "answer": "vast quantities",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "audio": "audio/t2s3/001.mp3",
+      "start": 12.01,
+      "end": 22.39,
+      "text": "For instance, SpaceX's Falcon 9 gets through 112 tonnes of refined fuel, emitting about 336 tonnes of CO₂.",
+      "blanks": []
+    },
+    {
+      "index": 2,
+      "audio": "audio/t2s3/002.mp3",
+      "start": 23.57,
+      "end": 29.83,
+      "text": "This is the equivalent produced by your average car driving almost 70 times around the world.",
+      "blanks": []
+    },
+    {
+      "index": 3,
+      "audio": "audio/t2s3/003.mp3",
+      "start": 30.81,
+      "end": 35.89,
+      "text": "As well as greenhouse gases, rocket engines emit particles that destroy ozone.",
+      "blanks": [
+        {
+          "id": "t2s3-b003",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 11,
+          "charEnd": 27,
+          "answer": "greenhouse gases",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b004",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 64,
+          "charEnd": 77,
+          "answer": "destroy ozone",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "audio": "audio/t2s3/004.mp3",
+      "start": 36.65,
+      "end": 41.17,
+      "text": "These issues are growing more pressing with the emergence of commercial spaceflight.",
+      "blanks": [
+        {
+          "id": "t2s3-b005",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 25,
+          "charEnd": 38,
+          "answer": "more pressing",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b006",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 61,
+          "charEnd": 83,
+          "answer": "commercial spaceflight",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "audio": "audio/t2s3/005.mp3",
+      "start": 42.01,
+      "end": 49.77,
+      "text": "There were 114 space launches in 2020, but there may be up to 1,000 per year in future.",
+      "blanks": []
+    },
+    {
+      "index": 6,
+      "audio": "audio/t2s3/006.mp3",
+      "start": 51.13,
+      "end": 56.19,
+      "text": "Sustainable fuels are the top priority to enable greener space travel.",
+      "blanks": [
+        {
+          "id": "t2s3-b007",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 26,
+          "charEnd": 38,
+          "answer": "top priority",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "audio": "audio/t2s3/007.mp3",
+      "start": 57.03,
+      "end": 62.57,
+      "text": "Current spacecraft use a variety of fuels, but most are based on fossil fuels.",
+      "blanks": [
+        {
+          "id": "t2s3-b008",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 65,
+          "charEnd": 77,
+          "answer": "fossil fuels",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "audio": "audio/t2s3/008.mp3",
+      "start": 63.27,
+      "end": 67.51,
+      "text": "One potentially greener option is liquid hydrogen and oxygen.",
+      "blanks": []
+    },
+    {
+      "index": 9,
+      "audio": "audio/t2s3/009.mp3",
+      "start": 67.51,
+      "end": 75.75,
+      "text": "Hydrogen can be obtained sustainably by using solar power to break water down into oxygen and hydrogen.",
+      "blanks": [
+        {
+          "id": "t2s3-b009",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 46,
+          "charEnd": 57,
+          "answer": "solar power",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b010",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 61,
+          "charEnd": 77,
+          "answer": "break water down",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "audio": "audio/t2s3/010.mp3",
+      "start": 77.05,
+      "end": 81.97,
+      "text": "Reusable rockets can cut down on some of the waste associated with spaceflight.",
+      "blanks": [
+        {
+          "id": "t2s3-b011",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 21,
+          "charEnd": 32,
+          "answer": "cut down on",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b012",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 51,
+          "charEnd": 66,
+          "answer": "associated with",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "audio": "audio/t2s3/011.mp3",
+      "start": 82.81,
+      "end": 87.73,
+      "text": "Traditionally, boosters, fuel tanks and other components are treated as expendable.",
+      "blanks": [
+        {
+          "id": "t2s3-b013",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 25,
+          "charEnd": 35,
+          "answer": "fuel tanks",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b014",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 61,
+          "charEnd": 82,
+          "answer": "treated as expendable",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "audio": "audio/t2s3/012.mp3",
+      "start": 88.91,
+      "end": 99.71,
+      "text": "But guiding them back to Earth in a controlled manner opens new possibilities — most components from the Falcon 9 can be reused up to 100 times.",
+      "blanks": []
+    },
+    {
+      "index": 13,
+      "audio": "audio/t2s3/013.mp3",
+      "start": 100.99,
+      "end": 105.71,
+      "text": "Truly environmentally friendly space travel is still some way off.",
+      "blanks": []
+    },
+    {
+      "index": 14,
+      "audio": "audio/t2s3/014.mp3",
+      "start": 106.31,
+      "end": 112.71,
+      "text": "But we already have many of the technologies needed to start limiting its impact on our planet.",
+      "blanks": [
+        {
+          "id": "t2s3-b015",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 61,
+          "charEnd": 80,
+          "answer": "limiting its impact",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "audio": "audio/t2s3/015.mp3",
+      "start": 186.99,
+      "end": 194.31,
+      "text": "Helping to look after a pet can facilitate numerous aspects of a child's emotional development.",
+      "blanks": []
+    },
+    {
+      "index": 16,
+      "audio": "audio/t2s3/016.mp3",
+      "start": 195.29,
+      "end": 207.51,
+      "text": "Research shows that reading to a loyal and nonjudgmental companion, such as a dog or cat, can encourage reluctant readers to read aloud, which will in turn boost their self-confidence.",
+      "blanks": [
+        {
+          "id": "t2s3-b016",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 104,
+          "charEnd": 121,
+          "answer": "reluctant readers",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b017",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 125,
+          "charEnd": 135,
+          "answer": "read aloud",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b018",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 156,
+          "charEnd": 183,
+          "answer": "boost their self-confidence",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "audio": "audio/t2s3/017.mp3",
+      "start": 208.49,
+      "end": 216.71,
+      "text": "Having a companion to talk to about their feelings can also help children feel secure and develop communication skills.",
+      "blanks": [
+        {
+          "id": "t2s3-b019",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 74,
+          "charEnd": 85,
+          "answer": "feel secure",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b020",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 98,
+          "charEnd": 118,
+          "answer": "communication skills",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "audio": "audio/t2s3/018.mp3",
+      "start": 218.07,
+      "end": 228.83,
+      "text": "A household pet can also cultivate a child's sense of responsibility as their parent explains the necessary processes of keeping their pet happy and healthy.",
+      "blanks": [
+        {
+          "id": "t2s3-b021",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 45,
+          "charEnd": 68,
+          "answer": "sense of responsibility",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "audio": "audio/t2s3/019.mp3",
+      "start": 229.87,
+      "end": 236.33,
+      "text": "As a child matures, they can then take on more of the daily responsibilities, boosting their sense of independence.",
+      "blanks": [
+        {
+          "id": "t2s3-b022",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 34,
+          "charEnd": 41,
+          "answer": "take on",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b023",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 93,
+          "charEnd": 114,
+          "answer": "sense of independence",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "audio": "audio/t2s3/020.mp3",
+      "start": 237.99,
+      "end": 241.87,
+      "text": "Pets also provide a fantastic subject for research and learning.",
+      "blanks": []
+    },
+    {
+      "index": 21,
+      "audio": "audio/t2s3/021.mp3",
+      "start": 242.65,
+      "end": 249.81,
+      "text": "Parents can encourage their child to research their favourite pets at the library or during a supervised internet search.",
+      "blanks": [
+        {
+          "id": "t2s3-b024",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 94,
+          "charEnd": 120,
+          "answer": "supervised internet search",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "audio": "audio/t2s3/022.mp3",
+      "start": 250.81,
+      "end": 259.47,
+      "text": "Taking children along to the pet shop to buy food and supplies will support their cognitive development as their passion for learning flourishes.",
+      "blanks": [
+        {
+          "id": "t2s3-b025",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 82,
+          "charEnd": 103,
+          "answer": "cognitive development",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b026",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 113,
+          "charEnd": 133,
+          "answer": "passion for learning",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "audio": "audio/t2s3/023.mp3",
+      "start": 260.97,
+      "end": 266.31,
+      "text": "A child's physical development can benefit greatly from taking pets for walks in the fresh air.",
+      "blanks": []
+    },
+    {
+      "index": 24,
+      "audio": "audio/t2s3/024.mp3",
+      "start": 267.11,
+      "end": 271.73,
+      "text": "Even their fine-motor skills can be utilised in taking care of a beloved animal.",
+      "blanks": []
+    },
+    {
+      "index": 25,
+      "audio": "audio/t2s3/025.mp3",
+      "start": 272.69,
+      "end": 281.29,
+      "text": "When responsibilities are well paced and communicated, a child can benefit greatly from involvement in bringing up a happy and healthy pet.",
+      "blanks": []
+    },
+    {
+      "index": 26,
+      "audio": "audio/t2s3/026.mp3",
+      "start": 282.51,
+      "end": 291.25,
+      "text": "And of course, if a child doesn't have a pet in their own household, they can still benefit from all of the above when visiting a friend who does.",
+      "blanks": [
+        {
+          "id": "t2s3-b027",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 58,
+          "charEnd": 67,
+          "answer": "household",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b028",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 84,
+          "charEnd": 96,
+          "answer": "benefit from",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "audio": "audio/t2s3/027.mp3",
+      "start": 366.89,
+      "end": 376.65,
+      "text": "A new bill in the Ohio legislature would require state public colleges and universities to send prospective students a packet of information.",
+      "blanks": [
+        {
+          "id": "t2s3-b029",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 96,
+          "charEnd": 116,
+          "answer": "prospective students",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b030",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 119,
+          "charEnd": 140,
+          "answer": "packet of information",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "audio": "audio/t2s3/028.mp3",
+      "start": 377.43,
+      "end": 381.81,
+      "text": "This would include costs of college, grants and scholarships.",
+      "blanks": []
+    },
+    {
+      "index": 29,
+      "audio": "audio/t2s3/029.mp3",
+      "start": 382.61,
+      "end": 388.97,
+      "text": "It would also include expected monthly loan payments and projected salary after college.",
+      "blanks": [
+        {
+          "id": "t2s3-b031",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 31,
+          "charEnd": 52,
+          "answer": "monthly loan payments",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b032",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 57,
+          "charEnd": 73,
+          "answer": "projected salary",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "audio": "audio/t2s3/030.mp3",
+      "start": 390.43,
+      "end": 395.67,
+      "text": "State Representative Adam Mathews is one of the two legislators who proposed the bill.",
+      "blanks": []
+    },
+    {
+      "index": 31,
+      "audio": "audio/t2s3/031.mp3",
+      "start": 396.89,
+      "end": 402.79,
+      "text": "He said it would give prospective students more information about what to expect once they graduate.",
+      "blanks": [
+        {
+          "id": "t2s3-b033",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 91,
+          "charEnd": 99,
+          "answer": "graduate",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "audio": "audio/t2s3/032.mp3",
+      "start": 403.93,
+      "end": 413.23,
+      "text": "\"Putting that information in front of them will give them the best opportunity to match their skills and their dreams to what our schools can provide,\" said Mathews.",
+      "blanks": []
+    },
+    {
+      "index": 33,
+      "audio": "audio/t2s3/033.mp3",
+      "start": 414.99,
+      "end": 427.41,
+      "text": "He notes that the state can only regulate public institutions in this way, but he hopes private institutions in Ohio follow the lead of the state and post similar information.",
+      "blanks": [
+        {
+          "id": "t2s3-b034",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 42,
+          "charEnd": 61,
+          "answer": "public institutions",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b035",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 117,
+          "charEnd": 132,
+          "answer": "follow the lead",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 34,
+      "audio": "audio/t2s3/034.mp3",
+      "start": 428.15,
+      "end": 434.85,
+      "text": "He believes giving out this information will help Ohio's colleges and universities to be more competitive.",
+      "blanks": []
+    },
+    {
+      "index": 35,
+      "audio": "audio/t2s3/035.mp3",
+      "start": 435.73,
+      "end": 441.11,
+      "text": "The information will highlight what a great value they have for their very reasonable cost.",
+      "blanks": []
+    },
+    {
+      "index": 36,
+      "audio": "audio/t2s3/036.mp3",
+      "start": 442.29,
+      "end": 444.97,
+      "text": "Ohio's schools are already competitive.",
+      "blanks": []
+    },
+    {
+      "index": 37,
+      "audio": "audio/t2s3/037.mp3",
+      "start": 445.73,
+      "end": 451.07,
+      "text": "The state attracts more undergraduate students than it sends to colleges out of state.",
+      "blanks": [
+        {
+          "id": "t2s3-b036",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 10,
+          "charEnd": 18,
+          "answer": "attracts",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b037",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 24,
+          "charEnd": 46,
+          "answer": "undergraduate students",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 38,
+      "audio": "audio/t2s3/038.mp3",
+      "start": 452.29,
+      "end": 457.51,
+      "text": "Many colleges and universities currently provide similar information on their websites.",
+      "blanks": []
+    },
+    {
+      "index": 39,
+      "audio": "audio/t2s3/039.mp3",
+      "start": 458.35,
+      "end": 463.59,
+      "text": "This includes tuition, fees, graduation rates and more.",
+      "blanks": []
+    },
+    {
+      "index": 40,
+      "audio": "audio/t2s3/040.mp3",
+      "start": 464.19,
+      "end": 466.81,
+      "text": "But students need to search for the information.",
+      "blanks": [
+        {
+          "id": "t2s3-b038",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 21,
+          "charEnd": 31,
+          "answer": "search for",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 41,
+      "audio": "audio/t2s3/041.mp3",
+      "start": 467.35,
+      "end": 473.51,
+      "text": "This bill would require the universities and colleges to send a packet directly to students.",
+      "blanks": []
+    }
+  ]
+}

@@ -1,0 +1,425 @@
+{
+  "id": "cet6y202506-t2-p1-q1-8",
+  "bookId": "cet6y202506",
+  "bookNumber": 202506,
+  "exam": "cet6",
+  "year": 2025,
+  "month": 6,
+  "variant": 2,
+  "materialType": "conversation",
+  "test": 2,
+  "part": 1,
+  "firstQuestion": 1,
+  "lastQuestion": 8,
+  "audio": "cet6y202506/audio/cet6y202506-t2-p1.mp3",
+  "durationSec": 395.53,
+  "blocks": [
+    {
+      "kind": "choice",
+      "firstQuestion": 1,
+      "lastQuestion": 4,
+      "instruction": "Conversation 1 · Questions 1–4",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 0,
+        "end": 197.87
+      },
+      "questions": [
+        {
+          "numbers": [
+            1
+          ],
+          "selectCount": 1,
+          "prompt": "Why does the man think it is difficult to make the decision?",
+          "options": [
+            {
+              "key": "A",
+              "text": "They have to make a choice by the end of the day."
+            },
+            {
+              "key": "B",
+              "text": "Both candidates are very keen on getting the job."
+            },
+            {
+              "key": "C",
+              "text": "They hold different views on the procedure."
+            },
+            {
+              "key": "D",
+              "text": "Both candidates are quite competitive."
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "clipStart": 1.14,
+          "clipEnd": 15.79,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 1.14,
+              "end": 15.79
+            }
+          ],
+          "transcript": "Both applicants are quite strong.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202506",
+              "sectionId": "t2s1",
+              "sentenceIndex": 2
+            }
+          ]
+        },
+        {
+          "numbers": [
+            2
+          ],
+          "selectCount": 1,
+          "prompt": "What do the speakers say may be worth noting?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Both Rachel and Peter came across as respectful and professional."
+            },
+            {
+              "key": "B",
+              "text": "Rachel scored moderately higher grades than Peter at school."
+            },
+            {
+              "key": "C",
+              "text": "Both Rachel and Peter excelled in their academic pursuit."
+            },
+            {
+              "key": "D",
+              "text": "Peter appeared slightly stronger than Rachel physically."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 26.95,
+          "clipEnd": 40.79,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 26.95,
+              "end": 40.79
+            }
+          ],
+          "transcript": "The only difference worth noting, perhaps, is that it looks like Rachel scored moderately stronger grades throughout high school and university.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202506",
+              "sectionId": "t2s1",
+              "sentenceIndex": 8
+            }
+          ]
+        },
+        {
+          "numbers": [
+            3
+          ],
+          "selectCount": 1,
+          "prompt": "According to the man, what might account for Peter appearing somewhat more self- assured than Rachel?",
+          "options": [
+            {
+              "key": "A",
+              "text": "His use of body language."
+            },
+            {
+              "key": "B",
+              "text": "His accumulation of experience."
+            },
+            {
+              "key": "C",
+              "text": "His unusual state of mind."
+            },
+            {
+              "key": "D",
+              "text": "His knowledge about the company."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 80.81,
+          "clipEnd": 99.49,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 80.81,
+              "end": 99.49
+            }
+          ],
+          "transcript": "Maybe it was something about their body language.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202506",
+              "sectionId": "t2s1",
+              "sentenceIndex": 28
+            }
+          ]
+        },
+        {
+          "numbers": [
+            4
+          ],
+          "selectCount": 1,
+          "prompt": "What does the man say they will do if they can't reach an agreement?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Compare the candidates side by side again."
+            },
+            {
+              "key": "B",
+              "text": "Ask the board to cast the deciding vote."
+            },
+            {
+              "key": "C",
+              "text": "Find a way to break the tie next time."
+            },
+            {
+              "key": "D",
+              "text": "Let John make the final decision."
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "clipStart": 109.25,
+          "clipEnd": 121.55,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 109.25,
+              "end": 121.55
+            }
+          ],
+          "transcript": "If there's a tie, and we can't come to an agreement, then we'll take it to John and let him cast the deciding vote.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202506",
+              "sectionId": "t2s1",
+              "sentenceIndex": 38
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "firstQuestion": 5,
+      "lastQuestion": 8,
+      "instruction": "Conversation 2 · Questions 5–8",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 197.87,
+        "end": 395.53
+      },
+      "questions": [
+        {
+          "numbers": [
+            5
+          ],
+          "selectCount": 1,
+          "prompt": "What are the speakers mainly talking about?",
+          "options": [
+            {
+              "key": "A",
+              "text": "The private label \"L'Orange\"."
+            },
+            {
+              "key": "B",
+              "text": "The woman's latest collection."
+            },
+            {
+              "key": "C",
+              "text": "This season's new fashion."
+            },
+            {
+              "key": "D",
+              "text": "The head designer's role."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 199.9,
+          "clipEnd": 207.55,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 199.9,
+              "end": 207.55
+            }
+          ],
+          "transcript": "We're here with Clementine Ortega, head designer of the private fashion label L'Orange, to discuss her latest collection.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202506",
+              "sectionId": "t2s1",
+              "sentenceIndex": 39
+            }
+          ]
+        },
+        {
+          "numbers": [
+            6
+          ],
+          "selectCount": 1,
+          "prompt": "What does the woman say she always tries to incorporate into her aesthetic?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Something reflecting the social norms."
+            },
+            {
+              "key": "B",
+              "text": "Something meeting public expectations."
+            },
+            {
+              "key": "C",
+              "text": "Something slightly absurd."
+            },
+            {
+              "key": "D",
+              "text": "Something a bit ambiguous."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 212.15,
+          "clipEnd": 229.31,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 212.15,
+              "end": 229.31
+            }
+          ],
+          "transcript": "To be honest, my preferred style has always been on the ambiguous side, and I think this collection is even more so. Rather, I always try to incorporate something slightly absurd into my aesthetic.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202506",
+              "sectionId": "t2s1",
+              "sentenceIndex": 42
+            },
+            {
+              "bookId": "cet6y202506",
+              "sectionId": "t2s1",
+              "sentenceIndex": 44
+            }
+          ]
+        },
+        {
+          "numbers": [
+            7
+          ],
+          "selectCount": 1,
+          "prompt": "What does the woman say she likes to do?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Merge styles often at opposite ends of the fashion spectrum."
+            },
+            {
+              "key": "B",
+              "text": "Learn from the designs of the Asian rural mountain villagers."
+            },
+            {
+              "key": "C",
+              "text": "Make velvet capes look both majestic and masculine."
+            },
+            {
+              "key": "D",
+              "text": "Draw intricate patterns onto a traditional power suit."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 281.34,
+          "clipEnd": 288.65,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 281.34,
+              "end": 288.65
+            }
+          ],
+          "transcript": "I like to merge styles that are often at opposite ends of the fashion spectrum.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202506",
+              "sectionId": "t2s1",
+              "sentenceIndex": 57
+            }
+          ]
+        },
+        {
+          "numbers": [
+            8
+          ],
+          "selectCount": 1,
+          "prompt": "What is the man looking forward to?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Obtaining the woman's signature."
+            },
+            {
+              "key": "B",
+              "text": "Seeing the woman's new creations."
+            },
+            {
+              "key": "C",
+              "text": "Incorporating indigenous aspects into his work."
+            },
+            {
+              "key": "D",
+              "text": "Sharing more ideas with the woman next time."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 303.8,
+          "clipEnd": 320.15,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 303.8,
+              "end": 320.15
+            }
+          ],
+          "transcript": "You have proven yourself a formidable young designer, and we can't wait to see what creations you come up with next.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202506",
+              "sectionId": "t2s1",
+              "sentenceIndex": 63
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

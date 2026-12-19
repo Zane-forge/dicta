@@ -1,0 +1,618 @@
+{
+  "id": "t4s2",
+  "test": 4,
+  "section": 2,
+  "title": "Many hotel managers are unaware that their staff often le...",
+  "sentences": [
+    {
+      "index": 0,
+      "audio": "audio/t4s2/000.mp3",
+      "start": 53.06,
+      "end": 65.21,
+      "text": "As many of you here today have worked in the hotel industry for some time, I'm sure you have experienced the problem of high staff turnover in your hotels.",
+      "blanks": [
+        {
+          "id": "t4s2-b001",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 45,
+          "charEnd": 59,
+          "answer": "hotel industry",
+          "accepted": []
+        },
+        {
+          "id": "t4s2-b002",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 120,
+          "charEnd": 139,
+          "answer": "high staff turnover",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "audio": "audio/t4s2/001.mp3",
+      "start": 65.21,
+      "end": 74.93,
+      "text": "Every hotel relies on having loyal and experienced members of staff who make sure that everything runs smoothly.",
+      "blanks": [
+        {
+          "id": "t4s2-b003",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 51,
+          "charEnd": 67,
+          "answer": "members of staff",
+          "accepted": []
+        },
+        {
+          "id": "t4s2-b004",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 98,
+          "charEnd": 111,
+          "answer": "runs smoothly",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "audio": "audio/t4s2/002.mp3",
+      "start": 74.93,
+      "end": 81.28,
+      "text": "If staff are constantly changing, it can make life difficult for everyone.",
+      "blanks": []
+    },
+    {
+      "index": 3,
+      "audio": "audio/t4s2/003.mp3",
+      "start": 81.28,
+      "end": 86.57,
+      "text": "But why do staff leave frequently in many hotels?",
+      "blanks": []
+    },
+    {
+      "index": 4,
+      "audio": "audio/t4s2/004.mp3",
+      "start": 86.57,
+      "end": 94.28,
+      "text": "Of course, many hotel jobs, such as cleaning, are low-skilled and are not well-paid.",
+      "blanks": []
+    },
+    {
+      "index": 5,
+      "audio": "audio/t4s2/005.mp3",
+      "start": 94.28,
+      "end": 110.56,
+      "text": "A lot of managers think it's this and the long hours that are the main causes of high staff turnover – but what they don't realise is that it's the lack of training in many hotel jobs which is a huge factor.",
+      "blanks": [
+        {
+          "id": "t4s2-b005",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 148,
+          "charEnd": 164,
+          "answer": "lack of training",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "audio": "audio/t4s2/006.mp3",
+      "start": 110.56,
+      "end": 116.2,
+      "text": "So, what kind of problems does a high turnover of staff cause?",
+      "blanks": []
+    },
+    {
+      "index": 7,
+      "audio": "audio/t4s2/007.mp3",
+      "start": 116.2,
+      "end": 128.77,
+      "text": "Well, having to recruit new staff all the time can be very time-consuming, and managers may have to cover some duties while waiting for new staff to arrive.",
+      "blanks": [
+        {
+          "id": "t4s2-b006",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 16,
+          "charEnd": 33,
+          "answer": "recruit new staff",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "audio": "audio/t4s2/008.mp3",
+      "start": 128.77,
+      "end": 136.55,
+      "text": "This means they don't have time to think about less immediate problems such as how to improve their service.",
+      "blanks": []
+    },
+    {
+      "index": 9,
+      "audio": "audio/t4s2/009.mp3",
+      "start": 136.55,
+      "end": 143.28,
+      "text": "When staff leave, it can also severely affect the colleagues they leave behind.",
+      "blanks": []
+    },
+    {
+      "index": 10,
+      "audio": "audio/t4s2/010.mp3",
+      "start": 143.28,
+      "end": 150.83,
+      "text": "It has a negative effect on remaining staff, who may start to feel that they too should be thinking about leaving.",
+      "blanks": [
+        {
+          "id": "t4s2-b007",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 9,
+          "charEnd": 24,
+          "answer": "negative effect",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "audio": "audio/t4s2/011.mp3",
+      "start": 150.83,
+      "end": 154.6,
+      "text": "So, what can be done to change this situation?",
+      "blanks": []
+    },
+    {
+      "index": 12,
+      "audio": "audio/t4s2/012.mp3",
+      "start": 154.6,
+      "end": 163.46,
+      "text": "Firstly, managers should stop making basic errors which leave their staff feeling upset and resentful.",
+      "blanks": []
+    },
+    {
+      "index": 13,
+      "audio": "audio/t4s2/013.mp3",
+      "start": 163.46,
+      "end": 171.06,
+      "text": "When organising shifts, for example, make sure you never give certain staff preferential treatment.",
+      "blanks": [
+        {
+          "id": "t4s2-b008",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 5,
+          "charEnd": 22,
+          "answer": "organising shifts",
+          "accepted": []
+        },
+        {
+          "id": "t4s2-b009",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 76,
+          "charEnd": 98,
+          "answer": "preferential treatment",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "audio": "audio/t4s2/014.mp3",
+      "start": 171.06,
+      "end": 180.57,
+      "text": "All staff should be given some choice about when they work, and everyone should have to work some evening and weekend shifts.",
+      "blanks": []
+    },
+    {
+      "index": 15,
+      "audio": "audio/t4s2/015.mp3",
+      "start": 180.57,
+      "end": 188.78,
+      "text": "If you treat staff fairly, they'll be more likely to step in and help when extra staff are needed.",
+      "blanks": [
+        {
+          "id": "t4s2-b010",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 7,
+          "charEnd": 25,
+          "answer": "treat staff fairly",
+          "accepted": []
+        },
+        {
+          "id": "t4s2-b011",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 53,
+          "charEnd": 60,
+          "answer": "step in",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "audio": "audio/t4s2/016.mp3",
+      "start": 188.78,
+      "end": 194.66,
+      "text": "Keeping staff happy has other tangible benefits for the business.",
+      "blanks": [
+        {
+          "id": "t4s2-b012",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 30,
+          "charEnd": 47,
+          "answer": "tangible benefits",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "audio": "audio/t4s2/017.mp3",
+      "start": 194.66,
+      "end": 198.11,
+      "text": "Take the Dunwich Hotel as an example.",
+      "blanks": []
+    },
+    {
+      "index": 18,
+      "audio": "audio/t4s2/018.mp3",
+      "start": 198.11,
+      "end": 209.67,
+      "text": "It had been experiencing a problem with staff complaints and in order to deal with this, invested in staff training and improved staff conditions.",
+      "blanks": [
+        {
+          "id": "t4s2-b013",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 40,
+          "charEnd": 56,
+          "answer": "staff complaints",
+          "accepted": []
+        },
+        {
+          "id": "t4s2-b014",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 101,
+          "charEnd": 115,
+          "answer": "staff training",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "audio": "audio/t4s2/019.mp3",
+      "start": 209.67,
+      "end": 220.18,
+      "text": "Not only did the level of complaints fall, but they also noticed a significant increase in the amount each customer spent during their stay.",
+      "blanks": [
+        {
+          "id": "t4s2-b015",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 67,
+          "charEnd": 87,
+          "answer": "significant increase",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "audio": "audio/t4s2/020.mp3",
+      "start": 220.18,
+      "end": 225.42,
+      "text": "They have now introduced a customer loyalty scheme which is going really well.",
+      "blanks": [
+        {
+          "id": "t4s2-b016",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 27,
+          "charEnd": 50,
+          "answer": "customer loyalty scheme",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "audio": "audio/t4s2/021.mp3",
+      "start": 272.77,
+      "end": 284.68,
+      "text": "Now I'd like to look at some ways you can reduce staff turnover in your hotels, and I'll do this by giving some examples of hotels where I've done some training recently.",
+      "blanks": []
+    },
+    {
+      "index": 22,
+      "audio": "audio/t4s2/022.mp3",
+      "start": 284.68,
+      "end": 292.21,
+      "text": "The Sun Club received feedback which showed that staff thought managers didn't value their opinions.",
+      "blanks": [
+        {
+          "id": "t4s2-b017",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 13,
+          "charEnd": 30,
+          "answer": "received feedback",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "audio": "audio/t4s2/023.mp3",
+      "start": 292.21,
+      "end": 299.24,
+      "text": "They weren't made to feel they were partners who were contributing to the success of the business as a whole.",
+      "blanks": []
+    },
+    {
+      "index": 24,
+      "audio": "audio/t4s2/024.mp3",
+      "start": 299.24,
+      "end": 309.77,
+      "text": "This situation has changed. Junior staff at all levels are regularly invited to meetings where their ideas are welcomed.",
+      "blanks": [
+        {
+          "id": "t4s2-b018",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 28,
+          "charEnd": 40,
+          "answer": "Junior staff",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "audio": "audio/t4s2/025.mp3",
+      "start": 309.77,
+      "end": 316.24,
+      "text": "A year ago, The Portland recognised the need to invest in staff retention.",
+      "blanks": [
+        {
+          "id": "t4s2-b019",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 58,
+          "charEnd": 73,
+          "answer": "staff retention",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "audio": "audio/t4s2/026.mp3",
+      "start": 316.24,
+      "end": 323.09,
+      "text": "Their first step was to introduce a scheme for recognising talent amongst their employees.",
+      "blanks": []
+    },
+    {
+      "index": 27,
+      "audio": "audio/t4s2/027.mp3",
+      "start": 323.09,
+      "end": 332.43,
+      "text": "The hope is that organising training for individuals with management potential will encourage them to stay with the business.",
+      "blanks": [
+        {
+          "id": "t4s2-b020",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 58,
+          "charEnd": 78,
+          "answer": "management potential",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "audio": "audio/t4s2/028.mp3",
+      "start": 332.43,
+      "end": 342.24,
+      "text": "At Bluewater, managers decided to recognise 50 high achievers from across the company's huge hotel chain.",
+      "blanks": [
+        {
+          "id": "t4s2-b021",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 47,
+          "charEnd": 61,
+          "answer": "high achievers",
+          "accepted": []
+        },
+        {
+          "id": "t4s2-b022",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 93,
+          "charEnd": 104,
+          "answer": "hotel chain",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "audio": "audio/t4s2/029.mp3",
+      "start": 342.24,
+      "end": 348.52,
+      "text": "As a reward, they're sent on an all-expenses-paid trip abroad every year.",
+      "blanks": []
+    },
+    {
+      "index": 30,
+      "audio": "audio/t4s2/030.mp3",
+      "start": 348.52,
+      "end": 356.59,
+      "text": "Fun is an important element in the trips, but there's also the opportunity to learn something useful.",
+      "blanks": []
+    },
+    {
+      "index": 31,
+      "audio": "audio/t4s2/031.mp3",
+      "start": 356.59,
+      "end": 365.82,
+      "text": "This year's trip included a visit to a brewery, where staff learned about the new beer that would be served in the hotel.",
+      "blanks": []
+    },
+    {
+      "index": 32,
+      "audio": "audio/t4s2/032.mp3",
+      "start": 365.82,
+      "end": 372.59,
+      "text": "Pentlow Hotels identified that retention of junior reception staff was an issue.",
+      "blanks": []
+    },
+    {
+      "index": 33,
+      "audio": "audio/t4s2/033.mp3",
+      "start": 372.59,
+      "end": 383.64,
+      "text": "In order to encourage them to see that working in a hotel could be worthwhile and rewarding, with good prospects, they introduced a management programme.",
+      "blanks": [
+        {
+          "id": "t4s2-b023",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 67,
+          "charEnd": 77,
+          "answer": "worthwhile",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 34,
+      "audio": "audio/t4s2/034.mp3",
+      "start": 383.64,
+      "end": 391.26,
+      "text": "These staff were given additional responsibilities and the chance to work in various roles in the hotel.",
+      "blanks": [
+        {
+          "id": "t4s2-b024",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 23,
+          "charEnd": 50,
+          "answer": "additional responsibilities",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 35,
+      "audio": "audio/t4s2/035.mp3",
+      "start": 391.26,
+      "end": 396.25,
+      "text": "Green Planet wanted to be seen as a caring employer.",
+      "blanks": []
+    },
+    {
+      "index": 36,
+      "audio": "audio/t4s2/036.mp3",
+      "start": 396.25,
+      "end": 407.98,
+      "text": "To make life easier for staff, many of whom had childcare responsibilities, the hotel began issuing vouchers to help cover the cost of childcare.",
+      "blanks": [
+        {
+          "id": "t4s2-b025",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 48,
+          "charEnd": 74,
+          "answer": "childcare responsibilities",
+          "accepted": []
+        },
+        {
+          "id": "t4s2-b026",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 92,
+          "charEnd": 108,
+          "answer": "issuing vouchers",
+          "accepted": []
+        },
+        {
+          "id": "t4s2-b027",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 117,
+          "charEnd": 131,
+          "answer": "cover the cost",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 37,
+      "audio": "audio/t4s2/037.mp3",
+      "start": 407.98,
+      "end": 414.91,
+      "text": "Louise Marsh at The Amesbury has one of the best staff retention rates in the business.",
+      "blanks": [
+        {
+          "id": "t4s2-b028",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 49,
+          "charEnd": 70,
+          "answer": "staff retention rates",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 38,
+      "audio": "audio/t4s2/038.mp3",
+      "start": 414.91,
+      "end": 423.73,
+      "text": "Since she joined the company, she has made a huge effort to achieve this by creating a co-operative and supportive environment.",
+      "blanks": [
+        {
+          "id": "t4s2-b029",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 104,
+          "charEnd": 126,
+          "answer": "supportive environment",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 39,
+      "audio": "audio/t4s2/039.mp3",
+      "start": 423.73,
+      "end": 428.5,
+      "text": "For her, the staff are part of a large family where everyone is valued.",
+      "blanks": []
+    },
+    {
+      "index": 40,
+      "audio": "audio/t4s2/040.mp3",
+      "start": 428.5,
+      "end": 436.07,
+      "text": "OK, now I'd like to …",
+      "blanks": []
+    }
+  ]
+}

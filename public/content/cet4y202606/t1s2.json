@@ -1,0 +1,836 @@
+{
+  "id": "t1s2",
+  "test": 1,
+  "section": 2,
+  "title": "Section B · 长对话",
+  "sentences": [
+    {
+      "index": 0,
+      "audio": "audio/t1s2/000.mp3",
+      "start": 1.37,
+      "end": 5.47,
+      "text": "Hey, Mike, what do you think of the museum you visited today?",
+      "blanks": []
+    },
+    {
+      "index": 1,
+      "audio": "audio/t1s2/001.mp3",
+      "start": 5.47,
+      "end": 6.37,
+      "text": "Hey, Sue.",
+      "blanks": []
+    },
+    {
+      "index": 2,
+      "audio": "audio/t1s2/002.mp3",
+      "start": 6.37,
+      "end": 9.27,
+      "text": "The museum is great, very interesting.",
+      "blanks": [
+        {
+          "id": "t1s2-b001",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 26,
+          "charEnd": 37,
+          "answer": "interesting",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "audio": "audio/t1s2/003.mp3",
+      "start": 9.27,
+      "end": 11.87,
+      "text": "They have loads of stuff there on display.",
+      "blanks": [
+        {
+          "id": "t1s2-b002",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 31,
+          "charEnd": 41,
+          "answer": "on display",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "audio": "audio/t1s2/004.mp3",
+      "start": 11.87,
+      "end": 19.37,
+      "text": "The primitive tools early humans used tell a lot about their life, but my favorite is the coin collection.",
+      "blanks": [
+        {
+          "id": "t1s2-b003",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 4,
+          "charEnd": 19,
+          "answer": "primitive tools",
+          "accepted": []
+        },
+        {
+          "id": "t1s2-b004",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 90,
+          "charEnd": 105,
+          "answer": "coin collection",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "audio": "audio/t1s2/005.mp3",
+      "start": 19.37,
+      "end": 23.03,
+      "text": "They have some coins that are over 2,000 years old.",
+      "blanks": []
+    },
+    {
+      "index": 6,
+      "audio": "audio/t1s2/006.mp3",
+      "start": 23.03,
+      "end": 24.25,
+      "text": "That sounds cool.",
+      "blanks": []
+    },
+    {
+      "index": 7,
+      "audio": "audio/t1s2/007.mp3",
+      "start": 24.25,
+      "end": 26.59,
+      "text": "Yeah, what did you do today?",
+      "blanks": []
+    },
+    {
+      "index": 8,
+      "audio": "audio/t1s2/008.mp3",
+      "start": 26.59,
+      "end": 30.05,
+      "text": "Kathy and I just wandered through the old city centre.",
+      "blanks": [
+        {
+          "id": "t1s2-b005",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 17,
+          "charEnd": 33,
+          "answer": "wandered through",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "audio": "audio/t1s2/009.mp3",
+      "start": 30.55,
+      "end": 33.87,
+      "text": "The streets are narrow but beautiful with plenty of charm.",
+      "blanks": [
+        {
+          "id": "t1s2-b006",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 16,
+          "charEnd": 22,
+          "answer": "narrow",
+          "accepted": []
+        },
+        {
+          "id": "t1s2-b007",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 42,
+          "charEnd": 57,
+          "answer": "plenty of charm",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "audio": "audio/t1s2/010.mp3",
+      "start": 34.47,
+      "end": 37.37,
+      "text": "We saw the Trevi Fountain, which is in all the guidebooks.",
+      "blanks": []
+    },
+    {
+      "index": 11,
+      "audio": "audio/t1s2/011.mp3",
+      "start": 37.89,
+      "end": 38.79,
+      "text": "How do you like it?",
+      "blanks": []
+    },
+    {
+      "index": 12,
+      "audio": "audio/t1s2/012.mp3",
+      "start": 39.07,
+      "end": 42.51,
+      "text": "It's very pretty, but it was overcrowded with tourists.",
+      "blanks": [
+        {
+          "id": "t1s2-b008",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 29,
+          "charEnd": 54,
+          "answer": "overcrowded with tourists",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "audio": "audio/t1s2/013.mp3",
+      "start": 43.45,
+      "end": 45.57,
+      "text": "Yeah, well, it's crowded everywhere.",
+      "blanks": []
+    },
+    {
+      "index": 14,
+      "audio": "audio/t1s2/014.mp3",
+      "start": 46.09,
+      "end": 49.17,
+      "text": "It is August after all, the busiest month of the year.",
+      "blanks": [
+        {
+          "id": "t1s2-b009",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 13,
+          "charEnd": 22,
+          "answer": "after all",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "audio": "audio/t1s2/015.mp3",
+      "start": 49.69,
+      "end": 53.47,
+      "text": "Yes, it's like the whole world is here on holiday, including us.",
+      "blanks": [
+        {
+          "id": "t1s2-b010",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 39,
+          "charEnd": 49,
+          "answer": "on holiday",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "audio": "audio/t1s2/016.mp3",
+      "start": 53.99,
+      "end": 54.81,
+      "text": "What will you do tomorrow?",
+      "blanks": []
+    },
+    {
+      "index": 17,
+      "audio": "audio/t1s2/017.mp3",
+      "start": 54.81,
+      "end": 57.11,
+      "text": "I haven't decided yet.",
+      "blanks": [
+        {
+          "id": "t1s2-b011",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 10,
+          "charEnd": 17,
+          "answer": "decided",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "audio": "audio/t1s2/018.mp3",
+      "start": 57.73,
+      "end": 62.57,
+      "text": "I was thinking of doing what you did today—wandering the old streets and taking pictures.",
+      "blanks": [
+        {
+          "id": "t1s2-b012",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 73,
+          "charEnd": 88,
+          "answer": "taking pictures",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "audio": "audio/t1s2/019.mp3",
+      "start": 63.21,
+      "end": 66.57,
+      "text": "I was also thinking of visiting the square with the Spanish steps.",
+      "blanks": []
+    },
+    {
+      "index": 20,
+      "audio": "audio/t1s2/020.mp3",
+      "start": 67.09,
+      "end": 67.75,
+      "text": "What is that?",
+      "blanks": []
+    },
+    {
+      "index": 21,
+      "audio": "audio/t1s2/021.mp3",
+      "start": 67.97,
+      "end": 69.03,
+      "text": "I haven't heard of it.",
+      "blanks": []
+    },
+    {
+      "index": 22,
+      "audio": "audio/t1s2/022.mp3",
+      "start": 69.19,
+      "end": 75.75,
+      "text": "It's a square where on one side, there are some very wide steps with flowers that go up to a church.",
+      "blanks": [
+        {
+          "id": "t1s2-b013",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 20,
+          "charEnd": 31,
+          "answer": "on one side",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "audio": "audio/t1s2/023.mp3",
+      "start": 76.31,
+      "end": 78.39,
+      "text": "It's also in all the tourist guidebooks.",
+      "blanks": [
+        {
+          "id": "t1s2-b014",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 21,
+          "charEnd": 39,
+          "answer": "tourist guidebooks",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "audio": "audio/t1s2/024.mp3",
+      "start": 78.81,
+      "end": 80.25,
+      "text": "It's very famous and pretty.",
+      "blanks": [
+        {
+          "id": "t1s2-b015",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 10,
+          "charEnd": 16,
+          "answer": "famous",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "audio": "audio/t1s2/025.mp3",
+      "start": 80.99,
+      "end": 82.97,
+      "text": "I was also thinking of seeing that tomorrow.",
+      "blanks": []
+    },
+    {
+      "index": 26,
+      "audio": "audio/t1s2/026.mp3",
+      "start": 83.74,
+      "end": 84.81,
+      "text": "It sounds very nice.",
+      "blanks": []
+    },
+    {
+      "index": 27,
+      "audio": "audio/t1s2/027.mp3",
+      "start": 84.81,
+      "end": 87.07,
+      "text": "Do you mind if Kathy and I join you tomorrow?",
+      "blanks": []
+    },
+    {
+      "index": 28,
+      "audio": "audio/t1s2/028.mp3",
+      "start": 87.63,
+      "end": 88.19,
+      "text": "Not at all.",
+      "blanks": []
+    },
+    {
+      "index": 29,
+      "audio": "audio/t1s2/029.mp3",
+      "start": 88.59,
+      "end": 91.07,
+      "text": "I spent the whole day today pretty much alone.",
+      "blanks": [
+        {
+          "id": "t1s2-b016",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 12,
+          "charEnd": 21,
+          "answer": "whole day",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "audio": "audio/t1s2/030.mp3",
+      "start": 91.57,
+      "end": 94.51,
+      "text": "Doing tourist stuff with others would be a welcome change.",
+      "blanks": [
+        {
+          "id": "t1s2-b017",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 41,
+          "charEnd": 57,
+          "answer": "a welcome change",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "audio": "audio/t1s2/031.mp3",
+      "start": 94.85,
+      "end": 98.11,
+      "text": "Let me ask her first, but I'm sure she'll be up for it.",
+      "blanks": [
+        {
+          "id": "t1s2-b018",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 45,
+          "charEnd": 54,
+          "answer": "up for it",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "audio": "audio/t1s2/032.mp3",
+      "start": 186.79,
+      "end": 190.49,
+      "text": "Can you give me advice about being successful at a new job?",
+      "blanks": [
+        {
+          "id": "t1s2-b019",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 29,
+          "charEnd": 45,
+          "answer": "being successful",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 33,
+      "audio": "audio/t1s2/033.mp3",
+      "start": 190.89,
+      "end": 192.17,
+      "text": "I start mine next week.",
+      "blanks": [
+        {
+          "id": "t1s2-b020",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 13,
+          "charEnd": 22,
+          "answer": "next week",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 34,
+      "audio": "audio/t1s2/034.mp3",
+      "start": 192.17,
+      "end": 192.95,
+      "text": "Sure.",
+      "blanks": []
+    },
+    {
+      "index": 35,
+      "audio": "audio/t1s2/035.mp3",
+      "start": 193.45,
+      "end": 202.29,
+      "text": "It's important not to undermine the significance of the first few days of your job, since this is the best time to create a solid first impression.",
+      "blanks": [
+        {
+          "id": "t1s2-b021",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 36,
+          "charEnd": 48,
+          "answer": "significance",
+          "accepted": []
+        },
+        {
+          "id": "t1s2-b022",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 130,
+          "charEnd": 146,
+          "answer": "first impression",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 36,
+      "audio": "audio/t1s2/036.mp3",
+      "start": 202.93,
+      "end": 203.71,
+      "text": "That's a good point.",
+      "blanks": []
+    },
+    {
+      "index": 37,
+      "audio": "audio/t1s2/037.mp3",
+      "start": 204.23,
+      "end": 211.09,
+      "text": "I'll need to collaborate with my coworkers and I'm very aware of just how important others are for my success at work.",
+      "blanks": [
+        {
+          "id": "t1s2-b023",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 13,
+          "charEnd": 29,
+          "answer": "collaborate with",
+          "accepted": []
+        },
+        {
+          "id": "t1s2-b024",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 56,
+          "charEnd": 64,
+          "answer": "aware of",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 38,
+      "audio": "audio/t1s2/038.mp3",
+      "start": 211.59,
+      "end": 217.43,
+      "text": "It's also important to understand your role thoroughly to gain a comprehensive picture of your job.",
+      "blanks": [
+        {
+          "id": "t1s2-b025",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 44,
+          "charEnd": 54,
+          "answer": "thoroughly",
+          "accepted": []
+        },
+        {
+          "id": "t1s2-b026",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 65,
+          "charEnd": 86,
+          "answer": "comprehensive picture",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 39,
+      "audio": "audio/t1s2/039.mp3",
+      "start": 217.43,
+      "end": 223.99,
+      "text": "The most important thing for you to do at first is to understand your role from multiple perspectives.",
+      "blanks": [
+        {
+          "id": "t1s2-b027",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 80,
+          "charEnd": 101,
+          "answer": "multiple perspectives",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 40,
+      "audio": "audio/t1s2/040.mp3",
+      "start": 224.77,
+      "end": 225.15,
+      "text": "Why is that?",
+      "blanks": []
+    },
+    {
+      "index": 41,
+      "audio": "audio/t1s2/041.mp3",
+      "start": 225.67,
+      "end": 229.57,
+      "text": "Well, what you do at work is not just limited to your job description.",
+      "blanks": [
+        {
+          "id": "t1s2-b028",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 38,
+          "charEnd": 48,
+          "answer": "limited to",
+          "accepted": []
+        },
+        {
+          "id": "t1s2-b029",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 54,
+          "charEnd": 69,
+          "answer": "job description",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 42,
+      "audio": "audio/t1s2/042.mp3",
+      "start": 230.31,
+      "end": 234.25,
+      "text": "You need to consider how your work relates to other people within the organization.",
+      "blanks": [
+        {
+          "id": "t1s2-b030",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 35,
+          "charEnd": 45,
+          "answer": "relates to",
+          "accepted": []
+        },
+        {
+          "id": "t1s2-b031",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 59,
+          "charEnd": 82,
+          "answer": "within the organization",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 43,
+      "audio": "audio/t1s2/043.mp3",
+      "start": 235.15,
+      "end": 235.65,
+      "text": "Oh, right.",
+      "blanks": []
+    },
+    {
+      "index": 44,
+      "audio": "audio/t1s2/044.mp3",
+      "start": 236.25,
+      "end": 243.29,
+      "text": "So, for example, certain reports that I create at the end of the month may be used by a team in another department.",
+      "blanks": [
+        {
+          "id": "t1s2-b032",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 96,
+          "charEnd": 114,
+          "answer": "another department",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 45,
+      "audio": "audio/t1s2/045.mp3",
+      "start": 243.29,
+      "end": 244.39,
+      "text": "That's right.",
+      "blanks": []
+    },
+    {
+      "index": 46,
+      "audio": "audio/t1s2/046.mp3",
+      "start": 244.51,
+      "end": 249.97,
+      "text": "And in that respect, it's also important to learn about the business to see the big picture.",
+      "blanks": [
+        {
+          "id": "t1s2-b033",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 4,
+          "charEnd": 19,
+          "answer": "in that respect",
+          "accepted": []
+        },
+        {
+          "id": "t1s2-b034",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 76,
+          "charEnd": 91,
+          "answer": "the big picture",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 47,
+      "audio": "audio/t1s2/047.mp3",
+      "start": 250.77,
+      "end": 253.37,
+      "text": "You mean like knowing about the history of the company.",
+      "blanks": []
+    },
+    {
+      "index": 48,
+      "audio": "audio/t1s2/048.mp3",
+      "start": 254.07,
+      "end": 260.37,
+      "text": "Kind of, but more like knowing the details of the products and services that the company exists to deliver.",
+      "blanks": [
+        {
+          "id": "t1s2-b035",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 50,
+          "charEnd": 71,
+          "answer": "products and services",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 49,
+      "audio": "audio/t1s2/049.mp3",
+      "start": 261.35,
+      "end": 266.67,
+      "text": "Learning about the business will give you a chance to understand how your role fits into the bigger picture.",
+      "blanks": []
+    },
+    {
+      "index": 50,
+      "audio": "audio/t1s2/050.mp3",
+      "start": 267.37,
+      "end": 267.75,
+      "text": "Okay.",
+      "blanks": []
+    },
+    {
+      "index": 51,
+      "audio": "audio/t1s2/051.mp3",
+      "start": 268.31,
+      "end": 271.59,
+      "text": "I'm feeling a bit uneasy about meeting my boss as well.",
+      "blanks": [
+        {
+          "id": "t1s2-b036",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 18,
+          "charEnd": 24,
+          "answer": "uneasy",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 52,
+      "audio": "audio/t1s2/052.mp3",
+      "start": 272.3,
+      "end": 273.29,
+      "text": "That's to be expected.",
+      "blanks": []
+    },
+    {
+      "index": 53,
+      "audio": "audio/t1s2/053.mp3",
+      "start": 273.29,
+      "end": 282.79,
+      "text": "However, it's crucial that you get to know the people who have decision-making authority to gain insight regarding how the business is run and decisions are made.",
+      "blanks": [
+        {
+          "id": "t1s2-b037",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 14,
+          "charEnd": 21,
+          "answer": "crucial",
+          "accepted": []
+        },
+        {
+          "id": "t1s2-b038",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 63,
+          "charEnd": 88,
+          "answer": "decision-making authority",
+          "accepted": []
+        },
+        {
+          "id": "t1s2-b039",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 92,
+          "charEnd": 104,
+          "answer": "gain insight",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 54,
+      "audio": "audio/t1s2/054.mp3",
+      "start": 283.59,
+      "end": 284.05,
+      "text": "Great advice.",
+      "blanks": []
+    },
+    {
+      "index": 55,
+      "audio": "audio/t1s2/055.mp3",
+      "start": 284.55,
+      "end": 284.85,
+      "text": "Thanks.",
+      "blanks": []
+    }
+  ]
+}

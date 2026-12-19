@@ -1,0 +1,373 @@
+{
+  "id": "cet6y202412-t1-p2-q9-15",
+  "bookId": "cet6y202412",
+  "bookNumber": 202412,
+  "exam": "cet6",
+  "year": 2024,
+  "month": 12,
+  "variant": 1,
+  "materialType": "passage",
+  "test": 1,
+  "part": 2,
+  "firstQuestion": 9,
+  "lastQuestion": 15,
+  "audio": "cet6y202412/audio/cet6y202412-t1-p2.mp3",
+  "durationSec": 379.46,
+  "blocks": [
+    {
+      "kind": "choice",
+      "firstQuestion": 9,
+      "lastQuestion": 11,
+      "instruction": "Passage 1 · Questions 9–11",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 0,
+        "end": 166.16
+      },
+      "questions": [
+        {
+          "numbers": [
+            9
+          ],
+          "selectCount": 1,
+          "prompt": "Why do we often have to choose photos that include a street sign to log into our email accounts?",
+          "options": [
+            {
+              "key": "A",
+              "text": "To prevent hackers from cracking our secret codes."
+            },
+            {
+              "key": "B",
+              "text": "To show that all the guidelines are being followed."
+            },
+            {
+              "key": "C",
+              "text": "To provide evidence that passwords are forgotten."
+            },
+            {
+              "key": "D",
+              "text": "To convince our computer that we are human."
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "clipStart": 7.78,
+          "clipEnd": 38.66,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 7.78,
+              "end": 38.66
+            }
+          ],
+          "transcript": "More often than not, you then have to choose photos that include a street sign, as this apparently provides solid evidence to your computer that you are, in fact, a human being.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202412",
+              "sectionId": "t1s2",
+              "sentenceIndex": 2
+            }
+          ]
+        },
+        {
+          "numbers": [
+            10
+          ],
+          "selectCount": 1,
+          "prompt": "What do researchers at a university in Finland aim to do in their new study?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Put an end to the hacking phenomenon."
+            },
+            {
+              "key": "B",
+              "text": "Help people remember their passwords."
+            },
+            {
+              "key": "C",
+              "text": "Reduce the intricacy of the password itself."
+            },
+            {
+              "key": "D",
+              "text": "Explain the need for different email accounts."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 39.77,
+          "clipEnd": 72.24,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 39.77,
+              "end": 72.24
+            }
+          ],
+          "transcript": "Their findings suggest that how likely you are to remember your password has less to do with the password itself and more to do with how often you anticipate using it.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202412",
+              "sectionId": "t1s2",
+              "sentenceIndex": 5
+            }
+          ]
+        },
+        {
+          "numbers": [
+            11
+          ],
+          "selectCount": 1,
+          "prompt": "What do the researchers advise websites to do at the end of the passage?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Innovate technologies to ensure the safety of users' accounts."
+            },
+            {
+              "key": "B",
+              "text": "Provide incentives for the application of creative passwords."
+            },
+            {
+              "key": "C",
+              "text": "Explore the possibility of using simpler secret codes."
+            },
+            {
+              "key": "D",
+              "text": "Take steps to encourage users to log in more often."
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "clipStart": 70.74,
+          "clipEnd": 99.28,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 70.74,
+              "end": 99.28
+            }
+          ],
+          "transcript": "The researchers advise websites to include more of an incentive for users to log in more often in order to help them remember their secret codes.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202412",
+              "sectionId": "t1s2",
+              "sentenceIndex": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "firstQuestion": 12,
+      "lastQuestion": 15,
+      "instruction": "Passage 2 · Questions 12–15",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 165.78,
+        "end": 379.46
+      },
+      "questions": [
+        {
+          "numbers": [
+            12
+          ],
+          "selectCount": 1,
+          "prompt": "What was the problem Jenny Weiner encountered four years ago?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Her work no longer interested her."
+            },
+            {
+              "key": "B",
+              "text": "Her training app did not fit her."
+            },
+            {
+              "key": "C",
+              "text": "Her fitness fell into a slump."
+            },
+            {
+              "key": "D",
+              "text": "Her business deteriorated."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 165.77,
+          "clipEnd": 181.4,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 165.77,
+              "end": 181.4
+            }
+          ],
+          "transcript": "However, her workouts lacked intensity without a proper training programme to follow.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202412",
+              "sectionId": "t1s2",
+              "sentenceIndex": 10
+            }
+          ]
+        },
+        {
+          "numbers": [
+            13
+          ],
+          "selectCount": 1,
+          "prompt": "What can the fitness phone app Slimmeretics do according to the passage?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Help users keep track of their fitness levels."
+            },
+            {
+              "key": "B",
+              "text": "Design personalised training programmes."
+            },
+            {
+              "key": "C",
+              "text": "Strengthen ties among users worldwide."
+            },
+            {
+              "key": "D",
+              "text": "Select well-qualified human coaches."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 206.05,
+          "clipEnd": 221.74,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 206.05,
+              "end": 221.74
+            }
+          ],
+          "transcript": "A virtual coach then uses that information to suggest a personalised training regime.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202412",
+              "sectionId": "t1s2",
+              "sentenceIndex": 16
+            }
+          ]
+        },
+        {
+          "numbers": [
+            14
+          ],
+          "selectCount": 1,
+          "prompt": "Why does the passage say Jenny Weiner now finds the workouts exciting?",
+          "options": [
+            {
+              "key": "A",
+              "text": "They are never repeated."
+            },
+            {
+              "key": "B",
+              "text": "They help enrich her life."
+            },
+            {
+              "key": "C",
+              "text": "They are of no extreme intensity."
+            },
+            {
+              "key": "D",
+              "text": "They keep her focused on her goal."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 223.07,
+          "clipEnd": 243.54,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 223.07,
+              "end": 243.54
+            }
+          ],
+          "transcript": "This is because no two are ever the same.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202412",
+              "sectionId": "t1s2",
+              "sentenceIndex": 21
+            }
+          ]
+        },
+        {
+          "numbers": [
+            15
+          ],
+          "selectCount": 1,
+          "prompt": "What do some experts think of fitness apps like Slimmeretics?",
+          "options": [
+            {
+              "key": "A",
+              "text": "They will not be able to take the place of human personal trainers."
+            },
+            {
+              "key": "B",
+              "text": "They will not be able to comprehend some of the profiles users put in."
+            },
+            {
+              "key": "C",
+              "text": "They cannot lead to optimal results with their mathematical approach."
+            },
+            {
+              "key": "D",
+              "text": "They cannot match humans in arranging meticulous workout schedules."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 255.35,
+          "clipEnd": 266.92,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 255.35,
+              "end": 266.92
+            }
+          ],
+          "transcript": "An app cannot understand human behavior.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202412",
+              "sectionId": "t1s2",
+              "sentenceIndex": 26
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,635 @@
+{
+  "id": "t1s1",
+  "test": 1,
+  "section": 1,
+  "title": "The Junction",
+  "sentences": [
+    {
+      "index": 0,
+      "audio": "audio/t1s1/000.mp3",
+      "start": 95.74,
+      "end": 108.08,
+      "text": "I've been meaning to ask you for some advice about restaurants. I need to book somewhere to celebrate my sister's 30th birthday, and I liked the sound of that place you went to for your mum's 50th.",
+      "blanks": [
+        {
+          "id": "t1s1-b001",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 38,
+          "charEnd": 44,
+          "answer": "advice",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b002",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 51,
+          "charEnd": 62,
+          "answer": "restaurants",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b003",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 92,
+          "charEnd": 101,
+          "answer": "celebrate",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "audio": "audio/t1s1/001.mp3",
+      "start": 108.4,
+      "end": 116.3,
+      "text": "The Junction. Yeah, I'd definitely recommend that for a special occasion. We had a great time there. Everyone really enjoyed it.",
+      "blanks": [
+        {
+          "id": "t1s1-b004",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 56,
+          "charEnd": 72,
+          "answer": "special occasion",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "audio": "audio/t1s1/002.mp3",
+      "start": 116.74,
+      "end": 119.49,
+      "text": "Where is it again? I can't remember.",
+      "blanks": []
+    },
+    {
+      "index": 3,
+      "audio": "audio/t1s1/003.mp3",
+      "start": 119.49,
+      "end": 124.12,
+      "text": "It on Grayson Street only about a two walk from the station.",
+      "blanks": []
+    },
+    {
+      "index": 4,
+      "audio": "audio/t1s1/004.mp3",
+      "start": 124.52,
+      "end": 131.79,
+      "text": "Oh that's good I prefer not to have to drive anywhere but I don't want to have to walk too far either.",
+      "blanks": []
+    },
+    {
+      "index": 5,
+      "audio": "audio/t1s1/005.mp3",
+      "start": 131.79,
+      "end": 145.71,
+      "text": "Yes, the location's perfect, but that's not necessarily why I'd recommend it. The food's amazing. If you like fish, it's probably the best restaurant in town for that.",
+      "blanks": [
+        {
+          "id": "t1s1-b005",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 9,
+          "charEnd": 17,
+          "answer": "location",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b006",
+          "kind": "keypoint",
+          "questionNo": 1,
+          "charStart": 110,
+          "charEnd": 114,
+          "answer": "fish",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b007",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 139,
+          "charEnd": 149,
+          "answer": "restaurant",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "audio": "audio/t1s1/006.mp3",
+      "start": 145.71,
+      "end": 153.54,
+      "text": "It's always really fresh and there are lots of interesting dishes to choose from But all the food is good there.",
+      "blanks": [
+        {
+          "id": "t1s1-b008",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 59,
+          "charEnd": 65,
+          "answer": "dishes",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b009",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 69,
+          "charEnd": 80,
+          "answer": "choose from",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "audio": "audio/t1s1/007.mp3",
+      "start": 154.04,
+      "end": 156.14,
+      "text": "Is it really expensive?",
+      "blanks": [
+        {
+          "id": "t1s1-b010",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 13,
+          "charEnd": 22,
+          "answer": "expensive",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "audio": "audio/t1s1/008.mp3",
+      "start": 156.14,
+      "end": 176.71,
+      "text": "It's certainly not cheap, but for a special occasion I think it's fine It's got a great atmosphere and before dinner you can go up on the roof and have a drink It's really nice up there, but you need to book It's very popular as the views are spectacular.",
+      "blanks": [
+        {
+          "id": "t1s1-b011",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 88,
+          "charEnd": 98,
+          "answer": "atmosphere",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b012",
+          "kind": "keypoint",
+          "questionNo": 2,
+          "charStart": 138,
+          "charEnd": 142,
+          "answer": "roof",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b013",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 147,
+          "charEnd": 159,
+          "answer": "have a drink",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "audio": "audio/t1s1/009.mp3",
+      "start": 176.71,
+      "end": 184.2,
+      "text": "Sounds good. So that's definitely a possibility then. Is there anywhere else you can think of?",
+      "blanks": []
+    },
+    {
+      "index": 10,
+      "audio": "audio/t1s1/010.mp3",
+      "start": 184.2,
+      "end": 189.95,
+      "text": "If you want somewhere a bit less formal, then you could try Paloma.",
+      "blanks": [
+        {
+          "id": "t1s1-b014",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 33,
+          "charEnd": 39,
+          "answer": "formal",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "audio": "audio/t1s1/011.mp3",
+      "start": 189.95,
+      "end": 192.06,
+      "text": "Where's that? I haven't heard of it.",
+      "blanks": []
+    },
+    {
+      "index": 12,
+      "audio": "audio/t1s1/012.mp3",
+      "start": 192.4,
+      "end": 202.74,
+      "text": "No, it's quite new. It's only been open a few months, but it's got a great reputation already. It's in a really beautiful old building on Bow Street.",
+      "blanks": [
+        {
+          "id": "t1s1-b015",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 75,
+          "charEnd": 85,
+          "answer": "reputation",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b016",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 126,
+          "charEnd": 134,
+          "answer": "building",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "audio": "audio/t1s1/013.mp3",
+      "start": 203.16,
+      "end": 207.72,
+      "text": "Oh, I think I know where you mean. Right beside the cinema.",
+      "blanks": []
+    },
+    {
+      "index": 14,
+      "audio": "audio/t1s1/014.mp3",
+      "start": 208.2,
+      "end": 220.58,
+      "text": "Yes, that's it. I've only been there a couple of times, but I was really impressed. The chef used to work at Don Felipe's, apparently. I was really sorry when that closed down.",
+      "blanks": [
+        {
+          "id": "t1s1-b017",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 73,
+          "charEnd": 82,
+          "answer": "impressed",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b018",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 88,
+          "charEnd": 92,
+          "answer": "chef",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b019",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 164,
+          "charEnd": 175,
+          "answer": "closed down",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "audio": "audio/t1s1/015.mp3",
+      "start": 221.04,
+      "end": 223.76,
+      "text": "So is all the food they serve Spanish, then?",
+      "blanks": [
+        {
+          "id": "t1s1-b020",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 24,
+          "charEnd": 29,
+          "answer": "serve",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b021",
+          "kind": "keypoint",
+          "questionNo": 3,
+          "charStart": 30,
+          "charEnd": 37,
+          "answer": "Spanish",
+          "accepted": [
+            "spanish"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "audio": "audio/t1s1/016.mp3",
+      "start": 224.18,
+      "end": 231.63,
+      "text": "Yeah. You can get lots of small dishes to share, which always works really well if you're in a group.",
+      "blanks": [
+        {
+          "id": "t1s1-b022",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 26,
+          "charEnd": 38,
+          "answer": "small dishes",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "audio": "audio/t1s1/017.mp3",
+      "start": 231.63,
+      "end": 232.68,
+      "text": "Hmm. Worth thinking about.",
+      "blanks": []
+    },
+    {
+      "index": 18,
+      "audio": "audio/t1s1/018.mp3",
+      "start": 233.1,
+      "end": 243.38,
+      "text": "Yeah. There's a lively atmosphere and the waiters are really friendly. The only thing is that you need to pay a £50 deposit to book a table.",
+      "blanks": [
+        {
+          "id": "t1s1-b023",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 16,
+          "charEnd": 33,
+          "answer": "lively atmosphere",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b024",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 42,
+          "charEnd": 49,
+          "answer": "waiters",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b025",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 127,
+          "charEnd": 131,
+          "answer": "book",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "audio": "audio/t1s1/019.mp3",
+      "start": 243.76,
+      "end": 254.83,
+      "text": "A lot of restaurants are doing that these days. I should have a look at the menu to check if there is a good choice of vegetarian dishes. A couple of my friends have stopped eating meat",
+      "blanks": [
+        {
+          "id": "t1s1-b026",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 76,
+          "charEnd": 80,
+          "answer": "menu",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b027",
+          "kind": "keypoint",
+          "questionNo": 4,
+          "charStart": 119,
+          "charEnd": 129,
+          "answer": "vegetarian",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b028",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 174,
+          "charEnd": 185,
+          "answer": "eating meat",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "audio": "audio/t1s1/020.mp3",
+      "start": 254.83,
+      "end": 258.78,
+      "text": "Not sure I say the selection of those would be quite limited.",
+      "blanks": [
+        {
+          "id": "t1s1-b029",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 19,
+          "charEnd": 28,
+          "answer": "selection",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b030",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 53,
+          "charEnd": 60,
+          "answer": "limited",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "audio": "audio/t1s1/021.mp3",
+      "start": 306.76,
+      "end": 310.68,
+      "text": "I've just thought of another idea. Have you been to the Audley?",
+      "blanks": [
+        {
+          "id": "t1s1-b031",
+          "kind": "keypoint",
+          "questionNo": 5,
+          "charStart": 56,
+          "charEnd": 62,
+          "answer": "Audley",
+          "accepted": [
+            "audley"
+          ]
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "audio": "audio/t1s1/022.mp3",
+      "start": 310.96,
+      "end": 315.37,
+      "text": "No, don't think I've heard of it. How's it spelt?",
+      "blanks": []
+    },
+    {
+      "index": 23,
+      "audio": "audio/t1s1/023.mp3",
+      "start": 315.37,
+      "end": 324.06,
+      "text": "A-U-D-L-E-Y. You must have heard of it. There's been a lot about it in the press.",
+      "blanks": [
+        {
+          "id": "t1s1-b032",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 75,
+          "charEnd": 80,
+          "answer": "press",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "audio": "audio/t1s1/024.mp3",
+      "start": 324.52,
+      "end": 330.57,
+      "text": "I don't tend to pay much attention to that kind of thing. So where is it exactly?",
+      "blanks": [
+        {
+          "id": "t1s1-b033",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 16,
+          "charEnd": 34,
+          "answer": "pay much attention",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "audio": "audio/t1s1/025.mp3",
+      "start": 330.57,
+      "end": 335.16,
+      "text": "It's in that hotel near Baxter Bridge, on the top floor.",
+      "blanks": [
+        {
+          "id": "t1s1-b034",
+          "kind": "keypoint",
+          "questionNo": 6,
+          "charStart": 13,
+          "charEnd": 18,
+          "answer": "hotel",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b035",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 46,
+          "charEnd": 55,
+          "answer": "top floor",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "audio": "audio/t1s1/026.mp3",
+      "start": 335.54,
+      "end": 338.54,
+      "text": "Oh, the views would be incredible from up there.",
+      "blanks": [
+        {
+          "id": "t1s1-b036",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 23,
+          "charEnd": 33,
+          "answer": "incredible",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "audio": "audio/t1s1/027.mp3",
+      "start": 338.54,
+      "end": 350.16,
+      "text": "Yeah, I'd love to go. I can't think of the chef's name, but she was a judge on that TV cookery show recently. And she's written a couple of cookery books.",
+      "blanks": [
+        {
+          "id": "t1s1-b037",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 70,
+          "charEnd": 75,
+          "answer": "judge",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b038",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 87,
+          "charEnd": 99,
+          "answer": "cookery show",
+          "accepted": []
+        },
+        {
+          "id": "t1s1-b039",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 140,
+          "charEnd": 153,
+          "answer": "cookery books",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "audio": "audio/t1s1/028.mp3",
+      "start": 350.62,
+      "end": 352.89,
+      "text": "Oh, Angela Frayne.",
+      "blanks": []
+    },
+    {
+      "index": 29,
+      "audio": "audio/t1s1/029.mp3",
+      "start": 352.89,
+      "end": 416.6,
+      "text": "That's the one. Anyway, it had excellent reviews from all the newspapers.",
+      "blanks": [
+        {
+          "id": "t1s1-b040",
+          "kind": "keypoint",
+          "questionNo": 7,
+          "charStart": 41,
+          "charEnd": 48,
+          "answer": "reviews",
+          "accepted": [
+            "review"
+          ]
+        }
+      ]
+    }
+  ]
+}

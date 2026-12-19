@@ -1,0 +1,938 @@
+{
+  "id": "t2s3",
+  "test": 2,
+  "section": 3,
+  "title": "Section C · 听力篇章",
+  "sentences": [
+    {
+      "index": 0,
+      "audio": "audio/t2s3/000.mp3",
+      "start": 2.47,
+      "end": 10.69,
+      "text": "Analytical decision-making is a decision-making approach where a manager makes important business decisions only with solid data.",
+      "blanks": [
+        {
+          "id": "t2s3-b001",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 118,
+          "charEnd": 128,
+          "answer": "solid data",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "audio": "audio/t2s3/001.mp3",
+      "start": 10.69,
+      "end": 19.33,
+      "text": "This style contrasts with more instinctive leadership styles where managers make many decisions using instinct or opinion.",
+      "blanks": [
+        {
+          "id": "t2s3-b002",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 43,
+          "charEnd": 60,
+          "answer": "leadership styles",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "audio": "audio/t2s3/002.mp3",
+      "start": 20.45,
+      "end": 27.41,
+      "text": "While analytical decision-makers benefit from a deliberate, thoughtful approach, this style also has some shortcomings.",
+      "blanks": [
+        {
+          "id": "t2s3-b003",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 106,
+          "charEnd": 118,
+          "answer": "shortcomings",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "audio": "audio/t2s3/003.mp3",
+      "start": 29.11,
+      "end": 33.35,
+      "text": "A key flaw with analytical decision-making is that it takes time.",
+      "blanks": [
+        {
+          "id": "t2s3-b004",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 2,
+          "charEnd": 10,
+          "answer": "key flaw",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b005",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 54,
+          "charEnd": 64,
+          "answer": "takes time",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "audio": "audio/t2s3/004.mp3",
+      "start": 34.07,
+      "end": 41.63,
+      "text": "While this approach is beneficial when you have the time and the decision is important, it is problematic when time is crucial.",
+      "blanks": [
+        {
+          "id": "t2s3-b006",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 23,
+          "charEnd": 33,
+          "answer": "beneficial",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b007",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 119,
+          "charEnd": 126,
+          "answer": "crucial",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "audio": "audio/t2s3/005.mp3",
+      "start": 42.63,
+      "end": 47.81,
+      "text": "Analytical decision-makers struggle with deadlines and a sense of urgency with decisions.",
+      "blanks": [
+        {
+          "id": "t2s3-b008",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 27,
+          "charEnd": 40,
+          "answer": "struggle with",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b009",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 41,
+          "charEnd": 50,
+          "answer": "deadlines",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b010",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 57,
+          "charEnd": 73,
+          "answer": "sense of urgency",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "audio": "audio/t2s3/006.mp3",
+      "start": 48.51,
+      "end": 56.07,
+      "text": "In situations where you need more timely action, decisions based on some information and instinct may work better.",
+      "blanks": [
+        {
+          "id": "t2s3-b011",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 34,
+          "charEnd": 47,
+          "answer": "timely action",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "audio": "audio/t2s3/007.mp3",
+      "start": 57.55,
+      "end": 61.67,
+      "text": "The desire to be right is a major driver of analytical decision-making.",
+      "blanks": []
+    },
+    {
+      "index": 8,
+      "audio": "audio/t2s3/008.mp3",
+      "start": 62.69,
+      "end": 65.49,
+      "text": "Leaders who use this style don't want to make mistakes.",
+      "blanks": []
+    },
+    {
+      "index": 9,
+      "audio": "audio/t2s3/009.mp3",
+      "start": 69.95,
+      "end": 71.87,
+      "text": "This commitment, one right way of thinking or doing things, hinders the manager's flexibility.",
+      "blanks": [
+        {
+          "id": "t2s3-b012",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 5,
+          "charEnd": 15,
+          "answer": "commitment",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b013",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 82,
+          "charEnd": 93,
+          "answer": "flexibility",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "audio": "audio/t2s3/010.mp3",
+      "start": 73.83,
+      "end": 78.71,
+      "text": "Inflexibility causes you to ignore or avoid listening to the thoughts and ideas of others.",
+      "blanks": [
+        {
+          "id": "t2s3-b014",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 28,
+          "charEnd": 34,
+          "answer": "ignore",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b015",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 38,
+          "charEnd": 53,
+          "answer": "avoid listening",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "audio": "audio/t2s3/011.mp3",
+      "start": 79.41,
+      "end": 82.57,
+      "text": "You only want to utilize hard data or facts.",
+      "blanks": []
+    },
+    {
+      "index": 12,
+      "audio": "audio/t2s3/012.mp3",
+      "start": 83.79,
+      "end": 88.71,
+      "text": "Despite its restrictions, analytical decision-making does have several key strengths.",
+      "blanks": [
+        {
+          "id": "t2s3-b016",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 12,
+          "charEnd": 24,
+          "answer": "restrictions",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b017",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 71,
+          "charEnd": 84,
+          "answer": "key strengths",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "audio": "audio/t2s3/013.mp3",
+      "start": 89.25,
+      "end": 93.79,
+      "text": "By relying on facts and data, you minimize your potential for a wrong decision.",
+      "blanks": [
+        {
+          "id": "t2s3-b018",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 3,
+          "charEnd": 13,
+          "answer": "relying on",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b019",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 34,
+          "charEnd": 42,
+          "answer": "minimize",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b020",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 48,
+          "charEnd": 57,
+          "answer": "potential",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "audio": "audio/t2s3/014.mp3",
+      "start": 94.53,
+      "end": 98.67,
+      "text": "You also get away from the habit of making guesses or following instincts.",
+      "blanks": [
+        {
+          "id": "t2s3-b021",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 36,
+          "charEnd": 50,
+          "answer": "making guesses",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b022",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 54,
+          "charEnd": 73,
+          "answer": "following instincts",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "audio": "audio/t2s3/015.mp3",
+      "start": 99.89,
+      "end": 111.13,
+      "text": "Database technology enables business leaders to look to hard evidence in analyzing target markets and promotional strategies, rather than making assumptions or guesses on what works.",
+      "blanks": [
+        {
+          "id": "t2s3-b023",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 56,
+          "charEnd": 69,
+          "answer": "hard evidence",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b024",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 83,
+          "charEnd": 97,
+          "answer": "target markets",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b025",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 102,
+          "charEnd": 124,
+          "answer": "promotional strategies",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "audio": "audio/t2s3/016.mp3",
+      "start": 181.77,
+      "end": 185.67,
+      "text": "What is the secret to living past 100?",
+      "blanks": []
+    },
+    {
+      "index": 17,
+      "audio": "audio/t2s3/017.mp3",
+      "start": 186.47,
+      "end": 193.13,
+      "text": "Playing the piano is among the things the world's oldest person believes has contributed to her long life.",
+      "blanks": [
+        {
+          "id": "t2s3-b026",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 77,
+          "charEnd": 91,
+          "answer": "contributed to",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "audio": "audio/t2s3/018.mp3",
+      "start": 195.17,
+      "end": 199.95,
+      "text": "Branyas Morera is now 115 years and 320 days old.",
+      "blanks": []
+    },
+    {
+      "index": 19,
+      "audio": "audio/t2s3/019.mp3",
+      "start": 200.65,
+      "end": 204.49,
+      "text": "That means she's been alive longer than any other living individual.",
+      "blanks": [
+        {
+          "id": "t2s3-b027",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 50,
+          "charEnd": 67,
+          "answer": "living individual",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "audio": "audio/t2s3/020.mp3",
+      "start": 206.03,
+      "end": 210.39,
+      "text": "Branyas was born in the United States on April 4th, 1907.",
+      "blanks": []
+    },
+    {
+      "index": 21,
+      "audio": "audio/t2s3/021.mp3",
+      "start": 211.43,
+      "end": 216.63,
+      "text": "But her family moved to Spain, where they were originally from, when she was a young child.",
+      "blanks": []
+    },
+    {
+      "index": 22,
+      "audio": "audio/t2s3/022.mp3",
+      "start": 217.61,
+      "end": 219.11,
+      "text": "She has lived there ever since.",
+      "blanks": []
+    },
+    {
+      "index": 23,
+      "audio": "audio/t2s3/023.mp3",
+      "start": 219.11,
+      "end": 226.59,
+      "text": "The 115-year-old is active on social media, regularly sharing aspects of her life.",
+      "blanks": [
+        {
+          "id": "t2s3-b028",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 30,
+          "charEnd": 42,
+          "answer": "social media",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b029",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 44,
+          "charEnd": 61,
+          "answer": "regularly sharing",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "audio": "audio/t2s3/024.mp3",
+      "start": 227.69,
+      "end": 230.83,
+      "text": "She also shares some of her secrets to living so long.",
+      "blanks": []
+    },
+    {
+      "index": 25,
+      "audio": "audio/t2s3/025.mp3",
+      "start": 231.89,
+      "end": 234.45,
+      "text": "These include playing the piano from a young age.",
+      "blanks": [
+        {
+          "id": "t2s3-b030",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 14,
+          "charEnd": 31,
+          "answer": "playing the piano",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "audio": "audio/t2s3/026.mp3",
+      "start": 235.21,
+      "end": 240.09,
+      "text": "Unfortunately, she had to give up the practice seven years ago at 108.",
+      "blanks": [
+        {
+          "id": "t2s3-b031",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 26,
+          "charEnd": 33,
+          "answer": "give up",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b032",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 38,
+          "charEnd": 46,
+          "answer": "practice",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "audio": "audio/t2s3/027.mp3",
+      "start": 241.51,
+      "end": 243.83,
+      "text": "Her other secrets for living a long life?",
+      "blanks": []
+    },
+    {
+      "index": 28,
+      "audio": "audio/t2s3/028.mp3",
+      "start": 243.83,
+      "end": 250.19,
+      "text": "She led an active lifestyle until her later years, but has never followed a specific diet.",
+      "blanks": [
+        {
+          "id": "t2s3-b033",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 11,
+          "charEnd": 27,
+          "answer": "active lifestyle",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b034",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 76,
+          "charEnd": 89,
+          "answer": "specific diet",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "audio": "audio/t2s3/029.mp3",
+      "start": 251.35,
+      "end": 256.35,
+      "text": "\"Many people ask me what diet I follow to live so many years,\" Branyas wrote.",
+      "blanks": []
+    },
+    {
+      "index": 30,
+      "audio": "audio/t2s3/030.mp3",
+      "start": 257.21,
+      "end": 262.21,
+      "text": "\"I have always eaten little, but everything, and I have never followed any plan.",
+      "blanks": []
+    },
+    {
+      "index": 31,
+      "audio": "audio/t2s3/031.mp3",
+      "start": 263.25,
+      "end": 269.79,
+      "text": "But she does eat yogurt every day, which she said has \"an infinite number of positive properties\" for the body.",
+      "blanks": [
+        {
+          "id": "t2s3-b035",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 77,
+          "charEnd": 96,
+          "answer": "positive properties",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "audio": "audio/t2s3/032.mp3",
+      "start": 269.79,
+      "end": 275.91,
+      "text": "She has also said that the secret to a long life is \"knowing how to choose\" what to forget.",
+      "blanks": [
+        {
+          "id": "t2s3-b036",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 39,
+          "charEnd": 48,
+          "answer": "long life",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b037",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 84,
+          "charEnd": 90,
+          "answer": "forget",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 33,
+      "audio": "audio/t2s3/033.mp3",
+      "start": 277.05,
+      "end": 280.67,
+      "text": "\"Life would be impossible if we remembered everything,\" she said.",
+      "blanks": []
+    },
+    {
+      "index": 34,
+      "audio": "audio/t2s3/034.mp3",
+      "start": 352.47,
+      "end": 356.77,
+      "text": "It's the first day of school, and your teacher tells you to find a seat in the classroom.",
+      "blanks": []
+    },
+    {
+      "index": 35,
+      "audio": "audio/t2s3/035.mp3",
+      "start": 357.41,
+      "end": 358.05,
+      "text": "Where do you sit?",
+      "blanks": []
+    },
+    {
+      "index": 36,
+      "audio": "audio/t2s3/036.mp3",
+      "start": 358.79,
+      "end": 359.33,
+      "text": "Does it matter?",
+      "blanks": []
+    },
+    {
+      "index": 37,
+      "audio": "audio/t2s3/037.mp3",
+      "start": 360.01,
+      "end": 360.21,
+      "text": "Yes.",
+      "blanks": []
+    },
+    {
+      "index": 38,
+      "audio": "audio/t2s3/038.mp3",
+      "start": 360.69,
+      "end": 365.39,
+      "text": "It does matter where you sit in your classroom, so choose and choose carefully.",
+      "blanks": []
+    },
+    {
+      "index": 39,
+      "audio": "audio/t2s3/039.mp3",
+      "start": 366.35,
+      "end": 373.13,
+      "text": "Studies report that where you sit in the classroom can impact your ability to learn and the way your teacher perceives you.",
+      "blanks": [
+        {
+          "id": "t2s3-b038",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 55,
+          "charEnd": 61,
+          "answer": "impact",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b039",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 67,
+          "charEnd": 83,
+          "answer": "ability to learn",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b040",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 109,
+          "charEnd": 118,
+          "answer": "perceives",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 40,
+      "audio": "audio/t2s3/040.mp3",
+      "start": 373.67,
+      "end": 374.35,
+      "text": "Guess what else?",
+      "blanks": []
+    },
+    {
+      "index": 41,
+      "audio": "audio/t2s3/041.mp3",
+      "start": 374.83,
+      "end": 375.31,
+      "text": "Your grade.",
+      "blanks": []
+    },
+    {
+      "index": 42,
+      "audio": "audio/t2s3/042.mp3",
+      "start": 378.27,
+      "end": 378.57,
+      "text": "Then what is the best seat in the classroom?",
+      "blanks": []
+    },
+    {
+      "index": 43,
+      "audio": "audio/t2s3/043.mp3",
+      "start": 379.17,
+      "end": 390.33,
+      "text": "In one study, students who sat in the front and center of the classroom received a higher grade average and scored higher on tests than those sitting towards the back of the classroom.",
+      "blanks": [
+        {
+          "id": "t2s3-b041",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 90,
+          "charEnd": 103,
+          "answer": "grade average",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b042",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 108,
+          "charEnd": 121,
+          "answer": "scored higher",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 44,
+      "audio": "audio/t2s3/044.mp3",
+      "start": 391.23,
+      "end": 391.71,
+      "text": "Get this.",
+      "blanks": []
+    },
+    {
+      "index": 45,
+      "audio": "audio/t2s3/045.mp3",
+      "start": 392.59,
+      "end": 397.57,
+      "text": "Students sitting in the middle of the classroom also outscored students sitting behind them.",
+      "blanks": [
+        {
+          "id": "t2s3-b043",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 53,
+          "charEnd": 62,
+          "answer": "outscored",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 46,
+      "audio": "audio/t2s3/046.mp3",
+      "start": 398.37,
+      "end": 404.95,
+      "text": "This study gathered that students had a clearer vision of the blackboard and were able to focus more attention on the instructor.",
+      "blanks": [
+        {
+          "id": "t2s3-b044",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 40,
+          "charEnd": 54,
+          "answer": "clearer vision",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b045",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 90,
+          "charEnd": 110,
+          "answer": "focus more attention",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b046",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 118,
+          "charEnd": 128,
+          "answer": "instructor",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 47,
+      "audio": "audio/t2s3/047.mp3",
+      "start": 405.85,
+      "end": 409.99,
+      "text": "By sitting front and center, students were able to hear better too.",
+      "blanks": []
+    },
+    {
+      "index": 48,
+      "audio": "audio/t2s3/048.mp3",
+      "start": 410.75,
+      "end": 415.67,
+      "text": "The instructors said that they also formed a better connection with the students who sat in front.",
+      "blanks": [
+        {
+          "id": "t2s3-b047",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 36,
+          "charEnd": 42,
+          "answer": "formed",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b048",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 45,
+          "charEnd": 62,
+          "answer": "better connection",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 49,
+      "audio": "audio/t2s3/049.mp3",
+      "start": 417.25,
+      "end": 422.77,
+      "text": "Perhaps the connection is made because of eye contact and visibility and more interaction.",
+      "blanks": [
+        {
+          "id": "t2s3-b049",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 42,
+          "charEnd": 53,
+          "answer": "eye contact",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b050",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 58,
+          "charEnd": 68,
+          "answer": "visibility",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b051",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 78,
+          "charEnd": 89,
+          "answer": "interaction",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 50,
+      "audio": "audio/t2s3/050.mp3",
+      "start": 423.75,
+      "end": 431.27,
+      "text": "But when you sit in the front row, you may be called on more by your teacher, mainly due to the fact that you are easier to see.",
+      "blanks": []
+    },
+    {
+      "index": 51,
+      "audio": "audio/t2s3/051.mp3",
+      "start": 431.99,
+      "end": 439.91,
+      "text": "So for students who are not prepared and for those who are extremely shy, the attention could cause some unwanted stress.",
+      "blanks": [
+        {
+          "id": "t2s3-b052",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 28,
+          "charEnd": 36,
+          "answer": "prepared",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b053",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 59,
+          "charEnd": 72,
+          "answer": "extremely shy",
+          "accepted": []
+        },
+        {
+          "id": "t2s3-b054",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 105,
+          "charEnd": 120,
+          "answer": "unwanted stress",
+          "accepted": []
+        }
+      ]
+    }
+  ]
+}

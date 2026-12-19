@@ -1,0 +1,527 @@
+{
+  "id": "cet6y202512-t2-p3-q16-25",
+  "bookId": "cet6y202512",
+  "bookNumber": 202512,
+  "exam": "cet6",
+  "year": 2025,
+  "month": 12,
+  "variant": 2,
+  "materialType": "lecture",
+  "test": 2,
+  "part": 3,
+  "firstQuestion": 16,
+  "lastQuestion": 25,
+  "audio": "cet6y202512/audio/cet6y202512-t2-p3.mp3",
+  "durationSec": 700.24,
+  "blocks": [
+    {
+      "kind": "choice",
+      "firstQuestion": 16,
+      "lastQuestion": 18,
+      "instruction": "Recording 1 · Questions 16–18",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 0,
+        "end": 231.59
+      },
+      "questions": [
+        {
+          "numbers": [
+            16
+          ],
+          "selectCount": 1,
+          "prompt": "What do we learn about the well-known mirror test?",
+          "options": [
+            {
+              "key": "A",
+              "text": "It distinguishes different species of animals."
+            },
+            {
+              "key": "B",
+              "text": "It reflects distinct traits in animal behavior."
+            },
+            {
+              "key": "C",
+              "text": "It demonstrates animals' ability to recognize themselves."
+            },
+            {
+              "key": "D",
+              "text": "It gauges the level of intelligence of various animal species."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 8.61,
+          "clipEnd": 26.22,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 8.61,
+              "end": 26.22
+            }
+          ],
+          "transcript": "This is a test that demonstrates self-recognition in animals.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202512",
+              "sectionId": "t2s3",
+              "sentenceIndex": 2
+            }
+          ]
+        },
+        {
+          "numbers": [
+            17
+          ],
+          "selectCount": 1,
+          "prompt": "What does the study by the speaker's team show about the fish they experimented with?",
+          "options": [
+            {
+              "key": "A",
+              "text": "It meets few of the behavioral criteria set in the mirror test."
+            },
+            {
+              "key": "B",
+              "text": "It behaves similarly to animals capable of self-recognition."
+            },
+            {
+              "key": "C",
+              "text": "It removes marks from itself to show self-awareness."
+            },
+            {
+              "key": "D",
+              "text": "It matches children over 18 months in intelligence."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 50.16,
+          "clipEnd": 135.06,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 50.16,
+              "end": 135.06
+            }
+          ],
+          "transcript": "But on what objective basis can you do this when the behaviors they show are so functionally similar to those of other species that have passed the test?",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202512",
+              "sectionId": "t2s3",
+              "sentenceIndex": 15
+            }
+          ]
+        },
+        {
+          "numbers": [
+            18
+          ],
+          "selectCount": 1,
+          "prompt": "What does the speaker say about the results of their research?",
+          "options": [
+            {
+              "key": "A",
+              "text": "They have conclusively established the criteria of animal intelligence."
+            },
+            {
+              "key": "B",
+              "text": "They have advanced the concept of self-awareness to a higher level."
+            },
+            {
+              "key": "C",
+              "text": "They incorporate more perspectives than one."
+            },
+            {
+              "key": "D",
+              "text": "They raise more questions than answers."
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "clipStart": 126.59,
+          "clipEnd": 139.92,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 126.59,
+              "end": 139.92
+            }
+          ],
+          "transcript": "Results from our research raise more questions than answers.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202512",
+              "sectionId": "t2s3",
+              "sentenceIndex": 16
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "firstQuestion": 19,
+      "lastQuestion": 21,
+      "instruction": "Recording 2 · Questions 19–21",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 231.59,
+        "end": 470.26
+      },
+      "questions": [
+        {
+          "numbers": [
+            19
+          ],
+          "selectCount": 1,
+          "prompt": "What finding from the new study might come as a huge surprise?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Small children are even more keen on screens than their elders."
+            },
+            {
+              "key": "B",
+              "text": "Both parents and children preferred to read electronic books."
+            },
+            {
+              "key": "C",
+              "text": "Parents differed from children in reading behavior."
+            },
+            {
+              "key": "D",
+              "text": "Children reading electronic books learned more."
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "clipStart": 241.16,
+          "clipEnd": 268.28,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 241.16,
+              "end": 268.28
+            }
+          ],
+          "transcript": "And the children who read the electronic books learned more.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202512",
+              "sectionId": "t2s3",
+              "sentenceIndex": 24
+            }
+          ]
+        },
+        {
+          "numbers": [
+            20
+          ],
+          "selectCount": 1,
+          "prompt": "What do we learn about previous studies of young children reading electronic books?",
+          "options": [
+            {
+              "key": "A",
+              "text": "They came to conflicting conclusions."
+            },
+            {
+              "key": "B",
+              "text": "They were based on small samples."
+            },
+            {
+              "key": "C",
+              "text": "They yielded unanticipated findings."
+            },
+            {
+              "key": "D",
+              "text": "They were focused on younger kids."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 269.71,
+          "clipEnd": 303.8,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 269.71,
+              "end": 303.8
+            }
+          ],
+          "transcript": "But there's also work suggesting that children sometimes invest less mental effort in learning from electronic books, and that parents talk less about content when sharing such books.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202512",
+              "sectionId": "t2s3",
+              "sentenceIndex": 27
+            }
+          ]
+        },
+        {
+          "numbers": [
+            21
+          ],
+          "selectCount": 1,
+          "prompt": "What extra features should be included in electronic books to bolster children's learning?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Those that prove simple enough for them to comprehend."
+            },
+            {
+              "key": "B",
+              "text": "Those that produce both audio and visual effects on them."
+            },
+            {
+              "key": "C",
+              "text": "Those that draw their attention to the educational content."
+            },
+            {
+              "key": "D",
+              "text": "Those that contribute to their increased interest in reading."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 387.35,
+          "clipEnd": 402.86,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 387.35,
+              "end": 402.86
+            }
+          ],
+          "transcript": "Extra features in electronic books may increase children's participation with them; however, if these features don't draw attention to the educational content, they may not serve as a supportive feature.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202512",
+              "sectionId": "t2s3",
+              "sentenceIndex": 40
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "firstQuestion": 22,
+      "lastQuestion": 25,
+      "instruction": "Recording 3 · Questions 22–25",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 470.26,
+        "end": 700.24
+      },
+      "questions": [
+        {
+          "numbers": [
+            22
+          ],
+          "selectCount": 1,
+          "prompt": "What should we do with the unfavorable decisions we've made?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Regret having wasted much time in making them."
+            },
+            {
+              "key": "B",
+              "text": "Think how different we could have made them."
+            },
+            {
+              "key": "C",
+              "text": "Keep ourselves from regretting them."
+            },
+            {
+              "key": "D",
+              "text": "Live with them for the time being."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 472.23,
+          "clipEnd": 491.28,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 472.23,
+              "end": 491.28
+            }
+          ],
+          "transcript": "No!",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202512",
+              "sectionId": "t2s3",
+              "sentenceIndex": 45
+            }
+          ]
+        },
+        {
+          "numbers": [
+            23
+          ],
+          "selectCount": 1,
+          "prompt": "What does the speaker say about every single decision we've ever made?",
+          "options": [
+            {
+              "key": "A",
+              "text": "It has made us the person we are now."
+            },
+            {
+              "key": "B",
+              "text": "It has been made with a lot of thinking."
+            },
+            {
+              "key": "C",
+              "text": "It stems from our valuable knowledge."
+            },
+            {
+              "key": "D",
+              "text": "It benefits us greatly one way or another."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 510.95,
+          "clipEnd": 522.48,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 510.95,
+              "end": 522.48
+            }
+          ],
+          "transcript": "Every single decision you've ever made, positive or negative, has made you the person you are today.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202512",
+              "sectionId": "t2s3",
+              "sentenceIndex": 50
+            }
+          ]
+        },
+        {
+          "numbers": [
+            24
+          ],
+          "selectCount": 1,
+          "prompt": "What is life full of according to the speaker?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Challenging things to do."
+            },
+            {
+              "key": "B",
+              "text": "Beautiful things to share."
+            },
+            {
+              "key": "C",
+              "text": "Choices to make."
+            },
+            {
+              "key": "D",
+              "text": "Lessons to learn."
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "clipStart": 556.09,
+          "clipEnd": 566.94,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 556.09,
+              "end": 566.94
+            }
+          ],
+          "transcript": "Life is full of lessons to learn, so we can't let regret stop us from moving forward.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202512",
+              "sectionId": "t2s3",
+              "sentenceIndex": 58
+            }
+          ]
+        },
+        {
+          "numbers": [
+            25
+          ],
+          "selectCount": 1,
+          "prompt": "What is said to be of real importance when we make poor decisions in life?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Foreseeing the possibility for regret later."
+            },
+            {
+              "key": "B",
+              "text": "Making proper use of the lessons learned."
+            },
+            {
+              "key": "C",
+              "text": "Perfecting the decision-making strategies."
+            },
+            {
+              "key": "D",
+              "text": "Seeing them as obstacles to moving forward."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 593.13,
+          "clipEnd": 607.86,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 593.13,
+              "end": 607.86
+            }
+          ],
+          "transcript": "You will make poor decisions in life — we all do — but it's what you do with the lessons learned that matters.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202512",
+              "sectionId": "t2s3",
+              "sentenceIndex": 66
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2375 @@
+[
+  {
+    "id": "cam20-t1-p1-q1-10",
+    "bookId": "cam20",
+    "bookNumber": 20,
+    "test": 1,
+    "part": 1,
+    "kinds": [
+      "completion"
+    ],
+    "firstQuestion": 1,
+    "lastQuestion": 10,
+    "availability": "available"
+  },
+  {
+    "id": "cam20-t1-p2-q11-20",
+    "bookId": "cam20",
+    "bookNumber": 20,
+    "test": 1,
+    "part": 2,
+    "kinds": [
+      "choice"
+    ],
+    "firstQuestion": 11,
+    "lastQuestion": 20,
+    "availability": "available"
+  },
+  {
+    "id": "cam20-t1-p3-q21-30",
+    "bookId": "cam20",
+    "bookNumber": 20,
+    "test": 1,
+    "part": 3,
+    "kinds": [
+      "choice"
+    ],
+    "firstQuestion": 21,
+    "lastQuestion": 30,
+    "availability": "available"
+  },
+  {
+    "id": "cam20-t1-p4-q31-40",
+    "bookId": "cam20",
+    "bookNumber": 20,
+    "test": 1,
+    "part": 4,
+    "kinds": [
+      "completion"
+    ],
+    "firstQuestion": 31,
+    "lastQuestion": 40,
+    "availability": "available"
+  },
+  {
+    "id": "cam20-t2-p1-q1-10",
+    "bookId": "cam20",
+    "bookNumber": 20,
+    "test": 2,
+    "part": 1,
+    "kinds": [
+      "completion"
+    ],
+    "firstQuestion": 1,
+    "lastQuestion": 10,
+    "availability": "available"
+  },
+  {
+    "id": "cam20-t2-p2-q11-16",
+    "bookId": "cam20",
+    "bookNumber": 20,
+    "test": 2,
+    "part": 2,
+    "kinds": [
+      "matching"
+    ],
+    "firstQuestion": 11,
+    "lastQuestion": 16,
+    "availability": "available"
+  },
+  {
+    "id": "cam20-t2-p2-q17-20",
+    "bookId": "cam20",
+    "bookNumber": 20,
+    "test": 2,
+    "part": 2,
+    "kinds": [
+      "choice"
+    ],
+    "firstQuestion": 17,
+    "lastQuestion": 20,
+    "availability": "available"
+  },
+  {
+    "id": "cam20-t2-p3-q21-25",
+    "bookId": "cam20",
+    "bookNumber": 20,
+    "test": 2,
+    "part": 3,
+    "kinds": [
+      "matching"
+    ],
+    "firstQuestion": 21,
+    "lastQuestion": 25,
+    "availability": "available"
+  },
+  {
+    "id": "cam20-t2-p3-q26-30",
+    "bookId": "cam20",
+    "bookNumber": 20,
+    "test": 2,
+    "part": 3,
+    "kinds": [
+      "choice"
+    ],
+    "firstQuestion": 26,
+    "lastQuestion": 30,
+    "availability": "available"
+  },
+  {
+    "id": "cam20-t2-p4-q31-40",
+    "bookId": "cam20",
+    "bookNumber": 20,
+    "test": 2,
+    "part": 4,
+    "kinds": [
+      "completion"
+    ],
+    "firstQuestion": 31,
+    "lastQuestion": 40,
+    "availability": "available"
+  },
+  {
+    "id": "cam20-t3-p1-q1-10",
+    "bookId": "cam20",
+    "bookNumber": 20,
+    "test": 3,
+    "part": 1,
+    "kinds": [
+      "completion"
+    ],
+    "firstQuestion": 1,
+    "lastQuestion": 10,
+    "availability": "available"
+  },
+  {
+    "id": "cam20-t3-p2-q11-16",
+    "bookId": "cam20",
+    "bookNumber": 20,
+    "test": 3,
+    "part": 2,
+    "kinds": [
+      "choice"
+    ],
+    "firstQuestion": 11,
+    "lastQuestion": 16,
+    "availability": "available"
+  },
+  {
+    "id": "cam20-t3-p2-q17-20",
+    "bookId": "cam20",
+    "bookNumber": 20,
+    "test": 3,
+    "part": 2,
+    "kinds": [
+      "map"
+    ],
+    "firstQuestion": 17,
+    "lastQuestion": 20,
+    "availability": "available"
+  },
+  {
+    "id": "cam20-t3-p3-q21-26",
+    "bookId": "cam20",
+    "bookNumber": 20,
+    "test": 3,
+    "part": 3,
+    "kinds": [
+      "choice"
+    ],
+    "firstQuestion": 21,
+    "lastQuestion": 26,
+    "availability": "available"
+  },
+  {
+    "id": "cam20-t3-p3-q27-30",
+    "bookId": "cam20",
+    "bookNumber": 20,
+    "test": 3,
+    "part": 3,
+    "kinds": [
+      "matching"
+    ],
+    "firstQuestion": 27,
+    "lastQuestion": 30,
+    "availability": "available"
+  },
+  {
+    "id": "cam20-t3-p4-q31-40",
+    "bookId": "cam20",
+    "bookNumber": 20,
+    "test": 3,
+    "part": 4,
+    "kinds": [
+      "completion"
+    ],
+    "firstQuestion": 31,
+    "lastQuestion": 40,
+    "availability": "available"
+  },
+  {
+    "id": "cam20-t4-p1-q1-10",
+    "bookId": "cam20",
+    "bookNumber": 20,
+    "test": 4,
+    "part": 1,
+    "kinds": [
+      "completion"
+    ],
+    "firstQuestion": 1,
+    "lastQuestion": 10,
+    "availability": "available"
+  },
+  {
+    "id": "cam20-t4-p2-q11-14",
+    "bookId": "cam20",
+    "bookNumber": 20,
+    "test": 4,
+    "part": 2,
+    "kinds": [
+      "choice"
+    ],
+    "firstQuestion": 11,
+    "lastQuestion": 14,
+    "availability": "available"
+  },
+  {
+    "id": "cam20-t4-p2-q15-20",
+    "bookId": "cam20",
+    "bookNumber": 20,
+    "test": 4,
+    "part": 2,
+    "kinds": [
+      "matching"
+    ],
+    "firstQuestion": 15,
+    "lastQuestion": 20,
+    "availability": "available"
+  },
+  {
+    "id": "cam20-t4-p3-q21-30",
+    "bookId": "cam20",
+    "bookNumber": 20,
+    "test": 4,
+    "part": 3,
+    "kinds": [
+      "choice"
+    ],
+    "firstQuestion": 21,
+    "lastQuestion": 30,
+    "availability": "available"
+  },
+  {
+    "id": "cam20-t4-p4-q31-40",
+    "bookId": "cam20",
+    "bookNumber": 20,
+    "test": 4,
+    "part": 4,
+    "kinds": [
+      "completion"
+    ],
+    "firstQuestion": 31,
+    "lastQuestion": 40,
+    "availability": "available"
+  },
+  {
+    "id": "cam19-t1-p1-q1-10",
+    "bookId": "cam19",
+    "bookNumber": 19,
+    "test": 1,
+    "part": 1,
+    "kinds": [
+      "completion"
+    ],
+    "firstQuestion": 1,
+    "lastQuestion": 10,
+    "availability": "available"
+  },
+  {
+    "id": "cam19-t1-p2-q11-15",
+    "bookId": "cam19",
+    "bookNumber": 19,
+    "test": 1,
+    "part": 2,
+    "kinds": [
+      "choice"
+    ],
+    "firstQuestion": 11,
+    "lastQuestion": 15,
+    "availability": "available"
+  },
+  {
+    "id": "cam19-t1-p2-q16-20",
+    "bookId": "cam19",
+    "bookNumber": 19,
+    "test": 1,
+    "part": 2,
+    "kinds": [
+      "map"
+    ],
+    "firstQuestion": 16,
+    "lastQuestion": 20,
+    "availability": "available"
+  },
+  {
+    "id": "cam19-t1-p3-q21-24",
+    "bookId": "cam19",
+    "bookNumber": 19,
+    "test": 1,
+    "part": 3,
+    "kinds": [
+      "choice"
+    ],
+    "firstQuestion": 21,
+    "lastQuestion": 24,
+    "availability": "available"
+  },
+  {
+    "id": "cam19-t1-p3-q25-30",
+    "bookId": "cam19",
+    "bookNumber": 19,
+    "test": 1,
+    "part": 3,
+    "kinds": [
+      "matching"
+    ],
+    "firstQuestion": 25,
+    "lastQuestion": 30,
+    "availability": "available"
+  },
+  {
+    "id": "cam19-t1-p4-q31-40",
+    "bookId": "cam19",
+    "bookNumber": 19,
+    "test": 1,
+    "part": 4,
+    "kinds": [
+      "completion"
+    ],
+    "firstQuestion": 31,
+    "lastQuestion": 40,
+    "availability": "available"
+  },
+  {
+    "id": "cam19-t2-p1-q1-10",
+    "bookId": "cam19",
+    "bookNumber": 19,
+    "test": 2,
+    "part": 1,
+    "kinds": [
+      "completion"
+    ],
+    "firstQuestion": 1,
+    "lastQuestion": 10,
+    "availability": "available"
+  },
+  {
+    "id": "cam19-t2-p2-q11-20",
+    "bookId": "cam19",
+    "bookNumber": 19,
+    "test": 2,
+    "part": 2,
+    "kinds": [
+      "choice"
+    ],
+    "firstQuestion": 11,
+    "lastQuestion": 20,
+    "availability": "available"
+  },
+  {
+    "id": "cam19-t2-p3-q21-24",
+    "bookId": "cam19",
+    "bookNumber": 19,
+    "test": 2,
+    "part": 3,
+    "kinds": [
+      "choice"
+    ],
+    "firstQuestion": 21,
+    "lastQuestion": 24,
+    "availability": "available"
+  },
+  {
+    "id": "cam19-t2-p3-q25-28",
+    "bookId": "cam19",
+    "bookNumber": 19,
+    "test": 2,
+    "part": 3,
+    "kinds": [
+      "matching"
+    ],
+    "firstQuestion": 25,
+    "lastQuestion": 28,
+    "availability": "available"
+  },
+  {
+    "id": "cam19-t2-p3-q29-30",
+    "bookId": "cam19",
+    "bookNumber": 19,
+    "test": 2,
+    "part": 3,
+    "kinds": [
+      "choice"
+    ],
+    "firstQuestion": 29,
+    "lastQuestion": 30,
+    "availability": "available"
+  },
+  {
+    "id": "cam19-t2-p4-q31-40",
+    "bookId": "cam19",
+    "bookNumber": 19,
+    "test": 2,
+    "part": 4,
+    "kinds": [
+      "completion"
+    ],
+    "firstQuestion": 31,
+    "lastQuestion": 40,
+    "availability": "available"
+  },
+  {
+    "id": "cam19-t3-p1-q1-10",
+    "bookId": "cam19",
+    "bookNumber": 19,
+    "test": 3,
+    "part": 1,
+    "kinds": [
+      "completion"
+    ],
+    "firstQuestion": 1,
+    "lastQuestion": 10,
+    "availability": "available"
+  },
+  {
+    "id": "cam19-t3-p2-q11-16",
+    "bookId": "cam19",
+    "bookNumber": 19,
+    "test": 3,
+    "part": 2,
+    "kinds": [
+      "matching"
+    ],
+    "firstQuestion": 11,
+    "lastQuestion": 16,
+    "availability": "available"
+  },
+  {
+    "id": "cam19-t3-p2-q17-20",
+    "bookId": "cam19",
+    "bookNumber": 19,
+    "test": 3,
+    "part": 2,
+    "kinds": [
+      "choice"
+    ],
+    "firstQuestion": 17,
+    "lastQuestion": 20,
+    "availability": "available"
+  },
+  {
+    "id": "cam19-t3-p3-q21-25",
+    "bookId": "cam19",
+    "bookNumber": 19,
+    "test": 3,
+    "part": 3,
+    "kinds": [
+      "choice"
+    ],
+    "firstQuestion": 21,
+    "lastQuestion": 25,
+    "availability": "available"
+  },
+  {
+    "id": "cam19-t3-p3-q26-30",
+    "bookId": "cam19",
+    "bookNumber": 19,
+    "test": 3,
+    "part": 3,
+    "kinds": [
+      "matching"
+    ],
+    "firstQuestion": 26,
+    "lastQuestion": 30,
+    "availability": "available"
+  },
+  {
+    "id": "cam19-t3-p4-q31-40",
+    "bookId": "cam19",
+    "bookNumber": 19,
+    "test": 3,
+    "part": 4,
+    "kinds": [
+      "completion"
+    ],
+    "firstQuestion": 31,
+    "lastQuestion": 40,
+    "availability": "available"
+  },
+  {
+    "id": "cam19-t4-p1-q1-10",
+    "bookId": "cam19",
+    "bookNumber": 19,
+    "test": 4,
+    "part": 1,
+    "kinds": [
+      "completion"
+    ],
+    "firstQuestion": 1,
+    "lastQuestion": 10,
+    "availability": "available"
+  },
+  {
+    "id": "cam19-t4-p2-q11-14",
+    "bookId": "cam19",
+    "bookNumber": 19,
+    "test": 4,
+    "part": 2,
+    "kinds": [
+      "choice"
+    ],
+    "firstQuestion": 11,
+    "lastQuestion": 14,
+    "availability": "available"
+  },
+  {
+    "id": "cam19-t4-p2-q15-18",
+    "bookId": "cam19",
+    "bookNumber": 19,
+    "test": 4,
+    "part": 2,
+    "kinds": [
+      "matching"
+    ],
+    "firstQuestion": 15,
+    "lastQuestion": 18,
+    "availability": "available"
+  },
+  {
+    "id": "cam19-t4-p2-q19-20",
+    "bookId": "cam19",
+    "bookNumber": 19,
+    "test": 4,
+    "part": 2,
+    "kinds": [
+      "choice"
+    ],
+    "firstQuestion": 19,
+    "lastQuestion": 20,
+    "availability": "available"
+  },
+  {
+    "id": "cam19-t4-p3-q21-25",
+    "bookId": "cam19",
+    "bookNumber": 19,
+    "test": 4,
+    "part": 3,
+    "kinds": [
+      "choice"
+    ],
+    "firstQuestion": 21,
+    "lastQuestion": 25,
+    "availability": "available"
+  },
+  {
+    "id": "cam19-t4-p3-q26-30",
+    "bookId": "cam19",
+    "bookNumber": 19,
+    "test": 4,
+    "part": 3,
+    "kinds": [
+      "matching"
+    ],
+    "firstQuestion": 26,
+    "lastQuestion": 30,
+    "availability": "available"
+  },
+  {
+    "id": "cam19-t4-p4-q31-40",
+    "bookId": "cam19",
+    "bookNumber": 19,
+    "test": 4,
+    "part": 4,
+    "kinds": [
+      "completion"
+    ],
+    "firstQuestion": 31,
+    "lastQuestion": 40,
+    "availability": "available"
+  },
+  {
+    "id": "cam18-t1-p1-q1-10",
+    "bookId": "cam18",
+    "bookNumber": 18,
+    "test": 1,
+    "part": 1,
+    "kinds": [
+      "completion"
+    ],
+    "firstQuestion": 1,
+    "lastQuestion": 10,
+    "availability": "available"
+  },
+  {
+    "id": "cam18-t1-p2-q11-15",
+    "bookId": "cam18",
+    "bookNumber": 18,
+    "test": 1,
+    "part": 2,
+    "kinds": [
+      "choice"
+    ],
+    "firstQuestion": 11,
+    "lastQuestion": 15,
+    "availability": "available"
+  },
+  {
+    "id": "cam18-t1-p2-q16-20",
+    "bookId": "cam18",
+    "bookNumber": 18,
+    "test": 1,
+    "part": 2,
+    "kinds": [
+      "matching"
+    ],
+    "firstQuestion": 16,
+    "lastQuestion": 20,
+    "availability": "available"
+  },
+  {
+    "id": "cam18-t1-p3-q21-30",
+    "bookId": "cam18",
+    "bookNumber": 18,
+    "test": 1,
+    "part": 3,
+    "kinds": [
+      "choice"
+    ],
+    "firstQuestion": 21,
+    "lastQuestion": 30,
+    "availability": "available"
+  },
+  {
+    "id": "cam18-t1-p4-q31-40",
+    "bookId": "cam18",
+    "bookNumber": 18,
+    "test": 1,
+    "part": 4,
+    "kinds": [
+      "completion"
+    ],
+    "firstQuestion": 31,
+    "lastQuestion": 40,
+    "availability": "available"
+  },
+  {
+    "id": "cam18-t2-p1-q1-10",
+    "bookId": "cam18",
+    "bookNumber": 18,
+    "test": 2,
+    "part": 1,
+    "kinds": [
+      "completion"
+    ],
+    "firstQuestion": 1,
+    "lastQuestion": 10,
+    "availability": "available"
+  },
+  {
+    "id": "cam18-t2-p2-q11-14",
+    "bookId": "cam18",
+    "bookNumber": 18,
+    "test": 2,
+    "part": 2,
+    "kinds": [
+      "choice"
+    ],
+    "firstQuestion": 11,
+    "lastQuestion": 14,
+    "availability": "available"
+  },
+  {
+    "id": "cam18-t2-p2-q15-20",
+    "bookId": "cam18",
+    "bookNumber": 18,
+    "test": 2,
+    "part": 2,
+    "kinds": [
+      "map"
+    ],
+    "firstQuestion": 15,
+    "lastQuestion": 20,
+    "availability": "available"
+  },
+  {
+    "id": "cam18-t2-p3-q21-26",
+    "bookId": "cam18",
+    "bookNumber": 18,
+    "test": 2,
+    "part": 3,
+    "kinds": [
+      "choice"
+    ],
+    "firstQuestion": 21,
+    "lastQuestion": 26,
+    "availability": "available"
+  },
+  {
+    "id": "cam18-t2-p3-q27-30",
+    "bookId": "cam18",
+    "bookNumber": 18,
+    "test": 2,
+    "part": 3,
+    "kinds": [
+      "matching"
+    ],
+    "firstQuestion": 27,
+    "lastQuestion": 30,
+    "availability": "available"
+  },
+  {
+    "id": "cam18-t2-p4-q31-40",
+    "bookId": "cam18",
+    "bookNumber": 18,
+    "test": 2,
+    "part": 4,
+    "kinds": [
+      "completion"
+    ],
+    "firstQuestion": 31,
+    "lastQuestion": 40,
+    "availability": "available"
+  },
+  {
+    "id": "cam18-t3-p1-q1-10",
+    "bookId": "cam18",
+    "bookNumber": 18,
+    "test": 3,
+    "part": 1,
+    "kinds": [
+      "completion"
+    ],
+    "firstQuestion": 1,
+    "lastQuestion": 10,
+    "availability": "available"
+  },
+  {
+    "id": "cam18-t3-p2-q11-20",
+    "bookId": "cam18",
+    "bookNumber": 18,
+    "test": 3,
+    "part": 2,
+    "kinds": [
+      "choice"
+    ],
+    "firstQuestion": 11,
+    "lastQuestion": 20,
+    "availability": "available"
+  },
+  {
+    "id": "cam18-t3-p3-q21-24",
+    "bookId": "cam18",
+    "bookNumber": 18,
+    "test": 3,
+    "part": 3,
+    "kinds": [
+      "choice"
+    ],
+    "firstQuestion": 21,
+    "lastQuestion": 24,
+    "availability": "available"
+  },
+  {
+    "id": "cam18-t3-p3-q25-30",
+    "bookId": "cam18",
+    "bookNumber": 18,
+    "test": 3,
+    "part": 3,
+    "kinds": [
+      "matching"
+    ],
+    "firstQuestion": 25,
+    "lastQuestion": 30,
+    "availability": "available"
+  },
+  {
+    "id": "cam18-t3-p4-q31-40",
+    "bookId": "cam18",
+    "bookNumber": 18,
+    "test": 3,
+    "part": 4,
+    "kinds": [
+      "completion"
+    ],
+    "firstQuestion": 31,
+    "lastQuestion": 40,
+    "availability": "available"
+  },
+  {
+    "id": "cam18-t4-p1-q1-10",
+    "bookId": "cam18",
+    "bookNumber": 18,
+    "test": 4,
+    "part": 1,
+    "kinds": [
+      "completion"
+    ],
+    "firstQuestion": 1,
+    "lastQuestion": 10,
+    "availability": "available"
+  },
+  {
+    "id": "cam18-t4-p2-q11-14",
+    "bookId": "cam18",
+    "bookNumber": 18,
+    "test": 4,
+    "part": 2,
+    "kinds": [
+      "choice"
+    ],
+    "firstQuestion": 11,
+    "lastQuestion": 14,
+    "availability": "available"
+  },
+  {
+    "id": "cam18-t4-p2-q15-20",
+    "bookId": "cam18",
+    "bookNumber": 18,
+    "test": 4,
+    "part": 2,
+    "kinds": [
+      "matching"
+    ],
+    "firstQuestion": 15,
+    "lastQuestion": 20,
+    "availability": "available"
+  },
+  {
+    "id": "cam18-t4-p3-q21-22",
+    "bookId": "cam18",
+    "bookNumber": 18,
+    "test": 4,
+    "part": 3,
+    "kinds": [
+      "choice"
+    ],
+    "firstQuestion": 21,
+    "lastQuestion": 22,
+    "availability": "available"
+  },
+  {
+    "id": "cam18-t4-p3-q23-27",
+    "bookId": "cam18",
+    "bookNumber": 18,
+    "test": 4,
+    "part": 3,
+    "kinds": [
+      "matching"
+    ],
+    "firstQuestion": 23,
+    "lastQuestion": 27,
+    "availability": "available"
+  },
+  {
+    "id": "cam18-t4-p3-q28-30",
+    "bookId": "cam18",
+    "bookNumber": 18,
+    "test": 4,
+    "part": 3,
+    "kinds": [
+      "choice"
+    ],
+    "firstQuestion": 28,
+    "lastQuestion": 30,
+    "availability": "available"
+  },
+  {
+    "id": "cam18-t4-p4-q31-40",
+    "bookId": "cam18",
+    "bookNumber": 18,
+    "test": 4,
+    "part": 4,
+    "kinds": [
+      "completion"
+    ],
+    "firstQuestion": 31,
+    "lastQuestion": 40,
+    "availability": "available"
+  },
+  {
+    "id": "cam17-t1-p1-q1-10",
+    "bookId": "cam17",
+    "bookNumber": 17,
+    "test": 1,
+    "part": 1,
+    "kinds": [
+      "completion"
+    ],
+    "firstQuestion": 1,
+    "lastQuestion": 10,
+    "availability": "available"
+  },
+  {
+    "id": "cam17-t1-p2-q11-20",
+    "bookId": "cam17",
+    "bookNumber": 17,
+    "test": 1,
+    "part": 2,
+    "kinds": [
+      "choice"
+    ],
+    "firstQuestion": 11,
+    "lastQuestion": 20,
+    "availability": "available"
+  },
+  {
+    "id": "cam17-t1-p3-q21-26",
+    "bookId": "cam17",
+    "bookNumber": 17,
+    "test": 1,
+    "part": 3,
+    "kinds": [
+      "choice"
+    ],
+    "firstQuestion": 21,
+    "lastQuestion": 26,
+    "availability": "available"
+  },
+  {
+    "id": "cam17-t1-p3-q27-30",
+    "bookId": "cam17",
+    "bookNumber": 17,
+    "test": 1,
+    "part": 3,
+    "kinds": [
+      "matching"
+    ],
+    "firstQuestion": 27,
+    "lastQuestion": 30,
+    "availability": "available"
+  },
+  {
+    "id": "cam17-t1-p4-q31-40",
+    "bookId": "cam17",
+    "bookNumber": 17,
+    "test": 1,
+    "part": 4,
+    "kinds": [
+      "completion"
+    ],
+    "firstQuestion": 31,
+    "lastQuestion": 40,
+    "availability": "available"
+  },
+  {
+    "id": "cam17-t2-p1-q1-10",
+    "bookId": "cam17",
+    "bookNumber": 17,
+    "test": 2,
+    "part": 1,
+    "kinds": [
+      "completion"
+    ],
+    "firstQuestion": 1,
+    "lastQuestion": 10,
+    "availability": "available"
+  },
+  {
+    "id": "cam17-t2-p2-q11-14",
+    "bookId": "cam17",
+    "bookNumber": 17,
+    "test": 2,
+    "part": 2,
+    "kinds": [
+      "choice"
+    ],
+    "firstQuestion": 11,
+    "lastQuestion": 14,
+    "availability": "available"
+  },
+  {
+    "id": "cam17-t2-p2-q15-20",
+    "bookId": "cam17",
+    "bookNumber": 17,
+    "test": 2,
+    "part": 2,
+    "kinds": [
+      "matching"
+    ],
+    "firstQuestion": 15,
+    "lastQuestion": 20,
+    "availability": "available"
+  },
+  {
+    "id": "cam17-t2-p3-q21-22",
+    "bookId": "cam17",
+    "bookNumber": 17,
+    "test": 2,
+    "part": 3,
+    "kinds": [
+      "choice"
+    ],
+    "firstQuestion": 21,
+    "lastQuestion": 22,
+    "availability": "available"
+  },
+  {
+    "id": "cam17-t2-p3-q23-27",
+    "bookId": "cam17",
+    "bookNumber": 17,
+    "test": 2,
+    "part": 3,
+    "kinds": [
+      "matching"
+    ],
+    "firstQuestion": 23,
+    "lastQuestion": 27,
+    "availability": "available"
+  },
+  {
+    "id": "cam17-t2-p3-q28-30",
+    "bookId": "cam17",
+    "bookNumber": 17,
+    "test": 2,
+    "part": 3,
+    "kinds": [
+      "choice"
+    ],
+    "firstQuestion": 28,
+    "lastQuestion": 30,
+    "availability": "available"
+  },
+  {
+    "id": "cam17-t2-p4-q31-40",
+    "bookId": "cam17",
+    "bookNumber": 17,
+    "test": 2,
+    "part": 4,
+    "kinds": [
+      "completion"
+    ],
+    "firstQuestion": 31,
+    "lastQuestion": 40,
+    "availability": "available"
+  },
+  {
+    "id": "cam17-t3-p1-q1-10",
+    "bookId": "cam17",
+    "bookNumber": 17,
+    "test": 3,
+    "part": 1,
+    "kinds": [
+      "completion"
+    ],
+    "firstQuestion": 1,
+    "lastQuestion": 10,
+    "availability": "available"
+  },
+  {
+    "id": "cam17-t3-p2-q11-15",
+    "bookId": "cam17",
+    "bookNumber": 17,
+    "test": 3,
+    "part": 2,
+    "kinds": [
+      "choice"
+    ],
+    "firstQuestion": 11,
+    "lastQuestion": 15,
+    "availability": "available"
+  },
+  {
+    "id": "cam17-t3-p2-q16-20",
+    "bookId": "cam17",
+    "bookNumber": 17,
+    "test": 3,
+    "part": 2,
+    "kinds": [
+      "matching"
+    ],
+    "firstQuestion": 16,
+    "lastQuestion": 20,
+    "availability": "available"
+  },
+  {
+    "id": "cam17-t3-p3-q21-24",
+    "bookId": "cam17",
+    "bookNumber": 17,
+    "test": 3,
+    "part": 3,
+    "kinds": [
+      "choice"
+    ],
+    "firstQuestion": 21,
+    "lastQuestion": 24,
+    "availability": "available"
+  },
+  {
+    "id": "cam17-t3-p3-q25-30",
+    "bookId": "cam17",
+    "bookNumber": 17,
+    "test": 3,
+    "part": 3,
+    "kinds": [
+      "matching"
+    ],
+    "firstQuestion": 25,
+    "lastQuestion": 30,
+    "availability": "available"
+  },
+  {
+    "id": "cam17-t3-p4-q31-40",
+    "bookId": "cam17",
+    "bookNumber": 17,
+    "test": 3,
+    "part": 4,
+    "kinds": [
+      "completion"
+    ],
+    "firstQuestion": 31,
+    "lastQuestion": 40,
+    "availability": "available"
+  },
+  {
+    "id": "cam17-t4-p1-q1-10",
+    "bookId": "cam17",
+    "bookNumber": 17,
+    "test": 4,
+    "part": 1,
+    "kinds": [
+      "completion"
+    ],
+    "firstQuestion": 1,
+    "lastQuestion": 10,
+    "availability": "available"
+  },
+  {
+    "id": "cam17-t4-p2-q11-14",
+    "bookId": "cam17",
+    "bookNumber": 17,
+    "test": 4,
+    "part": 2,
+    "kinds": [
+      "choice"
+    ],
+    "firstQuestion": 11,
+    "lastQuestion": 14,
+    "availability": "available"
+  },
+  {
+    "id": "cam17-t4-p2-q15-20",
+    "bookId": "cam17",
+    "bookNumber": 17,
+    "test": 4,
+    "part": 2,
+    "kinds": [
+      "matching"
+    ],
+    "firstQuestion": 15,
+    "lastQuestion": 20,
+    "availability": "available"
+  },
+  {
+    "id": "cam17-t4-p3-q21-24",
+    "bookId": "cam17",
+    "bookNumber": 17,
+    "test": 4,
+    "part": 3,
+    "kinds": [
+      "choice"
+    ],
+    "firstQuestion": 21,
+    "lastQuestion": 24,
+    "availability": "available"
+  },
+  {
+    "id": "cam17-t4-p3-q25-30",
+    "bookId": "cam17",
+    "bookNumber": 17,
+    "test": 4,
+    "part": 3,
+    "kinds": [
+      "matching"
+    ],
+    "firstQuestion": 25,
+    "lastQuestion": 30,
+    "availability": "available"
+  },
+  {
+    "id": "cam17-t4-p4-q31-40",
+    "bookId": "cam17",
+    "bookNumber": 17,
+    "test": 4,
+    "part": 4,
+    "kinds": [
+      "completion"
+    ],
+    "firstQuestion": 31,
+    "lastQuestion": 40,
+    "availability": "available"
+  },
+  {
+    "id": "cam16-t1-p1-q1-10",
+    "bookId": "cam16",
+    "bookNumber": 16,
+    "test": 1,
+    "part": 1,
+    "kinds": [
+      "completion"
+    ],
+    "firstQuestion": 1,
+    "lastQuestion": 10,
+    "availability": "available"
+  },
+  {
+    "id": "cam16-t1-p2-q11-14",
+    "bookId": "cam16",
+    "bookNumber": 16,
+    "test": 1,
+    "part": 2,
+    "kinds": [
+      "choice"
+    ],
+    "firstQuestion": 11,
+    "lastQuestion": 14,
+    "availability": "available"
+  },
+  {
+    "id": "cam16-t1-p2-q15-20",
+    "bookId": "cam16",
+    "bookNumber": 16,
+    "test": 1,
+    "part": 2,
+    "kinds": [
+      "map"
+    ],
+    "firstQuestion": 15,
+    "lastQuestion": 20,
+    "availability": "available"
+  },
+  {
+    "id": "cam16-t1-p3-q21-24",
+    "bookId": "cam16",
+    "bookNumber": 16,
+    "test": 1,
+    "part": 3,
+    "kinds": [
+      "choice"
+    ],
+    "firstQuestion": 21,
+    "lastQuestion": 24,
+    "availability": "available"
+  },
+  {
+    "id": "cam16-t1-p3-q25-30",
+    "bookId": "cam16",
+    "bookNumber": 16,
+    "test": 1,
+    "part": 3,
+    "kinds": [
+      "matching"
+    ],
+    "firstQuestion": 25,
+    "lastQuestion": 30,
+    "availability": "available"
+  },
+  {
+    "id": "cam16-t1-p4-q31-40",
+    "bookId": "cam16",
+    "bookNumber": 16,
+    "test": 1,
+    "part": 4,
+    "kinds": [
+      "completion"
+    ],
+    "firstQuestion": 31,
+    "lastQuestion": 40,
+    "availability": "available"
+  },
+  {
+    "id": "cam16-t2-p1-q1-10",
+    "bookId": "cam16",
+    "bookNumber": 16,
+    "test": 2,
+    "part": 1,
+    "kinds": [
+      "completion"
+    ],
+    "firstQuestion": 1,
+    "lastQuestion": 10,
+    "availability": "available"
+  },
+  {
+    "id": "cam16-t2-p2-q11-15",
+    "bookId": "cam16",
+    "bookNumber": 16,
+    "test": 2,
+    "part": 2,
+    "kinds": [
+      "choice"
+    ],
+    "firstQuestion": 11,
+    "lastQuestion": 15,
+    "availability": "available"
+  },
+  {
+    "id": "cam16-t2-p2-q16-18",
+    "bookId": "cam16",
+    "bookNumber": 16,
+    "test": 2,
+    "part": 2,
+    "kinds": [
+      "matching"
+    ],
+    "firstQuestion": 16,
+    "lastQuestion": 18,
+    "availability": "available"
+  },
+  {
+    "id": "cam16-t2-p2-q19-20",
+    "bookId": "cam16",
+    "bookNumber": 16,
+    "test": 2,
+    "part": 2,
+    "kinds": [
+      "choice"
+    ],
+    "firstQuestion": 19,
+    "lastQuestion": 20,
+    "availability": "available"
+  },
+  {
+    "id": "cam16-t2-p3-q21-30",
+    "bookId": "cam16",
+    "bookNumber": 16,
+    "test": 2,
+    "part": 3,
+    "kinds": [
+      "completion",
+      "choice"
+    ],
+    "firstQuestion": 21,
+    "lastQuestion": 30,
+    "availability": "available"
+  },
+  {
+    "id": "cam16-t2-p4-q31-40",
+    "bookId": "cam16",
+    "bookNumber": 16,
+    "test": 2,
+    "part": 4,
+    "kinds": [
+      "completion"
+    ],
+    "firstQuestion": 31,
+    "lastQuestion": 40,
+    "availability": "available"
+  },
+  {
+    "id": "cam16-t3-p1-q1-10",
+    "bookId": "cam16",
+    "bookNumber": 16,
+    "test": 3,
+    "part": 1,
+    "kinds": [
+      "completion"
+    ],
+    "firstQuestion": 1,
+    "lastQuestion": 10,
+    "availability": "available"
+  },
+  {
+    "id": "cam16-t3-p2-q11-14",
+    "bookId": "cam16",
+    "bookNumber": 16,
+    "test": 3,
+    "part": 2,
+    "kinds": [
+      "choice"
+    ],
+    "firstQuestion": 11,
+    "lastQuestion": 14,
+    "availability": "available"
+  },
+  {
+    "id": "cam16-t3-p2-q15-20",
+    "bookId": "cam16",
+    "bookNumber": 16,
+    "test": 3,
+    "part": 2,
+    "kinds": [
+      "matching"
+    ],
+    "firstQuestion": 15,
+    "lastQuestion": 20,
+    "availability": "available"
+  },
+  {
+    "id": "cam16-t3-p3-q21-30",
+    "bookId": "cam16",
+    "bookNumber": 16,
+    "test": 3,
+    "part": 3,
+    "kinds": [
+      "choice"
+    ],
+    "firstQuestion": 21,
+    "lastQuestion": 30,
+    "availability": "available"
+  },
+  {
+    "id": "cam16-t3-p4-q31-40",
+    "bookId": "cam16",
+    "bookNumber": 16,
+    "test": 3,
+    "part": 4,
+    "kinds": [
+      "completion"
+    ],
+    "firstQuestion": 31,
+    "lastQuestion": 40,
+    "availability": "available"
+  },
+  {
+    "id": "cam16-t4-p1-q1-10",
+    "bookId": "cam16",
+    "bookNumber": 16,
+    "test": 4,
+    "part": 1,
+    "kinds": [
+      "completion"
+    ],
+    "firstQuestion": 1,
+    "lastQuestion": 10,
+    "availability": "available"
+  },
+  {
+    "id": "cam16-t4-p2-q11-14",
+    "bookId": "cam16",
+    "bookNumber": 16,
+    "test": 4,
+    "part": 2,
+    "kinds": [
+      "choice"
+    ],
+    "firstQuestion": 11,
+    "lastQuestion": 14,
+    "availability": "available"
+  },
+  {
+    "id": "cam16-t4-p2-q15-20",
+    "bookId": "cam16",
+    "bookNumber": 16,
+    "test": 4,
+    "part": 2,
+    "kinds": [
+      "map"
+    ],
+    "firstQuestion": 15,
+    "lastQuestion": 20,
+    "availability": "available"
+  },
+  {
+    "id": "cam16-t4-p3-q21-24",
+    "bookId": "cam16",
+    "bookNumber": 16,
+    "test": 4,
+    "part": 3,
+    "kinds": [
+      "choice"
+    ],
+    "firstQuestion": 21,
+    "lastQuestion": 24,
+    "availability": "available"
+  },
+  {
+    "id": "cam16-t4-p3-q25-30",
+    "bookId": "cam16",
+    "bookNumber": 16,
+    "test": 4,
+    "part": 3,
+    "kinds": [
+      "matching"
+    ],
+    "firstQuestion": 25,
+    "lastQuestion": 30,
+    "availability": "available"
+  },
+  {
+    "id": "cam16-t4-p4-q31-40",
+    "bookId": "cam16",
+    "bookNumber": 16,
+    "test": 4,
+    "part": 4,
+    "kinds": [
+      "completion"
+    ],
+    "firstQuestion": 31,
+    "lastQuestion": 40,
+    "availability": "available"
+  },
+  {
+    "id": "cet4y202606-t1-p1-q1-7",
+    "bookId": "cet4y202606",
+    "bookNumber": 202606,
+    "exam": "cet4",
+    "year": 2026,
+    "month": 6,
+    "variant": 1,
+    "materialType": "news",
+    "test": 1,
+    "part": 1,
+    "firstQuestion": 1,
+    "lastQuestion": 7,
+    "kinds": [
+      "choice"
+    ],
+    "availability": "available"
+  },
+  {
+    "id": "cet4y202606-t1-p2-q8-15",
+    "bookId": "cet4y202606",
+    "bookNumber": 202606,
+    "exam": "cet4",
+    "year": 2026,
+    "month": 6,
+    "variant": 1,
+    "materialType": "conversation",
+    "test": 1,
+    "part": 2,
+    "firstQuestion": 8,
+    "lastQuestion": 15,
+    "kinds": [
+      "choice"
+    ],
+    "availability": "available"
+  },
+  {
+    "id": "cet4y202606-t1-p3-q16-25",
+    "bookId": "cet4y202606",
+    "bookNumber": 202606,
+    "exam": "cet4",
+    "year": 2026,
+    "month": 6,
+    "variant": 1,
+    "materialType": "passage",
+    "test": 1,
+    "part": 3,
+    "firstQuestion": 16,
+    "lastQuestion": 25,
+    "kinds": [
+      "choice"
+    ],
+    "availability": "available"
+  },
+  {
+    "id": "cet4y202606-t2-p1-q1-7",
+    "bookId": "cet4y202606",
+    "bookNumber": 202606,
+    "exam": "cet4",
+    "year": 2026,
+    "month": 6,
+    "variant": 2,
+    "materialType": "news",
+    "test": 2,
+    "part": 1,
+    "firstQuestion": 1,
+    "lastQuestion": 7,
+    "kinds": [
+      "choice"
+    ],
+    "availability": "available"
+  },
+  {
+    "id": "cet4y202606-t2-p2-q8-15",
+    "bookId": "cet4y202606",
+    "bookNumber": 202606,
+    "exam": "cet4",
+    "year": 2026,
+    "month": 6,
+    "variant": 2,
+    "materialType": "conversation",
+    "test": 2,
+    "part": 2,
+    "firstQuestion": 8,
+    "lastQuestion": 15,
+    "kinds": [
+      "choice"
+    ],
+    "availability": "available"
+  },
+  {
+    "id": "cet4y202606-t2-p3-q16-25",
+    "bookId": "cet4y202606",
+    "bookNumber": 202606,
+    "exam": "cet4",
+    "year": 2026,
+    "month": 6,
+    "variant": 2,
+    "materialType": "passage",
+    "test": 2,
+    "part": 3,
+    "firstQuestion": 16,
+    "lastQuestion": 25,
+    "kinds": [
+      "choice"
+    ],
+    "availability": "available"
+  },
+  {
+    "id": "cet4y202512-t1-p1-q1-7",
+    "bookId": "cet4y202512",
+    "bookNumber": 202512,
+    "exam": "cet4",
+    "year": 2025,
+    "month": 12,
+    "variant": 1,
+    "materialType": "news",
+    "test": 1,
+    "part": 1,
+    "firstQuestion": 1,
+    "lastQuestion": 7,
+    "kinds": [
+      "choice"
+    ],
+    "availability": "available"
+  },
+  {
+    "id": "cet4y202512-t1-p2-q8-15",
+    "bookId": "cet4y202512",
+    "bookNumber": 202512,
+    "exam": "cet4",
+    "year": 2025,
+    "month": 12,
+    "variant": 1,
+    "materialType": "conversation",
+    "test": 1,
+    "part": 2,
+    "firstQuestion": 8,
+    "lastQuestion": 15,
+    "kinds": [
+      "choice"
+    ],
+    "availability": "available"
+  },
+  {
+    "id": "cet4y202512-t1-p3-q16-25",
+    "bookId": "cet4y202512",
+    "bookNumber": 202512,
+    "exam": "cet4",
+    "year": 2025,
+    "month": 12,
+    "variant": 1,
+    "materialType": "passage",
+    "test": 1,
+    "part": 3,
+    "firstQuestion": 16,
+    "lastQuestion": 25,
+    "kinds": [
+      "choice"
+    ],
+    "availability": "available"
+  },
+  {
+    "id": "cet4y202512-t2-p1-q1-7",
+    "bookId": "cet4y202512",
+    "bookNumber": 202512,
+    "exam": "cet4",
+    "year": 2025,
+    "month": 12,
+    "variant": 2,
+    "materialType": "news",
+    "test": 2,
+    "part": 1,
+    "firstQuestion": 1,
+    "lastQuestion": 7,
+    "kinds": [
+      "choice"
+    ],
+    "availability": "available"
+  },
+  {
+    "id": "cet4y202512-t2-p2-q8-15",
+    "bookId": "cet4y202512",
+    "bookNumber": 202512,
+    "exam": "cet4",
+    "year": 2025,
+    "month": 12,
+    "variant": 2,
+    "materialType": "conversation",
+    "test": 2,
+    "part": 2,
+    "firstQuestion": 8,
+    "lastQuestion": 15,
+    "kinds": [
+      "choice"
+    ],
+    "availability": "available"
+  },
+  {
+    "id": "cet4y202512-t2-p3-q16-25",
+    "bookId": "cet4y202512",
+    "bookNumber": 202512,
+    "exam": "cet4",
+    "year": 2025,
+    "month": 12,
+    "variant": 2,
+    "materialType": "passage",
+    "test": 2,
+    "part": 3,
+    "firstQuestion": 16,
+    "lastQuestion": 25,
+    "kinds": [
+      "choice"
+    ],
+    "availability": "available"
+  },
+  {
+    "id": "cet4y202506-t1-p1-q1-7",
+    "bookId": "cet4y202506",
+    "bookNumber": 202506,
+    "exam": "cet4",
+    "year": 2025,
+    "month": 6,
+    "variant": 1,
+    "materialType": "news",
+    "test": 1,
+    "part": 1,
+    "firstQuestion": 1,
+    "lastQuestion": 7,
+    "kinds": [
+      "choice"
+    ],
+    "availability": "available"
+  },
+  {
+    "id": "cet4y202506-t1-p2-q8-15",
+    "bookId": "cet4y202506",
+    "bookNumber": 202506,
+    "exam": "cet4",
+    "year": 2025,
+    "month": 6,
+    "variant": 1,
+    "materialType": "conversation",
+    "test": 1,
+    "part": 2,
+    "firstQuestion": 8,
+    "lastQuestion": 15,
+    "kinds": [
+      "choice"
+    ],
+    "availability": "available"
+  },
+  {
+    "id": "cet4y202506-t1-p3-q16-25",
+    "bookId": "cet4y202506",
+    "bookNumber": 202506,
+    "exam": "cet4",
+    "year": 2025,
+    "month": 6,
+    "variant": 1,
+    "materialType": "passage",
+    "test": 1,
+    "part": 3,
+    "firstQuestion": 16,
+    "lastQuestion": 25,
+    "kinds": [
+      "choice"
+    ],
+    "availability": "available"
+  },
+  {
+    "id": "cet4y202506-t2-p1-q1-7",
+    "bookId": "cet4y202506",
+    "bookNumber": 202506,
+    "exam": "cet4",
+    "year": 2025,
+    "month": 6,
+    "variant": 2,
+    "materialType": "news",
+    "test": 2,
+    "part": 1,
+    "firstQuestion": 1,
+    "lastQuestion": 7,
+    "kinds": [
+      "choice"
+    ],
+    "availability": "available"
+  },
+  {
+    "id": "cet4y202506-t2-p2-q8-15",
+    "bookId": "cet4y202506",
+    "bookNumber": 202506,
+    "exam": "cet4",
+    "year": 2025,
+    "month": 6,
+    "variant": 2,
+    "materialType": "conversation",
+    "test": 2,
+    "part": 2,
+    "firstQuestion": 8,
+    "lastQuestion": 15,
+    "kinds": [
+      "choice"
+    ],
+    "availability": "available"
+  },
+  {
+    "id": "cet4y202506-t2-p3-q16-25",
+    "bookId": "cet4y202506",
+    "bookNumber": 202506,
+    "exam": "cet4",
+    "year": 2025,
+    "month": 6,
+    "variant": 2,
+    "materialType": "passage",
+    "test": 2,
+    "part": 3,
+    "firstQuestion": 16,
+    "lastQuestion": 25,
+    "kinds": [
+      "choice"
+    ],
+    "availability": "available"
+  },
+  {
+    "id": "cet4y202412-t1-p1-q1-7",
+    "bookId": "cet4y202412",
+    "bookNumber": 202412,
+    "exam": "cet4",
+    "year": 2024,
+    "month": 12,
+    "variant": 1,
+    "materialType": "news",
+    "test": 1,
+    "part": 1,
+    "firstQuestion": 1,
+    "lastQuestion": 7,
+    "kinds": [
+      "choice"
+    ],
+    "availability": "available"
+  },
+  {
+    "id": "cet4y202412-t1-p2-q8-15",
+    "bookId": "cet4y202412",
+    "bookNumber": 202412,
+    "exam": "cet4",
+    "year": 2024,
+    "month": 12,
+    "variant": 1,
+    "materialType": "conversation",
+    "test": 1,
+    "part": 2,
+    "firstQuestion": 8,
+    "lastQuestion": 15,
+    "kinds": [
+      "choice"
+    ],
+    "availability": "available"
+  },
+  {
+    "id": "cet4y202412-t1-p3-q16-25",
+    "bookId": "cet4y202412",
+    "bookNumber": 202412,
+    "exam": "cet4",
+    "year": 2024,
+    "month": 12,
+    "variant": 1,
+    "materialType": "passage",
+    "test": 1,
+    "part": 3,
+    "firstQuestion": 16,
+    "lastQuestion": 25,
+    "kinds": [
+      "choice"
+    ],
+    "availability": "available"
+  },
+  {
+    "id": "cet4y202412-t2-p1-q1-7",
+    "bookId": "cet4y202412",
+    "bookNumber": 202412,
+    "exam": "cet4",
+    "year": 2024,
+    "month": 12,
+    "variant": 2,
+    "materialType": "news",
+    "test": 2,
+    "part": 1,
+    "firstQuestion": 1,
+    "lastQuestion": 7,
+    "kinds": [
+      "choice"
+    ],
+    "availability": "available"
+  },
+  {
+    "id": "cet4y202412-t2-p2-q8-15",
+    "bookId": "cet4y202412",
+    "bookNumber": 202412,
+    "exam": "cet4",
+    "year": 2024,
+    "month": 12,
+    "variant": 2,
+    "materialType": "conversation",
+    "test": 2,
+    "part": 2,
+    "firstQuestion": 8,
+    "lastQuestion": 15,
+    "kinds": [
+      "choice"
+    ],
+    "availability": "available"
+  },
+  {
+    "id": "cet4y202412-t2-p3-q16-25",
+    "bookId": "cet4y202412",
+    "bookNumber": 202412,
+    "exam": "cet4",
+    "year": 2024,
+    "month": 12,
+    "variant": 2,
+    "materialType": "passage",
+    "test": 2,
+    "part": 3,
+    "firstQuestion": 16,
+    "lastQuestion": 25,
+    "kinds": [
+      "choice"
+    ],
+    "availability": "available"
+  },
+  {
+    "id": "cet6y202606-t1-p1-q1-8",
+    "bookId": "cet6y202606",
+    "bookNumber": 202606,
+    "exam": "cet6",
+    "year": 2026,
+    "month": 6,
+    "variant": 1,
+    "materialType": "conversation",
+    "test": 1,
+    "part": 1,
+    "firstQuestion": 1,
+    "lastQuestion": 8,
+    "kinds": [
+      "choice"
+    ],
+    "availability": "available"
+  },
+  {
+    "id": "cet6y202606-t1-p2-q9-15",
+    "bookId": "cet6y202606",
+    "bookNumber": 202606,
+    "exam": "cet6",
+    "year": 2026,
+    "month": 6,
+    "variant": 1,
+    "materialType": "passage",
+    "test": 1,
+    "part": 2,
+    "firstQuestion": 9,
+    "lastQuestion": 15,
+    "kinds": [
+      "choice"
+    ],
+    "availability": "available"
+  },
+  {
+    "id": "cet6y202606-t1-p3-q16-25",
+    "bookId": "cet6y202606",
+    "bookNumber": 202606,
+    "exam": "cet6",
+    "year": 2026,
+    "month": 6,
+    "variant": 1,
+    "materialType": "lecture",
+    "test": 1,
+    "part": 3,
+    "firstQuestion": 16,
+    "lastQuestion": 25,
+    "kinds": [
+      "choice"
+    ],
+    "availability": "available"
+  },
+  {
+    "id": "cet6y202606-t2-p1-q1-8",
+    "bookId": "cet6y202606",
+    "bookNumber": 202606,
+    "exam": "cet6",
+    "year": 2026,
+    "month": 6,
+    "variant": 2,
+    "materialType": "conversation",
+    "test": 2,
+    "part": 1,
+    "firstQuestion": 1,
+    "lastQuestion": 8,
+    "kinds": [
+      "choice"
+    ],
+    "availability": "available"
+  },
+  {
+    "id": "cet6y202606-t2-p2-q9-15",
+    "bookId": "cet6y202606",
+    "bookNumber": 202606,
+    "exam": "cet6",
+    "year": 2026,
+    "month": 6,
+    "variant": 2,
+    "materialType": "passage",
+    "test": 2,
+    "part": 2,
+    "firstQuestion": 9,
+    "lastQuestion": 15,
+    "kinds": [
+      "choice"
+    ],
+    "availability": "available"
+  },
+  {
+    "id": "cet6y202606-t2-p3-q16-25",
+    "bookId": "cet6y202606",
+    "bookNumber": 202606,
+    "exam": "cet6",
+    "year": 2026,
+    "month": 6,
+    "variant": 2,
+    "materialType": "lecture",
+    "test": 2,
+    "part": 3,
+    "firstQuestion": 16,
+    "lastQuestion": 25,
+    "kinds": [
+      "choice"
+    ],
+    "availability": "available"
+  },
+  {
+    "id": "cet6y202512-t1-p1-q1-8",
+    "bookId": "cet6y202512",
+    "bookNumber": 202512,
+    "exam": "cet6",
+    "year": 2025,
+    "month": 12,
+    "variant": 1,
+    "materialType": "conversation",
+    "test": 1,
+    "part": 1,
+    "firstQuestion": 1,
+    "lastQuestion": 8,
+    "kinds": [
+      "choice"
+    ],
+    "availability": "available"
+  },
+  {
+    "id": "cet6y202512-t1-p2-q9-15",
+    "bookId": "cet6y202512",
+    "bookNumber": 202512,
+    "exam": "cet6",
+    "year": 2025,
+    "month": 12,
+    "variant": 1,
+    "materialType": "passage",
+    "test": 1,
+    "part": 2,
+    "firstQuestion": 9,
+    "lastQuestion": 15,
+    "kinds": [
+      "choice"
+    ],
+    "availability": "available"
+  },
+  {
+    "id": "cet6y202512-t1-p3-q16-25",
+    "bookId": "cet6y202512",
+    "bookNumber": 202512,
+    "exam": "cet6",
+    "year": 2025,
+    "month": 12,
+    "variant": 1,
+    "materialType": "lecture",
+    "test": 1,
+    "part": 3,
+    "firstQuestion": 16,
+    "lastQuestion": 25,
+    "kinds": [
+      "choice"
+    ],
+    "availability": "available"
+  },
+  {
+    "id": "cet6y202512-t2-p1-q1-8",
+    "bookId": "cet6y202512",
+    "bookNumber": 202512,
+    "exam": "cet6",
+    "year": 2025,
+    "month": 12,
+    "variant": 2,
+    "materialType": "conversation",
+    "test": 2,
+    "part": 1,
+    "firstQuestion": 1,
+    "lastQuestion": 8,
+    "kinds": [
+      "choice"
+    ],
+    "availability": "available"
+  },
+  {
+    "id": "cet6y202512-t2-p2-q9-15",
+    "bookId": "cet6y202512",
+    "bookNumber": 202512,
+    "exam": "cet6",
+    "year": 2025,
+    "month": 12,
+    "variant": 2,
+    "materialType": "passage",
+    "test": 2,
+    "part": 2,
+    "firstQuestion": 9,
+    "lastQuestion": 15,
+    "kinds": [
+      "choice"
+    ],
+    "availability": "available"
+  },
+  {
+    "id": "cet6y202512-t2-p3-q16-25",
+    "bookId": "cet6y202512",
+    "bookNumber": 202512,
+    "exam": "cet6",
+    "year": 2025,
+    "month": 12,
+    "variant": 2,
+    "materialType": "lecture",
+    "test": 2,
+    "part": 3,
+    "firstQuestion": 16,
+    "lastQuestion": 25,
+    "kinds": [
+      "choice"
+    ],
+    "availability": "available"
+  },
+  {
+    "id": "cet6y202506-t1-p1-q1-8",
+    "bookId": "cet6y202506",
+    "bookNumber": 202506,
+    "exam": "cet6",
+    "year": 2025,
+    "month": 6,
+    "variant": 1,
+    "materialType": "conversation",
+    "test": 1,
+    "part": 1,
+    "firstQuestion": 1,
+    "lastQuestion": 8,
+    "kinds": [
+      "choice"
+    ],
+    "availability": "available"
+  },
+  {
+    "id": "cet6y202506-t1-p2-q9-15",
+    "bookId": "cet6y202506",
+    "bookNumber": 202506,
+    "exam": "cet6",
+    "year": 2025,
+    "month": 6,
+    "variant": 1,
+    "materialType": "passage",
+    "test": 1,
+    "part": 2,
+    "firstQuestion": 9,
+    "lastQuestion": 15,
+    "kinds": [
+      "choice"
+    ],
+    "availability": "available"
+  },
+  {
+    "id": "cet6y202506-t1-p3-q16-25",
+    "bookId": "cet6y202506",
+    "bookNumber": 202506,
+    "exam": "cet6",
+    "year": 2025,
+    "month": 6,
+    "variant": 1,
+    "materialType": "lecture",
+    "test": 1,
+    "part": 3,
+    "firstQuestion": 16,
+    "lastQuestion": 25,
+    "kinds": [
+      "choice"
+    ],
+    "availability": "available"
+  },
+  {
+    "id": "cet6y202506-t2-p1-q1-8",
+    "bookId": "cet6y202506",
+    "bookNumber": 202506,
+    "exam": "cet6",
+    "year": 2025,
+    "month": 6,
+    "variant": 2,
+    "materialType": "conversation",
+    "test": 2,
+    "part": 1,
+    "firstQuestion": 1,
+    "lastQuestion": 8,
+    "kinds": [
+      "choice"
+    ],
+    "availability": "available"
+  },
+  {
+    "id": "cet6y202506-t2-p2-q9-15",
+    "bookId": "cet6y202506",
+    "bookNumber": 202506,
+    "exam": "cet6",
+    "year": 2025,
+    "month": 6,
+    "variant": 2,
+    "materialType": "passage",
+    "test": 2,
+    "part": 2,
+    "firstQuestion": 9,
+    "lastQuestion": 15,
+    "kinds": [
+      "choice"
+    ],
+    "availability": "available"
+  },
+  {
+    "id": "cet6y202506-t2-p3-q16-25",
+    "bookId": "cet6y202506",
+    "bookNumber": 202506,
+    "exam": "cet6",
+    "year": 2025,
+    "month": 6,
+    "variant": 2,
+    "materialType": "lecture",
+    "test": 2,
+    "part": 3,
+    "firstQuestion": 16,
+    "lastQuestion": 25,
+    "kinds": [
+      "choice"
+    ],
+    "availability": "available"
+  },
+  {
+    "id": "cet6y202412-t1-p1-q1-8",
+    "bookId": "cet6y202412",
+    "bookNumber": 202412,
+    "exam": "cet6",
+    "year": 2024,
+    "month": 12,
+    "variant": 1,
+    "materialType": "conversation",
+    "test": 1,
+    "part": 1,
+    "firstQuestion": 1,
+    "lastQuestion": 8,
+    "kinds": [
+      "choice"
+    ],
+    "availability": "available"
+  },
+  {
+    "id": "cet6y202412-t1-p2-q9-15",
+    "bookId": "cet6y202412",
+    "bookNumber": 202412,
+    "exam": "cet6",
+    "year": 2024,
+    "month": 12,
+    "variant": 1,
+    "materialType": "passage",
+    "test": 1,
+    "part": 2,
+    "firstQuestion": 9,
+    "lastQuestion": 15,
+    "kinds": [
+      "choice"
+    ],
+    "availability": "available"
+  },
+  {
+    "id": "cet6y202412-t1-p3-q16-25",
+    "bookId": "cet6y202412",
+    "bookNumber": 202412,
+    "exam": "cet6",
+    "year": 2024,
+    "month": 12,
+    "variant": 1,
+    "materialType": "lecture",
+    "test": 1,
+    "part": 3,
+    "firstQuestion": 16,
+    "lastQuestion": 25,
+    "kinds": [
+      "choice"
+    ],
+    "availability": "available"
+  },
+  {
+    "id": "cet6y202412-t2-p1-q1-8",
+    "bookId": "cet6y202412",
+    "bookNumber": 202412,
+    "exam": "cet6",
+    "year": 2024,
+    "month": 12,
+    "variant": 2,
+    "materialType": "conversation",
+    "test": 2,
+    "part": 1,
+    "firstQuestion": 1,
+    "lastQuestion": 8,
+    "kinds": [
+      "choice"
+    ],
+    "availability": "available"
+  },
+  {
+    "id": "cet6y202412-t2-p2-q9-15",
+    "bookId": "cet6y202412",
+    "bookNumber": 202412,
+    "exam": "cet6",
+    "year": 2024,
+    "month": 12,
+    "variant": 2,
+    "materialType": "passage",
+    "test": 2,
+    "part": 2,
+    "firstQuestion": 9,
+    "lastQuestion": 15,
+    "kinds": [
+      "choice"
+    ],
+    "availability": "available"
+  },
+  {
+    "id": "cet6y202412-t2-p3-q16-25",
+    "bookId": "cet6y202412",
+    "bookNumber": 202412,
+    "exam": "cet6",
+    "year": 2024,
+    "month": 12,
+    "variant": 2,
+    "materialType": "lecture",
+    "test": 2,
+    "part": 3,
+    "firstQuestion": 16,
+    "lastQuestion": 25,
+    "kinds": [
+      "choice"
+    ],
+    "availability": "available"
+  }
+]

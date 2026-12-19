@@ -1,0 +1,731 @@
+{
+  "id": "t3s3",
+  "test": 3,
+  "section": 3,
+  "title": "Finn was pleased to discover that their topic",
+  "sentences": [
+    {
+      "index": 0,
+      "audio": "audio/t3s3/000.mp3",
+      "start": 73.36,
+      "end": 80.58,
+      "text": "So, Finn, I've done as much as I can for our project on theatre programmes. How's your research coming along?",
+      "blanks": [
+        {
+          "id": "t3s3-b001",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 96,
+          "charEnd": 108,
+          "answer": "coming along",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "audio": "audio/t3s3/001.mp3",
+      "start": 81.06,
+      "end": 95.04,
+      "text": "OK, Maya. I didn't know theatre programmes are called playbills in the USA till I started looking into the topic. Even though I struggled to find many useful websites, I'm glad we picked this subject.",
+      "blanks": [
+        {
+          "id": "t3s3-b002",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 90,
+          "charEnd": 102,
+          "answer": "looking into",
+          "accepted": []
+        },
+        {
+          "id": "t3s3-b003",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 128,
+          "charEnd": 137,
+          "answer": "struggled",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "audio": "audio/t3s3/002.mp3",
+      "start": 95.04,
+      "end": 101.58,
+      "text": "No one else on the course is doing the same as us, although it is one of the research areas of the module convener.",
+      "blanks": [
+        {
+          "id": "t3s3-b004",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 77,
+          "charEnd": 91,
+          "answer": "research areas",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "audio": "audio/t3s3/003.mp3",
+      "start": 101.92,
+      "end": 104.2,
+      "text": "That might actually put some people off.",
+      "blanks": []
+    },
+    {
+      "index": 4,
+      "audio": "audio/t3s3/004.mp3",
+      "start": 104.52,
+      "end": 111.23,
+      "text": "I suppose so. Anyway I hadn't realised there are actually companies specialising in creating theatre programmes",
+      "blanks": [
+        {
+          "id": "t3s3-b005",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 68,
+          "charEnd": 83,
+          "answer": "specialising in",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "audio": "audio/t3s3/005.mp3",
+      "start": 111.23,
+      "end": 120.05,
+      "text": "Yes they are quite common nowadays. Contrary to what many people think, theatres don't hire people to do the programmes.",
+      "blanks": [
+        {
+          "id": "t3s3-b006",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 87,
+          "charEnd": 91,
+          "answer": "hire",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "audio": "audio/t3s3/006.mp3",
+      "start": 120.05,
+      "end": 129.38,
+      "text": "In fact, companies buy the rights to publish programmes on the theatre's behalf and then make their money selling advertising space within the programme booklet.",
+      "blanks": [
+        {
+          "id": "t3s3-b007",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 19,
+          "charEnd": 33,
+          "answer": "buy the rights",
+          "accepted": []
+        },
+        {
+          "id": "t3s3-b008",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 114,
+          "charEnd": 131,
+          "answer": "advertising space",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "audio": "audio/t3s3/007.mp3",
+      "start": 129.94,
+      "end": 132.4,
+      "text": "It must be easier for theatres to do it that way.",
+      "blanks": []
+    },
+    {
+      "index": 8,
+      "audio": "audio/t3s3/008.mp3",
+      "start": 132.4,
+      "end": 132.94,
+      "text": "Yes.",
+      "blanks": []
+    },
+    {
+      "index": 9,
+      "audio": "audio/t3s3/009.mp3",
+      "start": 133.54,
+      "end": 140.96,
+      "text": "I remember reading something about programmes in early British theatre. It said that the cast was always very important.",
+      "blanks": [
+        {
+          "id": "t3s3-b009",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 89,
+          "charEnd": 93,
+          "answer": "cast",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "audio": "audio/t3s3/010.mp3",
+      "start": 141.52,
+      "end": 148.29,
+      "text": "Yeah, audiences were very familiar with leading actors and big names would draw huge crowds.",
+      "blanks": [
+        {
+          "id": "t3s3-b010",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 40,
+          "charEnd": 54,
+          "answer": "leading actors",
+          "accepted": []
+        },
+        {
+          "id": "t3s3-b011",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 80,
+          "charEnd": 91,
+          "answer": "huge crowds",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "audio": "audio/t3s3/011.mp3",
+      "start": 148.29,
+      "end": 155.22,
+      "text": "But I hadn't realised that if the programme named a famous actor, that's who the public expected to perform.",
+      "blanks": []
+    },
+    {
+      "index": 12,
+      "audio": "audio/t3s3/012.mp3",
+      "start": 155.22,
+      "end": 166.07,
+      "text": "And if that didn't happen, people accused the theatre of breaking their agreement with the audience. They would demand refunds and if they didn't get them, there were riots.",
+      "blanks": [
+        {
+          "id": "t3s3-b012",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 34,
+          "charEnd": 41,
+          "answer": "accused",
+          "accepted": []
+        },
+        {
+          "id": "t3s3-b013",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 72,
+          "charEnd": 81,
+          "answer": "agreement",
+          "accepted": []
+        },
+        {
+          "id": "t3s3-b014",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 112,
+          "charEnd": 126,
+          "answer": "demand refunds",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "audio": "audio/t3s3/013.mp3",
+      "start": 166.07,
+      "end": 168.9,
+      "text": "Outrageous! That'd never happen now.",
+      "blanks": []
+    },
+    {
+      "index": 14,
+      "audio": "audio/t3s3/014.mp3",
+      "start": 169.16,
+      "end": 175.48,
+      "text": "No, people are too polite, even when they're disappointed if the star of the show misses a performance.",
+      "blanks": [
+        {
+          "id": "t3s3-b015",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 45,
+          "charEnd": 57,
+          "answer": "disappointed",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "audio": "audio/t3s3/015.mp3",
+      "start": 175.48,
+      "end": 191.5,
+      "text": "We should definitely include that information about early audiences in our project. I also think it's important to mention that lots of ordinary people at that time were illiterate, so theatre programmes were of limited value in advertising plays.",
+      "blanks": [
+        {
+          "id": "t3s3-b016",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 170,
+          "charEnd": 180,
+          "answer": "illiterate",
+          "accepted": []
+        },
+        {
+          "id": "t3s3-b017",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 212,
+          "charEnd": 225,
+          "answer": "limited value",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "audio": "audio/t3s3/016.mp3",
+      "start": 191.5,
+      "end": 200.58,
+      "text": "When a company of actors arrived in a town, they'd parade around the streets in their costumes, beating drums and announcing their upcoming performances.",
+      "blanks": [
+        {
+          "id": "t3s3-b018",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 86,
+          "charEnd": 94,
+          "answer": "costumes",
+          "accepted": []
+        },
+        {
+          "id": "t3s3-b019",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 131,
+          "charEnd": 152,
+          "answer": "upcoming performances",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "audio": "audio/t3s3/017.mp3",
+      "start": 201.02,
+      "end": 205.36,
+      "text": "Interesting. I couldn't imagine that happening now either.",
+      "blanks": []
+    },
+    {
+      "index": 18,
+      "audio": "audio/t3s3/018.mp3",
+      "start": 205.36,
+      "end": 211.82,
+      "text": "There's also an interesting comparison to make between 18th and 19th century programmes.",
+      "blanks": [
+        {
+          "id": "t3s3-b020",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 28,
+          "charEnd": 38,
+          "answer": "comparison",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "audio": "audio/t3s3/019.mp3",
+      "start": 211.82,
+      "end": 217.0,
+      "text": "Wasn't it in the 19th century that theatre programmes started to resemble programs today",
+      "blanks": [
+        {
+          "id": "t3s3-b021",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 65,
+          "charEnd": 73,
+          "answer": "resemble",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "audio": "audio/t3s3/020.mp3",
+      "start": 217.54,
+      "end": 223.22,
+      "text": "Yes and unlike programs from the 18th century they always used colour",
+      "blanks": []
+    },
+    {
+      "index": 21,
+      "audio": "audio/t3s3/021.mp3",
+      "start": 223.74,
+      "end": 236.52,
+      "text": "And there was a greater variety of designs. But personally I think 18th century programmes were superior because they told the theatregoers so many things, including about the actors.",
+      "blanks": [
+        {
+          "id": "t3s3-b022",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 24,
+          "charEnd": 42,
+          "answer": "variety of designs",
+          "accepted": []
+        },
+        {
+          "id": "t3s3-b023",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 96,
+          "charEnd": 104,
+          "answer": "superior",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "audio": "audio/t3s3/022.mp3",
+      "start": 237.08,
+      "end": 242.2,
+      "text": "And about the writer, the plot and sometimes the history of the play.",
+      "blanks": [
+        {
+          "id": "t3s3-b024",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 26,
+          "charEnd": 30,
+          "answer": "plot",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "audio": "audio/t3s3/023.mp3",
+      "start": 242.46,
+      "end": 248.03,
+      "text": "That's right. What should we say about theatre programmes in the 20th century?",
+      "blanks": []
+    },
+    {
+      "index": 24,
+      "audio": "audio/t3s3/024.mp3",
+      "start": 248.03,
+      "end": 253.86,
+      "text": "I reckon the most important thing is the dramatic change they underwent during World War II.",
+      "blanks": [
+        {
+          "id": "t3s3-b025",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 41,
+          "charEnd": 56,
+          "answer": "dramatic change",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "audio": "audio/t3s3/025.mp3",
+      "start": 254.34,
+      "end": 257.2,
+      "text": "When the government imposed restrictions on the use of paper.",
+      "blanks": [
+        {
+          "id": "t3s3-b026",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 20,
+          "charEnd": 40,
+          "answer": "imposed restrictions",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "audio": "audio/t3s3/026.mp3",
+      "start": 257.76,
+      "end": 267.64,
+      "text": "Yeah, but that was only in the UK. In the USA, programmes, or rather playbills, continued to be published in the same format.",
+      "blanks": [
+        {
+          "id": "t3s3-b027",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 118,
+          "charEnd": 124,
+          "answer": "format",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "audio": "audio/t3s3/027.mp3",
+      "start": 268.12,
+      "end": 276.08,
+      "text": "While here in the UK, programmes became merely a single sheet of paper folded to create four pages for text.",
+      "blanks": [
+        {
+          "id": "t3s3-b028",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 56,
+          "charEnd": 70,
+          "answer": "sheet of paper",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "audio": "audio/t3s3/028.mp3",
+      "start": 276.08,
+      "end": 286.54,
+      "text": "What I don't really get is that after the war they didn't go back to being more than one sheet or change in any way for over 25 years.",
+      "blanks": []
+    },
+    {
+      "index": 29,
+      "audio": "audio/t3s3/029.mp3",
+      "start": 286.54,
+      "end": 292.26,
+      "text": "I know there were paper shortages after the war, but only for five or ten years.",
+      "blanks": [
+        {
+          "id": "t3s3-b029",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 18,
+          "charEnd": 33,
+          "answer": "paper shortages",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "audio": "audio/t3s3/030.mp3",
+      "start": 292.26,
+      "end": 293.0,
+      "text": "Strange.",
+      "blanks": []
+    },
+    {
+      "index": 31,
+      "audio": "audio/t3s3/031.mp3",
+      "start": 330.3,
+      "end": 334.8,
+      "text": "I got some pictures of programmes we could include on the slides for our presentation.",
+      "blanks": [
+        {
+          "id": "t3s3-b030",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 58,
+          "charEnd": 64,
+          "answer": "slides",
+          "accepted": []
+        },
+        {
+          "id": "t3s3-b031",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 73,
+          "charEnd": 85,
+          "answer": "presentation",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "audio": "audio/t3s3/032.mp3",
+      "start": 334.8,
+      "end": 338.88,
+      "text": "I found a couple too Maya. Let go through and see what we think",
+      "blanks": [
+        {
+          "id": "t3s3-b032",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 31,
+          "charEnd": 41,
+          "answer": "go through",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 33,
+      "audio": "audio/t3s3/033.mp3",
+      "start": 339.44,
+      "end": 345.11,
+      "text": "Um oh this is an old one for a play called Ruey Blass",
+      "blanks": []
+    },
+    {
+      "index": 34,
+      "audio": "audio/t3s3/034.mp3",
+      "start": 345.11,
+      "end": 349.64,
+      "text": "Never heard of that. But the programme looks very decorative.",
+      "blanks": [
+        {
+          "id": "t3s3-b033",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 50,
+          "charEnd": 60,
+          "answer": "decorative",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 35,
+      "audio": "audio/t3s3/035.mp3",
+      "start": 349.64,
+      "end": 356.39,
+      "text": "Good enough to put in a frame on the wall. The images are just beautiful. Finn, what did you find?",
+      "blanks": []
+    },
+    {
+      "index": 36,
+      "audio": "audio/t3s3/036.mp3",
+      "start": 356.99,
+      "end": 360.59,
+      "text": "I've got some pages from a programme for Man of La Mancha.",
+      "blanks": []
+    },
+    {
+      "index": 37,
+      "audio": "audio/t3s3/037.mp3",
+      "start": 361.11,
+      "end": 375.67,
+      "text": "I thought this was a good programme to show, not because of the pictures, but because it contains articles written by members of the theatre company, so we can learn how the production was created and the thoughts and feelings of the cast.",
+      "blanks": [
+        {
+          "id": "t3s3-b034",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 98,
+          "charEnd": 106,
+          "answer": "articles",
+          "accepted": []
+        },
+        {
+          "id": "t3s3-b035",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 133,
+          "charEnd": 148,
+          "answer": "theatre company",
+          "accepted": []
+        },
+        {
+          "id": "t3s3-b036",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 174,
+          "charEnd": 184,
+          "answer": "production",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 38,
+      "audio": "audio/t3s3/038.mp3",
+      "start": 376.09,
+      "end": 390.03,
+      "text": "Good. I've got a copy of a programme that's now in a museum. It's for The Tragedy of Jane Shore and it's said to be the earliest surviving document to have been printed on Australia's first printing press",
+      "blanks": [
+        {
+          "id": "t3s3-b037",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 129,
+          "charEnd": 147,
+          "answer": "surviving document",
+          "accepted": []
+        },
+        {
+          "id": "t3s3-b038",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 190,
+          "charEnd": 204,
+          "answer": "printing press",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 39,
+      "audio": "audio/t3s3/039.mp3",
+      "start": 390.47,
+      "end": 391.73,
+      "text": "Fantastic!",
+      "blanks": []
+    },
+    {
+      "index": 40,
+      "audio": "audio/t3s3/040.mp3",
+      "start": 391.73,
+      "end": 408.76,
+      "text": "Another programme to talk about is for The Sailors Festival. It comes from the British Library's digitised collection of programmes that was started a few years ago. It already comprises over 200,000 programmes which is amazing!",
+      "blanks": [
+        {
+          "id": "t3s3-b039",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 97,
+          "charEnd": 117,
+          "answer": "digitised collection",
+          "accepted": []
+        },
+        {
+          "id": "t3s3-b040",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 177,
+          "charEnd": 186,
+          "answer": "comprises",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 41,
+      "audio": "audio/t3s3/041.mp3",
+      "start": 408.76,
+      "end": 419.46,
+      "text": "Huh. Wish I'd known about it while I was doing my research.",
+      "blanks": []
+    }
+  ]
+}

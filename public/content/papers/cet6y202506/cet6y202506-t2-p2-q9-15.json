@@ -1,0 +1,373 @@
+{
+  "id": "cet6y202506-t2-p2-q9-15",
+  "bookId": "cet6y202506",
+  "bookNumber": 202506,
+  "exam": "cet6",
+  "year": 2025,
+  "month": 6,
+  "variant": 2,
+  "materialType": "passage",
+  "test": 2,
+  "part": 2,
+  "firstQuestion": 9,
+  "lastQuestion": 15,
+  "audio": "cet6y202506/audio/cet6y202506-t2-p2.mp3",
+  "durationSec": 382.81,
+  "blocks": [
+    {
+      "kind": "choice",
+      "firstQuestion": 9,
+      "lastQuestion": 11,
+      "instruction": "Passage 1 · Questions 9–11",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 0,
+        "end": 188.81
+      },
+      "questions": [
+        {
+          "numbers": [
+            9
+          ],
+          "selectCount": 1,
+          "prompt": "What does the passage say about 80% of participating dogs in the new study?",
+          "options": [
+            {
+              "key": "A",
+              "text": "They could readily recognize their owner simply by looking."
+            },
+            {
+              "key": "B",
+              "text": "They could understand the implications of human commands."
+            },
+            {
+              "key": "C",
+              "text": "They could be domesticated to act as our companions."
+            },
+            {
+              "key": "D",
+              "text": "They could follow pointing gestures without training."
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "clipStart": 13.75,
+          "clipEnd": 30.68,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 13.75,
+              "end": 30.68
+            }
+          ],
+          "transcript": "The study revealed that 80% of participating dogs successfully followed pointing gestures to a specific location despite having never received prior training.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202506",
+              "sectionId": "t2s2",
+              "sentenceIndex": 2
+            }
+          ]
+        },
+        {
+          "numbers": [
+            10
+          ],
+          "selectCount": 1,
+          "prompt": "What may help alleviate the problem caused by stray dogs?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Cultivating them to be intelligent creatures."
+            },
+            {
+              "key": "B",
+              "text": "Training them to behave like domesticated dogs."
+            },
+            {
+              "key": "C",
+              "text": "Understanding how humans impact their behavior."
+            },
+            {
+              "key": "D",
+              "text": "Taking measures to reduce their numbers."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 93.83,
+          "clipEnd": 103.58,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 93.83,
+              "end": 103.58
+            }
+          ],
+          "transcript": "Understanding how humans shape stray dogs' behavior may help alleviate this problem.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202506",
+              "sectionId": "t2s2",
+              "sentenceIndex": 14
+            }
+          ]
+        },
+        {
+          "numbers": [
+            11
+          ],
+          "selectCount": 1,
+          "prompt": "What do the researchers suggest we do to reduce conflicts between stray dogs and humans?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Tame them through repeated training."
+            },
+            {
+              "key": "B",
+              "text": "Treat them with sensitivity and respect."
+            },
+            {
+              "key": "C",
+              "text": "Make them responsive to our commands."
+            },
+            {
+              "key": "D",
+              "text": "Watch their behavior and try to improve it."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 110.13,
+          "clipEnd": 124.16,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 110.13,
+              "end": 124.16
+            }
+          ],
+          "transcript": "Treating stray dogs with sensitivity and respect, and giving them space, the researchers assert, can reduce much conflict.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202506",
+              "sectionId": "t2s2",
+              "sentenceIndex": 17
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "firstQuestion": 12,
+      "lastQuestion": 15,
+      "instruction": "Passage 2 · Questions 12–15",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 188.81,
+        "end": 382.81
+      },
+      "questions": [
+        {
+          "numbers": [
+            12
+          ],
+          "selectCount": 1,
+          "prompt": "Why is food product placement within the fridge very important?",
+          "options": [
+            {
+              "key": "A",
+              "text": "The temperature inside it varies from place to place."
+            },
+            {
+              "key": "B",
+              "text": "Proper placement facilitates access to food products."
+            },
+            {
+              "key": "C",
+              "text": "Its different shelves are designed for different purposes."
+            },
+            {
+              "key": "D",
+              "text": "The space in an average fridge changes from top to bottom."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 195.49,
+          "clipEnd": 211.6,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 195.49,
+              "end": 211.6
+            }
+          ],
+          "transcript": "Because of this, food product placement within the appliance is far more important than you probably realize.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202506",
+              "sectionId": "t2s2",
+              "sentenceIndex": 21
+            }
+          ]
+        },
+        {
+          "numbers": [
+            13
+          ],
+          "selectCount": 1,
+          "prompt": "What does the passage say is the whole purpose of the modern refrigerator?",
+          "options": [
+            {
+              "key": "A",
+              "text": "To slow the rising of temperature in it."
+            },
+            {
+              "key": "B",
+              "text": "To provide a big box of evenly cold air."
+            },
+            {
+              "key": "C",
+              "text": "To prevent germs from growing quickly."
+            },
+            {
+              "key": "D",
+              "text": "To keep the food cold as long as possible."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 204.79,
+          "clipEnd": 222.9,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 204.79,
+              "end": 222.9
+            }
+          ],
+          "transcript": "The whole purpose of the modern refrigerator is to slow the growth of bacteria, which thrive in temperatures from 4.4 to 60 degrees Celsius.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202506",
+              "sectionId": "t2s2",
+              "sentenceIndex": 22
+            }
+          ]
+        },
+        {
+          "numbers": [
+            14
+          ],
+          "selectCount": 1,
+          "prompt": "Where in the fridge should we store foods already cooked?",
+          "options": [
+            {
+              "key": "A",
+              "text": "On the top shelf."
+            },
+            {
+              "key": "B",
+              "text": "In the middle section."
+            },
+            {
+              "key": "C",
+              "text": "On the inside of its doors."
+            },
+            {
+              "key": "D",
+              "text": "At the back of its bottom shelf."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 256.69,
+          "clipEnd": 269.15,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 256.69,
+              "end": 269.15
+            }
+          ],
+          "transcript": "Store foods that are ready to eat or already cooked on the top shelf.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202506",
+              "sectionId": "t2s2",
+              "sentenceIndex": 27
+            }
+          ]
+        },
+        {
+          "numbers": [
+            15
+          ],
+          "selectCount": 1,
+          "prompt": "Why should we never store foods with high water content at the back of the bottom shelf?",
+          "options": [
+            {
+              "key": "A",
+              "text": "They will be extra-chilly."
+            },
+            {
+              "key": "B",
+              "text": "They will be hard to defrost."
+            },
+            {
+              "key": "C",
+              "text": "They will be contaminated."
+            },
+            {
+              "key": "D",
+              "text": "They will be ruined."
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "clipStart": 283.37,
+          "clipEnd": 300.72,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 283.37,
+              "end": 300.72
+            }
+          ],
+          "transcript": "Never store foods with high water content here, because the water within them can and will freeze, effectively ruining them.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet6y202506",
+              "sectionId": "t2s2",
+              "sentenceIndex": 31
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

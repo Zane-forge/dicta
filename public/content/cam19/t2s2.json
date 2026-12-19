@@ -1,0 +1,581 @@
+{
+  "id": "t2s2",
+  "test": 2,
+  "section": 2,
+  "title": "What made David leave London and move to Northsea?",
+  "sentences": [
+    {
+      "index": 0,
+      "audio": "audio/t2s2/000.mp3",
+      "start": 69.54,
+      "end": 79.56,
+      "text": "I never really planned to be a lifeboat volunteer when I came to live in Northsea.",
+      "blanks": [
+        {
+          "id": "t2s2-b001",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 31,
+          "charEnd": 49,
+          "answer": "lifeboat volunteer",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "audio": "audio/t2s2/001.mp3",
+      "start": 79.56,
+      "end": 81.82,
+      "text": "I'd been working in London as a website designer, but although that was interesting, I didn't like city life.",
+      "blanks": []
+    },
+    {
+      "index": 2,
+      "audio": "audio/t2s2/002.mp3",
+      "start": 81.82,
+      "end": 91.8,
+      "text": "I'd been really keen on boats as a teenager, and I thought if I went to live by the sea, I might be able to pursue that interest a bit more in my free time.",
+      "blanks": [
+        {
+          "id": "t2s2-b002",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 16,
+          "charEnd": 23,
+          "answer": "keen on",
+          "accepted": []
+        },
+        {
+          "id": "t2s2-b003",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 146,
+          "charEnd": 155,
+          "answer": "free time",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "audio": "audio/t2s2/003.mp3",
+      "start": 91.8,
+      "end": 98.7,
+      "text": "Then I found that the Lifeboat Institution was looking for volunteers, so I decided to apply.",
+      "blanks": []
+    },
+    {
+      "index": 4,
+      "audio": "audio/t2s2/004.mp3",
+      "start": 98.7,
+      "end": 106.47,
+      "text": "The Lifeboat Institution building here in Northsea's hard to miss; it's one of the largest in the country.",
+      "blanks": []
+    },
+    {
+      "index": 5,
+      "audio": "audio/t2s2/005.mp3",
+      "start": 106.47,
+      "end": 113.44,
+      "text": "It was built 15 years ago with funds provided by a generous member of the public, who'd lived here all her life.",
+      "blanks": []
+    },
+    {
+      "index": 6,
+      "audio": "audio/t2s2/006.mp3",
+      "start": 113.44,
+      "end": 123.27,
+      "text": "As the Lifeboat Institution is a charity that relies on that kind of donation, rather than funding provided by the government, that kind of help is much needed.",
+      "blanks": [
+        {
+          "id": "t2s2-b004",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 46,
+          "charEnd": 55,
+          "answer": "relies on",
+          "accepted": []
+        },
+        {
+          "id": "t2s2-b005",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 69,
+          "charEnd": 77,
+          "answer": "donation",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "audio": "audio/t2s2/007.mp3",
+      "start": 123.27,
+      "end": 127.23,
+      "text": "When I applied, I had to have a health assessment.",
+      "blanks": [
+        {
+          "id": "t2s2-b006",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 32,
+          "charEnd": 49,
+          "answer": "health assessment",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "audio": "audio/t2s2/008.mp3",
+      "start": 127.23,
+      "end": 136.02,
+      "text": "The doctors were particularly interested in my vision.",
+      "blanks": []
+    },
+    {
+      "index": 9,
+      "audio": "audio/t2s2/009.mp3",
+      "start": 136.02,
+      "end": 139.65,
+      "text": "I used to be short-sighted, so I'd had to wear glasses, but I'd had laser eye surgery two years earlier so that was OK.",
+      "blanks": [
+        {
+          "id": "t2s2-b007",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 68,
+          "charEnd": 85,
+          "answer": "laser eye surgery",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "audio": "audio/t2s2/010.mp3",
+      "start": 139.65,
+      "end": 147.49,
+      "text": "They gave me tests for colour blindness and they thought I might have a problem there, but it turned out I was OK.",
+      "blanks": [
+        {
+          "id": "t2s2-b008",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 94,
+          "charEnd": 104,
+          "answer": "turned out",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "audio": "audio/t2s2/011.mp3",
+      "start": 147.49,
+      "end": 154.59,
+      "text": "When the coastguard gets an alert, all the volunteers are contacted and rush to the lifeboat station.",
+      "blanks": [
+        {
+          "id": "t2s2-b009",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 28,
+          "charEnd": 33,
+          "answer": "alert",
+          "accepted": []
+        },
+        {
+          "id": "t2s2-b010",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 84,
+          "charEnd": 100,
+          "answer": "lifeboat station",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "audio": "audio/t2s2/012.mp3",
+      "start": 154.59,
+      "end": 164.21,
+      "text": "Our target's to get there in five minutes, then we try to get the boat off the dock and out to sea in another six to eight minutes.",
+      "blanks": []
+    },
+    {
+      "index": 13,
+      "audio": "audio/t2s2/013.mp3",
+      "start": 164.21,
+      "end": 171.94,
+      "text": "Our team's proud that we usually achieve that – the average time across the country's eight and a half minutes.",
+      "blanks": []
+    },
+    {
+      "index": 14,
+      "audio": "audio/t2s2/014.mp3",
+      "start": 171.94,
+      "end": 180.28,
+      "text": "As well as steering the lifeboat, as a 'helmsman', I have the ultimate responsibility for the lifeboat.",
+      "blanks": [
+        {
+          "id": "t2s2-b011",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 62,
+          "charEnd": 85,
+          "answer": "ultimate responsibility",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "audio": "audio/t2s2/015.mp3",
+      "start": 180.28,
+      "end": 189.25,
+      "text": "I have to check that the equipment we use is in working order – we have special life jackets that can support up four people in the water.",
+      "blanks": [
+        {
+          "id": "t2s2-b012",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 25,
+          "charEnd": 34,
+          "answer": "equipment",
+          "accepted": []
+        },
+        {
+          "id": "t2s2-b013",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 45,
+          "charEnd": 61,
+          "answer": "in working order",
+          "accepted": []
+        },
+        {
+          "id": "t2s2-b014",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 80,
+          "charEnd": 92,
+          "answer": "life jackets",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "audio": "audio/t2s2/016.mp3",
+      "start": 189.25,
+      "end": 193.71,
+      "text": "And it's ultimately my decision whether it's safe to launch the boat.",
+      "blanks": [
+        {
+          "id": "t2s2-b015",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 53,
+          "charEnd": 68,
+          "answer": "launch the boat",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "audio": "audio/t2s2/017.mp3",
+      "start": 193.71,
+      "end": 198.84,
+      "text": "But it's very rare not to launch, even in the worst weather.",
+      "blanks": []
+    },
+    {
+      "index": 18,
+      "audio": "audio/t2s2/018.mp3",
+      "start": 198.84,
+      "end": 204.11,
+      "text": "As well as going out on the lifeboat, my work involves other things too.",
+      "blanks": []
+    },
+    {
+      "index": 19,
+      "audio": "audio/t2s2/019.mp3",
+      "start": 204.11,
+      "end": 219.12,
+      "text": "A lot of people underestimate how windy conditions can change at sea, so I speak to youth groups and sailing clubs in the area about the sorts of problems that sailors and swimmers can have if the weather suddenly gets bad.",
+      "blanks": [
+        {
+          "id": "t2s2-b016",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 16,
+          "charEnd": 29,
+          "answer": "underestimate",
+          "accepted": []
+        },
+        {
+          "id": "t2s2-b017",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 101,
+          "charEnd": 114,
+          "answer": "sailing clubs",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "audio": "audio/t2s2/020.mp3",
+      "start": 219.12,
+      "end": 227.27,
+      "text": "We also have a lot of volunteers who organise activities to raise money for us, and we couldn't manage without them.",
+      "blanks": [
+        {
+          "id": "t2s2-b018",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 60,
+          "charEnd": 71,
+          "answer": "raise money",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "audio": "audio/t2s2/021.mp3",
+      "start": 264.49,
+      "end": 278.44,
+      "text": "The training we get is a continuous process, focusing on technical competence and safe handling techniques, and it's given me the confidence to deal with extreme situations without panicking.",
+      "blanks": [
+        {
+          "id": "t2s2-b019",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 25,
+          "charEnd": 43,
+          "answer": "continuous process",
+          "accepted": []
+        },
+        {
+          "id": "t2s2-b020",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 57,
+          "charEnd": 77,
+          "answer": "technical competence",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "audio": "audio/t2s2/022.mp3",
+      "start": 278.44,
+      "end": 286.69,
+      "text": "I was glad I'd done a first aid course before I started, as that's a big help with the casualty care activities we do.",
+      "blanks": [
+        {
+          "id": "t2s2-b021",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 22,
+          "charEnd": 38,
+          "answer": "first aid course",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "audio": "audio/t2s2/023.mp3",
+      "start": 286.69,
+      "end": 293.26,
+      "text": "We've done a lot on how to deal with ropes and tie knots – that's an essential skill.",
+      "blanks": [
+        {
+          "id": "t2s2-b022",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 47,
+          "charEnd": 56,
+          "answer": "tie knots",
+          "accepted": []
+        },
+        {
+          "id": "t2s2-b023",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 69,
+          "charEnd": 84,
+          "answer": "essential skill",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "audio": "audio/t2s2/024.mp3",
+      "start": 293.26,
+      "end": 299.34,
+      "text": "After a year, I did a one-week residential course, led by specialists.",
+      "blanks": [
+        {
+          "id": "t2s2-b024",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 31,
+          "charEnd": 49,
+          "answer": "residential course",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "audio": "audio/t2s2/025.mp3",
+      "start": 299.34,
+      "end": 310.4,
+      "text": "They had a wave-tank where they could create extreme weather conditions – so we could get experience at what to do if the boat turned over in a storm at night, for example.",
+      "blanks": [
+        {
+          "id": "t2s2-b025",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 45,
+          "charEnd": 71,
+          "answer": "extreme weather conditions",
+          "accepted": []
+        },
+        {
+          "id": "t2s2-b026",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 127,
+          "charEnd": 138,
+          "answer": "turned over",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "audio": "audio/t2s2/026.mp3",
+      "start": 310.4,
+      "end": 315.28,
+      "text": "Since I started, I've had to deal with a range of emergency situations.",
+      "blanks": [
+        {
+          "id": "t2s2-b027",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 50,
+          "charEnd": 70,
+          "answer": "emergency situations",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "audio": "audio/t2s2/027.mp3",
+      "start": 315.28,
+      "end": 319.06,
+      "text": "But the work's hugely motivating.",
+      "blanks": []
+    },
+    {
+      "index": 28,
+      "audio": "audio/t2s2/028.mp3",
+      "start": 319.06,
+      "end": 325.46,
+      "text": "It's not just about saving lives – I've learned a lot about the technology involved.",
+      "blanks": [
+        {
+          "id": "t2s2-b028",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 20,
+          "charEnd": 32,
+          "answer": "saving lives",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "audio": "audio/t2s2/029.mp3",
+      "start": 325.46,
+      "end": 332.26,
+      "text": "My background in IT's been useful here, and I can use my expertise to help other volunteers.",
+      "blanks": [
+        {
+          "id": "t2s2-b029",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 57,
+          "charEnd": 66,
+          "answer": "expertise",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "audio": "audio/t2s2/030.mp3",
+      "start": 332.26,
+      "end": 340.2,
+      "text": "They're a great group – we're like a family really, which helps when you're dragging yourself out of bed on a cold stormy night.",
+      "blanks": []
+    },
+    {
+      "index": 31,
+      "audio": "audio/t2s2/031.mp3",
+      "start": 340.2,
+      "end": 346.01,
+      "text": "But actually, it's the colder months that can be the most rewarding time.",
+      "blanks": [
+        {
+          "id": "t2s2-b030",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 58,
+          "charEnd": 67,
+          "answer": "rewarding",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "audio": "audio/t2s2/032.mp3",
+      "start": 346.01,
+      "end": 353.55,
+      "text": "That's when the incidents tend to be more serious, and you realise that you can make a huge difference to the outcome.",
+      "blanks": [
+        {
+          "id": "t2s2-b031",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 110,
+          "charEnd": 117,
+          "answer": "outcome",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 33,
+      "audio": "audio/t2s2/033.mp3",
+      "start": 353.55,
+      "end": 357.29,
+      "text": "So if any of you listeners are interested…",
+      "blanks": []
+    }
+  ]
+}

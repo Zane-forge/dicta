@@ -1,0 +1,187 @@
+{
+  "id": "cam18-t1-p4-q31-40",
+  "bookId": "cam18",
+  "bookNumber": 18,
+  "test": 1,
+  "part": 4,
+  "firstQuestion": 31,
+  "lastQuestion": 40,
+  "audio": "cam18/audio/cam18-t1-p4.mp3",
+  "durationSec": 527.56,
+  "blocks": [
+    {
+      "kind": "completion",
+      "firstQuestion": 31,
+      "lastQuestion": 40,
+      "instruction": "ONE WORD ONLY",
+      "sections": [
+        {
+          "heading": "Problems",
+          "questions": [
+            {
+              "number": 31,
+              "before": "damage to ",
+              "after": " in the park",
+              "answer": "fences",
+              "accepted": [],
+              "clipStart": 165.14,
+              "clipEnd": 175.82,
+              "transcript": "knocking down fences around the park, which then had to be repaired",
+              "trapDetail": "'knocking down fences' = 'damage to fences'.",
+              "distractors": [
+                "park"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Translocation",
+          "questions": [
+            {
+              "number": 32,
+              "before": "group of elephants from the same ",
+              "after": " was selected",
+              "answer": "family",
+              "accepted": [],
+              "clipStart": 211.29,
+              "clipEnd": 219.11,
+              "transcript": "groups of between eight and twenty, all belonging to one family",
+              "trapDetail": "'belonging to one family' = 'from the same family'.",
+              "distractors": [
+                "group"
+              ]
+            },
+            {
+              "number": 33,
+              "before": "staff made use of ",
+              "after": " to help guide the elephants",
+              "answer": "helicopters",
+              "accepted": [],
+              "clipStart": 227.9,
+              "clipEnd": 241.76,
+              "transcript": "flew over the park in helicopters and targeted a group, which were rounded up",
+              "trapDetail": "'flew in helicopters to round up elephants' -> 'made use of helicopters'.",
+              "distractors": [
+                "rangers",
+                "vets"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": null,
+          "questions": [
+            {
+              "number": 34,
+              "before": "Process completed quickly to reduce ",
+              "after": "",
+              "answer": "stress",
+              "accepted": [],
+              "clipStart": 262.94,
+              "clipEnd": 270.28,
+              "transcript": "done as quickly as possible so as to minimise the stress caused",
+              "trapDetail": "'minimise the stress' = 'reduce stress'.",
+              "distractors": [
+                "damage"
+              ]
+            },
+            {
+              "number": 35,
+              "before": "Elephants had to be turned on their ",
+              "after": " to avoid damage to lungs",
+              "answer": "sides",
+              "accepted": [],
+              "clipStart": 291.71,
+              "clipEnd": 296.49,
+              "transcript": "all the elephants had to be placed on their sides",
+              "trapDetail": "'placed on their sides'.",
+              "distractors": [
+                "lungs"
+              ]
+            },
+            {
+              "number": 36,
+              "before": "Elephants' ",
+              "after": " had to be monitored constantly",
+              "answer": "breathing",
+              "accepted": [],
+              "clipStart": 304.67,
+              "clipEnd": 308.81,
+              "transcript": "important to keep an eye on their breathing",
+              "trapDetail": "'keep an eye on their breathing' = 'breathing monitored constantly'.",
+              "distractors": [
+                "breaths"
+              ]
+            },
+            {
+              "number": 37,
+              "before": "Data including size of tusks and ",
+              "after": " was taken",
+              "answer": "feet",
+              "accepted": [],
+              "clipStart": 326.62,
+              "clipEnd": 339.2,
+              "transcript": "taken of each elephant's tusks... and also of their feet",
+              "trapDetail": "'tusks and also of their feet'.",
+              "distractors": [
+                "tusks"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Advantages",
+          "questions": [
+            {
+              "number": 38,
+              "before": "",
+              "after": " opportunities",
+              "answer": "employment",
+              "accepted": [],
+              "clipStart": 365.27,
+              "clipEnd": 374.55,
+              "transcript": "Employment prospects have improved enormously",
+              "trapDetail": "'Employment prospects' = 'employment opportunities'.",
+              "distractors": [
+                "community"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": null,
+          "questions": [
+            {
+              "number": 39,
+              "before": "Reduction in number of poachers and ",
+              "after": "",
+              "answer": "weapons",
+              "accepted": [],
+              "clipStart": 384.24,
+              "clipEnd": 391.8,
+              "transcript": "volunteered to give up their weapons, as they were no longer of any use",
+              "trapDetail": "'give up weapons' -> 'reduction in poachers and weapons'.",
+              "distractors": [
+                "poachers"
+              ]
+            },
+            {
+              "number": 40,
+              "before": "Increase in ",
+              "after": " as a contributor to GDP",
+              "answer": "tourism",
+              "accepted": [],
+              "clipStart": 423.89,
+              "clipEnd": 437.57,
+              "transcript": "big draw for tourism, which contributes five times more than the illegal wildlife trade to GDP",
+              "trapDetail": "'draw for tourism, which contributes to GDP'.",
+              "distractors": [
+                "wildlife trade"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

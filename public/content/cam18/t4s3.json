@@ -1,0 +1,566 @@
+{
+  "id": "t4s3",
+  "test": 4,
+  "section": 3,
+  "title": "Which TWO educational skills were shown in the video of c...",
+  "sentences": [
+    {
+      "index": 0,
+      "audio": "audio/t4s3/000.mp3",
+      "start": 61.27,
+      "end": 75.34,
+      "text": "So now I want you to discuss the lesson we've just been watching on the video and think about the ways in which origami can be a useful educational tool. Can you all work with the person sitting next to you...",
+      "blanks": [
+        {
+          "id": "t4s3-b001",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 136,
+          "charEnd": 152,
+          "answer": "educational tool",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "audio": "audio/t4s3/001.mp3",
+      "start": 75.34,
+      "end": 87.15,
+      "text": "I had no idea that such a simple thing like folding squares of paper to make the shape of something like a bird could be such an amazing tool. It's made me see origami in a whole new light.",
+      "blanks": []
+    },
+    {
+      "index": 2,
+      "audio": "audio/t4s3/002.mp3",
+      "start": 87.49,
+      "end": 93.83,
+      "text": "I know. It was interesting to see the educational skills the children were developing by doing origami.",
+      "blanks": []
+    },
+    {
+      "index": 3,
+      "audio": "audio/t4s3/003.mp3",
+      "start": 94.23,
+      "end": 101.51,
+      "text": "On the video you could see them really listening hard to make sure they did all the steps in the right order to make the bird.",
+      "blanks": []
+    },
+    {
+      "index": 4,
+      "audio": "audio/t4s3/004.mp3",
+      "start": 101.83,
+      "end": 116.69,
+      "text": "That's right. In this lesson they were working individually but it would also be interesting to see if the children could work out how to make something simple without being given any direction. That would help with building teamwork as well.",
+      "blanks": [
+        {
+          "id": "t4s3-b002",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 122,
+          "charEnd": 130,
+          "answer": "work out",
+          "accepted": []
+        },
+        {
+          "id": "t4s3-b003",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 225,
+          "charEnd": 233,
+          "answer": "teamwork",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "audio": "audio/t4s3/005.mp3",
+      "start": 116.99,
+      "end": 126.49,
+      "text": "Yes, but much more of a challenge. One thing that really stood out for me was that the children were all having fun while being taught something new.",
+      "blanks": [
+        {
+          "id": "t4s3-b004",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 57,
+          "charEnd": 66,
+          "answer": "stood out",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "audio": "audio/t4s3/006.mp3",
+      "start": 126.79,
+      "end": 138.59,
+      "text": "Which is a key aim of any lesson with this age group. And although these kids had no problems with folding the paper, with younger children you could do origami to help practise fine motor skills.",
+      "blanks": [
+        {
+          "id": "t4s3-b005",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 43,
+          "charEnd": 52,
+          "answer": "age group",
+          "accepted": []
+        },
+        {
+          "id": "t4s3-b006",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 178,
+          "charEnd": 195,
+          "answer": "fine motor skills",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "audio": "audio/t4s3/007.mp3",
+      "start": 138.99,
+      "end": 148.37,
+      "text": "Absolutely. Shall we talk about the individual children we saw on the video? I wrote all their names down and took some notes.",
+      "blanks": []
+    },
+    {
+      "index": 8,
+      "audio": "audio/t4s3/008.mp3",
+      "start": 148.69,
+      "end": 149.61,
+      "text": "Yes, I did too.",
+      "blanks": []
+    },
+    {
+      "index": 9,
+      "audio": "audio/t4s3/009.mp3",
+      "start": 150.11,
+      "end": 153.21,
+      "text": "OK, good. Let's start with Sid.",
+      "blanks": []
+    },
+    {
+      "index": 10,
+      "audio": "audio/t4s3/010.mp3",
+      "start": 153.73,
+      "end": 159.97,
+      "text": "He was interesting because before they started doing the origami, he was being quite disruptive.",
+      "blanks": [
+        {
+          "id": "t4s3-b007",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 85,
+          "charEnd": 95,
+          "answer": "disruptive",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "audio": "audio/t4s3/011.mp3",
+      "start": 160.29,
+      "end": 168.03,
+      "text": "Yes. He really benefited from having to use his hands – it helped him to settle down and start concentrating.",
+      "blanks": [
+        {
+          "id": "t4s3-b008",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 15,
+          "charEnd": 29,
+          "answer": "benefited from",
+          "accepted": []
+        },
+        {
+          "id": "t4s3-b009",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 73,
+          "charEnd": 84,
+          "answer": "settle down",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "audio": "audio/t4s3/012.mp3",
+      "start": 168.59,
+      "end": 176.71,
+      "text": "Yes, I noticed that too. What about Jack? I noticed he seemed to want to work things out for himself.",
+      "blanks": []
+    },
+    {
+      "index": 13,
+      "audio": "audio/t4s3/013.mp3",
+      "start": 176.97,
+      "end": 185.35,
+      "text": "Mmm. You could see him trying out different things rather than asking the teacher for help. What did you make of Naomi?",
+      "blanks": [
+        {
+          "id": "t4s3-b010",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 23,
+          "charEnd": 33,
+          "answer": "trying out",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "audio": "audio/t4s3/014.mp3",
+      "start": 185.35,
+      "end": 194.64,
+      "text": "She seemed to be losing interest at one point but then she decided she wanted her mouse to be the best and that motivated her to try harder.",
+      "blanks": [
+        {
+          "id": "t4s3-b011",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 17,
+          "charEnd": 32,
+          "answer": "losing interest",
+          "accepted": []
+        },
+        {
+          "id": "t4s3-b012",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 112,
+          "charEnd": 121,
+          "answer": "motivated",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "audio": "audio/t4s3/015.mp3",
+      "start": 195.1,
+      "end": 198.14,
+      "text": "She didn't seem satisfied with hers in the end, though.",
+      "blanks": [
+        {
+          "id": "t4s3-b013",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 16,
+          "charEnd": 30,
+          "answer": "satisfied with",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "audio": "audio/t4s3/016.mp3",
+      "start": 198.5,
+      "end": 199.54,
+      "text": "No.",
+      "blanks": []
+    },
+    {
+      "index": 17,
+      "audio": "audio/t4s3/017.mp3",
+      "start": 199.54,
+      "end": 209.37,
+      "text": "Anya was such a star. She listened so carefully and then produced the perfect bird with very little effort.",
+      "blanks": []
+    },
+    {
+      "index": 18,
+      "audio": "audio/t4s3/018.mp3",
+      "start": 209.37,
+      "end": 213.82,
+      "text": "Mmm – I think the teacher could have increased the level of difficulty for her.",
+      "blanks": [
+        {
+          "id": "t4s3-b014",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 51,
+          "charEnd": 70,
+          "answer": "level of difficulty",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "audio": "audio/t4s3/019.mp3",
+      "start": 214.26,
+      "end": 219.76,
+      "text": "Maybe. I think it was the first time Zara had come across origami.",
+      "blanks": [
+        {
+          "id": "t4s3-b015",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 46,
+          "charEnd": 57,
+          "answer": "come across",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "audio": "audio/t4s3/020.mp3",
+      "start": 220.2,
+      "end": 222.94,
+      "text": "She looked as if she didn't really get what was going on.",
+      "blanks": []
+    },
+    {
+      "index": 21,
+      "audio": "audio/t4s3/021.mp3",
+      "start": 223.26,
+      "end": 229.52,
+      "text": "She seemed unsure about what she was supposed to do. but in the end hers didn't turn out too badly.",
+      "blanks": [
+        {
+          "id": "t4s3-b016",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 80,
+          "charEnd": 88,
+          "answer": "turn out",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "audio": "audio/t4s3/022.mp3",
+      "start": 229.98,
+      "end": 233.5,
+      "text": "Yeah. I'm sure it was a positive learning experience for her.",
+      "blanks": [
+        {
+          "id": "t4s3-b017",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 33,
+          "charEnd": 52,
+          "answer": "learning experience",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "audio": "audio/t4s3/023.mp3",
+      "start": 233.5,
+      "end": 276.17,
+      "text": "Mmm.",
+      "blanks": []
+    },
+    {
+      "index": 24,
+      "audio": "audio/t4s3/024.mp3",
+      "start": 276.17,
+      "end": 283.49,
+      "text": "I think one reason why the origami activity worked so well in this class was that the teacher was well prepared.",
+      "blanks": [
+        {
+          "id": "t4s3-b018",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 98,
+          "charEnd": 111,
+          "answer": "well prepared",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "audio": "audio/t4s3/025.mp3",
+      "start": 283.87,
+      "end": 293.79,
+      "text": "Right. I think it would have taken me ages to prepare examples, showing each of the steps involved in making the bird. But that was a really good idea.",
+      "blanks": []
+    },
+    {
+      "index": 26,
+      "audio": "audio/t4s3/026.mp3",
+      "start": 294.37,
+      "end": 301.95,
+      "text": "The children could see what they were aiming for – and much better for them to be able to hold something, rather than just looking at pictures.",
+      "blanks": []
+    },
+    {
+      "index": 27,
+      "audio": "audio/t4s3/027.mp3",
+      "start": 302.37,
+      "end": 307.05,
+      "text": "Mmm – those physical examples supported her verbal explanations really well.",
+      "blanks": [
+        {
+          "id": "t4s3-b019",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 44,
+          "charEnd": 63,
+          "answer": "verbal explanations",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "audio": "audio/t4s3/028.mp3",
+      "start": 307.65,
+      "end": 312.96,
+      "text": "It's strange that origami isn't used more widely. Why do you think that is?",
+      "blanks": []
+    },
+    {
+      "index": 29,
+      "audio": "audio/t4s3/029.mp3",
+      "start": 312.96,
+      "end": 322.53,
+      "text": "Well, teachers may just feel it's not that appealing to children who are used to doing everything on computers, especially boys. Even if they're aware of the benefits.",
+      "blanks": [
+        {
+          "id": "t4s3-b020",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 43,
+          "charEnd": 55,
+          "answer": "appealing to",
+          "accepted": []
+        },
+        {
+          "id": "t4s3-b021",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 145,
+          "charEnd": 153,
+          "answer": "aware of",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "audio": "audio/t4s3/030.mp3",
+      "start": 323.01,
+      "end": 331.15,
+      "text": "Oh, I don't know. It's no different to any other craft activity. I bet it's because so many teachers are clumsy like me.",
+      "blanks": []
+    },
+    {
+      "index": 31,
+      "audio": "audio/t4s3/031.mp3",
+      "start": 331.67,
+      "end": 335.69,
+      "text": "That's true - too much effort required if you're not good with your hands.",
+      "blanks": []
+    },
+    {
+      "index": 32,
+      "audio": "audio/t4s3/032.mp3",
+      "start": 336.25,
+      "end": 342.46,
+      "text": "Well, anyway, I think we should try it out in our maths teaching practice with Year 3.",
+      "blanks": [
+        {
+          "id": "t4s3-b022",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 56,
+          "charEnd": 73,
+          "answer": "teaching practice",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 33,
+      "audio": "audio/t4s3/033.mp3",
+      "start": 342.46,
+      "end": 358.37,
+      "text": "I can see using origami is a really engaging way of reinforcing children's knowledge of geometric shapes, like they were doing in the video, but I think it would also work really well for presenting fractions, which is coming up soon.",
+      "blanks": [
+        {
+          "id": "t4s3-b023",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 36,
+          "charEnd": 44,
+          "answer": "engaging",
+          "accepted": []
+        },
+        {
+          "id": "t4s3-b024",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 88,
+          "charEnd": 104,
+          "answer": "geometric shapes",
+          "accepted": []
+        },
+        {
+          "id": "t4s3-b025",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 199,
+          "charEnd": 208,
+          "answer": "fractions",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 34,
+      "audio": "audio/t4s3/034.mp3",
+      "start": 358.75,
+      "end": 369.59,
+      "text": "Good idea – that's something most of the kids in that class might struggle with. Origami would also be good practice for using symmetry- but I think they did that last term.",
+      "blanks": [
+        {
+          "id": "t4s3-b026",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 66,
+          "charEnd": 79,
+          "answer": "struggle with",
+          "accepted": []
+        },
+        {
+          "id": "t4s3-b027",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 127,
+          "charEnd": 135,
+          "answer": "symmetry",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 35,
+      "audio": "audio/t4s3/035.mp3",
+      "start": 370.03,
+      "end": 375.71,
+      "text": "OK – well let's try and get some ideas together and plan the lesson next week.",
+      "blanks": []
+    },
+    {
+      "index": 36,
+      "audio": "audio/t4s3/036.mp3",
+      "start": 375.71,
+      "end": 384.76,
+      "text": "OK, if you could all stop...",
+      "blanks": []
+    }
+  ]
+}

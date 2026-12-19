@@ -1,0 +1,55 @@
+.viewport {
+  display: block;
+  min-width: 0;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.trackIdle {
+  display: block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.trackActive {
+  display: inline-block;
+  white-space: nowrap;
+  will-change: transform, opacity;
+  animation: marquee-pan var(--marquee-duration, var(--marquee-min-duration)) linear infinite;
+}
+
+/* 开头轻顿 -> 匀速滚到末尾 -> 末尾轻顿 -> 轻淡重置回开头，不无缝循环。 */
+@keyframes marquee-pan {
+  0%,
+  14% {
+    transform: translateX(0);
+    opacity: 1;
+  }
+  72%,
+  88% {
+    transform: translateX(var(--marquee-shift, 0px));
+    opacity: 1;
+  }
+  94% {
+    transform: translateX(var(--marquee-shift, 0px));
+    opacity: 0;
+  }
+  95% {
+    transform: translateX(0);
+    opacity: 0;
+  }
+  100% {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .trackActive {
+    display: block;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    animation: none;
+  }
+}

@@ -1,0 +1,99 @@
+import { resolve } from "node:path";
+import type { DatabaseSync } from "node:sqlite";
+import { pathToFileURL } from "node:url";
+import { DEFAULT_POINT_POLICY, type PointPolicy } from "../src/lib/points/rules.ts";
+import { openDb, immediate } from "./db.ts";
+import { loadConfig } from "./config.ts";
+import { backfillExistingUsersPoints } from "./points.ts";
+
+export function runMigrations(db: DatabaseSync, policy: PointPolicy = DEFAULT_POINT_POLICY) {
+  immediate(db, () => {
+    db.exec("CREATE TABLE IF NOT EXISTS schema_migrations(version INTEGER PRIMARY KEY)");
+    if (!db.prepare("SELECT 1 FROM schema_migrations WHERE version=1").get()) db.exec(`
+      CREATE TABLE users(id TEXT PRIMARY KEY, phone TEXT NOT NULL UNIQUE, nickname TEXT NOT NULL,
+        avatar_id TEXT NOT NULL, terms_version TEXT NOT NULL, privacy_version TEXT NOT NULL,
+        agreed_at INTEGER NOT NULL, created_at INTEGER NOT NULL, updated_at INTEGER NOT NULL);
+      CREATE TABLE sessions(id TEXT PRIMARY KEY, token_hash TEXT UNIQUE NOT NULL,
+        user_id TEXT NOT NULL REFERENCES users(id), user_agent TEXT, ip TEXT, created_at INTEGER NOT NULL,
+        last_seen_at INTEGER NOT NULL, expires_at INTEGER NOT NULL, revoked_at INTEGER);
+      CREATE TABLE sms_challenges(id TEXT PRIMARY KEY, phone TEXT NOT NULL, ip TEXT NOT NULL,
+        status TEXT NOT NULL, attempts INTEGER NOT NULL DEFAULT 0, max_attempts INTEGER NOT NULL,
+        in_flight INTEGER NOT NULL DEFAULT 0,
+        biz_id TEXT, expires_at INTEGER NOT NULL, consumed_at INTEGER, created_at INTEGER NOT NULL);
+      CREATE INDEX challenges_phone ON sms_challenges(phone,created_at DESC);
+      CREATE TABLE sms_send_events(id INTEGER PRIMARY KEY AUTOINCREMENT, phone TEXT NOT NULL,
+        ip TEXT NOT NULL, day_key TEXT NOT NULL, status TEXT NOT NULL, request_id TEXT, created_at INTEGER NOT NULL);
+      CREATE INDEX events_phone ON sms_send_events(phone,created_at);
+      CREATE INDEX events_ip ON sms_send_events(ip,created_at);
+      CREATE TABLE user_learning_data(user_id TEXT PRIMARY KEY REFERENCES users(id), revision INTEGER NOT NULL,
+        payload_json TEXT NOT NULL, updated_at INTEGER NOT NULL);
+      INSERT INTO schema_migrations VALUES(1);
+    `);
+    if (!db.prepare("SELECT 1 FROM schema_migrations WHERE version=2").get()) db.exec(`
+      CREATE TABLE daily_check_ins(
+        user_id TEXT NOT NULL REFERENCES users(id),
+        day_key TEXT NOT NULL,
+        checked_at INTEGER NOT NULL,
+        PRIMARY KEY(user_id, day_key)
+      );
+      INSERT INTO schema_migrations VALUES(2);
+    `);
+    if (!db.prepare("SELECT 1 FROM schema_migrations WHERE version=3").get()) {
+      db.exec(`
+        CREATE TABLE point_ledger(
+          id INTEGER PRIMARY KEY AUTOINCREMENT,
+          user_id TEXT NOT NULL REFERENCES users(id),
+          dedup_key TEXT NOT NULL UNIQUE,
+          reason TEXT NOT NULL,
+          milestone_id TEXT,
+          label TEXT NOT NULL,
+          delta INTEGER NOT NULL,
+          balance_after INTEGER NOT NULL,
+          day_key TEXT,
+          streak_day INTEGER,
+          is_backfill INTEGER NOT NULL DEFAULT 0,
+          created_at INTEGER NOT NULL
+        );
+        CREATE INDEX point_ledger_user_id_idx ON point_ledger(user_id, id DESC);
+      `);
+      backfillExistingUsersPoints(db, policy);
+      db.exec("INSERT INTO schema_migrations VALUES(3)");
+    }
+    if (!db.prepare("SELECT 1 FROM schema_migrations WHERE version=4").get()) db.exec(`
+      CREATE TABLE dialogue_jobs(
+        id TEXT PRIMARY KEY, user_id TEXT NOT NULL REFERENCES users(id), exam TEXT NOT NULL,
+        cycle INTEGER NOT NULL, request_id TEXT NOT NULL, version INTEGER NOT NULL DEFAULT 1,
+        status TEXT NOT NULL CHECK(status IN ('reserved','generating','completed','partial','failed','released')),
+        words_json TEXT NOT NULL, created_at INTEGER NOT NULL, updated_at INTEGER NOT NULL,
+        UNIQUE(user_id,request_id));
+      CREATE TABLE dialogue_parts(
+        job_id TEXT NOT NULL REFERENCES dialogue_jobs(id), part_no INTEGER NOT NULL,
+        version INTEGER NOT NULL DEFAULT 1, status TEXT NOT NULL, targets_json TEXT NOT NULL,
+        script_json TEXT, attempts_json TEXT, metrics_json TEXT, failure_reason TEXT,
+        retries_used INTEGER NOT NULL DEFAULT 0, updated_at INTEGER NOT NULL, PRIMARY KEY(job_id,part_no));
+      CREATE TABLE dialogue_words(
+        user_id TEXT NOT NULL REFERENCES users(id), exam TEXT NOT NULL, cycle INTEGER NOT NULL,
+        word_key TEXT NOT NULL, reserved_job_id TEXT, last_used_seq INTEGER, updated_at INTEGER NOT NULL,
+        PRIMARY KEY(user_id,exam,cycle,word_key));
+      CREATE TABLE dialogue_cycles(
+        user_id TEXT NOT NULL REFERENCES users(id), exam TEXT NOT NULL, current_cycle INTEGER NOT NULL DEFAULT 1,
+        next_seq INTEGER NOT NULL DEFAULT 1, updated_at INTEGER NOT NULL, PRIMARY KEY(user_id,exam));
+      INSERT INTO schema_migrations VALUES(4);
+    `);
+    if (!db.prepare("SELECT 1 FROM schema_migrations WHERE version=5").get()) db.exec(`
+      ALTER TABLE dialogue_jobs ADD COLUMN plan_json TEXT;
+      ALTER TABLE dialogue_jobs ADD COLUMN lease_owner TEXT;
+      ALTER TABLE dialogue_jobs ADD COLUMN lease_expires_at INTEGER;
+      ALTER TABLE dialogue_jobs ADD COLUMN failure_reason TEXT;
+      ALTER TABLE dialogue_parts ADD COLUMN voice_json TEXT;
+      ALTER TABLE dialogue_parts ADD COLUMN audio_json TEXT;
+      CREATE INDEX dialogue_jobs_queue_idx ON dialogue_jobs(status, lease_expires_at, created_at);
+      INSERT INTO schema_migrations VALUES(5);
+    `);
+  });
+}
+if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1])).href) {
+  const config = loadConfig();
+  const db = openDb(config.dbPath);
+  try { runMigrations(db, config.pointsPolicy); } finally { db.close(); }
+}

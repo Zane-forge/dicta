@@ -1,0 +1,174 @@
+{
+  "id": "cam17-t1-p1-q1-10",
+  "bookId": "cam17",
+  "bookNumber": 17,
+  "test": 1,
+  "part": 1,
+  "firstQuestion": 1,
+  "lastQuestion": 10,
+  "audio": "cam17/audio/cam17-t1-p1.mp3",
+  "durationSec": 406.04,
+  "blocks": [
+    {
+      "kind": "completion",
+      "firstQuestion": 1,
+      "lastQuestion": 10,
+      "instruction": "ONE WORD AND/OR A NUMBER",
+      "sections": [
+        {
+          "heading": "Beach",
+          "questions": [
+            {
+              "number": 1,
+              "before": "making sure the beach does not have ",
+              "after": " on it",
+              "answer": "litter",
+              "accepted": [],
+              "clipStart": 110.95,
+              "clipEnd": 115.01,
+              "transcript": "trying to keep the beach free of litter",
+              "trapDetail": "'free of litter' = 'does not have litter on it'.",
+              "distractors": []
+            },
+            {
+              "number": 2,
+              "before": "no ",
+              "after": "",
+              "answer": "dogs",
+              "accepted": [],
+              "clipStart": 128.03,
+              "clipEnd": 137.59,
+              "transcript": "banned from the beach itself. You can take them along the cliffs",
+              "trapDetail": "'dogs banned from beach' = 'no dogs'.",
+              "distractors": [
+                "children"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Nature reserve",
+          "questions": [
+            {
+              "number": 3,
+              "before": "next task is taking action to attract ",
+              "after": " to the place",
+              "answer": "insects",
+              "accepted": [],
+              "clipStart": 158.93,
+              "clipEnd": 166.99,
+              "transcript": "next we're going to work on encouraging insects",
+              "trapDetail": "'encouraging insects' = 'attract insects'.",
+              "distractors": [
+                "birds"
+              ]
+            },
+            {
+              "number": 4,
+              "before": "identifying types of ",
+              "after": "",
+              "answer": "butterflies",
+              "accepted": [],
+              "clipStart": 171.77,
+              "clipEnd": 178.57,
+              "transcript": "identify the different species of butterflies that visit the reserve",
+              "trapDetail": "'species of butterflies' = 'types of butterflies'.",
+              "distractors": []
+            },
+            {
+              "number": 5,
+              "before": "building a new ",
+              "after": "",
+              "answer": "wall",
+              "accepted": [],
+              "clipStart": 189.87,
+              "clipEnd": 197.45,
+              "transcript": "replacing the wall on the southern side",
+              "trapDetail": "'replacing the wall' = 'building a new wall'.",
+              "distractors": [
+                "paths"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Saturday event",
+          "questions": [
+            {
+              "number": 6,
+              "before": "walk across the sands and reach the ",
+              "after": "",
+              "answer": "island",
+              "accepted": [],
+              "clipStart": 266.48,
+              "clipEnd": 270.96,
+              "transcript": "sands are dry enough for us to walk to the island without getting wet",
+              "trapDetail": "'walk to the island' = 'reach the island'.",
+              "distractors": [
+                "car park",
+                "Dunsmore Beach"
+              ]
+            },
+            {
+              "number": 7,
+              "before": "wear appropriate ",
+              "after": "",
+              "answer": "boots",
+              "accepted": [],
+              "clipStart": 294.32,
+              "clipEnd": 300.02,
+              "transcript": "make sure your boots are waterproof",
+              "trapDetail": "'waterproof boots' = 'appropriate boots'.",
+              "distractors": []
+            }
+          ]
+        },
+        {
+          "heading": "Woodwork session",
+          "questions": [
+            {
+              "number": 8,
+              "before": "suitable for ",
+              "after": " to participate in",
+              "answer": "beginners",
+              "accepted": [],
+              "clipStart": 316.98,
+              "clipEnd": 319.88,
+              "transcript": "Is it OK for beginners to take part? Yes",
+              "trapDetail": "'take part' = 'participate in'.",
+              "distractors": []
+            },
+            {
+              "number": 9,
+              "before": "making ",
+              "after": " out of wood",
+              "answer": "spoons",
+              "accepted": [],
+              "clipStart": 334.98,
+              "clipEnd": 340.44,
+              "transcript": "You'll be starting with wooden spoons, and of course learning how to use the tools",
+              "trapDetail": "'wooden spoons' = 'spoons out of wood'.",
+              "distractors": [
+                "tools"
+              ]
+            },
+            {
+              "number": 10,
+              "before": "cost of session (no camping): £ ",
+              "after": "",
+              "answer": "35",
+              "accepted": [],
+              "clipStart": 350.66,
+              "clipEnd": 358.82,
+              "transcript": "There's a charge of £35, including lunch, or £40 if you want to camp",
+              "trapDetail": "£40 with camping (distractor); without camping is '£35'.",
+              "distractors": [
+                "40"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

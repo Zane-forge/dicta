@@ -1,0 +1,1074 @@
+{
+  "id": "t2s1",
+  "test": 2,
+  "section": 1,
+  "title": "Section A · 长对话",
+  "sentences": [
+    {
+      "index": 0,
+      "audio": "audio/t2s1/000.mp3",
+      "start": 1.21,
+      "end": 9.91,
+      "text": "We are down to two candidates for one position, and we need to decide by the end of the day in order to finalize this whole procedure.",
+      "blanks": [
+        {
+          "id": "t2s1-b001",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 19,
+          "charEnd": 29,
+          "answer": "candidates",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b002",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 104,
+          "charEnd": 112,
+          "answer": "finalize",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b003",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 124,
+          "charEnd": 133,
+          "answer": "procedure",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "audio": "audio/t2s1/001.mp3",
+      "start": 11.15,
+      "end": 13.57,
+      "text": "Yes, but it isn't an easy choice to make.",
+      "blanks": []
+    },
+    {
+      "index": 2,
+      "audio": "audio/t2s1/002.mp3",
+      "start": 13.75,
+      "end": 15.77,
+      "text": "Both applicants are quite strong.",
+      "blanks": [
+        {
+          "id": "t2s1-b004",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 5,
+          "charEnd": 15,
+          "answer": "applicants",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "audio": "audio/t2s1/003.mp3",
+      "start": 16.33,
+      "end": 17.47,
+      "text": "Let's get to it, then.",
+      "blanks": []
+    },
+    {
+      "index": 4,
+      "audio": "audio/t2s1/004.mp3",
+      "start": 18.07,
+      "end": 22.71,
+      "text": "Both of them went to good universities, and both of them studied business-related subjects.",
+      "blanks": [
+        {
+          "id": "t2s1-b005",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 82,
+          "charEnd": 90,
+          "answer": "subjects",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "audio": "audio/t2s1/005.mp3",
+      "start": 23.33,
+      "end": 26.67,
+      "text": "So academically, I'd say they're pretty much the same.",
+      "blanks": [
+        {
+          "id": "t2s1-b006",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 33,
+          "charEnd": 44,
+          "answer": "pretty much",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "audio": "audio/t2s1/006.mp3",
+      "start": 27.05,
+      "end": 27.65,
+      "text": "What do you think?",
+      "blanks": []
+    },
+    {
+      "index": 7,
+      "audio": "audio/t2s1/007.mp3",
+      "start": 28.49,
+      "end": 29.43,
+      "text": "I would agree, yes.",
+      "blanks": []
+    },
+    {
+      "index": 8,
+      "audio": "audio/t2s1/008.mp3",
+      "start": 29.61,
+      "end": 37.07,
+      "text": "The only difference worth noting, perhaps, is that it looks like Rachel scored moderately stronger grades throughout high school and university.",
+      "blanks": [
+        {
+          "id": "t2s1-b007",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 20,
+          "charEnd": 32,
+          "answer": "worth noting",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b008",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 99,
+          "charEnd": 105,
+          "answer": "grades",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "audio": "audio/t2s1/009.mp3",
+      "start": 37.73,
+      "end": 40.69,
+      "text": "But as I said, only a tiny bit higher than Peter.",
+      "blanks": []
+    },
+    {
+      "index": 10,
+      "audio": "audio/t2s1/010.mp3",
+      "start": 41.17,
+      "end": 42.87,
+      "text": "That's true, and worth noting.",
+      "blanks": [
+        {
+          "id": "t2s1-b009",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 17,
+          "charEnd": 29,
+          "answer": "worth noting",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "audio": "audio/t2s1/011.mp3",
+      "start": 43.13,
+      "end": 43.59,
+      "text": "Thank you.",
+      "blanks": []
+    },
+    {
+      "index": 12,
+      "audio": "audio/t2s1/012.mp3",
+      "start": 44.05,
+      "end": 46.45,
+      "text": "In addition, Rachel interviewed very well.",
+      "blanks": [
+        {
+          "id": "t2s1-b010",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 20,
+          "charEnd": 31,
+          "answer": "interviewed",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "audio": "audio/t2s1/013.mp3",
+      "start": 46.77,
+      "end": 49.21,
+      "text": "I thought she came across as bright and alert.",
+      "blanks": [
+        {
+          "id": "t2s1-b011",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 14,
+          "charEnd": 25,
+          "answer": "came across",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b012",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 29,
+          "charEnd": 45,
+          "answer": "bright and alert",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "audio": "audio/t2s1/014.mp3",
+      "start": 49.67,
+      "end": 49.97,
+      "text": "Yes.",
+      "blanks": []
+    },
+    {
+      "index": 15,
+      "audio": "audio/t2s1/015.mp3",
+      "start": 50.65,
+      "end": 56.23,
+      "text": "She asked some very good questions about the position and the company, which made me think she is very keen about the job.",
+      "blanks": [
+        {
+          "id": "t2s1-b013",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 45,
+          "charEnd": 53,
+          "answer": "position",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b014",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 103,
+          "charEnd": 107,
+          "answer": "keen",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "audio": "audio/t2s1/016.mp3",
+      "start": 57.27,
+      "end": 58.71,
+      "text": "I thought so, too.",
+      "blanks": []
+    },
+    {
+      "index": 17,
+      "audio": "audio/t2s1/017.mp3",
+      "start": 58.71,
+      "end": 60.47,
+      "text": "Now, let's look at Peter's interview performance.",
+      "blanks": [
+        {
+          "id": "t2s1-b015",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 27,
+          "charEnd": 48,
+          "answer": "interview performance",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "audio": "audio/t2s1/018.mp3",
+      "start": 60.99,
+      "end": 62.71,
+      "text": "I thought he also did very well.",
+      "blanks": []
+    },
+    {
+      "index": 19,
+      "audio": "audio/t2s1/019.mp3",
+      "start": 63.15,
+      "end": 66.79,
+      "text": "He came across as respectful and professional, wouldn't you say?",
+      "blanks": [
+        {
+          "id": "t2s1-b016",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 18,
+          "charEnd": 45,
+          "answer": "respectful and professional",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "audio": "audio/t2s1/020.mp3",
+      "start": 67.55,
+      "end": 68.37,
+      "text": "Calm and poised.",
+      "blanks": []
+    },
+    {
+      "index": 21,
+      "audio": "audio/t2s1/021.mp3",
+      "start": 68.79,
+      "end": 70.15,
+      "text": "Very mature for his age.",
+      "blanks": [
+        {
+          "id": "t2s1-b017",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 5,
+          "charEnd": 11,
+          "answer": "mature",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "audio": "audio/t2s1/022.mp3",
+      "start": 71.03,
+      "end": 71.11,
+      "text": "Exactly.",
+      "blanks": []
+    },
+    {
+      "index": 23,
+      "audio": "audio/t2s1/023.mp3",
+      "start": 71.71,
+      "end": 75.93,
+      "text": "In my notes, I wrote that he seemed composed and in control of his emotions.",
+      "blanks": [
+        {
+          "id": "t2s1-b018",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 36,
+          "charEnd": 44,
+          "answer": "composed",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b019",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 49,
+          "charEnd": 59,
+          "answer": "in control",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b020",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 67,
+          "charEnd": 75,
+          "answer": "emotions",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "audio": "audio/t2s1/024.mp3",
+      "start": 76.59,
+      "end": 78.97,
+      "text": "I think he definitely looked more mature than Rachel.",
+      "blanks": []
+    },
+    {
+      "index": 25,
+      "audio": "audio/t2s1/025.mp3",
+      "start": 79.49,
+      "end": 80.37,
+      "text": "Interesting.",
+      "blanks": []
+    },
+    {
+      "index": 26,
+      "audio": "audio/t2s1/026.mp3",
+      "start": 80.87,
+      "end": 91.19,
+      "text": "So, we agree that Rachel appeared inexperienced and less mature than Peter, even though both candidates are the same age and have practically no work experience.",
+      "blanks": [
+        {
+          "id": "t2s1-b021",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 34,
+          "charEnd": 47,
+          "answer": "inexperienced",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b022",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 145,
+          "charEnd": 160,
+          "answer": "work experience",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "audio": "audio/t2s1/027.mp3",
+      "start": 92.37,
+      "end": 97.03,
+      "text": "When comparing them side by side, yes, Peter seemed more self-assured somehow.",
+      "blanks": [
+        {
+          "id": "t2s1-b023",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 20,
+          "charEnd": 32,
+          "answer": "side by side",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "audio": "audio/t2s1/028.mp3",
+      "start": 97.39,
+      "end": 99.47,
+      "text": "Maybe it was something about their body language.",
+      "blanks": [
+        {
+          "id": "t2s1-b024",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 35,
+          "charEnd": 48,
+          "answer": "body language",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "audio": "audio/t2s1/029.mp3",
+      "start": 100.11,
+      "end": 100.37,
+      "text": "Sure.",
+      "blanks": []
+    },
+    {
+      "index": 30,
+      "audio": "audio/t2s1/030.mp3",
+      "start": 100.63,
+      "end": 102.49,
+      "text": "Maybe he was simply less nervous.",
+      "blanks": [
+        {
+          "id": "t2s1-b025",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 25,
+          "charEnd": 32,
+          "answer": "nervous",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "audio": "audio/t2s1/031.mp3",
+      "start": 103.25,
+      "end": 103.39,
+      "text": "Maybe.",
+      "blanks": []
+    },
+    {
+      "index": 32,
+      "audio": "audio/t2s1/032.mp3",
+      "start": 103.99,
+      "end": 104.33,
+      "text": "Who knows?",
+      "blanks": []
+    },
+    {
+      "index": 33,
+      "audio": "audio/t2s1/033.mp3",
+      "start": 104.95,
+      "end": 107.37,
+      "text": "To be honest, I think I like Rachel better.",
+      "blanks": []
+    },
+    {
+      "index": 34,
+      "audio": "audio/t2s1/034.mp3",
+      "start": 107.91,
+      "end": 108.29,
+      "text": "Hmm.",
+      "blanks": []
+    },
+    {
+      "index": 35,
+      "audio": "audio/t2s1/035.mp3",
+      "start": 108.65,
+      "end": 108.89,
+      "text": "Really?",
+      "blanks": []
+    },
+    {
+      "index": 36,
+      "audio": "audio/t2s1/036.mp3",
+      "start": 109.31,
+      "end": 110.39,
+      "text": "I think I like Peter.",
+      "blanks": []
+    },
+    {
+      "index": 37,
+      "audio": "audio/t2s1/037.mp3",
+      "start": 111.19,
+      "end": 111.53,
+      "text": "Ah, well.",
+      "blanks": []
+    },
+    {
+      "index": 38,
+      "audio": "audio/t2s1/038.mp3",
+      "start": 111.99,
+      "end": 121.55,
+      "text": "If there's a tie, and we can't come to an agreement, then we'll take it to John and let him cast the deciding vote.",
+      "blanks": [
+        {
+          "id": "t2s1-b026",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 42,
+          "charEnd": 51,
+          "answer": "agreement",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b027",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 101,
+          "charEnd": 114,
+          "answer": "deciding vote",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 39,
+      "audio": "audio/t2s1/039.mp3",
+      "start": 199.91,
+      "end": 207.53,
+      "text": "We're here with Clementine Ortega, head designer of the private fashion label L'Orange, to discuss her latest collection.",
+      "blanks": [
+        {
+          "id": "t2s1-b028",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 35,
+          "charEnd": 48,
+          "answer": "head designer",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b029",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 103,
+          "charEnd": 120,
+          "answer": "latest collection",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 40,
+      "audio": "audio/t2s1/040.mp3",
+      "start": 207.97,
+      "end": 208.35,
+      "text": "Ms.",
+      "blanks": []
+    },
+    {
+      "index": 41,
+      "audio": "audio/t2s1/041.mp3",
+      "start": 208.71,
+      "end": 211.43,
+      "text": "Ortega, how would you describe this season's look?",
+      "blanks": []
+    },
+    {
+      "index": 42,
+      "audio": "audio/t2s1/042.mp3",
+      "start": 212.15,
+      "end": 219.53,
+      "text": "To be honest, my preferred style has always been on the ambiguous side, and I think this collection is even more so.",
+      "blanks": [
+        {
+          "id": "t2s1-b030",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 17,
+          "charEnd": 32,
+          "answer": "preferred style",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b031",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 56,
+          "charEnd": 65,
+          "answer": "ambiguous",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 43,
+      "audio": "audio/t2s1/043.mp3",
+      "start": 220.13,
+      "end": 223.57,
+      "text": "I try not to adhere to social norms and expectations.",
+      "blanks": [
+        {
+          "id": "t2s1-b032",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 13,
+          "charEnd": 22,
+          "answer": "adhere to",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b033",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 23,
+          "charEnd": 35,
+          "answer": "social norms",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b034",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 40,
+          "charEnd": 52,
+          "answer": "expectations",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 44,
+      "audio": "audio/t2s1/044.mp3",
+      "start": 224.09,
+      "end": 229.29,
+      "text": "Rather, I always try to incorporate something slightly absurd into my aesthetic.",
+      "blanks": [
+        {
+          "id": "t2s1-b035",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 24,
+          "charEnd": 35,
+          "answer": "incorporate",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b036",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 55,
+          "charEnd": 61,
+          "answer": "absurd",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 45,
+      "audio": "audio/t2s1/045.mp3",
+      "start": 229.97,
+      "end": 234.57,
+      "text": "The assortments of accessories in this collection have had quite the impact on critics.",
+      "blanks": [
+        {
+          "id": "t2s1-b037",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 19,
+          "charEnd": 30,
+          "answer": "accessories",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b038",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 69,
+          "charEnd": 75,
+          "answer": "impact",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b039",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 79,
+          "charEnd": 86,
+          "answer": "critics",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 46,
+      "audio": "audio/t2s1/046.mp3",
+      "start": 234.57,
+      "end": 240.59,
+      "text": "The dazzling cape deployed at the end of the show, for example, bewildered many in the audience.",
+      "blanks": [
+        {
+          "id": "t2s1-b040",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 87,
+          "charEnd": 95,
+          "answer": "audience",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 47,
+      "audio": "audio/t2s1/047.mp3",
+      "start": 241.27,
+      "end": 243.29,
+      "text": "What was your inspiration for this piece?",
+      "blanks": []
+    },
+    {
+      "index": 48,
+      "audio": "audio/t2s1/048.mp3",
+      "start": 243.87,
+      "end": 251.71,
+      "text": "Over the summer, I traveled through rural mountain villages throughout Asia in search of handicrafts to decorate my new studio with.",
+      "blanks": [
+        {
+          "id": "t2s1-b041",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 36,
+          "charEnd": 41,
+          "answer": "rural",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b042",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 76,
+          "charEnd": 88,
+          "answer": "in search of",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b043",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 89,
+          "charEnd": 100,
+          "answer": "handicrafts",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 49,
+      "audio": "audio/t2s1/049.mp3",
+      "start": 252.27,
+      "end": 256.45,
+      "text": "The embroidery done by the women in a particular village was so exquisite.",
+      "blanks": [
+        {
+          "id": "t2s1-b044",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 38,
+          "charEnd": 48,
+          "answer": "particular",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b045",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 64,
+          "charEnd": 73,
+          "answer": "exquisite",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 50,
+      "audio": "audio/t2s1/050.mp3",
+      "start": 256.89,
+      "end": 258.59,
+      "text": "I couldn't stop thinking about it.",
+      "blanks": []
+    },
+    {
+      "index": 51,
+      "audio": "audio/t2s1/051.mp3",
+      "start": 258.59,
+      "end": 262.13,
+      "text": "Trying to recreate their designs would have been futile.",
+      "blanks": [
+        {
+          "id": "t2s1-b046",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 10,
+          "charEnd": 18,
+          "answer": "recreate",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b047",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 49,
+          "charEnd": 55,
+          "answer": "futile",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 52,
+      "audio": "audio/t2s1/052.mp3",
+      "start": 262.59,
+      "end": 265.77,
+      "text": "So instead, I applied my own eccentric approach.",
+      "blanks": []
+    },
+    {
+      "index": 53,
+      "audio": "audio/t2s1/053.mp3",
+      "start": 266.63,
+      "end": 271.25,
+      "text": "Using glitter, I drew similar intricate patterns onto the velvet cape.",
+      "blanks": [
+        {
+          "id": "t2s1-b048",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 30,
+          "charEnd": 48,
+          "answer": "intricate patterns",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 54,
+      "audio": "audio/t2s1/054.mp3",
+      "start": 271.93,
+      "end": 275.89,
+      "text": "This ended up in the glamorous, luminous look that concluded the show.",
+      "blanks": [
+        {
+          "id": "t2s1-b049",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 5,
+          "charEnd": 13,
+          "answer": "ended up",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b050",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 51,
+          "charEnd": 60,
+          "answer": "concluded",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 55,
+      "audio": "audio/t2s1/055.mp3",
+      "start": 276.41,
+      "end": 281.41,
+      "text": "It was indeed majestic, and yet, dare I say, masculine at the same time.",
+      "blanks": []
+    },
+    {
+      "index": 56,
+      "audio": "audio/t2s1/056.mp3",
+      "start": 281.41,
+      "end": 283.41,
+      "text": "Well, yes, that was intentional.",
+      "blanks": []
+    },
+    {
+      "index": 57,
+      "audio": "audio/t2s1/057.mp3",
+      "start": 283.99,
+      "end": 288.63,
+      "text": "I like to merge styles that are often at opposite ends of the fashion spectrum.",
+      "blanks": [
+        {
+          "id": "t2s1-b051",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 10,
+          "charEnd": 22,
+          "answer": "merge styles",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b052",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 41,
+          "charEnd": 54,
+          "answer": "opposite ends",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 58,
+      "audio": "audio/t2s1/058.mp3",
+      "start": 289.33,
+      "end": 295.95,
+      "text": "Hence, the sparkling cape was paired with a traditional power suit you would typically see in a business setting.",
+      "blanks": []
+    },
+    {
+      "index": 59,
+      "audio": "audio/t2s1/059.mp3",
+      "start": 296.41,
+      "end": 299.31,
+      "text": "It was sensational, if I do say so myself.",
+      "blanks": []
+    },
+    {
+      "index": 60,
+      "audio": "audio/t2s1/060.mp3",
+      "start": 300.11,
+      "end": 301.41,
+      "text": "Spectacular for sure!",
+      "blanks": []
+    },
+    {
+      "index": 61,
+      "audio": "audio/t2s1/061.mp3",
+      "start": 301.83,
+      "end": 303.25,
+      "text": "A stunning show all around.",
+      "blanks": []
+    },
+    {
+      "index": 62,
+      "audio": "audio/t2s1/062.mp3",
+      "start": 303.87,
+      "end": 313.05,
+      "text": "Going against stereotypes, the incorporation of indigenous aspects, along with your underlying signature touch, made this collection a statement of the season.",
+      "blanks": [
+        {
+          "id": "t2s1-b053",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 14,
+          "charEnd": 25,
+          "answer": "stereotypes",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b054",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 84,
+          "charEnd": 94,
+          "answer": "underlying",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b055",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 95,
+          "charEnd": 110,
+          "answer": "signature touch",
+          "accepted": []
+        }
+      ]
+    },
+    {
+      "index": 63,
+      "audio": "audio/t2s1/063.mp3",
+      "start": 313.65,
+      "end": 320.03,
+      "text": "You have proven yourself a formidable young designer, and we can't wait to see what creations you come up with next.",
+      "blanks": [
+        {
+          "id": "t2s1-b056",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 27,
+          "charEnd": 37,
+          "answer": "formidable",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b057",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 84,
+          "charEnd": 93,
+          "answer": "creations",
+          "accepted": []
+        },
+        {
+          "id": "t2s1-b058",
+          "kind": "frequent",
+          "questionNo": null,
+          "charStart": 98,
+          "charEnd": 110,
+          "answer": "come up with",
+          "accepted": []
+        }
+      ]
+    }
+  ]
+}

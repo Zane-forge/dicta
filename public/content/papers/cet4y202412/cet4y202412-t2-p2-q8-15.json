@@ -1,0 +1,420 @@
+{
+  "id": "cet4y202412-t2-p2-q8-15",
+  "bookId": "cet4y202412",
+  "bookNumber": 202412,
+  "exam": "cet4",
+  "year": 2024,
+  "month": 12,
+  "variant": 2,
+  "materialType": "conversation",
+  "test": 2,
+  "part": 2,
+  "firstQuestion": 8,
+  "lastQuestion": 15,
+  "audio": "cet4y202412/audio/cet4y202412-t2-p2.mp3",
+  "durationSec": 377.15,
+  "blocks": [
+    {
+      "kind": "choice",
+      "firstQuestion": 8,
+      "lastQuestion": 11,
+      "instruction": "Conversation 1 · Questions 8–11",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 0,
+        "end": 183.74
+      },
+      "questions": [
+        {
+          "numbers": [
+            8
+          ],
+          "selectCount": 1,
+          "prompt": "Why has the man stopped paying online for the last three months?",
+          "options": [
+            {
+              "key": "A",
+              "text": "He found it had caused him much inconvenience."
+            },
+            {
+              "key": "B",
+              "text": "It led him to spend more money than necessary."
+            },
+            {
+              "key": "C",
+              "text": "It was much less secure than paying with cash."
+            },
+            {
+              "key": "D",
+              "text": "He wanted to be less dependent on his phone."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 14.76,
+          "clipEnd": 26.37,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 14.76,
+              "end": 26.37
+            }
+          ],
+          "transcript": "But paying online is too convenient and I spent too much money on things I didn't need.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202412",
+              "sectionId": "t2s2",
+              "sentenceIndex": 6
+            }
+          ]
+        },
+        {
+          "numbers": [
+            9
+          ],
+          "selectCount": 1,
+          "prompt": "What problem does the woman say she may also have?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Living beyond her means."
+            },
+            {
+              "key": "B",
+              "text": "Lack of budgeting strategies."
+            },
+            {
+              "key": "C",
+              "text": "Fashion addiction."
+            },
+            {
+              "key": "D",
+              "text": "Impulse purchasing."
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "clipStart": 21.18,
+          "clipEnd": 38.71,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 21.18,
+              "end": 38.71
+            }
+          ],
+          "transcript": "I've definitely bought clothes and shoes I didn't need because they were on sale, and paying with my phone was so easy.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202412",
+              "sectionId": "t2s2",
+              "sentenceIndex": 8
+            }
+          ]
+        },
+        {
+          "numbers": [
+            10
+          ],
+          "selectCount": 1,
+          "prompt": "What does the man say he could do at the canteen?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Eat healthier food with less money."
+            },
+            {
+              "key": "B",
+              "text": "Order food like burgers and chips."
+            },
+            {
+              "key": "C",
+              "text": "Avoid getting addicted to junk food"
+            },
+            {
+              "key": "D",
+              "text": "Pay either in cash or with his phone."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 45.2,
+          "clipEnd": 61.49,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 45.2,
+              "end": 61.49
+            }
+          ],
+          "transcript": "Then, when I was tired and hungry, I'd use my phone to order food, like burgers and other junk, instead of going to the canteen, where I could get a healthier meal for half the price.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202412",
+              "sectionId": "t2s2",
+              "sentenceIndex": 11
+            }
+          ]
+        },
+        {
+          "numbers": [
+            11
+          ],
+          "selectCount": 1,
+          "prompt": "What is now just a habit for the man?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Making a shopping list."
+            },
+            {
+              "key": "B",
+              "text": "Sticking to his budget."
+            },
+            {
+              "key": "C",
+              "text": "Withdrawing cash only once a month."
+            },
+            {
+              "key": "D",
+              "text": "Thinking twice before buying something."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 86.48,
+          "clipEnd": 96.23,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 86.48,
+              "end": 96.23
+            }
+          ],
+          "transcript": "And after that I refused to spend more than what I had budgeted, and by now it's just a habit.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202412",
+              "sectionId": "t2s2",
+              "sentenceIndex": 18
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "firstQuestion": 12,
+      "lastQuestion": 15,
+      "instruction": "Conversation 2 · Questions 12–15",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 183.74,
+        "end": 377.15
+      },
+      "questions": [
+        {
+          "numbers": [
+            12
+          ],
+          "selectCount": 1,
+          "prompt": "Why is the woman opposed to their son joining a sport like soccer?",
+          "options": [
+            {
+              "key": "A",
+              "text": "He does not enjoy any ball games."
+            },
+            {
+              "key": "B",
+              "text": "He has to prepare for the future."
+            },
+            {
+              "key": "C",
+              "text": "He has breathing problems."
+            },
+            {
+              "key": "D",
+              "text": "He is not up to anything challenging."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 201.92,
+          "clipEnd": 212.95,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 201.92,
+              "end": 212.95
+            }
+          ],
+          "transcript": "Um, I don't think he should be doing something so challenging with all his breathing issues.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202412",
+              "sectionId": "t2s2",
+              "sentenceIndex": 24
+            }
+          ]
+        },
+        {
+          "numbers": [
+            13
+          ],
+          "selectCount": 1,
+          "prompt": "What does the man suggest their son try in order to understand team spirit?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Soccer."
+            },
+            {
+              "key": "B",
+              "text": "Badminton."
+            },
+            {
+              "key": "C",
+              "text": "Volleyball."
+            },
+            {
+              "key": "D",
+              "text": "Basketball."
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "clipStart": 236.78,
+          "clipEnd": 251.01,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 236.78,
+              "end": 251.01
+            }
+          ],
+          "transcript": "He could try basketball since many of the courts are indoors now and it's a sport that could help him understand team spirit while cooperating with others.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202412",
+              "sectionId": "t2s2",
+              "sentenceIndex": 30
+            }
+          ]
+        },
+        {
+          "numbers": [
+            14
+          ],
+          "selectCount": 1,
+          "prompt": "What is one of the woman's considerations in choosing a sport for her son?",
+          "options": [
+            {
+              "key": "A",
+              "text": "The possibilities of joining the school sports team."
+            },
+            {
+              "key": "B",
+              "text": "The opportunities of winning some championships."
+            },
+            {
+              "key": "C",
+              "text": "The chances of getting an athletic scholarship later on."
+            },
+            {
+              "key": "D",
+              "text": "The odds of becoming a professional sportsman someday."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 258.48,
+          "clipEnd": 272.69,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 258.48,
+              "end": 272.69
+            }
+          ],
+          "transcript": "It's not as popular as some sports, which means he has better odds of possibly getting an athletic scholarship in the future.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202412",
+              "sectionId": "t2s2",
+              "sentenceIndex": 34
+            }
+          ]
+        },
+        {
+          "numbers": [
+            15
+          ],
+          "selectCount": 1,
+          "prompt": "What does the man say about beach volleyball?",
+          "options": [
+            {
+              "key": "A",
+              "text": "It differs entirely from indoor volleyball."
+            },
+            {
+              "key": "B",
+              "text": "It appeals to both schoolgirls and schoolboys."
+            },
+            {
+              "key": "C",
+              "text": "It is less popular than indoor sports in the country."
+            },
+            {
+              "key": "D",
+              "text": "It is completely different from other outdoor games."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 273.4,
+          "clipEnd": 285.37,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 273.4,
+              "end": 285.37
+            }
+          ],
+          "transcript": "As I've said many times before, beach volleyball and indoor volleyball are completely different.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202412",
+              "sectionId": "t2s2",
+              "sentenceIndex": 36
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

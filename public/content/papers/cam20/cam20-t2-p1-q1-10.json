@@ -1,0 +1,190 @@
+{
+  "id": "cam20-t2-p1-q1-10",
+  "bookId": "cam20",
+  "bookNumber": 20,
+  "test": 2,
+  "part": 1,
+  "firstQuestion": 1,
+  "lastQuestion": 10,
+  "audio": "cam20/audio/cam20-t2-p1.mp3",
+  "durationSec": 408.21,
+  "blocks": [
+    {
+      "kind": "completion",
+      "firstQuestion": 1,
+      "lastQuestion": 10,
+      "instruction": "ONE WORD AND/OR A NUMBER",
+      "sections": [
+        {
+          "heading": null,
+          "questions": [
+            {
+              "number": 1,
+              "before": "This can give the carer: time for other responsibilities, - a ",
+              "after": "",
+              "answer": "break",
+              "accepted": [],
+              "clipStart": 114.43,
+              "clipEnd": 124.37,
+              "transcript": "they realise that carers sometimes need time for all the other responsibilities they have, apart from the person they're caring for, and also that they sometimes need a break",
+              "trapDetail": "Audio connects 'other responsibilities' with 'and also that they sometimes need a break'.",
+              "distractors": [
+                "responsibilities",
+                "time"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Assessment of mother's needs",
+          "questions": [
+            {
+              "number": 2,
+              "before": "This may include discussion of: - how much ",
+              "after": " the caring involves",
+              "answer": "time",
+              "accepted": [],
+              "clipStart": 140.2,
+              "clipEnd": 145.42,
+              "transcript": "they'd want to know the amount of time you spend looking after your mother every day",
+              "trapDetail": "'how much time' paraphrased as 'the amount of time'.",
+              "distractors": [
+                "every day"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "What types of tasks are involved, e.g.",
+          "questions": [
+            {
+              "number": 3,
+              "before": "helping her have a ",
+              "after": "",
+              "answer": "shower",
+              "accepted": [],
+              "clipStart": 154.02,
+              "clipEnd": 160.16,
+              "transcript": "I help her get into the shower in the morning",
+              "trapDetail": "Prompt: 'have a [shower]'; Audio: 'get into the shower'.",
+              "distractors": [
+                "dressing"
+              ]
+            },
+            {
+              "number": 4,
+              "before": "dealing with ",
+              "after": "",
+              "answer": "money",
+              "accepted": [],
+              "clipStart": 161.66,
+              "clipEnd": 168.92,
+              "transcript": "and whether she can cope using money",
+              "trapDetail": "'dealing with money' paraphrases 'cope using money'.",
+              "distractors": [
+                "shopping",
+                "mealtimes"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Any aspects of caring that are especially difficult, e.g.",
+          "questions": [
+            {
+              "number": 5,
+              "before": "loss of ",
+              "after": "",
+              "answer": "memory",
+              "accepted": [],
+              "clipStart": 228.05,
+              "clipEnd": 234.17,
+              "transcript": "she's started to have quite bad problems with her memory",
+              "trapDetail": "'problems with her memory' = 'loss of memory'.",
+              "distractors": [
+                "eat",
+                "day"
+              ]
+            },
+            {
+              "number": 6,
+              "before": "",
+              "after": " her",
+              "answer": "lifting",
+              "accepted": [],
+              "clipStart": 244.71,
+              "clipEnd": 250.35,
+              "transcript": "are there any physical difficulties you have caring for her? Lifting her, for example",
+              "trapDetail": "Grammar requires gerund 'lifting her'.",
+              "distractors": [
+                "physical difficulties"
+              ]
+            },
+            {
+              "number": 7,
+              "before": "preventing a ",
+              "after": "",
+              "answer": "fall",
+              "accepted": [],
+              "clipStart": 258.63,
+              "clipEnd": 264.77,
+              "transcript": "how to avoid the possibility of your mum having a fall",
+              "trapDetail": "'avoid the possibility of having a fall' = 'preventing a fall'.",
+              "distractors": [
+                "advice"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Types of support",
+          "questions": [
+            {
+              "number": 8,
+              "before": "transport costs, e.g. cost of a ",
+              "after": "",
+              "answer": "taxi",
+              "accepted": [],
+              "clipStart": 275.07,
+              "clipEnd": 282.03,
+              "transcript": "if you have to get a taxi to take your mother for an appointment",
+              "trapDetail": "'cost of a taxi' extracted from 'get a taxi to take your mother'.",
+              "distractors": [
+                "appointment"
+              ]
+            },
+            {
+              "number": 9,
+              "before": "car-related costs, e.g. fuel and ",
+              "after": "",
+              "answer": "insurance",
+              "accepted": [],
+              "clipStart": 288.39,
+              "clipEnd": 290.87,
+              "transcript": "And you can claim for the insurance too",
+              "trapDetail": "'fuel and insurance' - 'insurance' added with connective 'too'.",
+              "distractors": [
+                "fuel",
+                "car"
+              ]
+            },
+            {
+              "number": 10,
+              "before": "help to reduce ",
+              "after": "",
+              "answer": "stress",
+              "accepted": [],
+              "clipStart": 303.39,
+              "clipEnd": 306.09,
+              "transcript": "it seems to me you under quite a bit of stress",
+              "trapDetail": "'under quite a bit of stress' -> 'help to reduce stress'.",
+              "distractors": [
+                "housework"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

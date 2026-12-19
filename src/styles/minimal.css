@@ -1,0 +1,85 @@
+/* 外凸与内凹阴影即时切换，不放进 transition，避免按压时对 box-shadow 做插值重绘。 */
+
+html[data-visual="minimal"] [data-neu="sm"] {
+  background: var(--neu-button);
+  box-shadow: var(--shadow-raised-sm);
+}
+
+html[data-visual="minimal"] [data-neu="md"] {
+  background: var(--neu-button);
+  box-shadow: var(--shadow-raised-md);
+}
+
+html[data-visual="minimal"] [data-neu="lg"] {
+  background: var(--neu-button);
+  box-shadow: var(--shadow-raised-lg);
+}
+
+html[data-visual="minimal"] [data-neu="inset"] {
+  background: var(--neu-selected);
+  box-shadow: var(--shadow-inset);
+}
+
+html[data-visual="minimal"] [data-neu="accent"] {
+  background: var(--btn-accent-fill);
+  color: var(--btn-accent-text);
+  box-shadow: var(--shadow-raised-md);
+}
+
+html[data-visual="minimal"] [data-neu-press] {
+  cursor: pointer;
+  transition-property: transform, background-color;
+  transition-duration: var(--motion-release), var(--motion-hover);
+  transition-timing-function: var(--ease-press), var(--ease-press);
+}
+
+html[data-visual="minimal"] [data-neu-press]:hover:not(:disabled) {
+  background-color: var(--neu-surface-hover);
+}
+
+html[data-visual="minimal"] [data-neu="inset"]:hover:not(:disabled) {
+  background-color: var(--neu-selected);
+}
+
+html[data-visual="minimal"] [data-neu="accent"]:hover:not(:disabled) {
+  background-color: var(--neu-accent-hover);
+}
+
+html[data-visual="minimal"] [data-neu-press]:active:not(:disabled):not([data-inert]) {
+  transform: translateY(var(--motion-press-y)) scale(var(--motion-press-scale));
+  box-shadow: var(--shadow-inset);
+  transition-duration: var(--motion-press), var(--motion-hover);
+}
+
+html[data-visual="minimal"] [data-neu="inset"]:active:not(:disabled):not([data-inert]) {
+  box-shadow: var(--shadow-inset-deep);
+}
+
+html[data-visual="minimal"] [data-neu="accent"]:active:not(:disabled):not([data-inert]) {
+  box-shadow: var(--shadow-inset);
+}
+
+html[data-visual="minimal"] [data-neu]:disabled,
+html[data-visual="minimal"] [data-neu-press]:disabled {
+  opacity: var(--glass-disabled);
+  cursor: not-allowed;
+}
+
+html[data-visual="minimal"] [data-neu]:disabled {
+  box-shadow: var(--shadow-raised-disabled);
+}
+
+html[data-visual="minimal"] [data-neu-press]:focus-visible {
+  outline: var(--focus-ring);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html[data-visual="minimal"] [data-neu-press] {
+    transition: none;
+  }
+
+  html[data-visual="minimal"] [data-neu-press]:active:not(:disabled):not([data-inert]) {
+    transform: none;
+  }
+}

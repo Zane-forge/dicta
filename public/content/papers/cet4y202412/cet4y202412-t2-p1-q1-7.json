@@ -1,0 +1,386 @@
+{
+  "id": "cet4y202412-t2-p1-q1-7",
+  "bookId": "cet4y202412",
+  "bookNumber": 202412,
+  "exam": "cet4",
+  "year": 2024,
+  "month": 12,
+  "variant": 2,
+  "materialType": "news",
+  "test": 2,
+  "part": 1,
+  "firstQuestion": 1,
+  "lastQuestion": 7,
+  "audio": "cet4y202412/audio/cet4y202412-t2-p1.mp3",
+  "durationSec": 377.9,
+  "blocks": [
+    {
+      "kind": "choice",
+      "firstQuestion": 1,
+      "lastQuestion": 2,
+      "instruction": "News Report 1 · Questions 1–2",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 0,
+        "end": 129.11
+      },
+      "questions": [
+        {
+          "numbers": [
+            1
+          ],
+          "selectCount": 1,
+          "prompt": "Why are families across the U.S. looking to this winter with fear?",
+          "options": [
+            {
+              "key": "A",
+              "text": "They will see a 27% higher price to buy natural gas."
+            },
+            {
+              "key": "B",
+              "text": "They will have insufficient heating oil to keep warm."
+            },
+            {
+              "key": "C",
+              "text": "They will have a costly bill to pay to heat their homes."
+            },
+            {
+              "key": "D",
+              "text": "They will experience the coldest winter in four decades."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 4.3,
+          "clipEnd": 24.87,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 4.3,
+              "end": 24.87
+            }
+          ],
+          "transcript": "The Energy Department projects heating bills will jump 28% this winter for those who rely on natural gas.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202412",
+              "sectionId": "t2s1",
+              "sentenceIndex": 2
+            }
+          ]
+        },
+        {
+          "numbers": [
+            2
+          ],
+          "selectCount": 1,
+          "prompt": "What did the federal government do last month?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Provided additional funding to Low Income Home Energy Assistance Program."
+            },
+            {
+              "key": "B",
+              "text": "Assured U.S. citizens of an increase in energy supplies by the end of this year."
+            },
+            {
+              "key": "C",
+              "text": "Predicted a 10% jump in heating bills for most U.S. households this winter."
+            },
+            {
+              "key": "D",
+              "text": "Decided on this year's energy assistance package of $8 billion in total."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 54.78,
+          "clipEnd": 73.27,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 54.78,
+              "end": 73.27
+            }
+          ],
+          "transcript": "Last month, the federal government added $1 billion in funding to Low Income Home Energy Assistance Program, bringing the total to $4.8 billion.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202412",
+              "sectionId": "t2s1",
+              "sentenceIndex": 9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "firstQuestion": 3,
+      "lastQuestion": 4,
+      "instruction": "News Report 2 · Questions 3–4",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 129.11,
+        "end": 248.33
+      },
+      "questions": [
+        {
+          "numbers": [
+            3
+          ],
+          "selectCount": 1,
+          "prompt": "What is the main finding of a new study about many Americans?",
+          "options": [
+            {
+              "key": "A",
+              "text": "They care less about their diet now than before."
+            },
+            {
+              "key": "B",
+              "text": "They may lack adequate knowledge of healthy food."
+            },
+            {
+              "key": "C",
+              "text": "They may hold too optimistic a view about their diet."
+            },
+            {
+              "key": "D",
+              "text": "They pay insufficient attention to their choice of food."
+            }
+          ],
+          "answers": [
+            "C"
+          ],
+          "clipStart": 131.16,
+          "clipEnd": 144.47,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 131.16,
+              "end": 144.47
+            }
+          ],
+          "transcript": "Department of Agriculture in Stoneville, Mississippi.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202412",
+              "sectionId": "t2s1",
+              "sentenceIndex": 13
+            }
+          ]
+        },
+        {
+          "numbers": [
+            4
+          ],
+          "selectCount": 1,
+          "prompt": "Who tended to rate their diet more accurately in the survey?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Those who finished 24-hour food questionnaires."
+            },
+            {
+              "key": "B",
+              "text": "Those who fully understood the rating scale."
+            },
+            {
+              "key": "C",
+              "text": "Those who cared about food quality."
+            },
+            {
+              "key": "D",
+              "text": "Those who rated their diet as poor."
+            }
+          ],
+          "answers": [
+            "D"
+          ],
+          "clipStart": 176.34,
+          "clipEnd": 200.63,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 176.34,
+              "end": 200.63
+            }
+          ],
+          "transcript": "Their rating matched that of the researchers more than nine times out of ten.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202412",
+              "sectionId": "t2s1",
+              "sentenceIndex": 20
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "choice",
+      "firstQuestion": 5,
+      "lastQuestion": 7,
+      "instruction": "News Report 3 · Questions 5–7",
+      "promptDisplay": "spoken",
+      "passageAudio": {
+        "start": 248.33,
+        "end": 377.9
+      },
+      "questions": [
+        {
+          "numbers": [
+            5
+          ],
+          "selectCount": 1,
+          "prompt": "What does the report say dozens of Indians did last week?",
+          "options": [
+            {
+              "key": "A",
+              "text": "They experienced a heartbreaking moment."
+            },
+            {
+              "key": "B",
+              "text": "They gathered together to rescue an elephant."
+            },
+            {
+              "key": "C",
+              "text": "They heard a noise from the bottom of a well."
+            },
+            {
+              "key": "D",
+              "text": "They found an elephant wandering around a well."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 250.1,
+          "clipEnd": 261.63,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 250.1,
+              "end": 261.63
+            }
+          ],
+          "transcript": "It was a heartwarming moment that dozens of Indian rescuers rallied together to use a crane in order to save an elephant trapped at the bottom of a 20-foot well.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202412",
+              "sectionId": "t2s1",
+              "sentenceIndex": 21
+            }
+          ]
+        },
+        {
+          "numbers": [
+            6
+          ],
+          "selectCount": 1,
+          "prompt": "Why did the army officers call the local forest department?",
+          "options": [
+            {
+              "key": "A",
+              "text": "To borrow their crane."
+            },
+            {
+              "key": "B",
+              "text": "To ask them for help."
+            },
+            {
+              "key": "C",
+              "text": "To report the strange noise."
+            },
+            {
+              "key": "D",
+              "text": "To get food for the elephant."
+            }
+          ],
+          "answers": [
+            "B"
+          ],
+          "clipStart": 271.84,
+          "clipEnd": 285.41,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 271.84,
+              "end": 285.41
+            }
+          ],
+          "transcript": "The officers then threw in some food for the creature and called the local forest department for help.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202412",
+              "sectionId": "t2s1",
+              "sentenceIndex": 25
+            }
+          ]
+        },
+        {
+          "numbers": [
+            7
+          ],
+          "selectCount": 1,
+          "prompt": "What does the news report say happened finally?",
+          "options": [
+            {
+              "key": "A",
+              "text": "The elephant was able to return to the jungle."
+            },
+            {
+              "key": "B",
+              "text": "The army officers were examined for injuries."
+            },
+            {
+              "key": "C",
+              "text": "The army officers were rewarded for their rescue efforts."
+            },
+            {
+              "key": "D",
+              "text": "The elephant was given medical treatment for many days."
+            }
+          ],
+          "answers": [
+            "A"
+          ],
+          "clipStart": 295.84,
+          "clipEnd": 309.23,
+          "clips": [
+            {
+              "label": "答案依据",
+              "start": 295.84,
+              "end": 309.23
+            }
+          ],
+          "transcript": "The elephant was kept under close supervision for a few days before it was successfully released back into the wild.",
+          "trapDetail": null,
+          "distractors": [],
+          "sentenceRefs": [
+            {
+              "bookId": "cet4y202412",
+              "sectionId": "t2s1",
+              "sentenceIndex": 28
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
