@@ -349,16 +349,16 @@ it("records one check-in per account and Shanghai day across retries and restart
   expect((await call("POST",path)).status).toBe(401);
   const a = { cookie: await login() }, b = { cookie: await login(other) };
   now = Date.parse("2026-12-16T15:59:59Z");
-  expect((await call("GET",path,undefined,a)).data).toMatchObject({ day:"2026-12-16", checked:false, totalDays:0, refreshAfterMs:1000 });
+  expect((await call("GET",path,undefined,a)).data).toMatchObject({ day:"2026-12-16", checked:false, recentDays:[], totalDays:0, refreshAfterMs:1000 });
   const writes = await Promise.all([call("POST",path,{},a), call("POST",path,{},a)]);
   expect(writes.filter(r => r.data.created)).toHaveLength(1);
   expect(writes.every(r => r.data.checked && r.data.totalDays === 1)).toBe(true);
   restart();
-  expect((await call("GET",path,undefined,a)).data).toMatchObject({ checked:true, totalDays:1 });
+  expect((await call("GET",path,undefined,a)).data).toMatchObject({ checked:true, totalDays:1, recentDays:["2026-12-16"] });
   expect((await call("GET",path,undefined,b)).data).toMatchObject({ checked:false, totalDays:0 });
   now += 1000;
   expect((await call("GET",path,undefined,a)).data).toMatchObject({ day:"2026-12-17", checked:false, totalDays:1 });
-  expect((await call("POST",path,{},a)).data).toMatchObject({ created:true, totalDays:2 });
+  expect((await call("POST",path,{},a)).data).toMatchObject({ created:true, totalDays:2, recentDays:["2026-12-16", "2026-12-17"] });
 });
 
 it("grants registration points once and never duplicates on subsequent logins", async () => {
@@ -490,6 +490,7 @@ it("stacks 30/90/180/365 milestones accurately and continues cycling after 365 d
   expect(day365.data).toMatchObject({
     created: true,
     currentStreak: 365,
+    recentDays: Array.from({ length: 120 }, (_, i) => offsetDayKey("2025-12-31", i - 119)),
     awardedPoints: 1510,
     nextMilestone: { targetStreak: 371, daysRemaining: 6, bonusPoints: 20 },
   });

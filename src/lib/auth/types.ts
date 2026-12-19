@@ -46,6 +46,7 @@ export interface VerifySmsResponse {
 export interface DailyCheckInResponse {
   day: string;
   checked: boolean;
+  recentDays?: readonly string[];
   created: boolean;
   totalDays: number;
   currentStreak: number;

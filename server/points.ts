@@ -173,6 +173,7 @@ export function recordCheckInAndAwardPoints(
       day,
       checked,
       created,
+      recentDays: days.slice(-120),
       totalDays: stats.totalDays,
       currentStreak: stats.currentStreak,
       longestStreak: stats.longestStreak,

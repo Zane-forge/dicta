@@ -542,6 +542,37 @@ html[data-theme="dark"] {
   --ticket-date: clamp(1.55rem, 3.4vw, 2.65rem);
   --ticket-notch: clamp(.23rem, .5vw, .42rem);
   --ticket-line: color-mix(in srgb, currentColor 33%, transparent);
+
+  /* 统计页专用变量：颜色与几何全部派生自现有系统 token，自动兼容默认/琉璃与日/夜。 */
+  --stats-card-pad: var(--space-xs);
+  --stats-pill-bg: var(--btn-accent-fill);
+  --stats-pill-ink: var(--btn-accent-text);
+  --stats-pill-muted-bg: var(--notebook-badge-bg);
+  --stats-pill-muted-ink: var(--text-secondary);
+  --stats-pill-font: clamp(0.6875rem, 0.78vw, 0.78rem);
+  --stats-pill-pad-y: clamp(0.18rem, 0.3vh, 0.28rem);
+  --stats-pill-pad-x: clamp(0.5rem, 0.72vw, 0.68rem);
+  --stats-chart-first: var(--text-primary);
+  --stats-chart-retry: color-mix(in srgb, var(--text-primary) 42%, transparent);
+  --stats-chart-grid: var(--home-divider);
+  --stats-chart-height: clamp(9.5rem, 21vh, 14.5rem);
+  --stats-kpi-size: clamp(1.75rem, 2.5vw, 2.35rem);
+  --stats-metric-size: clamp(1.1rem, 1.45vw, 1.4rem);
+  --stats-bar-height: clamp(0.42rem, 0.55vw, 0.56rem);
+  --stats-bar-fill: var(--progress-fill);
+  --stats-bar-fill-mid: color-mix(in srgb, var(--progress-fill) 74%, transparent);
+  --stats-bar-fill-soft: color-mix(in srgb, var(--progress-fill) 48%, transparent);
+  --stats-row-surface: var(--notebook-badge-bg);
+  --stats-row-pad-y: clamp(0.48rem, 0.85vh, 0.68rem);
+  --stats-row-pad-x: clamp(0.65rem, 1vw, 0.9rem);
+  --stats-heatmap-cols: 10;
+  --stats-heatmap-gap: var(--matrix-gap);
+  --stats-heatmap-radius: var(--matrix-radius);
+  --stats-heatmap-0: var(--matrix-fresh);
+  --stats-heatmap-1: color-mix(in srgb, var(--matrix-done) 28%, var(--matrix-fresh));
+  --stats-heatmap-2: color-mix(in srgb, var(--matrix-done) 52%, var(--matrix-fresh));
+  --stats-heatmap-3: color-mix(in srgb, var(--matrix-done) 76%, var(--matrix-fresh));
+  --stats-heatmap-4: var(--matrix-done);
 }
 
 /* 用户可选开源字体覆写（英文字体与中文字体独立生效）。 */

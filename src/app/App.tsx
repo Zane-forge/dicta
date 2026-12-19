@@ -13,6 +13,7 @@ import { PaperReviewPage } from "../pages/PapersPage/PaperReviewPage";
 import { PapersPage } from "../pages/PapersPage/PapersPage";
 import { PracticePage } from "../pages/PracticePage/PracticePage";
 import { ResultPage } from "../pages/ResultPage/ResultPage";
+import { StatsPage } from "../pages/StatsPage/StatsPage";
 
 function AppShell() {
   const { authReady, activeDialog } = useAuthSync();
@@ -38,6 +39,7 @@ function AppShell() {
             <Route path="/papers/:groupId/review/:attemptId" element={<PaperReviewPage />} />
             <Route path="/papers/:groupId/review" element={<PaperReviewPage />} />
             <Route path="/notebook" element={<NotebookPage />} />
+            <Route path="/stats" element={<StatsPage />} />
             <Route path="/notebook/practice/:jobId/:partNo" element={<DialoguePracticePage />} />
             <Route path="/practice/:bookId/:sectionId" element={<PracticePage />} />
             <Route path="/practice/:sectionId" element={<PracticePage />} />

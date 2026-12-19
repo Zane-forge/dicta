@@ -29,7 +29,7 @@ function richLabel(): ReactNode {
 }
 
 export function Sidebar({ current = "home", navigation, accountEntry }: {
-  current?: "home" | "papers" | "notebook";
+  current?: "home" | "papers" | "notebook" | "stats";
   navigation?: ReactNode;
   accountEntry?: ReactNode;
 }) {
@@ -112,11 +112,13 @@ export function Sidebar({ current = "home", navigation, accountEntry }: {
             </Button>
             <Button
               variant="nav"
-              interactive={false}
+              selected={current === "stats"}
               className={styles.navItem}
               icon={<ChartIcon />}
               iconPosition="start"
+              aria-current={current === "stats" ? "page" : undefined}
               aria-label={copy.navStats}
+              onClick={() => navigate("/stats")}
             >
               {copy.navStats}
             </Button>

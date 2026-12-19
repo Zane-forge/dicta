@@ -1,0 +1,497 @@
+.card {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+  height: 100%;
+  min-width: 0;
+  min-height: 0;
+  padding: var(--stats-card-pad);
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-sm);
+  flex: none;
+  min-width: 0;
+}
+
+.titleGroup {
+  display: flex;
+  align-items: center;
+  gap: var(--space-xs);
+  min-width: 0;
+}
+
+.title {
+  margin: 0;
+  color: var(--text-primary);
+  font-size: var(--font-body);
+  font-weight: 600;
+  line-height: 1.4;
+  white-space: nowrap;
+}
+
+.mutedPill {
+  display: inline-flex;
+  align-items: center;
+  padding: var(--stats-pill-pad-y) var(--stats-pill-pad-x);
+  border-radius: var(--radius-pill);
+  background: var(--stats-pill-muted-bg);
+  color: var(--stats-pill-muted-ink);
+  font-size: var(--stats-pill-font);
+  font-weight: 500;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+.darkPill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--stats-pill-pad-y) var(--stats-pill-pad-x);
+  border-radius: var(--radius-pill);
+  background: var(--stats-pill-bg);
+  color: var(--stats-pill-ink);
+  font-size: var(--stats-pill-font);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+.empty {
+  margin: 0;
+  padding-block: var(--space-md);
+  color: var(--text-secondary);
+  font-size: var(--font-meta);
+  text-align: center;
+}
+
+/* 正确率趋势 */
+.kpiRow {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-sm);
+  flex-wrap: wrap;
+  flex: none;
+}
+
+.kpiMain {
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-xs);
+}
+
+.kpiValue {
+  color: var(--text-primary);
+  font-size: var(--stats-kpi-size);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.02em;
+  line-height: 1;
+}
+
+.kpiDelta {
+  color: var(--text-secondary);
+  font-size: var(--font-meta);
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.kpiDeltaPositive {
+  color: var(--status-correct);
+}
+
+.kpiDeltaNegative {
+  color: var(--status-wrong);
+}
+
+.legend {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  color: var(--text-secondary);
+  font-size: var(--font-meta);
+  flex-wrap: wrap;
+}
+
+.legendItem {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.38rem;
+  white-space: nowrap;
+}
+
+.legendDot {
+  width: 0.48rem;
+  height: 0.48rem;
+  border-radius: var(--radius-pill);
+  background: var(--stats-chart-first);
+  flex: none;
+}
+
+.legendDash {
+  width: 0.95rem;
+  height: 0;
+  border-top: 2px dashed var(--stats-chart-retry);
+  flex: none;
+}
+
+.chartWrap {
+  position: relative;
+  flex: 1 1 auto;
+  min-height: var(--stats-chart-height);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.chartSvg {
+  width: 100%;
+  height: 100%;
+  min-height: var(--stats-chart-height);
+  overflow: visible;
+  display: block;
+}
+
+.gridLine {
+  stroke: var(--stats-chart-grid);
+  stroke-width: 1;
+}
+
+.axisLabel {
+  fill: var(--text-muted);
+  font-size: 11px;
+  font-variant-numeric: tabular-nums;
+}
+
+.firstLine {
+  fill: none;
+  stroke: var(--stats-chart-first);
+  stroke-width: 2.25;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.retryLine {
+  fill: none;
+  stroke: var(--stats-chart-retry);
+  stroke-width: 1.85;
+  stroke-dasharray: 4 4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.firstPoint {
+  fill: var(--stats-chart-first);
+}
+
+.retryPoint {
+  fill: var(--home-surface);
+  stroke: var(--stats-chart-retry);
+  stroke-width: 1.75;
+}
+
+.hitArea {
+  fill: transparent;
+  cursor: pointer;
+}
+
+.hoverGuide {
+  stroke: var(--stats-chart-grid);
+  stroke-width: 1;
+  stroke-dasharray: 2 3;
+}
+
+.tooltip {
+  position: absolute;
+  top: 0;
+  right: 0;
+  pointer-events: none;
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-xs);
+  padding: var(--stats-pill-pad-y) var(--stats-pill-pad-x);
+  border-radius: var(--radius-sm);
+  background: var(--home-surface);
+  border: 1px solid var(--home-divider);
+  color: var(--text-primary);
+  font-size: var(--stats-pill-font);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+/* 题型强弱 & 错因诊断横向条 */
+.barList {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: var(--space-sm);
+  flex: 1 1 auto;
+  min-height: 0;
+}
+
+.barRow {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) 3ch;
+  align-items: center;
+  gap: var(--space-sm);
+  min-width: 0;
+}
+
+.barLabelPill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 3.4rem;
+  padding: var(--stats-pill-pad-y) var(--stats-pill-pad-x);
+  border-radius: var(--radius-pill);
+  background: var(--stats-pill-bg);
+  color: var(--stats-pill-ink);
+  font-size: var(--stats-pill-font);
+  font-weight: 600;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+.barLabelWide {
+  min-width: 4.5rem;
+}
+
+.barLabelTier1 {
+  opacity: 1;
+}
+
+.barLabelTier2 {
+  opacity: 0.84;
+}
+
+.barLabelTier3 {
+  opacity: 0.68;
+}
+
+.barLabelTier4 {
+  opacity: 0.54;
+}
+
+.barLabelTier5 {
+  opacity: 0.42;
+}
+
+.barTrack {
+  position: relative;
+  width: 100%;
+  height: var(--stats-bar-height);
+  border-radius: var(--radius-pill);
+  background: var(--progress-track);
+  overflow: hidden;
+}
+
+.barFill {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: var(--stats-bar-fill);
+  transition: width var(--motion-normal) var(--ease-out);
+}
+
+.barFillMid {
+  background: var(--stats-bar-fill-mid);
+}
+
+.barFillSoft {
+  background: var(--stats-bar-fill-soft);
+}
+
+.barPercent {
+  color: var(--text-primary);
+  font-size: var(--font-meta);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+  white-space: nowrap;
+}
+
+.barPercentMuted {
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+/* 活跃热力图 */
+.heatmapGrid {
+  display: grid;
+  grid-template-columns: repeat(var(--stats-heatmap-cols), minmax(0, 1fr));
+  gap: var(--stats-heatmap-gap);
+  min-width: 0;
+}
+
+.heatCell {
+  position: relative;
+  display: block;
+  aspect-ratio: 1;
+  min-width: 0;
+  border-radius: var(--stats-heatmap-radius);
+  background: var(--stats-heatmap-0);
+  transition:
+    background-color var(--motion-normal) var(--ease-out),
+    transform var(--motion-fast) var(--ease-spring);
+}
+
+.heatLevel0 {
+  background: var(--stats-heatmap-0);
+}
+
+.heatLevel1 {
+  background: var(--stats-heatmap-1);
+}
+
+.heatLevel2 {
+  background: var(--stats-heatmap-2);
+}
+
+.heatLevel3 {
+  background: var(--stats-heatmap-3);
+}
+
+.heatLevel4 {
+  background: var(--stats-heatmap-4);
+}
+
+.heatCell:hover {
+  z-index: 1;
+  transform: scale(var(--glass-hover-scale));
+}
+
+.heatmapFooter {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: var(--font-meta);
+  font-variant-numeric: tabular-nums;
+}
+
+/* 学习积累 */
+.accumList {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+}
+
+.accumRow {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-sm);
+  padding: var(--stats-row-pad-y) var(--stats-row-pad-x);
+  border-radius: var(--radius-md);
+  background: var(--stats-row-surface);
+}
+
+.accumValueWrap {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.25rem;
+}
+
+.accumValue {
+  color: var(--text-primary);
+  font-size: var(--stats-metric-size);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.1;
+}
+
+.accumUnit {
+  color: var(--text-secondary);
+  font-size: var(--font-meta);
+  font-weight: 500;
+}
+
+.accumLabel {
+  color: var(--text-secondary);
+  font-size: var(--font-meta);
+  white-space: nowrap;
+}
+
+/* 错题消化 */
+.stubbornList {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+  margin-top: var(--space-xs);
+}
+
+.stubbornRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-sm);
+  min-width: 0;
+}
+
+.stubbornInfo {
+  display: flex;
+  align-items: baseline;
+  gap: 0.35rem;
+  min-width: 0;
+  overflow: hidden;
+}
+
+.stubbornWord {
+  color: var(--text-primary);
+  font-size: var(--font-ui);
+  font-weight: 600;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.stubbornMeta {
+  color: var(--text-secondary);
+  font-size: var(--font-meta);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.stubbornAction {
+  flex: none;
+  min-height: 0;
+  height: auto;
+  padding: var(--stats-pill-pad-y) var(--stats-pill-pad-x);
+  font-size: var(--stats-pill-font);
+  line-height: 1.25;
+}
+
+.stubbornActionGlass {
+  flex: none;
+}
+
+:global(html[data-visual="minimal"]) .barTrack {
+  box-shadow: var(--shadow-inset-thin);
+}
+
+:global(html[data-visual="minimal"]) .heatCell {
+  box-shadow: var(--shadow-matrix);
+  transition: none;
+}
+
+:global(html[data-visual="minimal"]) .heatCell:hover {
+  transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .barFill,
+  .heatCell {
+    transition: none;
+  }
+
+  .heatCell:hover {
+    transform: none;
+  }
+}

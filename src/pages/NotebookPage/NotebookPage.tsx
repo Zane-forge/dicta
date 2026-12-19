@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from "react";
-import { useNavigate } from "react-router-dom";
+import { useNavigate, useSearchParams } from "react-router-dom";
 import { Button } from "../../components/Button";
 import { FullScreenLayout } from "../../components/FullScreenLayout";
 import type { GlassMenuEntry } from "../../components/GlassDropdownMenu";
@@ -93,12 +93,26 @@ function paperRowSecondary(item: PaperViewItem) {
 
 export function NotebookPage() {
   const navigate = useNavigate();
+  const [searchParams, setSearchParams] = useSearchParams();
   const data = useNotebookData();
   const view = useNotebookViewState();
   const [practicing, setPracticing] = useState(false);
-  const [wordsCollapsed, setWordsCollapsed] = useState(true);
+  const [wordsCollapsed, setWordsCollapsed] = useState(() => !searchParams.get("word"));
   const [pendingUndo, setPendingUndo] = useState<PendingUndo | null>(null);
   const [notice, setNotice] = useState<ToastNotice | null>(null);
+
+  const requestedWordId = searchParams.get("word");
+  useEffect(() => {
+    if (!requestedWordId) return;
+    setWordsCollapsed(false);
+    view.setTab("word");
+    view.setFilter("all");
+    view.setQuery("");
+    view.setSelectedId(requestedWordId);
+    const nextParams = new URLSearchParams(searchParams);
+    nextParams.delete("word");
+    setSearchParams(nextParams, { replace: true });
+  }, [requestedWordId, searchParams, setSearchParams, view.setTab, view.setFilter, view.setQuery, view.setSelectedId]);
 
   const tab = view.state.tab;
   const currentTabState = view.state[tab];
