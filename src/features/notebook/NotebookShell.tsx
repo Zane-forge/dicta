@@ -49,6 +49,7 @@ export function NotebookShell({
   detailAction,
   detailBody,
   detailEmptyText,
+  detailEmptyContent,
   detailScrollKey,
   listPreface,
   listCollapsible = false,
@@ -78,6 +79,7 @@ export function NotebookShell({
   detailAction?: ReactNode;
   detailBody: ReactNode | null;
   detailEmptyText: string;
+  detailEmptyContent?: ReactNode;
   detailScrollKey: string;
   listPreface?: ReactNode;
   listCollapsible?: boolean;
@@ -272,7 +274,23 @@ export function NotebookShell({
             </section>
           ) : (
             <div className={styles.detailEmpty}>
-              <p className={styles.empty}>{listLoading ? copy.notebookLoading : detailEmptyText}</p>
+              {listLoading ? (
+                <p className={styles.empty}>{copy.notebookLoading}</p>
+              ) : listCollapsible && listCollapsed ? (
+                <div className={styles.spoilerState}>
+                  <p className={styles.spoilerTitle}>{copy.notebookWordsHiddenTitle}</p>
+                  <p className={styles.spoilerBadge}>
+                    <span>{copy.notebookWordsHiddenSubtitle}</span>
+                    <span className={styles.spoilerEmoji} aria-hidden="true">
+                      {copy.notebookWordsHiddenEmoji}
+                    </span>
+                  </p>
+                </div>
+              ) : detailEmptyContent ? (
+                detailEmptyContent
+              ) : (
+                <p className={styles.empty}>{detailEmptyText}</p>
+              )}
             </div>
           )}
         </GlassPopover>
