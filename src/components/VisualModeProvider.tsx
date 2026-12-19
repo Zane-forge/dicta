@@ -2,6 +2,12 @@ import { createContext, useCallback, useContext, useMemo, useRef, useState, type
 import { copy } from "../copy";
 import { applyAppearance, readAppearance, writeAppearance, type Appearance } from "../lib/appearance";
 import {
+  applyFontPreference,
+  readFontPreference,
+  writeFontPreference,
+  type FontPreference,
+} from "../lib/fontPreference";
+import {
   applyVisualMode,
   commitVisualMode,
   ensureGlassIntroduced,
@@ -16,6 +22,8 @@ type VisualModeContextValue = {
   setMode: (mode: VisualMode) => void;
   appearance: Appearance;
   setAppearance: (appearance: Appearance) => void;
+  fontPreference: FontPreference;
+  setFontPreference: (fontPreference: FontPreference) => void;
   glassIntroduced: boolean;
   glassNotice: ToastNotice | null;
   dismissGlassNotice: () => void;
@@ -26,6 +34,7 @@ const VisualModeContext = createContext<VisualModeContextValue | null>(null);
 export function VisualModeProvider({ children }: { children: ReactNode }) {
   const [mode, setModeState] = useState<VisualMode>(() => readVisualMode());
   const [appearance, setAppearanceState] = useState<Appearance>(() => readAppearance());
+  const [fontPreference, setFontPreferenceState] = useState<FontPreference>(() => readFontPreference());
   const [glassIntroduced, setGlassIntroduced] = useState(() => ensureGlassIntroduced());
   const [glassNotice, setGlassNotice] = useState<ToastNotice | null>(null);
   const modeRef = useRef(mode);
@@ -56,11 +65,27 @@ export function VisualModeProvider({ children }: { children: ReactNode }) {
     setAppearanceState(next);
   }, []);
 
+  const setFontPreference = useCallback((next: FontPreference) => {
+    applyFontPreference(next);
+    writeFontPreference(next);
+    setFontPreferenceState(next);
+  }, []);
+
   const dismissGlassNotice = useCallback(() => setGlassNotice(null), []);
 
   const value = useMemo(
-    () => ({ mode, setMode, appearance, setAppearance, glassIntroduced, glassNotice, dismissGlassNotice }),
-    [mode, setMode, appearance, setAppearance, glassIntroduced, glassNotice, dismissGlassNotice],
+    () => ({
+      mode,
+      setMode,
+      appearance,
+      setAppearance,
+      fontPreference,
+      setFontPreference,
+      glassIntroduced,
+      glassNotice,
+      dismissGlassNotice,
+    }),
+    [mode, setMode, appearance, setAppearance, fontPreference, setFontPreference, glassIntroduced, glassNotice, dismissGlassNotice],
   );
 
   return <VisualModeContext.Provider value={value}>{children}</VisualModeContext.Provider>;
@@ -74,6 +99,8 @@ export function useVisualMode(): VisualModeContextValue {
     setMode: () => undefined,
     appearance: readAppearance(),
     setAppearance: () => undefined,
+    fontPreference: readFontPreference(),
+    setFontPreference: () => undefined,
     glassIntroduced: peekGlassIntroduced(),
     glassNotice: null,
     dismissGlassNotice: () => undefined,

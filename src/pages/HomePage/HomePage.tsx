@@ -5,7 +5,7 @@ import { useExam } from "../../components/ExamProvider";
 import { FullScreenLayout } from "../../components/FullScreenLayout";
 import { copy, fillTemplate } from "../../copy";
 import { formatSectionHeadingForBook } from "../../lib/exam";
-import { AppearanceToggle } from "../../features/home/AppearanceToggle";
+import { HeaderAppearanceActions } from "../../features/home/AppearanceToggle";
 import { DailyRadio } from "../../features/home/DailyRadio";
 import { BookProgress } from "../../features/home/BookProgress";
 import { ContinueBar } from "../../features/home/ContinueBar";
@@ -91,7 +91,7 @@ export function HomePage() {
           <header className={styles.header}>
             <div className={styles.titleRow}>
               <h1 className={styles.title}>{copy.homeTitle}</h1>
-              <AppearanceToggle />
+              <HeaderAppearanceActions />
             </div>
             {catalog?.progressNotice ? <p className={styles.notice}>{copy.progressReset}</p> : null}
             {state.status === "error" ? <p className={styles.notice}>{copy.contentLoadFailed}</p> : null}

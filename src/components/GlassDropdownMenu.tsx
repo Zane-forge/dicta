@@ -16,6 +16,11 @@ import styles from "./GlassDropdownMenu.module.css";
 export type GlassMenuEntry = {
   value: string;
   label: string;
+  sectionLabel?: string;
+  dividerBefore?: boolean;
+  selected?: boolean;
+  hint?: string;
+  fontFamily?: string;
   destructive?: boolean;
   disabled?: boolean;
 };
@@ -34,6 +39,7 @@ export type GlassDropdownMenuProps = {
   plain?: boolean;
   triggerContent?: ReactNode;
   triggerClassName?: string;
+  panelClassName?: string;
 };
 
 function ChevronDownIcon() {
@@ -78,6 +84,7 @@ function LiquidGlassDropdownMenu({
   disabled = false,
   triggerContent,
   triggerClassName = "",
+  panelClassName = "",
 }: GlassDropdownMenuProps) {
   const popup = useGlassPopup({ opening: "morph", from: side === "top" ? "top" : "bottom" });
   const overClass = over === "center" ? OVER_CENTER : OVER_EDGE;
@@ -107,13 +114,13 @@ function LiquidGlassDropdownMenu({
           side={side}
           align={align}
           sideOffset={0}
-          className={`${styles.panelBase} ${styles.panelGlass} ${overClass}`}
+          className={`${styles.panelBase} ${styles.panelGlass} ${overClass} ${panelClassName}`.trim()}
         >
           <GlassPopupSurface popup={popup} />
           <GlassPopupContext.Provider value={null}>
             <div data-glass-list="" className={styles.list}>
               {items.map((item, index) => {
-                const selected = value !== undefined && item.value === value;
+                const selected = item.selected ?? (value !== undefined && item.value === value);
                 const classes = [
                   styles.item,
                   selected ? styles.itemSelected : "",
@@ -122,21 +129,32 @@ function LiquidGlassDropdownMenu({
                   .filter(Boolean)
                   .join(" ");
                 return (
-                  <MenuItem
-                    key={item.value}
-                    value={item.value}
-                    label={item.label}
-                    disabled={item.disabled}
-                    destructive={item.destructive}
-                    style={{ "--glass-i": index } as CSSProperties}
-                    className={classes}
-                    onSelect={() => {
-                      if (!item.disabled) onSelect(item.value);
-                    }}
-                  >
-                    <span className={styles.itemLabel}>{item.label}</span>
-                    {selected ? <CheckMarkIcon /> : null}
-                  </MenuItem>
+                  <div key={item.value} className={styles.entryWrap}>
+                    {item.dividerBefore ? <div className={styles.divider} role="separator" /> : null}
+                    {item.sectionLabel ? <div className={styles.sectionLabel}>{item.sectionLabel}</div> : null}
+                    <MenuItem
+                      value={item.value}
+                      label={item.label}
+                      disabled={item.disabled}
+                      destructive={item.destructive}
+                      style={{ "--glass-i": index } as CSSProperties}
+                      className={classes}
+                      onSelect={() => {
+                        if (!item.disabled) onSelect(item.value);
+                      }}
+                    >
+                      <span
+                        className={styles.itemLabel}
+                        style={item.fontFamily ? { fontFamily: item.fontFamily } : undefined}
+                      >
+                        {item.label}
+                      </span>
+                      <span className={styles.itemTrailing}>
+                        {item.hint ? <span className={styles.itemHint}>{item.hint}</span> : null}
+                        {selected ? <CheckMarkIcon /> : null}
+                      </span>
+                    </MenuItem>
+                  </div>
                 );
               })}
             </div>

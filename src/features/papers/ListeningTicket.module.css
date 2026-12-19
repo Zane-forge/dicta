@@ -21,7 +21,7 @@
 .date {
   padding-right: var(--space-md);
   border-right: var(--glass-rule) solid var(--ticket-line);
-  font: 600 var(--ticket-date)/1 Georgia, serif;
+  font: 600 var(--ticket-date)/1 var(--font-serif);
   font-variant-numeric: tabular-nums;
 }
 .meta { min-width: 0; padding-inline: var(--space-md); }

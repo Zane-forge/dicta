@@ -3,7 +3,7 @@ import { GlassPopover } from "../../components/GlassPopover";
 import { GlassTabs, type GlassTabOption } from "../../components/GlassTabs";
 import { copy } from "../../copy";
 import { isCetExam, type ExamId } from "../../lib/exam";
-import { AppearanceToggle } from "../home/AppearanceToggle";
+import { HeaderAppearanceActions } from "../home/AppearanceToggle";
 import { ContinueBar } from "../home/ContinueBar";
 import { BookIcon } from "../home/icons";
 import type { PaperScreen } from "../../lib/papers/screen";
@@ -59,7 +59,7 @@ export function PaperMain({
     <>
       <header className={styles.header}>
         <h1 className={styles.title}>{copy.navPapers}</h1>
-        <AppearanceToggle />
+        <HeaderAppearanceActions />
       </header>
       {current ? (
         <ContinueBar

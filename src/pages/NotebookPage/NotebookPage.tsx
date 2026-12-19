@@ -6,7 +6,7 @@ import type { GlassMenuEntry } from "../../components/GlassDropdownMenu";
 import { Toaster, type ToastNotice } from "../../components/Toaster";
 import { copy, notebookWrongCount } from "../../copy";
 import { formatCompactPaperOriginLabel, formatPaperOriginLabel } from "../../lib/exam";
-import { AppearanceToggle } from "../../features/home/AppearanceToggle";
+import { HeaderAppearanceActions } from "../../features/home/AppearanceToggle";
 import { Sidebar } from "../../features/home/Sidebar";
 import {
   BookmarkIcon,
@@ -358,7 +358,7 @@ export function NotebookPage() {
     <FullScreenLayout fill>
       <NotebookShell
         sidebar={<Sidebar current="notebook" />}
-        headerAction={<AppearanceToggle />}
+        headerAction={<HeaderAppearanceActions />}
         tab={tab}
         onTabChange={(nextTab) => {
           player.stop();

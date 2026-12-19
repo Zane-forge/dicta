@@ -75,7 +75,7 @@ export const LEGAL_DOCUMENTS: Record<LegalDocKind, LegalDocument> = {
       {
         heading: "2. 仅保留在本地的偏好与会话 Cookie",
         paragraphs: [
-          "日间/夜间主题、琉璃/默认显示模式、当前选择的考试体系及题型筛选偏好仅保存在你的浏览器本地，不会上传至服务器。",
+          "日间/夜间主题、琉璃/默认显示模式、中英文字体偏好、当前选择的考试体系及题型筛选偏好仅保存在你的浏览器本地，不会上传至服务器。",
           "登录成功后，服务端通过 HttpOnly 会话 Cookie（dicta_sid）维持你的登录状态，前端脚本无法直接读取该 Cookie；生产环境通过 HTTPS 传输并启用防跨站请求保护。",
         ],
       },

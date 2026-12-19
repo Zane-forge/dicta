@@ -52,6 +52,9 @@ export const VISUAL_GLASS_TOAST_MS = 5000;
 /** 日间 / 夜间偏好。与材质分键，切换明暗不改动效或极简。 */
 export const APPEARANCE_STORAGE_KEY = "dicta-appearance-v1";
 
+/** 中英文字体偏好。仅保存在本机浏览器，与主题与材质分键。 */
+export const FONT_PREFERENCE_STORAGE_KEY = "dicta-font-preference-v1";
+
 /** 旧路由和旧进度键没有书号时，归到这一册。 */
 export const DEFAULT_BOOK_ID = "cam20";
 

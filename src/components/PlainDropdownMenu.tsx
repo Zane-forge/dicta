@@ -45,6 +45,7 @@ export function PlainDropdownMenu({
   plain = false,
   triggerContent,
   triggerClassName = "",
+  panelClassName = "",
 }: GlassDropdownMenuProps) {
   return (
     <Menu>
@@ -71,11 +72,11 @@ export function PlainDropdownMenu({
         sideOffset={8}
         data-glass-skip=""
         data-plain-menu={plain ? "" : undefined}
-        className={`${styles.panelBase} ${styles.panelPlain}`}
+        className={`${styles.panelBase} ${styles.panelPlain} ${panelClassName}`.trim()}
       >
         <div className={styles.list}>
           {items.map((item) => {
-            const selected = value !== undefined && item.value === value;
+            const selected = item.selected ?? (value !== undefined && item.value === value);
             const classes = [
               styles.item,
               selected ? styles.itemSelected : "",
@@ -84,20 +85,31 @@ export function PlainDropdownMenu({
               .filter(Boolean)
               .join(" ");
             return (
-              <MenuItem
-                key={item.value}
-                value={item.value}
-                label={item.label}
-                disabled={item.disabled}
-                destructive={item.destructive}
-                className={classes}
-                onSelect={() => {
-                  if (!item.disabled) onSelect(item.value);
-                }}
-              >
-                <span className={styles.itemLabel}>{item.label}</span>
-                {selected ? <CheckMarkIcon /> : null}
-              </MenuItem>
+              <div key={item.value} className={styles.entryWrap}>
+                {item.dividerBefore ? <div className={styles.divider} role="separator" /> : null}
+                {item.sectionLabel ? <div className={styles.sectionLabel}>{item.sectionLabel}</div> : null}
+                <MenuItem
+                  value={item.value}
+                  label={item.label}
+                  disabled={item.disabled}
+                  destructive={item.destructive}
+                  className={classes}
+                  onSelect={() => {
+                    if (!item.disabled) onSelect(item.value);
+                  }}
+                >
+                  <span
+                    className={styles.itemLabel}
+                    style={item.fontFamily ? { fontFamily: item.fontFamily } : undefined}
+                  >
+                    {item.label}
+                  </span>
+                  <span className={styles.itemTrailing}>
+                    {item.hint ? <span className={styles.itemHint}>{item.hint}</span> : null}
+                    {selected ? <CheckMarkIcon /> : null}
+                  </span>
+                </MenuItem>
+              </div>
             );
           })}
         </div>

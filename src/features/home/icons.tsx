@@ -93,6 +93,21 @@ export function MoonIcon() {
   );
 }
 
+export function FontIcon() {
+  return (
+    <svg viewBox="0 0 24 24" width="1em" height="1em" aria-hidden focusable="false">
+      <path
+        d="M5.5 19 12 4.5 18.5 19M8 14h8"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="1.7"
+        strokeLinejoin="round"
+        strokeLinecap="round"
+      />
+    </svg>
+  );
+}
+
 export function HeadphonesIcon() {
   return (
     <svg viewBox="0 0 24 24" width="1em" height="1em" aria-hidden focusable="false">

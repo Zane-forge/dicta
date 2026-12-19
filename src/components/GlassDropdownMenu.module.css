@@ -198,11 +198,45 @@
   cursor: not-allowed;
 }
 
+.entryWrap {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.sectionLabel {
+  padding: 2px var(--menu-item-pad-x) 0;
+  font-size: var(--font-meta);
+  font-weight: 600;
+  color: var(--text-muted);
+  letter-spacing: 0.03em;
+  user-select: none;
+}
+
+.divider {
+  height: 1px;
+  margin: 2px var(--menu-item-pad-x);
+  background: var(--home-divider);
+}
+
 .itemLabel {
   min-width: 0;
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
+}
+
+.itemTrailing {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-xs);
+}
+
+.itemHint {
+  font-size: var(--font-meta);
+  font-weight: 400;
+  color: var(--text-muted);
 }
 
 .check {

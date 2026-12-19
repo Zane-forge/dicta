@@ -30,8 +30,8 @@
   border-color: transparent;
   box-shadow: var(--shadow-inset);
 }
-.dialTop b { font: italic 600 var(--font-body) Georgia, serif; }
-.dialTop span, .scale { font-family: ui-monospace, monospace; font-variant-numeric: tabular-nums; }
+.dialTop b { font: italic 600 var(--font-body) var(--font-serif); }
+.dialTop span, .scale { font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
 .dialTop span { color: var(--text-secondary); }
 .scale {
   padding: var(--space-xs) 0 var(--space-sm);
