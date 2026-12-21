@@ -19,7 +19,8 @@
     "test:server": "vitest run --config server/vitest.config.ts",
     "db:migrate": "node dist-server/migrate.mjs",
     "db:backup": "node scripts/backup_sqlite.mjs",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "daily": "node scripts/run_daily.mjs"
   },
   "dependencies": {
     "@alicloud/dypnsapi20170525": "^3.0.0",
