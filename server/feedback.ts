@@ -1,5 +1,5 @@
 import { randomBytes, timingSafeEqual } from "node:crypto";
-import { mkdirSync, unlinkSync, writeFileSync } from "node:fs";
+import { mkdirSync, readdirSync, statSync, unlinkSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import type { DatabaseSync } from "node:sqlite";
 import { DEFAULT_POINT_POLICY, type PointPolicy } from "../src/lib/points/rules.ts";
@@ -14,8 +14,62 @@ type FeedbackCategory = "feature" | "content" | "experience";
 
 const MAX_CONTENT_CHARS = 1000;
 const MAX_IMAGE_BYTES = 2 * 1024 * 1024;
+export const DEFAULT_FEEDBACK_MAX_STORAGE_BYTES = 200 * 1024 * 1024;
 const DATA_URL_RE = /^data:image\/(?:png|jpeg|jpg|webp);base64,([A-Za-z0-9+/=]+)$/;
 const PNG_SIGNATURE = Buffer.from("89504e470d0a1a0a", "hex");
+const HOUR_MS = 60 * 60 * 1000;
+const DAY_MS = 24 * 60 * 60 * 1000;
+
+export class FeedbackRateLimiter {
+  private readonly perHour: number;
+  private readonly perDay: number;
+  private readonly hits = new Map<string, number[]>();
+
+  constructor(options: { perHour: number; perDay: number }) {
+    this.perHour = options.perHour;
+    this.perDay = options.perDay;
+  }
+
+  checkAndRecord(key: string, now: number): void {
+    const dayCutoff = now - DAY_MS;
+    const hourCutoff = now - HOUR_MS;
+    const recent = (this.hits.get(key) ?? []).filter((ts) => ts > dayCutoff);
+    const inHour = recent.filter((ts) => ts > hourCutoff);
+
+    if (inHour.length >= this.perHour) {
+      const retryAfterSeconds = Math.max(1, Math.ceil((inHour[0] + HOUR_MS - now) / 1000));
+      this.hits.set(key, recent);
+      throw new HttpError(429, "FEEDBACK_RATE_LIMITED", "提交反馈过于频繁，请稍后再试", { retryAfterSeconds });
+    }
+    if (recent.length >= this.perDay) {
+      const retryAfterSeconds = Math.max(1, Math.ceil((recent[0] + DAY_MS - now) / 1000));
+      this.hits.set(key, recent);
+      throw new HttpError(429, "FEEDBACK_RATE_LIMITED", "今日提交反馈次数已达上限，请明天再试", { retryAfterSeconds });
+    }
+    recent.push(now);
+    this.hits.set(key, recent);
+  }
+}
+
+function measureDirBytes(dir: string): number {
+  let total = 0;
+  let entries: string[];
+  try {
+    entries = readdirSync(dir);
+  } catch (err) {
+    if ((err as NodeJS.ErrnoException).code === "ENOENT") return 0;
+    throw err;
+  }
+  for (const name of entries) {
+    try {
+      const stat = statSync(join(dir, name));
+      if (stat.isFile()) total += stat.size;
+    } catch (err) {
+      if ((err as NodeJS.ErrnoException).code !== "ENOENT") throw err;
+    }
+  }
+  return total;
+}
 
 function detectImageExtension(bytes: Buffer): "png" | "jpg" | "webp" {
   if (!bytes.length) throw new HttpError(400, "INVALID_FEEDBACK_IMAGE", "请选择有效图片");
@@ -55,9 +109,9 @@ function removeFileQuietly(filePath: string) {
 
 export function submitFeedback(
   db: DatabaseSync,
-  config: Pick<Config, "feedbackDir">,
+  config: Pick<Config, "feedbackDir"> & Partial<Pick<Config, "feedbackMaxStorageBytes" | "pointsPolicy">>,
   body: Record<string, unknown>,
-  ctx: { userId: string | null; now: number },
+  ctx: { userId: string | null; now: number; ip?: string; rateLimiter?: FeedbackRateLimiter },
 ) {
   const category = body.category;
   if (typeof category !== "string" || !VALID_CATEGORIES.has(category as FeedbackCategory)) {
@@ -82,11 +136,21 @@ export function submitFeedback(
   const visualMode = parseOptionalShortText(body.visualMode, 20);
   const appearance = parseOptionalShortText(body.appearance, 20);
 
+  if (ctx.rateLimiter) {
+    const limitKey = ctx.userId ? `user:${ctx.userId}` : `ip:${ctx.ip || "unknown"}`;
+    ctx.rateLimiter.checkAndRecord(limitKey, ctx.now);
+  }
+
   const id = `fb_${randomBytes(12).toString("hex")}`;
   let imageFile: string | null = null;
   let imagePath: string | null = null;
 
   if (image) {
+    const maxStorageBytes = config.feedbackMaxStorageBytes ?? DEFAULT_FEEDBACK_MAX_STORAGE_BYTES;
+    const usedBytes = measureDirBytes(config.feedbackDir);
+    if (usedBytes + image.bytes.length > maxStorageBytes) {
+      throw new HttpError(503, "FEEDBACK_STORAGE_FULL", "反馈截图存储空间已满，请去掉截图后提交或稍后再试");
+    }
     imageFile = `${randomBytes(16).toString("hex")}.${image.ext}`;
     mkdirSync(config.feedbackDir, { recursive: true, mode: 0o700 });
     imagePath = join(config.feedbackDir, imageFile);
@@ -107,10 +171,14 @@ export function submitFeedback(
     throw err;
   }
 
+  const policy = config.pointsPolicy ?? DEFAULT_POINT_POLICY;
+  const rewardEligible = ctx.userId !== null;
   return {
     id,
     status: "pending" as const,
     hasImage: imageFile !== null,
+    rewardEligible,
+    rewardPoints: rewardEligible ? policy.feedbackAdoptedBonus : 0,
     createdAt: iso(ctx.now),
   };
 }

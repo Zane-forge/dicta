@@ -79,7 +79,7 @@ export function useFeedbackForm(onSubmitted: () => void) {
     setSubmitting(true);
     setError(null);
     try {
-      await submitFeedback(
+      const result = await submitFeedback(
         {
           category,
           content: trimmed,
@@ -95,7 +95,12 @@ export function useFeedbackForm(onSubmitted: () => void) {
       setImageDataUrl(null);
       setCategory("feature");
       onSubmitted();
-      showNotice("success", user ? copy.feedbackSubmittedLoggedIn : copy.feedbackSubmittedGuest);
+      showNotice(
+        "success",
+        result.rewardEligible && result.rewardPoints > 0
+          ? copy.feedbackSubmittedLoggedIn
+          : copy.feedbackSubmittedGuest,
+      );
     } catch (err) {
       const message = err instanceof ApiError && err.status > 0 ? err.message : copy.feedbackSubmitFailed;
       setError(message);

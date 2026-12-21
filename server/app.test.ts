@@ -14,6 +14,7 @@ import { PnvsSmsGateway, type SmsGateway } from "./sms/pnvs.ts";
 import { hash } from "./auth.ts";
 import { backfillExistingUsersPoints } from "./points.ts";
 import { offsetDayKey } from "../src/lib/points/rules.ts";
+import { emptyLearningSnapshot } from "../src/lib/sync/snapshot.ts";
 
 const phone = "13800001234", other = "13900005678";
 let dir: string, db: DatabaseSync, server: Server, stub: MemoryStubSmsGateway;
@@ -538,4 +539,61 @@ it("backfills existing v2 users and historical check-ins idempotently on v3 migr
   } finally {
     legacyDb.close();
   }
+});
+
+it("preserves server shadowing records when an older client omits the shadowing field on sync", async () => {
+  const cookie = await login("13800138091");
+  const headers = { cookie };
+  const initialSnap = emptyLearningSnapshot();
+  initialSnap.shadowing = {
+    version: 1,
+    sections: {
+      "cam16:t1s1": {
+        sentences: {
+          "1": {
+            sentenceIndex: 1,
+            bestGrade: "A",
+            bestScore: 95,
+            lastGrade: "A",
+            lastScore: 95,
+            attempts: 1,
+            updatedAt: "2026-12-20T00:00:00.000Z",
+          },
+        },
+        updatedAt: "2026-12-20T00:00:00.000Z",
+      },
+    },
+  };
+  const first = await call("PUT", "learning/sync", { baseRevision: 0, snapshot: initialSnap }, headers);
+  expect(first.status).toBe(200);
+  expect(first.data.snapshot.shadowing?.sections["cam16:t1s1"]?.sentences["1"]?.bestScore).toBe(95);
+
+  // Older client sends a snapshot without the `shadowing` property at all.
+  const legacySnap = emptyLearningSnapshot();
+  delete (legacySnap as { shadowing?: unknown }).shadowing;
+  const second = await call("PUT", "learning/sync", { baseRevision: 1, snapshot: legacySnap }, headers);
+  expect(second.status).toBe(200);
+  expect(second.data.snapshot.shadowing?.sections["cam16:t1s1"]?.sentences["1"]?.bestScore).toBe(95);
+});
+
+it("rejects feedback with 401 when client claims a logged-in user but session is expired", async () => {
+  const cookie = await login("13800138092");
+  const me = await call("GET", "auth/me", undefined, { cookie });
+  const userId = String(me.data.user.id);
+  await call("POST", "auth/logout", {}, { cookie });
+
+  const expired = await call(
+    "POST",
+    "feedback",
+    { category: "feature", content: "登录过期时提交的反馈" },
+    { cookie, "x-dicta-expected-user": userId },
+  );
+  expect(expired.status).toBe(401);
+  expect(expired.data.error?.code).toBe("UNAUTHENTICATED");
+
+  // Pure guest submission (without x-dicta-expected-user) still succeeds with rewardEligible=false.
+  const guest = await call("POST", "feedback", { category: "feature", content: "纯游客反馈" }, {});
+  expect(guest.status).toBe(200);
+  expect(guest.data.rewardEligible).toBe(false);
+  expect(guest.data.rewardPoints).toBe(0);
 });

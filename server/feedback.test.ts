@@ -3,7 +3,7 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { afterEach, describe, expect, it } from "vitest";
 import { openDb } from "./db.ts";
-import { adoptFeedback, submitFeedback, verifyFeedbackAdminToken } from "./feedback.ts";
+import { adoptFeedback, FeedbackRateLimiter, submitFeedback, verifyFeedbackAdminToken } from "./feedback.ts";
 import { runMigrations } from "./migrate.ts";
 import { getPointBalance } from "./points.ts";
 
@@ -40,6 +40,8 @@ describe("feedback submission and +100 points adoption", () => {
       );
       expect(created.status).toBe("pending");
       expect(created.hasImage).toBe(false);
+      expect(created.rewardEligible).toBe(false);
+      expect(created.rewardPoints).toBe(0);
 
       const row = db.prepare("SELECT * FROM user_feedback WHERE id=?").get(created.id);
       expect(row?.user_id).toBeNull();
@@ -74,6 +76,8 @@ describe("feedback submission and +100 points adoption", () => {
         { userId: "u1", now },
       );
       expect(created.hasImage).toBe(true);
+      expect(created.rewardEligible).toBe(true);
+      expect(created.rewardPoints).toBe(100);
 
       const row = db.prepare("SELECT image_file FROM user_feedback WHERE id=?").get(created.id);
       expect(typeof row?.image_file).toBe("string");
@@ -91,6 +95,52 @@ describe("feedback submission and +100 points adoption", () => {
       expect(secondAdopt.newlyGranted).toBe(0);
       expect(secondAdopt.pointsAwarded).toBe(100);
       expect(secondAdopt.balance).toBe(100);
+    } finally {
+      db.close();
+    }
+  });
+
+  it("enforces feedback rate limit and screenshot storage cap", () => {
+    const { db, feedbackDir } = makeEnv();
+    try {
+      const limiter = new FeedbackRateLimiter({ perHour: 2, perDay: 5 });
+      const now = 1_700_000_000_000;
+      const first = submitFeedback(
+        db,
+        { feedbackDir, feedbackMaxStorageBytes: 100 },
+        { category: "experience", content: "第一条带图反馈", imageDataUrl: TINY_PNG_DATA_URL },
+        { userId: null, ip: "1.2.3.4", now, rateLimiter: limiter },
+      );
+      expect(first.hasImage).toBe(true);
+
+      // TINY_PNG is 67 bytes; a second screenshot exceeds the 100-byte storage cap.
+      expect(() =>
+        submitFeedback(
+          db,
+          { feedbackDir, feedbackMaxStorageBytes: 100 },
+          { category: "experience", content: "第二条带图反馈", imageDataUrl: TINY_PNG_DATA_URL },
+          { userId: null, ip: "1.2.3.4", now: now + 1000, rateLimiter: limiter },
+        ),
+      ).toThrow(/存储空间已满/);
+
+      // Text-only feedback still succeeds after storage cap is hit (for a fresh IP within rate limit).
+      const textOnly = submitFeedback(
+        db,
+        { feedbackDir, feedbackMaxStorageBytes: 100 },
+        { category: "experience", content: "纯文字反馈仍可提交" },
+        { userId: null, ip: "5.6.7.8", now: now + 2000, rateLimiter: limiter },
+      );
+      expect(textOnly.hasImage).toBe(false);
+
+      // Hourly rate limit blocks the 3rd submission from 1.2.3.4.
+      expect(() =>
+        submitFeedback(
+          db,
+          { feedbackDir },
+          { category: "experience", content: "超过频控" },
+          { userId: null, ip: "1.2.3.4", now: now + 3000, rateLimiter: limiter },
+        ),
+      ).toThrow(/过于频繁/);
     } finally {
       db.close();
     }

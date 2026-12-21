@@ -9,7 +9,7 @@ import { emptyLearningSnapshot, sanitizeLearningSnapshot, type LearningSnapshot 
 import { smsAuth, profile, hash, iso } from "./auth.ts";
 import { immediate } from "./db.ts";
 import { HttpError } from "./errors.ts";
-import { adoptFeedback, submitFeedback, verifyFeedbackAdminToken } from "./feedback.ts";
+import { adoptFeedback, FeedbackRateLimiter, submitFeedback, verifyFeedbackAdminToken } from "./feedback.ts";
 import { getPointsOverview, recordCheckInAndAwardPoints } from "./points.ts";
 import { handleDialogueRoute } from "./dialogue/routes.ts";
 import type { DialogueWorker } from "./dialogue/queue.ts";
@@ -124,6 +124,10 @@ export function createApp(
     perMinute: config.shadowingRateLimitPerMin,
     perDay: config.shadowingRateLimitPerDay,
   });
+  const feedbackLimiter = new FeedbackRateLimiter({
+    perHour: config.feedbackRateLimitPerHour,
+    perDay: config.feedbackRateLimitPerDay,
+  });
   const shadowingBodyLimit = Math.ceil((config.shadowingMaxAudioBytes * 4) / 3) + 64 * 1024;
   const cookie = (value: string) =>
     `dicta_sid=${value}; HttpOnly; Path=/; SameSite=Lax${config.cookieSecure ? "; Secure" : ""}; Max-Age=${value ? 30 * 86400 : 0}`;
@@ -182,8 +186,19 @@ export function createApp(
         } } : { authenticated: false, user: null };
       }
       if (route === "POST /api/feedback") {
-        if (session) assertExpectedUser(req, userId);
-        return submitFeedback(db, config, body, { userId: session ? userId : null, now });
+        const expectedUser = req.headers["x-dicta-expected-user"];
+        if (typeof expectedUser === "string" && expectedUser.length > 0) {
+          if (!session) {
+            throw new HttpError(401, "UNAUTHENTICATED", "登录状态已过期，请重新登录后提交反馈，或刷新以游客身份提交");
+          }
+          assertExpectedUser(req, userId);
+        }
+        return submitFeedback(db, config, body, {
+          userId: session ? userId : null,
+          ip,
+          now,
+          rateLimiter: feedbackLimiter,
+        });
       }
       if (route === "POST /api/admin/feedback/adopt") {
         if (!config.feedbackAdminToken) throw new HttpError(404, "NOT_FOUND", "接口不存在");
@@ -265,18 +280,28 @@ export function createApp(
         }
         case "GET /api/learning/snapshot": return snapshot(db,userId);
         case "PUT /api/learning/sync": {
-          const clean = sanitizeLearningSnapshot(body.snapshot);
+          const rawSnapshot = body.snapshot;
+          const clean = sanitizeLearningSnapshot(rawSnapshot);
           if (!clean) throw new HttpError(400,"INVALID_SNAPSHOT","学习快照无效");
           if (!Number.isSafeInteger(body.baseRevision) || Number(body.baseRevision)<0) throw new HttpError(400,"INVALID_REVISION","版本号无效");
           return immediate(db, () => {
             const current = snapshot(db,userId);
             if (body.baseRevision !== current.revision) throw new HttpError(409,"SYNC_REVISION_CONFLICT","学习数据版本冲突",{},
               { revision: current.revision, snapshot: current.snapshot });
+            const hasShadowingField =
+              typeof rawSnapshot === "object" &&
+              rawSnapshot !== null &&
+              !Array.isArray(rawSnapshot) &&
+              Object.prototype.hasOwnProperty.call(rawSnapshot, "shadowing");
+            const nextSnapshot: LearningSnapshot =
+              !hasShadowingField && current.snapshot.shadowing
+                ? { ...clean, shadowing: current.snapshot.shadowing }
+                : clean;
             const revision = current.revision+1;
             db.prepare(`INSERT INTO user_learning_data(user_id,revision,payload_json,updated_at) VALUES(?,?,?,?)
               ON CONFLICT(user_id) DO UPDATE SET revision=excluded.revision,payload_json=excluded.payload_json,updated_at=excluded.updated_at`)
-              .run(userId,revision,JSON.stringify(clean),now);
-            return { userId, revision, snapshot: clean, updatedAt: iso(now) };
+              .run(userId,revision,JSON.stringify(nextSnapshot),now);
+            return { userId, revision, snapshot: nextSnapshot, updatedAt: iso(now) };
           });
         }
         default: {

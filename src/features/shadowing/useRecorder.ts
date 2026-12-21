@@ -14,6 +14,7 @@ export interface RecordingClip {
   blob: Blob;
   url: string;
   durationSec: number;
+  resetKey: string;
 }
 
 export interface RecorderControls {
@@ -81,6 +82,10 @@ export function useRecorder(
   const timerRef = useRef<number | null>(null);
   const audioRef = useRef<HTMLAudioElement | null>(null);
   const clipUrlRef = useRef<string | null>(null);
+  const sessionIdRef = useRef(0);
+  const unmountedRef = useRef(false);
+  const resetKeyRef = useRef(resetKey);
+  resetKeyRef.current = resetKey;
   const onRecordedRef = useRef(onRecorded);
   onRecordedRef.current = onRecorded;
 
@@ -129,6 +134,7 @@ export function useRecorder(
   }, [releaseStream, stopTimer]);
 
   const clear = useCallback(() => {
+    sessionIdRef.current += 1;
     stop();
     stopSelf();
     revokeClip();
@@ -142,7 +148,10 @@ export function useRecorder(
   }, [resetKey, clear]);
 
   useEffect(() => {
+    unmountedRef.current = false;
     return () => {
+      unmountedRef.current = true;
+      sessionIdRef.current += 1;
       stopTimer();
       const rec = recorderRef.current;
       if (rec && rec.state !== "inactive") {
@@ -166,10 +175,16 @@ export function useRecorder(
       setError("当前浏览器不支持录音功能，请更换新版 Chrome、Edge 或 Safari");
       return;
     }
+    const mySessionId = ++sessionIdRef.current;
+    const myResetKey = resetKeyRef.current;
     stopSelf();
     setError(null);
     try {
       const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+      if (unmountedRef.current || sessionIdRef.current !== mySessionId) {
+        stream.getTracks().forEach((track) => track.stop());
+        return;
+      }
       streamRef.current = stream;
       const mimeType = pickSupportedMime();
       const recorder = mimeType ? new MediaRecorder(stream, { mimeType }) : new MediaRecorder(stream);
@@ -178,6 +193,7 @@ export function useRecorder(
       startedAtRef.current = Date.now();
 
       recorder.ondataavailable = (event) => {
+        if (sessionIdRef.current !== mySessionId) return;
         if (event.data && event.data.size > 0) {
           chunksRef.current.push(event.data);
         }
@@ -186,6 +202,11 @@ export function useRecorder(
       recorder.onstop = () => {
         stopTimer();
         releaseStream();
+        if (unmountedRef.current || sessionIdRef.current !== mySessionId) {
+          chunksRef.current = [];
+          setRecording(false);
+          return;
+        }
         setRecording(false);
         const durationSec = Math.max(0.2, (Date.now() - startedAtRef.current) / 1000);
         const type = recorder.mimeType || mimeType || "audio/webm";
@@ -198,7 +219,7 @@ export function useRecorder(
         revokeClip();
         const url = URL.createObjectURL(blob);
         clipUrlRef.current = url;
-        const nextClip: RecordingClip = { blob, url, durationSec };
+        const nextClip: RecordingClip = { blob, url, durationSec, resetKey: myResetKey };
         setClip(nextClip);
         setElapsedSec(durationSec);
         onRecordedRef.current?.(nextClip);
@@ -207,6 +228,10 @@ export function useRecorder(
       recorder.onerror = () => {
         stopTimer();
         releaseStream();
+        if (unmountedRef.current || sessionIdRef.current !== mySessionId) {
+          chunksRef.current = [];
+          return;
+        }
         setRecording(false);
         setError("录音过程中出现异常，请重试");
       };
@@ -215,6 +240,10 @@ export function useRecorder(
       setRecording(true);
       setElapsedSec(0);
       timerRef.current = window.setInterval(() => {
+        if (sessionIdRef.current !== mySessionId) {
+          stopTimer();
+          return;
+        }
         const sec = (Date.now() - startedAtRef.current) / 1000;
         setElapsedSec(sec);
         if (sec >= MAX_RECORD_SECONDS) {
@@ -222,6 +251,7 @@ export function useRecorder(
         }
       }, 150);
     } catch (err) {
+      if (unmountedRef.current || sessionIdRef.current !== mySessionId) return;
       releaseStream();
       setRecording(false);
       setError(describeMicError(err));

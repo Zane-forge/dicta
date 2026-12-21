@@ -106,6 +106,8 @@ export interface SubmitFeedbackResponse {
   id: string;
   status: "pending";
   hasImage: boolean;
+  rewardEligible: boolean;
+  rewardPoints: number;
   createdAt: string;
 }
 

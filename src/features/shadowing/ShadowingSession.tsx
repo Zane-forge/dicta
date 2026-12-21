@@ -12,7 +12,14 @@ import { ApiError } from "../../lib/auth/types";
 import { formatSectionHeadingForBook } from "../../lib/exam";
 import { evaluateShadowingAudio, fetchShadowingStatus } from "../../lib/shadowing/api";
 import { loadShadowingStore, saveShadowingResult } from "../../lib/shadowing/localStore";
-import type { ShadowingEvaluation, ShadowingStore } from "../../lib/shadowing/types";
+import type { ShadowingEvaluation, ShadowingGrade, ShadowingStore } from "../../lib/shadowing/types";
+
+const GRADE_ENCOURAGEMENT: Record<ShadowingGrade, string> = {
+  A: "发音很稳！像原声一样 ✨",
+  B: "节奏不错～再顺一遍就稳了 🌤️",
+  C: "慢慢来～听一遍原音再试试 🎧",
+  D: "别急～跟着慢速一起读 🌱",
+};
 import { PlayIcon } from "../home/icons";
 import { PauseIcon } from "../practice/icons";
 import { SentenceWave } from "../practice/SentenceWave";
@@ -69,13 +76,19 @@ export function ShadowingSession({
     setComparing(false);
   }, []);
 
+  const activeUserId = auth?.user?.id ?? "guest";
+  const recorderResetKey = `${sectionKey}:${sentence?.index ?? index}:${activeUserId}`;
+
   const handleRecorded = useCallback(
     async (clip: RecordingClip) => {
-      if (!sentence) return;
+      if (!sentence || clip.resetKey !== recorderResetKey) return;
+      const targetSentenceIndex = sentence.index;
+      const targetSentenceText = sentence.text;
+      const targetUserId = auth?.user?.id ?? null;
       evalAbortRef.current?.abort();
       setNotice(null);
 
-      if (!auth?.user) {
+      if (!targetUserId) {
         setNotice("已录好你的跟读，可点击下方按钮与原音交替回放；登录后可开启自动逐词评分。");
         return;
       }
@@ -89,15 +102,15 @@ export function ShadowingSession({
       setEvaluating(true);
       try {
         const result = await evaluateShadowingAudio({
-          expectedText: sentence.text,
+          expectedText: targetSentenceText,
           audioBlob: clip.blob,
           durationSec: clip.durationSec,
-          expectedUserId: auth.user.id,
+          expectedUserId: targetUserId,
           signal: controller.signal,
         });
         if (controller.signal.aborted) return;
         setEvaluation(result);
-        const nextStore = saveShadowingResult(sectionKey, sentence.index, result.grade, result.score);
+        const nextStore = saveShadowingResult(sectionKey, targetSentenceIndex, result.grade, result.score);
         setStore(nextStore);
       } catch (err) {
         if (err instanceof DOMException && err.name === "AbortError") return;
@@ -112,10 +125,10 @@ export function ShadowingSession({
         }
       }
     },
-    [asrConfigured, auth?.user, sectionKey, sentence],
+    [asrConfigured, auth?.user?.id, recorderResetKey, sectionKey, sentence],
   );
 
-  const recorder = useRecorder(`${sectionKey}:${index}`, handleRecorded);
+  const recorder = useRecorder(recorderResetKey, handleRecorded);
 
   useEffect(() => {
     evalAbortRef.current?.abort();
@@ -123,7 +136,7 @@ export function ShadowingSession({
     setEvaluation(null);
     setEvaluating(false);
     setNotice(null);
-  }, [index, stopCompare]);
+  }, [recorderResetKey, stopCompare]);
 
   useEffect(() => {
     return () => {
@@ -169,7 +182,6 @@ export function ShadowingSession({
   }, [audio, recorder, stopCompare]);
 
   const sectionRecords = store.sections[sectionKey]?.sentences ?? {};
-  const savedRecord = sentence ? sectionRecords[String(sentence.index)] : undefined;
 
   const segments: ProgressSegment[] = useMemo(
     () =>
@@ -185,7 +197,6 @@ export function ShadowingSession({
   const transportLabel = playing ? copy.pause : audio.phase === "blocked" ? copy.startPlayback : copy.resume;
   const rateLabel = playbackRateLabel(audio.rate);
   const isLast = index >= sentences.length - 1;
-  const displayGrade = evaluation?.grade ?? savedRecord?.bestGrade ?? null;
 
   return (
     <div className={styles.shell}>
@@ -231,19 +242,6 @@ export function ShadowingSession({
 
             <ShadowingSentence text={sentence.text} hidden={hiddenText} evaluation={evaluation} />
 
-            <div className={styles.gradeRow}>
-              {evaluating ? (
-                <p className={styles.statusText}>正在识别语音并逐词比对…</p>
-              ) : displayGrade ? (
-                <>
-                  <span className={styles.gradeLabel}>你的等级：</span>
-                  <ShadowingGradeButton grade={displayGrade} size="large" />
-                </>
-              ) : (
-                <p className={styles.statusText}>先听一遍原音，再点击下方「开始跟读」大声读出来</p>
-              )}
-            </div>
-
             {recorder.error ? <p className={styles.errorText}>{recorder.error}</p> : null}
             {notice ? <p className={styles.noticeText}>{notice}</p> : null}
           </div>
@@ -287,6 +285,13 @@ export function ShadowingSession({
                 {comparing ? "正在播放原音…" : "原音/自录对照"}
               </Button>
             </>
+          ) : null}
+          {evaluation && !recorder.recording && !evaluating ? (
+            <div className={styles.gradeInline}>
+              <span className={styles.gradeLabel}>你的等级：</span>
+              <ShadowingGradeButton grade={evaluation.grade} />
+              <span className={styles.gradeMessage}>{GRADE_ENCOURAGEMENT[evaluation.grade]}</span>
+            </div>
           ) : null}
         </div>
         <div className={styles.navActions}>
