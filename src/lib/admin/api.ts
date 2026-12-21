@@ -56,6 +56,57 @@ export interface DismissFeedbackResponse {
   reviewedAt: string;
 }
 
+export interface AdminDailyCostModelItem {
+  key: string;
+  model: string;
+  official: boolean;
+  calls: number;
+  inputTokens: number;
+  cacheHitTokens: number;
+  cacheMissTokens: number;
+  outputTokens: number;
+  offPeakCny: number | null;
+  peakCny: number | null;
+}
+
+export interface AdminDailyCostDayItem {
+  day: string;
+  completedSlots: number;
+  approvedSlots: number;
+  calls: number;
+  inputTokens: number;
+  cacheHitTokens: number;
+  cacheMissTokens: number;
+  outputTokens: number;
+  cacheHitRate: number;
+  offPeakCny: number | null;
+  peakCny: number | null;
+  pricedOffPeakCny: number;
+  pricedPeakCny: number;
+  hasUnpriced: boolean;
+  skippedLines: number;
+  models: AdminDailyCostModelItem[];
+}
+
+export interface AdminDailyCostResponse {
+  totals: {
+    days: number;
+    calls: number;
+    inputTokens: number;
+    cacheHitTokens: number;
+    cacheMissTokens: number;
+    outputTokens: number;
+    cacheHitRate: number;
+    offPeakCny: number | null;
+    peakCny: number | null;
+    pricedOffPeakCny: number;
+    pricedPeakCny: number;
+    hasUnpriced: boolean;
+    skippedLines: number;
+  };
+  days: AdminDailyCostDayItem[];
+}
+
 const ADMIN_TOKEN_STORAGE_KEY = "dicta_admin_token";
 const CSRF_HEADER = "X-Dicta-Requested-With";
 
@@ -194,4 +245,16 @@ export function dismissAdminFeedback(token: string, feedbackId: string): Promise
     method: "POST",
     body: { feedbackId },
   });
+}
+
+export function fetchAdminDailyCost(
+  token: string,
+  days: number = 30,
+  signal?: AbortSignal,
+): Promise<AdminDailyCostResponse> {
+  return requestAdminJson<AdminDailyCostResponse>(
+    `/api/admin/daily-cost?days=${encodeURIComponent(String(days))}`,
+    token,
+    { method: "GET", signal },
+  );
 }

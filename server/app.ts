@@ -19,6 +19,7 @@ import { createDashScopeAsrProvider, type ShadowingAsrProvider } from "./shadowi
 import { ShadowingRateLimiter } from "./shadowing/rateLimit.ts";
 import { getShadowingStatus, handleShadowingRoute } from "./shadowing/routes.ts";
 import type { Config } from "./config.ts";
+import { summarizeDailyCosts } from "./dailyCost.ts";
 import type { SmsGateway } from "./sms/pnvs.ts";
 
 async function readBinary(req: IncomingMessage, limit: number, tooLarge = new HttpError(413, "AVATAR_TOO_LARGE", "压缩后头像不能超过 256KB")) {
@@ -163,6 +164,12 @@ export function createApp(
             : 1024 * 1024;
       const body = mutation && route !== "POST /api/account/avatar" ? await readBody(req, bodyLimit) : {};
       switch (route) {
+        case "GET /api/admin/daily-cost": {
+          const params = new URL(req.url!, "http://localhost").searchParams;
+          const daysParam = params.get("days");
+          const days = daysParam ? Number(daysParam) : 30;
+          return summarizeDailyCosts(config.dailyContentDir, { days });
+        }
         case "GET /api/admin/feedback":
           return listFeedback(db, new URL(req.url!, "http://localhost").searchParams, clock(), config.pointsPolicy);
         case "POST /api/admin/feedback/adopt": {

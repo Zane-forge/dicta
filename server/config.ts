@@ -27,6 +27,7 @@ export function loadConfig(env: NodeJS.ProcessEnv = process.env) {
     adminPublicUrl: env.ADMIN_PUBLIC_URL?.trim() || "",
     dialogueAudioDir: env.DIALOGUE_AUDIO_DIR?.trim() || join(dirname(dbPath), "dialogue-audio"),
     dialogueContentDir: env.DIALOGUE_CONTENT_DIR?.trim() || "public/content",
+    dailyContentDir: env.DAILY_CONTENT_DIR?.trim() || join(dirname(dbPath), "daily"),
     deepseekApiKey: env.DEEPSEEK_API_KEY?.trim() || "",
     dialogueTtsMode: (env.DIALOGUE_TTS_MODE?.trim() || "hybrid") as "hybrid" | "deepseek_tts" | "kokoro_local",
     kokoroPython: env.KOKORO_PYTHON?.trim() || "experiments/cost-dashboard/data/kokoro-venv/bin/python",

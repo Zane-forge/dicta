@@ -2,10 +2,12 @@ import { useCallback, useEffect, useRef, useState, type FormEvent } from "react"
 import {
   adoptAdminFeedback,
   dismissAdminFeedback,
+  fetchAdminDailyCost,
   fetchAdminFeedback,
   fetchAdminFeedbackImage,
   readStoredAdminToken,
   writeStoredAdminToken,
+  type AdminDailyCostResponse,
   type AdminFeedbackCategoryFilter,
   type AdminFeedbackItem,
   type AdminFeedbackStatusFilter,
@@ -14,7 +16,7 @@ import {
 import { ApiError, type FeedbackCategory } from "../../lib/auth/types";
 import styles from "./AdminPage.module.css";
 
-type AdminModule = "feedback";
+type AdminModule = "feedback" | "daily-cost";
 
 const STATUS_OPTIONS: readonly { value: AdminFeedbackStatusFilter; label: string }[] = [
   { value: "all", label: "全部状态" },
@@ -51,6 +53,14 @@ function formatTime(isoString: string): string {
   return `${date.getFullYear()}-${pad(date.getMonth() + 1)}-${pad(date.getDate())} ${pad(date.getHours())}:${pad(date.getMinutes())}`;
 }
 
+function formatNumber(n: number): string {
+  return n.toLocaleString("zh-CN");
+}
+
+function formatCny(n: number): string {
+  return `¥${n.toFixed(4)}`;
+}
+
 function getAuthErrorMessage(err: unknown): string {
   if (err instanceof ApiError) {
     if (err.status === 401) return "管理口令不正确，请重新输入";
@@ -81,6 +91,12 @@ export function AdminPage() {
   const listAbortRef = useRef<AbortController | null>(null);
   const listSeqRef = useRef(0);
 
+  const [dailyCost, setDailyCost] = useState<AdminDailyCostResponse | null>(null);
+  const [costLoading, setCostLoading] = useState(false);
+  const [costError, setCostError] = useState<string | null>(null);
+  const costAbortRef = useRef<AbortController | null>(null);
+  const costSeqRef = useRef(0);
+
   const [previewId, setPreviewId] = useState<string | null>(null);
   const [previewUrl, setPreviewUrl] = useState<string | null>(null);
   const [previewLoading, setPreviewLoading] = useState(false);
@@ -90,14 +106,48 @@ export function AdminPage() {
   const logout = useCallback((message?: string) => {
     listAbortRef.current?.abort();
     listAbortRef.current = null;
+    costAbortRef.current?.abort();
+    costAbortRef.current = null;
     writeStoredAdminToken("");
     setToken("");
     setItems([]);
     setSummary(EMPTY_SUMMARY);
     setNextCursor(null);
     setError(null);
+    setDailyCost(null);
+    setCostError(null);
     setAuthError(message ?? null);
   }, []);
+
+  const loadDailyCost = useCallback(
+    async (activeToken: string) => {
+      costAbortRef.current?.abort();
+      const controller = new AbortController();
+      costAbortRef.current = controller;
+      const reqSeq = ++costSeqRef.current;
+
+      setCostLoading(true);
+      setCostError(null);
+      try {
+        const res = await fetchAdminDailyCost(activeToken, 30, controller.signal);
+        if (reqSeq !== costSeqRef.current) return;
+        setDailyCost(res);
+      } catch (err) {
+        if (err instanceof DOMException && err.name === "AbortError") return;
+        if (reqSeq !== costSeqRef.current) return;
+        if (err instanceof ApiError && (err.status === 401 || err.status === 404)) {
+          logout(getAuthErrorMessage(err));
+          return;
+        }
+        setCostError(getAuthErrorMessage(err));
+      } finally {
+        if (reqSeq === costSeqRef.current) {
+          setCostLoading(false);
+        }
+      }
+    },
+    [logout],
+  );
 
   const loadList = useCallback(
     async (
@@ -151,12 +201,20 @@ export function AdminPage() {
   );
 
   useEffect(() => {
-    if (!token) return;
+    if (!token || activeModule !== "feedback") return;
     void loadList(token, { append: false });
     return () => {
       listAbortRef.current?.abort();
     };
-  }, [token, loadList]);
+  }, [token, activeModule, loadList]);
+
+  useEffect(() => {
+    if (!token || activeModule !== "daily-cost") return;
+    void loadDailyCost(token);
+    return () => {
+      costAbortRef.current?.abort();
+    };
+  }, [token, activeModule, loadDailyCost]);
 
   useEffect(() => {
     if (!previewId || !token) return;
@@ -355,16 +413,29 @@ export function AdminPage() {
               >
                 用户反馈
               </button>
+              <button
+                type="button"
+                className={`${styles.moduleTab} ${activeModule === "daily-cost" ? styles.moduleTabActive : ""}`}
+                onClick={() => setActiveModule("daily-cost")}
+              >
+                每日精选成本
+              </button>
             </nav>
           </div>
           <div className={styles.headerActions}>
             <button
               type="button"
               className={styles.btn}
-              disabled={loading}
-              onClick={() => void loadList(token, { append: false })}
+              disabled={activeModule === "feedback" ? loading : costLoading}
+              onClick={() => {
+                if (activeModule === "feedback") {
+                  void loadList(token, { append: false });
+                } else {
+                  void loadDailyCost(token);
+                }
+              }}
             >
-              {loading ? "刷新中…" : "刷新"}
+              {(activeModule === "feedback" ? loading : costLoading) ? "刷新中…" : "刷新"}
             </button>
             <button type="button" className={styles.btn} onClick={() => logout()}>
               退出
@@ -372,6 +443,128 @@ export function AdminPage() {
           </div>
         </header>
 
+        {activeModule === "daily-cost" ? (
+          <>
+            <section className={styles.summaryGrid} aria-label="每日精选成本概览">
+              <div className={styles.summaryCard}>
+                <span className={styles.summaryLabel}>
+                  累计预估花费{dailyCost?.totals.hasUnpriced ? "（已定价部分）" : ""}
+                </span>
+                <span className={styles.summaryValue}>
+                  {dailyCost ? formatCny(dailyCost.totals.pricedOffPeakCny) : "—"}
+                </span>
+                <span className={styles.summarySub}>
+                  {dailyCost
+                    ? `空闲半价 · 高峰 ${formatCny(dailyCost.totals.pricedPeakCny)}`
+                    : "最近 30 天"}
+                </span>
+              </div>
+              <div className={styles.summaryCard}>
+                <span className={styles.summaryLabel}>累计调用次数</span>
+                <span className={styles.summaryValue}>
+                  {dailyCost ? formatNumber(dailyCost.totals.calls) : "—"}
+                </span>
+                <span className={styles.summarySub}>
+                  {dailyCost ? `覆盖 ${dailyCost.totals.days} 天` : "按北京时间统计"}
+                </span>
+              </div>
+              <div className={styles.summaryCard}>
+                <span className={styles.summaryLabel}>缓存命中率</span>
+                <span className={`${styles.summaryValue} ${styles.summaryAdopted}`}>
+                  {dailyCost ? `${dailyCost.totals.cacheHitRate.toFixed(1)}%` : "—"}
+                </span>
+                <span className={styles.summarySub}>
+                  {dailyCost
+                    ? `命中 ${formatNumber(dailyCost.totals.cacheHitTokens)} / ${formatNumber(dailyCost.totals.inputTokens)}`
+                    : "DeepSeek 自动前缀缓存"}
+                </span>
+              </div>
+              <div className={styles.summaryCard}>
+                <span className={styles.summaryLabel}>总输出 Token</span>
+                <span className={styles.summaryValue}>
+                  {dailyCost ? formatNumber(dailyCost.totals.outputTokens) : "—"}
+                </span>
+                <span className={styles.summarySub}>
+                  {dailyCost ? `总输入 ${formatNumber(dailyCost.totals.inputTokens)}` : "写稿 + 出题 + 审稿"}
+                </span>
+              </div>
+            </section>
+
+            {costError ? (
+              <p className={styles.errorBanner} role="alert">
+                {costError}
+              </p>
+            ) : null}
+
+            {dailyCost?.totals.skippedLines ? (
+              <p className={styles.costNotice}>
+                注：累计跳过 {dailyCost.totals.skippedLines} 条残缺或格式异常的调用日志记录。
+              </p>
+            ) : null}
+
+            {costLoading && !dailyCost ? (
+              <div className={styles.empty}>正在加载每日精选成本…</div>
+            ) : !dailyCost || dailyCost.days.length === 0 ? (
+              <div className={styles.empty}>暂无每日精选调用记录（运行每日生成脚本后会自动统计在这里）</div>
+            ) : (
+              <section className={styles.costTableWrap} aria-label="按日成本明细">
+                <table className={styles.costTable}>
+                  <thead>
+                    <tr>
+                      <th>日期</th>
+                      <th>完成 / 通过</th>
+                      <th>调用次数</th>
+                      <th>输入 Token（命中率）</th>
+                      <th>输出 Token</th>
+                      <th>预估花费（空闲 / 高峰）</th>
+                      <th>模型明细</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {dailyCost.days.map((row) => (
+                      <tr key={row.day}>
+                        <td className={styles.monoCell}>{row.day}</td>
+                        <td className={styles.monoCell}>
+                          {row.completedSlots} / {row.approvedSlots}
+                        </td>
+                        <td className={styles.monoCell}>{formatNumber(row.calls)}</td>
+                        <td className={styles.monoCell}>
+                          {formatNumber(row.inputTokens)}
+                          <span className={styles.cellSub}>（{row.cacheHitRate.toFixed(1)}%）</span>
+                        </td>
+                        <td className={styles.monoCell}>{formatNumber(row.outputTokens)}</td>
+                        <td className={styles.monoCell}>
+                          {row.offPeakCny !== null && row.peakCny !== null ? (
+                            <>
+                              <strong>{formatCny(row.offPeakCny)}</strong>
+                              <span className={styles.cellSub}> / {formatCny(row.peakCny)}</span>
+                            </>
+                          ) : (
+                            <>
+                              <strong>{formatCny(row.pricedOffPeakCny)}</strong>
+                              <span className={styles.cellSub}>（含未定价模型）</span>
+                            </>
+                          )}
+                        </td>
+                        <td>
+                          <div className={styles.modelList}>
+                            {row.models.map((m) => (
+                              <span key={m.key} className={styles.contextTag}>
+                                {m.key} · {m.calls}次
+                                {m.offPeakCny === null ? " · 未定价" : ""}
+                              </span>
+                            ))}
+                          </div>
+                        </td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </section>
+            )}
+          </>
+        ) : (
+          <>
         <section className={styles.summaryGrid} aria-label="核心统计">
           <div className={styles.summaryCard}>
             <span className={styles.summaryLabel}>待处理</span>
@@ -528,6 +721,8 @@ export function AdminPage() {
             </button>
           </div>
         ) : null}
+          </>
+        )}
       </div>
 
       {previewId ? (
