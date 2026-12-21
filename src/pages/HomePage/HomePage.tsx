@@ -24,9 +24,9 @@ import { getPaperSetId } from "../../lib/preferences";
 import { getLearningStorage } from "../../lib/sync/scopedStorage";
 import { useOptionalLearningSettings } from "../../features/settings/LearningSettingsProvider";
 import { HeaderAppearanceActions } from "../../features/home/AppearanceToggle";
+import { DailyFeaturedCarousel, type DailyFeaturedTopic } from "../../features/home/DailyFeaturedCarousel";
 import { DailyRadio } from "../../features/home/DailyRadio";
 import { BookProgress } from "../../features/home/BookProgress";
-import { LibraryAccordion } from "../../features/home/LibraryAccordion";
 import { PracticeHistory, type PracticeHistoryItem } from "../../features/home/PracticeHistory";
 import { Sidebar } from "../../features/home/Sidebar";
 import { TodayPlanCard } from "../../features/home/TodayPlanCard";
@@ -176,6 +176,14 @@ export function HomePage() {
     });
   }
 
+  function handleSelectDailyTopic(topic: DailyFeaturedTopic) {
+    setToast({
+      tone: "success",
+      message: fillTemplate(copy.dailyTopicComingSoon, { topic: topic.englishName }),
+      token: Date.now(),
+    });
+  }
+
   function openCard(card: HomeCard, entry: PracticePieceEntry = "dictation") {
     if (card.state.kind === "missing" || card.id.length === 0) return;
     const go = () => {
@@ -243,19 +251,7 @@ export function HomePage() {
             onRestoreTask={handleRestoreTask}
           />
 
-          <section className={styles.practice} aria-label={copy.allLibrary}>
-            <div className={styles.practiceHead}>
-              <h2 className={styles.sectionTitle}>{copy.allLibrary}</h2>
-            </div>
-            {catalog ? (
-              <LibraryAccordion
-                books={catalog.books}
-                defaultExpandedBookId={catalog.defaultExpandedBookId}
-                defaultExpandedTest={continueCard?.test ?? catalog.cards.find((card) => cardProgressKey(card) === catalog.lastSectionId)?.test ?? null}
-                onOpenCard={openCard}
-              />
-            ) : null}
-          </section>
+          <DailyFeaturedCarousel onSelectTopic={handleSelectDailyTopic} />
           </>
         }
         aside={

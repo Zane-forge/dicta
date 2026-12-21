@@ -1,0 +1,273 @@
+.root {
+  --carousel-card-width: 72%;
+  --carousel-gap: clamp(12px, 1.5vw, 18px);
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  min-width: 0;
+  outline: none;
+}
+
+.root:focus-visible {
+  outline: var(--focus-ring);
+  outline-offset: 2px;
+  border-radius: var(--radius-lg);
+}
+
+.stage {
+  position: relative;
+  width: 100%;
+  min-width: 0;
+}
+
+.viewport {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  padding: 4px 0 8px;
+  touch-action: pan-y;
+  user-select: none;
+  isolation: isolate;
+  /* Soft fade on left and right peek edges */
+  mask-image: linear-gradient(
+    90deg,
+    transparent 0%,
+    #000 10%,
+    #000 90%,
+    transparent 100%
+  );
+  -webkit-mask-image: linear-gradient(
+    90deg,
+    transparent 0%,
+    #000 10%,
+    #000 90%,
+    transparent 100%
+  );
+}
+
+.track {
+  display: flex;
+  align-items: stretch;
+  gap: var(--carousel-gap);
+  width: 100%;
+  /* Center the active slot: start at (100% - cardWidth) / 2, then shift by slot * (cardWidth + gap) */
+  transform: translate3d(
+    calc(
+      (100% - var(--carousel-card-width)) / 2
+      - var(--carousel-slot, 0) * (var(--carousel-card-width) + var(--carousel-gap))
+      + var(--carousel-drag, 0px)
+    ),
+    0,
+    0
+  );
+  transition: transform 460ms cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: transform;
+}
+
+.trackInstant {
+  transition: none;
+}
+
+.slide {
+  flex: 0 0 var(--carousel-card-width);
+  width: var(--carousel-card-width);
+  position: relative;
+  border-radius: var(--radius-lg);
+  transition:
+    opacity 360ms var(--ease-out),
+    transform 420ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.slideActive {
+  opacity: 1;
+  transform: scale(1);
+  z-index: 2;
+}
+
+.slidePeek {
+  opacity: 0.68;
+  transform: scale(0.96);
+  cursor: pointer;
+  z-index: 1;
+}
+
+.slidePeek:hover {
+  opacity: 0.84;
+}
+
+/* Prev / Next matte buttons: hidden at rest, revealed on hover/focus */
+.navBtn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 5;
+  width: 34px;
+  height: 34px;
+  padding: 0;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--home-divider);
+  background: var(--home-surface);
+  color: var(--text-primary);
+  box-shadow: 0 2px 8px color-mix(in srgb, #1c1c1e 8%, transparent);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition:
+    opacity var(--motion-fast) var(--ease-out),
+    visibility var(--motion-fast) var(--ease-out),
+    background-color var(--motion-fast) var(--ease-out),
+    border-color var(--motion-fast) var(--ease-out),
+    transform var(--motion-fast) var(--ease-out);
+}
+
+.navVisible,
+.navBtn:focus-visible {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+.navBtn svg,
+.playBtn svg {
+  position: relative;
+  z-index: 1;
+}
+
+.navBtn:hover:not(:disabled) {
+  background: var(--nav-selected);
+  border-color: var(--glass-stroke-hover);
+}
+
+.navBtn:active:not(:disabled) {
+  transform: translateY(-50%) scale(0.94);
+}
+
+.navBtn:disabled {
+  opacity: 0.25;
+  cursor: not-allowed;
+}
+
+.navBtn:focus-visible {
+  outline: var(--focus-ring);
+  outline-offset: 2px;
+}
+
+.navPrev {
+  left: clamp(6px, 2.5%, 18px);
+}
+
+.navNext {
+  right: clamp(6px, 2.5%, 18px);
+}
+
+/* Bottom controls row below the cards */
+.controlsBar {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.dotsPill {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  height: 24px;
+  padding: 0 14px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--home-divider);
+  background: var(--home-surface);
+}
+
+.dot {
+  position: relative;
+  z-index: 1;
+  width: 6px;
+  height: 6px;
+  padding: 0;
+  border: 0;
+  border-radius: var(--radius-pill);
+  background: color-mix(in srgb, var(--text-primary) 26%, transparent);
+  cursor: pointer;
+  transition:
+    width var(--motion-fast) var(--ease-out),
+    background-color var(--motion-fast) var(--ease-out),
+    opacity var(--motion-fast) var(--ease-out);
+}
+
+.dot:hover {
+  background: color-mix(in srgb, var(--text-primary) 58%, transparent);
+}
+
+.dot:focus-visible {
+  outline: var(--focus-ring);
+  outline-offset: 2px;
+}
+
+.dotActive {
+  width: 18px;
+  background: var(--text-primary);
+}
+
+.playBtn {
+  position: relative;
+  width: 24px;
+  height: 24px;
+  padding: 0;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--home-divider);
+  background: var(--home-surface);
+  color: var(--text-primary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition:
+    background-color var(--motion-fast) var(--ease-out),
+    border-color var(--motion-fast) var(--ease-out),
+    transform var(--motion-fast) var(--ease-out);
+}
+
+.playBtn:hover {
+  background: var(--nav-selected);
+  border-color: var(--glass-stroke-hover);
+}
+
+.playBtn:active {
+  transform: scale(0.94);
+}
+
+.playBtn:focus-visible {
+  outline: var(--focus-ring);
+  outline-offset: 2px;
+}
+
+@media (max-width: 48rem) {
+  .root {
+    --carousel-card-width: 82%;
+    --carousel-gap: 10px;
+  }
+
+  .navBtn {
+    width: 30px;
+    height: 30px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .track,
+  .slide,
+  .navBtn,
+  .dot,
+  .playBtn {
+    transition: none;
+  }
+}
