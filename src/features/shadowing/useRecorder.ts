@@ -171,6 +171,10 @@ export function useRecorder(
   }, [releaseStream, revokeClip, stopTimer]);
 
   const start = useCallback(async () => {
+    if (typeof window !== "undefined" && !window.isSecureContext) {
+      setError("当前网址未启用 HTTPS，浏览器已禁止调用麦克风（本地 localhost 或开启 HTTPS 后即可正常跟读）");
+      return;
+    }
     if (!supported) {
       setError("当前浏览器不支持录音功能，请更换新版 Chrome、Edge 或 Safari");
       return;
