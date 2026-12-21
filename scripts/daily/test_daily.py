@@ -10,7 +10,12 @@ import produce
 
 DAY = date(2027, 1, 5)
 LINES = ["The driver chose the north gate.", "Only red cups were left.", "There were six empty seats."]
-QUESTIONS = [
+QUESTIONS_4 = [
+    dict(stem=f"What did the speaker mention in part {i + 1}?", options=["One", "Two", "Three", "Four"],
+         answer=i, evidenceIndex=i, phrase=phrase, explanation="原文依据")
+    for i, phrase in enumerate(["north gate", "red cups", "six empty seats"])
+]
+QUESTIONS_3 = [
     dict(stem=f"What did the speaker mention in part {i + 1}?", options=["One", "Two", "Three"],
          answer=i, evidenceIndex=i, phrase=phrase, explanation="原文依据")
     for i, phrase in enumerate(["north gate", "red cups", "six empty seats"])
@@ -19,7 +24,7 @@ DRAFT = dict(
     title="The morning trip",
     summary="A quick morning trip to the north gate.",
     sentences=LINES,
-    questions=QUESTIONS,
+    questions=QUESTIONS_3,
 )
 
 
@@ -37,9 +42,13 @@ def fake_audio(req):
 
 class DailyTests(unittest.TestCase):
     def test_twelve_independent_slots_and_review(self):
+        def fake_questions(exam, theme, draft, usage):
+            return QUESTIONS_4 if exam in ("cet4", "cet6") else QUESTIONS_3
+
         with TemporaryDirectory() as tmp, patch.object(produce, "write_passage", return_value=DRAFT) as llm, \
-                patch.object(produce, "generate_questions", return_value=QUESTIONS), \
-                patch.object(produce, "synthesize", side_effect=fake_audio) as tts:
+                patch.object(produce, "generate_questions", side_effect=fake_questions), \
+                patch.object(produce, "synthesize", side_effect=fake_audio) as tts, \
+                patch.object(produce, "append_spoken_questions", side_effect=lambda f, p, q, v, a, d: d + 30):
             root = Path(tmp)
             folder = root / DAY.isoformat()
             folder.mkdir()
@@ -63,7 +72,7 @@ class DailyTests(unittest.TestCase):
 
     def test_failed_audio_resumes_from_checked_text(self):
         with TemporaryDirectory() as tmp, patch.object(produce, "write_passage", return_value=DRAFT) as llm, \
-                patch.object(produce, "generate_questions", return_value=QUESTIONS):
+                patch.object(produce, "generate_questions", return_value=QUESTIONS_3):
             root = Path(tmp)
             folder = root / DAY.isoformat()
             folder.mkdir()
@@ -82,12 +91,12 @@ class DailyTests(unittest.TestCase):
             if stage == "review":
                 return {"pass": True}
             if stage == "quiz":
-                return {"questions": QUESTIONS}
+                return {"questions": QUESTIONS_4}
             raise AssertionError(f"Unexpected stage: {stage}")
 
         with patch.object(content, "call", side_effect=answer), patch.object(content.random, "shuffle"):
             questions = content.generate_questions("cet4", "校园与生活", DRAFT, [])
-        self.assertEqual(questions, QUESTIONS)
+        self.assertEqual(questions, QUESTIONS_4)
         self.assertEqual(stages, ["quiz", "review"])
 
     def test_exam_prompts_and_chronological_quiz_check(self):
@@ -97,9 +106,14 @@ class DailyTests(unittest.TestCase):
                 self.assertTrue(pack[key].strip())
             self.assertIn("FEW-SHOT", pack["write"])
             self.assertIn("FEW-SHOT", pack["quiz"])
-        out_of_order = [QUESTIONS[1], QUESTIONS[0], QUESTIONS[2]]
+        content.quiz_ok(QUESTIONS_4, LINES, "cet4")
+        content.quiz_ok(QUESTIONS_4, LINES, "cet6")
+        content.quiz_ok(QUESTIONS_3, LINES, "ielts")
+        with self.assertRaisesRegex(ValueError, "Expected 4 English options"):
+            content.quiz_ok(QUESTIONS_3, LINES, "cet4")
+        out_of_order = [QUESTIONS_3[1], QUESTIONS_3[0], QUESTIONS_3[2]]
         with self.assertRaisesRegex(ValueError, "chronological"):
-            content.quiz_ok(out_of_order, LINES)
+            content.quiz_ok(out_of_order, LINES, "ielts")
 
     def test_passage_summary_word_limit(self):
         long_lines = [" ".join(["word"] * 15) for _ in range(20)]
@@ -134,7 +148,7 @@ class DailyTests(unittest.TestCase):
 
     def test_validation_error_clears_checkpoint_for_regeneration(self):
         with TemporaryDirectory() as tmp, patch.object(produce, "write_passage", return_value=DRAFT) as llm, \
-                patch.object(produce, "generate_questions", return_value=QUESTIONS), \
+                patch.object(produce, "generate_questions", return_value=QUESTIONS_3), \
                 patch.object(produce, "render", side_effect=ValueError("boilerplate phrase")):
             root = Path(tmp)
             folder = root / DAY.isoformat()

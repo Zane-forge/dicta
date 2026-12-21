@@ -50,6 +50,81 @@ def synthesize(req):
     return out
 
 
+CET_QUESTION_GAP_SEC = 8.0
+CET_INTRO_GAP_SEC = 1.8
+
+
+def append_spoken_questions(folder, passage_mp3, questions, voice, accent, passage_duration_sec):
+    """For CET-4/6, synthesize spoken question stems and stitch them with answer pauses after the passage."""
+    q_dir = folder / ".spoken-questions"
+    q_dir.mkdir(exist_ok=True)
+    spoken_lines = [
+        dict(index=0, turn=0, speaker="A", text="Questions 1 to 3 are based on the passage you have just heard."),
+        *[
+            dict(index=i, turn=i, speaker="A", text=f"Question {i}. {q['stem']}")
+            for i, q in enumerate(questions, 1)
+        ],
+    ]
+    req = dict(
+        id="daily-questions",
+        outDir=str(q_dir),
+        partNo=1,
+        voice={"A": voice, "lang": accent},
+        speed=0.84,
+        minDurationSec=5,
+        maxDurationSec=120,
+        targetMinSec=8,
+        targetMaxSec=90,
+        sentences=spoken_lines,
+    )
+    out = synthesize(req)
+    if not out.get("ok"):
+        raise RuntimeError(out.get("error", "Kokoro failed on spoken questions"))
+
+    # Stitch: passage + intro_gap + intro + 1.2s + Q1 + 8s + Q2 + 8s + Q3 + 8s
+    parts = [passage_mp3]
+    pauses = [CET_INTRO_GAP_SEC, 1.2, CET_QUESTION_GAP_SEC, CET_QUESTION_GAP_SEC, CET_QUESTION_GAP_SEC]
+    q_clips = [q_dir / item["audio"] for item in out["sentences"]]
+    if len(q_clips) != len(spoken_lines):
+        raise RuntimeError("Missing spoken question clips")
+
+    filter_inputs = ["-i", str(passage_mp3)]
+    for clip in q_clips:
+        filter_inputs.extend(["-i", str(clip)])
+
+    filter_parts = []
+    concat_labels = []
+    # Input 0 is passage; inputs 1..4 are intro + Q1..Q3
+    filter_parts.append("[0:a]aresample=24000,aformat=channel_layouts=mono[a0]")
+    concat_labels.append("[a0]")
+    total_added = 0.0
+    for idx, (pause_sec, item) in enumerate(zip(pauses, out["sentences"]), 1):
+        filter_parts.append(f"anullsrc=r=24000:cl=mono,atrim=duration={pause_sec}[s{idx}]")
+        filter_parts.append(f"[{idx}:a]aresample=24000,aformat=channel_layouts=mono[a{idx}]")
+        concat_labels.extend([f"[s{idx}]", f"[a{idx}]"])
+        total_added += pause_sec + max(0.0, float(item.get("end", 0)) - float(item.get("start", 0)))
+    # Final answer pause after Q3
+    filter_parts.append(f"anullsrc=r=24000:cl=mono,atrim=duration={CET_QUESTION_GAP_SEC}[send]")
+    concat_labels.append("[send]")
+    total_added += CET_QUESTION_GAP_SEC
+
+    filter_complex = ";".join(filter_parts) + f";{''.join(concat_labels)}concat=n={len(concat_labels)}:v=0:a=1[out]"
+    merged_mp3 = folder / "audio-with-questions.mp3"
+    subprocess.run(
+        ["ffmpeg", "-y", "-v", "error", *filter_inputs, "-filter_complex", filter_complex, "-map", "[out]", "-b:a", "64k", str(merged_mp3)],
+        check=True,
+        timeout=120,
+    )
+    merged_mp3.replace(passage_mp3)
+    for child in sorted(q_dir.rglob("*"), reverse=True):
+        if child.is_file():
+            child.unlink()
+        elif child.is_dir():
+            child.rmdir()
+    q_dir.rmdir()
+    return round(passage_duration_sec + total_added, 3)
+
+
 def render(folder, draft, exam, topic):
     number = list(TOPICS).index(topic) + 1
     test = list(EXAMS).index(exam) + 1
@@ -100,7 +175,10 @@ def render(folder, draft, exam, topic):
         raise ValueError(", ".join(errors))
     write_json(folder / "section.json", section)
     write_json(folder / "questions.json", draft["questions"])
-    return dict(durationSec=out["durationSec"], voice=voice, accent=accent, sectionId=sid)
+    duration_sec = out["durationSec"]
+    if exam in ("cet4", "cet6"):
+        duration_sec = append_spoken_questions(folder, folder / "audio.mp3", draft["questions"], voice, accent, duration_sec)
+    return dict(durationSec=duration_sec, voice=voice, accent=accent, sectionId=sid)
 
 
 def produce(root, day, exam, topic):
@@ -163,7 +241,7 @@ def approve(folder, key):
     check_section(section, material["sectionId"], None, path.parent, True, set(), set(), errors)
     if errors or not path.with_name("audio.mp3").is_file():
         raise ValueError(", ".join(errors) or "Missing full audio")
-    quiz_ok(questions, [s["text"] for s in section["sentences"]])
+    quiz_ok(questions, [s["text"] for s in section["sentences"]], material.get("exam", "ielts"))
     for n, question in enumerate(questions, 1):
         blanks = section["sentences"][question["evidenceIndex"]]["blanks"]
         if not any(b["questionNo"] == n and b["answer"] == question["phrase"] for b in blanks):
@@ -295,7 +373,7 @@ def review_sheet(folder):
                          " ".join(s["text"] for s in sentences), ""])
         for n, q in enumerate(questions, 1):
             evidence = sentences[q["evidenceIndex"]]
-            options = "　".join(f"{letter}. {option}" for letter, option in zip("ABC", q["options"]))
+            options = "　".join(f"{letter}. {option}" for letter, option in zip("ABCD", q["options"]))
             sections.extend([f"**{n}. {q['stem']}**", "", options, "",
                              f"答案 {chr(65 + q['answer'])}。{q['explanation']}",
                              f"[依据句]({key}/{evidence['audio']}) “{evidence['text']}”", ""])

@@ -37,7 +37,7 @@ export interface DailySentence {
 
 export interface DailyQuestion {
   stem: string;
-  options: [string, string, string];
+  options: string[];
   answer: number;
   evidenceIndex: number;
   phrase: string;
@@ -222,15 +222,18 @@ export function getDailyMaterialDetail(
       if (
         typeof rec.stem !== "string" ||
         !Array.isArray(rec.options) ||
-        rec.options.length !== 3 ||
+        rec.options.length < 3 ||
+        rec.options.length > 4 ||
         typeof rec.answer !== "number" ||
+        rec.answer < 0 ||
+        rec.answer >= rec.options.length ||
         typeof rec.evidenceIndex !== "number"
       ) {
         return null;
       }
       return {
         stem: rec.stem,
-        options: [String(rec.options[0]), String(rec.options[1]), String(rec.options[2])] as [string, string, string],
+        options: rec.options.map((o) => String(o)),
         answer: rec.answer,
         evidenceIndex: rec.evidenceIndex,
         phrase: typeof rec.phrase === "string" ? rec.phrase : "",

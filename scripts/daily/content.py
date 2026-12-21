@@ -11,6 +11,7 @@ from urllib.request import Request, urlopen
 from prompts import EXAM_PROMPTS
 
 TOPICS = {"campus": "校园与生活", "tech": "科技与社会", "culture": "文化与人文", "nature": "自然与健康"}
+OPTION_COUNT = {"cet4": 4, "cet6": 4, "ielts": 3}
 # Editorial targets for extensive listening, rather than official exam score mappings.
 EXAMS = {
     "cet4": ("B1", "CET-4 Section C passage: BBC/VOA-style everyday or brief informative talk, concrete details, explicit reasons, core B1 vocabulary."),
@@ -92,7 +93,8 @@ def passage_ok(draft):
         raise ValueError(f"Revise length: {sum(lengths)} words, longest sentence {max(lengths)} words")
 
 
-def quiz_ok(questions, lines):
+def quiz_ok(questions, lines, exam="ielts"):
+    expected_opts = OPTION_COUNT.get(exam, 3)
     if not isinstance(questions, list) or len(questions) != 3:
         raise ValueError("Expected three questions")
     stems, evidence = set(), set()
@@ -100,12 +102,12 @@ def quiz_ok(questions, lines):
         if not isinstance(q, dict) or not all(isinstance(q.get(k), str) and q[k].strip() for k in ("stem", "phrase", "explanation")):
             raise ValueError("Missing question text")
         opts = q.get("options")
-        if not isinstance(opts, list) or len(opts) != 3 or not all(isinstance(o, str) and o.strip() for o in opts):
-            raise ValueError("Expected three English options")
-        if len({o.strip().casefold() for o in opts}) != 3:
+        if not isinstance(opts, list) or len(opts) != expected_opts or not all(isinstance(o, str) and o.strip() for o in opts):
+            raise ValueError(f"Expected {expected_opts} English options")
+        if len({o.strip().casefold() for o in opts}) != expected_opts:
             raise ValueError("Expected distinct options")
         i = q.get("evidenceIndex")
-        if type(q.get("answer")) != int or q["answer"] not in range(3):
+        if type(q.get("answer")) != int or q["answer"] not in range(expected_opts):
             raise ValueError("Invalid answer index")
         if type(i) != int or i not in range(len(lines)) or q["phrase"] not in lines[i]:
             raise ValueError("Invalid answer or evidence span")
@@ -167,7 +169,7 @@ def generate_questions(exam, theme, draft, usage):
     for attempt in range(4):
         try:
             questions = call("quiz", prompt, quiz_input, usage)["questions"]
-            quiz_ok(questions, draft["sentences"])
+            quiz_ok(questions, draft["sentences"], exam)
             shuffle_options(questions)
             review(exam, dict(theme=theme, passage=draft, questions=questions, **profile), usage)
             return questions

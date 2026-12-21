@@ -37,7 +37,7 @@ export interface DailySentence {
 
 export interface DailyQuestion {
   stem: string;
-  options: [string, string, string];
+  options: string[];
   answer: number;
   evidenceIndex: number;
   phrase: string;
@@ -50,7 +50,7 @@ export interface DailyMaterialDetail extends DailyTopicMeta {
   questions: DailyQuestion[];
 }
 
-const OPTION_KEYS = ["A", "B", "C"] as const;
+const OPTION_KEYS = ["A", "B", "C", "D"] as const;
 
 export function dailyGroupId(day: string, exam: string, topic: string): string {
   return `daily-${day}-${exam}-${topic}`;
@@ -124,7 +124,7 @@ export function dailyDetailToPaperGroup(detail: DailyMaterialDetail): PaperGroup
         firstQuestion: 1,
         lastQuestion: Math.max(1, questions.length),
         instruction: detail.title,
-        promptDisplay: "visible",
+        promptDisplay: detail.exam === "ielts" ? "visible" : "spoken",
         passageAudio: { start: 0, end: detail.durationSec },
         questions,
       },
