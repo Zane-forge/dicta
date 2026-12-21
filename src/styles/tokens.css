@@ -608,6 +608,34 @@ html[data-theme="dark"] {
   --stats-heatmap-2: color-mix(in srgb, var(--matrix-done) 52%, var(--matrix-fresh));
   --stats-heatmap-3: color-mix(in srgb, var(--matrix-done) 76%, var(--matrix-fresh));
   --stats-heatmap-4: var(--matrix-done);
+
+  /* 通用轮播（GlassCarousel）与首页「每日精选」尺寸及位置变量 */
+  --carousel-card-width: 72%;
+  --carousel-card-width-compact: 82%;
+  --carousel-gap: clamp(0.75rem, 1.5vw, 1.125rem);
+  --carousel-gap-compact: 0.625rem;
+  --carousel-controls-gap: clamp(0.6rem, 1.2vh, 0.9rem);
+  --carousel-stage-pad-top: 0.25rem;
+  --carousel-stage-pad-bottom: 0.5rem;
+  --carousel-nav-size: clamp(2rem, 2.5vw, 2.25rem);
+  --carousel-nav-size-compact: 1.875rem;
+  --carousel-nav-inset: clamp(0.375rem, 2.5%, 1.125rem);
+  --carousel-dots-height: clamp(1.45rem, 2.4vh, 1.65rem);
+  --carousel-dots-pad-x: clamp(0.75rem, 1.1vw, 0.95rem);
+  --carousel-dots-gap: clamp(0.65rem, 1vw, 0.8rem);
+  --carousel-dot-size: 0.375rem;
+  --carousel-dot-active-width: 1.125rem;
+  --daily-section-gap: var(--home-practice-gap);
+  --daily-section-title-size: clamp(1.08rem, 1.4vw, 1.28rem);
+  --daily-card-min-height: clamp(10.5rem, 22vh, 15.5rem);
+  --daily-card-min-height-compact: 9.5rem;
+  --daily-card-pad-y: clamp(1.35rem, 3vh, 2.25rem);
+  --daily-card-pad-x: clamp(1.45rem, 2.8vw, 2.25rem);
+  --daily-card-pad-y-compact: 1.125rem;
+  --daily-card-pad-x-compact: 1.25rem;
+  --daily-card-content-gap: clamp(0.65rem, 1.4vh, 1rem);
+  --daily-card-title-size: clamp(1.35rem, 2.3vw, 1.95rem);
+  --daily-card-summary-size: clamp(0.88rem, 1.05vw, 1rem);
 }
 
 /* 用户可选开源字体覆写（英文字体与中文字体独立生效）。 */

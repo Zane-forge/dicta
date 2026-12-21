@@ -1,13 +1,13 @@
 .root {
-  --carousel-card-width: 72%;
-  --carousel-gap: clamp(12px, 1.5vw, 18px);
   position: relative;
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 10px;
+  gap: var(--carousel-controls-gap);
+  flex: 1 1 auto;
   width: 100%;
   min-width: 0;
+  min-height: 0;
   outline: none;
 }
 
@@ -19,15 +19,21 @@
 
 .stage {
   position: relative;
+  display: flex;
+  flex: 1 1 auto;
   width: 100%;
   min-width: 0;
+  min-height: 0;
 }
 
 .viewport {
   position: relative;
+  display: flex;
+  flex: 1 1 auto;
   width: 100%;
+  min-height: 0;
   overflow: hidden;
-  padding: 4px 0 8px;
+  padding: var(--carousel-stage-pad-top) 0 var(--carousel-stage-pad-bottom);
   touch-action: pan-y;
   user-select: none;
   isolation: isolate;
@@ -53,6 +59,7 @@
   align-items: stretch;
   gap: var(--carousel-gap);
   width: 100%;
+  height: 100%;
   /* Center the active slot: start at (100% - cardWidth) / 2, then shift by slot * (cardWidth + gap) */
   transform: translate3d(
     calc(
@@ -74,6 +81,8 @@
 .slide {
   flex: 0 0 var(--carousel-card-width);
   width: var(--carousel-card-width);
+  height: 100%;
+  display: flex;
   position: relative;
   border-radius: var(--radius-lg);
   transition:
@@ -104,8 +113,8 @@
   top: 50%;
   transform: translateY(-50%);
   z-index: 5;
-  width: 34px;
-  height: 34px;
+  width: var(--carousel-nav-size);
+  height: var(--carousel-nav-size);
   padding: 0;
   border-radius: var(--radius-pill);
   border: 1px solid var(--home-divider);
@@ -160,28 +169,29 @@
 }
 
 .navPrev {
-  left: clamp(6px, 2.5%, 18px);
+  left: var(--carousel-nav-inset);
 }
 
 .navNext {
-  right: clamp(6px, 2.5%, 18px);
+  right: var(--carousel-nav-inset);
 }
 
 /* Bottom controls row below the cards */
 .controlsBar {
+  flex: none;
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 8px;
+  gap: var(--space-xs);
 }
 
 .dotsPill {
   position: relative;
   display: inline-flex;
   align-items: center;
-  gap: 12px;
-  height: 24px;
-  padding: 0 14px;
+  gap: var(--carousel-dots-gap);
+  height: var(--carousel-dots-height);
+  padding: 0 var(--carousel-dots-pad-x);
   border-radius: var(--radius-pill);
   border: 1px solid var(--home-divider);
   background: var(--home-surface);
@@ -190,8 +200,8 @@
 .dot {
   position: relative;
   z-index: 1;
-  width: 6px;
-  height: 6px;
+  width: var(--carousel-dot-size);
+  height: var(--carousel-dot-size);
   padding: 0;
   border: 0;
   border-radius: var(--radius-pill);
@@ -213,14 +223,14 @@
 }
 
 .dotActive {
-  width: 18px;
+  width: var(--carousel-dot-active-width);
   background: var(--text-primary);
 }
 
 .playBtn {
   position: relative;
-  width: 24px;
-  height: 24px;
+  width: var(--carousel-dots-height);
+  height: var(--carousel-dots-height);
   padding: 0;
   border-radius: var(--radius-pill);
   border: 1px solid var(--home-divider);
@@ -252,13 +262,19 @@
 
 @media (max-width: 48rem) {
   .root {
-    --carousel-card-width: 82%;
-    --carousel-gap: 10px;
+    --carousel-card-width: var(--carousel-card-width-compact);
+    --carousel-gap: var(--carousel-gap-compact);
+    flex: none;
+  }
+
+  .stage,
+  .viewport {
+    flex: none;
   }
 
   .navBtn {
-    width: 30px;
-    height: 30px;
+    width: var(--carousel-nav-size-compact);
+    height: var(--carousel-nav-size-compact);
   }
 }
 
