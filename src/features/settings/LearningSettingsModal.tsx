@@ -137,10 +137,10 @@ export function LearningSettingsModal({
       }
       footer={
         <div className={styles.footerActions}>
-          <Button variant="frost" onClick={onClose}>
+          <Button variant="frost" plain onClick={onClose}>
             {copy.settingsCancel}
           </Button>
-          <Button variant="accent" onClick={handleSave}>
+          <Button variant="accent" plain onClick={handleSave}>
             {copy.settingsSave}
           </Button>
         </div>
