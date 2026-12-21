@@ -184,7 +184,7 @@ it("isolates snapshots, sanitizes payloads and detects concurrent revision confl
   expect((await call("GET","learning/snapshot")).status).toBe(401);
   const a={cookie:await login()}, b={cookie:await login(other)};
   const base = (await call("GET","learning/snapshot",undefined,a)).data;
-  expect(base).toMatchObject({revision:0,updatedAt:null,snapshot:{version:1}});
+  expect(base).toMatchObject({revision:0,updatedAt:null,snapshot:{version:2}});
   const write = (baseRevision:number,snapshot:unknown) => call("PUT","learning/sync",{baseRevision,snapshot,userId:"another"},a);
   expect(await write(0,null)).toMatchObject(error(400,"INVALID_SNAPSHOT"));
   const changed = {...base.snapshot,meta:{removedNotebookIds:{item:new Date(now).toISOString()}}};

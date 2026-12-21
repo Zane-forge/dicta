@@ -14,7 +14,8 @@ export type TagKind =
   | "mastered"
   | "sourceIntensive"
   | "sourcePaper"
-  | "excerpt";
+  | "excerpt"
+  | "reservedMock";
 
 const EXTRA_LABELS: Record<Exclude<TagKind, ErrorType>, string> = {
   keypoint: copy.keyPoint,
@@ -28,9 +29,24 @@ const EXTRA_LABELS: Record<Exclude<TagKind, ErrorType>, string> = {
   sourceIntensive: copy.notebookFilterIntensive,
   sourcePaper: copy.notebookFilterPaper,
   excerpt: copy.notebookExcerptTag,
+  reservedMock: copy.settingsReserveBadge,
 };
 
 export function Tag({ kind }: { kind: TagKind }) {
   const label = kind in errorTypeLabel ? errorTypeLabel[kind as ErrorType] : EXTRA_LABELS[kind as Exclude<TagKind, ErrorType>];
-  return <span className={`${styles.tag} ${styles[kind]}`}>{label}</span>;
+  return (
+    <span className={`${styles.tag} ${styles[kind]}`}>
+      {kind === "reservedMock" ? (
+        <svg className={styles.icon} viewBox="0 0 16 16" fill="none" aria-hidden>
+          <path
+            d="M4.25 2.75h7.5a.75.75 0 0 1 .75.75v10.25L8 10.95l-4.5 2.8V3.5a.75.75 0 0 1 .75-.75Z"
+            stroke="currentColor"
+            strokeWidth="1.4"
+            strokeLinejoin="round"
+          />
+        </svg>
+      ) : null}
+      <span>{label}</span>
+    </span>
+  );
 }

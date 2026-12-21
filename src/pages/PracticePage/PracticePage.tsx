@@ -7,7 +7,9 @@ import { copy } from "../../copy";
 import { PracticeSession } from "../../features/practice/PracticeSession";
 import type { PracticeMode } from "../../features/practice/session";
 import { useSectionSource } from "../../features/practice/useSectionSource";
+import { ReservedRouteGuard } from "../../features/settings/ReservedRouteGuard";
 import { epochOf, loadNotebook } from "../../lib/notebook";
+import { paperSetIdFromSection } from "../../lib/preferences";
 import { getLearningStorage } from "../../lib/sync/scopedStorage";
 import styles from "./PracticePage.module.css";
 
@@ -27,31 +29,39 @@ export function PracticePage() {
     : 0;
   const source = useSectionSource(bookId, sectionId, `${scopeKey}:${sectionEpoch}`);
 
+  const paperSetId = sectionId ? paperSetIdFromSection(bookId, sectionId) : null;
+
   return (
     <FullScreenLayout fill>
-      {source.status === "ready" ? (
-        <PracticeSession
-          key={`${scopeKey}:${sectionEpoch}:${source.bookId}:${source.section.id}:${mode}:${parsedSentence ?? "auto"}`}
-          bookId={source.bookId}
-          bookTitle={source.bookTitle}
-          section={source.section}
-          store={source.store}
-          notice={source.notice}
-          mode={mode}
-          initialSentenceIndex={parsedSentence}
-        />
-      ) : (
-        <div className={styles.status}>
-          {source.status === "error" ? (
-            <>
-              <p className={styles.message}>{copy.contentLoadFailed}</p>
-              <Button variant="nav" onClick={() => navigate("/")}>
-                {copy.backHome}
-              </Button>
-            </>
-          ) : null}
-        </div>
-      )}
+      <ReservedRouteGuard
+        paperSetId={paperSetId}
+        bookTitle={source.status === "ready" ? source.bookTitle : undefined}
+        fallbackPath="/"
+      >
+        {source.status === "ready" ? (
+          <PracticeSession
+            key={`${scopeKey}:${sectionEpoch}:${source.bookId}:${source.section.id}:${mode}:${parsedSentence ?? "auto"}`}
+            bookId={source.bookId}
+            bookTitle={source.bookTitle}
+            section={source.section}
+            store={source.store}
+            notice={source.notice}
+            mode={mode}
+            initialSentenceIndex={parsedSentence}
+          />
+        ) : (
+          <div className={styles.status}>
+            {source.status === "error" ? (
+              <>
+                <p className={styles.message}>{copy.contentLoadFailed}</p>
+                <Button variant="nav" onClick={() => navigate("/")}>
+                  {copy.backHome}
+                </Button>
+              </>
+            ) : null}
+          </div>
+        )}
+      </ReservedRouteGuard>
     </FullScreenLayout>
   );
 }

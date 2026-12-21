@@ -1,3 +1,4 @@
+import type { ReactNode } from "react";
 import styles from "./UnderlineTabs.module.css";
 
 export function UnderlineTabs<T extends string>({
@@ -9,7 +10,7 @@ export function UnderlineTabs<T extends string>({
 }: {
   label: string;
   value: T;
-  options: readonly { value: T; label: string }[];
+  options: readonly { value: T; label: string; badge?: ReactNode }[];
   onChange: (value: T) => void;
   spread?: boolean;
 }) {
@@ -27,7 +28,8 @@ export function UnderlineTabs<T extends string>({
               if (!selected) onChange(option.value);
             }}
           >
-            {option.label}
+            <span>{option.label}</span>
+            {option.badge !== undefined ? <span className={styles.badge}>{option.badge}</span> : null}
           </button>
         );
       })}

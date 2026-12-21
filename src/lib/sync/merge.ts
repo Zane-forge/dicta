@@ -1,6 +1,11 @@
 import type { NotebookEntry, NotebookLinksStore, NotebookStore } from "../notebook";
 import type { PaperActivityStore, PaperAttemptRecord, PaperDraftRecord } from "../papers/storage";
 import type { BlankAttempt, SectionProgress } from "../storage";
+import {
+  emptyLearningPreferences,
+  mergeLearningPreferences,
+  mergeReservedPaperMeta,
+} from "../preferences";
 import { emptyShadowingStore, mergeShadowingStores } from "../shadowing";
 import { emptyLearningSnapshot, type LearningSnapshot, type LearningSyncMeta, type SectionSyncMeta } from "./snapshot";
 
@@ -412,6 +417,10 @@ export function mergeLearningSnapshots(
   remote: LearningSnapshot,
   nowIso: string = new Date().toISOString(),
 ): MergeSnapshotsResult {
+  const mergedReservedPapers = mergeReservedPaperMeta(
+    local.meta.reservedPapers ?? {},
+    remote.meta.reservedPapers ?? {},
+  );
   const mergedMeta: LearningSyncMeta = {
     sections: {},
     removedNotebookIds: mergeIsoMap(local.meta.removedNotebookIds, remote.meta.removedNotebookIds),
@@ -419,6 +428,7 @@ export function mergeLearningSnapshots(
     removedAttemptTombstones: mergeIsoMap(local.meta.removedAttemptTombstones, remote.meta.removedAttemptTombstones),
     restoredAttemptTombstones: mergeIsoMap(local.meta.restoredAttemptTombstones, remote.meta.restoredAttemptTombstones),
     clearedDrafts: mergeIsoMap(local.meta.clearedDrafts, remote.meta.clearedDrafts),
+    ...(Object.keys(mergedReservedPapers).length > 0 ? { reservedPapers: mergedReservedPapers } : {}),
   };
 
   const notebook = mergeNotebook(local.notebook, remote.notebook, mergedMeta.removedNotebookIds);
@@ -495,6 +505,12 @@ export function mergeLearningSnapshots(
       : undefined;
   const hasShadowing = mergedShadowing && Object.keys(mergedShadowing.sections).length > 0;
 
+  const mergedPreferences = mergeLearningPreferences(
+    local.preferences ?? emptyLearningPreferences(),
+    remote.preferences ?? emptyLearningPreferences(),
+    mergedReservedPapers,
+  );
+
   const base = emptyLearningSnapshot();
   return {
     snapshot: {
@@ -504,6 +520,7 @@ export function mergeLearningSnapshots(
       notebookLinks,
       paperActivity: paperMerged.activity,
       ...(hasShadowing ? { shadowing: mergedShadowing } : {}),
+      preferences: mergedPreferences,
       meta: mergedMeta,
     },
     conflicts,

@@ -89,6 +89,30 @@ export const PAPER_ACTIVITY_STORAGE_KEY = "dicta-paper-activity-v1";
 /** 当前选择的考试体系（雅思 / 四级 / 六级）。 */
 export const EXAM_STORAGE_KEY = "dicta-exam-v1";
 
+/** 首页学习规划模式（帮我安排 / 自己安排）本地偏好。 */
+export const PLAN_PREFERENCE_STORAGE_KEY = "dicta-plan-preference-v1";
+
+/** 今日练习卡的当日跳过、完成与换题偏移状态（按北京时间自然日重置）。 */
+export const PLAN_DAILY_STATE_STORAGE_KEY = "dicta-plan-daily-v1";
+
+/** 学习偏好与留作模考设置（游客存本地，登录随同步快照多端同步）。 */
+export const LEARNING_PREFERENCES_STORAGE_KEY = "dicta-learning-preferences-v1";
+
+/**
+ * 四六级官方统一考试日期配置（YYYY-MM-DD）。
+ * 考试中心公布后人工更新；未公布时保持 null，界面展示「待官方公布后自动更新」。
+ */
+export const OFFICIAL_EXAM_DATES: Readonly<Record<"cet4" | "cet6", string | null>> = {
+  cet4: null,
+  cet6: null,
+};
+
+/** 听力搭子（小助手）透明底角色头像资源路径。 */
+export const ASSISTANT_CHARACTER_ASSETS = {
+  juanjuan: "/avatars/assistant/juanjuan.png",
+  bobo: "/avatars/assistant/bobo.png",
+} as const;
+
 /** 四六级真题选题偏好的分键前缀，避免覆盖剑雅默认偏好。 */
 export const PAPER_BROWSE_EXAM_KEY_PREFIX = "dicta-paper-browse-v1:";
 

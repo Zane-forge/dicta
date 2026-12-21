@@ -1,3 +1,4 @@
+import { Button } from "../../components/Button";
 import { GlassDropdownMenu } from "../../components/GlassDropdownMenu";
 import { GlassPopover } from "../../components/GlassPopover";
 import { ScrollArea } from "../../components/ScrollArea";
@@ -6,6 +7,8 @@ import { copy } from "../../copy";
 import { isCetExam, type ExamId } from "../../lib/exam";
 import type { PaperScreen } from "../../lib/papers/screen";
 import type { PaperAction, PaperBrowseMode, QuestionKind } from "../../lib/papers/types";
+import { BookmarkIcon } from "../settings/icons";
+import { useOptionalLearningSettings } from "../settings/LearningSettingsProvider";
 import { PaperGroupRow } from "./PaperGroupRow";
 import { PaperPager } from "./PaperPager";
 import styles from "./PaperCatalog.module.css";
@@ -69,6 +72,20 @@ export function PaperCatalog({
   const bookLabel =
     screen.book.bookOptions.find((item) => item.value === screen.book.bookId)?.label ?? bookFieldLabel;
   const cetMaterialTabs = exam === "cet6" ? CET6_MATERIALS : CET4_MATERIALS;
+  const settings = useOptionalLearningSettings();
+  const reserveButton = settings ? (
+    <Button
+      variant="text"
+      size="compact"
+      className={styles.reserveBtn}
+      icon={<BookmarkIcon />}
+      iconPosition="start"
+      aria-label={copy.settingsReserveEntryAria}
+      onClick={() => settings.openLearningSettings("reserve")}
+    >
+      {copy.settingsReserveEntry}
+    </Button>
+  ) : null;
 
   return (
     <GlassPopover padding="sm" fill>
@@ -76,41 +93,50 @@ export function PaperCatalog({
         <div className={typeMode ? styles.filters : `${styles.filters} ${styles.filtersCompact}`}>
           {typeMode ? (
             cet ? (
-              <UnderlineTabs
-                label={copy.paperMaterialLabel}
-                value={part}
-                options={cetMaterialTabs}
-                onChange={onPart}
-              />
+              <>
+                <UnderlineTabs
+                  label={copy.paperMaterialLabel}
+                  value={part}
+                  options={cetMaterialTabs}
+                  onChange={onPart}
+                />
+                {reserveButton}
+              </>
             ) : (
               <>
                 <UnderlineTabs label={copy.paperKindLabel} value={kind} options={KINDS} onChange={onKind} />
-                <GlassDropdownMenu
-                  ariaLabel={copy.paperPartLabel}
-                  label={partLabel}
-                  value={part}
-                  items={screen.type.partOptions}
-                  align="end"
-                  onSelect={onPart}
-                />
+                <div className={styles.filterTools}>
+                  {reserveButton}
+                  <GlassDropdownMenu
+                    ariaLabel={copy.paperPartLabel}
+                    label={partLabel}
+                    value={part}
+                    items={screen.type.partOptions}
+                    align="end"
+                    onSelect={onPart}
+                  />
+                </div>
               </>
             )
           ) : (
             <>
-              <GlassDropdownMenu
-                ariaLabel={bookFieldLabel}
-                label={bookLabel}
-                value={screen.book.bookId ?? ""}
-                items={screen.book.bookOptions}
-                align="start"
-                onSelect={onBook}
-              />
-              <UnderlineTabs
-                label={cet ? copy.paperSetLabel : copy.paperTestLabel}
-                value={screen.book.test === null ? "" : String(screen.book.test)}
-                options={screen.book.testOptions}
-                onChange={(value) => onTest(Number(value))}
-              />
+              <div className={styles.filterMain}>
+                <GlassDropdownMenu
+                  ariaLabel={bookFieldLabel}
+                  label={bookLabel}
+                  value={screen.book.bookId ?? ""}
+                  items={screen.book.bookOptions}
+                  align="start"
+                  onSelect={onBook}
+                />
+                <UnderlineTabs
+                  label={cet ? copy.paperSetLabel : copy.paperTestLabel}
+                  value={screen.book.test === null ? "" : String(screen.book.test)}
+                  options={screen.book.testOptions}
+                  onChange={(value) => onTest(Number(value))}
+                />
+              </div>
+              {reserveButton}
             </>
           )}
         </div>

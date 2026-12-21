@@ -97,8 +97,14 @@ function remoteIp(req: IncomingMessage, trustProxy: boolean) {
 
 function snapshot(db: DatabaseSync, userId: string) {
   const row = db.prepare("SELECT * FROM user_learning_data WHERE user_id=?").get(userId);
-  return row ? { userId, revision: Number(row.revision), snapshot: JSON.parse(String(row.payload_json)) as LearningSnapshot,
-    updatedAt: iso(row.updated_at) } : { userId, revision: 0, snapshot: emptyLearningSnapshot(), updatedAt: null };
+  if (!row) return { userId, revision: 0, snapshot: emptyLearningSnapshot(), updatedAt: null };
+  const parsed = JSON.parse(String(row.payload_json)) as unknown;
+  return {
+    userId,
+    revision: Number(row.revision),
+    snapshot: sanitizeLearningSnapshot(parsed) ?? emptyLearningSnapshot(),
+    updatedAt: iso(row.updated_at),
+  };
 }
 
 function assertExpectedUser(req: IncomingMessage, actualUserId: string) {
@@ -321,15 +327,28 @@ export function createApp(
             const current = snapshot(db,userId);
             if (body.baseRevision !== current.revision) throw new HttpError(409,"SYNC_REVISION_CONFLICT","学习数据版本冲突",{},
               { revision: current.revision, snapshot: current.snapshot });
-            const hasShadowingField =
-              typeof rawSnapshot === "object" &&
-              rawSnapshot !== null &&
-              !Array.isArray(rawSnapshot) &&
-              Object.prototype.hasOwnProperty.call(rawSnapshot, "shadowing");
-            const nextSnapshot: LearningSnapshot =
+            const rawObj =
+              typeof rawSnapshot === "object" && rawSnapshot !== null && !Array.isArray(rawSnapshot)
+                ? (rawSnapshot as Record<string, unknown>)
+                : null;
+            const hasShadowingField = rawObj !== null && Object.prototype.hasOwnProperty.call(rawObj, "shadowing");
+            const hasPreferencesField = rawObj !== null && Object.prototype.hasOwnProperty.call(rawObj, "preferences");
+            let nextSnapshot: LearningSnapshot =
               !hasShadowingField && current.snapshot.shadowing
                 ? { ...clean, shadowing: current.snapshot.shadowing }
                 : clean;
+            if (!hasPreferencesField && current.snapshot.preferences) {
+              nextSnapshot = {
+                ...nextSnapshot,
+                preferences: current.snapshot.preferences,
+                meta: {
+                  ...nextSnapshot.meta,
+                  ...(current.snapshot.meta.reservedPapers
+                    ? { reservedPapers: current.snapshot.meta.reservedPapers }
+                    : {}),
+                },
+              };
+            }
             const revision = current.revision+1;
             db.prepare(`INSERT INTO user_learning_data(user_id,revision,payload_json,updated_at) VALUES(?,?,?,?)
               ON CONFLICT(user_id) DO UPDATE SET revision=excluded.revision,payload_json=excluded.payload_json,updated_at=excluded.updated_at`)

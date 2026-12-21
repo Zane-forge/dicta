@@ -1,0 +1,61 @@
+.examPill {
+  display: inline-flex;
+  align-items: center;
+  padding: calc(var(--space-xs) * 0.45) var(--space-sm);
+  border-radius: var(--radius-pill);
+  background: var(--settings-pill-bg);
+  color: var(--text-secondary);
+  font-size: var(--font-meta);
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.closeBtn {
+  display: inline-grid;
+  place-items: center;
+  width: var(--settings-close-size);
+  height: var(--settings-close-size);
+  padding: 0;
+  border: 0;
+  border-radius: var(--radius-pill);
+  background: var(--settings-pill-bg);
+  color: var(--text-secondary);
+  font-size: var(--font-body);
+  cursor: pointer;
+  transition:
+    background var(--motion-fast) var(--ease-out),
+    color var(--motion-fast) var(--ease-out),
+    transform var(--motion-press) var(--ease-press);
+}
+
+.closeBtn:hover {
+  background: var(--settings-pill-hover);
+  color: var(--text-primary);
+}
+
+.closeBtn:active {
+  transform: scale(var(--motion-press-scale));
+}
+
+.closeBtn:focus-visible {
+  outline: var(--focus-ring);
+  outline-offset: 2px;
+}
+
+.tabsBar {
+  flex: none;
+  border-bottom: var(--glass-rule) solid var(--home-divider);
+}
+
+.scrollBody {
+  flex: 1 1 auto;
+  min-height: 0;
+  max-height: var(--settings-scroll-max-height);
+}
+
+.footerActions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: var(--space-sm);
+}

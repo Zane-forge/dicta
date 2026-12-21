@@ -1,10 +1,19 @@
 import {
+  LEARNING_PREFERENCES_STORAGE_KEY,
   NOTEBOOK_LINKS_STORAGE_KEY,
   NOTEBOOK_STORAGE_KEY,
   PAPER_ACTIVITY_STORAGE_KEY,
   PROGRESS_STORAGE_KEY,
   SHADOWING_STORAGE_KEY,
 } from "../../config";
+import {
+  emptyLearningPreferences,
+  hasCustomLearningPreferences,
+  parseLearningPreferences,
+  parsePaperSetId,
+  type LearningPreferences,
+  type ReservedPaperSyncMeta,
+} from "../preferences";
 import { parseShadowingStore, type ShadowingStore } from "../shadowing";
 import {
   emptyNotebook,
@@ -30,15 +39,17 @@ export interface LearningSyncMeta {
   removedAttemptTombstones: Record<string, string>;
   restoredAttemptTombstones: Record<string, string>;
   clearedDrafts: Record<string, string>;
+  reservedPapers?: Record<string, ReservedPaperSyncMeta>;
 }
 
 export interface LearningSnapshot {
-  version: 1;
+  version: 2;
   progress: ProgressStore;
   notebook: NotebookStore;
   notebookLinks: NotebookLinksStore;
   paperActivity: PaperActivityStore;
   shadowing?: ShadowingStore;
+  preferences?: LearningPreferences;
   meta: LearningSyncMeta;
 }
 
@@ -75,11 +86,12 @@ export function emptySyncMeta(): LearningSyncMeta {
 
 export function emptyLearningSnapshot(): LearningSnapshot {
   return {
-    version: 1,
+    version: 2,
     progress: emptyProgress(),
     notebook: emptyNotebook(),
     notebookLinks: emptyNotebookLinks(),
     paperActivity: emptyPaperActivityStore(),
+    preferences: emptyLearningPreferences(),
     meta: emptySyncMeta(),
   };
 }
@@ -113,8 +125,20 @@ function parseSectionsMeta(value: unknown): Record<string, SectionSyncMeta> {
   return result;
 }
 
+function parseReservedPapersMeta(value: unknown): Record<string, ReservedPaperSyncMeta> | undefined {
+  if (!isRecord(value)) return undefined;
+  const result: Record<string, ReservedPaperSyncMeta> = {};
+  for (const [key, item] of Object.entries(value)) {
+    if (BLOCKED_KEYS.has(key) || !key || !parsePaperSetId(key) || !isRecord(item)) continue;
+    if (typeof item.reserved !== "boolean" || !isIsoString(item.updatedAt)) continue;
+    result[key] = { reserved: item.reserved, updatedAt: item.updatedAt };
+  }
+  return Object.keys(result).length > 0 ? result : undefined;
+}
+
 export function sanitizeSyncMeta(value: unknown): LearningSyncMeta {
   if (!isRecord(value)) return emptySyncMeta();
+  const reservedPapers = parseReservedPapersMeta(value.reservedPapers);
   return {
     sections: parseSectionsMeta(value.sections),
     removedNotebookIds: parseIsoMap(value.removedNotebookIds),
@@ -122,6 +146,7 @@ export function sanitizeSyncMeta(value: unknown): LearningSyncMeta {
     removedAttemptTombstones: parseIsoMap(value.removedAttemptTombstones),
     restoredAttemptTombstones: parseIsoMap(value.restoredAttemptTombstones),
     clearedDrafts: parseIsoMap(value.clearedDrafts),
+    ...(reservedPapers ? { reservedPapers } : {}),
   };
 }
 
@@ -136,7 +161,7 @@ function singleKeyStorage(key: string, value: unknown) {
 }
 
 export function sanitizeLearningSnapshot(value: unknown): LearningSnapshot | null {
-  if (!isRecord(value) || value.version !== 1) return null;
+  if (!isRecord(value) || (value.version !== 1 && value.version !== 2)) return null;
 
   let progress = emptyProgress();
   if (value.progress !== undefined) {
@@ -174,15 +199,23 @@ export function sanitizeLearningSnapshot(value: unknown): LearningSnapshot | nul
     }
   }
 
+  let preferences = emptyLearningPreferences();
+  if (value.preferences !== undefined) {
+    const parsed = parseLearningPreferences(value.preferences);
+    if (!parsed) return null;
+    preferences = parsed;
+  }
+
   const meta = sanitizeSyncMeta(value.meta);
 
   return {
-    version: 1,
+    version: 2,
     progress,
     notebook,
     notebookLinks,
     paperActivity,
     ...(shadowing ? { shadowing } : {}),
+    preferences,
     meta,
   };
 }
@@ -198,6 +231,7 @@ export function summarizeLearningData(snapshot: LearningSnapshot): GuestImportSu
   const paperDrafts = Object.keys(snapshot.paperActivity.drafts).length;
   const paperAttempts = snapshot.paperActivity.attempts.length;
   const shadowingSections = Object.keys(snapshot.shadowing?.sections ?? {}).length;
+  const hasPrefs = snapshot.preferences ? hasCustomLearningPreferences(snapshot.preferences) : false;
   const hasData =
     dictationSections > 0 ||
     notebookEntries > 0 ||
@@ -205,6 +239,7 @@ export function summarizeLearningData(snapshot: LearningSnapshot): GuestImportSu
     paperDrafts > 0 ||
     paperAttempts > 0 ||
     shadowingSections > 0 ||
+    hasPrefs ||
     Object.keys(snapshot.notebook.epochs).length > 0;
   return {
     hasData,
@@ -222,4 +257,5 @@ export const SYNC_STORAGE_KEYS = [
   NOTEBOOK_LINKS_STORAGE_KEY,
   PAPER_ACTIVITY_STORAGE_KEY,
   SHADOWING_STORAGE_KEY,
+  LEARNING_PREFERENCES_STORAGE_KEY,
 ] as const;

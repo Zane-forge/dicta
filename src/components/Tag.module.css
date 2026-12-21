@@ -1,6 +1,7 @@
 .tag {
   display: inline-flex;
   align-items: center;
+  gap: calc(var(--space-xs) * 0.65);
   padding: calc(var(--space-xs) * 0.35) var(--space-sm);
   border: var(--glass-border-width) solid transparent;
   border-radius: var(--radius-pill);
@@ -35,9 +36,16 @@
   background: var(--status-wrong-soft);
 }
 
+.icon {
+  width: 0.85em;
+  height: 0.85em;
+  flex: none;
+}
+
 .keypoint,
 .saved,
-.excerpt {
+.excerpt,
+.reservedMock {
   color: var(--text-secondary);
   border-color: var(--glass-stroke);
   background: var(--glass-fill);

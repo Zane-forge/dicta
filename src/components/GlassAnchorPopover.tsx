@@ -24,6 +24,8 @@ export type GlassAnchorPopoverProps = {
   align?: "start" | "center" | "end";
   open?: boolean;
   onOpenChange?: (open: boolean) => void;
+  /** true：强制使用实色触发器与浮层（用于实色弹窗内部，避免 WebGL2 折射穿透弹窗背后内容）。 */
+  plain?: boolean;
   triggerClassName?: string;
   panelClassName?: string;
 };
@@ -83,6 +85,6 @@ function LiquidGlassAnchorPopover({
  */
 export function GlassAnchorPopover(props: GlassAnchorPopoverProps) {
   const { mode } = useVisualMode();
-  if (mode === "minimal") return <PlainAnchorPopover {...props} />;
+  if (props.plain || mode === "minimal") return <PlainAnchorPopover {...props} />;
   return <LiquidGlassAnchorPopover {...props} />;
 }

@@ -13,9 +13,11 @@ import { HistoryDialog } from "../../features/papers/HistoryDialog";
 import { PaperMain } from "../../features/papers/PaperMain";
 import { realPaperSource } from "../../features/papers/source";
 import { usePapers } from "../../features/papers/usePapers";
+import { useOptionalLearningSettings } from "../../features/settings/LearningSettingsProvider";
 import { paperActionNotice } from "../../lib/papers/labels";
 import type { PaperHistoryEntry } from "../../lib/papers/screen";
 import type { PaperAction, PaperDataSource } from "../../lib/papers/types";
+import { getPaperSetId, paperSetIdFromGroupId } from "../../lib/preferences";
 
 function toHistory(entries: readonly PaperHistoryEntry[]): PracticeHistoryItem[] {
   return entries.map((entry) => ({
@@ -41,6 +43,7 @@ export function PapersPage({
   const navigate = useNavigate();
   const { exam } = useExam();
   const papers = usePapers(source, exam);
+  const learningSettings = useOptionalLearningSettings();
   const [notice, setNotice] = useState<ToastNotice | null>(null);
   const [historyOpen, setHistoryOpen] = useState(false);
   const token = useRef(0);
@@ -48,8 +51,7 @@ export function PapersPage({
   const history = toHistory(screen?.history ?? []);
   const part = papers.preference.type.part === "all" ? "all" : String(papers.preference.type.part);
 
-  function handle(action: PaperAction) {
-    setHistoryOpen(false);
+  function executeAction(action: PaperAction) {
     if (onAction) {
       onAction(action);
       const group = papers.locate(action.groupId);
@@ -68,6 +70,19 @@ export function PapersPage({
       return;
     }
     navigate(`/papers/${action.groupId}`);
+  }
+
+  function handle(action: PaperAction) {
+    setHistoryOpen(false);
+    if (action.kind === "review" || !learningSettings) {
+      executeAction(action);
+      return;
+    }
+    const group = papers.locate(action.groupId);
+    const paperSetId = group
+      ? getPaperSetId(group.bookId, group.test)
+      : paperSetIdFromGroupId(action.groupId);
+    learningSettings.guardPaperSet(paperSetId, () => executeAction(action));
   }
 
   function openAttempt(id: string) {

@@ -11,10 +11,13 @@
 }
 
 .tab {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-xs);
   margin: 0;
   padding: var(--space-sm) var(--space-xs);
   border: 0;
-  border-bottom: var(--glass-rule) solid transparent;
+  border-bottom: 2px solid transparent;
   background: transparent;
   color: var(--text-secondary);
   font: inherit;
@@ -22,6 +25,20 @@
   font-weight: 500;
   line-height: 1.4;
   cursor: pointer;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 1.35em;
+  padding: 0.05em 0.45em;
+  border-radius: var(--radius-pill);
+  background: var(--settings-pill-bg);
+  color: var(--text-secondary);
+  font-size: var(--font-meta);
+  font-weight: 500;
+  line-height: 1.35;
 }
 
 .tabOn {

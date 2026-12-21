@@ -13,6 +13,7 @@ function toneClass(tone: Tone, active: string, done: string): string {
 export function StatusRow({
   icon,
   title,
+  badge,
   detail,
   actions,
   status,
@@ -23,6 +24,7 @@ export function StatusRow({
 }: {
   icon: ReactNode;
   title: string;
+  badge?: ReactNode;
   detail: string;
   actions?: ReactNode;
   status?: string;
@@ -38,7 +40,10 @@ export function StatusRow({
         {icon}
       </span>
       <span className={styles.meta}>
-        <p className={styles.name}>{title}</p>
+        <span className={styles.titleLine}>
+          <p className={styles.name}>{title}</p>
+          {badge}
+        </span>
         <p className={`${styles.detail} ${toneClass(detailTone, styles.detailActive, styles.detailDone)}`}>{detail}</p>
       </span>
       {status ? (

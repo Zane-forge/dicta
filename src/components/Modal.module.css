@@ -42,6 +42,10 @@
   width: var(--modal-legal-width);
 }
 
+.stageSettings {
+  width: var(--modal-settings-width);
+}
+
 .pane {
   display: flex;
   flex-direction: column;
@@ -70,6 +74,19 @@
   flex-direction: column;
   gap: var(--space-xs);
   min-width: 0;
+}
+
+.titleLine {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  min-width: 0;
+}
+
+.titleBadge {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
 }
 
 .title {
@@ -119,6 +136,13 @@
   align-items: stretch;
   justify-content: stretch;
   gap: var(--space-sm);
+}
+
+.footerEnd {
+  align-items: center;
+  justify-content: flex-end;
+  padding-top: var(--space-md);
+  border-top: var(--glass-rule) solid var(--home-divider);
 }
 
 .slot {

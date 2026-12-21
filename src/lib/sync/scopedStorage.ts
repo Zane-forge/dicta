@@ -1,5 +1,6 @@
 import {
   ACCOUNT_STORAGE_PREFIX,
+  LEARNING_PREFERENCES_STORAGE_KEY,
   NOTEBOOK_LINKS_STORAGE_KEY,
   NOTEBOOK_STORAGE_KEY,
   PAPER_ACTIVITY_STORAGE_KEY,
@@ -12,6 +13,14 @@ import {
   SYNC_REVISION_STORAGE_KEY,
   SYNC_WRITE_SEQ_KEY,
 } from "../../config";
+import {
+  emptyLearningPreferences,
+  getLearningPreferences,
+  hasCustomLearningPreferences,
+  parseLearningPreferences,
+  saveLearningPreferences,
+  type LearningPreferences,
+} from "../preferences";
 import {
   emptyNotebook,
   emptyNotebookLinks,
@@ -259,6 +268,35 @@ function singleKeyBox(raw: string | null, key: string): KeyValueStorage {
   };
 }
 
+function recordPreferencesDiff(
+  meta: LearningSyncMeta,
+  prevPrefs: LearningPreferences,
+  nextPrefs: LearningPreferences,
+  nowIso: string,
+): void {
+  const prevSet = new Set(prevPrefs.reservedPaperIds);
+  const nextSet = new Set(nextPrefs.reservedPaperIds);
+  const ts = nextPrefs.updatedAt || nowIso;
+  const reservedPapers = { ...(meta.reservedPapers ?? {}) };
+  let changed = false;
+
+  for (const id of nextSet) {
+    if (!prevSet.has(id)) {
+      reservedPapers[id] = { reserved: true, updatedAt: ts };
+      changed = true;
+    }
+  }
+  for (const id of prevSet) {
+    if (!nextSet.has(id)) {
+      reservedPapers[id] = { reserved: false, updatedAt: ts };
+      changed = true;
+    }
+  }
+  if (changed) {
+    meta.reservedPapers = reservedPapers;
+  }
+}
+
 function recordMetaForWrite(
   scope: LearningScope,
   key: string,
@@ -287,6 +325,10 @@ function recordMetaForWrite(
     const prev = prevRaw ? readPaperActivityStore(singleKeyBox(prevRaw, key)) : emptyPaperActivityStore();
     const next = readPaperActivityStore(singleKeyBox(nextRaw, key));
     recordPaperDiff(meta, prev, next, nowIso);
+  } else if (key === LEARNING_PREFERENCES_STORAGE_KEY) {
+    const prev = parseLearningPreferences(safeParseJson(prevRaw)) ?? emptyLearningPreferences();
+    const next = parseLearningPreferences(safeParseJson(nextRaw)) ?? emptyLearningPreferences();
+    recordPreferencesDiff(meta, prev, next, nowIso);
   }
 
   writeScopeMeta(scope, meta, storage);
@@ -339,12 +381,13 @@ export function readScopeSnapshot(
   const hasShadowing = parsedShadowing && Object.keys(parsedShadowing.sections).length > 0;
 
   return {
-    version: 1,
+    version: 2,
     progress: loadProgress(scoped).store,
     notebook: loadNotebook(scoped),
     notebookLinks: loadNotebookLinks(scoped),
     paperActivity: readPaperActivityStore(scoped),
     ...(hasShadowing ? { shadowing: parsedShadowing } : {}),
+    preferences: getLearningPreferences(scoped),
     meta: readScopeMeta(scope, storage),
   };
 }
@@ -371,8 +414,18 @@ export function writeScopeSnapshot(
     } catch {
       ok5 = false;
     }
+    let ok6 = true;
+    try {
+      if (snapshot.preferences && hasCustomLearningPreferences(snapshot.preferences)) {
+        ok6 = saveLearningPreferences(snapshot.preferences, scoped);
+      } else {
+        storage.removeItem(scopedStorageKey(scope, LEARNING_PREFERENCES_STORAGE_KEY));
+      }
+    } catch {
+      ok6 = false;
+    }
     writeScopeMeta(scope, snapshot.meta, storage);
-    return ok1 && ok2 && ok3 && ok4 && ok5;
+    return ok1 && ok2 && ok3 && ok4 && ok5 && ok6;
   });
 }
 
@@ -505,6 +558,9 @@ export function computeSnapshotFingerprint(snapshot: LearningSnapshot): string {
     notebookLinks: snapshot.notebookLinks,
     paperActivity: snapshot.paperActivity,
     ...(snapshot.shadowing ? { shadowing: snapshot.shadowing } : {}),
+    ...(snapshot.preferences && hasCustomLearningPreferences(snapshot.preferences)
+      ? { preferences: snapshot.preferences }
+      : {}),
   });
   let hash = 2166136261;
   for (let i = 0; i < payload.length; i += 1) {

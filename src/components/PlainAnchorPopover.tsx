@@ -16,6 +16,7 @@ export function PlainAnchorPopover({
   align = "end",
   open,
   onOpenChange,
+  plain = false,
   triggerClassName = "",
   panelClassName = "",
 }: GlassAnchorPopoverProps) {
@@ -25,7 +26,7 @@ export function PlainAnchorPopover({
     <Popover open={current} onOpenChange={setOpen}>
       <PopoverTrigger
         aria-label={ariaLabel ?? label}
-        data-neu="sm"
+        data-neu={plain ? undefined : "sm"}
         data-neu-press=""
         className={`${menuStyles.trigger} ${menuStyles.triggerPlain} ${triggerClassName}`.trim()}
       >
@@ -39,7 +40,9 @@ export function PlainAnchorPopover({
         aria-label={ariaLabel ?? label}
         className={`${styles.panel} ${styles.panelPlain} ${motion.panelIn} ${panelClassName}`.trim()}
       >
-        <GlassPopover padding="md">{children}</GlassPopover>
+        <GlassPopover padding={plain ? "none" : "md"} layout={plain ? "dialog" : "card"}>
+          {children}
+        </GlassPopover>
       </PopoverContent>
     </Popover>
   );

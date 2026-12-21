@@ -3,26 +3,30 @@ import { Button } from "./Button";
 import { GlassPopover } from "./GlassPopover";
 import styles from "./Modal.module.css";
 
-export type DialogSize = "alert" | "auth" | "legal";
+export type DialogSize = "alert" | "auth" | "legal" | "settings";
 export type DialogLayout = "overlay" | "standalone";
 
 export function DialogFrame({
   title,
+  titleBadge,
   description,
   size = "alert",
   layout = "overlay",
   role = "dialog",
   plain = false,
+  footerAlign = "stretch",
   headerAction,
   children,
   footer,
 }: {
   title: string;
+  titleBadge?: ReactNode;
   description?: string;
   size?: DialogSize;
   layout?: DialogLayout;
   role?: "dialog" | "alertdialog";
   plain?: boolean;
+  footerAlign?: "stretch" | "end";
   headerAction?: ReactNode;
   children?: ReactNode;
   footer?: ReactNode;
@@ -32,22 +36,28 @@ export function DialogFrame({
       ? `${styles.stage} ${styles.stageAuth}`
       : size === "legal"
         ? `${styles.stage} ${styles.stageLegal}`
-        : styles.stage;
+        : size === "settings"
+          ? `${styles.stage} ${styles.stageSettings}`
+          : styles.stage;
 
   const standalone = layout === "standalone";
   const paneClass = standalone ? `${styles.pane} ${styles.standalonePane}` : styles.pane;
+  const footerClass = footerAlign === "end" ? `${styles.footer} ${styles.footerEnd}` : styles.footer;
 
   const pane = (
     <div className={paneClass}>
       <div className={styles.headRow}>
         <div className={styles.copy}>
-          <h2 className={styles.title}>{title}</h2>
+          <div className={styles.titleLine}>
+            <h2 className={styles.title}>{title}</h2>
+            {titleBadge ? <span className={styles.titleBadge}>{titleBadge}</span> : null}
+          </div>
           {description ? <p className={styles.description}>{description}</p> : null}
         </div>
         {headerAction ? <div className={styles.headAction}>{headerAction}</div> : null}
       </div>
       {children ? <div className={styles.content}>{children}</div> : null}
-      {footer ? <div className={styles.footer}>{footer}</div> : null}
+      {footer ? <div className={footerClass}>{footer}</div> : null}
     </div>
   );
 
@@ -76,10 +86,17 @@ type ModalProps = {
   onClose: () => void;
 } & (
   | { mode: "alert"; dismissLabel: string }
-  | { mode: "confirm"; confirmLabel: string; cancelLabel: string; onConfirm: () => void }
+  | {
+      mode: "confirm";
+      confirmLabel: string;
+      cancelLabel: string;
+      onConfirm: () => void;
+      primaryButton?: "confirm" | "cancel";
+    }
 );
 
 export function Modal(props: ModalProps) {
+  const cancelIsPrimary = props.mode === "confirm" && props.primaryButton === "cancel";
   return (
     <DialogFrame
       title={props.title}
@@ -92,14 +109,25 @@ export function Modal(props: ModalProps) {
         <>
           {props.mode === "confirm" ? (
             <div className={styles.slot}>
-              <Button variant="frost" size="large" plain={props.plain} onClick={props.onClose}>
+              <Button
+                variant={cancelIsPrimary ? "accent" : "frost"}
+                size="large"
+                plain={props.plain}
+                onClick={props.onClose}
+              >
                 {props.cancelLabel}
               </Button>
             </div>
           ) : null}
           <div className={styles.slot}>
             <Button
-              variant={props.mode === "confirm" ? "accent" : "action"}
+              variant={
+                props.mode === "confirm"
+                  ? cancelIsPrimary
+                    ? "frost"
+                    : "accent"
+                  : "action"
+              }
               size="large"
               plain={props.plain}
               onClick={props.mode === "confirm" ? props.onConfirm : props.onClose}

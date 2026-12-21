@@ -1,0 +1,251 @@
+.host {
+  display: inline-flex;
+  align-items: center;
+}
+
+.trigger {
+  min-width: clamp(9.5rem, 14vw, 12.25rem);
+  height: auto !important;
+  padding: 0 !important;
+  border: 0 !important;
+  border-radius: var(--radius-md) !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+/* 隐藏触发器自身的 WebGL2 画布（仅保留几何供 useGlassPopup morph 动效锚定），按钮本身不呈现液态玻璃质感。 */
+.trigger > canvas {
+  opacity: 0 !important;
+  visibility: hidden !important;
+}
+
+/* 屏蔽 [data-glass-anchor] 在点击/展开时对触发器内容施加的液态玻璃晃动、发光和隐身效果。 */
+.trigger > :not(canvas),
+.trigger svg {
+  opacity: 1 !important;
+  filter: none !important;
+  translate: none !important;
+  scale: none !important;
+}
+
+.triggerInner {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-sm);
+  width: 100%;
+  min-width: 0;
+  min-height: var(--btn-height-sm);
+  padding: 0 var(--space-sm);
+  border: var(--glass-border-width) solid var(--input-border);
+  border-radius: var(--radius-md);
+  background: var(--input-surface);
+  transition:
+    border-color var(--motion-fast) var(--ease-out),
+    background-color var(--motion-fast) var(--ease-out);
+}
+
+.trigger:hover:not(:disabled) .triggerInner {
+  border-color: var(--glass-stroke-hover);
+  background: var(--settings-pill-hover);
+}
+
+.trigger[data-open] .triggerInner {
+  border-color: var(--input-border-focus);
+}
+
+.valueText {
+  color: var(--text-primary);
+  font-size: var(--font-ui);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.placeholderText {
+  color: var(--text-muted);
+  font-size: var(--font-ui);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.triggerIcon {
+  display: inline-flex;
+  align-items: center;
+  color: var(--text-secondary);
+  font-size: var(--font-body);
+  flex: none;
+}
+
+.panel {
+  z-index: 90;
+  width: var(--reel-panel-width);
+  max-width: calc(100vw - 2 * var(--space-md));
+  border: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+/* 隐藏浮层自身的 WebGL2 玻璃边缘画布，保留 useGlassPopup 对 [data-glass-list] 的原生展开/收回动效，避免开合瞬间边缘闪现液态玻璃。 */
+.panel > canvas,
+.panel > [data-glass-hold],
+.panel > [data-glass-card-shadow] {
+  opacity: 0 !important;
+  visibility: hidden !important;
+}
+
+.panel > [data-glass-list] {
+  padding: 0 !important;
+}
+
+.panelWide {
+  width: var(--reel-panel-width-wide);
+}
+
+.popoverBody {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+  padding: var(--space-sm);
+  border-radius: var(--radius-lg);
+  background: var(--modal-surface);
+  border: var(--glass-border-width) solid var(--glass-stroke);
+  box-shadow: var(--glass-shadow-strong);
+}
+
+.reelViewport {
+  position: relative;
+  height: calc(var(--reel-item-height) * var(--reel-visible-rows));
+  overflow: hidden;
+  border-radius: var(--radius-md);
+  user-select: none;
+  touch-action: none;
+  mask-image: linear-gradient(
+    to bottom,
+    transparent 0%,
+    black 22%,
+    black 78%,
+    transparent 100%
+  );
+  -webkit-mask-image: linear-gradient(
+    to bottom,
+    transparent 0%,
+    black 22%,
+    black 78%,
+    transparent 100%
+  );
+}
+
+.lensBand {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 50%;
+  height: var(--reel-item-height);
+  transform: translateY(-50%);
+  border-radius: var(--radius-sm);
+  background: var(--reel-lens-bg);
+  border-top: var(--glass-rule) solid var(--reel-lens-border);
+  border-bottom: var(--glass-rule) solid var(--reel-lens-border);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.columns {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: stretch;
+  height: 100%;
+  gap: var(--space-xs);
+}
+
+.column {
+  position: relative;
+  flex: 1 1 0;
+  min-width: 0;
+  height: 100%;
+  overflow: hidden;
+  cursor: grab;
+  perspective: 320px;
+}
+
+.column:active {
+  cursor: grabbing;
+}
+
+.drum {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transform-style: preserve-3d;
+}
+
+.item {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: var(--reel-item-height);
+  margin-top: calc(var(--reel-item-height) * -0.5);
+  padding: 0 var(--space-xs);
+  border: 0;
+  background: transparent;
+  color: var(--text-secondary);
+  font: inherit;
+  font-size: var(--font-ui);
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  cursor: inherit;
+  will-change: transform, opacity;
+  backface-visibility: hidden;
+}
+
+.item[data-active="true"] {
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+.item:focus-visible,
+.linkBtn:focus-visible {
+  outline: var(--focus-ring);
+  outline-offset: -2px;
+  border-radius: var(--radius-sm);
+}
+
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-sm);
+  padding-top: var(--space-xs);
+  border-top: var(--glass-rule) solid var(--home-divider);
+}
+
+.footerLeft {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.linkBtn {
+  padding: var(--space-xs) var(--space-xs);
+  border: 0;
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: var(--text-secondary);
+  font: inherit;
+  font-size: var(--font-meta);
+  cursor: pointer;
+  transition:
+    color var(--motion-fast) var(--ease-out),
+    background var(--motion-fast) var(--ease-out);
+}
+
+.linkBtn:hover {
+  background: var(--settings-pill-hover);
+  color: var(--text-primary);
+}

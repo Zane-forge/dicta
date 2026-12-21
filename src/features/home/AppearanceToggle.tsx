@@ -2,6 +2,8 @@ import { Button } from "../../components/Button";
 import { SweepPage } from "../../components/SweepPage";
 import { useVisualMode } from "../../components/VisualModeProvider";
 import { copy } from "../../copy";
+import { SettingsGearIcon } from "../settings/icons";
+import { useOptionalLearningSettings } from "../settings/LearningSettingsProvider";
 import { FeedbackToggle } from "./FeedbackToggle";
 import { FontToggle } from "./FontToggle";
 import { MoonIcon } from "./icons";
@@ -25,13 +27,29 @@ export function AppearanceToggle() {
   );
 }
 
-/** 顶栏右侧统一外观操作组：圆形字体切换 + 明暗切换 + 意见反馈并排复用。 */
+export function LearningSettingsToggle() {
+  const settings = useOptionalLearningSettings();
+  if (!settings) return null;
+
+  return (
+    <Button
+      variant="nav"
+      className={styles.toggle}
+      icon={<SettingsGearIcon />}
+      aria-label={copy.navLearningSettings}
+      onClick={() => settings.openLearningSettings("preferences")}
+    />
+  );
+}
+
+/** 顶栏右侧统一操作组：圆形字体切换 + 明暗切换 + 意见反馈 + 学习设置并排复用。 */
 export function HeaderAppearanceActions() {
   return (
     <div className={styles.actions}>
       <FontToggle />
       <AppearanceToggle />
       <FeedbackToggle />
+      <LearningSettingsToggle />
     </div>
   );
 }

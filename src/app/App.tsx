@@ -5,6 +5,7 @@ import { FullScreenLayout } from "../components/FullScreenLayout";
 import { GlassIntroToast } from "../components/GlassIntroToast";
 import { VisualModeProvider } from "../components/VisualModeProvider";
 import { AuthDialogs } from "../features/auth/AuthDialogs";
+import { LearningSettingsProvider } from "../features/settings/LearningSettingsProvider";
 import { DialoguePracticePage } from "../pages/DialoguePracticePage/DialoguePracticePage";
 import { AdminPage } from "../pages/AdminPage/AdminPage";
 import { HomePage } from "../pages/HomePage/HomePage";
@@ -63,7 +64,9 @@ export function App() {
     <VisualModeProvider>
       <ExamProvider>
         <AuthSyncProvider>
-          <AppShell />
+          <LearningSettingsProvider>
+            <AppShell />
+          </LearningSettingsProvider>
         </AuthSyncProvider>
       </ExamProvider>
     </VisualModeProvider>

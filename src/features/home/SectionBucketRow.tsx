@@ -1,5 +1,8 @@
+import { Tag } from "../../components/Tag";
 import { copy, fillTemplate } from "../../copy";
 import { formatTestLabel } from "../../lib/exam";
+import { getPaperSetId } from "../../lib/preferences";
+import { useOptionalLearningSettings } from "../settings/LearningSettingsProvider";
 import { ChevronIcon, HeadphonesIcon } from "./icons";
 import { PracticePieceRow, type PracticePieceEntry } from "./PracticePieceRow";
 import type { HomeCard, LibraryTest } from "./sectionState";
@@ -32,6 +35,8 @@ export function SectionBucketRow({
   const statusTone =
     status.tone === "done" ? styles.statusDone : status.tone === "active" ? styles.statusActive : "";
   const label = formatTestLabel({ bookId }, group.test);
+  const settings = useOptionalLearningSettings();
+  const reserved = bookId ? (settings?.isSetReserved(getPaperSetId(bookId, group.test)) ?? false) : false;
 
   return (
     <div className={styles.wrap}>
@@ -46,7 +51,10 @@ export function SectionBucketRow({
           <HeadphonesIcon />
         </span>
         <span className={styles.meta}>
-          <p className={styles.name}>{label}</p>
+          <span className={styles.nameLine}>
+            <p className={styles.name}>{label}</p>
+            {reserved ? <Tag kind="reservedMock" /> : null}
+          </span>
           <p className={`${styles.status} ${statusTone}`}>{status.text}</p>
         </span>
         <span className={`${styles.arrow} ${expanded ? styles.arrowOpen : ""}`} aria-hidden>
