@@ -15,6 +15,17 @@ import { hash } from "./auth.ts";
 import { backfillExistingUsersPoints } from "./points.ts";
 import { offsetDayKey } from "../src/lib/points/rules.ts";
 import { emptyLearningSnapshot } from "../src/lib/sync/snapshot.ts";
+import type { Client } from "@larksuiteoapi/node-sdk";
+
+const feishu = vi.hoisted(() => ({
+  upload: vi.fn<Client["im"]["v1"]["image"]["create"]>(),
+  send: vi.fn<Client["im"]["v1"]["message"]["create"]>(),
+}));
+vi.mock("@larksuiteoapi/node-sdk", () => ({
+  Client: class {
+    im = { v1: { image: { create: feishu.upload }, message: { create: feishu.send } } };
+  },
+}));
 
 const phone = "13800001234", other = "13900005678";
 let dir: string, db: DatabaseSync, server: Server, stub: MemoryStubSmsGateway;
@@ -596,4 +607,150 @@ it("rejects feedback with 401 when client claims a logged-in user but session is
   expect(guest.status).toBe(200);
   expect(guest.data.rewardEligible).toBe(false);
   expect(guest.data.rewardPoints).toBe(0);
+});
+
+const admin = { authorization: "Bearer test-admin", "x-dicta-requested-with": "" };
+
+it("authenticates all feedback management routes before CSRF and body parsing", async () => {
+  for (const [method, path] of [
+    ["GET", "admin/feedback"], ["GET", "admin/feedback/fb_missing/image"],
+    ["POST", "admin/feedback/dismiss"], ["POST", "admin/feedback/adopt"],
+  ]) {
+    const body = method === "POST" ? Buffer.from("{") : undefined;
+    config.feedbackAdminToken = "";
+    expect(await call(method, path, body, admin)).toMatchObject(error(404, "NOT_FOUND"));
+    config.feedbackAdminToken = "test-admin";
+    expect(await call(method, path, body, { authorization: "Bearer wrong" })).toMatchObject(error(401, "UNAUTHORIZED"));
+  }
+});
+
+it("lists stable filtered pages with masked users and global Shanghai-day totals", async () => {
+  config.feedbackAdminToken = "test-admin";
+  const midnight = Date.parse("2026-12-20T00:00:00+08:00");
+  now = midnight + 10;
+  const cookie = await login();
+  const submit = (category: string, headers = {}) => call("POST", "feedback", { category, content: "测试", pagePath: "/" }, headers);
+  now = midnight - 1;
+  const old = (await submit("content")).data;
+  now = midnight;
+  const member = (await submit("feature", { cookie })).data;
+  const guest = (await submit("feature")).data;
+  const review = await call("POST", "admin/feedback/dismiss", { feedbackId: old.id }, admin);
+  expect(review.data).toEqual({ id: old.id, status: "dismissed", reviewedAt: new Date(now).toISOString() });
+  now += 1000;
+  expect((await call("POST", "admin/feedback/dismiss", { feedbackId: old.id }, admin)).data).toEqual(review.data);
+  const query = "admin/feedback?category=feature&status=pending&limit=1";
+  const list = (suffix = "") => call("GET", query + suffix, undefined, admin);
+  const ordered = [guest.id, member.id].sort().reverse();
+  const first = (await list()).data;
+  const second = (await list("&cursor=" + first.nextCursor)).data;
+  const summary = { total: 3, pending: 2, adopted: 0, dismissed: 1, today: 2 };
+  expect(first).toMatchObject({ summary, nextCursor: midnight + "_" + ordered[0] });
+  expect(second).toMatchObject({ summary, nextCursor: null });
+  const items = [...first.items, ...second.items];
+  expect(items.map(item => item.id)).toEqual(ordered);
+  expect(items.find(item => item.id === member.id)).toMatchObject({
+    user: { id: expect.any(String), nickname: expect.any(String), phoneMasked: "138****1234" },
+    createdAt: new Date(midnight).toISOString(), reviewedAt: null, category: "feature",
+    hasImage: false, content: "测试", pagePath: "/", pointsAwarded: 0, exam: null, visualMode: null, appearance: null,
+  });
+  expect(items.find(item => item.id === guest.id).user).toBeNull();
+  expect((await call("GET", "admin/feedback?status=dismissed", undefined, admin)).data.items)
+    .toMatchObject([{ id: old.id, reviewedAt: review.data.reviewedAt }]);
+  expect((await call("POST", "admin/feedback/adopt", { feedbackId: member.id }, admin)).data.newlyGranted).toBe(100);
+  expect(await call("POST", "admin/feedback/dismiss", { feedbackId: member.id }, admin))
+    .toMatchObject(error(409, "FEEDBACK_ALREADY_ADOPTED"));
+  expect(await call("POST", "admin/feedback/dismiss", {}, admin)).toMatchObject(error(400, "INVALID_FEEDBACK_ID"));
+  expect(await call("POST", "admin/feedback/dismiss", { feedbackId: "fb_missing" }, admin))
+    .toMatchObject(error(404, "FEEDBACK_NOT_FOUND"));
+  for (const q of ["status=x", "category=", "limit=0", "limit=101", "limit=1.2", "cursor=1", "cursor=x_fb_a"]) {
+    expect(await call("GET", "admin/feedback?" + q, undefined, admin)).toMatchObject(error(400, "INVALID_QUERY"));
+  }
+});
+
+it("serves private screenshot bytes and rejects missing or unsafe paths", async () => {
+  config.feedbackAdminToken = "test-admin";
+  config.feedbackDir = join(dir, "screenshots");
+  const bytes = Buffer.from("89504e470d0a1a0a", "hex");
+  const created = await call("POST", "feedback", {
+    category: "experience", content: "有图", imageDataUrl: "data:image/png;base64," + bytes.toString("base64"),
+  });
+  const image = (id: string) => call("GET", "admin/feedback/" + id + "/image", undefined, admin);
+  const id = created.data.id;
+  expect(await image(id)).toMatchObject({ status: 200, data: bytes, headers: {
+    "content-type": "image/png", "content-length": String(bytes.length),
+    "cache-control": "no-store", "x-content-type-options": "nosniff",
+  } });
+  for (const name of ["../db.sqlite", "0".repeat(32) + ".jpg", null]) {
+    db.prepare("UPDATE user_feedback SET image_file=? WHERE id=?").run(name, id);
+    expect(await image(id)).toMatchObject(error(404, "NOT_FOUND"));
+  }
+  expect(await image("%2e%2e%2fdb.sqlite")).toMatchObject(error(404, "NOT_FOUND"));
+  expect(await image("fb_missing")).toMatchObject(error(404, "NOT_FOUND"));
+});
+
+it("responds after commit while the notifier is pending and handles its rejection", async () => {
+  Object.assign(config, { feishuAppId: "app", feishuAppSecret: "secret", feishuChatId: "chat" });
+  const gate = Promise.withResolvers<void>();
+  const notifier = vi.fn(() => gate.promise);
+  const log = vi.spyOn(console, "error").mockImplementation(() => {});
+  server = createApp(db, config, stub, () => now, undefined, undefined, notifier);
+  expect((await call("POST", "feedback", {})).status).toBe(400);
+  expect(notifier).not.toHaveBeenCalled();
+  const response = await call("POST", "feedback", { category: "feature", content: "  建议  " });
+  expect(response.status).toBe(200);
+  expect(notifier).toHaveBeenCalledWith(expect.objectContaining({ id: response.data.id, content: "建议", user: null }), config);
+  gate.reject(new Error("notification failed"));
+  await vi.waitFor(() => expect(log).toHaveBeenCalled());
+});
+
+it.each(["", "partial"])("pushes feedback to the webhook with app configuration '%s'", async (appId) => {
+  config.feishuWebhookUrl = "https://example.invalid/hook";
+  config.feishuAppId = appId;
+  const post = vi.spyOn(globalThis, "fetch").mockResolvedValue(Response.json({ code: 0 }));
+  server = createApp(db, config, stub);
+  expect((await call("POST", "feedback", { category: "feature", content: "建议" })).status).toBe(200);
+  expect(post).toHaveBeenCalledWith(config.feishuWebhookUrl, expect.objectContaining({ method: "POST" }));
+  expect(JSON.parse(String(post.mock.calls[0][1]?.body)).card.elements).not.toContainEqual(
+    expect.objectContaining({ tag: "action" }),
+  );
+});
+
+it.each(["uploaded", "rejected", "missing key"])("sends an app card when the screenshot upload is %s", async (outcome) => {
+  Object.assign(config, {
+    feishuAppId: "app", feishuAppSecret: "secret", feishuChatId: "chat",
+    feishuWebhookUrl: "https://example.invalid/hook", adminPublicUrl: "https://example.invalid/#/admin",
+    feedbackDir: join(dir, "feedback"),
+  });
+  const webhook = vi.spyOn(globalThis, "fetch").mockRejectedValue(new Error("unexpected webhook"));
+  const log = vi.spyOn(console, "error").mockImplementation(() => {});
+  feishu.upload.mockReset();
+  feishu.send.mockReset().mockResolvedValue({ code: 0 });
+  if (outcome === "rejected") feishu.upload.mockRejectedValue(new Error("offline"));
+  else feishu.upload.mockResolvedValue(outcome === "uploaded" ? { image_key: "img_key" } : null);
+  server = createApp(db, config, stub);
+  const png = "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8z8BQDwAEhQGAhKmMIQAAAABJRU5ErkJggg==";
+  const response = await call("POST", "feedback", {
+    category: "experience", content: "建议", imageDataUrl: "data:image/png;base64," + png,
+  });
+  expect(response.status).toBe(200);
+  await vi.waitFor(() => expect(feishu.send).toHaveBeenCalledTimes(1));
+  expect(webhook).not.toHaveBeenCalled();
+  expect(feishu.upload).toHaveBeenCalledWith({ data: { image_type: "message", image: Buffer.from(png, "base64") } });
+  const payload = feishu.send.mock.calls[0][0]!;
+  expect(payload).toMatchObject({ params: { receive_id_type: "chat_id" }, data: { receive_id: "chat", msg_type: "interactive" } });
+  const card = JSON.parse(payload.data.content);
+  expect(card.header).toMatchObject({ template: "blue", title: { content: "新反馈 · 体验问题" } });
+  const feedbackValue = { feedbackId: response.data.id, ...(outcome === "uploaded" && { imageKey: "img_key" }) };
+  expect(card.elements.at(-1)).toMatchObject({ tag: "action", actions: [
+    { type: "primary", text: { content: "判定有效" }, value: { ...feedbackValue, action: "adopt" } },
+    { type: "default", text: { content: "忽略" }, value: { ...feedbackValue, action: "dismiss" } },
+    { url: config.adminPublicUrl },
+  ] });
+  if (outcome === "uploaded") {
+    expect(card.elements).toContainEqual({ tag: "img", img_key: "img_key", alt: { tag: "plain_text", content: "用户反馈截图" } });
+  } else {
+    expect(card.elements).not.toContainEqual(expect.objectContaining({ tag: "img" }));
+    expect(log).toHaveBeenCalled();
+  }
 });

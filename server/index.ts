@@ -27,6 +27,7 @@ if (import.meta.url.endsWith(".ts")) {
 }
 
 const { createApp } = await import("./app.ts");
+const { createFeishuBot } = await import("./notify/feishuApp.ts");
 const { DeepSeekTtsProvider, DialogueWorker, HybridTtsProvider, KokoroLocalTtsProvider } = await import("./dialogue/index.ts");
 const config = loadConfig();
 const db = openDb(config.dbPath);
@@ -52,12 +53,15 @@ const dialogueWorker = config.deepseekApiKey
     })
   : undefined;
 dialogueWorker?.start();
+const feishuBot = createFeishuBot(db, config, Date.now);
+feishuBot?.start();
 const server = createApp(db, config, new PnvsSmsGateway(config), Date.now, dialogueWorker);
 server.listen(config.port, config.host, () => {
   console.log(`Dicta API listening on http://${config.host}:${config.port}`);
 });
 
 function shutdown() {
+  feishuBot?.stop();
   server.close(async () => {
     await dialogueWorker?.stop().catch(() => {});
     db.close();

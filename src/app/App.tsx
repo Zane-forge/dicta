@@ -6,6 +6,7 @@ import { GlassIntroToast } from "../components/GlassIntroToast";
 import { VisualModeProvider } from "../components/VisualModeProvider";
 import { AuthDialogs } from "../features/auth/AuthDialogs";
 import { DialoguePracticePage } from "../pages/DialoguePracticePage/DialoguePracticePage";
+import { AdminPage } from "../pages/AdminPage/AdminPage";
 import { HomePage } from "../pages/HomePage/HomePage";
 import { NotebookPage } from "../pages/NotebookPage/NotebookPage";
 import { PaperPracticePage } from "../pages/PapersPage/PaperPracticePage";
@@ -47,6 +48,7 @@ function AppShell() {
             <Route path="/shadowing/:bookId/:sectionId" element={<ShadowingPage />} />
             <Route path="/result/:bookId/:sectionId" element={<ResultPage />} />
             <Route path="/result/:sectionId" element={<ResultPage />} />
+            <Route path="/admin" element={<AdminPage />} />
           </Routes>
         </HashRouter>
       </div>

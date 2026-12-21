@@ -107,7 +107,7 @@ export const copy = {
   feedbackEmptyError: "请先写下你的建议或问题",
   feedbackImageBadType: "仅支持 PNG、JPG、WebP 格式图片",
   feedbackImageTooLarge: "截图不能超过 2MB",
-  feedbackSubmittedLoggedIn: "感谢反馈！有效建议采纳后将自动发放 +100 积分",
+  feedbackSubmittedLoggedIn: "感谢反馈！系统识别为有效建议后，将自动发放 +100 积分",
   feedbackSubmittedGuest: "感谢反馈，我们已收到你的建议",
   feedbackSubmitFailed: "提交失败，请稍后重试",
   continuePractice: "继续练习",

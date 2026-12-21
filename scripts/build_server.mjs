@@ -13,6 +13,7 @@ const bundle = await rolldown({
     "@alicloud/dypnsapi20170525",
     "@alicloud/openapi-core",
     "@darabonba/typescript",
+    "@larksuiteoapi/node-sdk",
   ],
 });
 

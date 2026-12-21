@@ -1,7 +1,9 @@
 import { randomBytes, timingSafeEqual } from "node:crypto";
-import { mkdirSync, readdirSync, statSync, unlinkSync, writeFileSync } from "node:fs";
-import { join } from "node:path";
-import type { DatabaseSync } from "node:sqlite";
+import { constants, mkdirSync, readdirSync, statSync, unlinkSync, writeFileSync } from "node:fs";
+import { lstat, open, realpath } from "node:fs/promises";
+import { shanghaiDay } from "../src/lib/calendar.ts";
+import { join, resolve } from "node:path";
+import type { DatabaseSync, SQLOutputValue } from "node:sqlite";
 import { DEFAULT_POINT_POLICY, type PointPolicy } from "../src/lib/points/rules.ts";
 import { iso } from "./auth.ts";
 import type { Config } from "./config.ts";
@@ -208,6 +210,9 @@ export function adoptFeedback(
       .prepare("SELECT id, user_id, status, points_awarded FROM user_feedback WHERE id=?")
       .get(feedbackId);
     if (!row) throw new HttpError(404, "FEEDBACK_NOT_FOUND", "未找到该条反馈");
+    if (row.status === "dismissed") {
+      throw new HttpError(409, "FEEDBACK_ALREADY_DISMISSED", "已忽略的反馈不能直接判定有效");
+    }
 
     const userId = row.user_id ? String(row.user_id) : null;
     let granted = 0;
@@ -220,7 +225,7 @@ export function adoptFeedback(
     }
 
     const totalAwarded = Number(row.points_awarded) + granted;
-    db.prepare("UPDATE user_feedback SET status='adopted', points_awarded=?, reviewed_at=? WHERE id=?")
+    db.prepare("UPDATE user_feedback SET status='adopted', points_awarded=?, reviewed_at=COALESCE(reviewed_at, ?) WHERE id=?")
       .run(totalAwarded, now, feedbackId);
 
     return {
@@ -231,5 +236,135 @@ export function adoptFeedback(
       newlyGranted: granted,
       balance,
     };
+  });
+}
+
+const feedbackSelect = `SELECT f.id, f.category, f.content, f.status, f.image_file,
+  f.user_id, u.nickname, substr(u.phone,1,3)||'****'||substr(u.phone,-4) AS masked_phone,
+  f.page_path, f.exam, f.visual_mode, f.appearance, f.points_awarded, f.reviewed_at, f.created_at
+  FROM user_feedback f LEFT JOIN users u ON u.id=f.user_id`;
+
+function feedbackItem(row: Record<string, SQLOutputValue>) {
+  return {
+    id: String(row.id),
+    category: row.category as FeedbackCategory,
+    content: String(row.content),
+    status: String(row.status),
+    hasImage: Boolean(row.image_file),
+    user: row.user_id === null ? null : {
+      id: String(row.user_id), nickname: String(row.nickname), phoneMasked: String(row.masked_phone),
+    },
+    pagePath: row.page_path as string | null,
+    exam: row.exam as string | null,
+    visualMode: row.visual_mode as string | null,
+    appearance: row.appearance as string | null,
+    pointsAwarded: Number(row.points_awarded),
+    reviewedAt: row.reviewed_at === null ? null : iso(row.reviewed_at),
+    createdAt: iso(row.created_at),
+  };
+}
+
+export type FeedbackItem = ReturnType<typeof feedbackItem>;
+
+export function getFeedback(db: DatabaseSync, id: string) {
+  const row = db.prepare(feedbackSelect + " WHERE f.id=?").get(id);
+  if (!row) throw new HttpError(404, "FEEDBACK_NOT_FOUND", "未找到该条反馈");
+  return feedbackItem(row);
+}
+
+export function listFeedback(
+  db: DatabaseSync,
+  params: URLSearchParams,
+  now: number,
+  policy: PointPolicy = DEFAULT_POINT_POLICY,
+) {
+  const invalid = () => new HttpError(400, "INVALID_QUERY", "查询参数无效");
+  for (const key of params.keys()) {
+    if (!["status", "category", "limit", "cursor"].includes(key) || params.getAll(key).length !== 1) throw invalid();
+  }
+  const status = params.get("status") ?? "all";
+  const category = params.get("category") ?? "all";
+  const rawLimit = params.get("limit") ?? "50";
+  const limit = Number(rawLimit);
+  if (!["all", "pending", "adopted", "dismissed"].includes(status) ||
+      (category !== "all" && !VALID_CATEGORIES.has(category as FeedbackCategory)) ||
+      !/^\d+$/.test(rawLimit) || limit < 1 || limit > 100) throw invalid();
+
+  const filters: string[] = [];
+  const args: (string | number)[] = [];
+  if (status !== "all") {
+    filters.push("f.status=?");
+    args.push(status);
+  }
+  if (category !== "all") {
+    filters.push("f.category=?");
+    args.push(category);
+  }
+  const cursor = params.get("cursor");
+  if (cursor !== null) {
+    const match = /^(\d+)_(fb_[A-Za-z0-9_-]+)$/.exec(cursor);
+    if (!match || !Number.isSafeInteger(Number(match[1]))) throw invalid();
+    filters.push("(f.created_at < ? OR (f.created_at = ? AND f.id < ?))");
+    args.push(Number(match[1]), Number(match[1]), match[2]);
+  }
+
+  const todayStart = Date.parse(shanghaiDay(now) + "T00:00:00+08:00");
+  const summary = db.prepare(`SELECT count(*) AS total,
+    count(*) FILTER (WHERE status='pending') AS pending,
+    count(*) FILTER (WHERE status='adopted') AS adopted,
+    count(*) FILTER (WHERE status='dismissed') AS dismissed,
+    count(*) FILTER (WHERE created_at >= ?) AS today FROM user_feedback`).get(todayStart)!;
+  const where = filters.length ? " WHERE " + filters.join(" AND ") : "";
+  const rows = db.prepare(feedbackSelect + where + " ORDER BY f.created_at DESC, f.id DESC LIMIT ?")
+    .all(...args, limit + 1);
+  const last = rows[limit - 1];
+  return {
+    summary, items: rows.slice(0, limit).map(feedbackItem),
+    nextCursor: rows.length > limit ? `${last.created_at}_${last.id}` : null,
+    adoptBonusPoints: policy.feedbackAdoptedBonus,
+  };
+}
+
+export async function readFeedbackImage(db: DatabaseSync, dir: string, id: string) {
+  const missing = () => new HttpError(404, "NOT_FOUND", "反馈截图不存在");
+  if (!/^fb_[A-Za-z0-9_-]+$/.test(id)) throw missing();
+  const file = db.prepare("SELECT image_file FROM user_feedback WHERE id=?").get(id)?.image_file;
+  const match = typeof file === "string" && /^([a-f0-9]{32})\.(png|jpg|webp)$/.exec(file);
+  if (!match) throw missing();
+  try {
+    const absDir = resolve(dir);
+    const dirStat = await lstat(absDir);
+    if (dirStat.isSymbolicLink() || !dirStat.isDirectory()) throw missing();
+    const realDir = await realpath(absDir);
+    const candidate = join(realDir, match[0]);
+    const fileStat = await lstat(candidate);
+    if (fileStat.isSymbolicLink() || !fileStat.isFile()) throw missing();
+    const realFile = await realpath(candidate);
+    if (realFile !== candidate) throw missing();
+    const handle = await open(realFile, constants.O_RDONLY | constants.O_NOFOLLOW);
+    try {
+      const openedStat = await handle.stat();
+      if (!openedStat.isFile()) throw missing();
+      const bytes = await handle.readFile();
+      return { bytes, mime: match[2] === "jpg" ? "image/jpeg" : "image/" + match[2] };
+    } finally {
+      await handle.close();
+    }
+  } catch (err) {
+    if (err instanceof HttpError) throw err;
+    if (["ENOENT", "ENOTDIR", "ELOOP", "EISDIR"].includes((err as NodeJS.ErrnoException).code ?? "")) throw missing();
+    throw err;
+  }
+}
+
+export function dismissFeedback(db: DatabaseSync, id: unknown, now: number) {
+  if (typeof id !== "string" || !id.trim()) throw new HttpError(400, "INVALID_FEEDBACK_ID", "反馈编号无效");
+  return immediate(db, () => {
+    const row = db.prepare("SELECT status, reviewed_at FROM user_feedback WHERE id=?").get(id);
+    if (!row) throw new HttpError(404, "FEEDBACK_NOT_FOUND", "未找到该条反馈");
+    if (row.status === "adopted") throw new HttpError(409, "FEEDBACK_ALREADY_ADOPTED", "已判定有效的反馈不能标记为忽略");
+    if (row.status === "dismissed") return { id, status: "dismissed", reviewedAt: iso(row.reviewed_at) };
+    db.prepare("UPDATE user_feedback SET status='dismissed', reviewed_at=? WHERE id=?").run(now, id);
+    return { id, status: "dismissed", reviewedAt: iso(now) };
   });
 }

@@ -47,7 +47,7 @@ export interface ReplayCheckInDay {
 export const POINT_LABELS = {
   register: "新用户注册",
   dailyCheckIn: "每日打卡",
-  feedbackAdopted: "有效建议采纳",
+  feedbackAdopted: "建议判定成功",
 } as const;
 
 export const DEFAULT_POINT_POLICY: PointPolicy = {

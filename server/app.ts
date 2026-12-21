@@ -9,7 +9,9 @@ import { emptyLearningSnapshot, sanitizeLearningSnapshot, type LearningSnapshot 
 import { smsAuth, profile, hash, iso } from "./auth.ts";
 import { immediate } from "./db.ts";
 import { HttpError } from "./errors.ts";
-import { adoptFeedback, FeedbackRateLimiter, submitFeedback, verifyFeedbackAdminToken } from "./feedback.ts";
+import { adoptFeedback, dismissFeedback, getFeedback, listFeedback, readFeedbackImage, FeedbackRateLimiter, submitFeedback, verifyFeedbackAdminToken } from "./feedback.ts";
+import { notifyNewFeedback, type FeedbackNotifier } from "./notify/feishu.ts";
+import { createFeishuAppNotifier, syncFeishuFeedbackCard } from "./notify/feishuApp.ts";
 import { getPointsOverview, recordCheckInAndAwardPoints } from "./points.ts";
 import { handleDialogueRoute } from "./dialogue/routes.ts";
 import type { DialogueWorker } from "./dialogue/queue.ts";
@@ -113,8 +115,11 @@ export function createApp(
   clock = Date.now,
   dialogueWorker?: Pick<DialogueWorker, "wake">,
   asrProvider?: ShadowingAsrProvider,
+  notifier?: FeedbackNotifier,
 ) {
   const auth = smsAuth(db,config,gateway,clock);
+  const feedbackNotifier = notifier ?? createFeishuAppNotifier(db, config) ??
+    (config.feishuWebhookUrl ? notifyNewFeedback : undefined);
   const asr = asrProvider ?? createDashScopeAsrProvider({
     apiKey: config.dashscopeApiKey,
     model: config.dashscopeAsrModel,
@@ -137,7 +142,13 @@ export function createApp(
     async function dispatch() {
       const mutation = ["POST","PUT","PATCH","DELETE"].includes(req.method ?? "");
       const route = req.method + " " + req.url?.split("?")[0];
-      if (mutation && route !== "POST /api/admin/feedback/adopt") csrf(req,config);
+      if (req.url?.startsWith("/api/admin/")) {
+        if (!config.feedbackAdminToken) throw new HttpError(404, "NOT_FOUND", "接口不存在");
+        if (!verifyFeedbackAdminToken(req.headers.authorization, config.feedbackAdminToken)) {
+          throw new HttpError(401, "UNAUTHORIZED", "管理令牌无效");
+        }
+      }
+      if (mutation && !["POST /api/admin/feedback/adopt", "POST /api/admin/feedback/dismiss"].includes(route)) csrf(req,config);
       const bodyLimit =
         route === "POST /api/shadowing/evaluate"
           ? shadowingBodyLimit
@@ -145,6 +156,29 @@ export function createApp(
             ? 3 * 1024 * 1024
             : 1024 * 1024;
       const body = mutation && route !== "POST /api/account/avatar" ? await readBody(req, bodyLimit) : {};
+      switch (route) {
+        case "GET /api/admin/feedback":
+          return listFeedback(db, new URL(req.url!, "http://localhost").searchParams, clock(), config.pointsPolicy);
+        case "POST /api/admin/feedback/adopt": {
+          const result = adoptFeedback(db, typeof body.feedbackId === "string" ? body.feedbackId : "", clock(), config.pointsPolicy);
+          void syncFeishuFeedbackCard(db, config, result.id);
+          return result;
+        }
+        case "POST /api/admin/feedback/dismiss": {
+          const result = dismissFeedback(db, body.feedbackId, clock());
+          void syncFeishuFeedbackCard(db, config, result.id);
+          return result;
+        }
+      }
+      const imageRoute = /^GET \/api\/admin\/feedback\/([^/]+)\/image$/.exec(route);
+      if (imageRoute) {
+        const { bytes, mime } = await readFeedbackImage(db, config.feedbackDir, imageRoute[1]);
+        res.setHeader("Content-Type", mime);
+        res.setHeader("X-Content-Type-Options", "nosniff");
+        res.setHeader("Content-Length", bytes.length);
+        res.end(bytes);
+        return;
+      }
       const avatarPrefix = "GET /api/avatars/";
       if (route.startsWith(avatarPrefix)) {
         const file = route.slice(avatarPrefix.length);
@@ -193,19 +227,18 @@ export function createApp(
           }
           assertExpectedUser(req, userId);
         }
-        return submitFeedback(db, config, body, {
+        const created = submitFeedback(db, config, body, {
           userId: session ? userId : null,
           ip,
           now,
           rateLimiter: feedbackLimiter,
         });
-      }
-      if (route === "POST /api/admin/feedback/adopt") {
-        if (!config.feedbackAdminToken) throw new HttpError(404, "NOT_FOUND", "接口不存在");
-        if (!verifyFeedbackAdminToken(req.headers.authorization, config.feedbackAdminToken)) {
-          throw new HttpError(401, "UNAUTHORIZED", "管理令牌无效");
+        if (feedbackNotifier) {
+          void Promise.resolve()
+            .then(() => feedbackNotifier(getFeedback(db, created.id), config))
+            .catch(() => console.error("新反馈通知失败"));
         }
-        return adoptFeedback(db, typeof body.feedbackId === "string" ? body.feedbackId : "", now, config.pointsPolicy);
+        return created;
       }
       if (route === "POST /api/auth/logout") {
         if (session) {
