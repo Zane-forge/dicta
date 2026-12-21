@@ -19,6 +19,7 @@ import { createDashScopeAsrProvider, type ShadowingAsrProvider } from "./shadowi
 import { ShadowingRateLimiter } from "./shadowing/rateLimit.ts";
 import { getShadowingStatus, handleShadowingRoute } from "./shadowing/routes.ts";
 import type { Config } from "./config.ts";
+import { getDailyMaterialDetail, getTodayDailyList, readDailyAudio } from "./daily.ts";
 import { summarizeDailyCosts } from "./dailyCost.ts";
 import type { SmsGateway } from "./sms/pnvs.ts";
 
@@ -182,6 +183,38 @@ export function createApp(
           void syncFeishuFeedbackCard(db, config, result.id);
           return result;
         }
+      }
+      const dailyAudioRoute = /^GET \/api\/daily\/([^/]+)\/([^/]+)\/([^/]+)\/audio$/.exec(route);
+      if (dailyAudioRoute) {
+        const slice = readDailyAudio(
+          config.dailyContentDir,
+          dailyAudioRoute[1],
+          dailyAudioRoute[2],
+          dailyAudioRoute[3],
+          req.headers.range,
+        );
+        res.statusCode = slice.status;
+        res.setHeader("Content-Type", "audio/mpeg");
+        res.setHeader("Accept-Ranges", "bytes");
+        res.setHeader("Content-Length", slice.bytes.length);
+        if (slice.status === 206) {
+          res.setHeader("Content-Range", `bytes ${slice.start}-${slice.end}/${slice.totalSize}`);
+        }
+        res.end(slice.bytes);
+        return;
+      }
+      const dailyDetailRoute = /^GET \/api\/daily\/([^/]+)\/([^/]+)\/([^/]+)$/.exec(route);
+      if (dailyDetailRoute) {
+        return getDailyMaterialDetail(
+          config.dailyContentDir,
+          dailyDetailRoute[1],
+          dailyDetailRoute[2],
+          dailyDetailRoute[3],
+        );
+      }
+      if (route === "GET /api/daily/today") {
+        const exam = new URL(req.url!, "http://localhost").searchParams.get("exam");
+        return getTodayDailyList(config.dailyContentDir, exam, shanghaiDay(clock()));
       }
       const imageRoute = /^GET \/api\/admin\/feedback\/([^/]+)\/image$/.exec(route);
       if (imageRoute) {

@@ -521,6 +521,7 @@ export const copy = {
   planDailyComingSoon: "每日精选素材即将上线，先试试下面的真题精听吧 🎧",
   dailyFeaturedTitle: "每日精选",
   dailyFeaturedCarouselLabel: "每日素材精选话题轮播",
+  dailyReviewMissing: "还没有交卷记录，先听录音做题吧",
   dailyTopicComingSoon: "「{topic}」每日泛听二级页即将上线，敬请期待",
   dailyTopicCampusSummary: "Everyday campus stories with natural spoken details.",
   dailyTopicTechSummary: "How new technology reshapes work and daily life.",

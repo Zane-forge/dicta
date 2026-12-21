@@ -63,9 +63,19 @@ interface SpellingConfirmTarget {
 export function PaperReviewSession({
   detail,
   attempt,
+  headingOverride,
+  backPath = "/papers",
+  backLabel,
+  redoPath,
+  showNextGroup = true,
 }: {
   detail: PaperGroupDetail;
   attempt: PaperAttemptRecord;
+  headingOverride?: string;
+  backPath?: string;
+  backLabel?: string;
+  redoPath?: string;
+  showNextGroup?: boolean;
 }) {
   const navigate = useNavigate();
   const location = useLocation();
@@ -97,6 +107,10 @@ export function PaperReviewSession({
   }, [focusQ]);
 
   useEffect(() => {
+    if (!showNextGroup) {
+      setNextGroupId(null);
+      return;
+    }
     let live = true;
     const currentExam = examOfBookId(detail.bookId, detail.exam);
     void loadPaperCatalog()
@@ -121,7 +135,7 @@ export function PaperReviewSession({
     [entries, filter],
   );
 
-  const heading = `${bookLabel(detail.bookNumber, detail)} · ${testPartLabel(detail.test, detail.part, detail)}`;
+  const heading = headingOverride ?? `${bookLabel(detail.bookNumber, detail)} · ${testPartLabel(detail.test, detail.part, detail)}`;
   const when = calendarLabel(attempt.submittedAt, new Date());
   const tabs = [
     { value: "all" as const, label: fillTemplate(copy.paperReviewAll, { count: attempt.total }) },
@@ -260,14 +274,14 @@ export function PaperReviewSession({
     const storage = getLearningStorage();
     const store = readPaperActivityStore(storage);
     writePaperActivityStore(clearPaperDraft(store, detail.id), storage);
-    navigate(`/papers/${detail.id}`);
+    navigate(redoPath ?? `/papers/${detail.id}`);
   }
 
   return (
     <div className={styles.shell}>
       <header className={styles.top}>
         <h1 className={styles.heading}>
-          <Button variant="nav" onClick={() => navigate(fromNotebook ? "/notebook" : "/papers")}>
+          <Button variant="nav" onClick={() => navigate(fromNotebook ? "/notebook" : backPath)}>
             {fromNotebook ? `← ${copy.notebookBackFromPaper}` : `← ${heading}`}
           </Button>
         </h1>
@@ -360,8 +374,8 @@ export function PaperReviewSession({
         <Button variant="nav" onClick={handleRedo}>
           {copy.paperReviewRedo}
         </Button>
-        <Button variant="nav" onClick={() => navigate(fromNotebook ? "/notebook" : "/papers")}>
-          {fromNotebook ? copy.notebookBackFromPaper : copy.paperBackToCatalog}
+        <Button variant="nav" onClick={() => navigate(fromNotebook ? "/notebook" : backPath)}>
+          {fromNotebook ? copy.notebookBackFromPaper : (backLabel ?? copy.paperBackToCatalog)}
         </Button>
         {nextGroupId ? (
           <Button variant="nav" onClick={() => navigate(`/papers/${nextGroupId}`)}>

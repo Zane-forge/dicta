@@ -26,7 +26,17 @@ import { PaperSheet } from "./PaperSheet";
 import { usePaperAudio } from "./usePaperAudio";
 import styles from "./PaperPracticeSession.module.css";
 
-export function PaperPracticeSession({ detail }: { detail: PaperGroupDetail }) {
+export function PaperPracticeSession({
+  detail,
+  headingOverride,
+  backPath = "/papers",
+  reviewPathForAttempt,
+}: {
+  detail: PaperGroupDetail;
+  headingOverride?: string;
+  backPath?: string;
+  reviewPathForAttempt?: (attemptId: string) => string;
+}) {
   const navigate = useNavigate();
   const questionNumbers = useMemo(() => listPaperQuestionNumbers(detail), [detail]);
 
@@ -67,7 +77,7 @@ export function PaperPracticeSession({ detail }: { detail: PaperGroupDetail }) {
   const filled = countFilledAnswers(answers, questionNumbers);
   const total = questionNumbers.length;
   const missing = total - filled;
-  const heading = `${bookLabel(detail.bookNumber, detail)} · ${testPartLabel(detail.test, detail.part, detail)}`;
+  const heading = headingOverride ?? `${bookLabel(detail.bookNumber, detail)} · ${testPartLabel(detail.test, detail.part, detail)}`;
 
   function handleCompletionChange(questionNumber: number, value: string) {
     const next = { ...answers, [String(questionNumber)]: value };
@@ -89,7 +99,10 @@ export function PaperPracticeSession({ detail }: { detail: PaperGroupDetail }) {
     const attempt = gradePaperSubmission(detail, answers, existingCount);
     writePaperActivityStore(recordPaperAttempt(store, attempt), storage);
     setConfirmIncomplete(false);
-    navigate(`/papers/${detail.id}/review/${attempt.id}`, { replace: true });
+    const reviewPath = reviewPathForAttempt
+      ? reviewPathForAttempt(attempt.id)
+      : `/papers/${detail.id}/review/${attempt.id}`;
+    navigate(reviewPath, { replace: true });
   }
 
   function handleSubmitClick() {
@@ -112,7 +125,7 @@ export function PaperPracticeSession({ detail }: { detail: PaperGroupDetail }) {
     <div className={styles.shell}>
       <header className={styles.top}>
         <h1 className={styles.heading}>
-          <Button variant="nav" onClick={() => navigate("/papers")}>
+          <Button variant="nav" onClick={() => navigate(backPath)}>
             {`← ${heading}`}
           </Button>
         </h1>

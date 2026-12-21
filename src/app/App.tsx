@@ -8,6 +8,8 @@ import { AuthDialogs } from "../features/auth/AuthDialogs";
 import { LearningSettingsProvider } from "../features/settings/LearningSettingsProvider";
 import { DialoguePracticePage } from "../pages/DialoguePracticePage/DialoguePracticePage";
 import { AdminPage } from "../pages/AdminPage/AdminPage";
+import { DailyPracticePage } from "../pages/DailyPage/DailyPracticePage";
+import { DailyReviewPage } from "../pages/DailyPage/DailyReviewPage";
 import { HomePage } from "../pages/HomePage/HomePage";
 import { NotebookPage } from "../pages/NotebookPage/NotebookPage";
 import { PaperPracticePage } from "../pages/PapersPage/PaperPracticePage";
@@ -41,6 +43,9 @@ function AppShell() {
             <Route path="/papers/:groupId" element={<PaperPracticePage />} />
             <Route path="/papers/:groupId/review/:attemptId" element={<PaperReviewPage />} />
             <Route path="/papers/:groupId/review" element={<PaperReviewPage />} />
+            <Route path="/daily/:day/:exam/:topic" element={<DailyPracticePage />} />
+            <Route path="/daily/:day/:exam/:topic/review/:attemptId" element={<DailyReviewPage />} />
+            <Route path="/daily/:day/:exam/:topic/review" element={<DailyReviewPage />} />
             <Route path="/notebook" element={<NotebookPage />} />
             <Route path="/stats" element={<StatsPage />} />
             <Route path="/notebook/practice/:jobId/:partNo" element={<DialoguePracticePage />} />

@@ -1,4 +1,4 @@
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { AppColumns } from "../../components/AppColumns";
 import { useOptionalAuthSync } from "../../components/AuthSyncProvider";
@@ -20,11 +20,16 @@ import {
   type PlanMode,
   type PlanTaskId,
 } from "../../lib/plan";
+import { fetchTodayDailyList, type DailyTopicMeta } from "../../lib/daily/api";
 import { getPaperSetId } from "../../lib/preferences";
 import { getLearningStorage } from "../../lib/sync/scopedStorage";
 import { useOptionalLearningSettings } from "../../features/settings/LearningSettingsProvider";
 import { HeaderAppearanceActions } from "../../features/home/AppearanceToggle";
-import { DailyFeaturedCarousel, type DailyFeaturedTopic } from "../../features/home/DailyFeaturedCarousel";
+import {
+  DAILY_FEATURED_TOPICS,
+  DailyFeaturedCarousel,
+  type DailyFeaturedTopic,
+} from "../../features/home/DailyFeaturedCarousel";
 import { DailyRadio } from "../../features/home/DailyRadio";
 import { BookProgress } from "../../features/home/BookProgress";
 import { PracticeHistory, type PracticeHistoryItem } from "../../features/home/PracticeHistory";
@@ -87,7 +92,32 @@ export function HomePage() {
     : localPlanMode;
   const reservedPaperIds = learningSettings?.preferences.reservedPaperIds ?? [];
   const [dailyState, setDailyState] = useState<PlanDailyState>(() => readPlanDailyState(today));
+  const [dailyItems, setDailyItems] = useState<DailyTopicMeta[]>([]);
   const [toast, setToast] = useState<ToastNotice | null>(null);
+
+  useEffect(() => {
+    const controller = new AbortController();
+    void fetchTodayDailyList(exam, controller.signal)
+      .then((res) => setDailyItems(res.items))
+      .catch((err) => {
+        if (err instanceof DOMException && err.name === "AbortError") return;
+        setDailyItems([]);
+      });
+    return () => controller.abort();
+  }, [exam]);
+
+  const dailyTopics = useMemo<readonly DailyFeaturedTopic[]>(() => {
+    const byTopic = new Map(dailyItems.map((item) => [item.topic, item]));
+    return DAILY_FEATURED_TOPICS.map((base) => {
+      const live = byTopic.get(base.id);
+      if (!live) return base;
+      return {
+        ...base,
+        day: live.day,
+        summary: live.summary || live.title || base.summary,
+      };
+    });
+  }, [dailyItems]);
 
   const notebook = useMemo(() => {
     void dataVersion;
@@ -177,6 +207,10 @@ export function HomePage() {
   }
 
   function handleSelectDailyTopic(topic: DailyFeaturedTopic) {
+    if (topic.day) {
+      navigate(`/daily/${topic.day}/${exam}/${topic.id}`);
+      return;
+    }
     setToast({
       tone: "success",
       message: fillTemplate(copy.dailyTopicComingSoon, { topic: topic.englishName }),
@@ -251,7 +285,7 @@ export function HomePage() {
             onRestoreTask={handleRestoreTask}
           />
 
-          <DailyFeaturedCarousel onSelectTopic={handleSelectDailyTopic} />
+          <DailyFeaturedCarousel topics={dailyTopics} onSelectTopic={handleSelectDailyTopic} />
           </>
         }
         aside={

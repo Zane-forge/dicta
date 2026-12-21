@@ -346,6 +346,7 @@ export function paperAssetUrl(assetPath: string): string {
 }
 
 export function paperAudioUrl(audioPath: string): string {
+  if (/^(https?:)?\//.test(audioPath)) return audioPath;
   return paperAssetUrl(audioPath);
 }
 

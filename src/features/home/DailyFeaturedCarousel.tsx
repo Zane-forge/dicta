@@ -9,6 +9,7 @@ export interface DailyFeaturedTopic {
   id: DailyTopicId;
   englishName: string;
   summary: string;
+  day?: string;
   tint: string;
   glow: string;
   bloomPos: string;
