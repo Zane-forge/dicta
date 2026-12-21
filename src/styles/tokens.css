@@ -73,6 +73,16 @@
   --status-warn-soft: color-mix(in srgb, var(--status-warn) 16%, transparent);
   --status-active-soft: color-mix(in srgb, var(--status-active) 14%, transparent);
 
+  /* 跟读四档评级：A 绿 / B 黄 / C 黑（夜间浅灰） / D 红 */
+  --shadow-grade-a: #248a5b;
+  --shadow-grade-b: #c2851a;
+  --shadow-grade-c: #1c1f24;
+  --shadow-grade-d: #c93b3b;
+  --shadow-grade-a-soft: color-mix(in srgb, var(--shadow-grade-a) 14%, transparent);
+  --shadow-grade-b-soft: color-mix(in srgb, var(--shadow-grade-b) 16%, transparent);
+  --shadow-grade-c-soft: color-mix(in srgb, var(--shadow-grade-c) 12%, transparent);
+  --shadow-grade-d-soft: color-mix(in srgb, var(--shadow-grade-d) 14%, transparent);
+
   --glass-fill: color-mix(in srgb, #ffffff 58%, transparent);
   --glass-fill-strong: color-mix(in srgb, #ffffff 82%, transparent);
   --glass-droplet: color-mix(in srgb, #ffffff 94%, transparent);
@@ -251,6 +261,10 @@
   --menu-item-hover: var(--glass-item-hover);
   --menu-item-selected: var(--nav-selected);
   --menu-destructive-hover: var(--status-wrong-soft);
+  --feedback-popover-width: min(22.5rem, calc(100vw - 2 * var(--space-md)));
+  --feedback-textarea-height: clamp(5.5rem, 11vh, 7.5rem);
+  --feedback-thumb-size: clamp(2.5rem, 4.5vh, 3rem);
+  --feedback-remove-size: 1.15rem;
 
   --radius-sm: clamp(0.45rem, 0.6vw, 0.65rem);
   --radius-md: clamp(0.85rem, 1vw, 1.15rem);
@@ -394,6 +408,11 @@ html[data-theme="dark"] {
   --status-warn: #d4a574;
   --status-active: #c7c7c7;
   --status-idle: #8d8d93;
+
+  --shadow-grade-a: #5ec492;
+  --shadow-grade-b: #e6b85c;
+  --shadow-grade-c: #c4c9d1;
+  --shadow-grade-d: #e57373;
   /* 夜间底是深灰，黑色音波会看不见，改成浅色，仍然不用蓝。 */
   --wave-ink: #f2f2f2;
 

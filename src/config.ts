@@ -28,6 +28,9 @@ export const NOTEBOOK_VIEW_STATE_KEY = "dicta-notebook-view-v1";
 /** 错词听力练习的当前任务和逐段进度，按登录范围隔离，不进精听进度。 */
 export const DIALOGUE_PRACTICE_STORAGE_KEY = "dicta-dialogue-practice-v1";
 
+/** 轻量跟读练习进度与各句 A/B/C/D 评级，参与账号云同步。 */
+export const SHADOWING_STORAGE_KEY = "dicta-shadowing-v1";
+
 /** 成绩页和错题本底部轻提示停留多久。 */
 export const NOTEBOOK_TOAST_MS = 3200;
 

@@ -7,6 +7,8 @@ import {
   type PointsOverviewResponse,
   type SendSmsResponse,
   type SnapshotResponse,
+  type SubmitFeedbackPayload,
+  type SubmitFeedbackResponse,
   type UserProfile,
   type VerifySmsResponse,
 } from "./types";
@@ -225,4 +227,17 @@ export function fetchPointsOverview(
     query ? `/api/account/points?${query}` : "/api/account/points",
     { method: "GET", expectedUserId, signal },
   );
+}
+
+export function submitFeedback(
+  payload: SubmitFeedbackPayload,
+  expectedUserId?: string,
+  signal?: AbortSignal,
+): Promise<SubmitFeedbackResponse> {
+  return requestJson<SubmitFeedbackResponse>("/api/feedback", {
+    method: "POST",
+    body: payload,
+    expectedUserId,
+    signal,
+  });
 }

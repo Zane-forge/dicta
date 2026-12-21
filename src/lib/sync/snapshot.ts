@@ -3,7 +3,9 @@ import {
   NOTEBOOK_STORAGE_KEY,
   PAPER_ACTIVITY_STORAGE_KEY,
   PROGRESS_STORAGE_KEY,
+  SHADOWING_STORAGE_KEY,
 } from "../../config";
+import { parseShadowingStore, type ShadowingStore } from "../shadowing";
 import {
   emptyNotebook,
   emptyNotebookLinks,
@@ -36,6 +38,7 @@ export interface LearningSnapshot {
   notebook: NotebookStore;
   notebookLinks: NotebookLinksStore;
   paperActivity: PaperActivityStore;
+  shadowing?: ShadowingStore;
   meta: LearningSyncMeta;
 }
 
@@ -162,6 +165,15 @@ export function sanitizeLearningSnapshot(value: unknown): LearningSnapshot | nul
     paperActivity = readPaperActivityStore(singleKeyStorage(PAPER_ACTIVITY_STORAGE_KEY, value.paperActivity));
   }
 
+  let shadowing: ShadowingStore | undefined;
+  if (value.shadowing !== undefined) {
+    const parsed = parseShadowingStore(value.shadowing);
+    if (!parsed) return null;
+    if (Object.keys(parsed.sections).length > 0) {
+      shadowing = parsed;
+    }
+  }
+
   const meta = sanitizeSyncMeta(value.meta);
 
   return {
@@ -170,6 +182,7 @@ export function sanitizeLearningSnapshot(value: unknown): LearningSnapshot | nul
     notebook,
     notebookLinks,
     paperActivity,
+    ...(shadowing ? { shadowing } : {}),
     meta,
   };
 }
@@ -184,12 +197,14 @@ export function summarizeLearningData(snapshot: LearningSnapshot): GuestImportSu
     snapshot.notebookLinks.redos.length;
   const paperDrafts = Object.keys(snapshot.paperActivity.drafts).length;
   const paperAttempts = snapshot.paperActivity.attempts.length;
+  const shadowingSections = Object.keys(snapshot.shadowing?.sections ?? {}).length;
   const hasData =
     dictationSections > 0 ||
     notebookEntries > 0 ||
     paperItems > 0 ||
     paperDrafts > 0 ||
     paperAttempts > 0 ||
+    shadowingSections > 0 ||
     Object.keys(snapshot.notebook.epochs).length > 0;
   return {
     hasData,
@@ -206,4 +221,5 @@ export const SYNC_STORAGE_KEYS = [
   NOTEBOOK_STORAGE_KEY,
   NOTEBOOK_LINKS_STORAGE_KEY,
   PAPER_ACTIVITY_STORAGE_KEY,
+  SHADOWING_STORAGE_KEY,
 ] as const;

@@ -13,12 +13,16 @@ export function GlassThinkingOrbs({
   speed = 1,
   paused = false,
   fullWidth = false,
+  onClick,
+  ariaLabel,
 }: {
   state: ThinkingOrbState;
   label: string;
   speed?: number;
   paused?: boolean;
   fullWidth?: boolean;
+  onClick?: () => void;
+  ariaLabel?: string;
 }) {
   const { mode } = useVisualMode();
   const canvasRef = useRef<HTMLCanvasElement>(null);
@@ -108,17 +112,17 @@ export function GlassThinkingOrbs({
     };
   }, []);
 
-  const hostClass = [styles.orbs, glass ? "" : styles.plain, fullWidth ? styles.fullWidth : ""]
+  const hostClass = [
+    styles.orbs,
+    glass ? "" : styles.plain,
+    fullWidth ? styles.fullWidth : "",
+    onClick ? styles.interactive : "",
+  ]
     .filter(Boolean)
     .join(" ");
 
-  return (
-    <span
-      className={hostClass}
-      data-glass-host={glass ? "" : undefined}
-      role="status"
-      aria-atomic="true"
-    >
+  const inner = (
+    <>
       {glass ? <GlassLayer material="clear" tint={0.6} swell={false} pull={false} /> : null}
       <canvas ref={canvasRef} className={styles.particles} aria-hidden="true" />
       <MarqueeText
@@ -128,6 +132,31 @@ export function GlassThinkingOrbs({
         trackClassName={styles.shimmer}
         trackRef={textRef}
       />
+    </>
+  );
+
+  if (onClick) {
+    return (
+      <button
+        type="button"
+        className={hostClass}
+        data-glass-host={glass ? "" : undefined}
+        aria-label={ariaLabel ?? label}
+        onClick={onClick}
+      >
+        {inner}
+      </button>
+    );
+  }
+
+  return (
+    <span
+      className={hostClass}
+      data-glass-host={glass ? "" : undefined}
+      role="status"
+      aria-atomic="true"
+    >
+      {inner}
     </span>
   );
 }

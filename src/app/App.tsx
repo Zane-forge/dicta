@@ -13,6 +13,7 @@ import { PaperReviewPage } from "../pages/PapersPage/PaperReviewPage";
 import { PapersPage } from "../pages/PapersPage/PapersPage";
 import { PracticePage } from "../pages/PracticePage/PracticePage";
 import { ResultPage } from "../pages/ResultPage/ResultPage";
+import { ShadowingPage } from "../pages/ShadowingPage/ShadowingPage";
 import { StatsPage } from "../pages/StatsPage/StatsPage";
 
 function AppShell() {
@@ -43,6 +44,7 @@ function AppShell() {
             <Route path="/notebook/practice/:jobId/:partNo" element={<DialoguePracticePage />} />
             <Route path="/practice/:bookId/:sectionId" element={<PracticePage />} />
             <Route path="/practice/:sectionId" element={<PracticePage />} />
+            <Route path="/shadowing/:bookId/:sectionId" element={<ShadowingPage />} />
             <Route path="/result/:bookId/:sectionId" element={<ResultPage />} />
             <Route path="/result/:sectionId" element={<ResultPage />} />
           </Routes>

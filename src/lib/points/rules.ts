@@ -1,4 +1,4 @@
-export type PointReason = "register" | "daily_check_in" | "streak_milestone";
+export type PointReason = "register" | "daily_check_in" | "streak_milestone" | "feedback_adopted";
 
 export interface PointMilestoneRule {
   readonly id: string;
@@ -11,6 +11,7 @@ export interface PointMilestoneRule {
 export interface PointPolicy {
   readonly registerBonus: number;
   readonly dailyCheckIn: number;
+  readonly feedbackAdoptedBonus: number;
   readonly milestones: readonly PointMilestoneRule[];
   readonly pageSize: number;
   readonly maxPageSize: number;
@@ -46,11 +47,13 @@ export interface ReplayCheckInDay {
 export const POINT_LABELS = {
   register: "新用户注册",
   dailyCheckIn: "每日打卡",
+  feedbackAdopted: "有效建议采纳",
 } as const;
 
 export const DEFAULT_POINT_POLICY: PointPolicy = {
   registerBonus: 100,
   dailyCheckIn: 10,
+  feedbackAdoptedBonus: 100,
   milestones: [
     { id: "streak_7", days: 7, points: 20, label: "连续满 7 天", description: "每连续打卡满 7 天额外奖励" },
     { id: "streak_30", days: 30, points: 100, label: "月度全勤", description: "每连续打卡满 30 天额外奖励" },
@@ -99,12 +102,14 @@ export function resolvePointPolicy(rawJson?: string): PointPolicy {
   const obj = parsed as Record<string, unknown>;
   const registerBonus = obj.registerBonus ?? DEFAULT_POINT_POLICY.registerBonus;
   const dailyCheckIn = obj.dailyCheckIn ?? DEFAULT_POINT_POLICY.dailyCheckIn;
+  const feedbackAdoptedBonus = obj.feedbackAdoptedBonus ?? DEFAULT_POINT_POLICY.feedbackAdoptedBonus;
   const pageSize = obj.pageSize ?? DEFAULT_POINT_POLICY.pageSize;
   const maxPageSize = obj.maxPageSize ?? DEFAULT_POINT_POLICY.maxPageSize;
   const rawMilestones = obj.milestones ?? DEFAULT_POINT_POLICY.milestones;
 
   if (!isNonNegativeInt(registerBonus)) throw new Error("Invalid POINTS_POLICY_JSON: registerBonus");
   if (!isNonNegativeInt(dailyCheckIn)) throw new Error("Invalid POINTS_POLICY_JSON: dailyCheckIn");
+  if (!isNonNegativeInt(feedbackAdoptedBonus)) throw new Error("Invalid POINTS_POLICY_JSON: feedbackAdoptedBonus");
   if (!isPositiveInt(pageSize) || !isPositiveInt(maxPageSize) || pageSize > maxPageSize) {
     throw new Error("Invalid POINTS_POLICY_JSON: pageSize/maxPageSize");
   }
@@ -127,7 +132,7 @@ export function resolvePointPolicy(rawJson?: string): PointPolicy {
     })
     .sort((a, b) => a.days - b.days);
 
-  return { registerBonus, dailyCheckIn, milestones, pageSize, maxPageSize };
+  return { registerBonus, dailyCheckIn, feedbackAdoptedBonus, milestones, pageSize, maxPageSize };
 }
 
 /** 对 YYYY-MM-DD 格式自然日进行按天偏移（基于 UTC 正午，避免时区夏令时误差）。 */

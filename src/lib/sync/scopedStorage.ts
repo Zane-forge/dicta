@@ -4,6 +4,7 @@ import {
   NOTEBOOK_STORAGE_KEY,
   PAPER_ACTIVITY_STORAGE_KEY,
   PROGRESS_STORAGE_KEY,
+  SHADOWING_STORAGE_KEY,
   SYNC_CONFLICTS_STORAGE_KEY,
   SYNC_DIRTY_STORAGE_KEY,
   SYNC_IMPORTED_GUEST_HASH_KEY,
@@ -30,6 +31,7 @@ import {
   type PaperActivityStore,
 } from "../papers/storage";
 import { emptyProgress, loadProgress, saveProgress, type KeyValueStorage, type ProgressStore } from "../storage";
+import { parseShadowingStore } from "../shadowing";
 import { linkDeletionKey, type SyncConflict } from "./merge";
 import {
   emptySyncMeta,
@@ -332,12 +334,17 @@ export function readScopeSnapshot(
   storage: Storage | null = rawLocalStorage(),
 ): LearningSnapshot {
   const scoped = createScopedStorage(() => scope, storage);
+  const rawShadowing = safeParseJson(scoped.getItem(SHADOWING_STORAGE_KEY));
+  const parsedShadowing = rawShadowing ? parseShadowingStore(rawShadowing) : null;
+  const hasShadowing = parsedShadowing && Object.keys(parsedShadowing.sections).length > 0;
+
   return {
     version: 1,
     progress: loadProgress(scoped).store,
     notebook: loadNotebook(scoped),
     notebookLinks: loadNotebookLinks(scoped),
     paperActivity: readPaperActivityStore(scoped),
+    ...(hasShadowing ? { shadowing: parsedShadowing } : {}),
     meta: readScopeMeta(scope, storage),
   };
 }
@@ -354,8 +361,18 @@ export function writeScopeSnapshot(
     const ok2 = saveNotebook(snapshot.notebook, scoped);
     const ok3 = saveNotebookLinks(snapshot.notebookLinks, scoped);
     const ok4 = writePaperActivityStore(snapshot.paperActivity, scoped);
+    let ok5 = true;
+    try {
+      if (snapshot.shadowing && Object.keys(snapshot.shadowing.sections).length > 0) {
+        scoped.setItem(SHADOWING_STORAGE_KEY, JSON.stringify(snapshot.shadowing));
+      } else {
+        storage.removeItem(scopedStorageKey(scope, SHADOWING_STORAGE_KEY));
+      }
+    } catch {
+      ok5 = false;
+    }
     writeScopeMeta(scope, snapshot.meta, storage);
-    return ok1 && ok2 && ok3 && ok4;
+    return ok1 && ok2 && ok3 && ok4 && ok5;
   });
 }
 
@@ -487,6 +504,7 @@ export function computeSnapshotFingerprint(snapshot: LearningSnapshot): string {
     notebook: snapshot.notebook,
     notebookLinks: snapshot.notebookLinks,
     paperActivity: snapshot.paperActivity,
+    ...(snapshot.shadowing ? { shadowing: snapshot.shadowing } : {}),
   });
   let hash = 2166136261;
   for (let i = 0; i < payload.length; i += 1) {

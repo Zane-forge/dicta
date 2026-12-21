@@ -90,6 +90,26 @@ export function runMigrations(db: DatabaseSync, policy: PointPolicy = DEFAULT_PO
       CREATE INDEX dialogue_jobs_queue_idx ON dialogue_jobs(status, lease_expires_at, created_at);
       INSERT INTO schema_migrations VALUES(5);
     `);
+    if (!db.prepare("SELECT 1 FROM schema_migrations WHERE version=6").get()) db.exec(`
+      CREATE TABLE user_feedback(
+        id TEXT PRIMARY KEY,
+        user_id TEXT REFERENCES users(id),
+        category TEXT NOT NULL CHECK(category IN ('feature','content','experience')),
+        content TEXT NOT NULL,
+        image_file TEXT,
+        page_path TEXT,
+        exam TEXT,
+        visual_mode TEXT,
+        appearance TEXT,
+        status TEXT NOT NULL DEFAULT 'pending' CHECK(status IN ('pending','adopted','dismissed')),
+        points_awarded INTEGER NOT NULL DEFAULT 0,
+        reviewed_at INTEGER,
+        created_at INTEGER NOT NULL
+      );
+      CREATE INDEX user_feedback_created_idx ON user_feedback(created_at DESC);
+      CREATE INDEX user_feedback_user_idx ON user_feedback(user_id, created_at DESC);
+      INSERT INTO schema_migrations VALUES(6);
+    `);
   });
 }
 if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1])).href) {

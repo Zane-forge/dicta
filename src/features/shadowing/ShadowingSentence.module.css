@@ -1,0 +1,82 @@
+.resultBox {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-md);
+  width: 100%;
+}
+
+.sentence {
+  margin: 0;
+  font-size: var(--font-stage);
+  line-height: 1.55;
+  text-align: center;
+  color: var(--text-primary);
+  max-width: 44ch;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.25em 0.32em;
+}
+
+.masked {
+  margin: 0;
+  font-size: var(--font-body);
+  color: var(--text-secondary);
+  text-align: center;
+  padding: var(--space-lg) 0;
+}
+
+.word {
+  position: relative;
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0.04em 0.16em;
+  border-radius: var(--radius-sm);
+  transition: background-color 150ms ease, color 150ms ease;
+}
+
+.wordOk {
+  color: var(--shadow-grade-a);
+}
+
+.wordWrong {
+  color: var(--shadow-grade-d);
+  background: var(--shadow-grade-d-soft);
+}
+
+.wordMissing {
+  color: var(--shadow-grade-d);
+  text-decoration: underline wavy var(--shadow-grade-d);
+  text-underline-offset: 0.18em;
+  opacity: 0.85;
+}
+
+.spokenHint {
+  font-size: var(--font-meta);
+  line-height: 1.2;
+  color: var(--text-secondary);
+  font-weight: 400;
+  margin-top: 0.15rem;
+}
+
+.recognized {
+  margin: 0;
+  font-size: var(--font-ui);
+  color: var(--text-secondary);
+  text-align: center;
+  max-width: 56ch;
+  line-height: 1.5;
+}
+
+.recognizedLabel {
+  display: inline-block;
+  margin-right: var(--space-xs);
+  padding: 0.1rem 0.45rem;
+  border-radius: var(--radius-sm);
+  background: var(--notebook-badge-bg);
+  color: var(--text-primary);
+  font-size: var(--font-meta);
+  font-weight: 600;
+}

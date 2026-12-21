@@ -1,6 +1,7 @@
 import type { NotebookEntry, NotebookLinksStore, NotebookStore } from "../notebook";
 import type { PaperActivityStore, PaperAttemptRecord, PaperDraftRecord } from "../papers/storage";
 import type { BlankAttempt, SectionProgress } from "../storage";
+import { emptyShadowingStore, mergeShadowingStores } from "../shadowing";
 import { emptyLearningSnapshot, type LearningSnapshot, type LearningSyncMeta, type SectionSyncMeta } from "./snapshot";
 
 export type SyncConflict =
@@ -485,6 +486,15 @@ export function mergeLearningSnapshots(
 
   conflicts.push(...paperMerged.conflicts);
 
+  const mergedShadowing =
+    local.shadowing || remote.shadowing
+      ? mergeShadowingStores(
+          local.shadowing ?? emptyShadowingStore(),
+          remote.shadowing ?? emptyShadowingStore(),
+        )
+      : undefined;
+  const hasShadowing = mergedShadowing && Object.keys(mergedShadowing.sections).length > 0;
+
   const base = emptyLearningSnapshot();
   return {
     snapshot: {
@@ -493,6 +503,7 @@ export function mergeLearningSnapshots(
       notebook,
       notebookLinks,
       paperActivity: paperMerged.activity,
+      ...(hasShadowing ? { shadowing: mergedShadowing } : {}),
       meta: mergedMeta,
     },
     conflicts,

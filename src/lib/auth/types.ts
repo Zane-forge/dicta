@@ -90,6 +90,25 @@ export interface SnapshotResponse {
   updatedAt: string | null;
 }
 
+export type FeedbackCategory = "feature" | "content" | "experience";
+
+export interface SubmitFeedbackPayload {
+  category: FeedbackCategory;
+  content: string;
+  imageDataUrl?: string;
+  pagePath?: string;
+  exam?: string;
+  visualMode?: string;
+  appearance?: string;
+}
+
+export interface SubmitFeedbackResponse {
+  id: string;
+  status: "pending";
+  hasImage: boolean;
+  createdAt: string;
+}
+
 export interface ApiErrorPayload {
   code: string;
   message: string;

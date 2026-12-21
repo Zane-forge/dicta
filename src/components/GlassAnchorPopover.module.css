@@ -1,0 +1,17 @@
+.panel {
+  z-index: 60;
+  min-width: 0;
+  border-radius: var(--radius-lg);
+  color: var(--text-primary);
+  outline: none;
+}
+
+.panelPlain {
+  padding: 0;
+  background: transparent;
+  overflow: visible;
+}
+
+.richBody {
+  padding: var(--space-md);
+}

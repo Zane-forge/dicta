@@ -77,6 +77,10 @@ export function HomePage() {
       navigate(`/practice/${card.bookId}/${card.id}?mode=blind`);
       return;
     }
+    if (entry === "shadow") {
+      navigate(`/shadowing/${card.bookId}/${card.id}`);
+      return;
+    }
     const path = card.state.kind === "done" ? `/result/${card.bookId}/${card.id}` : `/practice/${card.bookId}/${card.id}`;
     navigate(path);
   }

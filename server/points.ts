@@ -129,6 +129,31 @@ export function grantRegistrationPoints(
   return { granted: result.grantedTotal, balance: result.balance };
 }
 
+/** 发放有效建议采纳积分（需在 immediate 事务内调用；通过 dedup_key 严格防重）。 */
+export function grantFeedbackAdoptedPoints(
+  db: DatabaseSync,
+  userId: string,
+  feedbackId: string,
+  now: number,
+  policy: PointPolicy = DEFAULT_POINT_POLICY,
+) {
+  if (policy.feedbackAdoptedBonus <= 0) {
+    return { granted: 0, balance: getPointBalance(db, userId) };
+  }
+  const result = appendLedgerEntries(db, userId, [
+    {
+      dedupKey: `feedback:${feedbackId}`,
+      reason: "feedback_adopted",
+      label: POINT_LABELS.feedbackAdopted,
+      delta: policy.feedbackAdoptedBonus,
+      dayKey: shanghaiDay(now),
+      isBackfill: false,
+      createdAt: now,
+    },
+  ]);
+  return { granted: result.grantedTotal, balance: result.balance };
+}
+
 /** 查询或执行每日打卡，并在首次打卡时原子发放基础分与所有命中的叠加连签奖励。 */
 export function recordCheckInAndAwardPoints(
   db: DatabaseSync,

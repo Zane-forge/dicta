@@ -13,6 +13,8 @@ export function loadConfig(env: NodeJS.ProcessEnv = process.env) {
     port: integer("PORT", 3001),
     dbPath,
     avatarDir: env.AVATAR_DIR?.trim() || join(dirname(dbPath), "avatars"),
+    feedbackDir: env.FEEDBACK_DIR?.trim() || join(dirname(dbPath), "feedback"),
+    feedbackAdminToken: env.FEEDBACK_ADMIN_TOKEN?.trim() || "",
     dialogueAudioDir: env.DIALOGUE_AUDIO_DIR?.trim() || join(dirname(dbPath), "dialogue-audio"),
     dialogueContentDir: env.DIALOGUE_CONTENT_DIR?.trim() || "public/content",
     deepseekApiKey: env.DEEPSEEK_API_KEY?.trim() || "",
@@ -39,6 +41,12 @@ export function loadConfig(env: NodeJS.ProcessEnv = process.env) {
     ipWindowSeconds: integer("SMS_IP_WINDOW_SECONDS", 600),
     ipWindowLimit: integer("SMS_IP_WINDOW_LIMIT", 10),
     ipDailyLimit: integer("SMS_IP_DAILY_LIMIT", 30),
+    dashscopeApiKey: env.DASHSCOPE_API_KEY?.trim() || "",
+    dashscopeAsrModel: env.DASHSCOPE_ASR_MODEL?.trim() || "qwen3-asr-flash",
+    dashscopeAsrBaseUrl: env.DASHSCOPE_ASR_BASE_URL?.trim() || "https://dashscope.aliyuncs.com/compatible-mode/v1",
+    shadowingMaxAudioBytes: integer("SHADOWING_MAX_AUDIO_BYTES", 2 * 1024 * 1024),
+    shadowingRateLimitPerMin: integer("SHADOWING_RATE_LIMIT_PER_MIN", 20),
+    shadowingRateLimitPerDay: integer("SHADOWING_RATE_LIMIT_PER_DAY", 300),
     pointsPolicy: resolvePointPolicy(env.POINTS_POLICY_JSON),
   };
 }

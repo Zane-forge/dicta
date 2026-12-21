@@ -1,5 +1,6 @@
 import { Menu, MenuContent, MenuItem, MenuTrigger } from "@ui-sdk/react/menu";
 import type { GlassDropdownMenuProps } from "./GlassDropdownMenu";
+import motion from "./popupMotion.module.css";
 import styles from "./GlassDropdownMenu.module.css";
 
 function ChevronDownIcon() {
@@ -72,7 +73,7 @@ export function PlainDropdownMenu({
         sideOffset={8}
         data-glass-skip=""
         data-plain-menu={plain ? "" : undefined}
-        className={`${styles.panelBase} ${styles.panelPlain} ${panelClassName}`.trim()}
+        className={`${styles.panelBase} ${styles.panelPlain} ${motion.panelIn} ${panelClassName}`.trim()}
       >
         <div className={styles.list}>
           {items.map((item) => {

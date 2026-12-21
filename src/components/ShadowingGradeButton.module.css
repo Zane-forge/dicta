@@ -1,0 +1,44 @@
+.button {
+  min-width: 3.5rem;
+  font-weight: 700;
+}
+
+.inner {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-xs);
+}
+
+.dot {
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 999px;
+  background: currentColor;
+  flex-shrink: 0;
+}
+
+.letter {
+  font-size: 1.05em;
+  letter-spacing: 0.02em;
+  line-height: 1;
+}
+
+.gradeA {
+  color: var(--shadow-grade-a);
+  background-color: var(--shadow-grade-a-soft);
+}
+
+.gradeB {
+  color: var(--shadow-grade-b);
+  background-color: var(--shadow-grade-b-soft);
+}
+
+.gradeC {
+  color: var(--shadow-grade-c);
+  background-color: var(--shadow-grade-c-soft);
+}
+
+.gradeD {
+  color: var(--shadow-grade-d);
+  background-color: var(--shadow-grade-d-soft);
+}

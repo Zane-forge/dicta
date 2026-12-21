@@ -96,33 +96,11 @@
   background: var(--neu-surface);
   border: var(--glass-border-width) solid var(--glass-stroke);
   box-shadow: var(--shadow-raised-lg);
-  transform-origin: top center;
-  animation: plainMenuIn var(--motion-fast) var(--ease-out);
 }
 
 .panelPlain[data-plain-menu] {
   background: var(--dialog-plain-surface);
   box-shadow: var(--glass-shadow-strong);
-}
-
-.panelPlain[data-ending-style] {
-  opacity: 0;
-  transform: scale(0.97) translateY(calc(var(--space-xs) * -0.5));
-  transition:
-    opacity var(--motion-fast) var(--ease-out),
-    transform var(--motion-fast) var(--ease-out);
-}
-
-@keyframes plainMenuIn {
-  from {
-    opacity: 0;
-    transform: scale(0.97) translateY(calc(var(--space-xs) * -0.5));
-  }
-
-  to {
-    opacity: 1;
-    transform: scale(1) translateY(0);
-  }
 }
 
 .list {
@@ -248,8 +226,6 @@
 
 @media (prefers-reduced-motion: reduce) {
   .chevron,
-  .panelPlain,
-  .panelPlain[data-ending-style],
   .item {
     animation: none;
     transition: none;

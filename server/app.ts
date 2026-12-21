@@ -9,9 +9,13 @@ import { emptyLearningSnapshot, sanitizeLearningSnapshot, type LearningSnapshot 
 import { smsAuth, profile, hash, iso } from "./auth.ts";
 import { immediate } from "./db.ts";
 import { HttpError } from "./errors.ts";
+import { adoptFeedback, submitFeedback, verifyFeedbackAdminToken } from "./feedback.ts";
 import { getPointsOverview, recordCheckInAndAwardPoints } from "./points.ts";
 import { handleDialogueRoute } from "./dialogue/routes.ts";
 import type { DialogueWorker } from "./dialogue/queue.ts";
+import { createDashScopeAsrProvider, type ShadowingAsrProvider } from "./shadowing/asr.ts";
+import { ShadowingRateLimiter } from "./shadowing/rateLimit.ts";
+import { getShadowingStatus, handleShadowingRoute } from "./shadowing/routes.ts";
 import type { Config } from "./config.ts";
 import type { SmsGateway } from "./sms/pnvs.ts";
 
@@ -29,8 +33,8 @@ async function readBinary(req: IncomingMessage, limit: number, tooLarge = new Ht
   return Buffer.concat(chunks, size);
 }
 
-async function readBody(req: IncomingMessage): Promise<Record<string, unknown>> {
-  const bytes = await readBinary(req, 1024 * 1024, new HttpError(413, "BODY_TOO_LARGE", "请求体超过上限"));
+async function readBody(req: IncomingMessage, maxBytes = 1024 * 1024): Promise<Record<string, unknown>> {
+  const bytes = await readBinary(req, maxBytes, new HttpError(413, "BODY_TOO_LARGE", "请求体超过上限"));
   try {
     const data = bytes.length ? JSON.parse(bytes.toString("utf8")) : {};
     if (data && typeof data === "object" && !Array.isArray(data)) return data;
@@ -108,8 +112,19 @@ export function createApp(
   gateway: SmsGateway,
   clock = Date.now,
   dialogueWorker?: Pick<DialogueWorker, "wake">,
+  asrProvider?: ShadowingAsrProvider,
 ) {
   const auth = smsAuth(db,config,gateway,clock);
+  const asr = asrProvider ?? createDashScopeAsrProvider({
+    apiKey: config.dashscopeApiKey,
+    model: config.dashscopeAsrModel,
+    baseUrl: config.dashscopeAsrBaseUrl,
+  });
+  const shadowingLimiter = new ShadowingRateLimiter({
+    perMinute: config.shadowingRateLimitPerMin,
+    perDay: config.shadowingRateLimitPerDay,
+  });
+  const shadowingBodyLimit = Math.ceil((config.shadowingMaxAudioBytes * 4) / 3) + 64 * 1024;
   const cookie = (value: string) =>
     `dicta_sid=${value}; HttpOnly; Path=/; SameSite=Lax${config.cookieSecure ? "; Secure" : ""}; Max-Age=${value ? 30 * 86400 : 0}`;
   return createServer(async (req,res) => {
@@ -117,9 +132,15 @@ export function createApp(
     res.setHeader("Cache-Control","no-store");
     async function dispatch() {
       const mutation = ["POST","PUT","PATCH","DELETE"].includes(req.method ?? "");
-      if (mutation) csrf(req,config);
       const route = req.method + " " + req.url?.split("?")[0];
-      const body = mutation && route !== "POST /api/account/avatar" ? await readBody(req) : {};
+      if (mutation && route !== "POST /api/admin/feedback/adopt") csrf(req,config);
+      const bodyLimit =
+        route === "POST /api/shadowing/evaluate"
+          ? shadowingBodyLimit
+          : route === "POST /api/feedback"
+            ? 3 * 1024 * 1024
+            : 1024 * 1024;
+      const body = mutation && route !== "POST /api/account/avatar" ? await readBody(req, bodyLimit) : {};
       const avatarPrefix = "GET /api/avatars/";
       if (route.startsWith(avatarPrefix)) {
         const file = route.slice(avatarPrefix.length);
@@ -141,7 +162,8 @@ export function createApp(
       }
       const ip = remoteIp(req,config.trustProxy);
       switch (route) {
-        case "GET /api/health": return { ok: true, smsConfigured: gateway.configured, time: iso(clock()) };
+        case "GET /api/health": return { ok: true, smsConfigured: gateway.configured, asrConfigured: asr.configured, time: iso(clock()) };
+        case "GET /api/shadowing/status": return getShadowingStatus(config, asr);
         case "POST /api/auth/sms/send": return auth.send(body,ip);
         case "POST /api/auth/sms/verify": {
           const {token,...result} = await auth.verify(body,ip,req.headers["user-agent"] ?? "");
@@ -158,6 +180,17 @@ export function createApp(
         return session ? { authenticated: true, user: profile(db,userId), session: {
           id: session.id, createdAt: iso(session.created_at), expiresAt: iso(session.expires_at),
         } } : { authenticated: false, user: null };
+      }
+      if (route === "POST /api/feedback") {
+        if (session) assertExpectedUser(req, userId);
+        return submitFeedback(db, config, body, { userId: session ? userId : null, now });
+      }
+      if (route === "POST /api/admin/feedback/adopt") {
+        if (!config.feedbackAdminToken) throw new HttpError(404, "NOT_FOUND", "接口不存在");
+        if (!verifyFeedbackAdminToken(req.headers.authorization, config.feedbackAdminToken)) {
+          throw new HttpError(401, "UNAUTHORIZED", "管理令牌无效");
+        }
+        return adoptFeedback(db, typeof body.feedbackId === "string" ? body.feedbackId : "", now, config.pointsPolicy);
       }
       if (route === "POST /api/auth/logout") {
         if (session) {
@@ -248,6 +281,16 @@ export function createApp(
         }
         default: {
           const pathname = req.url?.split("?")[0] ?? "";
+          if (pathname.startsWith("/api/shadowing/")) {
+            return handleShadowingRoute(req.method ?? "GET", pathname, body, {
+              config,
+              asr,
+              rateLimiter: shadowingLimiter,
+              userId,
+              ip,
+              now,
+            });
+          }
           if (pathname.startsWith("/api/ai-dialogues")) {
             return handleDialogueRoute(req, res, pathname, body, {
               db,

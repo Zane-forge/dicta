@@ -5,14 +5,13 @@ import { examOfBookId, formatPartLabel, isCetExam } from "../../lib/exam";
 import { HeadphonesIcon } from "./icons";
 import type { HomeCard } from "./sectionState";
 
-/** 跟读页面还没接上，先保留入口，不跳转。 */
 const SECTION_ENTRIES = [
   { id: "dictation", label: copy.modeDictation, opens: true },
   { id: "blind", label: copy.modeBlind, opens: true },
-  { id: "shadow", label: copy.modeShadow, opens: false },
+  { id: "shadow", label: copy.modeShadow, opens: true },
 ] as const;
 
-export type PracticePieceEntry = "dictation" | "blind";
+export type PracticePieceEntry = "dictation" | "blind" | "shadow";
 
 function detail(card: HomeCard): { text: string; tone: "idle" | "active" | "done" } {
   if (card.state.kind === "active") {
@@ -56,7 +55,7 @@ export function PracticePieceRow({
           variant="nav"
           interactive={entry.opens}
           aria-label={`${name} ${entry.label}`}
-          onClick={entry.opens ? () => onOpen(card, entry.id === "blind" ? "blind" : "dictation") : undefined}
+          onClick={entry.opens ? () => onOpen(card, entry.id) : undefined}
         >
           {entry.label}
         </Button>

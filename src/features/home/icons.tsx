@@ -128,3 +128,35 @@ export function HeadphonesIcon() {
     </svg>
   );
 }
+
+export function FeedbackIcon() {
+  return (
+    <svg viewBox="0 0 24 24" width="1em" height="1em" aria-hidden focusable="false">
+      <path
+        d="M5.5 6.5h13a1.5 1.5 0 0 1 1.5 1.5v7.5a1.5 1.5 0 0 1-1.5 1.5h-7.2L7 20v-3H5.5A1.5 1.5 0 0 1 4 15.5V8a1.5 1.5 0 0 1 1.5-1.5Z"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="1.7"
+        strokeLinejoin="round"
+      />
+      <path d="M8.5 11h7M8.5 14h4.5" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" />
+    </svg>
+  );
+}
+
+export function ImageUploadIcon() {
+  return (
+    <svg viewBox="0 0 24 24" width="1em" height="1em" aria-hidden focusable="false">
+      <rect x="4" y="5" width="16" height="14" rx="2" fill="none" stroke="currentColor" strokeWidth="1.7" />
+      <circle cx="9" cy="9.5" r="1.2" fill="currentColor" />
+      <path
+        d="m6.5 16.5 3.6-3.6 2.6 2.5 2.3-2.2 2.5 3.3"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="1.7"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+    </svg>
+  );
+}

@@ -2,6 +2,7 @@ import { Button } from "../../components/Button";
 import { SweepPage } from "../../components/SweepPage";
 import { useVisualMode } from "../../components/VisualModeProvider";
 import { copy } from "../../copy";
+import { FeedbackToggle } from "./FeedbackToggle";
 import { FontToggle } from "./FontToggle";
 import { MoonIcon } from "./icons";
 import styles from "./AppearanceToggle.module.css";
@@ -24,12 +25,13 @@ export function AppearanceToggle() {
   );
 }
 
-/** 顶栏右侧统一外观操作组：圆形字体切换 + 明暗切换并排复用。 */
+/** 顶栏右侧统一外观操作组：圆形字体切换 + 明暗切换 + 意见反馈并排复用。 */
 export function HeaderAppearanceActions() {
   return (
     <div className={styles.actions}>
       <FontToggle />
       <AppearanceToggle />
+      <FeedbackToggle />
     </div>
   );
 }
