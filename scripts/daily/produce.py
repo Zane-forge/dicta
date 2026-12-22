@@ -46,7 +46,7 @@ def synthesize(req):
     result = subprocess.run([python, ROOT / "server/dialogue/kokoro_worker.py"], env=env,
                             input=json.dumps(req) + "\n", text=True, stdout=subprocess.PIPE, check=True, timeout=600)
     messages = [json.loads(s) for s in result.stdout.splitlines() if s.startswith("{")]
-    out = next((m for m in messages if m.get("id") == "daily"), {})
+    out = next((m for m in messages if m.get("id") == req.get("id")), {})
     return out
 
 
