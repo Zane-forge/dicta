@@ -301,6 +301,9 @@
   flex: 1 1 auto;
   min-width: 0;
   color: var(--text-primary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 .statusBannerError {
@@ -394,7 +397,8 @@
   margin: 0;
   font-size: var(--font-ui);
   color: var(--text-secondary);
-  max-width: 34ch;
+  max-width: 100%;
+  white-space: nowrap;
 }
 
 .progressActions {

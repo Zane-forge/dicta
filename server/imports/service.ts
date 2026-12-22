@@ -278,7 +278,7 @@ export function submitImportJob(
         const message =
           err instanceof HttpError
             ? err.message
-            : "生成听力练习失败，请重试（本次不扣减免费次数）";
+            : "生成听力练习失败，请重试（本次不扣次）";
         try {
           db.prepare(
             "UPDATE import_jobs SET status='failed', error_code='GENERATION_FAILED', error_message=?, updated_at=? WHERE id=?",
