@@ -206,6 +206,8 @@
   --modal-auth-width: min(92vw, 27.5rem);
   --modal-legal-width: min(92vw, 40rem);
   --modal-settings-width: min(92vw, 36.25rem);
+  --modal-import-width: min(94vw, 38.75rem);
+  --modal-import-wide-width: min(94vw, 51.875rem);
   --modal-max-height: calc(100dvh - 2 * var(--page-pad-y));
   --modal-legal-max-height: min(64dvh, 30rem);
   --settings-scroll-max-height: min(56dvh, 27rem);
@@ -290,6 +292,10 @@
 
   --motion-fast: 160ms;
   --motion-normal: 300ms;
+  /* 听力搭子与进度提示共用的打字机节奏变量（全站统一收口）。 */
+  --speech-char-interval-ms: 52;
+  --speech-sentence-hold-ms: 2600;
+  --speech-caret-blink: 680ms;
   --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
   --ease-spring: cubic-bezier(0.2, 0.8, 0.2, 1);
   --focus-ring: 2px solid var(--text-primary);

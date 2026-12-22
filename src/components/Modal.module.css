@@ -46,6 +46,14 @@
   width: var(--modal-settings-width);
 }
 
+.stageImport {
+  width: var(--modal-import-width);
+}
+
+.stageImportWide {
+  width: var(--modal-import-wide-width);
+}
+
 .pane {
   display: flex;
   flex-direction: column;

@@ -24,6 +24,9 @@ import type { DialogueWorker } from "./dialogue/queue.ts";
 import { createDashScopeAsrProvider, type ShadowingAsrProvider } from "./shadowing/asr.ts";
 import { ShadowingRateLimiter } from "./shadowing/rateLimit.ts";
 import { getShadowingStatus, handleShadowingRoute } from "./shadowing/routes.ts";
+import { createOpenAiVisionOcrProvider, type ImportOcrProvider } from "./imports/ocr.ts";
+import { handleImportRoute } from "./imports/routes.ts";
+import { createPythonImportRunner, type ImportJobRunner } from "./imports/runner.ts";
 import type { Config } from "./config.ts";
 import { getDailyMaterialDetail, getTodayDailyList, readDailyAudio } from "./daily.ts";
 import {
@@ -135,6 +138,8 @@ export function createApp(
   dialogueWorker?: Pick<DialogueWorker, "wake">,
   asrProvider?: ShadowingAsrProvider,
   notifier?: FeedbackNotifier,
+  importOcrProvider?: ImportOcrProvider,
+  importJobRunner?: ImportJobRunner,
 ) {
   const auth = smsAuth(db,config,gateway,clock);
   const feedbackNotifier = notifier ?? createFeishuAppNotifier(db, config) ??
@@ -144,6 +149,14 @@ export function createApp(
     model: config.dashscopeAsrModel,
     baseUrl: config.dashscopeAsrBaseUrl,
   });
+  const importOcr = importOcrProvider ?? createOpenAiVisionOcrProvider({
+    apiKey: config.importOcrApiKey,
+    model: config.importOcrModel,
+    baseUrl: config.importOcrBaseUrl,
+    usageDir: config.importMaterialsDir,
+  });
+  const importRunner = importJobRunner ?? createPythonImportRunner(config);
+  const importOcrBodyLimit = Math.ceil((config.importMaxImageBytes * 3 * 4) / 3) + 256 * 1024;
   const shadowingLimiter = new ShadowingRateLimiter({
     perMinute: config.shadowingRateLimitPerMin,
     perDay: config.shadowingRateLimitPerDay,
@@ -171,9 +184,11 @@ export function createApp(
       const bodyLimit =
         route === "POST /api/shadowing/evaluate"
           ? shadowingBodyLimit
-          : route === "POST /api/feedback"
-            ? 3 * 1024 * 1024
-            : 1024 * 1024;
+          : route === "POST /api/imports/ocr"
+            ? importOcrBodyLimit
+            : route === "POST /api/feedback"
+              ? 3 * 1024 * 1024
+              : 1024 * 1024;
       const body = mutation && route !== "POST /api/account/avatar" ? await readBody(req, bodyLimit) : {};
       switch (route) {
         case "GET /api/admin/daily-cost": {
@@ -462,6 +477,16 @@ export function createApp(
               now,
               snapshot: snapshot(db, userId).snapshot,
               worker: dialogueWorker,
+            });
+          }
+          if (pathname.startsWith("/api/imports")) {
+            return handleImportRoute(req, res, pathname, body, {
+              db,
+              config,
+              userId,
+              now,
+              ocr: importOcr,
+              runner: importRunner,
             });
           }
           throw new HttpError(404,"NOT_FOUND","接口不存在");

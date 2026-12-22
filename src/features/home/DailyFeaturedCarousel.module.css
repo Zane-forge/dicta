@@ -24,6 +24,10 @@
   line-height: 1.25;
 }
 
+.importButton {
+  flex: none;
+}
+
 @media (max-width: 48rem) {
   .section {
     flex: none;

@@ -10,6 +10,8 @@ import { DialoguePracticePage } from "../pages/DialoguePracticePage/DialoguePrac
 import { AdminPage } from "../pages/AdminPage/AdminPage";
 import { DailyPracticePage } from "../pages/DailyPage/DailyPracticePage";
 import { DailyReviewPage } from "../pages/DailyPage/DailyReviewPage";
+import { ImportedPracticePage } from "../pages/ImportedPage/ImportedPracticePage";
+import { ImportedReviewPage } from "../pages/ImportedPage/ImportedReviewPage";
 import { HomePage } from "../pages/HomePage/HomePage";
 import { NotebookPage } from "../pages/NotebookPage/NotebookPage";
 import { PaperPracticePage } from "../pages/PapersPage/PaperPracticePage";
@@ -46,6 +48,9 @@ function AppShell() {
             <Route path="/daily/:day/:exam/:topic" element={<DailyPracticePage />} />
             <Route path="/daily/:day/:exam/:topic/review/:attemptId" element={<DailyReviewPage />} />
             <Route path="/daily/:day/:exam/:topic/review" element={<DailyReviewPage />} />
+            <Route path="/imported/:materialId" element={<ImportedPracticePage />} />
+            <Route path="/imported/:materialId/review/:attemptId" element={<ImportedReviewPage />} />
+            <Route path="/imported/:materialId/review" element={<ImportedReviewPage />} />
             <Route path="/notebook" element={<NotebookPage />} />
             <Route path="/stats" element={<StatsPage />} />
             <Route path="/notebook/practice/:jobId/:partNo" element={<DialoguePracticePage />} />

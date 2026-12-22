@@ -3,7 +3,7 @@ import { Button } from "./Button";
 import { GlassPopover } from "./GlassPopover";
 import styles from "./Modal.module.css";
 
-export type DialogSize = "alert" | "auth" | "legal" | "settings";
+export type DialogSize = "alert" | "auth" | "legal" | "settings" | "import" | "importWide";
 export type DialogLayout = "overlay" | "standalone";
 
 export function DialogFrame({
@@ -38,7 +38,11 @@ export function DialogFrame({
         ? `${styles.stage} ${styles.stageLegal}`
         : size === "settings"
           ? `${styles.stage} ${styles.stageSettings}`
-          : styles.stage;
+          : size === "import"
+            ? `${styles.stage} ${styles.stageImport}`
+            : size === "importWide"
+              ? `${styles.stage} ${styles.stageImportWide}`
+              : styles.stage;
 
   const standalone = layout === "standalone";
   const paneClass = standalone ? `${styles.pane} ${styles.standalonePane}` : styles.pane;

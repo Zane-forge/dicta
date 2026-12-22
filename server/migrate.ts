@@ -110,6 +110,43 @@ export function runMigrations(db: DatabaseSync, policy: PointPolicy = DEFAULT_PO
       CREATE INDEX user_feedback_user_idx ON user_feedback(user_id, created_at DESC);
       INSERT INTO schema_migrations VALUES(6);
     `);
+    if (!db.prepare("SELECT 1 FROM schema_migrations WHERE version=7").get()) db.exec(`
+      CREATE TABLE imported_materials(
+        id TEXT PRIMARY KEY,
+        user_id TEXT NOT NULL REFERENCES users(id),
+        exam TEXT NOT NULL CHECK(exam IN ('cet4','cet6','ielts')),
+        source_type TEXT NOT NULL CHECK(source_type IN ('text','image')),
+        title TEXT NOT NULL,
+        summary TEXT NOT NULL,
+        difficulty TEXT NOT NULL,
+        word_count INTEGER NOT NULL,
+        duration_sec REAL NOT NULL,
+        question_count INTEGER NOT NULL,
+        voice TEXT NOT NULL,
+        accent TEXT NOT NULL,
+        day_key TEXT NOT NULL,
+        created_at INTEGER NOT NULL
+      );
+      CREATE INDEX imported_materials_user_day_idx ON imported_materials(user_id, day_key, created_at DESC);
+      CREATE TABLE import_jobs(
+        id TEXT PRIMARY KEY,
+        user_id TEXT NOT NULL REFERENCES users(id),
+        exam TEXT NOT NULL CHECK(exam IN ('cet4','cet6','ielts')),
+        source_type TEXT NOT NULL CHECK(source_type IN ('text','image')),
+        request_id TEXT NOT NULL,
+        day_key TEXT NOT NULL,
+        word_count INTEGER NOT NULL,
+        status TEXT NOT NULL CHECK(status IN ('queued','generating_audio','generating_questions','completed','failed')),
+        material_id TEXT REFERENCES imported_materials(id),
+        error_code TEXT,
+        error_message TEXT,
+        created_at INTEGER NOT NULL,
+        updated_at INTEGER NOT NULL,
+        UNIQUE(user_id, request_id)
+      );
+      CREATE INDEX import_jobs_user_status_idx ON import_jobs(user_id, status, created_at DESC);
+      INSERT INTO schema_migrations VALUES(7);
+    `);
   });
 }
 if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1])).href) {

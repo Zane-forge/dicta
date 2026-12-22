@@ -28,6 +28,15 @@ export function loadConfig(env: NodeJS.ProcessEnv = process.env) {
     dialogueAudioDir: env.DIALOGUE_AUDIO_DIR?.trim() || join(dirname(dbPath), "dialogue-audio"),
     dialogueContentDir: env.DIALOGUE_CONTENT_DIR?.trim() || "public/content",
     dailyContentDir: env.DAILY_CONTENT_DIR?.trim() || join(dirname(dbPath), "daily"),
+    importMaterialsDir: env.IMPORT_MATERIALS_DIR?.trim() || join(dirname(dbPath), "imports"),
+    importFreeDailyLimit: integer("IMPORT_FREE_DAILY_LIMIT", 1),
+    importMaxImageBytes: integer("IMPORT_MAX_IMAGE_BYTES", 5 * 1024 * 1024),
+    importOcrApiKey: env.IMPORT_OCR_API_KEY?.trim() || env.DASHSCOPE_API_KEY?.trim() || "",
+    importOcrModel: env.IMPORT_OCR_MODEL?.trim() || "qwen-vl-ocr",
+    importOcrBaseUrl:
+      env.IMPORT_OCR_BASE_URL?.trim() ||
+      env.DASHSCOPE_ASR_BASE_URL?.trim() ||
+      "https://dashscope.aliyuncs.com/compatible-mode/v1",
     deepseekApiKey: env.DEEPSEEK_API_KEY?.trim() || "",
     dialogueTtsMode: (env.DIALOGUE_TTS_MODE?.trim() || "hybrid") as "hybrid" | "deepseek_tts" | "kokoro_local",
     kokoroPython: env.KOKORO_PYTHON?.trim() || "experiments/cost-dashboard/data/kokoro-venv/bin/python",

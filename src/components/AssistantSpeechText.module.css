@@ -33,7 +33,7 @@
 
 .caretActive {
   opacity: 0.72;
-  animation: caretBlink 680ms steps(2, start) infinite;
+  animation: caretBlink var(--speech-caret-blink) steps(2, start) infinite;
 }
 
 @keyframes caretBlink {

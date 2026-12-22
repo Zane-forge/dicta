@@ -35,6 +35,7 @@ import { BookProgress } from "../../features/home/BookProgress";
 import { PracticeHistory, type PracticeHistoryItem } from "../../features/home/PracticeHistory";
 import { Sidebar } from "../../features/home/Sidebar";
 import { TodayPlanCard } from "../../features/home/TodayPlanCard";
+import { ImportMaterialModal } from "../../features/imports/ImportMaterialModal";
 import type { PracticePieceEntry } from "../../features/home/PracticePieceRow";
 import { useHomeCatalog } from "../../features/home/useHomeCatalog";
 import {
@@ -94,6 +95,29 @@ export function HomePage() {
   const [dailyState, setDailyState] = useState<PlanDailyState>(() => readPlanDailyState(today));
   const [dailyItems, setDailyItems] = useState<DailyTopicMeta[]>([]);
   const [toast, setToast] = useState<ToastNotice | null>(null);
+  const [importModalOpen, setImportModalOpen] = useState(false);
+  const [pendingImportAfterLogin, setPendingImportAfterLogin] = useState(false);
+
+  useEffect(() => {
+    if (!pendingImportAfterLogin) return;
+    if (auth?.user && auth.activeDialog === null) {
+      setPendingImportAfterLogin(false);
+      setImportModalOpen(true);
+      return;
+    }
+    if (!auth?.user && auth?.activeDialog === null) {
+      setPendingImportAfterLogin(false);
+    }
+  }, [pendingImportAfterLogin, auth?.user, auth?.activeDialog]);
+
+  function handleOpenImportMaterial() {
+    if (!auth?.user) {
+      setPendingImportAfterLogin(true);
+      auth?.openAuthModal();
+      return;
+    }
+    setImportModalOpen(true);
+  }
 
   useEffect(() => {
     const controller = new AbortController();
@@ -277,7 +301,11 @@ export function HomePage() {
             onRestoreTask={handleRestoreTask}
           />
 
-          <DailyFeaturedCarousel topics={dailyTopics} onSelectTopic={handleSelectDailyTopic} />
+          <DailyFeaturedCarousel
+            topics={dailyTopics}
+            onSelectTopic={handleSelectDailyTopic}
+            onImportMaterial={handleOpenImportMaterial}
+          />
           </>
         }
         aside={
@@ -293,6 +321,11 @@ export function HomePage() {
           />
           </>
         }
+      />
+      <ImportMaterialModal
+        open={importModalOpen}
+        exam={exam}
+        onClose={() => setImportModalOpen(false)}
       />
       <Toaster notice={toast} onClose={() => setToast(null)} />
     </FullScreenLayout>
