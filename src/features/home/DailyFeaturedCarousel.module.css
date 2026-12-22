@@ -26,6 +26,13 @@
 
 .importButton {
   flex: none;
+  background: var(--nav-selected) !important;
+  border-color: var(--glass-stroke) !important;
+  box-shadow: none !important;
+}
+
+.importButton:hover {
+  background: color-mix(in srgb, var(--text-primary) 11%, var(--home-surface)) !important;
 }
 
 @media (max-width: 48rem) {
