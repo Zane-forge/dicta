@@ -557,6 +557,7 @@ export function ImportMaterialModal({
             <>
               <Button
                 variant="accent"
+                plain
                 onClick={() => {
                   setActiveJob(null);
                   void handleSubmit();
@@ -564,12 +565,12 @@ export function ImportMaterialModal({
               >
                 {copy.importStageRetry}
               </Button>
-              <Button variant="frost" onClick={() => setActiveJob(null)}>
+              <Button variant="frost" plain onClick={() => setActiveJob(null)}>
                 {copy.importBackToEdit}
               </Button>
             </>
           ) : (
-            <Button variant="frost" onClick={onClose}>
+            <Button variant="frost" plain onClick={onClose}>
               {copy.importClose}
             </Button>
           )}
@@ -628,6 +629,7 @@ export function ImportMaterialModal({
               </div>
               <Button
                 variant="accent"
+                plain
                 disabled={!canSubmit}
                 aria-label={disabledReason ? `${copy.importSubmit}（${disabledReason}）` : copy.importSubmit}
                 onClick={() => void handleSubmit()}

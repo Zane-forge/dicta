@@ -30,6 +30,7 @@ export function DailyFeaturedCarousel({
           <Button
             variant="local"
             size="compact"
+            plain
             icon={<PlusIcon />}
             className={styles.importButton}
             onClick={onImportMaterial}
