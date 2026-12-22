@@ -107,6 +107,88 @@ export interface AdminDailyCostResponse {
   days: AdminDailyCostDayItem[];
 }
 
+export interface AdminDailyApprovalMeta {
+  approvedAt: string;
+  approvedBy: "human" | "deepseek";
+  operator?: string;
+}
+
+export interface AdminDailyAiReviewItem {
+  exam: "cet4" | "cet6" | "ielts";
+  topic: "campus" | "tech" | "culture" | "nature";
+  title: string;
+  verdict: "pass" | "warn" | "fail";
+  issues: string[];
+  note: string;
+}
+
+export interface AdminDailyAiReviewReport {
+  day: string;
+  reviewedAt: string;
+  model: string;
+  overallVerdict: "pass" | "fail";
+  autoApproved: boolean;
+  summary: string;
+  items: AdminDailyAiReviewItem[];
+}
+
+export interface AdminDailyEditionSummary {
+  day: string;
+  completedSlots: number;
+  expectedSlots: number;
+  approved: boolean;
+  approval: AdminDailyApprovalMeta | null;
+  aiReview: {
+    reviewedAt: string;
+    overallVerdict: "pass" | "fail";
+    autoApproved: boolean;
+    failCount: number;
+    warnCount: number;
+    summary: string;
+  } | null;
+  notifiedAt: string | null;
+}
+
+export interface AdminDailyMaterialDetail {
+  day: string;
+  exam: "cet4" | "cet6" | "ielts";
+  topic: "campus" | "tech" | "culture" | "nature";
+  title: string;
+  summary: string;
+  difficulty: string;
+  durationSec: number;
+  status: string;
+  audioUrl: string;
+  sentences: Array<{ index: number; text: string; start: number; end: number }>;
+  questions: Array<{
+    stem: string;
+    options: string[];
+    answer: number;
+    evidenceIndex: number;
+    phrase: string;
+    explanation: string;
+  }>;
+}
+
+export interface AdminDailyEditionDetail {
+  day: string;
+  completedSlots: number;
+  expectedSlots: number;
+  approved: boolean;
+  approval: AdminDailyApprovalMeta | null;
+  aiReview: AdminDailyAiReviewReport | null;
+  notifiedAt: string | null;
+  items: AdminDailyMaterialDetail[];
+}
+
+export interface ApproveDailyEditionResponse {
+  day: string;
+  approved: true;
+  alreadyApproved: boolean;
+  approvedCount: number;
+  approval: AdminDailyApprovalMeta;
+}
+
 const ADMIN_TOKEN_STORAGE_KEY = "dicta_admin_token";
 const CSRF_HEADER = "X-Dicta-Requested-With";
 
@@ -256,5 +338,40 @@ export function fetchAdminDailyCost(
     `/api/admin/daily-cost?days=${encodeURIComponent(String(days))}`,
     token,
     { method: "GET", signal },
+  );
+}
+
+export function fetchAdminDailyEditions(
+  token: string,
+  limit: number = 14,
+  signal?: AbortSignal,
+): Promise<{ editions: AdminDailyEditionSummary[] }> {
+  return requestAdminJson<{ editions: AdminDailyEditionSummary[] }>(
+    `/api/admin/daily/editions?limit=${encodeURIComponent(String(limit))}`,
+    token,
+    { method: "GET", signal },
+  );
+}
+
+export function fetchAdminDailyEditionDetail(
+  token: string,
+  day: string,
+  signal?: AbortSignal,
+): Promise<AdminDailyEditionDetail> {
+  return requestAdminJson<AdminDailyEditionDetail>(
+    `/api/admin/daily/${encodeURIComponent(day)}`,
+    token,
+    { method: "GET", signal },
+  );
+}
+
+export function approveAdminDailyEdition(
+  token: string,
+  day: string,
+): Promise<ApproveDailyEditionResponse> {
+  return requestAdminJson<ApproveDailyEditionResponse>(
+    `/api/admin/daily/${encodeURIComponent(day)}/approve`,
+    token,
+    { method: "POST", body: { approvedBy: "human" } },
   );
 }

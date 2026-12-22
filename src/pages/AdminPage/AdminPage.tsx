@@ -14,9 +14,27 @@ import {
   type AdminFeedbackSummary,
 } from "../../lib/admin/api";
 import { ApiError, type FeedbackCategory } from "../../lib/auth/types";
+import { DailyReviewPanel } from "./DailyReviewPanel";
 import styles from "./AdminPage.module.css";
 
-type AdminModule = "feedback" | "daily-cost";
+type AdminModule = "feedback" | "daily-review" | "daily-cost";
+
+function readInitialAdminQuery(): { tab: AdminModule; day?: string } {
+  try {
+    const hash = window.location.hash || "";
+    const qIdx = hash.indexOf("?");
+    const searchStr = qIdx >= 0 ? hash.slice(qIdx + 1) : window.location.search.slice(1);
+    const params = new URLSearchParams(searchStr);
+    const rawTab = params.get("tab");
+    const day = params.get("day") ?? undefined;
+    if (rawTab === "daily-review" || rawTab === "daily-cost" || rawTab === "feedback") {
+      return { tab: rawTab, day };
+    }
+    return { tab: "feedback", day };
+  } catch {
+    return { tab: "feedback" };
+  }
+}
 
 const STATUS_OPTIONS: readonly { value: AdminFeedbackStatusFilter; label: string }[] = [
   { value: "all", label: "全部状态" },
@@ -76,7 +94,9 @@ export function AdminPage() {
   const [authError, setAuthError] = useState<string | null>(null);
   const [checkingAuth, setCheckingAuth] = useState(false);
 
-  const [activeModule, setActiveModule] = useState<AdminModule>("feedback");
+  const initialQuery = readInitialAdminQuery();
+  const [activeModule, setActiveModule] = useState<AdminModule>(initialQuery.tab);
+  const [dailyReviewRefresh, setDailyReviewRefresh] = useState(0);
   const [statusFilter, setStatusFilter] = useState<AdminFeedbackStatusFilter>("all");
   const [categoryFilter, setCategoryFilter] = useState<AdminFeedbackCategoryFilter>("all");
 
@@ -415,6 +435,13 @@ export function AdminPage() {
               </button>
               <button
                 type="button"
+                className={`${styles.moduleTab} ${activeModule === "daily-review" ? styles.moduleTabActive : ""}`}
+                onClick={() => setActiveModule("daily-review")}
+              >
+                每日素材审核
+              </button>
+              <button
+                type="button"
                 className={`${styles.moduleTab} ${activeModule === "daily-cost" ? styles.moduleTabActive : ""}`}
                 onClick={() => setActiveModule("daily-cost")}
               >
@@ -426,16 +453,20 @@ export function AdminPage() {
             <button
               type="button"
               className={styles.btn}
-              disabled={activeModule === "feedback" ? loading : costLoading}
+              disabled={activeModule === "feedback" ? loading : activeModule === "daily-cost" ? costLoading : false}
               onClick={() => {
                 if (activeModule === "feedback") {
                   void loadList(token, { append: false });
+                } else if (activeModule === "daily-review") {
+                  setDailyReviewRefresh((n) => n + 1);
                 } else {
                   void loadDailyCost(token);
                 }
               }}
             >
-              {(activeModule === "feedback" ? loading : costLoading) ? "刷新中…" : "刷新"}
+              {(activeModule === "feedback" ? loading : activeModule === "daily-cost" ? costLoading : false)
+                ? "刷新中…"
+                : "刷新"}
             </button>
             <button type="button" className={styles.btn} onClick={() => logout()}>
               退出
@@ -443,7 +474,14 @@ export function AdminPage() {
           </div>
         </header>
 
-        {activeModule === "daily-cost" ? (
+        {activeModule === "daily-review" ? (
+          <DailyReviewPanel
+            token={token}
+            initialDay={initialQuery.day}
+            refreshSignal={dailyReviewRefresh}
+            onUnauthorized={(msg) => logout(msg)}
+          />
+        ) : activeModule === "daily-cost" ? (
           <>
             <section className={styles.summaryGrid} aria-label="每日精选成本概览">
               <div className={styles.summaryCard}>

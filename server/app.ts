@@ -11,7 +11,13 @@ import { immediate } from "./db.ts";
 import { HttpError } from "./errors.ts";
 import { adoptFeedback, dismissFeedback, getFeedback, listFeedback, readFeedbackImage, FeedbackRateLimiter, submitFeedback, verifyFeedbackAdminToken } from "./feedback.ts";
 import { notifyNewFeedback, type FeedbackNotifier } from "./notify/feishu.ts";
-import { createFeishuAppNotifier, syncFeishuFeedbackCard } from "./notify/feishuApp.ts";
+import {
+  createFeishuAppNotifier,
+  notifyDailyAiReviewResult,
+  notifyDailyEditionReady,
+  syncFeishuDailyApprovalCard,
+  syncFeishuFeedbackCard,
+} from "./notify/feishuApp.ts";
 import { getPointsOverview, recordCheckInAndAwardPoints } from "./points.ts";
 import { handleDialogueRoute } from "./dialogue/routes.ts";
 import type { DialogueWorker } from "./dialogue/queue.ts";
@@ -20,6 +26,11 @@ import { ShadowingRateLimiter } from "./shadowing/rateLimit.ts";
 import { getShadowingStatus, handleShadowingRoute } from "./shadowing/routes.ts";
 import type { Config } from "./config.ts";
 import { getDailyMaterialDetail, getTodayDailyList, readDailyAudio } from "./daily.ts";
+import {
+  approveDailyEdition,
+  getAdminDailyEditionDetail,
+  listAdminDailyEditions,
+} from "./dailyAdmin.ts";
 import { summarizeDailyCosts } from "./dailyCost.ts";
 import type { SmsGateway } from "./sms/pnvs.ts";
 
@@ -156,7 +167,7 @@ export function createApp(
           throw new HttpError(401, "UNAUTHORIZED", "管理令牌无效");
         }
       }
-      if (mutation && !["POST /api/admin/feedback/adopt", "POST /api/admin/feedback/dismiss"].includes(route)) csrf(req,config);
+      if (mutation && !req.url?.startsWith("/api/admin/")) csrf(req,config);
       const bodyLimit =
         route === "POST /api/shadowing/evaluate"
           ? shadowingBodyLimit
@@ -171,6 +182,12 @@ export function createApp(
           const days = daysParam ? Number(daysParam) : 30;
           return summarizeDailyCosts(config.dailyContentDir, { days });
         }
+        case "GET /api/admin/daily/editions": {
+          const params = new URL(req.url!, "http://localhost").searchParams;
+          const limitParam = params.get("limit");
+          const limit = limitParam ? Number(limitParam) : 14;
+          return listAdminDailyEditions(config.dailyContentDir, limit);
+        }
         case "GET /api/admin/feedback":
           return listFeedback(db, new URL(req.url!, "http://localhost").searchParams, clock(), config.pointsPolicy);
         case "POST /api/admin/feedback/adopt": {
@@ -183,6 +200,35 @@ export function createApp(
           void syncFeishuFeedbackCard(db, config, result.id);
           return result;
         }
+      }
+      const adminDailyDetailRoute = /^GET \/api\/admin\/daily\/([^/]+)$/.exec(route);
+      if (adminDailyDetailRoute) {
+        return getAdminDailyEditionDetail(config.dailyContentDir, adminDailyDetailRoute[1]);
+      }
+      const adminDailyApproveRoute = /^POST \/api\/admin\/daily\/([^/]+)\/approve$/.exec(route);
+      if (adminDailyApproveRoute) {
+        const approvedBy = body.approvedBy === "deepseek" ? "deepseek" : "human";
+        const operator = typeof body.operator === "string" ? body.operator : undefined;
+        const result = approveDailyEdition(config.dailyContentDir, adminDailyApproveRoute[1], {
+          approvedBy,
+          operator,
+          now: clock(),
+        });
+        void syncFeishuDailyApprovalCard(config, result.day);
+        return result;
+      }
+      const adminDailyNotifyRoute = /^POST \/api\/admin\/daily\/([^/]+)\/notify$/.exec(route);
+      if (adminDailyNotifyRoute) {
+        return notifyDailyEditionReady(config, adminDailyNotifyRoute[1], {
+          force: body.force === true,
+          now: clock(),
+        });
+      }
+      const adminDailyAiNotifyRoute = /^POST \/api\/admin\/daily\/([^/]+)\/notify-ai-review$/.exec(route);
+      if (adminDailyAiNotifyRoute) {
+        return notifyDailyAiReviewResult(config, adminDailyAiNotifyRoute[1], {
+          now: clock(),
+        });
       }
       const dailyAudioRoute = /^GET \/api\/daily\/([^/]+)\/([^/]+)\/([^/]+)\/audio$/.exec(route);
       if (dailyAudioRoute) {

@@ -12,6 +12,7 @@ from contextlib import contextmanager
 from datetime import date, datetime, timedelta
 from pathlib import Path
 from types import SimpleNamespace
+from urllib.request import Request, urlopen
 from zoneinfo import ZoneInfo
 
 from content import EXAMS, TOPICS, generate_questions, quiz_ok, write_passage
@@ -444,7 +445,39 @@ def main():
             failures.append(f"{exam}-{topic}")
     if failures:
         raise SystemExit("Failed topics: " + ", ".join(failures))
+    if not args.exam and not args.topic:
+        notify_api_if_complete(folder)
     print(folder)
+
+
+def notify_api_if_complete(folder):
+    completed = sum(
+        1
+        for exam, topic in slots()
+        if (folder / f"{exam}-{topic}" / "material.json").is_file()
+        and (folder / f"{exam}-{topic}" / "audio.mp3").is_file()
+    )
+    if completed < len(EXAMS) * len(TOPICS):
+        return
+    token = os.getenv("FEEDBACK_ADMIN_TOKEN", "").strip()
+    api_base = (os.getenv("DAILY_API_BASE_URL") or "http://127.0.0.1:3001").rstrip("/")
+    if not token:
+        return
+    try:
+        req = Request(
+            f"{api_base}/api/admin/daily/{folder.name}/notify",
+            data=json.dumps({}).encode("utf-8"),
+            headers={
+                "Authorization": f"Bearer {token}",
+                "Content-Type": "application/json",
+            },
+            method="POST",
+        )
+        with urlopen(req, timeout=20) as resp:
+            res = json.load(resp)
+            print(f"Feishu notify ({folder.name}): {res}", flush=True)
+    except Exception as exc:
+        print(f"Feishu notify failed ({folder.name}): {exc}", file=sys.stderr, flush=True)
 
 
 if __name__ == "__main__":

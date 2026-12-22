@@ -1,0 +1,301 @@
+.panel {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.9rem 1rem;
+  border-radius: 0.85rem;
+  background: var(--home-surface);
+  border: 1px solid var(--home-divider);
+}
+
+.dayPicker {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.label {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.select {
+  font: inherit;
+  font-size: 0.9rem;
+  padding: 0.45rem 0.75rem;
+  border-radius: 0.55rem;
+  border: 1px solid var(--home-divider);
+  background: var(--bg-page);
+  color: var(--text-primary);
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.approveBtn {
+  font: inherit;
+  font-size: 0.875rem;
+  font-weight: 600;
+  padding: 0.52rem 1rem;
+  border-radius: 0.6rem;
+  border: 0;
+  background: var(--btn-accent-fill);
+  color: var(--btn-accent-text);
+  cursor: pointer;
+}
+
+.approveBtn:disabled {
+  opacity: 0.48;
+  cursor: not-allowed;
+}
+
+.badgeApproved {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--status-correct);
+  background: var(--status-correct-soft);
+  padding: 0.4rem 0.8rem;
+  border-radius: 999px;
+}
+
+.noticeBanner {
+  margin: 0;
+  padding: 0.7rem 0.95rem;
+  border-radius: 0.65rem;
+  background: var(--status-correct-soft);
+  color: var(--status-correct);
+  font-size: 0.875rem;
+}
+
+.errorBanner {
+  margin: 0;
+  padding: 0.7rem 0.95rem;
+  border-radius: 0.65rem;
+  background: var(--status-wrong-soft);
+  color: var(--status-wrong);
+  font-size: 0.875rem;
+}
+
+.aiBanner {
+  padding: 0.85rem 1rem;
+  border-radius: 0.75rem;
+  font-size: 0.875rem;
+}
+
+.aiBanner p {
+  margin: 0.35rem 0 0;
+}
+
+.aiBannerPass {
+  background: var(--status-correct-soft);
+  color: var(--status-correct);
+}
+
+.aiBannerFail {
+  background: var(--status-wrong-soft);
+  color: var(--status-wrong);
+}
+
+.examTabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.examTab {
+  font: inherit;
+  font-size: 0.875rem;
+  padding: 0.45rem 0.9rem;
+  border-radius: 999px;
+  border: 1px solid var(--home-divider);
+  background: var(--home-surface);
+  color: var(--text-secondary);
+  cursor: pointer;
+}
+
+.examTabActive {
+  background: var(--btn-accent-fill);
+  color: var(--btn-accent-text);
+  border-color: transparent;
+}
+
+.cards {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding: 1rem 1.15rem;
+  border-radius: 0.9rem;
+  background: var(--home-surface);
+  border: 1px solid var(--home-divider);
+}
+
+.cardHead {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.6rem;
+}
+
+.cardTitleGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  min-width: 0;
+}
+
+.topicTag {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.cardTitle {
+  margin: 0;
+  font-size: 1.02rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.metaText {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.cardRight {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.expandBtn {
+  font: inherit;
+  font-size: 0.82rem;
+  padding: 0.4rem 0.75rem;
+  border-radius: 0.55rem;
+  border: 1px solid var(--home-divider);
+  background: transparent;
+  color: var(--text-primary);
+  cursor: pointer;
+}
+
+.audio {
+  width: 100%;
+  height: 2.35rem;
+}
+
+.aiTagPass,
+.aiTagWarn,
+.aiTagFail {
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 0.2rem 0.55rem;
+  border-radius: 999px;
+}
+
+.aiTagPass {
+  background: var(--status-correct-soft);
+  color: var(--status-correct);
+}
+
+.aiTagWarn {
+  background: var(--status-warn-soft);
+  color: var(--status-warn);
+}
+
+.aiTagFail {
+  background: var(--status-wrong-soft);
+  color: var(--status-wrong);
+}
+
+.aiItemNote {
+  margin: 0;
+  font-size: 0.84rem;
+  color: var(--text-secondary);
+}
+
+.expanded {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--home-divider);
+}
+
+.block h4 {
+  margin: 0 0 0.5rem;
+  font-size: 0.9rem;
+  color: var(--text-primary);
+}
+
+.questionList {
+  margin: 0;
+  padding-left: 1.15rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.questionItem {
+  font-size: 0.88rem;
+  color: var(--text-primary);
+}
+
+.stem {
+  margin: 0 0 0.35rem;
+}
+
+.optionList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.optionItem {
+  color: var(--text-secondary);
+}
+
+.optionCorrect {
+  color: var(--status-correct);
+  font-weight: 600;
+}
+
+.explanation {
+  margin: 0.35rem 0 0;
+  font-size: 0.82rem;
+  color: var(--text-muted);
+}
+
+.transcript {
+  margin: 0;
+  font-size: 0.88rem;
+  line-height: 1.65;
+  color: var(--text-secondary);
+}
+
+.empty {
+  padding: 2.5rem 1rem;
+  text-align: center;
+  color: var(--text-muted);
+}
