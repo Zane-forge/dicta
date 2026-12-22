@@ -26,10 +26,10 @@ import { getLearningStorage } from "../../lib/sync/scopedStorage";
 import { useOptionalLearningSettings } from "../../features/settings/LearningSettingsProvider";
 import { HeaderAppearanceActions } from "../../features/home/AppearanceToggle";
 import {
-  DAILY_FEATURED_TOPICS,
   DailyFeaturedCarousel,
-  type DailyFeaturedTopic,
+  type DailyFeaturedCardItem,
 } from "../../features/home/DailyFeaturedCarousel";
+import { buildDailyFeaturedItems } from "../../features/home/dailyFeaturedData";
 import { DailyRadio } from "../../features/home/DailyRadio";
 import { BookProgress } from "../../features/home/BookProgress";
 import { PracticeHistory, type PracticeHistoryItem } from "../../features/home/PracticeHistory";
@@ -106,18 +106,10 @@ export function HomePage() {
     return () => controller.abort();
   }, [exam]);
 
-  const dailyTopics = useMemo<readonly DailyFeaturedTopic[]>(() => {
-    const byTopic = new Map(dailyItems.map((item) => [item.topic, item]));
-    return DAILY_FEATURED_TOPICS.map((base) => {
-      const live = byTopic.get(base.id);
-      if (!live) return base;
-      return {
-        ...base,
-        day: live.day,
-        summary: live.summary || live.title || base.summary,
-      };
-    });
-  }, [dailyItems]);
+  const dailyTopics = useMemo<readonly DailyFeaturedCardItem[]>(
+    () => buildDailyFeaturedItems(dailyItems),
+    [dailyItems],
+  );
 
   const notebook = useMemo(() => {
     void dataVersion;
@@ -206,7 +198,7 @@ export function HomePage() {
     });
   }
 
-  function handleSelectDailyTopic(topic: DailyFeaturedTopic) {
+  function handleSelectDailyTopic(topic: DailyFeaturedCardItem) {
     if (topic.day) {
       navigate(`/daily/${topic.day}/${exam}/${topic.id}`);
       return;

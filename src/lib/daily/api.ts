@@ -18,6 +18,7 @@ export interface DailyTopicMeta {
   summary: string;
   difficulty: string;
   durationSec: number;
+  questionCount?: number;
   status: string;
 }
 

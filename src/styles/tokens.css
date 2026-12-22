@@ -627,15 +627,20 @@ html[data-theme="dark"] {
   --carousel-dot-active-width: 1.125rem;
   --daily-section-gap: var(--home-practice-gap);
   --daily-section-title-size: clamp(1.08rem, 1.4vw, 1.28rem);
-  --daily-card-min-height: clamp(10.5rem, 22vh, 15.5rem);
-  --daily-card-min-height-compact: 9.5rem;
-  --daily-card-pad-y: clamp(1.35rem, 3vh, 2.25rem);
-  --daily-card-pad-x: clamp(1.45rem, 2.8vw, 2.25rem);
-  --daily-card-pad-y-compact: 1.125rem;
-  --daily-card-pad-x-compact: 1.25rem;
-  --daily-card-content-gap: clamp(0.65rem, 1.4vh, 1rem);
-  --daily-card-title-size: clamp(1.35rem, 2.3vw, 1.95rem);
-  --daily-card-summary-size: clamp(0.88rem, 1.05vw, 1rem);
+  --daily-card-min-height: clamp(10.625rem, 22vh, 15.5rem);
+  --daily-card-min-height-compact: 9.75rem;
+  --daily-card-pad-y: clamp(1rem, 2.4vh, 1.5rem);
+  --daily-card-pad-x: clamp(1rem, 4.2cqi, 1.8rem);
+  --daily-card-icon-size: clamp(2.25rem, 8cqi, 3rem);
+  --daily-card-heading-gap: clamp(0.375rem, 1.5cqi, 0.625rem);
+  --daily-card-topic-size: clamp(1.25rem, 4.35cqi, 1.625rem);
+  --daily-card-article-size: clamp(0.93rem, 2.88cqi, 1.0625rem);
+  --daily-card-article-gap: clamp(0.45rem, 1.7cqi, 0.625rem);
+  --daily-card-meta-size: clamp(0.75rem, 2.1cqi, 0.8125rem);
+  --daily-card-meta-gap: clamp(0.75rem, 2.8cqi, 1rem);
+  --daily-card-meta-rule-width: clamp(1.4rem, 6.25cqi, 2.25rem);
+  --daily-card-title-color: color-mix(in srgb, var(--text-primary) 80%, var(--text-secondary));
+  --daily-card-meta-color: color-mix(in srgb, var(--text-primary) 32%, var(--text-secondary));
 }
 
 /* 用户可选开源字体覆写（英文字体与中文字体独立生效）。 */
