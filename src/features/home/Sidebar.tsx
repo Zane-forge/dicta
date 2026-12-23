@@ -10,7 +10,7 @@ import { copy } from "../../copy";
 import type { ExamId } from "../../lib/exam";
 import type { VisualMode } from "../../lib/visualMode";
 import { AccountEntry } from "../auth/AccountEntry";
-import { BookIcon, ChartIcon, HeadphonesIcon, PaperIcon } from "./icons";
+import { BookIcon, ChartIcon, HeadphonesIcon, HomeIcon, PaperIcon } from "./icons";
 import styles from "./Sidebar.module.css";
 
 const EXAM_OPTIONS: readonly GlassTabOption<ExamId>[] = [
@@ -29,7 +29,7 @@ function richLabel(): ReactNode {
 }
 
 export function Sidebar({ current = "home", navigation, accountEntry }: {
-  current?: "home" | "papers" | "notebook" | "stats";
+  current?: "home" | "intensive" | "papers" | "notebook" | "stats";
   navigation?: ReactNode;
   accountEntry?: ReactNode;
 }) {
@@ -78,13 +78,25 @@ export function Sidebar({ current = "home", navigation, accountEntry }: {
               variant="nav"
               selected={current === "home"}
               className={styles.navItem}
-              icon={<HeadphonesIcon />}
+              icon={<HomeIcon />}
               iconPosition="start"
               aria-current={current === "home" ? "page" : undefined}
               aria-label={copy.navHome}
               onClick={() => navigate("/")}
             >
               {copy.navHome}
+            </Button>
+            <Button
+              variant="nav"
+              selected={current === "intensive"}
+              className={styles.navItem}
+              icon={<HeadphonesIcon />}
+              iconPosition="start"
+              aria-current={current === "intensive" ? "page" : undefined}
+              aria-label={copy.navIntensive}
+              onClick={() => navigate("/intensive")}
+            >
+              {copy.navIntensive}
             </Button>
             <Button
               variant="nav"

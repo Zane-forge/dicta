@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import { useNavigate } from "react-router-dom";
+import { useLocation, useNavigate } from "react-router-dom";
 import { useOptionalAuthSync } from "../../components/AuthSyncProvider";
 import { Button } from "../../components/Button";
 import { GlassThinkingOrbs } from "../../components/GlassThinkingOrbs";
@@ -39,6 +39,8 @@ export function ShadowingSession({
   section: Section;
 }) {
   const navigate = useNavigate();
+  const location = useLocation();
+  const backTarget = (location.state as { backTo?: string } | null)?.backTo ?? "/";
   const auth = useOptionalAuthSync();
   const sectionKey = `${bookId}:${section.id}`;
   const sentences = section.sentences;
@@ -202,7 +204,7 @@ export function ShadowingSession({
     <div className={styles.shell}>
       <header className={styles.top}>
         <h1 className={styles.heading}>
-          <Button variant="nav" onClick={() => navigate("/")}>
+          <Button variant="nav" onClick={() => navigate(backTarget)}>
             {`← ${bookTitle} · ${formatSectionHeadingForBook({ bookId }, section.test, section.section)} · 跟读`}
           </Button>
         </h1>
@@ -301,7 +303,7 @@ export function ShadowingSession({
           <Button
             variant="nav"
             onClick={() => {
-              if (isLast) navigate("/");
+              if (isLast) navigate(backTarget);
               else setIndex((i) => Math.min(sentences.length - 1, i + 1));
             }}
           >

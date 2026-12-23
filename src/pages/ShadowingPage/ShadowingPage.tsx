@@ -1,4 +1,4 @@
-import { useNavigate, useParams } from "react-router-dom";
+import { useLocation, useNavigate, useParams } from "react-router-dom";
 import { useOptionalAuthSync } from "../../components/AuthSyncProvider";
 import { Button } from "../../components/Button";
 import { FullScreenLayout } from "../../components/FullScreenLayout";
@@ -14,6 +14,8 @@ export function ShadowingPage() {
   const { bookId: routeBookId, sectionId } = useParams();
   const bookId = routeBookId ?? DEFAULT_BOOK_ID;
   const navigate = useNavigate();
+  const location = useLocation();
+  const backTarget = (location.state as { backTo?: string } | null)?.backTo ?? "/";
   const auth = useOptionalAuthSync();
   const scopeKey = auth?.scopeKey ?? "guest";
   const source = useSectionSource(bookId, sectionId, scopeKey);
@@ -25,7 +27,7 @@ export function ShadowingPage() {
       <ReservedRouteGuard
         paperSetId={paperSetId}
         bookTitle={source.status === "ready" ? source.bookTitle : undefined}
-        fallbackPath="/"
+        fallbackPath={backTarget}
       >
         {source.status === "ready" ? (
           <ShadowingSession
@@ -39,7 +41,7 @@ export function ShadowingPage() {
             {source.status === "error" ? (
               <>
                 <p className={styles.message}>{copy.contentLoadFailed}</p>
-                <Button variant="nav" onClick={() => navigate("/")}>
+                <Button variant="nav" onClick={() => navigate(backTarget)}>
                   {copy.backHome}
                 </Button>
               </>

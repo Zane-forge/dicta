@@ -1,3 +1,4 @@
+import { lazy, Suspense } from "react";
 import { HashRouter, Route, Routes } from "react-router-dom";
 import { AuthSyncProvider, useAuthSync } from "../components/AuthSyncProvider";
 import { ExamProvider } from "../components/ExamProvider";
@@ -13,6 +14,7 @@ import { DailyReviewPage } from "../pages/DailyPage/DailyReviewPage";
 import { ImportedPracticePage } from "../pages/ImportedPage/ImportedPracticePage";
 import { ImportedReviewPage } from "../pages/ImportedPage/ImportedReviewPage";
 import { HomePage } from "../pages/HomePage/HomePage";
+import { IntensivePage } from "../pages/IntensivePage/IntensivePage";
 import { NotebookPage } from "../pages/NotebookPage/NotebookPage";
 import { PaperPracticePage } from "../pages/PapersPage/PaperPracticePage";
 import { PaperReviewPage } from "../pages/PapersPage/PaperReviewPage";
@@ -21,6 +23,8 @@ import { PracticePage } from "../pages/PracticePage/PracticePage";
 import { ResultPage } from "../pages/ResultPage/ResultPage";
 import { ShadowingPage } from "../pages/ShadowingPage/ShadowingPage";
 import { StatsPage } from "../pages/StatsPage/StatsPage";
+
+const ReviewSample = lazy(() => import("../features/reviewSample/ReviewSample"));
 
 function AppShell() {
   const { authReady, activeDialog } = useAuthSync();
@@ -40,7 +44,9 @@ function AppShell() {
       >
         <HashRouter>
           <Routes>
+            <Route path="/review-sample" element={<Suspense fallback={null}><ReviewSample /></Suspense>} />
             <Route path="/" element={<HomePage />} />
+            <Route path="/intensive" element={<IntensivePage />} />
             <Route path="/papers" element={<PapersPage />} />
             <Route path="/papers/:groupId" element={<PaperPracticePage />} />
             <Route path="/papers/:groupId/review/:attemptId" element={<PaperReviewPage />} />

@@ -6,6 +6,7 @@ export const copy = {
   brandNameEn: "Listening & Dictation",
   navLabel: "主导航",
   navHome: "首页",
+  navIntensive: "逐句精听",
   navPapers: "真题练习",
   navMistakes: "错题本",
   navStats: "统计",

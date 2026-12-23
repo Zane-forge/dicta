@@ -38,18 +38,21 @@ export function PracticeSession({
 }) {
   const navigate = useNavigate();
   const location = useLocation();
-  const routeState = (location.state as { returnTo?: string; returnLabel?: string } | null) ?? null;
+  const routeState = (location.state as { returnTo?: string; returnLabel?: string; backTo?: string } | null) ?? null;
+  const backTarget = routeState?.returnTo ?? routeState?.backTo ?? "/";
   const finish = useCallback(() => {
     if (routeState?.returnTo) {
       navigate(routeState.returnTo);
       return;
     }
     if (mode === "blind") {
-      navigate("/");
+      navigate(routeState?.backTo ?? "/");
       return;
     }
-    navigate(`/result/${bookId}/${section.id}`);
-  }, [navigate, mode, bookId, section.id, routeState?.returnTo]);
+    navigate(`/result/${bookId}/${section.id}`, {
+      state: routeState?.backTo ? { backTo: routeState.backTo } : undefined,
+    });
+  }, [navigate, mode, bookId, section.id, routeState?.returnTo, routeState?.backTo]);
   const practice = usePractice(bookId, section, store, mode, finish, initialSentenceIndex);
   const view = practice.view;
   const notebook = usePracticeNotebook(bookId, section, view, mode);
@@ -76,7 +79,7 @@ export function PracticeSession({
     <div className={styles.shell}>
       <header className={styles.top}>
         <h1 className={styles.heading}>
-          <Button variant="nav" onClick={() => navigate(routeState?.returnTo ?? "/")}>
+          <Button variant="nav" onClick={() => navigate(backTarget)}>
             {routeState?.returnTo
               ? `← ${routeState.returnLabel ?? copy.practiceReturnToPaper}`
               : `← ${bookTitle} · ${formatSectionHeadingForBook({ bookId }, section.test, section.section)}`}

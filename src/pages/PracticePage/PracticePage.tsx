@@ -1,4 +1,4 @@
-import { useNavigate, useParams, useSearchParams } from "react-router-dom";
+import { useLocation, useNavigate, useParams, useSearchParams } from "react-router-dom";
 import { useOptionalAuthSync } from "../../components/AuthSyncProvider";
 import { Button } from "../../components/Button";
 import { FullScreenLayout } from "../../components/FullScreenLayout";
@@ -18,6 +18,10 @@ export function PracticePage() {
   const bookId = routeBookId ?? DEFAULT_BOOK_ID;
   const [params] = useSearchParams();
   const navigate = useNavigate();
+  const location = useLocation();
+  const backTarget = (location.state as { returnTo?: string; backTo?: string } | null)?.returnTo
+    ?? (location.state as { backTo?: string } | null)?.backTo
+    ?? "/";
   const requested = params.get("mode");
   const mode: PracticeMode = requested === "retry" || requested === "blind" ? requested : "normal";
   const sentenceParam = params.get("sentence");
@@ -36,7 +40,7 @@ export function PracticePage() {
       <ReservedRouteGuard
         paperSetId={paperSetId}
         bookTitle={source.status === "ready" ? source.bookTitle : undefined}
-        fallbackPath="/"
+        fallbackPath={backTarget}
       >
         {source.status === "ready" ? (
           <PracticeSession
@@ -54,7 +58,7 @@ export function PracticePage() {
             {source.status === "error" ? (
               <>
                 <p className={styles.message}>{copy.contentLoadFailed}</p>
-                <Button variant="nav" onClick={() => navigate("/")}>
+                <Button variant="nav" onClick={() => navigate(backTarget)}>
                   {copy.backHome}
                 </Button>
               </>

@@ -1,4 +1,4 @@
-import { useNavigate, useParams } from "react-router-dom";
+import { useLocation, useNavigate, useParams } from "react-router-dom";
 import { useOptionalAuthSync } from "../../components/AuthSyncProvider";
 import { Button } from "../../components/Button";
 import { FullScreenLayout } from "../../components/FullScreenLayout";
@@ -12,6 +12,8 @@ export function ResultPage() {
   const { bookId: routeBookId, sectionId } = useParams();
   const bookId = routeBookId ?? DEFAULT_BOOK_ID;
   const navigate = useNavigate();
+  const location = useLocation();
+  const backTarget = (location.state as { backTo?: string } | null)?.backTo ?? "/";
   const auth = useOptionalAuthSync();
   const syncKey = `${auth?.scopeKey ?? "guest"}:${auth?.dataVersion ?? 0}`;
   const source = useSectionSource(bookId, sectionId, syncKey);
@@ -31,7 +33,7 @@ export function ResultPage() {
           {source.status === "error" ? (
             <>
               <p className={styles.message}>{copy.contentLoadFailed}</p>
-              <Button variant="nav" onClick={() => navigate("/")}>
+              <Button variant="nav" onClick={() => navigate(backTarget)}>
                 {copy.backHome}
               </Button>
             </>

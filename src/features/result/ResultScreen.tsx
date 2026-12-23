@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { useNavigate } from "react-router-dom";
+import { useLocation, useNavigate } from "react-router-dom";
 import { Button } from "../../components/Button";
 import { GlassPopover } from "../../components/GlassPopover";
 import { Modal } from "../../components/Modal";
@@ -59,6 +59,10 @@ export function ResultScreen({
   onRetryAll?: () => void;
 }) {
   const navigate = useNavigate();
+  const location = useLocation();
+  const backTo = (location.state as { backTo?: string } | null)?.backTo;
+  const backTarget = backTo ?? "/";
+  const navState = backTo ? { backTo } : undefined;
   const progressKey = sectionProgressKey(bookId, section.id);
   const scored = summarize(section, store.sections[progressKey] ?? emptySectionProgress());
   const playback = useClipPlayback();
@@ -94,14 +98,14 @@ export function ResultScreen({
     saveNotebook(notePracticeReset(notebook, bookId, section.id), storage);
     saveProgress(withoutSection(base, progressKey), storage);
     setConfirming(false);
-    navigate(`/practice/${bookId}/${section.id}`);
+    navigate(`/practice/${bookId}/${section.id}`, { state: navState });
   }
 
   return (
     <div className={styles.shell}>
       <header className={styles.top}>
         <h1 className={styles.heading}>
-          <Button variant="nav" onClick={onBack ?? (() => navigate("/"))}>
+          <Button variant="nav" onClick={onBack ?? (() => navigate(backTarget))}>
             {onBack
               ? `← ${backLabel ?? bookTitle}`
               : `← ${bookTitle} · ${formatSectionHeadingForBook({ bookId }, section.test, section.section)}`}
@@ -154,7 +158,7 @@ export function ResultScreen({
             variant="nav"
             onClick={() => {
               if (onRetryWrongs) onRetryWrongs();
-              else navigate(`/practice/${bookId}/${section.id}?mode=retry`);
+              else navigate(`/practice/${bookId}/${section.id}?mode=retry`, { state: navState });
             }}
           >
             {(retryWrongsText ?? retryWrongsLabel)(scored.mistakes.length)}
@@ -164,7 +168,7 @@ export function ResultScreen({
           {retryAllLabel ?? copy.retryAll}
         </Button>
         {showLibraryNav && nextId ? (
-          <Button variant="nav" onClick={() => navigate(`/practice/${bookId}/${nextId}`)}>
+          <Button variant="nav" onClick={() => navigate(`/practice/${bookId}/${nextId}`, { state: navState })}>
             {`${copy.nextSection} ›`}
           </Button>
         ) : null}
