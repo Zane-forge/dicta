@@ -1,13 +1,17 @@
 import { CalendarDate } from "../../components/CalendarDate";
-import { copy, fillTemplate } from "../../copy";
+import { copy, fillTemplate, membershipCopy } from "../../copy";
 import { motionMs } from "../../lib/motion";
 import { useCallback, useEffect, useRef, useState } from "react";
+import { useLocation, useNavigate } from "react-router-dom";
 import { useAuthSync } from "../../components/AuthSyncProvider";
 import { Button } from "../../components/Button";
 import { GlassPopover } from "../../components/GlassPopover";
 import { requestDailyCheckIn } from "../../lib/auth/api";
 import { ApiError } from "../../lib/auth/types";
+import { MEMBERSHIP_PLANS } from "../../lib/membership";
 import type { NextMilestoneInfo, PointAwardItem } from "../../lib/points/rules";
+import { ChevronRightIcon, CrownIcon } from "../membership/icons";
+import { useOptionalMembership } from "../membership/MembershipProvider";
 import { PointsBadge } from "../points/PointsBadge";
 import styles from "./DailyRadio.module.css";
 
@@ -28,6 +32,9 @@ export function DailyRadio() {
 }
 
 function RadioPanel({ userId, fallbackPoints }: { userId?: string; fallbackPoints: number }) {
+  const navigate = useNavigate();
+  const location = useLocation();
+  const membership = useOptionalMembership();
   const { openAuthModal, openPointsModal, syncPointsBalance, showNotice, reconcileWithServerSession } = useAuthSync();
   const [phase, setPhase] = useState<Phase>(userId ? "loading" : "ready");
   const [errorText, setErrorText] = useState("");
@@ -130,6 +137,28 @@ function RadioPanel({ userId, fallbackPoints }: { userId?: string; fallbackPoint
       })
     : "";
 
+  const memberState = membership?.state;
+  const isActiveMember = memberState?.status === "active";
+  const displayPoints = memberState?.isSimulated ? (membership?.effectivePointsBalance ?? fallbackPoints) : fallbackPoints;
+  const showPointsBadge = Boolean(userId) || Boolean(memberState?.isSimulated);
+  const memberStatusLabel = (() => {
+    if (!memberState) return userId ? membershipCopy.freeBadge : membershipCopy.guestBadge;
+    if (memberState.status === "active") {
+      const planName = memberState.planId ? MEMBERSHIP_PLANS[memberState.planId].name : membershipCopy.brandTitle;
+      if (memberState.expiresAt) {
+        const d = new Date(memberState.expiresAt);
+        if (Number.isFinite(d.getTime())) {
+          return `${planName} · 至 ${d.getMonth() + 1}/${d.getDate()}`;
+        }
+      }
+      return `${planName} · ${membershipCopy.activeBadge}`;
+    }
+    if (memberState.status === "expired") return membershipCopy.expiredBadge;
+    if (memberState.status === "free") return membershipCopy.freeBadge;
+    if (membership?.loading || membership?.loadError) return membershipCopy.unknownBadge;
+    return userId ? membershipCopy.freeBadge : membershipCopy.guestBadge;
+  })();
+
   function press() {
     if (!userId) return openAuthModal();
     void update(phase === "error" ? retryMethod.current : "POST");
@@ -149,12 +178,11 @@ function RadioPanel({ userId, fallbackPoints }: { userId?: string; fallbackPoint
           </div>
           <i className={styles.needle} />
         </div>
-        {userId ? (
+        {userId && day ? (
           <div className={styles.pointsBar}>
-            <span className={styles.streakMeta} title={day && nextHint ? `${streakSummary} · ${nextHint}` : streakSummary}>
-              {day ? (nextHint ? `${streakSummary} · ${nextHint}` : streakSummary) : ""}
+            <span className={styles.streakMeta} title={nextHint ? `${streakSummary} · ${nextHint}` : streakSummary}>
+              {nextHint ? `${streakSummary} · ${nextHint}` : streakSummary}
             </span>
-            <PointsBadge points={fallbackPoints} onClick={openPointsModal} />
           </div>
         ) : null}
         <div className={styles.row}>
@@ -171,6 +199,52 @@ function RadioPanel({ userId, fallbackPoints }: { userId?: string; fallbackPoint
           <Button variant={checked ? "secondary" : "primary"} size="compact" className={styles.key} onClick={press} disabled={checked || phase === "loading" || phase === "tuning"}>
             {phase === "tuning" ? "调频中…" : buttonText}
           </Button>
+        </div>
+
+        <div className={styles.memberSection}>
+          <div className={styles.memberInlineRow}>
+            {showPointsBadge ? (
+              <PointsBadge
+                points={displayPoints}
+                onClick={userId ? openPointsModal : openAuthModal}
+              />
+            ) : (
+              <span className={styles.guestLabel}>{memberStatusLabel}</span>
+            )}
+
+            <Button
+              variant="accent"
+              size="compact"
+              className={styles.memberInlineBtn}
+              onClick={() => navigate("/membership", { state: { backTo: location.pathname } })}
+            >
+              <span className={styles.memberBtnInner}>
+                <CrownIcon size={15} className={styles.memberCrown} />
+                <span>{membershipCopy.entryButton}</span>
+              </span>
+            </Button>
+          </div>
+
+          {isActiveMember && memberState ? (
+            <p className={styles.memberActiveLine}>
+              <span className={styles.memberStatusActive}>{memberStatusLabel}</span>
+              <span className={styles.memberQuotaHint}>
+                {membershipCopy.formatActiveQuotaSummary(
+                  memberState.quotas.shadowingUsed,
+                  memberState.quotas.shadowingLimit,
+                )}
+              </span>
+            </p>
+          ) : (
+            <button
+              type="button"
+              className={styles.redeemBtn}
+              onClick={() => membership?.openRedeemModal()}
+            >
+              <span>{membershipCopy.redeemLink}</span>
+              <ChevronRightIcon size={13} />
+            </button>
+          )}
         </div>
       </div>
     </GlassPopover>

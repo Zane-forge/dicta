@@ -1,0 +1,452 @@
+{
+  "edition": "2026 年 6 月四级 · 第 1 套",
+  "sectionName": "Section A · News Report 1",
+  "titleEn": "A $1,000 Food Delivery Bill",
+  "titleZh": "一张千美元的外卖账单",
+  "summary": "父亲让六岁的儿子用手机玩游戏，儿子却从多家餐馆点了价值一千美元的外卖。平台提出赠送礼品卡。家人把大部分食物放进冰箱，又请邻居来分享。父亲打算改掉密码。",
+  "structure": [
+    {
+      "label": "事件与后果",
+      "detail": "巨额账单和接连送到的外卖",
+      "start": 0,
+      "end": 1
+    },
+    {
+      "label": "事情经过",
+      "detail": "手机原本的用途和实际下单行为",
+      "start": 2,
+      "end": 3
+    },
+    {
+      "label": "平台回应",
+      "detail": "礼品卡与尚在考虑中的推广活动",
+      "start": 4,
+      "end": 5
+    },
+    {
+      "label": "一家人的处理方式",
+      "detail": "已做的事和下一步打算",
+      "start": 6,
+      "end": 8
+    }
+  ],
+  "difficulty": "人名和金额重复出现，容易把账单和礼品卡混为一谈。前半篇抓动作的执行者，结尾留意时态，区分谁已经做了什么、谁还在计划。",
+  "id": "cet4y202606-t1s1-q1-2",
+  "groupId": "cet4y202606-t1-p1-q1-7",
+  "section": "t1s1",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/cet4-2026-06-1.json",
+  "title": "News Report 1 · Questions 1–2",
+  "audio": "cet4y202606/audio/cet4y202606-t1-p1.mp3",
+  "passageAudio": {
+    "start": 0,
+    "end": 115.64
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "start": 1.95,
+      "end": 11.55,
+      "text": "A man was left with a $1,000 bill, after his 6-year-old son ordered a virtual buffet of food from several restaurants last weekend.",
+      "zh": "上周末，一名男子收到了一张一千美元的账单，原来他六岁的儿子从好几家餐馆点了满满一桌吃的。",
+      "phrase": "be left with",
+      "meaning": "最终得承担或面对",
+      "grammar": "主句先给结果。bill 后停顿，再由 after 引出原因。son 是 ordered 的主语，父亲承担了账单。",
+      "listening": "先听 bill 前的金额，再听停顿后谁做了 ordered 这个动作。"
+    },
+    {
+      "index": 1,
+      "start": 12,
+      "end": 19.85,
+      "text": "This led to a string of unexpected deliveries, and maybe a starring role in an advertisement campaign.",
+      "zh": "随后，一份份意料之外的外卖送上门来，这家人甚至可能成为广告主角。",
+      "phrase": "a string of",
+      "meaning": "接连不断的一系列",
+      "grammar": "This 指上句的点餐事件。led to 后接两项结果，maybe 只修饰较不确定的第二项。",
+      "listening": "deliveries 后有明显停顿。接着听 maybe，广告邀约仍有不确定性。"
+    },
+    {
+      "index": 2,
+      "start": 20.45,
+      "end": 29.85,
+      "text": "Keith Stonehouse said the food piled up quickly at his home Saturday night, after he let his son use his cell phone to play a game before bed.",
+      "zh": "基思·斯通豪斯说，周六晚上，他让儿子睡前用自己的手机玩游戏，没多久家里的食物就堆了起来。",
+      "phrase": "pile up",
+      "meaning": "堆积起来",
+      "grammar": "said 后省略了 that。after 引出时间状语从句，let his son use 是让儿子使用，to play a game 表示目的。",
+      "listening": "先听 food piled up，再听 after。cell phone 后的小停顿把用途 to play a game 单独凸显出来。"
+    },
+    {
+      "index": 3,
+      "start": 30.25,
+      "end": 39.1,
+      "text": "He said the youngster instead used his father's online food ordering account to order food from one restaurant after another.",
+      "zh": "他说，儿子却用爸爸的网上点餐账号，一家接一家地点起了外卖。",
+      "phrase": "one … after another",
+      "meaning": "一个接一个",
+      "grammar": "the youngster 指前面的六岁男孩。used 的宾语是整个账号名词短语，to order food 说明他用账号做了什么。",
+      "listening": "留意 instead。听到 account 后有一次停顿，后半句的 order food 才交代实际消费。"
+    },
+    {
+      "index": 4,
+      "start": 39.7,
+      "end": 49.75,
+      "text": "The boy's mother, Christine Stonehouse, said that the online food app has reached out to the family and offered them a $1,000 gift card.",
+      "zh": "男孩的母亲克里斯汀·斯通豪斯说，外卖平台已经联系了他们一家，提出送他们一张价值一千美元的礼品卡。",
+      "phrase": "reach out to",
+      "meaning": "主动联系",
+      "grammar": "人名是 the boy’s mother 的同位语。has 同时管 reached out 和 offered，them 指这一家人。",
+      "listening": "先略过停顿之间的人名。和开头相同的金额后面，这次接的是 gift card。"
+    },
+    {
+      "index": 5,
+      "start": 50.25,
+      "end": 56.9,
+      "text": "The company also is considering using the family in an online promotional campaign.",
+      "zh": "该公司还在考虑请他们一家参与网络推广活动。",
+      "phrase": "consider doing",
+      "meaning": "考虑做某事",
+      "grammar": "is considering 后接 using。公司在考虑让这家人参与宣传，尚未敲定。",
+      "listening": "抓住 considering 和 using 两个连续的 -ing 形式，听清谁在考虑这件事。"
+    },
+    {
+      "index": 6,
+      "start": 57.34,
+      "end": 61.12,
+      "text": "Most of the food went into the family's refrigerators.",
+      "zh": "大部分食物都放进了家里的冰箱。",
+      "phrase": "go into",
+      "meaning": "进入，这里指放进",
+      "grammar": "句子以 Most of the food 为主语。went 是 go 的过去式，描述食物的去向。",
+      "listening": "听到 refrigerators 时回想前面的 went into。录音交代的是储存地点。"
+    },
+    {
+      "index": 7,
+      "start": 61.24,
+      "end": 64.7,
+      "text": "They also invited some neighbors over to eat some of it.",
+      "zh": "他们还请了几位邻居来家里一起吃。",
+      "phrase": "invite … over",
+      "meaning": "请某人到家里做客",
+      "grammar": "They 指这家人。to eat 表示邀请的目的，some of it 里的 it 指上一句的食物。",
+      "listening": "把 invited … over 连起来听，别停在 neighbors 上。句尾 to eat some of it 交代来意。"
+    },
+    {
+      "index": 8,
+      "start": 65.12,
+      "end": 67.96,
+      "text": "The father is planning to change his password.",
+      "zh": "这位父亲打算修改密码。",
+      "phrase": "plan to do",
+      "meaning": "打算做某事",
+      "grammar": "is planning to 后接动词原形 change。主语从上一句的一家人切换回父亲。",
+      "listening": "前句结束后有明显停顿。最后一句很短，跟住 planning to 后面的动作 change 和对象 password。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 1,
+      "prompt": "Why was Keith Stonehouse left with a $1,000 bill?",
+      "answer": "C",
+      "listen": "谁拿着手机？他究竟花钱买了什么？",
+      "evidence": [
+        0
+      ],
+      "clip": [
+        1.95,
+        11.55
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "He had bought meals with his online food ordering account.",
+          "zh": "他用自己的网上点餐账号买了餐食。",
+          "reason": "账号确实归父亲，但第 4 句中 used 的主语是 the youngster。A 把账号的主人当成了下单的人。",
+          "tag": "主体偷换",
+          "refs": [
+            3
+          ]
+        },
+        {
+          "key": "B",
+          "text": "His son had used his cell phone to pay for playing a game.",
+          "zh": "儿子用他的手机付费玩游戏。",
+          "reason": "to play a game 是父亲交出手机的目的。B 多加了 pay for，录音里实际花钱的是点外卖。",
+          "tag": "目的混淆",
+          "refs": [
+            2,
+            3
+          ]
+        },
+        {
+          "key": "C",
+          "text": "His son had ordered food from several restaurants.",
+          "zh": "他的儿子从几家餐馆订了餐。",
+          "reason": "第一句的 after 引出账单的来由。儿子下单，买的是食物，来源是好几家餐馆，这三点都与 C 一致。",
+          "tag": "原文概括",
+          "refs": [
+            0,
+            3
+          ]
+        },
+        {
+          "key": "D",
+          "text": "He had dined out at a famous five-star restaurant.",
+          "zh": "他去一家知名五星级餐厅吃了饭。",
+          "reason": "deliveries 和 at his home 表明食物送到了家里。报道没有提到外出就餐或餐厅星级。",
+          "tag": "无中生有",
+          "refs": [
+            1,
+            2
+          ]
+        }
+      ],
+      "promptZh": "基思·斯通豪斯为什么会背上一千美元的账单？",
+      "marks": [
+        {
+          "index": 0,
+          "role": "answer",
+          "option": "C",
+          "quote": "his 6-year-old son",
+          "reason": "明确下单的人是儿子。"
+        },
+        {
+          "index": 0,
+          "role": "answer",
+          "option": "C",
+          "quote": "ordered a virtual buffet of food from several restaurants",
+          "reason": "选项省略了比喻，保留点餐行为和多家餐馆。"
+        },
+        {
+          "index": 2,
+          "role": "trap",
+          "option": "B",
+          "quote": "to play a game",
+          "reason": "这里只说明爸爸把手机给儿子的目的。"
+        },
+        {
+          "index": 3,
+          "role": "turn",
+          "option": "B",
+          "quote": "instead",
+          "reason": "从原定用途转到实际行为。"
+        },
+        {
+          "index": 3,
+          "role": "support",
+          "option": "A",
+          "quote": "his father's online food ordering account",
+          "reason": "账号属于父亲，操作账号的是孩子。"
+        },
+        {
+          "index": 3,
+          "role": "support",
+          "option": "C",
+          "quote": "one restaurant after another",
+          "reason": "一家接一家，对应 several restaurants。"
+        },
+        {
+          "index": 1,
+          "role": "support",
+          "option": "D",
+          "quote": "unexpected deliveries",
+          "reason": "送餐上门与 D 的外出就餐冲突。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "为什么听见 game 却不能选 B？",
+          "answer": "to play a game 说明父亲把手机交给孩子的用意。B 增加了付费玩游戏这一层意思。后一句的 instead 引出真正的消费行为，即下单买食物。",
+          "refs": [
+            2,
+            3
+          ]
+        },
+        {
+          "question": "a virtual buffet 怎么理解？",
+          "answer": "这里用自助餐形容外卖的种类和分量。联系后面提到的几家餐馆，可以译成点了满满一桌菜。",
+          "refs": [
+            0
+          ]
+        },
+        {
+          "question": "为什么父亲的账号不能证明是父亲下单？",
+          "answer": "his father's 修饰 account，说明账号归谁。把这段所有格暂时拿掉，主干是 the youngster used … to order food，做动作的是儿子。",
+          "refs": [
+            3
+          ]
+        },
+        {
+          "question": "两次提到一千美元，分别指什么？",
+          "answer": "开头的 bill 是父亲要付的餐费。母亲后来提到的 gift card 是平台提出赠送的礼品卡。两笔金额一样，用途不同。录音没有说账单已经免除。",
+          "refs": [
+            0,
+            4
+          ]
+        }
+      ],
+      "spoken": [
+        73.75,
+        79.6
+      ],
+      "strategy": "题干的 Why 问账单的由来。先用金额锁定开头，再沿着 after 找出下单人和购买内容。第 4 句补足了账号归属和实际用途。",
+      "pairs": [
+        {
+          "phrase": "his 6-year-old son",
+          "equivalent": "His son",
+          "note": "省略年龄，行为主体不变。",
+          "index": 0
+        },
+        {
+          "phrase": "ordered a virtual buffet of food",
+          "equivalent": "had ordered food",
+          "note": "保留下单动作，省略数量和比喻。",
+          "index": 0
+        },
+        {
+          "phrase": "one restaurant after another",
+          "equivalent": "several restaurants",
+          "note": "连续向不同餐馆下单，概括为多家。",
+          "index": 3
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "prompt": "What does the news report say Keith Stonehouse is planning to do?",
+      "answer": "B",
+      "listen": "跟住爸爸的下一步计划，分清已经做了什么、准备做什么。",
+      "evidence": [
+        8
+      ],
+      "clip": [
+        65.12,
+        67.96
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Teach his son a lesson.",
+          "zh": "给儿子一个教训。",
+          "reason": "孩子闯祸后可能会受到管教，但父亲只明确提到修改密码。A 是推测。",
+          "tag": "过度推断",
+          "refs": [
+            8
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Change his password.",
+          "zh": "修改密码。",
+          "reason": "最后一句的主语是父亲，is planning to 直接引出 change his password。人物、计划和动作都与题干吻合。",
+          "tag": "原词复现",
+          "refs": [
+            8
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Ask his neighbors for help.",
+          "zh": "请邻居帮忙。",
+          "reason": "他们已经邀请邻居来吃东西。C 把邀请改成了求助，也把已发生的事当成了下一步计划。",
+          "tag": "时态与动作",
+          "refs": [
+            7,
+            8
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Buy a bigger refrigerator.",
+          "zh": "买一台更大的冰箱。",
+          "reason": "refrigerators 是存放食物的地方。原文既没说冰箱不够大，也没提买新冰箱。",
+          "tag": "原词干扰",
+          "refs": [
+            6
+          ]
+        }
+      ],
+      "promptZh": "新闻说基思·斯通豪斯接下来打算做什么？",
+      "marks": [
+        {
+          "index": 7,
+          "role": "trap",
+          "option": "C",
+          "quote": "invited some neighbors over",
+          "reason": "邀请邻居来吃饭已发生，原文也没有说向邻居求助。"
+        },
+        {
+          "index": 8,
+          "role": "answer",
+          "option": "B",
+          "quote": "is planning to change his password",
+          "reason": "计划中的动作是修改密码。"
+        },
+        {
+          "index": 6,
+          "role": "trap",
+          "option": "D",
+          "quote": "refrigerators",
+          "reason": "这是储存食物的地方，原文没有购买行为。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "怎么判断哪件事还没发生？",
+          "answer": "invited 讲的是已经发出的邀请。问题问接下来的打算，要跟住 is planning to 后面的动词 change 和宾语 his password。",
+          "refs": [
+            7,
+            8
+          ]
+        },
+        {
+          "question": "为什么提到邻居却不选 C？",
+          "answer": "invite somebody over 表示请人来家里。后面的 to eat some of it 明确说是来分吃外卖。C 中 ask for help 把来意改成了求助。",
+          "refs": [
+            7
+          ]
+        },
+        {
+          "question": "公司和父亲各自在考虑什么？",
+          "answer": "第 6 句的 The company 想请全家做推广。最后一句才回到 The father，他打算改密码。两个动作都指向未来，先核对主语。",
+          "refs": [
+            5,
+            8
+          ]
+        },
+        {
+          "question": "听到 refrigerators 怎么排除 D？",
+          "answer": "把名词放回原句。went into 说明食物被放到哪里。D 要成立还得听到购买和更换的计划，录音只说父亲会改密码。",
+          "refs": [
+            6,
+            8
+          ]
+        }
+      ],
+      "spoken": [
+        94.62,
+        100.24
+      ],
+      "strategy": "题干锁定 Keith 和 is planning to。倒数两句的主语从 They 转到 The father，时态也从过去的 invited 转到现在的打算。最后一句才同时满足人物和时间两个条件。",
+      "pairs": [
+        {
+          "phrase": "The father",
+          "equivalent": "Keith Stonehouse",
+          "note": "开头提到的男子就是男孩的父亲。",
+          "index": 8
+        },
+        {
+          "phrase": "is planning to",
+          "equivalent": "is planning to do",
+          "note": "题干复现了计划的表达，等后面的具体动作。",
+          "index": 8
+        },
+        {
+          "phrase": "change his password",
+          "equivalent": "Change his password.",
+          "note": "动词和宾语原词复现。",
+          "index": 8
+        }
+      ]
+    }
+  ]
+}

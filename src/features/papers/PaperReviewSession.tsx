@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { useLocation, useNavigate, useSearchParams } from "react-router-dom";
 import { Button } from "../../components/Button";
 import { GlassPopover } from "../../components/GlassPopover";
@@ -8,6 +8,8 @@ import { Toaster, type ToastNotice } from "../../components/Toaster";
 import { UnderlineTabs } from "../../components/UnderlineTabs";
 import { copy, fillTemplate } from "../../copy";
 import { examOfBookId } from "../../lib/exam";
+import { buildCetPaperSetKey, evaluateCetReviewAccess } from "../../lib/membership";
+import { useOptionalMembership } from "../membership/MembershipProvider";
 import {
   confirmPaperSpellingWrong,
   hasPaperSentence,
@@ -81,6 +83,7 @@ export function PaperReviewSession({
 }) {
   const navigate = useNavigate();
   const location = useLocation();
+  const membership = useOptionalMembership();
   const [searchParams] = useSearchParams();
   const fromNotebook = Boolean((location.state as { fromNotebook?: boolean } | null)?.fromNotebook);
   const focusQ = Number(searchParams.get("q") ?? 0);
@@ -108,6 +111,31 @@ export function PaperReviewSession({
   const examKind = useMemo(() => examOfBookId(detail.bookId, detail.exam), [detail.bookId, detail.exam]);
   const isCetGroup = examKind === "cet4" || examKind === "cet6";
   const showIeltsReviewPlaceholder = showNextGroup && examKind === "ielts";
+  const cetPaperSetKey = useMemo(() => buildCetPaperSetKey(detail.bookId, detail.test), [detail.bookId, detail.test]);
+
+  const requestOpenDetailReview = useCallback(
+    (questionNum: number) => {
+      if (!isCetGroup) return;
+      if (membership) {
+        const decision = evaluateCetReviewAccess(membership.state, cetPaperSetKey, examKind);
+        if (!decision.allowed && decision.kind === "paywall_free_limit") {
+          membership.openPaywall({
+            reason: "cet_review_limit",
+            used: decision.used,
+            onUnlocked: () => {
+              player.stop();
+              setDetailQuestion(questionNum);
+            },
+          });
+          return;
+        }
+        membership.recordCetTrialPaperSet(cetPaperSetKey);
+      }
+      player.stop();
+      setDetailQuestion(questionNum);
+    },
+    [cetPaperSetKey, examKind, isCetGroup, membership, player],
+  );
 
   const coveredQuestionSet = useMemo(() => {
     const set = new Set<number>();
@@ -140,14 +168,14 @@ export function PaperReviewSession({
     };
   }, [detail.id, isCetGroup]);
 
-  // 错题本带 ?q=题号 直达时，已收录四六级题组自动打开新版三栏逐题精讲
+  // 错题本带 ?q=题号 直达时，已收录四六级题组统一走精讲权限判定入口
   useEffect(() => {
     if (!focusQ || autoOpenedFocusRef.current) return;
     if (coveredQuestionSet.has(focusQ)) {
       autoOpenedFocusRef.current = true;
-      setDetailQuestion(focusQ);
+      requestOpenDetailReview(focusQ);
     }
-  }, [coveredQuestionSet, focusQ]);
+  }, [coveredQuestionSet, focusQ, requestOpenDetailReview]);
 
   useEffect(() => {
     if (!focusQ || detailQuestion !== null) return;
@@ -253,10 +281,7 @@ export function PaperReviewSession({
       const firstNum = entry.numbers[0];
       const onOpenDetailReview =
         entry.kind === "choice" && firstNum !== undefined && coveredQuestionSet.has(firstNum)
-          ? () => {
-              player.stop();
-              setDetailQuestion(firstNum);
-            }
+          ? () => requestOpenDetailReview(firstNum)
           : undefined;
       return {
         questionSaved,
@@ -403,10 +428,7 @@ export function PaperReviewSession({
                   <Button
                     variant="local"
                     size="compact"
-                    onClick={() => {
-                      player.stop();
-                      setDetailQuestion(firstCoveredQuestion);
-                    }}
+                    onClick={() => requestOpenDetailReview(firstCoveredQuestion)}
                   >
                     进入逐题精讲 ›
                   </Button>

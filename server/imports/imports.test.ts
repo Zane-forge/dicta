@@ -294,7 +294,21 @@ describe("imports API", () => {
     });
     expect(secondRes.status).toBe(429);
 
-    // 4. Owner can read detail & audio (with Range), Account B gets 404
+    // 4. Owner can list & read detail & audio (with Range), Account B is isolated
+    const listA = await fetch(`${baseUrl}/api/imports`, {
+      headers: { Cookie: cookieA },
+    });
+    expect(listA.status).toBe(200);
+    const listABody = (await listA.json()) as { items: Array<{ id: string }> };
+    expect(listABody.items.map((item) => item.id)).toEqual([doneRes.job.materialId]);
+
+    const listB = await fetch(`${baseUrl}/api/imports`, {
+      headers: { Cookie: cookieB },
+    });
+    expect(listB.status).toBe(200);
+    const listBBody = (await listB.json()) as { items: Array<{ id: string }> };
+    expect(listBBody.items).toEqual([]);
+
     const detailA = await fetch(`${baseUrl}/api/imports/${doneRes.job.materialId}`, {
       headers: { Cookie: cookieA },
     });

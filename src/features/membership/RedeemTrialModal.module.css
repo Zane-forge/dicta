@@ -1,0 +1,75 @@
+.body {
+  display: grid;
+  gap: var(--space-sm);
+}
+
+.summaryBox {
+  display: grid;
+  gap: var(--space-xs);
+  padding: var(--space-md);
+  border-radius: var(--radius-md);
+  background: var(--member-surface-muted);
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-sm);
+  font-size: var(--font-ui);
+}
+
+.key {
+  color: var(--text-secondary);
+}
+
+.val {
+  color: var(--text-primary);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.valCost {
+  color: var(--member-gold);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.divider {
+  height: 1px;
+  background: var(--member-border);
+  margin: var(--space-xs) 0;
+}
+
+.note {
+  margin: 0;
+  font-size: var(--font-meta);
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+
+.simTag {
+  margin: 0;
+  font-size: var(--font-meta);
+  color: var(--member-gold);
+}
+
+.warn {
+  margin: 0;
+  font-size: var(--font-meta);
+  color: var(--status-warn);
+  font-weight: 500;
+}
+
+.error {
+  margin: 0;
+  font-size: var(--font-meta);
+  color: var(--status-wrong);
+  font-weight: 500;
+}
+
+.slot {
+  flex: 1 1 0;
+  min-width: 0;
+  display: grid;
+}

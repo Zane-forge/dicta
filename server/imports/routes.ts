@@ -9,6 +9,7 @@ import {
   getImportedMaterialDetail,
   getImportJob,
   getImportQuota,
+  listImportedMaterials,
   readImportedMaterialAudio,
   submitImportJob,
 } from "./service.ts";
@@ -30,6 +31,10 @@ export async function handleImportRoute(
   ctx: ImportRouteContext,
 ) {
   const method = req.method ?? "GET";
+
+  if (method === "GET" && pathname === "/api/imports") {
+    return listImportedMaterials(ctx.db, ctx.userId);
+  }
 
   if (method === "GET" && pathname === "/api/imports/quota") {
     return getImportQuota(ctx.db, ctx.config, ctx.userId, ctx.now);

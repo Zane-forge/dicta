@@ -21,10 +21,12 @@ import { ApiError } from "../../lib/auth/types";
 import type { ExamId } from "../../lib/exam";
 import {
   createImportJob,
+  fetchImportedMaterials,
   fetchImportJob,
   fetchImportQuota,
   importExamLabel,
   recognizeImportImages,
+  type ImportedMaterialSummary,
   type ImportJob,
   type ImportQuotaResponse,
 } from "../../lib/imports/api";
@@ -36,7 +38,7 @@ import {
 import { CloseIcon, ImageUploadIcon, LockIcon, TextInputIcon } from "../home/icons";
 import styles from "./ImportMaterialModal.module.css";
 
-type ImportTab = "text" | "image";
+type ImportTab = "text" | "image" | "history";
 
 interface SelectedPhoto {
   id: string;
@@ -116,7 +118,12 @@ export function ImportMaterialModal({
   const [submitting, setSubmitting] = useState(false);
   const [submitError, setSubmitError] = useState<string | null>(null);
   const [activeJob, setActiveJob] = useState<ImportJob | null>(null);
+  const [showPeakHint, setShowPeakHint] = useState(false);
   const [speechTick, setSpeechTick] = useState(0);
+  const [historyItems, setHistoryItems] = useState<ImportedMaterialSummary[]>([]);
+  const [historyLoading, setHistoryLoading] = useState(false);
+  const [historyError, setHistoryError] = useState<string | null>(null);
+  const [historyReloadToken, setHistoryReloadToken] = useState(0);
 
   const hostRef = useRef<HTMLDivElement>(null);
   const fileInputRef = useRef<HTMLInputElement>(null);
@@ -225,6 +232,26 @@ export function ImportMaterialModal({
     activeJob.status !== "completed" &&
     activeJob.status !== "failed";
 
+  const isAudioStage =
+    activeJob !== null &&
+    (activeJob.status === "queued" || activeJob.status === "generating_audio");
+
+  useEffect(() => {
+    if (!open || !isAudioStage || !activeJob) {
+      setShowPeakHint(false);
+      return;
+    }
+    const elapsedMs = Math.max(0, Date.now() - activeJob.createdAt);
+    const remainingMs = Math.max(0, 15_000 - elapsedMs);
+    if (remainingMs === 0) {
+      setShowPeakHint(true);
+      return;
+    }
+    setShowPeakHint(false);
+    const timer = window.setTimeout(() => setShowPeakHint(true), remainingMs);
+    return () => window.clearTimeout(timer);
+  }, [open, isAudioStage, activeJob?.id, activeJob?.createdAt]);
+
   useEffect(() => {
     setSpeechTick(0);
   }, [open, ocrBusy, isGenerating, activeJob?.status]);
@@ -268,6 +295,26 @@ export function ImportMaterialModal({
     }, delayMs);
     return () => window.clearTimeout(timer);
   }, [open, activeSpeechText, speechTick]);
+
+  // Load user's imported material history when the history tab is active.
+  useEffect(() => {
+    if (!open || tab !== "history" || !expectedUserId) return;
+    const controller = new AbortController();
+    setHistoryLoading(true);
+    setHistoryError(null);
+    void fetchImportedMaterials(expectedUserId, controller.signal)
+      .then((res) => {
+        if (!controller.signal.aborted) setHistoryItems(res.items);
+      })
+      .catch((err) => {
+        if (controller.signal.aborted) return;
+        setHistoryError(err instanceof Error ? err.message : copy.importHistoryLoadFailed);
+      })
+      .finally(() => {
+        if (!controller.signal.aborted) setHistoryLoading(false);
+      });
+    return () => controller.abort();
+  }, [open, tab, expectedUserId, historyReloadToken]);
 
   // Poll active job status until completed or failed.
   useEffect(() => {
@@ -409,6 +456,7 @@ export function ImportMaterialModal({
   const tabs: readonly GlassTabOption<ImportTab>[] = [
     { value: "text", label: copy.importTabText, icon: <TextInputIcon /> },
     { value: "image", label: copy.importTabImage, icon: <ImageUploadIcon /> },
+    { value: "history", label: copy.importTabHistory },
   ];
 
   function handleRemovePhoto(idx: number) {
@@ -455,6 +503,7 @@ export function ImportMaterialModal({
   }
 
   async function handleSubmit() {
+    if (tab === "history") return;
     if (!validation.ok || ocrBusy || submitting) return;
     if (quota && quota.remaining <= 0) return;
 
@@ -552,6 +601,9 @@ export function ImportMaterialModal({
         <p className={styles.progressDetail}>
           {isFailed ? rawStageLine : <AssistantSpeechText text={rawStageLine} />}
         </p>
+        {!isFailed && isAudioStage && showPeakHint ? (
+          <p className={styles.peakHint}>{copy.importStageAudioPeakHint}</p>
+        ) : null}
         <div className={styles.progressActions}>
           {isFailed ? (
             <>
@@ -604,7 +656,7 @@ export function ImportMaterialModal({
           </button>
         }
         footer={
-          activeJob ? null : (
+          activeJob || tab === "history" ? null : (
             <div className={styles.footerBar}>
               <div className={styles.footerMeta}>
                 <div className={styles.footerTop}>
@@ -703,7 +755,64 @@ export function ImportMaterialModal({
               }}
             />
 
-            {tab === "image" && photos.length === 0 ? (
+            {tab === "history" ? (
+              <div className={styles.historyPane}>
+                {historyLoading ? (
+                  <p className={styles.historyEmpty}>{copy.importHistoryLoading}</p>
+                ) : historyError ? (
+                  <div className={styles.historyEmpty}>
+                    <p>{historyError}</p>
+                    <Button
+                      variant="frost"
+                      size="compact"
+                      plain
+                      onClick={() => setHistoryReloadToken((n) => n + 1)}
+                    >
+                      {copy.retry}
+                    </Button>
+                  </div>
+                ) : historyItems.length === 0 ? (
+                  <div className={styles.historyEmpty}>
+                    <p>{copy.importHistoryEmpty}</p>
+                    <Button variant="frost" size="compact" plain onClick={() => setTab("text")}>
+                      {copy.importTabText}
+                    </Button>
+                  </div>
+                ) : (
+                  <ScrollArea className={styles.historyScroll}>
+                    <ul className={styles.historyList}>
+                      {historyItems.map((item) => {
+                        const d = new Date(item.createdAt);
+                        const dateText = Number.isFinite(d.getTime())
+                          ? `${d.getMonth() + 1}/${d.getDate()}`
+                          : "";
+                        return (
+                          <li key={item.id}>
+                            <button
+                              type="button"
+                              className={styles.historyCard}
+                              onClick={() => {
+                                onClose();
+                                navigate(`/imported/${item.id}`);
+                              }}
+                            >
+                              <div className={styles.historyMain}>
+                                <strong className={styles.historyTitle}>{item.title}</strong>
+                                <span className={styles.historyMeta}>
+                                  {importExamLabel(item.exam)} · {formatEstimatedDuration(item.durationSec)} ·{" "}
+                                  {item.questionCount} 道题{dateText ? ` · ${dateText}` : ""}
+                                </span>
+                              </div>
+                              <span className={styles.historyAction}>{copy.importHistoryOpen} ›</span>
+                            </button>
+                          </li>
+                        );
+                      })}
+                    </ul>
+                  </ScrollArea>
+                )}
+              </div>
+            ) : tab === "image" && photos.length === 0 ? (
               <button
                 type="button"
                 className={`${styles.dropzone} ${dragActive ? styles.dropzoneActive : ""}`}

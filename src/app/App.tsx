@@ -6,7 +6,9 @@ import { FullScreenLayout } from "../components/FullScreenLayout";
 import { GlassIntroToast } from "../components/GlassIntroToast";
 import { VisualModeProvider } from "../components/VisualModeProvider";
 import { AuthDialogs } from "../features/auth/AuthDialogs";
+import { MembershipProvider } from "../features/membership/MembershipProvider";
 import { LearningSettingsProvider } from "../features/settings/LearningSettingsProvider";
+import { MembershipPage } from "../pages/MembershipPage/MembershipPage";
 import { DialoguePracticePage } from "../pages/DialoguePracticePage/DialoguePracticePage";
 import { AdminPage } from "../pages/AdminPage/AdminPage";
 import { DailyPracticePage } from "../pages/DailyPage/DailyPracticePage";
@@ -65,6 +67,7 @@ function AppShell() {
             <Route path="/shadowing/:bookId/:sectionId" element={<ShadowingPage />} />
             <Route path="/result/:bookId/:sectionId" element={<ResultPage />} />
             <Route path="/result/:sectionId" element={<ResultPage />} />
+            <Route path="/membership" element={<MembershipPage />} />
             <Route path="/admin" element={<AdminPage />} />
           </Routes>
         </HashRouter>
@@ -80,9 +83,11 @@ export function App() {
     <VisualModeProvider>
       <ExamProvider>
         <AuthSyncProvider>
-          <LearningSettingsProvider>
-            <AppShell />
-          </LearningSettingsProvider>
+          <MembershipProvider>
+            <LearningSettingsProvider>
+              <AppShell />
+            </LearningSettingsProvider>
+          </MembershipProvider>
         </AuthSyncProvider>
       </ExamProvider>
     </VisualModeProvider>

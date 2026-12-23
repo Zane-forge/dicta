@@ -41,6 +41,18 @@ export interface ImportQuotaDto {
   activeJob: ImportJobDto | null;
 }
 
+export interface ImportedMaterialSummaryDto {
+  id: string;
+  exam: DailyExamId;
+  sourceType: "text" | "image";
+  title: string;
+  summary: string;
+  wordCount: number;
+  durationSec: number;
+  questionCount: number;
+  createdAt: number;
+}
+
 export interface ImportedMaterialDetailDto {
   id: string;
   exam: DailyExamId;
@@ -123,6 +135,37 @@ export function getImportQuota(
     usedToday,
     remaining: Math.max(0, config.importFreeDailyLimit - usedToday),
     activeJob: activeRow ? toJobDto(activeRow) : null,
+  };
+}
+
+export function listImportedMaterials(
+  db: DatabaseSync,
+  userId: string,
+  limit = 50,
+): { items: ImportedMaterialSummaryDto[] } {
+  const safeLimit = Math.max(1, Math.min(100, Math.floor(limit)));
+  const rows = db
+    .prepare(
+      `SELECT id, exam, source_type, title, summary, word_count, duration_sec, question_count, created_at
+       FROM imported_materials
+       WHERE user_id=?
+       ORDER BY created_at DESC
+       LIMIT ?`,
+    )
+    .all(userId, safeLimit) as Record<string, unknown>[];
+
+  return {
+    items: rows.map((row) => ({
+      id: String(row.id),
+      exam: row.exam as DailyExamId,
+      sourceType: row.source_type as "text" | "image",
+      title: String(row.title),
+      summary: String(row.summary),
+      wordCount: Number(row.word_count),
+      durationSec: Number(row.duration_sec),
+      questionCount: Number(row.question_count),
+      createdAt: Number(row.created_at),
+    })),
   };
 }
 

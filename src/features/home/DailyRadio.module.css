@@ -101,3 +101,88 @@
   .total { animation: revealTotal var(--motion-normal) var(--ease-out); }
 }
 @keyframes revealTotal { from { opacity: 0; } to { opacity: 1; } }
+
+.memberSection {
+  display: grid;
+  gap: var(--space-xs);
+  margin-top: var(--space-xs);
+  padding-top: var(--space-sm);
+  border-top: 1px solid var(--member-border);
+}
+
+.memberInlineRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-xs);
+  min-width: 0;
+}
+
+.guestLabel {
+  font-size: var(--font-meta);
+  color: var(--text-secondary);
+  white-space: nowrap;
+}
+
+.memberActiveLine {
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-xs);
+}
+
+.memberStatusActive {
+  font-size: var(--font-meta);
+  font-weight: 600;
+  color: var(--member-gold);
+  white-space: nowrap;
+}
+
+.memberQuotaHint {
+  margin: 0;
+  font-size: var(--font-meta);
+  color: var(--text-secondary);
+  font-variant-numeric: tabular-nums;
+}
+
+.memberInlineBtn {
+  flex: none;
+}
+
+.memberBtnInner {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+.memberCrown {
+  color: var(--member-crown-on-accent);
+}
+
+.redeemBtn {
+  width: 100%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  border: 0;
+  background: transparent;
+  color: var(--member-gold);
+  font-size: var(--font-meta);
+  font-weight: 550;
+  padding: var(--space-xs) 0 0;
+  cursor: pointer;
+}
+
+.redeemBtn:hover {
+  text-decoration: underline;
+}
+
+.redeemBtn:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 2px;
+  border-radius: var(--radius-sm);
+}

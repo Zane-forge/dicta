@@ -38,6 +38,18 @@ export interface ImportOcrResponse {
   model: string;
 }
 
+export interface ImportedMaterialSummary {
+  id: string;
+  exam: ExamId;
+  sourceType: "text" | "image";
+  title: string;
+  summary: string;
+  wordCount: number;
+  durationSec: number;
+  questionCount: number;
+  createdAt: number;
+}
+
 export interface ImportedMaterialDetail {
   id: string;
   exam: ExamId;
@@ -111,6 +123,17 @@ export function fetchImportJob(
   signal?: AbortSignal,
 ): Promise<{ job: ImportJob }> {
   return requestJson<{ job: ImportJob }>(`/api/imports/jobs/${encodeURIComponent(jobId)}`, {
+    method: "GET",
+    expectedUserId,
+    signal,
+  });
+}
+
+export function fetchImportedMaterials(
+  expectedUserId?: string,
+  signal?: AbortSignal,
+): Promise<{ items: ImportedMaterialSummary[] }> {
+  return requestJson<{ items: ImportedMaterialSummary[] }>("/api/imports", {
     method: "GET",
     expectedUserId,
     signal,

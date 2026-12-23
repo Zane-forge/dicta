@@ -10,9 +10,12 @@ import type { Section } from "../../content/types";
 import { copy, playbackRateLabel } from "../../copy";
 import { ApiError } from "../../lib/auth/types";
 import { formatSectionHeadingForBook } from "../../lib/exam";
+import { evaluateShadowingAccess } from "../../lib/membership";
 import { evaluateShadowingAudio, fetchShadowingStatus } from "../../lib/shadowing/api";
+import { evaluateShadowing } from "../../lib/shadowing/evaluate";
 import { loadShadowingStore, saveShadowingResult } from "../../lib/shadowing/localStore";
 import type { ShadowingEvaluation, ShadowingGrade, ShadowingStore } from "../../lib/shadowing/types";
+import { useOptionalMembership } from "../membership/MembershipProvider";
 
 const GRADE_ENCOURAGEMENT: Record<ShadowingGrade, string> = {
   A: "发音很稳！像原声一样 ✨",
@@ -42,6 +45,7 @@ export function ShadowingSession({
   const location = useLocation();
   const backTarget = (location.state as { backTo?: string } | null)?.backTo ?? "/";
   const auth = useOptionalAuthSync();
+  const membership = useOptionalMembership();
   const sectionKey = `${bookId}:${section.id}`;
   const sentences = section.sentences;
 
@@ -87,15 +91,44 @@ export function ShadowingSession({
       const targetSentenceIndex = sentence.index;
       const targetSentenceText = sentence.text;
       const targetUserId = auth?.user?.id ?? null;
+      const isSimulated = Boolean(membership?.state.isSimulated);
       evalAbortRef.current?.abort();
       setNotice(null);
 
-      if (!targetUserId) {
+      if (!targetUserId && !isSimulated) {
         setNotice("已录好你的跟读，可点击下方按钮与原音交替回放；登录后可开启自动逐词评分。");
         return;
       }
-      if (asrConfigured === false) {
+
+      if (!isSimulated && asrConfigured === false) {
         setNotice("已录好你的跟读，可与原音交替回放；服务端暂未配置语音识别密钥，暂不出评分。");
+        return;
+      }
+
+      if (membership) {
+        const decision = evaluateShadowingAccess(membership.state);
+        if (!decision.allowed) {
+          if (decision.kind === "paywall_free_limit") {
+            membership.openPaywall({
+              reason: "shadowing_limit",
+              used: decision.used,
+            });
+          } else {
+            membership.openMemberQuotaExhausted({
+              used: decision.used,
+              limit: decision.limit,
+              resetAt: decision.resetAt,
+            });
+          }
+          return;
+        }
+      }
+
+      // 开发模拟模式下仅做本地内存评分，不调用真实 ASR，也不写入真实学习记录与云同步
+      if (isSimulated) {
+        const simulatedEval = evaluateShadowing(targetSentenceText, targetSentenceText);
+        setEvaluation(simulatedEval);
+        membership?.recordShadowingConsume();
         return;
       }
 
@@ -107,16 +140,24 @@ export function ShadowingSession({
           expectedText: targetSentenceText,
           audioBlob: clip.blob,
           durationSec: clip.durationSec,
-          expectedUserId: targetUserId,
+          expectedUserId: targetUserId ?? undefined,
           signal: controller.signal,
         });
         if (controller.signal.aborted) return;
         setEvaluation(result);
         const nextStore = saveShadowingResult(sectionKey, targetSentenceIndex, result.grade, result.score);
         setStore(nextStore);
+        membership?.recordShadowingConsume();
       } catch (err) {
         if (err instanceof DOMException && err.name === "AbortError") return;
         if (err instanceof ApiError) {
+          if (err.code === "MEMBERSHIP_SHADOWING_QUOTA_EXCEEDED" && membership) {
+            membership.openPaywall({
+              reason: "shadowing_limit",
+              used: membership.state.quotas.shadowingUsed,
+            });
+            return;
+          }
           setNotice(err.message);
         } else {
           setNotice("跟读评分暂时不可用，你仍可回放录音并与原音对比");
@@ -127,7 +168,7 @@ export function ShadowingSession({
         }
       }
     },
-    [asrConfigured, auth?.user?.id, recorderResetKey, sectionKey, sentence],
+    [asrConfigured, auth?.user?.id, membership, recorderResetKey, sectionKey, sentence],
   );
 
   const recorder = useRecorder(recorderResetKey, handleRecorded);

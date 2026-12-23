@@ -676,3 +676,67 @@ html[data-font-zh="lxgw-wenkai"] {
   --font-zh: "LXGW WenKai TC";
   --font-serif: "Source Serif 4", "LXGW WenKai TC", serif;
 }
+
+/* 逐题解析：黄色标答案，播放状态与文字标注独立。 */
+:root {
+  --study-link: #315fb6;
+  --study-neutral: #596779;
+  --study-bg: #e8ebef;
+  --study-sheet: #fafbfc;
+  --study-answer: #fff5d8;
+  --study-marker: #ffe08a;
+  --study-gold: #805606;
+  --study-good: #13664c;
+  --study-bad: #ac4136;
+  --study-em: #263347;
+  --study-inverse: #fff;
+  --study-pad: clamp(14px, 1.58vw, 28px);
+  --study-type: clamp(15px, 1.08vw, 18px);
+  --study-small: clamp(12px, 0.92vw, 15px);
+  --study-en: clamp(16px, 1.22vw, 21px);
+}
+html[data-theme="dark"] {
+  --study-link: #a0c1ff;
+  --study-neutral: #b7c3d4;
+  --study-bg: var(--bg-page);
+  --study-sheet: var(--home-surface);
+  --study-answer: #41351f;
+  --study-marker: #674f16;
+  --study-gold: #ffda88;
+  --study-good: #88d8b6;
+  --study-bad: #ffaca1;
+  --study-em: #d6e3fc;
+  --study-inverse: #1a2840;
+}
+
+/* 会员与支付页 V1：暖金强调 + 中性炭黑/纸白表面，兼容默认/琉璃双材质与明暗模式。 */
+:root {
+  --member-gold: #966021;
+  --member-gold-soft: rgba(150, 96, 33, 0.12);
+  --member-gold-ink: #7d4d16;
+  --member-crown-on-accent: #ffd999;
+  --member-surface: #ffffff;
+  --member-surface-muted: #f5f5f7;
+  --member-surface-elevated: #ffffff;
+  --member-border: rgba(20, 20, 20, 0.12);
+  --member-border-strong: #1c1d20;
+  --member-pay-wechat: #07c160;
+  --member-pay-alipay: #1677ff;
+  --member-backdrop: rgba(24, 27, 32, 0.34);
+  --font-member-heading: clamp(22px, 2.3vw, 32px);
+  --font-member-price: clamp(28px, 3vw, 40px);
+  --font-member-subprice: clamp(18px, 1.8vw, 24px);
+}
+
+html[data-theme="dark"] {
+  --member-gold: #e6b872;
+  --member-gold-soft: rgba(230, 184, 114, 0.16);
+  --member-gold-ink: #f3cf93;
+  --member-crown-on-accent: #7d4d16;
+  --member-surface: #232428;
+  --member-surface-muted: #1b1c20;
+  --member-surface-elevated: #2a2c31;
+  --member-border: rgba(255, 255, 255, 0.14);
+  --member-border-strong: #eceef2;
+  --member-backdrop: rgba(0, 0, 0, 0.58);
+}
