@@ -8,6 +8,16 @@
   min-width: 0;
   min-height: 0;
   padding: var(--stats-card-pad);
+  animation: statsCardFadeIn 700ms var(--ease-out) both;
+}
+
+@keyframes statsCardFadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
 }
 
 .header {
@@ -96,6 +106,13 @@
   line-height: 1;
 }
 
+.kpiUnit {
+  color: var(--text-secondary);
+  font-size: var(--font-body);
+  font-weight: 600;
+  line-height: 1;
+}
+
 .kpiDelta {
   color: var(--text-secondary);
   font-size: var(--font-meta);
@@ -179,6 +196,34 @@
   stroke-linejoin: round;
 }
 
+.growthLineAnimated {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  animation: statsLineDraw 1800ms cubic-bezier(0.25, 0.46, 0.45, 0.94) forwards;
+}
+
+.growthAreaAnimated {
+  opacity: 0;
+  animation: statsSoftReveal 1400ms var(--ease-out) 250ms forwards;
+}
+
+.growthPointAnimated {
+  opacity: 0;
+  animation: statsSoftReveal 650ms var(--ease-out) 950ms forwards;
+}
+
+@keyframes statsLineDraw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes statsSoftReveal {
+  to {
+    opacity: 1;
+  }
+}
+
 .retryLine {
   fill: none;
   stroke: var(--stats-chart-retry);
@@ -227,6 +272,51 @@
   white-space: nowrap;
 }
 
+.previewWrap {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  min-height: var(--stats-chart-height);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.previewSvg {
+  width: 100%;
+  height: 100%;
+  min-height: var(--stats-chart-height);
+  opacity: 0.45;
+  display: block;
+}
+
+.previewLine {
+  fill: none;
+  stroke: var(--stats-chart-first);
+  stroke-width: 2;
+  stroke-dasharray: 5 5;
+  stroke-linecap: round;
+}
+
+.previewOverlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-sm);
+  padding: var(--space-sm);
+  text-align: center;
+}
+
+.previewHint {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: var(--font-meta);
+  font-weight: 500;
+}
+
 /* 题型强弱 & 错因诊断横向条 */
 .barList {
   display: flex;
@@ -243,6 +333,10 @@
   align-items: center;
   gap: var(--space-sm);
   min-width: 0;
+}
+
+.barRowWideValue {
+  grid-template-columns: auto minmax(0, 1fr) minmax(3.6rem, auto);
 }
 
 .barLabelPill {
@@ -298,7 +392,7 @@
   height: 100%;
   border-radius: inherit;
   background: var(--stats-bar-fill);
-  transition: width var(--motion-normal) var(--ease-out);
+  transition: width 1600ms cubic-bezier(0.25, 0.46, 0.45, 0.94);
 }
 
 .barFillMid {
@@ -363,6 +457,12 @@
   background: var(--stats-heatmap-4);
 }
 
+.heatCellToday {
+  outline: 1.5px dashed var(--stats-chart-first);
+  outline-offset: -1.5px;
+  background: var(--stats-heatmap-1);
+}
+
 .heatCell:hover {
   z-index: 1;
   transform: scale(var(--glass-hover-scale));
@@ -415,6 +515,35 @@
 .accumLabel {
   color: var(--text-secondary);
   font-size: var(--font-meta);
+  white-space: nowrap;
+}
+
+.accumMetaCol {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.12rem;
+  min-width: 0;
+}
+
+.accumSub {
+  color: var(--text-muted);
+  font-size: var(--stats-pill-font);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.conquestSummaryRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-xs);
+  flex-wrap: wrap;
+}
+
+.conquestSubHint {
+  color: var(--text-muted);
+  font-size: var(--stats-pill-font);
   white-space: nowrap;
 }
 
@@ -476,6 +605,20 @@
   box-shadow: var(--shadow-inset-thin);
 }
 
+:global(html[data-visual="minimal"]) .card,
+:global(html[data-visual="minimal"]) .growthLineAnimated,
+:global(html[data-visual="minimal"]) .growthAreaAnimated,
+:global(html[data-visual="minimal"]) .growthPointAnimated {
+  animation: none;
+  opacity: 1;
+  stroke-dasharray: none;
+  stroke-dashoffset: 0;
+}
+
+:global(html[data-visual="minimal"]) .barFill {
+  transition: none;
+}
+
 :global(html[data-visual="minimal"]) .heatCell {
   box-shadow: var(--shadow-matrix);
   transition: none;
@@ -486,6 +629,16 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
+  .card,
+  .growthLineAnimated,
+  .growthAreaAnimated,
+  .growthPointAnimated {
+    animation: none;
+    opacity: 1;
+    stroke-dasharray: none;
+    stroke-dashoffset: 0;
+  }
+
   .barFill,
   .heatCell {
     transition: none;

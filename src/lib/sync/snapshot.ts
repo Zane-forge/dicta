@@ -1,11 +1,17 @@
 import {
   LEARNING_PREFERENCES_STORAGE_KEY,
+  LISTENING_TIME_STORAGE_KEY,
   NOTEBOOK_LINKS_STORAGE_KEY,
   NOTEBOOK_STORAGE_KEY,
   PAPER_ACTIVITY_STORAGE_KEY,
   PROGRESS_STORAGE_KEY,
   SHADOWING_STORAGE_KEY,
 } from "../../config";
+import {
+  hasListeningTimeData,
+  parseListeningTimeStore,
+  type ListeningTimeStore,
+} from "../listeningTime";
 import {
   emptyLearningPreferences,
   hasCustomLearningPreferences,
@@ -49,6 +55,7 @@ export interface LearningSnapshot {
   notebookLinks: NotebookLinksStore;
   paperActivity: PaperActivityStore;
   shadowing?: ShadowingStore;
+  listeningTime?: ListeningTimeStore;
   preferences?: LearningPreferences;
   meta: LearningSyncMeta;
 }
@@ -199,6 +206,15 @@ export function sanitizeLearningSnapshot(value: unknown): LearningSnapshot | nul
     }
   }
 
+  let listeningTime: ListeningTimeStore | undefined;
+  if (value.listeningTime !== undefined) {
+    const parsed = parseListeningTimeStore(value.listeningTime);
+    if (!parsed) return null;
+    if (hasListeningTimeData(parsed)) {
+      listeningTime = parsed;
+    }
+  }
+
   let preferences = emptyLearningPreferences();
   if (value.preferences !== undefined) {
     const parsed = parseLearningPreferences(value.preferences);
@@ -215,6 +231,7 @@ export function sanitizeLearningSnapshot(value: unknown): LearningSnapshot | nul
     notebookLinks,
     paperActivity,
     ...(shadowing ? { shadowing } : {}),
+    ...(listeningTime ? { listeningTime } : {}),
     preferences,
     meta,
   };
@@ -231,6 +248,7 @@ export function summarizeLearningData(snapshot: LearningSnapshot): GuestImportSu
   const paperDrafts = Object.keys(snapshot.paperActivity.drafts).length;
   const paperAttempts = snapshot.paperActivity.attempts.length;
   const shadowingSections = Object.keys(snapshot.shadowing?.sections ?? {}).length;
+  const hasListening = hasListeningTimeData(snapshot.listeningTime);
   const hasPrefs = snapshot.preferences ? hasCustomLearningPreferences(snapshot.preferences) : false;
   const hasData =
     dictationSections > 0 ||
@@ -239,6 +257,7 @@ export function summarizeLearningData(snapshot: LearningSnapshot): GuestImportSu
     paperDrafts > 0 ||
     paperAttempts > 0 ||
     shadowingSections > 0 ||
+    hasListening ||
     hasPrefs ||
     Object.keys(snapshot.notebook.epochs).length > 0;
   return {
@@ -257,5 +276,6 @@ export const SYNC_STORAGE_KEYS = [
   NOTEBOOK_LINKS_STORAGE_KEY,
   PAPER_ACTIVITY_STORAGE_KEY,
   SHADOWING_STORAGE_KEY,
+  LISTENING_TIME_STORAGE_KEY,
   LEARNING_PREFERENCES_STORAGE_KEY,
 ] as const;

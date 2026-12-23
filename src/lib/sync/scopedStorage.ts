@@ -1,6 +1,7 @@
 import {
   ACCOUNT_STORAGE_PREFIX,
   LEARNING_PREFERENCES_STORAGE_KEY,
+  LISTENING_TIME_STORAGE_KEY,
   NOTEBOOK_LINKS_STORAGE_KEY,
   NOTEBOOK_STORAGE_KEY,
   PAPER_ACTIVITY_STORAGE_KEY,
@@ -41,6 +42,7 @@ import {
 } from "../papers/storage";
 import { emptyProgress, loadProgress, saveProgress, type KeyValueStorage, type ProgressStore } from "../storage";
 import { parseShadowingStore } from "../shadowing";
+import { hasListeningTimeData, parseListeningTimeStore } from "../listeningTime";
 import { linkDeletionKey, type SyncConflict } from "./merge";
 import {
   emptySyncMeta,
@@ -380,6 +382,10 @@ export function readScopeSnapshot(
   const parsedShadowing = rawShadowing ? parseShadowingStore(rawShadowing) : null;
   const hasShadowing = parsedShadowing && Object.keys(parsedShadowing.sections).length > 0;
 
+  const rawListening = safeParseJson(scoped.getItem(LISTENING_TIME_STORAGE_KEY));
+  const parsedListening = rawListening ? parseListeningTimeStore(rawListening) : null;
+  const hasListening = hasListeningTimeData(parsedListening ?? undefined);
+
   return {
     version: 2,
     progress: loadProgress(scoped).store,
@@ -387,6 +393,7 @@ export function readScopeSnapshot(
     notebookLinks: loadNotebookLinks(scoped),
     paperActivity: readPaperActivityStore(scoped),
     ...(hasShadowing ? { shadowing: parsedShadowing } : {}),
+    ...(hasListening && parsedListening ? { listeningTime: parsedListening } : {}),
     preferences: getLearningPreferences(scoped),
     meta: readScopeMeta(scope, storage),
   };
@@ -424,8 +431,18 @@ export function writeScopeSnapshot(
     } catch {
       ok6 = false;
     }
+    let ok7 = true;
+    try {
+      if (hasListeningTimeData(snapshot.listeningTime)) {
+        scoped.setItem(LISTENING_TIME_STORAGE_KEY, JSON.stringify(snapshot.listeningTime));
+      } else {
+        storage.removeItem(scopedStorageKey(scope, LISTENING_TIME_STORAGE_KEY));
+      }
+    } catch {
+      ok7 = false;
+    }
     writeScopeMeta(scope, snapshot.meta, storage);
-    return ok1 && ok2 && ok3 && ok4 && ok5 && ok6;
+    return ok1 && ok2 && ok3 && ok4 && ok5 && ok6 && ok7;
   });
 }
 

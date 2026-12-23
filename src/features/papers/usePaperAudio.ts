@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { PLAYBACK_RATES } from "../../config";
+import { attachListeningTimeTracker } from "../../lib/listeningTime";
 
 export interface PaperAudioController {
   playing: boolean;
@@ -45,6 +46,7 @@ export function usePaperAudio(
     const audio = new Audio(src);
     audio.preload = "metadata";
     audioRef.current = audio;
+    const detachListening = attachListeningTimeTracker(audio);
     initialApplied.current = false;
     setError(false);
     setPlaying(false);
@@ -85,6 +87,7 @@ export function usePaperAudio(
     return () => {
       onTimePauseRef.current?.(audio.currentTime);
       audio.pause();
+      detachListening();
       audio.removeEventListener("loadedmetadata", onLoaded);
       audio.removeEventListener("timeupdate", onTimeUpdate);
       audio.removeEventListener("play", onPlay);

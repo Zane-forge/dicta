@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { WAVEFORM_BARS } from "../../config";
+import { attachListeningTimeTracker } from "../../lib/listeningTime";
 import type { MediaClipSpec } from "../../lib/notebook";
 import { waveformPeaks } from "../practice/waveform";
 
@@ -74,6 +75,7 @@ export interface MediaClipState {
  */
 export function useMediaClipPlayer(clips: readonly MediaClipSpec[]): MediaClipState {
   const audioRef = useRef<HTMLAudioElement | null>(null);
+  const detachListeningRef = useRef<(() => void) | null>(null);
   const activeClipRef = useRef<MediaClipSpec | null>(null);
   const [activeId, setActiveId] = useState<string | null>(null);
   const [playing, setPlaying] = useState(false);
@@ -97,6 +99,8 @@ export function useMediaClipPlayer(clips: readonly MediaClipSpec[]): MediaClipSt
       const audio = audioRef.current;
       if (audio) {
         audio.pause();
+        detachListeningRef.current?.();
+        detachListeningRef.current = null;
         audio.src = "";
         audioRef.current = null;
       }
@@ -179,6 +183,8 @@ export function useMediaClipPlayer(clips: readonly MediaClipSpec[]): MediaClipSt
         created.addEventListener("error", () => {
           setPlaying(false);
         });
+        detachListeningRef.current?.();
+        detachListeningRef.current = attachListeningTimeTracker(created);
         audioRef.current = created;
       }
       const audio = audioRef.current;

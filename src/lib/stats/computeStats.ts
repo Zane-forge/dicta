@@ -1,58 +1,40 @@
 import { shanghaiDay } from "../calendar";
-import {
-  cetMaterialForPart,
-  cetMaterialLabel,
-  examOfBookId,
-  type CetMaterialType,
-  type ExamId,
-} from "../exam";
 import type { ErrorType } from "../judge";
+import { emptyListeningTimeStore } from "../listeningTime";
 import { derivePaperItems, deriveWordItems } from "../notebook/viewModel";
 import { paperErrorCounts, type PaperAttemptRecord } from "../papers/storage";
-import type { QuestionGroup, QuestionKind } from "../papers/types";
 import { computeStreakStats, offsetDayKey } from "../points/rules";
-import { canonicalSectionKey } from "../storage/progress";
-import type { BlankAttempt } from "../storage/types";
+import { emptyShadowingStore } from "../shadowing";
 import type {
-  AccuracyTrendPoint,
-  AccuracyTrendStats,
-  AccumulationStats,
   ActivityHeatmapStats,
-  DigestionStats,
+  AssetWallStats,
+  ConquestStats,
   ErrorDiagnosisRow,
   ErrorDiagnosisStats,
+  GrowthTrendPoint,
+  GrowthTrendStats,
   HeatmapCell,
+  NextTargetWordItem,
+  PracticeMapRow,
   StatsInput,
   StatsRange,
   StatsSnapshot,
-  StrengthRow,
-  StubbornWordItem,
 } from "./types";
 
 const WEEKDAY_LABELS = ["周日", "周一", "周二", "周三", "周四", "周五", "周六"] as const;
 const CANONICAL_ERROR_ORDER: readonly ErrorType[] = ["misheard", "spelling", "plural", "wordCount", "empty"];
-const IELTS_KINDS: readonly { key: QuestionKind; label: string }[] = [
-  { key: "completion", label: "填空" },
-  { key: "choice", label: "选择" },
-  { key: "matching", label: "匹配" },
-  { key: "map", label: "地图" },
-];
-const CET4_MATERIALS: readonly CetMaterialType[] = ["news", "conversation", "passage"];
-const CET6_MATERIALS: readonly CetMaterialType[] = ["conversation", "passage", "lecture"];
 const HEATMAP_DAYS = 40;
 const MAX_TREND_BUCKETS = 14;
+/** 历史旧记录缺少真实播放埋点时的保底估算系数（方案 A） */
+const FALLBACK_SEC_PER_PAPER_QUESTION = 35;
+const FALLBACK_SEC_PER_INTENSIVE_BLANK = 18;
+const FALLBACK_SEC_PER_SHADOWING_ATTEMPT = 10;
 
 function toDayKey(iso: string | null | undefined): string | null {
   if (!iso) return null;
   const ms = Date.parse(iso);
   if (!Number.isFinite(ms)) return null;
   return shanghaiDay(ms);
-}
-
-function toTimestamp(iso: string | null | undefined): number | null {
-  if (!iso) return null;
-  const ms = Date.parse(iso);
-  return Number.isFinite(ms) ? ms : null;
 }
 
 function weekdayLabel(dayKey: string): string {
@@ -76,289 +58,247 @@ function rangeStartDay(range: StatsRange, today: string): string | null {
   return null;
 }
 
-function bookIdFromSectionKey(rawKey: string): string | null {
-  const canonical = canonicalSectionKey(rawKey);
-  if (!canonical) return null;
-  const sep = canonical.indexOf(":");
-  return sep > 0 ? canonical.slice(0, sep) : null;
+function secondsToDisplayMinutes(seconds: number): number {
+  if (!Number.isFinite(seconds) || seconds <= 0) return 0;
+  return Math.max(1, Math.round(seconds / 60));
 }
 
-function accuracyOfBlankMap(map: Record<string, BlankAttempt>): number | null {
-  const entries = Object.values(map);
-  if (entries.length === 0) return null;
-  let correct = 0;
-  for (const item of entries) {
-    if (item.result.correct) correct += 1;
-  }
-  return Math.round((correct / entries.length) * 100);
+function isDailyGroupId(groupId: string): boolean {
+  return groupId.startsWith("daily-");
 }
 
-interface TrendRecord {
-  kind: "first" | "retry";
-  accuracy: number;
-  dayKey: string;
-  ts: number;
+function attemptFallbackDurationSec(attempt: PaperAttemptRecord): number {
+  return Math.max(1, attempt.total) * FALLBACK_SEC_PER_PAPER_QUESTION;
 }
 
-function meanOf(values: readonly number[]): number | null {
-  if (values.length === 0) return null;
-  let sum = 0;
-  for (const v of values) sum += v;
-  return sum / values.length;
-}
+function computeGrowth(input: StatsInput, today: string): GrowthTrendStats {
+  const listeningTime = input.listeningTime ?? emptyListeningTimeStore();
+  const shadowing = input.shadowing ?? emptyShadowingStore();
 
-function computeTrend(
-  exam: ExamId,
-  range: StatsRange,
-  today: string,
-  examAttempts: readonly PaperAttemptRecord[],
-  progress: StatsInput["progress"],
-): AccuracyTrendStats {
-  const records: TrendRecord[] = [];
+  const fallbackSecByDay = new Map<string, number>();
+  const activitiesByDay = new Map<string, number>();
 
-  // 1. Paper attempts: group by groupId, sort ascending by submittedAt -> 1st is first, 2nd+ is retry
-  const byGroup = new Map<string, PaperAttemptRecord[]>();
-  for (const attempt of examAttempts) {
-    const list = byGroup.get(attempt.groupId);
-    if (list) list.push(attempt);
-    else byGroup.set(attempt.groupId, [attempt]);
-  }
-  for (const groupAttempts of byGroup.values()) {
-    const sorted = [...groupAttempts].sort((a, b) => {
-      const ta = toTimestamp(a.submittedAt) ?? 0;
-      const tb = toTimestamp(b.submittedAt) ?? 0;
-      return ta - tb || a.id.localeCompare(b.id);
-    });
-    sorted.forEach((attempt, idx) => {
-      const ts = toTimestamp(attempt.submittedAt);
-      const dayKey = toDayKey(attempt.submittedAt);
-      if (ts === null || dayKey === null) return;
-      records.push({
-        kind: idx === 0 ? "first" : "retry",
-        accuracy: attempt.accuracy,
-        dayKey,
-        ts,
-      });
-    });
+  const bumpMap = (map: Map<string, number>, dayKey: string | null, delta: number) => {
+    if (!dayKey || delta <= 0) return;
+    map.set(dayKey, (map.get(dayKey) ?? 0) + delta);
+  };
+
+  // 1. 刷题 / 每日精听 / 导入听力
+  for (const attempt of input.paperActivity.attempts) {
+    const dayKey = toDayKey(attempt.submittedAt);
+    if (!dayKey) continue;
+    bumpMap(activitiesByDay, dayKey, 1);
+    bumpMap(fallbackSecByDay, dayKey, attemptFallbackDurationSec(attempt));
   }
 
-  // 2. Intensive sections: firstResults -> first, merged retryResults -> retry
-  for (const [rawKey, sec] of Object.entries(progress.sections)) {
-    const bookId = bookIdFromSectionKey(rawKey);
-    if (!bookId || examOfBookId(bookId) !== exam) continue;
-    if (!sec.completedAt) continue;
-    const ts = toTimestamp(sec.completedAt);
+  // 2. 逐句精听完成节
+  for (const sec of Object.values(input.progress.sections)) {
     const dayKey = toDayKey(sec.completedAt);
-    if (ts === null || dayKey === null) continue;
+    if (!dayKey) continue;
+    bumpMap(activitiesByDay, dayKey, 1);
+    const blankCount = Math.max(1, Object.keys(sec.firstResults).length);
+    bumpMap(fallbackSecByDay, dayKey, blankCount * FALLBACK_SEC_PER_INTENSIVE_BLANK);
+  }
 
-    const firstAcc = accuracyOfBlankMap(sec.firstResults);
-    if (firstAcc !== null) {
-      records.push({ kind: "first", accuracy: firstAcc, dayKey, ts });
-    }
-    if (Object.keys(sec.retryResults).length > 0) {
-      const merged: Record<string, BlankAttempt> = { ...sec.firstResults, ...sec.retryResults };
-      const retryAcc = accuracyOfBlankMap(merged);
-      if (retryAcc !== null) {
-        records.push({ kind: "retry", accuracy: retryAcc, dayKey, ts });
-      }
+  // 3. 开口跟读
+  for (const sec of Object.values(shadowing.sections)) {
+    for (const sentence of Object.values(sec.sentences)) {
+      const dayKey = toDayKey(sentence.updatedAt);
+      if (!dayKey) continue;
+      const attempts = Math.max(1, sentence.attempts);
+      bumpMap(activitiesByDay, dayKey, attempts);
+      bumpMap(fallbackSecByDay, dayKey, attempts * FALLBACK_SEC_PER_SHADOWING_ATTEMPT);
     }
   }
 
-  const startDay = rangeStartDay(range, today);
-  const inRange = records.filter((r) => isInDayRange(r.dayKey, startDay, today));
-  const currentMean = meanOf(inRange.map((r) => r.accuracy));
-  const overallAccuracy = currentMean === null ? null : Math.round(currentMean);
-
-  // Delta vs previous period
-  let deltaPercent: number | null = null;
-  if (range === "7d" && currentMean !== null) {
-    const prevStart = offsetDayKey(today, -13);
-    const prevEnd = offsetDayKey(today, -7);
-    const prevMean = meanOf(
-      records.filter((r) => isInDayRange(r.dayKey, prevStart, prevEnd)).map((r) => r.accuracy),
-    );
-    if (prevMean !== null) {
-      deltaPercent = Math.round((currentMean - prevMean) * 10) / 10;
-    }
-  } else if (range === "30d" && currentMean !== null) {
-    const prevStart = offsetDayKey(today, -59);
-    const prevEnd = offsetDayKey(today, -30);
-    const prevMean = meanOf(
-      records.filter((r) => isInDayRange(r.dayKey, prevStart, prevEnd)).map((r) => r.accuracy),
-    );
-    if (prevMean !== null) {
-      deltaPercent = Math.round((currentMean - prevMean) * 10) / 10;
-    }
-  } else if (range === "all") {
-    const sortedAll = [...inRange].sort((a, b) => a.ts - b.ts);
-    if (sortedAll.length >= 11) {
-      const recentMean = meanOf(sortedAll.slice(-10).map((r) => r.accuracy));
-      const earlierMean = meanOf(sortedAll.slice(0, -10).map((r) => r.accuracy));
-      if (recentMean !== null && earlierMean !== null) {
-        deltaPercent = Math.round((recentMean - earlierMean) * 10) / 10;
-      }
-    }
+  // 4. 错词重练
+  for (const redo of input.links.redos) {
+    const dayKey = toDayKey(redo.createdAt);
+    if (!dayKey) continue;
+    bumpMap(activitiesByDay, dayKey, 1);
   }
 
-  // Group in-range records by dayKey
-  const byDay = new Map<string, { first: number[]; retry: number[] }>();
-  for (const r of inRange) {
-    const bucket = byDay.get(r.dayKey) ?? { first: [], retry: [] };
-    if (r.kind === "first") bucket.first.push(r.accuracy);
-    else bucket.retry.push(r.accuracy);
-    byDay.set(r.dayKey, bucket);
+  // 合并所有出现过的自然日（含真实播放时长记录日）
+  const allDaySet = new Set<string>();
+  for (const dayKey of Object.keys(listeningTime.byDay)) allDaySet.add(dayKey);
+  for (const dayKey of fallbackSecByDay.keys()) allDaySet.add(dayKey);
+  for (const dayKey of activitiesByDay.keys()) allDaySet.add(dayKey);
+
+  // 方案 A：每天有效磨耳朵时长 = max(真实播放秒数, 历史完成素材原音频时长保底)
+  const effectiveSecByDay = new Map<string, number>();
+  for (const dayKey of allDaySet) {
+    const tracked = listeningTime.byDay[dayKey] ?? 0;
+    const fallback = fallbackSecByDay.get(dayKey) ?? 0;
+    const effective = Math.max(tracked, fallback);
+    if (effective > 0) effectiveSecByDay.set(dayKey, effective);
   }
 
-  let points: AccuracyTrendPoint[] = [];
-  if (range === "7d") {
+  const startDay = rangeStartDay(input.range, today);
+  const inRangeDays = [...allDaySet]
+    .filter((dayKey) => isInDayRange(dayKey, startDay, today))
+    .sort();
+
+  let totalSeconds = 0;
+  let totalActivities = 0;
+  for (const dayKey of inRangeDays) {
+    totalSeconds += effectiveSecByDay.get(dayKey) ?? 0;
+    totalActivities += activitiesByDay.get(dayKey) ?? 0;
+  }
+  const totalMinutes = secondsToDisplayMinutes(totalSeconds);
+  const hasData = totalSeconds > 0 || totalActivities > 0;
+
+  let points: GrowthTrendPoint[] = [];
+  if (input.range === "7d") {
+    let runningSec = 0;
+    let runningAct = 0;
     points = Array.from({ length: 7 }, (_, i) => {
       const dayKey = offsetDayKey(today, i - 6);
-      const bucket = byDay.get(dayKey);
-      const firstMean = bucket ? meanOf(bucket.first) : null;
-      const retryMean = bucket ? meanOf(bucket.retry) : null;
+      const daySec = effectiveSecByDay.get(dayKey) ?? 0;
+      const dayAct = activitiesByDay.get(dayKey) ?? 0;
+      runningSec += daySec;
+      runningAct += dayAct;
       return {
         label: weekdayLabel(dayKey),
         dayKey,
-        firstAccuracy: firstMean === null ? null : Math.round(firstMean),
-        retryAccuracy: retryMean === null ? null : Math.round(retryMean),
-        firstCount: bucket?.first.length ?? 0,
-        retryCount: bucket?.retry.length ?? 0,
+        dailyMinutes: secondsToDisplayMinutes(daySec),
+        cumulativeMinutes: secondsToDisplayMinutes(runningSec),
+        dailyActivities: dayAct,
+        cumulativeActivities: runningAct,
       };
     });
-  } else {
-    const activeDays = [...byDay.keys()].sort();
-    if (activeDays.length <= MAX_TREND_BUCKETS) {
-      points = activeDays.map((dayKey) => {
-        const bucket = byDay.get(dayKey)!;
-        const firstMean = meanOf(bucket.first);
-        const retryMean = meanOf(bucket.retry);
+  } else if (inRangeDays.length > 0) {
+    if (inRangeDays.length <= MAX_TREND_BUCKETS) {
+      let runningSec = 0;
+      let runningAct = 0;
+      points = inRangeDays.map((dayKey) => {
+        const daySec = effectiveSecByDay.get(dayKey) ?? 0;
+        const dayAct = activitiesByDay.get(dayKey) ?? 0;
+        runningSec += daySec;
+        runningAct += dayAct;
         return {
           label: shortDateLabel(dayKey),
           dayKey,
-          firstAccuracy: firstMean === null ? null : Math.round(firstMean),
-          retryAccuracy: retryMean === null ? null : Math.round(retryMean),
-          firstCount: bucket.first.length,
-          retryCount: bucket.retry.length,
+          dailyMinutes: secondsToDisplayMinutes(daySec),
+          cumulativeMinutes: secondsToDisplayMinutes(runningSec),
+          dailyActivities: dayAct,
+          cumulativeActivities: runningAct,
         };
       });
     } else {
-      // Evenly merge into MAX_TREND_BUCKETS buckets
+      let runningSec = 0;
+      let runningAct = 0;
       points = [];
       for (let b = 0; b < MAX_TREND_BUCKETS; b += 1) {
-        const startIdx = Math.floor((b * activeDays.length) / MAX_TREND_BUCKETS);
-        const endIdx = Math.floor(((b + 1) * activeDays.length) / MAX_TREND_BUCKETS);
-        const slice = activeDays.slice(startIdx, Math.max(startIdx + 1, endIdx));
-        const firstVals: number[] = [];
-        const retryVals: number[] = [];
+        const startIdx = Math.floor((b * inRangeDays.length) / MAX_TREND_BUCKETS);
+        const endIdx = Math.floor(((b + 1) * inRangeDays.length) / MAX_TREND_BUCKETS);
+        const slice = inRangeDays.slice(startIdx, Math.max(startIdx + 1, endIdx));
+        let bucketSec = 0;
+        let bucketAct = 0;
         for (const dayKey of slice) {
-          const bucket = byDay.get(dayKey);
-          if (!bucket) continue;
-          firstVals.push(...bucket.first);
-          retryVals.push(...bucket.retry);
+          bucketSec += effectiveSecByDay.get(dayKey) ?? 0;
+          bucketAct += activitiesByDay.get(dayKey) ?? 0;
         }
+        runningSec += bucketSec;
+        runningAct += bucketAct;
         const lastDay = slice[slice.length - 1]!;
-        const firstMean = meanOf(firstVals);
-        const retryMean = meanOf(retryVals);
         points.push({
           label: shortDateLabel(lastDay),
           dayKey: lastDay,
-          firstAccuracy: firstMean === null ? null : Math.round(firstMean),
-          retryAccuracy: retryMean === null ? null : Math.round(retryMean),
-          firstCount: firstVals.length,
-          retryCount: retryVals.length,
+          dailyMinutes: secondsToDisplayMinutes(bucketSec),
+          cumulativeMinutes: secondsToDisplayMinutes(runningSec),
+          dailyActivities: bucketAct,
+          cumulativeActivities: runningAct,
         });
       }
+    }
+
+    // 只有 1 个数据点时，前置一个“起步”点，视觉上呈现清晰的向上爬坡感
+    if (points.length === 1 && hasData) {
+      const only = points[0]!;
+      const prevDay = offsetDayKey(only.dayKey, -1);
+      points = [
+        {
+          label: "起步",
+          dayKey: prevDay,
+          dailyMinutes: 0,
+          cumulativeMinutes: 0,
+          dailyActivities: 0,
+          cumulativeActivities: 0,
+        },
+        only,
+      ];
     }
   }
 
   return {
-    overallAccuracy,
-    deltaPercent,
+    totalSeconds,
+    totalMinutes,
+    totalActivities,
     points,
-    hasFirstData: points.some((p) => p.firstAccuracy !== null),
-    hasRetryData: points.some((p) => p.retryAccuracy !== null),
+    hasData,
   };
 }
 
-function computeStrengths(
-  exam: ExamId,
-  range: StatsRange,
-  today: string,
-  examAttempts: readonly PaperAttemptRecord[],
-  groupById: ReadonlyMap<string, QuestionGroup>,
-): StrengthRow[] {
-  const startDay = rangeStartDay(range, today);
-  const inRangeAttempts = examAttempts.filter((a) => {
-    const dayKey = toDayKey(a.submittedAt);
-    return dayKey !== null && isInDayRange(dayKey, startDay, today);
-  });
+function computePracticeMap(input: StatsInput, today: string): PracticeMapRow[] {
+  const startDay = rangeStartDay(input.range, today);
+  const shadowing = input.shadowing ?? emptyShadowingStore();
 
-  if (exam === "ielts") {
-    const totals = new Map<QuestionKind, { correct: number; total: number }>();
-    for (const { key } of IELTS_KINDS) totals.set(key, { correct: 0, total: 0 });
-    for (const attempt of inRangeAttempts) {
-      const group = groupById.get(attempt.groupId);
-      const primaryKind = group?.kinds[0];
-      if (!primaryKind) continue;
-      const acc = totals.get(primaryKind);
-      if (!acc) continue;
-      acc.correct += attempt.correct;
-      acc.total += attempt.total;
+  let paperQuestions = 0;
+  let dailyCount = 0;
+  for (const attempt of input.paperActivity.attempts) {
+    const dayKey = toDayKey(attempt.submittedAt);
+    if (!dayKey || !isInDayRange(dayKey, startDay, today)) continue;
+    if (isDailyGroupId(attempt.groupId)) {
+      dailyCount += 1;
+    } else {
+      paperQuestions += attempt.total;
     }
-    return IELTS_KINDS.map(({ key, label }) => {
-      const acc = totals.get(key)!;
-      return {
-        key,
-        label,
-        accuracy: acc.total > 0 ? Math.round((acc.correct / acc.total) * 100) : null,
-        correct: acc.correct,
-        total: acc.total,
-      };
-    });
   }
 
-  const materials = exam === "cet4" ? CET4_MATERIALS : CET6_MATERIALS;
-  const totals = new Map<CetMaterialType, { correct: number; total: number }>();
-  for (const m of materials) totals.set(m, { correct: 0, total: 0 });
-
-  for (const attempt of inRangeAttempts) {
-    const group = groupById.get(attempt.groupId);
-    if (!group) continue;
-    const mat = group.materialType ?? cetMaterialForPart(exam, group.part);
-    if (!mat) continue;
-    const acc = totals.get(mat);
-    if (!acc) continue;
-    acc.correct += attempt.correct;
-    acc.total += attempt.total;
+  let intensiveBlanks = 0;
+  for (const sec of Object.values(input.progress.sections)) {
+    const dayKey = toDayKey(sec.completedAt);
+    if (!dayKey || !isInDayRange(dayKey, startDay, today)) continue;
+    intensiveBlanks += Object.keys(sec.firstResults).length;
   }
 
-  return materials.map((key) => {
-    const acc = totals.get(key)!;
-    return {
-      key,
-      label: cetMaterialLabel(key),
-      accuracy: acc.total > 0 ? Math.round((acc.correct / acc.total) * 100) : null,
-      correct: acc.correct,
-      total: acc.total,
-    };
-  });
+  let shadowingSentences = 0;
+  for (const sec of Object.values(shadowing.sections)) {
+    for (const sentence of Object.values(sec.sentences)) {
+      const dayKey = toDayKey(sentence.updatedAt);
+      if (!dayKey || !isInDayRange(dayKey, startDay, today)) continue;
+      shadowingSentences += 1;
+    }
+  }
+
+  let redoCount = 0;
+  for (const redo of input.links.redos) {
+    const dayKey = toDayKey(redo.createdAt);
+    if (!dayKey || !isInDayRange(dayKey, startDay, today)) continue;
+    redoCount += 1;
+  }
+
+  const rawRows = [
+    { key: "paper" as const, label: "真题刷题", count: paperQuestions, unit: "题" },
+    { key: "intensive" as const, label: "逐句精听", count: intensiveBlanks, unit: "词" },
+    { key: "daily" as const, label: "每日精听", count: dailyCount, unit: "篇" },
+    { key: "shadowing" as const, label: "开口跟读", count: shadowingSentences, unit: "句" },
+    { key: "redo" as const, label: "错词巩固", count: redoCount, unit: "次" },
+  ];
+
+  const maxCount = Math.max(0, ...rawRows.map((r) => r.count));
+  return rawRows.map((row) => ({
+    ...row,
+    percent: maxCount > 0 && row.count > 0 ? Math.max(12, Math.round((row.count / maxCount) * 100)) : 0,
+  }));
 }
 
-function computeErrors(
-  exam: ExamId,
-  range: StatsRange,
-  today: string,
-  examAttempts: readonly PaperAttemptRecord[],
-  progress: StatsInput["progress"],
-): ErrorDiagnosisStats {
-  const startDay = rangeStartDay(range, today);
+function computeErrors(input: StatsInput, today: string): ErrorDiagnosisStats {
+  const startDay = rangeStartDay(input.range, today);
   const counts = new Map<ErrorType, number>();
   for (const t of CANONICAL_ERROR_ORDER) counts.set(t, 0);
 
-  // Intensive completed sections in range
-  for (const [rawKey, sec] of Object.entries(progress.sections)) {
-    const bookId = bookIdFromSectionKey(rawKey);
-    if (!bookId || examOfBookId(bookId) !== exam) continue;
+  for (const sec of Object.values(input.progress.sections)) {
     const dayKey = toDayKey(sec.completedAt);
     if (!dayKey || !isInDayRange(dayKey, startDay, today)) continue;
     for (const attempt of Object.values(sec.firstResults)) {
@@ -368,8 +308,7 @@ function computeErrors(
     }
   }
 
-  // Paper attempts in range
-  for (const attempt of examAttempts) {
+  for (const attempt of input.paperActivity.attempts) {
     const dayKey = toDayKey(attempt.submittedAt);
     if (!dayKey || !isInDayRange(dayKey, startDay, today)) continue;
     for (const item of paperErrorCounts(attempt.items)) {
@@ -402,11 +341,14 @@ function heatmapLevel(count: number): HeatmapCell["level"] {
 }
 
 function computeHeatmap(input: StatsInput, today: string): ActivityHeatmapStats {
+  const shadowing = input.shadowing ?? emptyShadowingStore();
+  const listeningTime = input.listeningTime ?? emptyListeningTimeStore();
   const countsByDay = new Map<string, number>();
-  const bump = (iso: string | null | undefined) => {
+
+  const bump = (iso: string | null | undefined, delta = 1) => {
     const dayKey = toDayKey(iso);
     if (!dayKey) return;
-    countsByDay.set(dayKey, (countsByDay.get(dayKey) ?? 0) + 1);
+    countsByDay.set(dayKey, (countsByDay.get(dayKey) ?? 0) + delta);
   };
 
   for (const sec of Object.values(input.progress.sections)) {
@@ -420,6 +362,16 @@ function computeHeatmap(input: StatsInput, today: string): ActivityHeatmapStats 
   }
   for (const redo of input.links.redos) {
     bump(redo.createdAt);
+  }
+  for (const sec of Object.values(shadowing.sections)) {
+    for (const sentence of Object.values(sec.sentences)) {
+      bump(sentence.updatedAt);
+    }
+  }
+  for (const [dayKey, sec] of Object.entries(listeningTime.byDay)) {
+    if (sec > 0 && /^\d{4}-\d{2}-\d{2}$/.test(dayKey)) {
+      countsByDay.set(dayKey, Math.max(1, countsByDay.get(dayKey) ?? 0));
+    }
   }
 
   if (input.cloudCheckIn?.recentDays) {
@@ -437,6 +389,7 @@ function computeHeatmap(input: StatsInput, today: string): ActivityHeatmapStats 
       dayKey,
       count,
       level: heatmapLevel(count),
+      isToday: dayKey === today,
     };
   });
 
@@ -447,10 +400,13 @@ function computeHeatmap(input: StatsInput, today: string): ActivityHeatmapStats 
     if (dayKey.startsWith(monthPrefix)) monthActiveDays += 1;
   }
 
+  const localStreak = computeStreakStats(sortedActiveDays, today);
   const streakDays = input.cloudCheckIn
-    ? input.cloudCheckIn.currentStreak
-    : computeStreakStats(sortedActiveDays, today).currentStreak;
-
+    ? Math.max(input.cloudCheckIn.currentStreak, localStreak.currentStreak)
+    : localStreak.currentStreak;
+  const longestStreak = input.cloudCheckIn
+    ? Math.max(input.cloudCheckIn.longestStreak, localStreak.longestStreak)
+    : localStreak.longestStreak;
   const totalActiveDays = input.cloudCheckIn
     ? Math.max(sortedActiveDays.length, input.cloudCheckIn.totalDays)
     : sortedActiveDays.length;
@@ -458,34 +414,62 @@ function computeHeatmap(input: StatsInput, today: string): ActivityHeatmapStats 
   return {
     cells,
     streakDays,
+    longestStreak,
     monthActiveDays,
     totalActiveDays,
   };
 }
 
-function computeAccumulation(
-  exam: ExamId,
-  examAttempts: readonly PaperAttemptRecord[],
-  progress: StatsInput["progress"],
-): AccumulationStats {
+function computeAssets(input: StatsInput, today: string): AssetWallStats {
+  const startDay = rangeStartDay(input.range, today);
+  const shadowing = input.shadowing ?? emptyShadowingStore();
+
+  let intensiveCorrectWords = 0;
   let intensiveSections = 0;
-  for (const [rawKey, sec] of Object.entries(progress.sections)) {
-    const bookId = bookIdFromSectionKey(rawKey);
-    if (!bookId || examOfBookId(bookId) !== exam) continue;
-    if (sec.completedAt !== null) intensiveSections += 1;
+  for (const sec of Object.values(input.progress.sections)) {
+    const dayKey = toDayKey(sec.completedAt);
+    if (!dayKey || !isInDayRange(dayKey, startDay, today)) continue;
+    intensiveSections += 1;
+    const merged = { ...sec.firstResults, ...sec.retryResults };
+    for (const attempt of Object.values(merged)) {
+      if (attempt.result.correct) intensiveCorrectWords += 1;
+    }
   }
 
-  let paperQuestions = 0;
+  let paperCorrectQuestions = 0;
   let stamps = 0;
-  for (const attempt of examAttempts) {
-    paperQuestions += attempt.total;
+  for (const attempt of input.paperActivity.attempts) {
+    const dayKey = toDayKey(attempt.submittedAt);
+    if (!dayKey || !isInDayRange(dayKey, startDay, today)) continue;
+    paperCorrectQuestions += attempt.correct;
     if (attempt.stamped === true) stamps += 1;
   }
 
+  let shadowingSentences = 0;
+  let shadowingAttempts = 0;
+  for (const sec of Object.values(shadowing.sections)) {
+    for (const sentence of Object.values(sec.sentences)) {
+      const dayKey = toDayKey(sentence.updatedAt);
+      if (!dayKey || !isInDayRange(dayKey, startDay, today)) continue;
+      shadowingSentences += 1;
+      shadowingAttempts += Math.max(1, sentence.attempts);
+    }
+  }
+
+  const totalPoints =
+    input.cloudPointsTotal !== undefined && input.cloudPointsTotal !== null
+      ? input.cloudPointsTotal
+      : input.cloudCheckIn
+        ? input.cloudCheckIn.pointsBalance
+        : null;
+
   return {
+    conqueredItems: intensiveCorrectWords + paperCorrectQuestions,
+    shadowingSentences,
+    shadowingAttempts,
     intensiveSections,
-    paperQuestions,
     stamps,
+    totalPoints,
   };
 }
 
@@ -502,7 +486,7 @@ function topErrorTypesForOccurrences(errorTypes: readonly (ErrorType | null)[]):
     .map(([type]) => type);
 }
 
-function computeDigestion(input: StatsInput): DigestionStats {
+function computeConquest(input: StatsInput): ConquestStats {
   const emptySources = { sections: new Map(), papers: new Map() };
   const wordItems = deriveWordItems({
     notebook: input.notebook,
@@ -519,7 +503,7 @@ function computeDigestion(input: StatsInput): DigestionStats {
     query: "",
   });
 
-  interface ExamWordStat {
+  interface WordStat {
     wordId: string;
     answer: string;
     wrongCount: number;
@@ -528,38 +512,49 @@ function computeDigestion(input: StatsInput): DigestionStats {
     errorTypes: ErrorType[];
   }
 
-  const examWrongWords: ExamWordStat[] = [];
+  const wrongWords: WordStat[] = [];
   for (const item of wordItems) {
-    const examWrongOccs = item.occurrences.filter(
-      (occ) => occ.kind === "wrong" && examOfBookId(occ.bookId) === input.exam,
-    );
-    if (examWrongOccs.length === 0) continue;
+    const wrongOccs = item.occurrences.filter((occ) => occ.kind === "wrong");
+    if (wrongOccs.length === 0) continue;
     const mastered = item.redos.length > 0 && item.redos[0]?.correct === true;
-    const latestAt = examWrongOccs.reduce(
+    const latestAt = wrongOccs.reduce(
       (max, occ) => (occ.createdAt > max ? occ.createdAt : max),
-      examWrongOccs[0]!.createdAt,
+      wrongOccs[0]!.createdAt,
     );
-    examWrongWords.push({
+    wrongWords.push({
       wordId: item.id,
       answer: item.answer,
-      wrongCount: examWrongOccs.length,
+      wrongCount: wrongOccs.length,
       latestAt,
       mastered,
-      errorTypes: topErrorTypesForOccurrences(examWrongOccs.map((o) => o.errorType)),
+      errorTypes: topErrorTypesForOccurrences(wrongOccs.map((o) => o.errorType)),
     });
   }
 
-  const examWrongPapers = paperItems.filter(
-    (item) => examOfBookId(item.bookId) === input.exam && item.wrongCount > 0,
-  );
+  const wrongPapers = paperItems.filter((item) => item.wrongCount > 0);
 
-  const totalCount = examWrongWords.length + examWrongPapers.length;
-  const masteredCount =
-    examWrongWords.filter((w) => w.mastered).length +
-    examWrongPapers.filter((p) => p.mastered).length;
-  const percent = totalCount > 0 ? Math.round((masteredCount / totalCount) * 100) : 0;
+  const conqueredCount =
+    wrongWords.filter((w) => w.mastered).length +
+    wrongPapers.filter((p) => p.mastered).length;
+  const pendingCount =
+    wrongWords.filter((w) => !w.mastered).length +
+    wrongPapers.filter((p) => !p.mastered).length;
 
-  const topStubborn: StubbornWordItem[] = examWrongWords
+  // 重练逆袭次数：精听中首刷错、重练改对的空 + 错词本重做答对的次数
+  let retryComebackCount = 0;
+  for (const sec of Object.values(input.progress.sections)) {
+    for (const [blankId, retryAttempt] of Object.entries(sec.retryResults)) {
+      const first = sec.firstResults[blankId];
+      if (retryAttempt.result.correct && first && !first.result.correct) {
+        retryComebackCount += 1;
+      }
+    }
+  }
+  for (const redo of input.links.redos) {
+    if (redo.correct) retryComebackCount += 1;
+  }
+
+  const nextTargets: NextTargetWordItem[] = wrongWords
     .filter((w) => !w.mastered)
     .sort((a, b) => b.wrongCount - a.wrongCount || b.latestAt.localeCompare(a.latestAt) || a.wordId.localeCompare(b.wordId))
     .slice(0, 3)
@@ -571,10 +566,10 @@ function computeDigestion(input: StatsInput): DigestionStats {
     }));
 
   return {
-    masteredCount,
-    totalCount,
-    percent,
-    topStubborn,
+    conqueredCount,
+    retryComebackCount,
+    pendingCount,
+    nextTargets,
   };
 }
 
@@ -582,25 +577,30 @@ export function computeStats(input: StatsInput): StatsSnapshot {
   const now = input.now ?? new Date();
   const today = shanghaiDay(now);
 
-  const groupById = new Map<string, QuestionGroup>();
-  for (const group of input.catalog) {
-    groupById.set(group.id, group);
-  }
+  const growth = computeGrowth(input, today);
+  const practiceMap = computePracticeMap(input, today);
+  const errors = computeErrors(input, today);
+  const heatmap = computeHeatmap(input, today);
+  const assets = computeAssets(input, today);
+  const conquest = computeConquest(input);
 
-  const examAttempts = input.paperActivity.attempts.filter((attempt) => {
-    const group = groupById.get(attempt.groupId);
-    if (!group) return false;
-    return examOfBookId(group.bookId, group.exam) === input.exam;
-  });
+  const hasAnyActivity =
+    growth.hasData ||
+    heatmap.totalActiveDays > 0 ||
+    assets.conqueredItems > 0 ||
+    assets.shadowingSentences > 0 ||
+    assets.intensiveSections > 0 ||
+    conquest.conqueredCount > 0 ||
+    conquest.pendingCount > 0;
 
   return {
-    exam: input.exam,
     range: input.range,
-    trend: computeTrend(input.exam, input.range, today, examAttempts, input.progress),
-    strengths: computeStrengths(input.exam, input.range, today, examAttempts, groupById),
-    errors: computeErrors(input.exam, input.range, today, examAttempts, input.progress),
-    heatmap: computeHeatmap(input, today),
-    accumulation: computeAccumulation(input.exam, examAttempts, input.progress),
-    digestion: computeDigestion(input),
+    hasAnyActivity,
+    growth,
+    practiceMap,
+    errors,
+    heatmap,
+    assets,
+    conquest,
   };
 }

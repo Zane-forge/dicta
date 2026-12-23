@@ -1,12 +1,14 @@
 import { useEffect, useMemo, useState } from "react";
 import { useOptionalAuthSync } from "../../components/AuthSyncProvider";
+import { SHADOWING_STORAGE_KEY } from "../../config";
 import { requestDailyCheckIn } from "../../lib/auth/api";
 import type { DailyCheckInResponse } from "../../lib/auth/types";
-import type { ExamId } from "../../lib/exam";
+import { loadListeningTimeStore } from "../../lib/listeningTime";
 import { loadNotebook, loadNotebookLinks } from "../../lib/notebook";
 import { loadPaperCatalog } from "../../lib/papers/content";
 import { readPaperActivityStore } from "../../lib/papers/storage";
 import type { QuestionGroup } from "../../lib/papers/types";
+import { emptyShadowingStore, parseShadowingStore } from "../../lib/shadowing";
 import { computeStats, type StatsRange, type StatsSnapshot } from "../../lib/stats";
 import { loadProgress } from "../../lib/storage/progress";
 import { getLearningStorage } from "../../lib/sync/scopedStorage";
@@ -17,7 +19,7 @@ export interface UseStatsDataResult {
   catalogError: boolean;
 }
 
-export function useStatsData(exam: ExamId, range: StatsRange): UseStatsDataResult {
+export function useStatsData(range: StatsRange): UseStatsDataResult {
   const auth = useOptionalAuthSync();
   const dataVersion = auth?.dataVersion ?? 0;
   const userId = auth?.user?.id ?? null;
@@ -67,11 +69,22 @@ export function useStatsData(exam: ExamId, range: StatsRange): UseStatsDataResul
 
   const localStores = useMemo(() => {
     const storage = getLearningStorage();
+    let shadowing = emptyShadowingStore();
+    try {
+      const raw = storage.getItem(SHADOWING_STORAGE_KEY);
+      if (raw) {
+        shadowing = parseShadowingStore(JSON.parse(raw)) ?? emptyShadowingStore();
+      }
+    } catch {
+      shadowing = emptyShadowingStore();
+    }
     return {
       progress: loadProgress(storage).store,
       paperActivity: readPaperActivityStore(storage),
       notebook: loadNotebook(storage),
       links: loadNotebookLinks(storage),
+      shadowing,
+      listeningTime: loadListeningTimeStore(storage),
     };
     // Re-read local stores whenever auth sync bumps dataVersion or account switches.
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -80,16 +93,18 @@ export function useStatsData(exam: ExamId, range: StatsRange): UseStatsDataResul
   const snapshot = useMemo(
     () =>
       computeStats({
-        exam,
         range,
         catalog,
         progress: localStores.progress,
         paperActivity: localStores.paperActivity,
         notebook: localStores.notebook,
         links: localStores.links,
+        shadowing: localStores.shadowing,
+        listeningTime: localStores.listeningTime,
         cloudCheckIn,
+        cloudPointsTotal: cloudCheckIn ? cloudCheckIn.pointsBalance : null,
       }),
-    [exam, range, catalog, localStores, cloudCheckIn],
+    [range, catalog, localStores, cloudCheckIn],
   );
 
   return {

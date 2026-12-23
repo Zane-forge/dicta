@@ -1,38 +1,40 @@
 import { useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { AppColumns } from "../../components/AppColumns";
-import { useExam } from "../../components/ExamProvider";
 import { FullScreenLayout } from "../../components/FullScreenLayout";
 import { GlassTabs, type GlassTabOption } from "../../components/GlassTabs";
 import { copy } from "../../copy";
 import { HeaderAppearanceActions } from "../../features/home/AppearanceToggle";
 import { Sidebar } from "../../features/home/Sidebar";
 import {
-  AccuracyTrendCard,
-  AccumulationCard,
   ActivityHeatmapCard,
-  DigestionCard,
+  AssetWallCard,
+  ConquestCard,
   ErrorDiagnosisCard,
-  StrengthCard,
+  GrowthTrendCard,
+  PracticeMapCard,
   useStatsData,
 } from "../../features/stats";
 import type { StatsRange } from "../../lib/stats";
 import styles from "./StatsPage.module.css";
 
 const RANGE_OPTIONS: readonly GlassTabOption<StatsRange>[] = [
-  { value: "7d", label: copy.statsRange7d },
-  { value: "30d", label: copy.statsRange30d },
   { value: "all", label: copy.statsRangeAll },
+  { value: "30d", label: copy.statsRange30d },
+  { value: "7d", label: copy.statsRange7d },
 ];
 
 export function StatsPage() {
   const navigate = useNavigate();
-  const { exam } = useExam();
-  const [range, setRange] = useState<StatsRange>("7d");
-  const { snapshot, catalogError } = useStatsData(exam, range);
+  const [range, setRange] = useState<StatsRange>("all");
+  const { snapshot, catalogError } = useStatsData(range);
 
   function handleConsolidate(wordId: string) {
     navigate(`/notebook?word=${encodeURIComponent(wordId)}`);
+  }
+
+  function handleStartPractice() {
+    navigate("/");
   }
 
   return (
@@ -63,10 +65,14 @@ export function StatsPage() {
 
             <div className={styles.mainGrid}>
               <div className={styles.trendSlot}>
-                <AccuracyTrendCard trend={snapshot.trend} />
+                <GrowthTrendCard
+                  growth={snapshot.growth}
+                  range={range}
+                  onStartPractice={handleStartPractice}
+                />
               </div>
               <div className={styles.lowerRow}>
-                <StrengthCard rows={snapshot.strengths} />
+                <PracticeMapCard rows={snapshot.practiceMap} />
                 <ErrorDiagnosisCard errors={snapshot.errors} />
               </div>
             </div>
@@ -75,8 +81,8 @@ export function StatsPage() {
         aside={
           <>
             <ActivityHeatmapCard heatmap={snapshot.heatmap} />
-            <AccumulationCard accumulation={snapshot.accumulation} />
-            <DigestionCard digestion={snapshot.digestion} onConsolidate={handleConsolidate} />
+            <AssetWallCard assets={snapshot.assets} />
+            <ConquestCard conquest={snapshot.conquest} onConsolidate={handleConsolidate} />
           </>
         }
       />

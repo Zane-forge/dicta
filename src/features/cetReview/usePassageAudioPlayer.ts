@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { PLAYBACK_RATES } from "../../config";
+import { attachListeningTimeTracker } from "../../lib/listeningTime";
 import type { ReviewSentence } from "../../lib/papers/reviewContent";
 import type { PassageRange } from "./types";
 
@@ -71,6 +72,7 @@ export function usePassageAudioPlayer(
     const node = new Audio(src);
     audioRef.current = node;
     node.preload = "metadata";
+    const detachListening = attachListeningTimeTracker(node);
     let frame = 0;
     let last = -1;
 
@@ -113,6 +115,7 @@ export function usePassageAudioPlayer(
       node.ontimeupdate = null;
       node.onerror = null;
       node.pause();
+      detachListening();
       node.removeAttribute("src");
       node.load();
       audioRef.current = null;

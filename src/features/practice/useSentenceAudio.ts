@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useLayoutEffect, useRef, useState } from "react";
 import { PLAYBACK_RATES, WAVEFORM_BARS } from "../../config";
+import { attachListeningTimeTracker } from "../../lib/listeningTime";
 import { type AudioLike, SentencePlayer, type PlaybackPhase } from "./player";
 import { waveformPeaks } from "./waveform";
 
@@ -20,6 +21,7 @@ export function browserCanAutoplay(): boolean {
 
 export function createBrowserAudio(): AudioLike {
   const audio = new Audio();
+  attachListeningTimeTracker(audio);
   return {
     get src() {
       return audio.src;

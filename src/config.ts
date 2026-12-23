@@ -31,6 +31,9 @@ export const DIALOGUE_PRACTICE_STORAGE_KEY = "dicta-dialogue-practice-v1";
 /** 轻量跟读练习进度与各句 A/B/C/D 评级，参与账号云同步。 */
 export const SHADOWING_STORAGE_KEY = "dicta-shadowing-v1";
 
+/** 真实音频磨耳朵时长（按北京时间自然日累计秒数），参与账号云同步。 */
+export const LISTENING_TIME_STORAGE_KEY = "dicta-listening-time-v1";
+
 /** 成绩页和错题本底部轻提示停留多久。 */
 export const NOTEBOOK_TOAST_MS = 3200;
 

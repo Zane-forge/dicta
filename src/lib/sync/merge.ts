@@ -7,6 +7,11 @@ import {
   mergeReservedPaperMeta,
 } from "../preferences";
 import { emptyShadowingStore, mergeShadowingStores } from "../shadowing";
+import {
+  emptyListeningTimeStore,
+  hasListeningTimeData,
+  mergeListeningTimeStores,
+} from "../listeningTime";
 import { emptyLearningSnapshot, type LearningSnapshot, type LearningSyncMeta, type SectionSyncMeta } from "./snapshot";
 
 export type SyncConflict =
@@ -505,6 +510,15 @@ export function mergeLearningSnapshots(
       : undefined;
   const hasShadowing = mergedShadowing && Object.keys(mergedShadowing.sections).length > 0;
 
+  const mergedListeningTime =
+    local.listeningTime || remote.listeningTime
+      ? mergeListeningTimeStores(
+          local.listeningTime ?? emptyListeningTimeStore(),
+          remote.listeningTime ?? emptyListeningTimeStore(),
+        )
+      : undefined;
+  const hasListeningTime = hasListeningTimeData(mergedListeningTime);
+
   const mergedPreferences = mergeLearningPreferences(
     local.preferences ?? emptyLearningPreferences(),
     remote.preferences ?? emptyLearningPreferences(),
@@ -520,6 +534,7 @@ export function mergeLearningSnapshots(
       notebookLinks,
       paperActivity: paperMerged.activity,
       ...(hasShadowing ? { shadowing: mergedShadowing } : {}),
+      ...(hasListeningTime ? { listeningTime: mergedListeningTime } : {}),
       preferences: mergedPreferences,
       meta: mergedMeta,
     },

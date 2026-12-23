@@ -13,13 +13,13 @@ import { PaperCatalog } from "./PaperCatalog";
 import styles from "./PaperMain.module.css";
 
 const IELTS_MODES: readonly GlassTabOption<PaperBrowseMode>[] = [
-  { value: "type", label: copy.paperByType, icon: <GridIcon /> },
   { value: "book", label: copy.paperByBook, icon: <BookIcon /> },
+  { value: "type", label: copy.paperByType, icon: <GridIcon /> },
 ];
 
 const CET_MODES: readonly GlassTabOption<PaperBrowseMode>[] = [
-  { value: "type", label: copy.paperByMaterial, icon: <GridIcon /> },
   { value: "book", label: copy.paperBySession, icon: <BookIcon /> },
+  { value: "type", label: copy.paperByMaterial, icon: <GridIcon /> },
 ];
 
 export function PaperMain({

@@ -58,7 +58,7 @@ describe("paper mock contract", () => {
         `cam${group.bookNumber}-t${group.test}-p${group.part}-q${group.firstQuestion}-${group.lastQuestion}`,
       );
     }
-    const view = screenOf(MOCK_GROUPS, MOCK_ACTIVITY);
+    const view = screenOf(MOCK_GROUPS, MOCK_ACTIVITY, { ...defaultPaperBrowse(), mode: "type" });
     expect(view.progress).toMatchObject({ title: "填空进度", done: 2, active: 1, fresh: 21, percent: 8 });
     expect(view.progress.cells.filter((cell) => cell === "done")).toHaveLength(2);
     expect(view.continue).toMatchObject({
@@ -96,7 +96,7 @@ describe("paper mock contract", () => {
   });
 
   it("同一题组的两次提交只算一组完成，复盘分别指向对应记录", () => {
-    const view = screenOf(MOCK_GROUPS, MOCK_ACTIVITY);
+    const view = screenOf(MOCK_GROUPS, MOCK_ACTIVITY, { ...defaultPaperBrowse(), mode: "type" });
     const done = joinGroups(MOCK_GROUPS, MOCK_ACTIVITY).filter((group) => group.status === "done");
     expect(done.map((group) => group.id).sort()).toEqual(["cam20-t1-p1-q1-10", "cam20-t1-p4-q31-40"]);
     expect(view.type.rows.find((row) => row.id === "cam20-t1-p1-q1-10")?.action).toEqual({
@@ -120,6 +120,7 @@ describe("paper mock contract", () => {
   it("进行中排在最前，按题型直接返回全部题组供滚动，筛选不会改掉右栏汇总", () => {
     const narrowed: PaperBrowsePreference = {
       ...defaultPaperBrowse(),
+      mode: "type",
       type: { kind: "completion", part: 4 },
     };
     const view = screenOf(MOCK_GROUPS, MOCK_ACTIVITY, narrowed);
@@ -130,6 +131,7 @@ describe("paper mock contract", () => {
     expect(view.history).toHaveLength(3);
     const all = screenOf(MOCK_GROUPS, MOCK_ACTIVITY, {
       ...defaultPaperBrowse(),
+      mode: "type",
       type: { kind: "completion", part: "all" },
     });
     expect(all.type.rows).toHaveLength(24);
@@ -138,6 +140,7 @@ describe("paper mock contract", () => {
   it("待开放题型不提供开始，题干不会进选题行", () => {
     const view = screenOf(MOCK_GROUPS, MOCK_ACTIVITY, {
       ...defaultPaperBrowse(),
+      mode: "type",
       type: { kind: "map", part: "all" },
     });
     expect(view.progress).toMatchObject({ title: "地图进度", done: 0, active: 0, fresh: 0, percent: 0, cells: [] });
@@ -180,7 +183,7 @@ describe("paper mock contract", () => {
     expect(empty.history).toEqual([]);
     expect(empty.type.empty).toBe("暂无题组");
     expect(empty.book.empty).toBe("暂无真题");
-    const idle = screenOf(MOCK_GROUPS, { drafts: [], attempts: [] });
+    const idle = screenOf(MOCK_GROUPS, { drafts: [], attempts: [] }, { ...defaultPaperBrowse(), mode: "type" });
     expect(idle.continue).toBeNull();
     expect(idle.progress).toMatchObject({ done: 0, active: 0, fresh: 24, percent: 0 });
     expect(idle.type.rows[0]?.action?.kind).toBe("start");
@@ -194,11 +197,11 @@ describe("paper mock contract", () => {
 });
 
 describe("paper browse preference", () => {
-  it("缺省和损坏都回到按题型", () => {
-    expect(readPaperBrowse(memory()).mode).toBe("type");
+  it("缺省和损坏都回到按套卷/按考次", () => {
+    expect(readPaperBrowse(memory()).mode).toBe("book");
     expect(parsePaperBrowse("{")).toEqual(defaultPaperBrowse());
-    expect(parsePaperBrowse("[]").mode).toBe("type");
-    expect(parsePaperBrowse(JSON.stringify({ mode: "grid" })).mode).toBe("type");
+    expect(parsePaperBrowse("[]").mode).toBe("book");
+    expect(parsePaperBrowse(JSON.stringify({ mode: "grid" })).mode).toBe("book");
   });
 
   it("方式有效时只修正坏掉的筛选", () => {
@@ -275,7 +278,7 @@ describe("paper browse preference", () => {
     };
     expect(readPaperBrowse(broken)).toEqual(defaultPaperBrowse());
     expect(() => writePaperBrowse(preference, broken)).not.toThrow();
-    expect(readPaperBrowse(null).mode).toBe("type");
+    expect(readPaperBrowse(null).mode).toBe("book");
   });
 });
 

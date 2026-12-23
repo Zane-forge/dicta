@@ -63,9 +63,9 @@ describe("exam helpers & formatting", () => {
     expect(defaultPaperBrowse("ielts").type.kind).toBe("completion");
     expect(defaultPaperBrowse("cet4").type.kind).toBe("choice");
 
-    writePaperBrowse({ mode: "book", type: { kind: "choice", part: 2 }, book: { bookId: "cet4y202606", test: 2, page: 1 } }, store, "cet4");
-    expect(readPaperBrowse(store, "cet4").mode).toBe("book");
-    expect(readPaperBrowse(store, "ielts").mode).toBe("type");
+    writePaperBrowse({ mode: "type", type: { kind: "choice", part: 2 }, book: { bookId: "cet4y202606", test: 2, page: 1 } }, store, "cet4");
+    expect(readPaperBrowse(store, "cet4").mode).toBe("type");
+    expect(readPaperBrowse(store, "ielts").mode).toBe("book");
     expect(parsePaperBrowse(JSON.stringify({ mode: "type", type: { kind: "completion", part: 1 }, book: {} }), "cet6").type.kind).toBe("choice");
   });
 });

@@ -23,7 +23,7 @@ function browserStorage(): VisualModeStorage | null {
 
 export function defaultPaperBrowse(exam: ExamId = "ielts"): PaperBrowsePreference {
   return {
-    mode: "type",
+    mode: "book",
     type: { kind: isCetExam(exam) ? "choice" : "completion", part: "all" },
     book: { bookId: null, test: null, page: 1 },
   };
@@ -63,7 +63,7 @@ function readBook(value: unknown): PaperBookFilter {
   return base;
 }
 
-/** 整段损坏或方式字段不认识时回到按题型；其余字段只修坏掉的那一项。 */
+/** 整段损坏或方式字段不认识时回到按套卷/按考次；其余字段只修坏掉的那一项。 */
 export function parsePaperBrowse(raw: string, exam: ExamId = "ielts"): PaperBrowsePreference {
   let data: unknown;
   try {

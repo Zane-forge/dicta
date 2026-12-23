@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from "react";
+import { attachListeningTimeTracker } from "../../lib/listeningTime";
 
 /** 在整段真题 MP3 上精准播放单题对应的 [start, end] 音频片段。 */
 export function useSegmentPlayer(src: string): {
@@ -16,6 +17,7 @@ export function useSegmentPlayer(src: string): {
     const audio = new Audio(src);
     audio.preload = "metadata";
     audioRef.current = audio;
+    const detachListening = attachListeningTimeTracker(audio);
     setActiveId(null);
     setError(false);
 
@@ -43,6 +45,7 @@ export function useSegmentPlayer(src: string): {
 
     return () => {
       audio.pause();
+      detachListening();
       audio.removeEventListener("timeupdate", onTimeUpdate);
       audio.removeEventListener("ended", onEnded);
       audio.removeEventListener("error", onError);
