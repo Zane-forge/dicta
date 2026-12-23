@@ -1,6 +1,7 @@
 import { evaluateShadowing } from "../../src/lib/shadowing/evaluate.ts";
 import type { Config } from "../config.ts";
 import { HttpError } from "../errors.ts";
+import { appendUsageLog } from "../usageLog.ts";
 import { normalizeAudioMime, type ShadowingAsrProvider } from "./asr.ts";
 import type { ShadowingRateLimiter } from "./rateLimit.ts";
 
@@ -107,6 +108,18 @@ export async function handleShadowingRoute(
       mimeType: rawMime,
       language: "en",
     });
+
+    appendUsageLog(
+      ctx.config.usageLogsDir,
+      {
+        module: "shadowing_asr",
+        model: transcript.model || ctx.config.dashscopeAsrModel,
+        baseUrl: ctx.config.dashscopeAsrBaseUrl,
+        calls: 1,
+        audioBytes: audio.length,
+      },
+      ctx.now,
+    );
 
     const evaluation = evaluateShadowing(expectedText, transcript.text);
     return {

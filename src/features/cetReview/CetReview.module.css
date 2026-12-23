@@ -102,6 +102,12 @@
   color: var(--cr-muted);
 }
 
+.iconXs {
+  width: 14px;
+  height: 14px;
+  flex: none;
+}
+
 /* 顶栏 */
 .top,
 .workspace {
@@ -1078,6 +1084,50 @@
   50% {
     opacity: 1;
   }
+}
+
+/* 回复左下角：复制 / 点赞 / 点踩 操作栏 */
+.turnActions {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  margin-top: 6px;
+}
+
+.turnActionBtn,
+.turnActionBtnActive,
+.turnActionBtnGood,
+.turnActionBtnBad {
+  width: 26px;
+  height: 26px;
+  border-radius: 7px;
+  border: 0;
+  background: transparent;
+  color: var(--cr-muted);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.14s ease, color 0.14s ease;
+}
+
+.turnActionBtn:hover {
+  background: var(--cr-mist-hover);
+  color: var(--cr-text);
+}
+
+.turnActionBtnActive {
+  color: var(--cr-text);
+  background: var(--cr-mist-hover);
+}
+
+.turnActionBtnGood {
+  color: var(--cr-good);
+  background: var(--cr-good-soft);
+}
+
+.turnActionBtnBad {
+  color: var(--cr-bad);
+  background: var(--cr-bad-soft);
 }
 
 /* 融合方案 B 的可定位原文引用块 */

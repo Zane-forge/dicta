@@ -88,6 +88,82 @@ export interface AdminDailyCostDayItem {
   models: AdminDailyCostModelItem[];
 }
 
+export interface AdminBatchCostItem {
+  id: string;
+  title: string;
+  date: string;
+  scope: string;
+  model: string;
+  official: boolean;
+  calls: number;
+  inputTokens: number;
+  cacheHitTokens: number;
+  cacheMissTokens: number;
+  outputTokens: number;
+  reasoningTokens: number;
+  cacheHitRate: number;
+  offPeakCny: number | null;
+  peakCny: number | null;
+  actualCny: number | null;
+  note: string;
+}
+
+export interface AdminBatchCostTotals {
+  count: number;
+  calls: number;
+  inputTokens: number;
+  cacheHitTokens: number;
+  cacheMissTokens: number;
+  outputTokens: number;
+  cacheHitRate: number;
+  pricedOffPeakCny: number;
+  pricedPeakCny: number;
+  hasUnpriced: boolean;
+}
+
+export interface AdminConfiguredCostServiceItem {
+  id: string;
+  title: string;
+  envKey: string;
+  model: string;
+  configured: boolean;
+  pricingNote: string;
+}
+
+export interface AdminRealtimeCostModuleItem {
+  module: string;
+  title: string;
+  unitLabel: string;
+  calls: number;
+  blocked: number;
+  inputTokens: number;
+  cacheHitTokens: number;
+  cacheMissTokens: number;
+  outputTokens: number;
+  cacheHitRate: number;
+  audioBytes: number;
+  images: number;
+  smsCount: number;
+  pricedOffPeakCny: number;
+  pricedPeakCny: number;
+  hasUnpriced: boolean;
+  models: string[];
+}
+
+export interface AdminRealtimeCostTotals {
+  days: number;
+  calls: number;
+  blocked: number;
+  inputTokens: number;
+  cacheHitTokens: number;
+  cacheMissTokens: number;
+  outputTokens: number;
+  cacheHitRate: number;
+  pricedOffPeakCny: number;
+  pricedPeakCny: number;
+  hasUnpriced: boolean;
+}
+
 export interface AdminDailyCostResponse {
   totals: {
     days: number;
@@ -105,6 +181,11 @@ export interface AdminDailyCostResponse {
     skippedLines: number;
   };
   days: AdminDailyCostDayItem[];
+  batches?: AdminBatchCostItem[];
+  batchTotals?: AdminBatchCostTotals;
+  configuredServices?: AdminConfiguredCostServiceItem[];
+  realtimeModules?: AdminRealtimeCostModuleItem[];
+  realtimeTotals?: AdminRealtimeCostTotals;
 }
 
 export interface AdminDailyApprovalMeta {
@@ -179,6 +260,46 @@ export interface AdminDailyEditionDetail {
   aiReview: AdminDailyAiReviewReport | null;
   notifiedAt: string | null;
   items: AdminDailyMaterialDetail[];
+}
+
+export interface AdminReviewAiFeedbackSummary {
+  likes: number;
+  dislikes: number;
+  copies: number;
+  totalVotes: number;
+  likeRate: number | null;
+  aiCount: number;
+  presetCount: number;
+}
+
+export type AdminReviewAiFeedbackActionFilter = "all" | "like" | "dislike" | "copy";
+export type AdminReviewAiFeedbackSourceFilter = "all" | "ai" | "preset";
+export type AdminReviewAiReplyKind =
+  | "guided_passage"
+  | "guided_question"
+  | "remote_ai"
+  | "offline_search";
+
+export interface AdminReviewAiFeedbackItem {
+  id: string;
+  action: "copy" | "like" | "dislike";
+  lessonId: string;
+  questionNumber: number;
+  assistant: "juanjuan" | "bobo";
+  replyKind: AdminReviewAiReplyKind;
+  quoteText: string | null;
+  userQuery: string;
+  assistantAnswer: string;
+  user: AdminFeedbackUser | null;
+  createdAt: string;
+  updatedAt: string;
+}
+
+export interface AdminReviewAiFeedbackListResponse {
+  summary: AdminReviewAiFeedbackSummary;
+  items: AdminReviewAiFeedbackItem[];
+  total: number;
+  hasMore: boolean;
 }
 
 export interface ApproveDailyEditionResponse {
@@ -373,5 +494,28 @@ export function approveAdminDailyEdition(
     `/api/admin/daily/${encodeURIComponent(day)}/approve`,
     token,
     { method: "POST", body: { approvedBy: "human" } },
+  );
+}
+
+export function fetchAdminReviewAiFeedback(
+  token: string,
+  params: {
+    action?: AdminReviewAiFeedbackActionFilter;
+    source?: AdminReviewAiFeedbackSourceFilter;
+    limit?: number;
+    offset?: number;
+  } = {},
+  signal?: AbortSignal,
+): Promise<AdminReviewAiFeedbackListResponse> {
+  const search = new URLSearchParams();
+  if (params.action && params.action !== "all") search.set("action", params.action);
+  if (params.source && params.source !== "all") search.set("source", params.source);
+  if (params.limit) search.set("limit", String(params.limit));
+  if (params.offset) search.set("offset", String(params.offset));
+  const qs = search.toString();
+  return requestAdminJson<AdminReviewAiFeedbackListResponse>(
+    qs ? `/api/admin/review-ai-feedback?${qs}` : "/api/admin/review-ai-feedback",
+    token,
+    { method: "GET", signal },
   );
 }

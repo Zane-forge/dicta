@@ -11,11 +11,15 @@ import { formatClock } from "../papers/usePaperAudio";
 import {
   ArrowUpIcon,
   BookIcon,
+  CheckIcon,
   ChevronDownIcon,
   ClipButton,
+  CopyIcon,
   LocateButton,
   PinIcon,
   ResetIcon,
+  ThumbDownIcon,
+  ThumbUpIcon,
   WaveIcon,
 } from "./Controls";
 import {
@@ -185,6 +189,8 @@ export function CetAssistantPanel({
   onRequestLogin,
   onResetChat,
   onTurnStreamDone,
+  onCopyTurn,
+  onVoteTurn,
   onJumpSentence,
 }: {
   lesson: ReviewLesson;
@@ -207,10 +213,20 @@ export function CetAssistantPanel({
   onRequestLogin?: () => void;
   onResetChat: () => void;
   onTurnStreamDone: (turnId: string) => void;
+  onCopyTurn: (turn: ChatTurn) => void;
+  onVoteTurn: (turn: ChatTurn, vote: "like" | "dislike") => void;
   onJumpSentence: (sentenceIndex: number) => void;
 }) {
   const [draft, setDraft] = useState("");
+  const [copiedTurnId, setCopiedTurnId] = useState<string | null>(null);
+  const copyTimerRef = useRef<number | null>(null);
   const feedRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    return () => {
+      if (copyTimerRef.current !== null) window.clearTimeout(copyTimerRef.current);
+    };
+  }, []);
 
   useLayoutEffect(() => {
     if (mode === "chat" && feedRef.current) {
@@ -222,9 +238,64 @@ export function CetAssistantPanel({
   const questionQA = question.guidedQA[0];
   const passageStart = lesson.passageAudio.start;
 
+  function handleCopyClick(turn: ChatTurn) {
+    if (typeof navigator !== "undefined" && navigator.clipboard?.writeText) {
+      void navigator.clipboard.writeText(turn.answer).catch(() => {});
+    }
+    setCopiedTurnId(turn.id);
+    if (copyTimerRef.current !== null) window.clearTimeout(copyTimerRef.current);
+    copyTimerRef.current = window.setTimeout(() => setCopiedTurnId((cur) => (cur === turn.id ? null : cur)), 1600);
+    onCopyTurn(turn);
+  }
+
+  function renderTurnActions(turn: ChatTurn, animateFadeIn: boolean) {
+    if (turn.kind === "blocked" || !turn.answer.trim()) return null;
+    const copied = copiedTurnId === turn.id;
+    const liked = turn.feedback === "like";
+    const disliked = turn.feedback === "dislike";
+    return (
+      <div
+        className={animateFadeIn ? `${s.turnActions} ${s.refBlockFadeIn}` : s.turnActions}
+        role="group"
+        aria-label="回答操作与反馈"
+      >
+        <button
+          type="button"
+          className={copied ? s.turnActionBtnActive : s.turnActionBtn}
+          title={copied ? "已复制" : "复制回答"}
+          aria-label={copied ? "已复制" : "复制回答"}
+          onClick={() => handleCopyClick(turn)}
+        >
+          {copied ? <CheckIcon /> : <CopyIcon />}
+        </button>
+        <button
+          type="button"
+          className={liked ? s.turnActionBtnGood : s.turnActionBtn}
+          title={liked ? "取消点赞" : "有帮助（点赞）"}
+          aria-label={liked ? "取消点赞" : "点赞"}
+          aria-pressed={liked}
+          onClick={() => onVoteTurn(turn, "like")}
+        >
+          <ThumbUpIcon />
+        </button>
+        <button
+          type="button"
+          className={disliked ? s.turnActionBtnBad : s.turnActionBtn}
+          title={disliked ? "取消点踩" : "需改进（点踩）"}
+          aria-label={disliked ? "取消点踩" : "点踩"}
+          aria-pressed={disliked}
+          onClick={() => onVoteTurn(turn, "dislike")}
+        >
+          <ThumbDownIcon />
+        </button>
+      </div>
+    );
+  }
+
   function renderRefSection(turn: ChatTurn, animateFadeIn: boolean) {
     const validRefs = turn.refs.filter((idx) => sentenceByIndex.has(idx));
-    if (validRefs.length === 0) return null;
+    const actionsNode = renderTurnActions(turn, animateFadeIn);
+    if (validRefs.length === 0) return actionsNode;
 
     const primaryIdx = computePrimaryRef(
       validRefs,
@@ -236,60 +307,63 @@ export function CetAssistantPanel({
     const primarySeq = primaryIdx !== null ? displaySentenceNumber(lesson, primaryIdx) : null;
 
     return (
-      <div className={animateFadeIn ? `${s.refBlock} ${s.refBlockFadeIn}` : s.refBlock}>
-        {primarySentence && primaryIdx !== null ? (
-          <button
-            type="button"
-            className={s.citationCard}
-            onClick={() => onJumpSentence(primaryIdx)}
-          >
-            <span className={s.citationMeta}>
-              <PinIcon />
-              原文 · 第 {primarySeq} 句
-            </span>
-            <span className={s.citationText} lang="en">
-              {primarySentence.text}
-            </span>
-          </button>
-        ) : null}
-
-        <div className={s.voiceRow}>
-          {validRefs.map((idx) => {
-            const line = sentenceByIndex.get(idx);
-            if (!line) return null;
-            const clipId = `chat-${turn.id}-${idx}`;
-            const playing = player.active === clipId;
-            const relStart = Math.max(0, line.start - passageStart);
-            const seq = displaySentenceNumber(lesson, idx);
-            return (
-              <button
-                key={idx}
-                type="button"
-                className={s.timeChip}
-                title={line.text}
-                aria-label={`回听第 ${seq} 句`}
-                aria-pressed={playing}
-                onClick={() => player.play(clipId, { begin: line.start, end: line.end })}
-              >
-                <svg width="10" height="11" viewBox="0 0 12 12" fill="currentColor" aria-hidden="true">
-                  <path d={playing ? "M2 1H5V11H2ZM7 1H10V11H7Z" : "M2 1L11 6L2 11Z"} />
-                </svg>
-                {formatClock(Math.round(relStart))}
-              </button>
-            );
-          })}
-          {primaryIdx !== null ? (
+      <>
+        {actionsNode}
+        <div className={animateFadeIn ? `${s.refBlock} ${s.refBlockFadeIn}` : s.refBlock}>
+          {primarySentence && primaryIdx !== null ? (
             <button
               type="button"
-              className={s.toLineBtn}
+              className={s.citationCard}
               onClick={() => onJumpSentence(primaryIdx)}
             >
-              <PinIcon />
-              定位
+              <span className={s.citationMeta}>
+                <PinIcon />
+                原文 · 第 {primarySeq} 句
+              </span>
+              <span className={s.citationText} lang="en">
+                {primarySentence.text}
+              </span>
             </button>
           ) : null}
+
+          <div className={s.voiceRow}>
+            {validRefs.map((idx) => {
+              const line = sentenceByIndex.get(idx);
+              if (!line) return null;
+              const clipId = `chat-${turn.id}-${idx}`;
+              const playing = player.active === clipId;
+              const relStart = Math.max(0, line.start - passageStart);
+              const seq = displaySentenceNumber(lesson, idx);
+              return (
+                <button
+                  key={idx}
+                  type="button"
+                  className={s.timeChip}
+                  title={line.text}
+                  aria-label={`回听第 ${seq} 句`}
+                  aria-pressed={playing}
+                  onClick={() => player.play(clipId, { begin: line.start, end: line.end })}
+                >
+                  <svg width="10" height="11" viewBox="0 0 12 12" fill="currentColor" aria-hidden="true">
+                    <path d={playing ? "M2 1H5V11H2ZM7 1H10V11H7Z" : "M2 1L11 6L2 11Z"} />
+                  </svg>
+                  {formatClock(Math.round(relStart))}
+                </button>
+              );
+            })}
+            {primaryIdx !== null ? (
+              <button
+                type="button"
+                className={s.toLineBtn}
+                onClick={() => onJumpSentence(primaryIdx)}
+              >
+                <PinIcon />
+                定位
+              </button>
+            ) : null}
+          </div>
         </div>
-      </div>
+      </>
     );
   }
 

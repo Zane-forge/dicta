@@ -4,7 +4,8 @@ import type { IncomingMessage, ServerResponse } from "node:http";
 import { buildSentenceMap, isReviewLesson } from "../../src/lib/papers/reviewContent.ts";
 import type { Config } from "../config.ts";
 import { HttpError } from "../errors.ts";
-import type { ReviewAiClient } from "./client.ts";
+import { appendUsageLog } from "../usageLog.ts";
+import type { ReviewAiClient, ReviewAiUsage } from "./client.ts";
 import { blockedMessage, shouldBlock } from "./guard.ts";
 import { buildMessages, type HistoryMessage, type Quote } from "./prompt.ts";
 import type { ReviewAiRateLimiter } from "./rateLimit.ts";
@@ -81,6 +82,17 @@ export async function handleReviewAiAsk(req: IncomingMessage, res: ServerRespons
 
   if (res.destroyed) return;
   if (shouldBlock(query, lesson, !!quote)) {
+    appendUsageLog(
+      config.usageLogsDir,
+      {
+        module: "review_ai",
+        model: config.reviewAiModel,
+        baseUrl: config.reviewAiBaseUrl,
+        calls: 0,
+        blocked: 1,
+      },
+      now,
+    );
     startStream();
     send("blocked", { message: blockedMessage[assistant] });
     res.end();
@@ -97,13 +109,35 @@ export async function handleReviewAiAsk(req: IncomingMessage, res: ServerRespons
   const requestClosed = () => { if (!req.complete) abort(); };
   req.once("close", requestClosed);
   res.once("close", abort);
+  const usageHolder: { value: ReviewAiUsage | null } = { value: null };
+  let emittedChars = 0;
   try {
     startStream();
-    for await (const text of client.stream(messages, controller.signal)) {
+    for await (const text of client.stream(messages, controller.signal, (u) => { usageHolder.value = u; })) {
       if (controller.signal.aborted) break;
+      emittedChars += text.length;
       send("delta", { text });
     }
-    if (!controller.signal.aborted) send("done", { refs, blocked: false });
+    if (!controller.signal.aborted) {
+      send("done", { refs, blocked: false });
+      const u = usageHolder.value;
+      appendUsageLog(
+        config.usageLogsDir,
+        {
+          module: "review_ai",
+          model: config.reviewAiModel,
+          baseUrl: config.reviewAiBaseUrl,
+          calls: 1,
+          blocked: 0,
+          inputTokens: u ? u.cacheHitTokens + u.cacheMissTokens : 0,
+          cacheHitTokens: u?.cacheHitTokens ?? 0,
+          cacheMissTokens: u?.cacheMissTokens ?? 0,
+          outputTokens: u?.completionTokens ?? 0,
+          chars: emittedChars,
+        },
+        now,
+      );
+    }
   } catch {
     if (!controller.signal.aborted) send("error", { code: "REVIEW_AI_UPSTREAM_ERROR", message: "AI 服务响应中断，请稍后重试" });
   } finally {

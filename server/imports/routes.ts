@@ -2,6 +2,7 @@ import type { IncomingMessage, ServerResponse } from "node:http";
 import type { DatabaseSync } from "node:sqlite";
 import type { Config } from "../config.ts";
 import { HttpError } from "../errors.ts";
+import { appendUsageLog } from "../usageLog.ts";
 import { parseOcrImagesPayload, type ImportOcrProvider } from "./ocr.ts";
 import type { ImportJobRunner } from "./runner.ts";
 import {
@@ -36,7 +37,19 @@ export async function handleImportRoute(
 
   if (method === "POST" && pathname === "/api/imports/ocr") {
     const images = parseOcrImagesPayload(body.images, ctx.config.importMaxImageBytes);
-    return await ctx.ocr.recognizeImages(images);
+    const result = await ctx.ocr.recognizeImages(images);
+    appendUsageLog(
+      ctx.config.usageLogsDir,
+      {
+        module: "import_ocr",
+        model: ctx.config.importOcrModel,
+        baseUrl: ctx.config.importOcrBaseUrl,
+        calls: 1,
+        images: images.length,
+      },
+      ctx.now,
+    );
+    return result;
   }
 
   if (method === "POST" && pathname === "/api/imports/jobs") {

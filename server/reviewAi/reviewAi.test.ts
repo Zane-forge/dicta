@@ -200,7 +200,7 @@ it("reads DeepSeek SSE across byte boundaries before the upstream ends", async (
   expect(await first).toEqual({ value: "中文", done: false });
   expect(fetchImpl).toHaveBeenCalledWith("https://example.test/chat/completions", expect.objectContaining({
     method: "POST", signal, headers: expect.objectContaining({ Authorization: "Bearer fallback" }),
-    body: JSON.stringify({ model: "deepseek-chat", messages: [], stream: true, max_tokens: 450, temperature: 0.4 }),
+    body: JSON.stringify({ model: "deepseek-chat", messages: [], stream: true, stream_options: { include_usage: true }, max_tokens: 450, temperature: 0.4 }),
   }));
   const end = iter.next();
   await writer.write(Buffer.from("data: [DONE]\n\n"));

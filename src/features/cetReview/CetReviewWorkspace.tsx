@@ -27,7 +27,7 @@ import { CetAssistantPanel } from "./CetAssistantPanel";
 import { CetQuestionPanel } from "./CetQuestionPanel";
 import { CetTranscriptPanel } from "./CetTranscriptPanel";
 import { getAssistantMeta, lookupOfflineAnswer } from "./helpers";
-import { ReviewAiHttpError, streamReviewAiAsk } from "./reviewAiApi";
+import { reportReviewAiFeedback, ReviewAiHttpError, streamReviewAiAsk } from "./reviewAiApi";
 import type {
   ChatReplyProvider,
   ChatTurn,
@@ -90,6 +90,9 @@ export function CetReviewWorkspace({
   const composerRef = useRef<HTMLInputElement | null>(null);
   const lastTriggerRef = useRef<HTMLElement | null>(null);
   const turnSeqRef = useRef(0);
+  const feedbackSessionRef = useRef(
+    `s${Date.now().toString(36)}_${Math.random().toString(36).slice(2, 8)}`,
+  );
   const freeQueryAbortRef = useRef<AbortController | null>(null);
 
   const assistant = useMemo(
@@ -517,6 +520,53 @@ export function CetReviewWorkspace({
     });
   }, []);
 
+  const handleCopyTurn = useCallback(
+    (turn: ChatTurn) => {
+      if (turn.kind === "blocked") return;
+      void reportReviewAiFeedback({
+        action: "copy",
+        turnKey: `${feedbackSessionRef.current}:${turn.id}`,
+        lessonId: turn.lessonId,
+        questionNumber: turn.questionNumber,
+        assistant: assistant.id,
+        replyKind: turn.kind,
+        quoteText: turn.quote?.text,
+        userQuery: turn.question,
+        assistantAnswer: turn.answer,
+      });
+    },
+    [assistant.id],
+  );
+
+  const handleVoteTurn = useCallback(
+    (chatKey: string, turn: ChatTurn, vote: "like" | "dislike") => {
+      if (turn.kind === "blocked") return;
+      const nextVote: "like" | "dislike" | undefined = turn.feedback === vote ? undefined : vote;
+      setChatsByKey((prev) => {
+        const list = prev[chatKey];
+        if (!list) return prev;
+        return {
+          ...prev,
+          [chatKey]: list.map((item) =>
+            item.id === turn.id ? { ...item, feedback: nextVote } : item,
+          ),
+        };
+      });
+      void reportReviewAiFeedback({
+        action: nextVote ?? "clear",
+        turnKey: `${feedbackSessionRef.current}:${turn.id}`,
+        lessonId: turn.lessonId,
+        questionNumber: turn.questionNumber,
+        assistant: assistant.id,
+        replyKind: turn.kind,
+        quoteText: turn.quote?.text,
+        userQuery: turn.question,
+        assistantAnswer: turn.answer,
+      });
+    },
+    [assistant.id],
+  );
+
   const handleExplainSentence = useCallback(
     (ref: TranscriptReference) => {
       openDrawer(ref);
@@ -781,6 +831,8 @@ export function CetReviewWorkspace({
                       onRequestLogin={auth ? () => auth.openAuthModal() : undefined}
                       onResetChat={handleResetChat}
                       onTurnStreamDone={(turnId) => handleTurnStreamDone(currentChatKey, turnId)}
+                      onCopyTurn={handleCopyTurn}
+                      onVoteTurn={(turn, vote) => handleVoteTurn(currentChatKey, turn, vote)}
                       onJumpSentence={handleJumpSentence}
                     />
                   </GlassPopover>

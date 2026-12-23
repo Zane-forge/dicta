@@ -144,3 +144,35 @@ export async function streamReviewAiAsk(
     reader.releaseLock();
   }
 }
+
+export interface ReviewAiFeedbackPayload {
+  action: "copy" | "like" | "dislike" | "clear";
+  turnKey: string;
+  lessonId: string;
+  questionNumber: number;
+  assistant: AssistantId;
+  replyKind: "guided_passage" | "guided_question" | "remote_ai" | "offline_search";
+  quoteText?: string;
+  userQuery: string;
+  assistantAnswer: string;
+}
+
+/**
+ * 上报卷卷/波波回复的复制、点赞、点踩事件及关联对话（用于评测统计）。
+ * 容错静默，不中断用户交互。
+ */
+export async function reportReviewAiFeedback(payload: ReviewAiFeedbackPayload): Promise<void> {
+  try {
+    await fetch("/api/papers/review-ai/feedback", {
+      method: "POST",
+      credentials: "same-origin",
+      headers: {
+        "Content-Type": "application/json",
+        "x-dicta-requested-with": "1",
+      },
+      body: JSON.stringify(payload),
+    });
+  } catch {
+    // 埋点失败不阻断前端体验
+  }
+}

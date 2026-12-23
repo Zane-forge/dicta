@@ -147,6 +147,28 @@ export function runMigrations(db: DatabaseSync, policy: PointPolicy = DEFAULT_PO
       CREATE INDEX import_jobs_user_status_idx ON import_jobs(user_id, status, created_at DESC);
       INSERT INTO schema_migrations VALUES(7);
     `);
+    if (!db.prepare("SELECT 1 FROM schema_migrations WHERE version=8").get()) db.exec(`
+      CREATE TABLE review_ai_feedback(
+        id TEXT PRIMARY KEY,
+        user_id TEXT REFERENCES users(id),
+        turn_key TEXT NOT NULL,
+        action TEXT NOT NULL CHECK(action IN ('copy','like','dislike')),
+        lesson_id TEXT NOT NULL,
+        question_number INTEGER NOT NULL,
+        assistant TEXT NOT NULL CHECK(assistant IN ('juanjuan','bobo')),
+        reply_kind TEXT NOT NULL CHECK(reply_kind IN ('guided_passage','guided_question','remote_ai','offline_search')),
+        quote_text TEXT,
+        user_query TEXT NOT NULL,
+        assistant_answer TEXT NOT NULL,
+        client_ip TEXT,
+        created_at INTEGER NOT NULL,
+        updated_at INTEGER NOT NULL
+      );
+      CREATE INDEX review_ai_feedback_created_idx ON review_ai_feedback(created_at DESC);
+      CREATE INDEX review_ai_feedback_action_idx ON review_ai_feedback(action, reply_kind, created_at DESC);
+      CREATE INDEX review_ai_feedback_turn_idx ON review_ai_feedback(turn_key, action);
+      INSERT INTO schema_migrations VALUES(8);
+    `);
   });
 }
 if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1])).href) {

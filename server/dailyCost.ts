@@ -1,15 +1,70 @@
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
+import type { Config } from "./config.ts";
+import type { UsageLogModule } from "./usageLog.ts";
 
 const OFFICIAL_DEEPSEEK_BASE_URL = "https://api.deepseek.com";
 const DAY_DIR_RE = /^\d{4}-\d{2}-\d{2}$/;
+const DAY_JSONL_RE = /^(\d{4}-\d{2}-\d{2})\.jsonl$/;
 const SLOT_DIR_RE = /^(cet4|cet6|ielts)-(campus|tech|culture|nature)$/;
 
 // CNY per 1M tokens: [offPeakHit, offPeakMiss, offPeakOut, peakHit, peakMiss, peakOut]
 const MODEL_PRICING_CNY_PER_M: Record<string, readonly [number, number, number, number, number, number]> = {
   "deepseek-flash": [0.02, 1.0, 4.0, 0.04, 2.0, 8.0],
   "deepseek-v4-pro": [0.15, 4.5, 13.5, 0.30, 9.0, 27.0],
+  "deepseek-chat": [0.2, 2.0, 3.0, 0.2, 2.0, 3.0],
 };
+
+const REALTIME_MODULE_META: ReadonlyArray<{ id: UsageLogModule; title: string; unitLabel: string }> = [
+  { id: "review_ai", title: "四六级复盘 AI 追问", unitLabel: "Token（DeepSeek）" },
+  { id: "shadowing_asr", title: "轻量跟读语音转文字", unitLabel: "音频识别（百炼 ASR）" },
+  { id: "import_ocr", title: "用户导入素材识图", unitLabel: "图片 OCR（百炼 VL）" },
+  { id: "dialogue_ai", title: "AI 错词对话与语音", unitLabel: "文本 / TTS" },
+  { id: "sms_auth", title: "登录短信验证码", unitLabel: "短信条数（阿里云 PNVS）" },
+];
+
+export interface ConfiguredCostServiceItem {
+  id: string;
+  title: string;
+  envKey: string;
+  model: string;
+  configured: boolean;
+  pricingNote: string;
+}
+
+export interface RealtimeCostModuleItem {
+  module: UsageLogModule;
+  title: string;
+  unitLabel: string;
+  calls: number;
+  blocked: number;
+  inputTokens: number;
+  cacheHitTokens: number;
+  cacheMissTokens: number;
+  outputTokens: number;
+  cacheHitRate: number;
+  audioBytes: number;
+  images: number;
+  smsCount: number;
+  pricedOffPeakCny: number;
+  pricedPeakCny: number;
+  hasUnpriced: boolean;
+  models: string[];
+}
+
+export interface RealtimeCostTotals {
+  days: number;
+  calls: number;
+  blocked: number;
+  inputTokens: number;
+  cacheHitTokens: number;
+  cacheMissTokens: number;
+  outputTokens: number;
+  cacheHitRate: number;
+  pricedOffPeakCny: number;
+  pricedPeakCny: number;
+  hasUnpriced: boolean;
+}
 
 export interface DailyCostModelItem {
   key: string;
@@ -43,6 +98,39 @@ export interface DailyCostDayItem {
   models: DailyCostModelItem[];
 }
 
+export interface BatchCostItem {
+  id: string;
+  title: string;
+  date: string;
+  scope: string;
+  model: string;
+  official: boolean;
+  calls: number;
+  inputTokens: number;
+  cacheHitTokens: number;
+  cacheMissTokens: number;
+  outputTokens: number;
+  reasoningTokens: number;
+  cacheHitRate: number;
+  offPeakCny: number | null;
+  peakCny: number | null;
+  actualCny: number | null;
+  note: string;
+}
+
+export interface BatchCostTotals {
+  count: number;
+  calls: number;
+  inputTokens: number;
+  cacheHitTokens: number;
+  cacheMissTokens: number;
+  outputTokens: number;
+  cacheHitRate: number;
+  pricedOffPeakCny: number;
+  pricedPeakCny: number;
+  hasUnpriced: boolean;
+}
+
 export interface DailyCostSummaryResponse {
   totals: {
     days: number;
@@ -60,6 +148,11 @@ export interface DailyCostSummaryResponse {
     skippedLines: number;
   };
   days: DailyCostDayItem[];
+  batches: BatchCostItem[];
+  batchTotals: BatchCostTotals;
+  configuredServices?: ConfiguredCostServiceItem[];
+  realtimeModules?: RealtimeCostModuleItem[];
+  realtimeTotals?: RealtimeCostTotals;
 }
 
 function round4(n: number): number {
@@ -242,9 +335,365 @@ function summarizeDay(day: string, dayDir: string): DailyCostDayItem | null {
   };
 }
 
+function summarizeBatchCosts(ledgerPath?: string): { batches: BatchCostItem[]; batchTotals: BatchCostTotals } {
+  const emptyTotals: BatchCostTotals = {
+    count: 0,
+    calls: 0,
+    inputTokens: 0,
+    cacheHitTokens: 0,
+    cacheMissTokens: 0,
+    outputTokens: 0,
+    cacheHitRate: 0,
+    pricedOffPeakCny: 0,
+    pricedPeakCny: 0,
+    hasUnpriced: false,
+  };
+  if (!ledgerPath || !existsSync(ledgerPath)) {
+    return { batches: [], batchTotals: emptyTotals };
+  }
+
+  let parsed: unknown;
+  try {
+    parsed = JSON.parse(readFileSync(ledgerPath, "utf8"));
+  } catch {
+    return { batches: [], batchTotals: emptyTotals };
+  }
+  if (!Array.isArray(parsed)) {
+    return { batches: [], batchTotals: emptyTotals };
+  }
+
+  const batches: BatchCostItem[] = [];
+  let calls = 0;
+  let cacheHitTokens = 0;
+  let cacheMissTokens = 0;
+  let outputTokens = 0;
+  let pricedOffPeak = 0;
+  let pricedPeak = 0;
+  let hasUnpriced = false;
+
+  for (const row of parsed) {
+    if (!row || typeof row !== "object" || Array.isArray(row)) continue;
+    const rec = row as Record<string, unknown>;
+    const id = String(rec.id || "").trim();
+    const title = String(rec.title || "").trim();
+    if (!id || !title) continue;
+
+    const model = String(rec.model || "unknown").trim();
+    const baseUrl = String(rec.baseUrl || OFFICIAL_DEEPSEEK_BASE_URL).replace(/\/+$/, "");
+    const official = baseUrl === OFFICIAL_DEEPSEEK_BASE_URL;
+    const rowCalls = parseNonNegInt(rec.calls) ?? 0;
+    const hit = parseNonNegInt(rec.cacheHitTokens) ?? 0;
+    const miss = parseNonNegInt(rec.cacheMissTokens) ?? 0;
+    const out = parseNonNegInt(rec.outputTokens) ?? 0;
+    const reasoning = parseNonNegInt(rec.reasoningTokens) ?? 0;
+    const input = hit + miss;
+    const hitRate = input > 0 ? round1((hit / input) * 100) : 0;
+
+    const rates = official ? MODEL_PRICING_CNY_PER_M[model] : undefined;
+    let offPeakCny: number | null = null;
+    let peakCny: number | null = null;
+    if (rates) {
+      const off = (hit * rates[0] + miss * rates[1] + out * rates[2]) / 1_000_000;
+      const pk = (hit * rates[3] + miss * rates[4] + out * rates[5]) / 1_000_000;
+      offPeakCny = round4(off);
+      peakCny = round4(pk);
+      pricedOffPeak += off;
+      pricedPeak += pk;
+    } else {
+      hasUnpriced = true;
+    }
+
+    const actualRaw = rec.actualCny;
+    const actualCny =
+      typeof actualRaw === "number" && Number.isFinite(actualRaw) && actualRaw >= 0
+        ? round4(actualRaw)
+        : null;
+
+    calls += rowCalls;
+    cacheHitTokens += hit;
+    cacheMissTokens += miss;
+    outputTokens += out;
+
+    batches.push({
+      id,
+      title,
+      date: String(rec.date || ""),
+      scope: String(rec.scope || ""),
+      model,
+      official,
+      calls: rowCalls,
+      inputTokens: input,
+      cacheHitTokens: hit,
+      cacheMissTokens: miss,
+      outputTokens: out,
+      reasoningTokens: reasoning,
+      cacheHitRate: hitRate,
+      offPeakCny,
+      peakCny,
+      actualCny,
+      note: String(rec.note || ""),
+    });
+  }
+
+  const inputTokens = cacheHitTokens + cacheMissTokens;
+  return {
+    batches,
+    batchTotals: {
+      count: batches.length,
+      calls,
+      inputTokens,
+      cacheHitTokens,
+      cacheMissTokens,
+      outputTokens,
+      cacheHitRate: inputTokens > 0 ? round1((cacheHitTokens / inputTokens) * 100) : 0,
+      pricedOffPeakCny: round4(pricedOffPeak),
+      pricedPeakCny: round4(pricedPeak),
+      hasUnpriced,
+    },
+  };
+}
+
+function buildConfiguredServices(config?: Config): ConfiguredCostServiceItem[] | undefined {
+  if (!config) return undefined;
+  return [
+    {
+      id: "review_ai",
+      title: "四六级复盘 AI 追问",
+      envKey: "REVIEW_AI_API_KEY",
+      model: config.reviewAiModel,
+      configured: Boolean(config.reviewAiApiKey),
+      pricingNote: `限流 ${config.reviewAiRateLimitPerMin}次/分 · ${config.reviewAiRateLimitPerDay}次/日（按 Token 估算）`,
+    },
+    {
+      id: "daily_llm",
+      title: "每日精选素材生成与审稿",
+      envKey: "DAILY_LLM_API_KEY",
+      model: config.dailyModel,
+      configured: Boolean(config.dailyLlmApiKey),
+      pricingNote: "按 Token 估算（空闲/高峰）",
+    },
+    {
+      id: "shadowing_asr",
+      title: "轻量跟读语音转文字（ASR）",
+      envKey: "DASHSCOPE_API_KEY",
+      model: config.dashscopeAsrModel,
+      configured: Boolean(config.dashscopeApiKey),
+      pricingNote: "按阿里云百炼账单计费（统计调用与音频量）",
+    },
+    {
+      id: "import_ocr",
+      title: "用户导入素材图片识图（OCR）",
+      envKey: "IMPORT_OCR_API_KEY",
+      model: config.importOcrModel,
+      configured: Boolean(config.importOcrApiKey),
+      pricingNote: "按阿里云百炼账单计费（统计调用与图片张数）",
+    },
+    {
+      id: "dialogue_ai",
+      title: "AI 错词对话与语音合成",
+      envKey: "DEEPSEEK_API_KEY",
+      model: `TTS: ${config.dialogueTtsMode}`,
+      configured: Boolean(config.deepseekApiKey),
+      pricingNote: "云端通道按 DeepSeek 账单计费",
+    },
+    {
+      id: "sms_auth",
+      title: "阿里云登录短信验证码",
+      envKey: "ALIYUN_ACCESS_KEY_ID",
+      model: "aliyun-pnvs",
+      configured: Boolean(config.accessKeyId && config.accessKeySecret && config.signName && config.templateCode),
+      pricingNote: "按条计费（统计实际发送条数）",
+    },
+    {
+      id: "copilot_batch",
+      title: "真题解析批量生产",
+      envKey: "COPILOT_CONTENT_API_KEY",
+      model: config.copilotContentModel,
+      configured: Boolean(config.copilotContentApiKey),
+      pricingNote: "离线批量账本（batch-costs.json）",
+    },
+  ];
+}
+
+function summarizeRealtimeCosts(
+  usageLogsDir: string | undefined,
+  limit: number,
+): { realtimeModules: RealtimeCostModuleItem[]; realtimeTotals: RealtimeCostTotals } {
+  const buckets = new Map<
+    UsageLogModule,
+    {
+      calls: number;
+      blocked: number;
+      hit: number;
+      miss: number;
+      out: number;
+      audioBytes: number;
+      images: number;
+      smsCount: number;
+      pricedOffPeak: number;
+      pricedPeak: number;
+      hasUnpriced: boolean;
+      models: Set<string>;
+    }
+  >();
+
+  for (const meta of REALTIME_MODULE_META) {
+    buckets.set(meta.id, {
+      calls: 0,
+      blocked: 0,
+      hit: 0,
+      miss: 0,
+      out: 0,
+      audioBytes: 0,
+      images: 0,
+      smsCount: 0,
+      pricedOffPeak: 0,
+      pricedPeak: 0,
+      hasUnpriced: false,
+      models: new Set(),
+    });
+  }
+
+  let dayFiles: string[] = [];
+  if (usageLogsDir && existsSync(usageLogsDir)) {
+    try {
+      dayFiles = readdirSync(usageLogsDir)
+        .filter((name) => DAY_JSONL_RE.test(name))
+        .sort((a, b) => b.localeCompare(a))
+        .slice(0, limit);
+    } catch {
+      dayFiles = [];
+    }
+  }
+
+  let activeDays = 0;
+  for (const file of dayFiles) {
+    let rawText = "";
+    try {
+      rawText = readFileSync(join(usageLogsDir!, file), "utf8");
+    } catch {
+      continue;
+    }
+    let hasRow = false;
+    for (const rawLine of rawText.split(/\r?\n/)) {
+      if (!rawLine.trim()) continue;
+      let row: unknown;
+      try {
+        row = JSON.parse(rawLine);
+      } catch {
+        continue;
+      }
+      if (!row || typeof row !== "object" || Array.isArray(row)) continue;
+      const rec = row as Record<string, unknown>;
+      const mod = String(rec.module || "") as UsageLogModule;
+      const bucket = buckets.get(mod);
+      if (!bucket) continue;
+      hasRow = true;
+
+      const rowCalls = parseNonNegInt(rec.calls) ?? 0;
+      const rowBlocked = parseNonNegInt(rec.blocked) ?? 0;
+      const hit = parseNonNegInt(rec.cacheHitTokens) ?? 0;
+      const rawMiss = rec.cacheMissTokens;
+      const inputRaw = parseNonNegInt(rec.inputTokens) ?? 0;
+      const miss =
+        rawMiss !== undefined && rawMiss !== null
+          ? (parseNonNegInt(rawMiss) ?? 0)
+          : Math.max(0, inputRaw - hit);
+      const out = parseNonNegInt(rec.outputTokens) ?? 0;
+      const audioBytes = parseNonNegInt(rec.audioBytes) ?? 0;
+      const images = parseNonNegInt(rec.images) ?? 0;
+      const smsCount = parseNonNegInt(rec.smsCount) ?? 0;
+      const model = String(rec.model || "").trim();
+      const baseUrl = String(rec.baseUrl || OFFICIAL_DEEPSEEK_BASE_URL).replace(/\/+$/, "");
+      const official = baseUrl === OFFICIAL_DEEPSEEK_BASE_URL;
+
+      bucket.calls += rowCalls;
+      bucket.blocked += rowBlocked;
+      bucket.hit += hit;
+      bucket.miss += miss;
+      bucket.out += out;
+      bucket.audioBytes += audioBytes;
+      bucket.images += images;
+      bucket.smsCount += smsCount;
+      if (model) bucket.models.add(model);
+
+      if (rowCalls > 0) {
+        const rates = official && model ? MODEL_PRICING_CNY_PER_M[model] : undefined;
+        if (rates && hit + miss + out > 0) {
+          bucket.pricedOffPeak += (hit * rates[0] + miss * rates[1] + out * rates[2]) / 1_000_000;
+          bucket.pricedPeak += (hit * rates[3] + miss * rates[4] + out * rates[5]) / 1_000_000;
+        } else {
+          bucket.hasUnpriced = true;
+        }
+      }
+    }
+    if (hasRow) activeDays += 1;
+  }
+
+  let totalCalls = 0;
+  let totalBlocked = 0;
+  let totalHit = 0;
+  let totalMiss = 0;
+  let totalOut = 0;
+  let totalOffPeak = 0;
+  let totalPeak = 0;
+  let totalHasUnpriced = false;
+
+  const realtimeModules: RealtimeCostModuleItem[] = REALTIME_MODULE_META.map((meta) => {
+    const b = buckets.get(meta.id)!;
+    const input = b.hit + b.miss;
+    totalCalls += b.calls;
+    totalBlocked += b.blocked;
+    totalHit += b.hit;
+    totalMiss += b.miss;
+    totalOut += b.out;
+    totalOffPeak += b.pricedOffPeak;
+    totalPeak += b.pricedPeak;
+    if (b.hasUnpriced) totalHasUnpriced = true;
+
+    return {
+      module: meta.id,
+      title: meta.title,
+      unitLabel: meta.unitLabel,
+      calls: b.calls,
+      blocked: b.blocked,
+      inputTokens: input,
+      cacheHitTokens: b.hit,
+      cacheMissTokens: b.miss,
+      outputTokens: b.out,
+      cacheHitRate: input > 0 ? round1((b.hit / input) * 100) : 0,
+      audioBytes: b.audioBytes,
+      images: b.images,
+      smsCount: b.smsCount,
+      pricedOffPeakCny: round4(b.pricedOffPeak),
+      pricedPeakCny: round4(b.pricedPeak),
+      hasUnpriced: b.hasUnpriced,
+      models: [...b.models],
+    };
+  });
+
+  const totalInput = totalHit + totalMiss;
+  return {
+    realtimeModules,
+    realtimeTotals: {
+      days: activeDays,
+      calls: totalCalls,
+      blocked: totalBlocked,
+      inputTokens: totalInput,
+      cacheHitTokens: totalHit,
+      cacheMissTokens: totalMiss,
+      outputTokens: totalOut,
+      cacheHitRate: totalInput > 0 ? round1((totalHit / totalInput) * 100) : 0,
+      pricedOffPeakCny: round4(totalOffPeak),
+      pricedPeakCny: round4(totalPeak),
+      hasUnpriced: totalHasUnpriced,
+    },
+  };
+}
+
 export function summarizeDailyCosts(
   dailyDir: string,
-  options: { days?: number } = {},
+  options: { days?: number; batchCostsPath?: string; usageLogsDir?: string; config?: Config } = {},
 ): DailyCostSummaryResponse {
   const rawLimit = options.days ?? 30;
   const limit = Number.isFinite(rawLimit) ? Math.max(1, Math.min(90, Math.trunc(rawLimit))) : 30;
@@ -290,6 +739,9 @@ export function summarizeDailyCosts(
 
   const inputTokens = cacheHitTokens + cacheMissTokens;
   const cacheHitRate = inputTokens > 0 ? round1((cacheHitTokens / inputTokens) * 100) : 0;
+  const { batches, batchTotals } = summarizeBatchCosts(options.batchCostsPath);
+  const configuredServices = buildConfiguredServices(options.config);
+  const { realtimeModules, realtimeTotals } = summarizeRealtimeCosts(options.usageLogsDir, limit);
 
   return {
     totals: {
@@ -308,5 +760,10 @@ export function summarizeDailyCosts(
       skippedLines,
     },
     days,
+    batches,
+    batchTotals,
+    ...(configuredServices ? { configuredServices } : {}),
+    realtimeModules,
+    realtimeTotals,
   };
 }

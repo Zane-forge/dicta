@@ -15,9 +15,10 @@ import {
 } from "../../lib/admin/api";
 import { ApiError, type FeedbackCategory } from "../../lib/auth/types";
 import { DailyReviewPanel } from "./DailyReviewPanel";
+import { ReviewAiEvalPanel } from "./ReviewAiEvalPanel";
 import styles from "./AdminPage.module.css";
 
-type AdminModule = "feedback" | "daily-review" | "daily-cost";
+type AdminModule = "feedback" | "daily-review" | "daily-cost" | "ai-eval";
 
 function readInitialAdminQuery(): { tab: AdminModule; day?: string } {
   try {
@@ -27,7 +28,12 @@ function readInitialAdminQuery(): { tab: AdminModule; day?: string } {
     const params = new URLSearchParams(searchStr);
     const rawTab = params.get("tab");
     const day = params.get("day") ?? undefined;
-    if (rawTab === "daily-review" || rawTab === "daily-cost" || rawTab === "feedback") {
+    if (
+      rawTab === "daily-review" ||
+      rawTab === "daily-cost" ||
+      rawTab === "feedback" ||
+      rawTab === "ai-eval"
+    ) {
       return { tab: rawTab, day };
     }
     return { tab: "feedback", day };
@@ -79,6 +85,12 @@ function formatCny(n: number): string {
   return `¥${n.toFixed(4)}`;
 }
 
+function formatBytes(bytes: number): string {
+  if (bytes <= 0) return "0 KB";
+  if (bytes < 1024 * 1024) return `${(bytes / 1024).toFixed(1)} KB`;
+  return `${(bytes / (1024 * 1024)).toFixed(2)} MB`;
+}
+
 function getAuthErrorMessage(err: unknown): string {
   if (err instanceof ApiError) {
     if (err.status === 401) return "管理口令不正确，请重新输入";
@@ -97,6 +109,7 @@ export function AdminPage() {
   const initialQuery = readInitialAdminQuery();
   const [activeModule, setActiveModule] = useState<AdminModule>(initialQuery.tab);
   const [dailyReviewRefresh, setDailyReviewRefresh] = useState(0);
+  const [aiEvalRefresh, setAiEvalRefresh] = useState(0);
   const [statusFilter, setStatusFilter] = useState<AdminFeedbackStatusFilter>("all");
   const [categoryFilter, setCategoryFilter] = useState<AdminFeedbackCategoryFilter>("all");
 
@@ -445,7 +458,14 @@ export function AdminPage() {
                 className={`${styles.moduleTab} ${activeModule === "daily-cost" ? styles.moduleTabActive : ""}`}
                 onClick={() => setActiveModule("daily-cost")}
               >
-                每日精选成本
+                AI 成本看板
+              </button>
+              <button
+                type="button"
+                className={`${styles.moduleTab} ${activeModule === "ai-eval" ? styles.moduleTabActive : ""}`}
+                onClick={() => setActiveModule("ai-eval")}
+              >
+                搭子回答评测
               </button>
             </nav>
           </div>
@@ -459,6 +479,8 @@ export function AdminPage() {
                   void loadList(token, { append: false });
                 } else if (activeModule === "daily-review") {
                   setDailyReviewRefresh((n) => n + 1);
+                } else if (activeModule === "ai-eval") {
+                  setAiEvalRefresh((n) => n + 1);
                 } else {
                   void loadDailyCost(token);
                 }
@@ -479,6 +501,12 @@ export function AdminPage() {
             token={token}
             initialDay={initialQuery.day}
             refreshSignal={dailyReviewRefresh}
+            onUnauthorized={(msg) => logout(msg)}
+          />
+        ) : activeModule === "ai-eval" ? (
+          <ReviewAiEvalPanel
+            token={token}
+            refreshSignal={aiEvalRefresh}
             onUnauthorized={(msg) => logout(msg)}
           />
         ) : activeModule === "daily-cost" ? (
@@ -538,6 +566,170 @@ export function AdminPage() {
               <p className={styles.costNotice}>
                 注：累计跳过 {dailyCost.totals.skippedLines} 条残缺或格式异常的调用日志记录。
               </p>
+            ) : null}
+
+            {dailyCost?.configuredServices && dailyCost.configuredServices.length > 0 ? (
+              <section className={styles.costTableWrap} aria-label="全站计费服务配置状态">
+                <table className={styles.costTable}>
+                  <thead>
+                    <tr>
+                      <th>计费模块</th>
+                      <th>环境变量</th>
+                      <th>当前模型 / 通道</th>
+                      <th>状态</th>
+                      <th>计费说明</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {dailyCost.configuredServices.map((svc) => (
+                      <tr key={svc.id}>
+                        <td><strong>{svc.title}</strong></td>
+                        <td className={styles.monoCell}>{svc.envKey}</td>
+                        <td className={styles.monoCell}>
+                          <span className={styles.contextTag}>{svc.model}</span>
+                        </td>
+                        <td>
+                          <span
+                            className={`${styles.badge} ${
+                              svc.configured ? styles.badgeAdopted : styles.badgeDismissed
+                            }`}
+                          >
+                            {svc.configured ? "已配置" : "未配置"}
+                          </span>
+                        </td>
+                        <td className={styles.cellSub}>{svc.pricingNote}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </section>
+            ) : null}
+
+            {dailyCost?.realtimeModules && dailyCost.realtimeModules.length > 0 ? (
+              <section className={styles.costTableWrap} aria-label="实时用户消耗统计">
+                <table className={styles.costTable}>
+                  <thead>
+                    <tr>
+                      <th>实时消耗模块（近 30 天）</th>
+                      <th>有效调用 / 拦截省下</th>
+                      <th>用量明细</th>
+                      <th>预估花费（参考）</th>
+                      <th>模型</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {dailyCost.realtimeModules.map((mod) => (
+                      <tr key={mod.module}>
+                        <td>
+                          <strong>{mod.title}</strong>
+                          <div className={styles.cellSub}>{mod.unitLabel}</div>
+                        </td>
+                        <td className={styles.monoCell}>
+                          {formatNumber(mod.calls)} 次
+                          {mod.blocked > 0 ? (
+                            <span className={styles.cellSub}>（拦截 {formatNumber(mod.blocked)} 次）</span>
+                          ) : null}
+                        </td>
+                        <td className={styles.monoCell}>
+                          {mod.inputTokens > 0 || mod.outputTokens > 0 ? (
+                            <>
+                              入 {formatNumber(mod.inputTokens)}（{mod.cacheHitRate.toFixed(1)}%） / 出 {formatNumber(mod.outputTokens)}
+                            </>
+                          ) : mod.audioBytes > 0 ? (
+                            `音频 ${formatBytes(mod.audioBytes)}`
+                          ) : mod.images > 0 ? (
+                            `图片 ${formatNumber(mod.images)} 张`
+                          ) : mod.smsCount > 0 ? (
+                            `短信 ${formatNumber(mod.smsCount)} 条`
+                          ) : (
+                            "—"
+                          )}
+                        </td>
+                        <td className={styles.monoCell}>
+                          {mod.pricedOffPeakCny > 0 ? (
+                            <>
+                              <strong>{formatCny(mod.pricedOffPeakCny)}</strong>
+                              {mod.hasUnpriced ? <span className={styles.cellSub}>（部分未定价）</span> : null}
+                            </>
+                          ) : mod.calls > 0 ? (
+                            <span className={styles.cellSub}>按云账单结算</span>
+                          ) : (
+                            "—"
+                          )}
+                        </td>
+                        <td>
+                          <div className={styles.modelList}>
+                            {mod.models.length > 0 ? (
+                              mod.models.map((m) => (
+                                <span key={m} className={styles.contextTag}>
+                                  {m}
+                                </span>
+                              ))
+                            ) : (
+                              <span className={styles.cellSub}>暂无调用</span>
+                            )}
+                          </div>
+                        </td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </section>
+            ) : null}
+
+            {dailyCost?.batches && dailyCost.batches.length > 0 ? (
+              <section className={styles.costTableWrap} aria-label="专项批量生产成本">
+                <table className={styles.costTable}>
+                  <thead>
+                    <tr>
+                      <th>专项生产项目</th>
+                      <th>日期</th>
+                      <th>产出规模</th>
+                      <th>模型 / 调用</th>
+                      <th>输入 Token（命中率）</th>
+                      <th>输出 Token</th>
+                      <th>预估花费（空闲 / 高峰）</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {dailyCost.batches.map((b) => (
+                      <tr key={b.id}>
+                        <td>
+                          <strong>{b.title}</strong>
+                          {b.note ? <div className={styles.cellSub}>{b.note}</div> : null}
+                        </td>
+                        <td className={styles.monoCell}>{b.date}</td>
+                        <td>{b.scope}</td>
+                        <td className={styles.monoCell}>
+                          <span className={styles.contextTag}>
+                            {b.model} · {formatNumber(b.calls)}次
+                          </span>
+                        </td>
+                        <td className={styles.monoCell}>
+                          {formatNumber(b.inputTokens)}
+                          <span className={styles.cellSub}>（{b.cacheHitRate.toFixed(1)}%）</span>
+                        </td>
+                        <td className={styles.monoCell}>{formatNumber(b.outputTokens)}</td>
+                        <td className={styles.monoCell}>
+                          {b.actualCny !== null ? (
+                            <>
+                              <strong>{formatCny(b.actualCny)}</strong>
+                              <span className={styles.cellSub}>（实付）</span>
+                            </>
+                          ) : b.offPeakCny !== null && b.peakCny !== null ? (
+                            <>
+                              <strong>{formatCny(b.offPeakCny)}</strong>
+                              <span className={styles.cellSub}> / {formatCny(b.peakCny)}</span>
+                            </>
+                          ) : (
+                            "—"
+                          )}
+                        </td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </section>
             ) : null}
 
             {costLoading && !dailyCost ? (

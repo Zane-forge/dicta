@@ -47,6 +47,8 @@ export interface ChatTurn {
   streaming?: boolean;
   /** 是否已完成流式打字动效（已完成的不再重播） */
   streamDone?: boolean;
+  /** 用户对该条回复的赞/踩状态 */
+  feedback?: "like" | "dislike";
 }
 
 export interface ChatReplyRequest {

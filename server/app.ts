@@ -28,6 +28,11 @@ import { createOpenAiVisionOcrProvider, type ImportOcrProvider } from "./imports
 import { handleImportRoute } from "./imports/routes.ts";
 import { createPythonImportRunner, type ImportJobRunner } from "./imports/runner.ts";
 import { createReviewAiClient, type ReviewAiClient } from "./reviewAi/client.ts";
+import {
+  listAdminReviewAiFeedback,
+  ReviewAiFeedbackRateLimiter,
+  submitReviewAiFeedback,
+} from "./reviewAi/feedback.ts";
 import { ReviewAiRateLimiter } from "./reviewAi/rateLimit.ts";
 import { handleReviewAiAsk } from "./reviewAi/routes.ts";
 import type { Config } from "./config.ts";
@@ -38,6 +43,7 @@ import {
   listAdminDailyEditions,
 } from "./dailyAdmin.ts";
 import { summarizeDailyCosts } from "./dailyCost.ts";
+import { appendUsageLog } from "./usageLog.ts";
 import type { SmsGateway } from "./sms/pnvs.ts";
 
 async function readBinary(req: IncomingMessage, limit: number, tooLarge = new HttpError(413, "AVATAR_TOO_LARGE", "压缩后头像不能超过 256KB")) {
@@ -161,6 +167,7 @@ export function createApp(
   });
   const reviewAiClient = options.reviewAiClient ?? createReviewAiClient(config);
   const reviewAiLimiter = new ReviewAiRateLimiter(config.reviewAiRateLimitPerMin, config.reviewAiRateLimitPerDay);
+  const reviewAiFeedbackLimiter = new ReviewAiFeedbackRateLimiter(60);
   const importRunner = importJobRunner ?? createPythonImportRunner(config);
   const importOcrBodyLimit = Math.ceil((config.importMaxImageBytes * 3 * 4) / 3) + 256 * 1024;
   const shadowingLimiter = new ShadowingRateLimiter({
@@ -204,6 +211,8 @@ export function createApp(
           return summarizeDailyCosts(config.dailyContentDir, {
             days,
             batchCostsPath: config.batchCostsPath,
+            usageLogsDir: config.usageLogsDir,
+            config,
           });
         }
         case "GET /api/admin/daily/editions": {
@@ -214,6 +223,8 @@ export function createApp(
         }
         case "GET /api/admin/feedback":
           return listFeedback(db, new URL(req.url!, "http://localhost").searchParams, clock(), config.pointsPolicy);
+        case "GET /api/admin/review-ai-feedback":
+          return listAdminReviewAiFeedback(db, new URL(req.url!, "http://localhost").searchParams);
         case "POST /api/admin/feedback/adopt": {
           const result = adoptFeedback(db, typeof body.feedbackId === "string" ? body.feedbackId : "", clock(), config.pointsPolicy);
           void syncFeishuFeedbackCard(db, config, result.id);
@@ -318,7 +329,20 @@ export function createApp(
       switch (route) {
         case "GET /api/health": return { ok: true, smsConfigured: gateway.configured, asrConfigured: asr.configured, time: iso(clock()) };
         case "GET /api/shadowing/status": return getShadowingStatus(config, asr);
-        case "POST /api/auth/sms/send": return auth.send(body,ip);
+        case "POST /api/auth/sms/send": {
+          const result = await auth.send(body, ip);
+          appendUsageLog(
+            config.usageLogsDir,
+            {
+              module: "sms_auth",
+              model: "aliyun-pnvs",
+              calls: 1,
+              smsCount: 1,
+            },
+            clock(),
+          );
+          return result;
+        }
         case "POST /api/auth/sms/verify": {
           const {token,...result} = await auth.verify(body,ip,req.headers["user-agent"] ?? "");
           res.setHeader("Set-Cookie", cookie(token));
@@ -334,6 +358,14 @@ export function createApp(
         return session ? { authenticated: true, user: profile(db,userId), session: {
           id: session.id, createdAt: iso(session.created_at), expiresAt: iso(session.expires_at),
         } } : { authenticated: false, user: null };
+      }
+      if (route === "POST /api/papers/review-ai/feedback") {
+        return submitReviewAiFeedback(db, body, {
+          userId: userId || null,
+          ip,
+          now,
+          limiter: reviewAiFeedbackLimiter,
+        });
       }
       if (route === "POST /api/feedback") {
         const expectedUser = req.headers["x-dicta-expected-user"];
