@@ -1,0 +1,613 @@
+{
+  "edition": "2025 年 6 月六级 · 第 2 套",
+  "sectionName": "Section B · Passage 1",
+  "titleEn": "Can Stray Dogs Understand Human Gestures?",
+  "titleZh": "流浪犬能理解人类手势吗？",
+  "summary": "文章从宠物犬听懂指令的能力是否天生这一疑问入手，介绍了一项针对流浪犬的新研究。研究发现，八成参试流浪犬未经训练就能跟随人的指向手势，说明狗能仅凭观察人理解复杂手势。研究者认为，理解人类如何影响流浪犬行为，并以敏感、尊重的方式与它们相处，有助于减少冲突。",
+  "difficulty": "本篇围绕“天生还是训练”这一对比展开，容易把宠物犬的已知能力和流浪犬的实验结果混在一起。注意 however 之后又把问题重新提出，接着用 why does this matter 转入现实问题。数字 80% 和 10,000 to 15,000 years ago 要分清指代对象。",
+  "structure": [
+    {
+      "label": "研究问题",
+      "detail": "宠物犬的能力是否天生，研究转向流浪犬",
+      "start": 0,
+      "end": 1
+    },
+    {
+      "label": "研究发现",
+      "detail": "八成流浪犬未经训练能跟随指向，说明通过观察理解",
+      "start": 2,
+      "end": 4
+    },
+    {
+      "label": "驯化历史",
+      "detail": "狗是最早被驯化的动物，但对指令的反应是训练还是先天仍然未知",
+      "start": 5,
+      "end": 9
+    },
+    {
+      "label": "问题的重要性",
+      "detail": "流浪犬常见且与人有冲突，理解人类影响可缓解",
+      "start": 10,
+      "end": 14
+    },
+    {
+      "label": "研究者的分析",
+      "detail": "流浪犬聪明，会观察人类，人类应敏感尊重并给空间",
+      "start": 15,
+      "end": 17
+    }
+  ],
+  "id": "cet6y202506-t2s2-q9-11",
+  "groupId": "cet6y202506-t2-p2-q9-15",
+  "section": "t2s2",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/2025-06-2.json",
+  "title": "Passage 1 · Questions 9–11",
+  "audio": "cet6y202506/audio/cet6y202506-t2-p2.mp3",
+  "passageAudio": {
+    "start": 0,
+    "end": 188.81
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "start": 1.86,
+      "end": 12.88,
+      "text": "Pet dogs can often readily understand a wide range of their owners' commands and gestures, but are these abilities inborn or are they exclusively learned through training?",
+      "zh": "宠物狗通常能轻松理解主人的各种指令和手势，但这些能力是天生的，还是完全通过训练习得的呢？",
+      "phrase": "a wide range of",
+      "meaning": "各种各样的、范围广泛的",
+      "grammar": "前半句说宠物狗能理解主人的多种指令和手势。but 后用一般疑问句提出两种可能性：inborn（天生的）与 exclusively learned through training（完全经过训练习得）。",
+      "listening": "先听 Pet dogs 和 understand 后面的对象，再听 but 后表示疑问的 inborn 和 training。"
+    },
+    {
+      "index": 1,
+      "start": 13.82,
+      "end": 19.14,
+      "text": "To find out, a new study examined whether stray dogs could understand human gestures.",
+      "zh": "为了弄清这一点，一项新研究考察了流浪犬是否能理解人类手势。",
+      "phrase": "find out",
+      "meaning": "弄清楚、查明",
+      "grammar": "To find out 是不定式作目的状语。examined 后面接 whether 引导的宾语从句，表示研究要回答的问题。",
+      "listening": "听到 To find out 后，注意研究转向 stray dogs，并留意 question 正是 human gestures。"
+    },
+    {
+      "index": 2,
+      "start": 19.7,
+      "end": 30.66,
+      "text": "The study revealed that 80% of participating dogs successfully followed pointing gestures to a specific location despite having never received prior training.",
+      "zh": "研究显示，80% 的参试狗成功地跟随指向手势到达指定地点，尽管它们此前从未接受过训练。",
+      "phrase": "despite having never received",
+      "meaning": "尽管从未接受过",
+      "grammar": "主句是 revealed that 引导的宾语从句，that 从句里 80% of participating dogs 是主语。despite 后接动名词完成式，表示从未接受过先前训练这一事实。",
+      "listening": "先抓住 80% 和 followed pointing gestures，再听 despite 后的 never received prior training。"
+    },
+    {
+      "index": 3,
+      "start": 31.56,
+      "end": 37.4,
+      "text": "The results suggest that dogs can understand complex gestures by simply watching humans.",
+      "zh": "结果表明，狗能只靠观察人类就理解复杂手势。",
+      "phrase": "by simply watching",
+      "meaning": "仅仅通过观察",
+      "grammar": "suggest 在此表示“表明”，后面接 that 从句。by simply watching humans 是方式状语，强调不需要训练。",
+      "listening": "听到 suggest that 后留意 dogs can understand complex gestures，结尾 by 引导的是方式。"
+    },
+    {
+      "index": 4,
+      "start": 38.5,
+      "end": 43.4,
+      "text": "This could have implications in reducing conflict between stray dogs and humans.",
+      "zh": "这一发现可能对减少流浪犬与人类之间的冲突具有意义。",
+      "phrase": "have implications in",
+      "meaning": "对……有影响或意义",
+      "grammar": "This 指前面的研究发现。could 表示可能性，语气不绝对。reducing conflict 是 in 后的动名词短语。",
+      "listening": "听到 This 时回指上一句。注意 could 和 implications，这是尚未确定的可能意义。"
+    },
+    {
+      "index": 5,
+      "start": 44.8,
+      "end": 48.86,
+      "text": "Dogs were domesticated 10,000 to 15,000 years ago.",
+      "zh": "狗在一万到一万五千年前被驯化。",
+      "phrase": "domesticated",
+      "meaning": "被驯化",
+      "grammar": "被动语态 were domesticated 说明狗是被人类驯化。10,000 to 15,000 years ago 是时间状语。",
+      "listening": "直接听数字 10,000 to 15,000 和过去时的 were domesticated。"
+    },
+    {
+      "index": 6,
+      "start": 49.66,
+      "end": 53.94,
+      "text": "This means they are probably the oldest domesticated animals on the planet.",
+      "zh": "这意味着它们很可能是地球上最早被驯化的动物。",
+      "phrase": "the oldest domesticated animals",
+      "meaning": "最早被驯化的动物",
+      "grammar": "This means 用于承接上句。probably 表示推测，强调不是绝对结论。oldest 是最高级。",
+      "listening": "听到 This means 后连接上句时期，注意 probably 和 the oldest。"
+    },
+    {
+      "index": 7,
+      "start": 55.16,
+      "end": 62.14,
+      "text": "Humans then bred dogs with the most desirable and useful traits so that they could function as companions and workers.",
+      "zh": "之后，人类选择具有最理想、最有用的特性的狗来繁殖，以便让它们充当伙伴和帮手。",
+      "phrase": "function as",
+      "meaning": "充当、起……的作用",
+      "grammar": "bred 是 breed 的过去式。with the most desirable and useful traits 表示选择具备这些特性的狗。so that 引导目的状语从句。companions and workers 指狗的角色。",
+      "listening": "听到 Humans then bred dogs 后，注意 with 后面挑选的标准，再听 so that 后的目的。"
+    },
+    {
+      "index": 8,
+      "start": 63.24,
+      "end": 68.92,
+      "text": "This resulted in domesticated dogs that are highly responsive to human commands and gestures.",
+      "zh": "这造就了对人类指令和手势高度敏感的驯化犬。",
+      "phrase": "resulted in",
+      "meaning": "导致了、带来了",
+      "grammar": "This 指上一句的选育行为。that are highly responsive to... 是定语从句，修饰 domesticated dogs。responsive to 是固定搭配。",
+      "listening": "听到 resulted in 后，抓住 domesticated dogs 和 responsive to human commands and gestures。"
+    },
+    {
+      "index": 9,
+      "start": 70.02,
+      "end": 77.7,
+      "text": "However, it was not clear whether dogs understand us through training alone, or whether this was an inherent ability.",
+      "zh": "然而，目前尚不清楚狗理解我们是否仅仅通过训练，还是这是一种与生俱来的能力。",
+      "phrase": "inherent ability",
+      "meaning": "与生俱来的能力",
+      "grammar": "However 引出转折。it was not clear 后接两个 whether 引导的并列宾语从句，比较 training alone 和 inherent ability。",
+      "listening": "听到 However 就知道话题返回疑问。注意两个 whether 分别对应 training 和 inherent ability。"
+    },
+    {
+      "index": 10,
+      "start": 78.58,
+      "end": 79.62,
+      "text": "Why does this matter?",
+      "zh": "这为什么重要？",
+      "phrase": "does this matter",
+      "meaning": "这有什么关系/为什么重要",
+      "grammar": "这是一个特殊疑问句。this 指前面讨论的问题，matter 用作动词，表示“重要”。",
+      "listening": "这个短句单独出现时，预示下面要从理论转向实际意义。"
+    },
+    {
+      "index": 11,
+      "start": 80.8,
+      "end": 83.74,
+      "text": "Stray dogs are a common feature in cities around the world.",
+      "zh": "流浪犬在世界各地的城市里都很常见。",
+      "phrase": "a common feature",
+      "meaning": "常见的一部分/普遍现象",
+      "grammar": "are 连接主语 stray dogs 和表语 a common feature。in cities around the world 是地点状语。",
+      "listening": "听到 Stray dogs 后，抓 common，并联系上一句 Why does this matter。"
+    },
+    {
+      "index": 12,
+      "start": 84.42,
+      "end": 92.62,
+      "text": "They may observe and occasionally interact with people, but such dogs have never been trained, and are behaviorally \"wild\".",
+      "zh": "它们可能会观察人类，偶尔与人互动，但这些狗从未受过训练，行为上是“野生”的。",
+      "phrase": "occasionally interact with",
+      "meaning": "偶尔与……互动",
+      "grammar": "may observe 和 interact 表明可能性。but 后强调 such dogs 从未受过训练，are behaviorally \"wild\" 是对其状态的说明。",
+      "listening": "听到 but 后，留意 such dogs and have never been trained，以及 quoted wild。"
+    },
+    {
+      "index": 13,
+      "start": 93.9,
+      "end": 96.96,
+      "text": "Conflicts between stray dogs and humans are a problem.",
+      "zh": "流浪犬与人类之间的冲突是一个问题。",
+      "phrase": "Conflicts between ... and ...",
+      "meaning": "……与……之间的冲突",
+      "grammar": "主语是 Conflicts between stray dogs and humans，are a problem 是直接判断。",
+      "listening": "这里点明冲突本身是问题。听到 problem 时记住这个关键词。"
+    },
+    {
+      "index": 14,
+      "start": 97.92,
+      "end": 103.56,
+      "text": "Understanding how humans shape stray dogs' behavior may help alleviate this problem.",
+      "zh": "理解人类如何影响流浪犬的行为可能有助于缓解这个问题。",
+      "phrase": "alleviate this problem",
+      "meaning": "缓解这个问题",
+      "grammar": "动名词短语 Understanding... 作主语。how humans shape stray dogs' behavior 是 understanding 的宾语从句。may help 表示可能有助于，不绝对。",
+      "listening": "先抓 Understanding 和 shape，再听 may help alleviate 后的 this problem，确定解决方向。"
+    },
+    {
+      "index": 15,
+      "start": 104.74,
+      "end": 109.38,
+      "text": "According to the researchers of the new study, stray dogs are intelligent creatures.",
+      "zh": "据这项新研究的研究人员称，流浪犬是聪明的动物。",
+      "phrase": "According to",
+      "meaning": "根据、据……所说",
+      "grammar": "According to 引导信息来源。主句 stray dogs are intelligent creatures 是研究者的论断。",
+      "listening": "听到 According to 后，留意后面是谁的评价：流浪犬聪明。"
+    },
+    {
+      "index": 16,
+      "start": 110.2,
+      "end": 115.14,
+      "text": "They closely observe humans and use their understanding of us to make a decision.",
+      "zh": "它们仔细观察人类，并利用对我们的理解来做决定。",
+      "phrase": "closely observe",
+      "meaning": "仔细观察",
+      "grammar": "主语 They 指上一句的 stray dogs。observe 和 use 并列作谓语，to make a decision 表示目的。",
+      "listening": "注意主语是狗，两个动作 observe 和 use，对象是 humans/us。"
+    },
+    {
+      "index": 17,
+      "start": 116.42,
+      "end": 124.14,
+      "text": "Treating stray dogs with sensitivity and respect, and giving them space, the researchers assert, can reduce much conflict.",
+      "zh": "研究人员断言，以敏感和尊重的方式对待流浪犬，并给它们空间，可以减少许多冲突。",
+      "phrase": "with sensitivity and respect",
+      "meaning": "带着体察和尊重",
+      "grammar": "动名词短语 Treating stray dogs... and giving them space 作主语。the researchers assert 是插入语，表示来源。can reduce 是谓语。",
+      "listening": "先抓住 treating stray dogs with 后面的 sensitivity and respect，再听 giving them space，确认是研究者的建议。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 9,
+      "prompt": "What does the passage say about 80% of participating dogs in the new study?",
+      "answer": "D",
+      "listen": "宠物犬和流浪犬都出现了。留意新研究究竟让哪类狗做了什么，尤其是 pointing 和 training。",
+      "evidence": [
+        2
+      ],
+      "clip": [
+        13.75,
+        30.68
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "They could readily recognize their owner simply by looking.",
+          "zh": "看一眼就认出主人",
+          "reason": "试验观察的是流浪犬跟随人类手势，不涉及认主人。",
+          "tag": "无中生有",
+          "refs": []
+        },
+        {
+          "key": "B",
+          "text": "They could understand the implications of human commands.",
+          "zh": "理解人类指令的含义",
+          "reason": "开头说宠物犬懂指令，这项试验具体检验的是跟随手指的方向。",
+          "tag": "概念混淆",
+          "refs": [
+            0,
+            2
+          ]
+        },
+        {
+          "key": "C",
+          "text": "They could be domesticated to act as our companions.",
+          "zh": "能被驯化成人类伙伴",
+          "reason": "驯化后成为伙伴是后面的历史背景，实验结果只涉及读懂指向。",
+          "tag": "答非所问",
+          "refs": [
+            7
+          ]
+        },
+        {
+          "key": "D",
+          "text": "They could follow pointing gestures without training.",
+          "zh": "未经训练也会顺着人手指方向走",
+          "reason": "八成参试流浪犬没有受过训练，也能按手势去指定位置。",
+          "tag": "同义改写",
+          "refs": [
+            2,
+            3
+          ]
+        }
+      ],
+      "promptZh": "文章对这项新研究中 80% 的参试犬有什么说法？",
+      "marks": [
+        {
+          "index": 2,
+          "role": "answer",
+          "option": "D",
+          "quote": "successfully followed pointing gestures",
+          "reason": "直接对应 D 的 follow pointing gestures。"
+        },
+        {
+          "index": 2,
+          "role": "answer",
+          "option": "D",
+          "quote": "despite having never received prior training",
+          "reason": "说明 without training。"
+        },
+        {
+          "index": 0,
+          "role": "trap",
+          "option": "B",
+          "quote": "owners' commands and gestures",
+          "reason": "这里说的是宠物犬能理解主人的指令手势，不等于实验中的指向手势。"
+        },
+        {
+          "index": 7,
+          "role": "trap",
+          "option": "C",
+          "quote": "function as companions and workers",
+          "reason": "这是驯化的作用，不是实验结论。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问的是新研究里那八成狗的情况。听到 80% 后，紧跟 participating dogs 和 successfully followed pointing gestures，说明它们跟对了手指方向。再听到 despite having never received prior training，确认这些狗没有经过训练。A 说的认主人、B 说的理解命令、C 说的被驯化成伙伴，原文都没有和这些参试狗直接挂钩，所以选 D。",
+          "refs": [
+            0,
+            2,
+            7
+          ]
+        }
+      ],
+      "strategy": "题干限定 the new study 和 80%，对应结果是 successfully followed pointing gestures。先听 despite 表示让步，后面用 never received prior training 否定训练。注意不要和第一句宠物犬的 instructions 混淆。",
+      "pairs": [
+        {
+          "phrase": "followed pointing gestures",
+          "equivalent": "follow pointing gestures",
+          "note": "时态差异外，原文复现。",
+          "index": 2
+        },
+        {
+          "phrase": "despite having never received prior training",
+          "equivalent": "without training",
+          "note": "同义改写，未接受过先前训练。",
+          "index": 2
+        },
+        {
+          "phrase": "80% of participating dogs",
+          "equivalent": "80% of participating dogs",
+          "note": "题干复现，定位实验对象。",
+          "index": 2
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "prompt": "What may help alleviate the problem caused by stray dogs?",
+      "answer": "C",
+      "listen": "听到 conflicts 或 problem 时留意后面接了理解影响、训练，还是控制数量。",
+      "evidence": [
+        14
+      ],
+      "clip": [
+        93.83,
+        103.58
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Cultivating them to be intelligent creatures.",
+          "zh": "培养流浪犬的智力",
+          "reason": "研究者评价流浪犬很聪明，没有提出通过培养提高智力。",
+          "tag": "无中生有",
+          "refs": [
+            15
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Training them to behave like domesticated dogs.",
+          "zh": "把流浪犬训练得像家犬",
+          "reason": "训练是前面讨论狗理解人类手势时的变量。原文的解决方向是理解人类对狗行为的影响。",
+          "tag": "无关干扰",
+          "refs": [
+            9
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Understanding how humans impact their behavior.",
+          "zh": "理解人如何影响流浪犬行为",
+          "reason": "讲者直接把理解人类如何影响狗的行为和缓解冲突连起来。",
+          "tag": "同义改写",
+          "refs": [
+            14
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Taking measures to reduce their numbers.",
+          "zh": "设法减少流浪犬数量",
+          "reason": "录音的解决方向是理解和相处，没提减少数量。",
+          "tag": "无中生有",
+          "refs": [
+            11
+          ]
+        }
+      ],
+      "promptZh": "什么可能有助于缓解由流浪犬引发的问题？",
+      "marks": [
+        {
+          "index": 14,
+          "role": "answer",
+          "option": "C",
+          "quote": "Understanding how humans shape stray dogs' behavior",
+          "reason": "C 把 shape 改写为 impact。"
+        },
+        {
+          "index": 15,
+          "role": "trap",
+          "option": "A",
+          "quote": "intelligent creatures",
+          "reason": "这里说的是流浪犬很聪明，不是说要培养它们。"
+        },
+        {
+          "index": 9,
+          "role": "trap",
+          "option": "B",
+          "quote": "training alone",
+          "reason": "这里只提到通过训练理解，并非为解决冲突所提的建议。"
+        },
+        {
+          "index": 11,
+          "role": "trap",
+          "option": "D",
+          "quote": "common feature",
+          "reason": "只说是常见，没有提出减少数量。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问什么可能帮助缓解冲突。定位到 conflicts are a problem 后，听到 Understanding how humans shape stray dogs' behavior 是句子的主语，说明解决方案是理解人类对流浪犬行为的影响。may help alleviate this problem 进一步确认。A 说的培养聪明、B 说的训练得像家犬、D 说的减少数量，原文都没有提出，所以选 C。",
+          "refs": [
+            13,
+            14
+          ]
+        }
+      ],
+      "strategy": "题干问如何缓解问题。用 problem 和 alleviate 定位到 Understanding 开头的主语。此处要把 shape 与选项中的 impact 建立同义联系，排除 training、numbers 等干扰。",
+      "pairs": [
+        {
+          "phrase": "Understanding how humans shape stray dogs' behavior",
+          "equivalent": "Understanding how humans impact their behavior",
+          "note": "shape 与 impact 同义改写，stray dogs 对应 their。",
+          "index": 14
+        },
+        {
+          "phrase": "may help alleviate this problem",
+          "equivalent": "may help alleviate the problem",
+          "note": "this 回指前面的冲突。",
+          "index": 14
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "prompt": "What do the researchers suggest we do to reduce conflicts between stray dogs and humans?",
+      "answer": "B",
+      "listen": "注意最后从「狗如何观察人」切到「人应该怎么对狗」，别把主语听反。",
+      "evidence": [
+        17
+      ],
+      "clip": [
+        110.13,
+        124.16
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Tame them through repeated training.",
+          "zh": "反复训练驯服",
+          "reason": "反复训练是可能联想到的驯化办法，研究者此处建议调整人的相处方式。",
+          "tag": "无关干扰",
+          "refs": [
+            17
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Treat them with sensitivity and respect.",
+          "zh": "体察并尊重流浪犬",
+          "reason": "研究者明确建议人们体察、尊重流浪犬并给它们空间。",
+          "tag": "原词复现",
+          "refs": [
+            17
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Make them responsive to our commands.",
+          "zh": "让它们服从指令",
+          "reason": "听懂指令或手势是前面的背景，没有被提出作为减少冲突的做法。",
+          "tag": "对象混淆",
+          "refs": [
+            8
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Watch their behavior and try to improve it.",
+          "zh": "观察狗的行为再纠正",
+          "reason": "前面是狗观察人来作决定，结尾关于人应当怎么做的建议是尊重和留空间。",
+          "tag": "主体颠倒",
+          "refs": [
+            16
+          ]
+        }
+      ],
+      "promptZh": "研究者建议我们怎样做来减少流浪犬与人类之间的冲突？",
+      "marks": [
+        {
+          "index": 17,
+          "role": "answer",
+          "option": "B",
+          "quote": "Treating stray dogs with sensitivity and respect",
+          "reason": "直接对应 B 的 Treat them with sensitivity and respect。"
+        },
+        {
+          "index": 17,
+          "role": "support",
+          "option": "B",
+          "quote": "and giving them space",
+          "reason": "补充研究者建议的另一部分，虽然不是选项原文。"
+        },
+        {
+          "index": 8,
+          "role": "trap",
+          "option": "C",
+          "quote": "responsive to human commands and gestures",
+          "reason": "这是驯化犬的特性，不是研究者对冲突的建议。"
+        },
+        {
+          "index": 16,
+          "role": "trap",
+          "option": "D",
+          "quote": "They closely observe humans",
+          "reason": "主语是流浪犬，选项把主体换成人。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问研究者建议我们怎么做。最后听到 Treating stray dogs with sensitivity and respect, and giving them space，这部分说的是人该如何对待流浪犬。插入的 the researchers assert 说明这是研究者的主张。A 的训练、C 的让狗服从指令、D 的观察并改善狗的行为，都把重点放错了，所以选 B。",
+          "refs": [
+            17
+          ]
+        }
+      ],
+      "strategy": "题干问研究者建议。结尾听到 Treating stray dogs 后，抓 with 后面并列的 sensitivity and respect，同时注意插入语 the researchers assert 表明来源。别把狗观察人当成人的任务。",
+      "pairs": [
+        {
+          "phrase": "Treating stray dogs with sensitivity and respect",
+          "equivalent": "Treat them with sensitivity and respect",
+          "note": "原文动名词短语转成祈使句，they 指代 stray dogs。",
+          "index": 17
+        },
+        {
+          "phrase": "the researchers assert",
+          "equivalent": "the researchers suggest",
+          "note": "assert 与 suggest 在题干和原文中可对应。",
+          "index": 17
+        },
+        {
+          "phrase": "reduce much conflict",
+          "equivalent": "reduce conflicts",
+          "note": "much 省略，同义。",
+          "index": 17
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "这篇短文从宠物犬是否天生能理解人这一问题出发，再用流浪犬做研究来回答。实验发现，80% 的流浪犬从未受过训练也能跟随人的指向手势，说明狗只靠观察就能理解复杂手势。接着文章回顾狗被驯化的历史，并通过 however 指出训练和先天仍难区分。最后一段转到实际意义：理解人类如何影响流浪犬行为，并以敏感和尊重的方式对待它们，可以减少冲突。",
+      "refs": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        9,
+        14,
+        17
+      ]
+    }
+  ]
+}

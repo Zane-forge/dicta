@@ -1,0 +1,680 @@
+{
+  "edition": "2025 年 6 月六级 · 第 1 套",
+  "sectionName": "Section C · Recording 2",
+  "titleEn": "Overcoming Habitual Lateness",
+  "titleZh": "克服习惯性迟到",
+  "summary": "讲座指出长期迟到会带来损失，并给出克服习惯性迟到的一系列建议：提前到达、设置双闹钟、提前准备和任务间留出缓冲时间。",
+  "structure": [
+    {
+      "label": "问题与总建议",
+      "detail": "长期迟到的代价和克制的总体方向",
+      "start": 23,
+      "end": 24
+    },
+    {
+      "label": "提早到达",
+      "detail": "预留 15 到 30 分钟并追踪效果",
+      "start": 25,
+      "end": 29
+    },
+    {
+      "label": "双闹钟",
+      "detail": "用两个闹钟分段推进出门动作",
+      "start": 30,
+      "end": 37
+    },
+    {
+      "label": "提前准备",
+      "detail": "前一晚备好物品和衣服",
+      "start": 38,
+      "end": 41
+    },
+    {
+      "label": "任务间留时间",
+      "detail": "安排缓冲并在交通上增加余量",
+      "start": 42,
+      "end": 46
+    }
+  ],
+  "difficulty": "本篇句子较长，条件句和祈使句交替，数字与时间词多，容易把不同建议的适用条件混淆（如早晨困难对应前一晚准备，意外延误对应活动间缓冲）。听时要抓每段建议的触发条件和具体动作。",
+  "id": "cet6y202506-t1s3-q19-21",
+  "groupId": "cet6y202506-t1-p3-q16-25",
+  "section": "t1s3",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/2025-06-1.json",
+  "title": "Recording 2 · Questions 19–21",
+  "audio": "cet6y202506/audio/cet6y202506-t1-p3.mp3",
+  "passageAudio": {
+    "start": 243.5,
+    "end": 462.61
+  },
+  "sentences": [
+    {
+      "index": 23,
+      "start": 246.5,
+      "end": 259.3,
+      "text": "If chronic lateness has taken over your life and turned into a defining trait of who you are, it's likely that you're losing out on job offers, recreational opportunities, friendships, and more.",
+      "zh": "如果长期迟到已经占据你的生活，并且成为你身份的一个标志性特征，那么你很可能正在错失工作机会、娱乐机会、友谊等等。",
+      "phrase": "take over",
+      "meaning": "占据；接管",
+      "grammar": "If 引导条件从句，主句用 it's likely that 引出可能结果；chronic lateness 是并列动作 take over 和 turned into 的主语。",
+      "listening": "先抓 If 之后的 chronic lateness，再听主句 losing out on，注意它引出的多个宾语。"
+    },
+    {
+      "index": 24,
+      "start": 260.06,
+      "end": 268.26,
+      "text": "If you are showing up late to your own life, get organized, prioritize punctuality, and address any underlying causes.",
+      "zh": "如果你连自己的生活都总是迟到，那就让自己有条理，优先考虑守时，并解决任何潜在原因。",
+      "phrase": "prioritize punctuality",
+      "meaning": "把守时放在优先位置",
+      "grammar": "get organized、prioritize、address 三个祈使动词构成并列建议；late to your own life 是比喻说法。",
+      "listening": "听到 late to your own life 后，跟住三个祈使动作。"
+    },
+    {
+      "index": 25,
+      "start": 269.22,
+      "end": 274.62,
+      "text": "When you have to be somewhere, try to arrive 15 to 30 minutes before you need to.",
+      "zh": "当你必须去某处时，尽量比需要到达的时间提前 15 到 30 分钟到。",
+      "phrase": "15 to 30 minutes before",
+      "meaning": "提前 15 到 30 分钟",
+      "grammar": "When 引导时间状语，主句 try to arrive... before... 表示建议。",
+      "listening": "抓住 arrive 后的数字和 before。"
+    },
+    {
+      "index": 26,
+      "start": 275.28,
+      "end": 280.82,
+      "text": "If you always run late, that means you must be failing to account for something you always do.",
+      "zh": "如果你总是迟到，那意味着你肯定没有把一直会做的某件事考虑进去。",
+      "phrase": "account for",
+      "meaning": "把……考虑进去",
+      "grammar": "If 条件加 that means 后接宾语从句，failing to account for 表示没有考虑。",
+      "listening": "听清 always run late 和 account for 的否定含义。"
+    },
+    {
+      "index": 27,
+      "start": 281.8,
+      "end": 285.38,
+      "text": "Anticipate that by giving yourself extra time to arrive.",
+      "zh": "通过给自己额外的时间到达来预先考虑这件事。",
+      "phrase": "anticipate",
+      "meaning": "预先考虑并应对",
+      "grammar": "祈使句，that 指代上一句没有考虑到的事情，by 引出方式。",
+      "listening": "抓住 by 后的 giving yourself extra time。"
+    },
+    {
+      "index": 28,
+      "start": 286.36,
+      "end": 289.62,
+      "text": "Keep track of whether or not you actually do arrive early.",
+      "zh": "记录你是否真的做到早到。",
+      "phrase": "keep track of",
+      "meaning": "记录；追踪",
+      "grammar": "keep track of 后接 whether or not 引导的宾语从句。",
+      "listening": "听 keep track of 和 arrive early。"
+    },
+    {
+      "index": 29,
+      "start": 290.42,
+      "end": 295.22,
+      "text": "You might find that leaving early gets you to places exactly on time.",
+      "zh": "你可能会发现提前出发让你正好准时到达。",
+      "phrase": "leaving early",
+      "meaning": "提前出发",
+      "grammar": "find 后接 that 宾语从句，动名词短语 leaving early 作从句主语。",
+      "listening": "抓住 leaving early 和 exactly on time。"
+    },
+    {
+      "index": 30,
+      "start": 296.66,
+      "end": 297.52,
+      "text": "Set two alarms.",
+      "zh": "设两个闹钟。",
+      "phrase": "set",
+      "meaning": "设置",
+      "grammar": "祈使句，省略主语。",
+      "listening": "直接抓数字 two。"
+    },
+    {
+      "index": 31,
+      "start": 298.54,
+      "end": 305.62,
+      "text": "Set one alarm that lets you know it's time to drop what you're doing and a second alarm that means you need to walk out the door.",
+      "zh": "设一个闹钟提醒你该放下手头的事了，再设第二个闹钟表示你需要出门。",
+      "phrase": "drop what you're doing",
+      "meaning": "放下手头正在做的事",
+      "grammar": "并列分句，第一个 alarm 对应 drop，第二个 alarm 对应 walk out the door。",
+      "listening": "区分 one alarm 和 a second alarm 分别对应哪个动作。"
+    },
+    {
+      "index": 32,
+      "start": 306.66,
+      "end": 307.74,
+      "text": "Obey the alarms.",
+      "zh": "遵守闹钟。",
+      "phrase": "obey",
+      "meaning": "服从；遵守",
+      "grammar": "祈使句。",
+      "listening": "抓 Obey the alarms。"
+    },
+    {
+      "index": 33,
+      "start": 308.44,
+      "end": 311.82,
+      "text": "As soon as the first alarm goes off, stop what you're doing.",
+      "zh": "第一个闹钟一响，就停止手头的事。",
+      "phrase": "as soon as",
+      "meaning": "一……就……",
+      "grammar": "As soon as 引导时间状语从句，主句 stop what you're doing。",
+      "listening": "听到 first alarm 和 stop。"
+    },
+    {
+      "index": 34,
+      "start": 312.42,
+      "end": 318.72,
+      "text": "If it's something you'll be coming back to, like a project for work, make a note to remind yourself where you left off.",
+      "zh": "如果是你之后还要回来的事，比如一个工作项目，就记个笔记提醒自己做到了哪里。",
+      "phrase": "make a note",
+      "meaning": "记笔记",
+      "grammar": "If 条件句，主句 make a note to remind... where you left off。",
+      "listening": "听 make a note 和 where you left off。"
+    },
+    {
+      "index": 35,
+      "start": 318.72,
+      "end": 323.72,
+      "text": "Grab everything you need and make sure you know how to get where you're going.",
+      "zh": "拿上你需要的所有东西，并确保知道去目的地的路线。",
+      "phrase": "Grab everything you need",
+      "meaning": "拿齐所需物品",
+      "grammar": "祈使句，grab 和 make sure 并列。",
+      "listening": "抓住 Grab 和 know how to get。"
+    },
+    {
+      "index": 36,
+      "start": 324.84,
+      "end": 329.12,
+      "text": "Aim to be out the door and on your way before the second alarm rings.",
+      "zh": "目标是赶在第二个闹钟响之前出门上路。",
+      "phrase": "Aim to be out the door",
+      "meaning": "争取出门",
+      "grammar": "Aim to do sth. 后接 be out... before...",
+      "listening": "听 before the second alarm rings。"
+    },
+    {
+      "index": 37,
+      "start": 329.92,
+      "end": 336.78,
+      "text": "This will only work if you take the alarms seriously, so make sure you react as soon as you hear them.",
+      "zh": "只有认真对待闹钟，这个方法才会有效，所以务必一听到就做出反应。",
+      "phrase": "take the alarms seriously",
+      "meaning": "认真对待闹钟",
+      "grammar": "This will only work if... 条件，so 引出结果。",
+      "listening": "抓 take seriously 和 as soon as you hear them。"
+    },
+    {
+      "index": 38,
+      "start": 338.06,
+      "end": 339.38,
+      "text": "Prepare for the day ahead.",
+      "zh": "提前为接下来的一天做好准备。",
+      "phrase": "Prepare for the day ahead",
+      "meaning": "为接下来的一天做准备",
+      "grammar": "祈使句。",
+      "listening": "抓 Prepare 和 day ahead。"
+    },
+    {
+      "index": 39,
+      "start": 340.0,
+      "end": 349.4,
+      "text": "Have all of your notes and materials organized well in advance of each event, so that all you have to do is grab them and go when it's the actual day.",
+      "zh": "在每项活动之前就把所有笔记和材料整理好，这样当天你只需要抓起它们就走。",
+      "phrase": "well in advance",
+      "meaning": "提前很多",
+      "grammar": "so that 引出目的状语从句，all you have to do is grab... and go。",
+      "listening": "听 in advance 和 grab them and go。"
+    },
+    {
+      "index": 40,
+      "start": 350.58,
+      "end": 356.06,
+      "text": "If mornings are a struggle for you, do as much as you can to ready yourself the night before.",
+      "zh": "如果早晨对你来说很难熬，那就尽你所能前一晚把自己准备好。",
+      "phrase": "the night before",
+      "meaning": "前一晚",
+      "grammar": "If 引导条件，主句 do as much as you can to ready yourself。",
+      "listening": "抓 mornings are a struggle 和 ready yourself the night before。"
+    },
+    {
+      "index": 41,
+      "start": 356.78,
+      "end": 361.44,
+      "text": "Before you go to bed, lay out your clothes and pack your bag for the next day.",
+      "zh": "睡觉前，把第二天要穿的衣服摆好，把包收拾好。",
+      "phrase": "lay out your clothes",
+      "meaning": "把衣服摆好",
+      "grammar": "Before 引导时间状语，主句两个祈使动作 lay out 和 pack。",
+      "listening": "听 lay out 和 pack your bag。"
+    },
+    {
+      "index": 42,
+      "start": 362.58,
+      "end": 365.73,
+      "text": "Learn to leave time in between tasks and meetings.",
+      "zh": "学会在任务和会议之间留出时间。",
+      "phrase": "leave time in between",
+      "meaning": "在……之间留出时间",
+      "grammar": "Learn to do sth. 祈使句。",
+      "listening": "抓 Learn to leave time 和 in between。"
+    },
+    {
+      "index": 43,
+      "start": 366.35,
+      "end": 372.49,
+      "text": "It soon becomes unbearable to shift between one meeting and another without space in between.",
+      "zh": "不在会议之间留任何空隙，来回切换很快就会变得难以忍受。",
+      "phrase": "shift between",
+      "meaning": "在……之间切换",
+      "grammar": "It becomes unbearable... to shift between... without space。",
+      "listening": "听 unbearable 和 no space。"
+    },
+    {
+      "index": 44,
+      "start": 373.53,
+      "end": 378.41,
+      "text": "If you overschedule yourself, however, you'll arrive late as soon as you hit a bump.",
+      "zh": "不过，如果你把自己的日程排得过满，一旦遇到一点障碍就会迟到。",
+      "phrase": "overschedule yourself",
+      "meaning": "把自己日程排得过满",
+      "grammar": "If 条件 + however 转折，主句 you'll arrive late as soon as...",
+      "listening": "注意 however 的转折，听 overschedule 和 hit a bump。"
+    },
+    {
+      "index": 45,
+      "start": 379.39,
+      "end": 391.83,
+      "text": "As well as giving you space, this time also acts as a buffer between events, which can be borrowed from, should you be held up in a prior meeting, allowing you to still get to the next one on time.",
+      "zh": "除了给你空间，这段时间还在活动之间起到缓冲作用，如果在前一个会议中被耽搁，可以从缓冲中借用时间，让你仍能准时到达下一个。",
+      "phrase": "acts as a buffer",
+      "meaning": "起缓冲作用",
+      "grammar": "As well as giving... this time also acts... which 指代 buffer，should you 是虚拟条件倒装。",
+      "listening": "听 buffer 和 borrowed from，注意 should you 表示如果。"
+    },
+    {
+      "index": 46,
+      "start": 393.58,
+      "end": 399.66,
+      "text": "Calculate transit time between activities and then add 10 to 30 minutes for unexpected delays.",
+      "zh": "计算活动之间的通勤时间，然后额外加 10 到 30 分钟以防意外延误。",
+      "phrase": "Calculate transit time",
+      "meaning": "计算通勤/交通时间",
+      "grammar": "祈使句 Calculate... and then add...",
+      "listening": "抓 Calculate transit time 和 add 10 to 30 minutes。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 19,
+      "prompt": "What is the speaker's purpose of giving this talk?",
+      "answer": "A",
+      "listen": "听开头的问题和后续几条建议，分清贯穿全段的目标、迟到的后果和个别做法。",
+      "evidence": [
+        25
+      ],
+      "clip": [
+        243.73,
+        274.62
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Offering advice on overcoming habitual lateness.",
+          "zh": "给出克服习惯性迟到的建议",
+          "tag": "主旨归纳",
+          "reason": "讲者先说长期迟到的代价，再连续给出提早到、设闹钟、提前准备和留缓冲等行动建议，整体是在给克服习惯性迟到的建议。",
+          "refs": [
+            23,
+            24,
+            25,
+            30,
+            38,
+            42
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Exemplifying various recreational opportunities.",
+          "zh": "列举娱乐机会",
+          "tag": "细节干扰",
+          "reason": "娱乐机会只是长期迟到可能让人错失的东西之一，不是讲话目的。",
+          "refs": [
+            23
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Scrutinizing individuals' defining traits.",
+          "zh": "分析个体典型特征",
+          "tag": "细节干扰",
+          "reason": "defining trait 只用来形容迟到习惯根深蒂固，全文没有展开分析个体性格。",
+          "refs": [
+            23
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Suggesting ways for setting priorities.",
+          "zh": "教人设置优先级",
+          "tag": "以偏概全",
+          "reason": "把守时放在优先位置只是建议之一，整篇围绕改善迟到展开，并非专门教优先级设置。",
+          "refs": [
+            24
+          ]
+        }
+      ],
+      "promptZh": "讲者发表这段讲话的目的是什么？",
+      "marks": [
+        {
+          "index": 25,
+          "role": "answer",
+          "option": "A",
+          "quote": "try to arrive 15 to 30 minutes before you need to",
+          "reason": "具体行动建议之一，说明整篇在给克服迟到的办法。"
+        },
+        {
+          "index": 23,
+          "role": "support",
+          "option": "A",
+          "quote": "it's likely that you're losing out on job offers",
+          "reason": "开头指出长期迟到的代价，用于引出建议。"
+        },
+        {
+          "index": 24,
+          "role": "support",
+          "option": "A",
+          "quote": "get organized, prioritize punctuality",
+          "reason": "开头的总体改善方向。"
+        },
+        {
+          "index": 30,
+          "role": "support",
+          "option": "A",
+          "quote": "Set two alarms",
+          "reason": "后续具体建议之一。"
+        },
+        {
+          "index": 38,
+          "role": "support",
+          "option": "A",
+          "quote": "Prepare for the day ahead",
+          "reason": "另一条具体建议。"
+        },
+        {
+          "index": 42,
+          "role": "support",
+          "option": "A",
+          "quote": "leave time in between tasks and meetings",
+          "reason": "再一条具体建议。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题目问演讲目的。开头听到 chronic lateness 和 losing out，说明长期迟到会带来损失。随后连续出现 get organized、arrive 15 to 30 minutes、Set two alarms、Prepare for the day ahead、leave time 等祈使句，都是给克服迟到的行动建议。因此选 A。B 只抓住 recreational opportunities，C 只抓住 defining trait，都是细节而非目的。",
+          "refs": [
+            23,
+            24,
+            25,
+            30,
+            38,
+            42
+          ]
+        }
+      ],
+      "strategy": "整段为建议类讲座，抓祈使句和多次出现的 you should/must/aim to。综合开头问题与多条行动建议判断目的。",
+      "pairs": [
+        {
+          "index": 24,
+          "phrase": "get organized",
+          "equivalent": "Offering advice",
+          "note": "这类祈使句构成建议的核心。"
+        },
+        {
+          "index": 24,
+          "phrase": "prioritize punctuality",
+          "equivalent": "overcoming habitual lateness",
+          "note": "优先守时有助于克服习惯性迟到。"
+        }
+      ]
+    },
+    {
+      "number": 20,
+      "prompt": "What should you do if mornings are a struggle for you?",
+      "answer": "D",
+      "listen": "四项容易被赶时间这个场景串在一起。每听到一条办法，就记它适用的情形和时间。",
+      "evidence": [
+        37,
+        40
+      ],
+      "clip": [
+        329.92,
+        361.46
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Make the breakfast simpler.",
+          "zh": "把早餐做简单",
+          "tag": "原文未提",
+          "reason": "举例是睡前摆好衣服、收好包，没有讨论如何做早餐。",
+          "refs": []
+        },
+        {
+          "key": "B",
+          "text": "Take the alarms seriously.",
+          "zh": "认真对待闹钟",
+          "tag": "答非所问",
+          "reason": "认真对待闹钟是双闹钟奏效的条件，不是早晨困难的应对办法。",
+          "refs": [
+            37
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Ready yourself in the early dawn.",
+          "zh": "一大早再准备",
+          "tag": "时间颠倒",
+          "reason": "讲者让人把准备工作挪到前一晚，避免一大早再做。",
+          "refs": [
+            40,
+            41
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Get prepared the night before.",
+          "zh": "前一晚先准备好",
+          "tag": "同义改写",
+          "reason": "说到早上赶不及时，建议前一晚尽量准备好，原文 ready yourself the night before 与 D 同义。",
+          "refs": [
+            37,
+            40,
+            41
+          ]
+        }
+      ],
+      "promptZh": "如果早晨对你来说很困难，你应该怎么做？",
+      "marks": [
+        {
+          "index": 40,
+          "role": "answer",
+          "option": "D",
+          "quote": "do as much as you can to ready yourself the night before",
+          "reason": "直接对应 D 的 the night before 和准备好。"
+        },
+        {
+          "index": 41,
+          "role": "support",
+          "option": "D",
+          "quote": "lay out your clothes and pack your bag",
+          "reason": "举例前一晚准备的具体动作。"
+        },
+        {
+          "index": 37,
+          "role": "trap",
+          "option": "B",
+          "quote": "take the alarms seriously",
+          "reason": "这是双闹钟策略的条件，录音中在早晨问题之前出现，易误选 B。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干假设早晨困难，问该怎么做。重听时先听到结尾闹钟建议中 take the alarms seriously，这是双闹钟奏效的条件，不是早晨困难的直接应对，先排除 B。继续往后，If mornings are a struggle 出现，答案落在 do as much as you can to ready yourself the night before，选 D。然后听到 lay out your clothes and pack your bag，进一步说明前一晚准备。",
+          "refs": [
+            37,
+            40,
+            41
+          ]
+        }
+      ],
+      "strategy": "抓住题干的 mornings are a struggle 定位到句子 40。前面有关闹钟的句子可能干扰，但注意题干的条件是早晨困难，直接答案在后续的 the night before。",
+      "pairs": [
+        {
+          "index": 40,
+          "phrase": "ready yourself the night before",
+          "equivalent": "prepared the night before",
+          "note": "ready yourself 与 get prepared 同义改写。"
+        }
+      ]
+    },
+    {
+      "number": 21,
+      "prompt": "According to the speaker, what can we do to combat unexpected delays?",
+      "answer": "C",
+      "listen": "听结尾怎样处理来不及预料的延误，留意时间是加在哪里。",
+      "evidence": [
+        46
+      ],
+      "clip": [
+        356.77,
+        399.66
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Finish the prior task 30 minutes earlier.",
+          "zh": "前一项提前 30 分钟做完",
+          "tag": "数字误用",
+          "reason": "10–30 分钟是额外预留的缓冲，录音没有要求把上一项提前 30 分钟结束。",
+          "refs": [
+            46
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Keep ourselves from hitting a bump.",
+          "zh": "确保碰不上意外",
+          "tag": "与文意相反",
+          "reason": "讲者假设意外会发生，因此才要留缓冲，而不是避免 bump。",
+          "refs": [
+            44
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Leave time in between activities.",
+          "zh": "活动之间留出空档",
+          "tag": "原文概括",
+          "reason": "活动之间留下余量，前一项超时也有时间赶去下一项，正是应对意外延误的办法。",
+          "refs": [
+            45,
+            46
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Try to avoid possible hold-ups.",
+          "zh": "努力避免可能的耽搁",
+          "tag": "方向相反",
+          "reason": "讲者给出的是延误发生之后还能赶上的时间安排，而不是避免耽搁。",
+          "refs": [
+            45,
+            46
+          ]
+        }
+      ],
+      "promptZh": "根据讲者的说法，我们可以怎样应对意外延误？",
+      "marks": [
+        {
+          "index": 46,
+          "role": "answer",
+          "option": "C",
+          "quote": "add 10 to 30 minutes for unexpected delays",
+          "reason": "在通勤时间上额外增加缓冲，应对意外延误。"
+        },
+        {
+          "index": 46,
+          "role": "support",
+          "option": "C",
+          "quote": "between activities",
+          "reason": "提示缓冲加在活动之间，对应选项 C。"
+        },
+        {
+          "index": 45,
+          "role": "support",
+          "option": "C",
+          "quote": "acts as a buffer between events",
+          "reason": "前一句说明缓冲作用，可借用给被耽搁的情况。"
+        },
+        {
+          "index": 44,
+          "role": "trap",
+          "option": "B",
+          "quote": "you'll arrive late as soon as you hit a bump",
+          "reason": "讲者假设 bump 会发生，因此不是避免，而是留余量。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问应对意外延误。结尾先听到 this time acts as a buffer between events，说明留出的时间像缓冲垫，可以借用。最后一句 Calculate transit time between activities and then add 10 to 30 minutes for unexpected delays，直接给出做法：在活动之间计算通勤时间并额外加 10–30 分钟。选 C。A 说提前完成前一项，原文是加时间而不是提前结束；B/D 说避免延误，原文默认 bump 可能发生。",
+          "refs": [
+            45,
+            46
+          ]
+        }
+      ],
+      "strategy": "定位题干的 unexpected delays，找到最后一句。注意 add 后的时间和 in between 的位置关系，排除避免延误和提前完成的干扰。",
+      "pairs": [
+        {
+          "index": 46,
+          "phrase": "between activities",
+          "equivalent": "between activities",
+          "note": "活动之间完全复现，定位缓冲位置。"
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "这篇讲话围绕如何改掉习惯性迟到展开。开头先用 chronic lateness 和 losing out 说明长期迟到会让人错失工作、友谊和娱乐机会。接着给出一连串建议：先提醒 organized 和 prioritize punctuality，再让听众提前 15 到 30 分钟到；用两个闹钟把停下手头事和出门分开，并强调 take the alarms seriously。之后讲提前准备，比如前一晚 lay out your clothes 和 pack your bag。结尾建议在任务间 leave time，并计算 transit time 后额外 add 10 to 30 minutes 来应对 unexpected delays。整体是典型的建议类讲座，信息按问题到具体做法展开。",
+      "refs": [
+        23,
+        24,
+        25,
+        30,
+        31,
+        37,
+        39,
+        40,
+        41,
+        42,
+        45,
+        46
+      ]
+    }
+  ]
+}

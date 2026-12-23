@@ -1,0 +1,543 @@
+{
+  "edition": "2024 年 12 月四级 · 第 2 套",
+  "sectionName": "Section C · Passage 1",
+  "titleEn": "The Environmental Impact of Space Launches",
+  "titleZh": "太空发射的环境影响",
+  "summary": "文章围绕太空飞行对环境的影响展开。开头指出发射升空是污染最严重的阶段，并用猎鹰9号的数据和汽车排放作类比。随后提到温室气体、臭氧破坏以及商业航天带来的压力。文章接着介绍可持续燃料和可重复使用火箭两种解决办法，最后指出真正环保的太空旅行仍需时间，但已经拥有不少可开始减少影响的技术。",
+  "structure": [
+    {
+      "label": "发射阶段的环境危害",
+      "detail": "升空污染最严重，猎鹰9号的数据与汽车类比",
+      "start": 0,
+      "end": 2
+    },
+    {
+      "label": "问题加剧与发射增长",
+      "detail": "臭氧破坏、商业航天及未来发射次数",
+      "start": 3,
+      "end": 5
+    },
+    {
+      "label": "可持续燃料与氢",
+      "detail": "替代燃料的现状与氢的可持续获取",
+      "start": 6,
+      "end": 9
+    },
+    {
+      "label": "可重复使用火箭",
+      "detail": "从一次性部件到受控回收再利用",
+      "start": 10,
+      "end": 12
+    },
+    {
+      "label": "现状与展望",
+      "detail": "真正环保仍需时间，但已有部分技术",
+      "start": 13,
+      "end": 14
+    }
+  ],
+  "difficulty": "数字较多，容易把猎鹰9号的燃料量和二氧化碳排放量混淆；traditionally 和 But 后的新做法形成对比，需要区分传统与现在；结尾 already have 后的概括技术范围较广，不能只抓某一个具体办法。",
+  "id": "cet4y202412-t2s3-q16-18",
+  "groupId": "cet4y202412-t2-p3-q16-25",
+  "section": "t2s3",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/cet4-2024-12-2.json",
+  "title": "Passage 1 · Questions 16–18",
+  "audio": "cet4y202412/audio/cet4y202412-t2-p3.mp3",
+  "passageAudio": {
+    "start": 0,
+    "end": 186.1
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "start": 2.11,
+      "end": 12.01,
+      "text": "Lift-off is usually the most environmentally harmful stage of any space mission, with vast quantities of fuel burnt up in a matter of minutes.",
+      "zh": "发射升空通常是任何太空任务中对环境危害最大的阶段，大量燃料在几分钟内燃烧殆尽。",
+      "phrase": "environmentally harmful",
+      "meaning": "对环境有害的",
+      "grammar": "主语是 lift-off，谓语 is。with 短语补充说明为何危害大，burnt up 是过去分词作定语修饰 fuel。",
+      "listening": "先抓住 lift-off，再听 most environmentally harmful 和 fuel burnt up。注意 fuel 是被燃烧的。"
+    },
+    {
+      "index": 1,
+      "start": 12.01,
+      "end": 22.39,
+      "text": "For instance, SpaceX's Falcon 9 gets through 112 tonnes of refined fuel, emitting about 336 tonnes of CO₂.",
+      "zh": "例如，SpaceX 的猎鹰9号要消耗112吨精炼燃料，排放约336吨二氧化碳。",
+      "phrase": "get through",
+      "meaning": "用完，消耗",
+      "grammar": "主句主语 Falcon 9，谓语 gets through。emitting 现在分词引导结果状语，表示排出二氧化碳。",
+      "listening": "两个数字要分清楚：112 tonnes 之后跟 refined fuel，336 tonnes 之后跟 CO₂。听完 emitting 看后面的单位。"
+    },
+    {
+      "index": 2,
+      "start": 23.57,
+      "end": 29.83,
+      "text": "This is the equivalent produced by your average car driving almost 70 times around the world.",
+      "zh": "这相当于一辆普通汽车绕地球行驶近70圈所产生的排放量。",
+      "phrase": "the equivalent",
+      "meaning": "等价物，这里指等量的排放",
+      "grammar": "This 指上一句的二氧化碳排放量。produced 是过去分词修饰 equivalent。driving almost 70 times around the world 作 car 的补足语。",
+      "listening": "先听 This is the equivalent，再听 average car driving almost 70 times around the world。确认这是用来类比的普通汽车。"
+    },
+    {
+      "index": 3,
+      "start": 30.81,
+      "end": 35.89,
+      "text": "As well as greenhouse gases, rocket engines emit particles that destroy ozone.",
+      "zh": "除了温室气体，火箭发动机还会排放破坏臭氧层的微粒。",
+      "phrase": "as well as",
+      "meaning": "除了……之外，还",
+      "grammar": "As well as 引出已知问题，主句补充另一种排放。that destroy ozone 是定语从句修饰 particles。",
+      "listening": "听到 greenhouse gases 后继续等 rocket engines emit particles。留意 that destroy ozone，说明微粒的害处。"
+    },
+    {
+      "index": 4,
+      "start": 36.65,
+      "end": 41.17,
+      "text": "These issues are growing more pressing with the emergence of commercial spaceflight.",
+      "zh": "随着商业太空飞行的出现，这些问题变得越来越紧迫。",
+      "phrase": "pressing",
+      "meaning": "紧迫的，急迫的",
+      "grammar": "These issues 指前面提到的温室气体和臭氧破坏。with the emergence of 表示伴随，growing 说明程度加深。",
+      "listening": "先听 These issues，再听 growing more pressing。with the emergence of commercial spaceflight 是原因，听完 commercial 确认问题来自商业航天。"
+    },
+    {
+      "index": 5,
+      "start": 42.01,
+      "end": 49.77,
+      "text": "There were 114 space launches in 2020, but there may be up to 1,000 per year in future.",
+      "zh": "2020年有114次太空发射，但未来可能每年多达1000次。",
+      "phrase": "up to",
+      "meaning": "多达，最高达",
+      "grammar": "前半句给过去的具体数量，but 转折，future 是将来。there may be 表示不确定性。",
+      "listening": "先抓住 114 space launches in 2020，再听 but 后的 up to 1,000 per year in future。确认数字和时间对应。"
+    },
+    {
+      "index": 6,
+      "start": 51.13,
+      "end": 56.19,
+      "text": "Sustainable fuels are the top priority to enable greener space travel.",
+      "zh": "可持续燃料是实现更环保太空旅行的首要任务。",
+      "phrase": "top priority",
+      "meaning": "首要任务，第一优先",
+      "grammar": "主语是 Sustainable fuels，谓语 are，不定式 to enable 说明目的。greener 是比较级，强调更环保。",
+      "listening": "听到 Sustainable fuels 后，注意 top priority。to enable greener space travel 把燃料和绿色航行连起来。"
+    },
+    {
+      "index": 7,
+      "start": 57.03,
+      "end": 62.57,
+      "text": "Current spacecraft use a variety of fuels, but most are based on fossil fuels.",
+      "zh": "目前的航天器使用多种燃料，但大多数都基于化石燃料。",
+      "phrase": "a variety of",
+      "meaning": "各种各样的",
+      "grammar": "前半句肯定多种燃料，but 后限定大多数仍是化石燃料。most 指 most fuels。",
+      "listening": "听到 a variety of fuels 后不急着下结论，注意 but 后的 most 和 fossil fuels。确认现状的局限。"
+    },
+    {
+      "index": 8,
+      "start": 63.27,
+      "end": 67.51,
+      "text": "One potentially greener option is liquid hydrogen and oxygen.",
+      "zh": "一种可能更环保的选择是液态氢和液态氧。",
+      "phrase": "liquid hydrogen",
+      "meaning": "液态氢",
+      "grammar": "One 指代一种燃料选择。potentially 表示可能，尚未完全确定。is 后是表语。",
+      "listening": "听清 One potentially greener option，后面跟 liquid hydrogen and oxygen。注意 potentially 限定程度。"
+    },
+    {
+      "index": 9,
+      "start": 67.51,
+      "end": 75.75,
+      "text": "Hydrogen can be obtained sustainably by using solar power to break water down into oxygen and hydrogen.",
+      "zh": "可以通过太阳能将水分解成氧和氢，以可持续的方式获得氢。",
+      "phrase": "break ... down into",
+      "meaning": "把……分解成",
+      "grammar": "Hydrogen 是主语，can be obtained 被动语态。by using solar power 是方式，to break water down 表示目的。注意 water down into oxygen and hydrogen 顺序。",
+      "listening": "先听 Hydrogen can be obtained sustainably，再听 by using solar power。最后 break water down into oxygen and hydrogen，确认氢的来源。"
+    },
+    {
+      "index": 10,
+      "start": 77.05,
+      "end": 81.97,
+      "text": "Reusable rockets can cut down on some of the waste associated with spaceflight.",
+      "zh": "可重复使用的火箭能减少一些与太空飞行相关的浪费。",
+      "phrase": "cut down on",
+      "meaning": "减少，削减",
+      "grammar": "Reusable rockets 是主语，can cut down on 是谓语，some of the waste 做宾语。associated with 是过去分词修饰 waste。",
+      "listening": "先抓住 Reusable rockets，再听 cut down on some of the waste。注意 some 表示部分而非全部。"
+    },
+    {
+      "index": 11,
+      "start": 82.81,
+      "end": 87.73,
+      "text": "Traditionally, boosters, fuel tanks and other components are treated as expendable.",
+      "zh": "传统上，助推器、燃料箱和其他部件都被视为一次性消耗品。",
+      "phrase": "expendable",
+      "meaning": "一次性的，可消耗的",
+      "grammar": "副词 Traditionally 限定范围，谓语 are treated as 表示被看作。列举三个并列主语。",
+      "listening": "听到 Traditionally 先明确时间范围。再听 boosters, fuel tanks and other components 后等 treated as expendable。"
+    },
+    {
+      "index": 12,
+      "start": 88.91,
+      "end": 99.71,
+      "text": "But guiding them back to Earth in a controlled manner opens new possibilities — most components from the Falcon 9 can be reused up to 100 times.",
+      "zh": "但以受控方式将它们带回地球开辟了新的可能性——猎鹰9号的大部分部件最多可以重复使用100次。",
+      "phrase": "in a controlled manner",
+      "meaning": "以受控方式",
+      "grammar": "But 转折，动名词短语 guiding them back to Earth 作主语。破折号后补充例子，most components 可以复用。",
+      "listening": "先听 But，然后 guiding them back to Earth。破折号后 Falcon 9 是例子，most components 和 up to 100 times 说明复用上限。"
+    },
+    {
+      "index": 13,
+      "start": 100.99,
+      "end": 105.71,
+      "text": "Truly environmentally friendly space travel is still some way off.",
+      "zh": "真正环保的太空旅行仍有一段距离。",
+      "phrase": "some way off",
+      "meaning": "还有一段距离，尚未实现",
+      "grammar": "副词 Truly 强调程度，主系表结构。still 表示仍然，时间上还有距离。",
+      "listening": "听到 Truly environmentally friendly，注意 still some way off。确认距离实现还有时间。"
+    },
+    {
+      "index": 14,
+      "start": 106.31,
+      "end": 112.71,
+      "text": "But we already have many of the technologies needed to start limiting its impact on our planet.",
+      "zh": "但我们已经拥有许多开始限制其对地球影响所需的技术。",
+      "phrase": "start limiting",
+      "meaning": "开始限制",
+      "grammar": "But 转折，we already have 是主句。needed to start limiting its impact 是过去分词短语修饰 technologies。its 指 space travel。",
+      "listening": "听 But 后的 already have many of the technologies，再确认 needed to start limiting its impact on our planet。注意 already 强调现在已有。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 16,
+      "prompt": "What do we learn from the passage about the lift-off of spacecraft?",
+      "answer": "B",
+      "listen": "听正文时先留意起飞阶段的影响。",
+      "evidence": [
+        0
+      ],
+      "clip": [
+        2.04,
+        12.11
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "It usually requires years of preparations.",
+          "zh": "它通常需要数年的准备。",
+          "tag": "原文未提",
+          "reason": "开头的时间说的是燃料在短短几分钟里烧掉。听到时间单位时，先确认它约束的是燃烧过程，发射前筹备多久并未交代。",
+          "refs": []
+        },
+        {
+          "key": "B",
+          "text": "It does a lot of harm to the environment.",
+          "zh": "它对环境造成很大危害。",
+          "tag": "原文概括",
+          "reason": "lift-off 指发射起飞；most environmentally harmful 说明它是对环境影响最大的阶段，几分钟就要燃烧大量燃料。",
+          "refs": [
+            0
+          ]
+        },
+        {
+          "key": "C",
+          "text": "It often burns over three hundred tonnes of refined fuel.",
+          "zh": "它通常燃烧超过三百吨精炼燃料。",
+          "tag": "数字混淆",
+          "reason": "猎鹰 9 号的例子有两个数字，112 吨精炼燃料，对应约 336 吨二氧化碳排放。选项把排放量读成了燃料消耗量。",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "key": "D",
+          "text": "It proves to be the most complicated stage of space missions.",
+          "zh": "它被证明是太空任务中最复杂的阶段。",
+          "tag": "偷换概念",
+          "reason": "the most 后面说的是对环境危害最大。选项保留了最高级，却把评价标准换成了复杂程度。",
+          "refs": [
+            0
+          ]
+        }
+      ],
+      "promptZh": "关于航天器的发射升空，我们从文章中可以了解到什么？",
+      "marks": [
+        {
+          "index": 0,
+          "role": "answer",
+          "option": "B",
+          "quote": "most environmentally harmful",
+          "reason": "直接说明升空阶段对环境危害最大。"
+        },
+        {
+          "index": 1,
+          "role": "trap",
+          "option": "C",
+          "quote": "112 tonnes of refined fuel",
+          "reason": "这是燃料量，不是选项中的三百吨。"
+        },
+        {
+          "index": 1,
+          "role": "trap",
+          "option": "C",
+          "quote": "336 tonnes of CO₂",
+          "reason": "这是二氧化碳排放量，常被误听成燃料量。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问发射升空的特点。开头先听到 Lift-off is usually the most environmentally harmful stage，most 后面说的是对环境危害最大，B 就是这个意思。后面举猎鹰 9 号，先听到 112 tonnes of refined fuel，这是燃料量；再听到 emitting about 336 tonnes of CO₂，这是排放量。C 把 336 吨说成燃料，不能选。D 说最复杂，原文只评价了环境危害。",
+          "refs": [
+            0,
+            1
+          ]
+        }
+      ],
+      "strategy": "题干问 lift-off 的情况。开头 most environmentally harmful 最直接对应 B，同时注意分辨猎鹰 9 号例子中的两个数字，避免把二氧化碳排放量误当燃料量。",
+      "pairs": [
+        {
+          "phrase": "most environmentally harmful",
+          "equivalent": "a lot of harm to the environment",
+          "note": "most 对应 a lot of，harmful 对应 harm，原文评价阶段，选项说整体影响。",
+          "index": 0
+        }
+      ]
+    },
+    {
+      "number": 17,
+      "prompt": "What happens traditionally to boosters, fuel tanks and other components in spaceflight?",
+      "answer": "D",
+      "listen": "听正文时先留意部件用一次还是反复用。",
+      "evidence": [
+        11
+      ],
+      "clip": [
+        76.98,
+        87.83
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "They are burnt up in outer space.",
+          "zh": "它们在外太空被烧毁。",
+          "tag": "概念混淆",
+          "reason": "燃烧的是起飞时大量消耗的燃料。题目列的是助推器、燃料箱等零部件，文章用 expendable 说它们传统上按一次性部件处理。",
+          "refs": [
+            0,
+            11
+          ]
+        },
+        {
+          "key": "B",
+          "text": "They are guided back to Earth.",
+          "zh": "它们被引导返回地球。",
+          "tag": "时间错位",
+          "reason": "引导部件返回地球出现在 But 后面，说的是有了可回收技术之后的做法。题干的 traditionally 对应前一句。",
+          "refs": [
+            12
+          ]
+        },
+        {
+          "key": "C",
+          "text": "They are reused up to 100 times.",
+          "zh": "它们被重复使用多达100次。",
+          "tag": "时间错位",
+          "reason": "最多复用 100 次说的是猎鹰 9 号的多数部件。这是用来举例的新做法，时间范围和题干问的传统处理不同。",
+          "refs": [
+            12
+          ]
+        },
+        {
+          "key": "D",
+          "text": "They are treated as expendable.",
+          "zh": "它们被视为一次性消耗品。",
+          "tag": "原词复现",
+          "reason": "expendable 指一次性用掉、用完就丢。助推器、油箱等传统上不会留到下一次飞行。",
+          "refs": [
+            11
+          ]
+        }
+      ],
+      "promptZh": "传统上，太空飞行中的助推器、燃料箱和其他部件会遇到什么情况？",
+      "marks": [
+        {
+          "index": 11,
+          "role": "answer",
+          "option": "D",
+          "quote": "treated as expendable",
+          "reason": "直接对应选项 D 的原词内容。"
+        },
+        {
+          "index": 12,
+          "role": "trap",
+          "option": "B",
+          "quote": "guiding them back to Earth",
+          "reason": "But 后是新做法，不是传统处理。"
+        },
+        {
+          "index": 12,
+          "role": "trap",
+          "option": "C",
+          "quote": "reused up to 100 times",
+          "reason": "这是猎鹰 9 号可回收部件的复用上限，时间范围与题干不同。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问传统上这些部件怎么处理。先听到 Traditionally，明确时间范围。接着是 boosters, fuel tanks and other components，后面跟 are treated as expendable，expendable 表示一次性用完就丢，对应 D。听到 But 后出现的 guiding them back to Earth 和 reused up to 100 times 是新做法，B 和 C 都错在把 But 后的内容当成了传统。",
+          "refs": [
+            11,
+            12
+          ]
+        }
+      ],
+      "strategy": "题干问 traditionally 的情况。听到 Traditionally 后跟 boosters, fuel tanks and other components，直接等 are treated as expendable。But 后是新技术，不能当成传统做法。",
+      "pairs": [
+        {
+          "phrase": "treated as expendable",
+          "equivalent": "treated as expendable",
+          "note": "原词复现，传统做法和选项完全一致。",
+          "index": 11
+        }
+      ]
+    },
+    {
+      "number": 18,
+      "prompt": "What does the passage say we already have regarding spaceflight?",
+      "answer": "C",
+      "listen": "听正文时先留意已经拥有的条件。",
+      "evidence": [
+        14
+      ],
+      "clip": [
+        100.92,
+        112.81
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "New technologies for bringing back space vehicles for recycling.",
+          "zh": "将太空飞行器带回以供回收利用的新技术。",
+          "tag": "以偏概全",
+          "reason": "引导部件返回地球再利用，是文中讲的一个具体办法。结尾说已经掌握了多种减轻环境影响的技术，覆盖面更广。",
+          "refs": [
+            12
+          ]
+        },
+        {
+          "key": "B",
+          "text": "The technology for meeting the needs of commercial space travel.",
+          "zh": "满足商业太空旅行需求的技术。",
+          "tag": "答非所问",
+          "reason": "commercial spaceflight 出现在前面，用来解释为什么发射对环境的影响更加紧迫。题目问的是已经具备哪类技术，听结尾把技术和减小影响连在一起的那句。",
+          "refs": [
+            4
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Many of the technologies to limit the impact of space travel on Earth.",
+          "zh": "限制太空旅行对地球影响的许多技术。",
+          "tag": "原文概括",
+          "reason": "already have 告诉你这些技术已经有了，limiting its impact 说它们能开始减少航天对地球的影响。",
+          "refs": [
+            14
+          ]
+        },
+        {
+          "key": "D",
+          "text": "The technology for effectively protecting ozone from being destroyed.",
+          "zh": "有效保护臭氧层免遭破坏的技术。",
+          "tag": "以偏概全",
+          "reason": "臭氧是文中列举的一项环境影响。结尾说的是已有不少技术可以开始减轻这些影响，选项把结论收窄成了能够有效防止臭氧受损。",
+          "refs": [
+            3,
+            14
+          ]
+        }
+      ],
+      "promptZh": "关于太空飞行，文章说我们已经拥有什么？",
+      "marks": [
+        {
+          "index": 14,
+          "role": "answer",
+          "option": "C",
+          "quote": "many of the technologies needed to start limiting its impact",
+          "reason": "already have 后直接给出已有技术及其作用，对应 C。"
+        },
+        {
+          "index": 12,
+          "role": "trap",
+          "option": "A",
+          "quote": "guiding them back to Earth",
+          "reason": "这只是可回收火箭的具体做法，不能概括结尾的多种技术。"
+        },
+        {
+          "index": 4,
+          "role": "trap",
+          "option": "B",
+          "quote": "commercial spaceflight",
+          "reason": "商业航天是背景原因，不是已经拥有的技术。"
+        },
+        {
+          "index": 3,
+          "role": "trap",
+          "option": "D",
+          "quote": "destroy ozone",
+          "reason": "臭氧破坏只是环境影响之一，不能单独代表全部技术目标。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问我们已经拥有什么。结尾先听到 But we already have many of the technologies，重点在 already have，说明已有不少技术。后面 needed to start limiting its impact on our planet，表示这些技术能开始减轻太空旅行对地球的影响，C 概括正确。A 只提到带回飞行器回收，是前面可回收火箭的具体做法。B 的 commercial space travel 在中间出现，是让问题更紧迫的原因。D 把臭氧保护从整体影响中单独拿出来，范围太窄。",
+          "refs": [
+            3,
+            4,
+            12,
+            14
+          ]
+        }
+      ],
+      "strategy": "题干问 already have 的内容。结尾 But 后 we already have many of the technologies 是重点，后面 needed to start limiting its impact on our planet 说明技术用途。A 只提到回收，D 只提到臭氧，都不全面。",
+      "pairs": [
+        {
+          "phrase": "many of the technologies needed to start limiting its impact",
+          "equivalent": "Many of the technologies to limit the impact",
+          "note": "already have 对应题干，start limiting 对应 limit，its impact 对应 impact of space travel on Earth。",
+          "index": 14
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "这篇短文讲太空飞行对环境的影响以及如何减少。开头说发射升空是污染最严重的阶段，大量燃料在几分钟内烧尽，并用猎鹰9号的数据和普通汽车绕地球的类比说明排放量。接着指出除了温室气体，火箭还会排放破坏臭氧的微粒，商业航天的发展让这些问题更紧迫，未来发射次数可能大增。然后提出两个办法：一是发展可持续燃料，如用太阳能制氢；二是使用可重复利用的火箭。最后说真正环保的太空旅行还要等一段时间，但我们已经有很多技术可以开始减少对地球的影响。",
+      "refs": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9,
+        10,
+        12,
+        13,
+        14
+      ]
+    }
+  ]
+}

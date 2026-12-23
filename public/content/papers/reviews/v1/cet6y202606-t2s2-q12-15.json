@@ -1,0 +1,722 @@
+{
+  "edition": "2026 年 6 月六级 · 第 2 套",
+  "sectionName": "Section B · Passage 2",
+  "titleEn": "Why Nature Creates Patterns",
+  "titleZh": "大自然为何形成图案",
+  "summary": "这篇短文解答自然图案为何产生：许多物质和生物在形成时经历相同的物理化学过程，根源在原子和分子层面。文章先给出图案的定义，并举例说明，再以窗上冰晶为例解释分子聚集和外部因素如何形成可见图案，最后指出图案或许只是偶然生成。",
+  "structure": [
+    {
+      "label": "成因概述",
+      "detail": "自然图案源于共同的物理化学过程",
+      "start": 15,
+      "end": 17
+    },
+    {
+      "label": "定义与例子",
+      "detail": "规则重复的形状或颜色，以及岩石和鱼类的例子",
+      "start": 18,
+      "end": 19
+    },
+    {
+      "label": "形成机制",
+      "detail": "小尺度过程发展成大尺度图案",
+      "start": 20,
+      "end": 21
+    },
+    {
+      "label": "窗上冰晶例子",
+      "detail": "水分子聚集、外部因素与玻璃表面瑕疵如何共同形成图案",
+      "start": 22,
+      "end": 27
+    },
+    {
+      "label": "目的未知",
+      "detail": "图案目的不明，可能只是偶然生成",
+      "start": 28,
+      "end": 29
+    }
+  ],
+  "difficulty": "本篇涉及多个科学术语，如 physical or chemical processes、atoms and molecules、diffusing and reacting、bent shape、imperfections 等，容易因词汇不熟而跟丢。听时要抓住设问和后续解释的逻辑链，尤其是 those changes 回指前文，以及 for example 和 But 等标记词。",
+  "id": "cet6y202606-t2s2-q12-15",
+  "groupId": "cet6y202606-t2-p2-q9-15",
+  "section": "t2s2",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/2026-06-2.json",
+  "title": "Passage 2 · Questions 12–15",
+  "audio": "cet6y202606/audio/cet6y202606-t2-p2.mp3",
+  "passageAudio": {
+    "start": 190.08,
+    "end": 385.41
+  },
+  "sentences": [
+    {
+      "index": 15,
+      "start": 191.89,
+      "end": 193.94,
+      "text": "Why does nature create patterns?",
+      "zh": "大自然为什么会形成图案？",
+      "phrase": "create patterns",
+      "meaning": "形成图案",
+      "grammar": "特殊疑问句，does 为助动词，nature 作单数主语，create 用原形。",
+      "listening": "听清设问中的 nature 和 patterns，为下文解释做准备。"
+    },
+    {
+      "index": 16,
+      "start": 194.9,
+      "end": 206.08,
+      "text": "The reason patterns often appear in nature is simple: the same basic physical or chemical processes occur in many pattern substances and organisms as they form.",
+      "zh": "图案在自然界中经常出现的原因很简单：许多有图案的物质和生物体在形成过程中都会经历相同的基本物理或化学过程。",
+      "phrase": "physical or chemical processes",
+      "meaning": "物理或化学过程",
+      "grammar": "主句是 The reason ... is simple，冒号后解释原因；as they form 为时间状语从句，they 指 substances and organisms。",
+      "listening": "先抓住 The reason ... is simple，冒号后重点听 same basic physical or chemical processes。"
+    },
+    {
+      "index": 17,
+      "start": 206.94,
+      "end": 218.28,
+      "text": "Whether in plants and animals or rocks, foams and ice crystals, the intricate patterns that happen in nature come down to what's happening at the level of atoms and molecules.",
+      "zh": "无论是在动植物中，还是在岩石、泡沫和冰晶中，自然界里出现的复杂图案都归结于原子和分子层面发生的事情。",
+      "phrase": "come down to",
+      "meaning": "归结为",
+      "grammar": "Whether ... or 引导让步状语，主句是 the intricate patterns ... come down to ...；that happen in nature 是定语从句。",
+      "listening": "听到 Whether 列举多个地点，等主句出现 come down to，听清最终归结到的 atoms and molecules。"
+    },
+    {
+      "index": 18,
+      "start": 219.4,
+      "end": 224.36,
+      "text": "A pattern in nature is any regularly repeated arrangement of shapes or colors.",
+      "zh": "自然界中的图案是任何有规律地重复的形状或颜色的排列。",
+      "phrase": "regularly repeated",
+      "meaning": "有规律地重复的",
+      "grammar": "系表结构，any + 名词短语作表语；regularly repeated 是过去分词短语修饰 arrangement。",
+      "listening": "抓住主语 A pattern in nature 和 is，重点听表语中的 regularly repeated 和 shapes or colors。"
+    },
+    {
+      "index": 19,
+      "start": 225.28,
+      "end": 236.42,
+      "text": "Some of the most striking examples include the six-sided arrays of rocks at Giant's Causeway in the United Kingdom, and the colorful stripes and spots on tropical fish.",
+      "zh": "一些最引人注目的例子包括英国巨人堤道上的六边形岩石阵列，以及热带鱼身上色彩斑斓的条纹和斑点。",
+      "phrase": "six-sided arrays",
+      "meaning": "六边形阵列",
+      "grammar": "include 后接两个并列宾语；Giant's Causeway 是地名，tropical fish 说明鱼的种类。",
+      "listening": "听到 examples include 后，抓两个例子：岩石的 six-sided arrays 和鱼身上的 stripes and spots。"
+    },
+    {
+      "index": 20,
+      "start": 237.94,
+      "end": 247.8,
+      "text": "Patterns like these begin to form at a small scale when materials undergo processes like drying, freezing, wrinkling, diffusing and reacting.",
+      "zh": "像这样的图案在材料经历干燥、结冰、起皱、扩散和反应等过程时，从小尺度开始形成。",
+      "phrase": "undergo processes",
+      "meaning": "经历过程",
+      "grammar": "when 引导时间状语从句，主句 begin to form at a small scale；like 后列举多个 -ing 过程。",
+      "listening": "听到 begin to form 后，等 when 从句列出的几个 -ing 过程，特别留意 drying、freezing、diffusing。"
+    },
+    {
+      "index": 21,
+      "start": 248.52,
+      "end": 254.22,
+      "text": "Those changes then give rise to complex patterns at a larger scale that people can see.",
+      "zh": "这些变化随后在更大的尺度上形成了人们能够看到的复杂图案。",
+      "phrase": "give rise to",
+      "meaning": "引起，导致",
+      "grammar": "Those changes 指代上一句材料经历的过程；that people can see 是定语从句修饰 patterns。",
+      "listening": "先抓 Those changes 指代前文过程，再听 give rise to 后面的 complex patterns at a larger scale，确认因果关系。"
+    },
+    {
+      "index": 22,
+      "start": 255.21,
+      "end": 259.31,
+      "text": "Imagine delicate frozen crystals on a window during winter.",
+      "zh": "想象冬天窗户上精致的冰晶。",
+      "phrase": "delicate frozen crystals",
+      "meaning": "精致的冰晶",
+      "grammar": "祈使句，Imagine 后接宾语；frozen 是过去分词作定语。",
+      "listening": "听到 Imagine，把注意力转向具体例子；确认对象是 frozen crystals on a window。"
+    },
+    {
+      "index": 23,
+      "start": 259.89,
+      "end": 261.39,
+      "text": "What creates that pattern?",
+      "zh": "是什么造就了那种图案？",
+      "phrase": "creates that pattern",
+      "meaning": "造就那种图案",
+      "grammar": "特殊疑问句，what 作主语，creates 用第三人称单数。",
+      "listening": "听懂这是引出下文回答的问题，等待成因解释。"
+    },
+    {
+      "index": 24,
+      "start": 261.83,
+      "end": 265.81,
+      "text": "When water freezes, its molecules begin clustering together.",
+      "zh": "当水结冰时，它的分子开始聚集在一起。",
+      "phrase": "clustering together",
+      "meaning": "聚集在一起",
+      "grammar": "when 引导时间状语从句，主句 begin doing 表示开始某种持续动作。",
+      "listening": "听到 When water freezes，接着抓 begin clustering together，记录分子聚集这一动作。"
+    },
+    {
+      "index": 25,
+      "start": 266.33,
+      "end": 272.83,
+      "text": "Water molecules have a particular bent shape that causes them to stack into clusters as they freeze.",
+      "zh": "水分子具有特殊的弯曲形状，使它们在结冰时堆叠成团簇。",
+      "phrase": "bent shape",
+      "meaning": "弯曲形状",
+      "grammar": "that 引导定语从句修饰 shape；as they freeze 是时间状语从句，they 指 water molecules。",
+      "listening": "先听 particular bent shape，再听 causes them to stack into clusters，理解堆叠的原因。"
+    },
+    {
+      "index": 26,
+      "start": 272.63,
+      "end": 281.87,
+      "text": "As the cluster grows, many outside factors, including humidity and temperature, begin to affect its overall shape.",
+      "zh": "随着团簇变大，包括湿度和温度在内的许多外部因素开始影响它的整体形状。",
+      "phrase": "outside factors",
+      "meaning": "外部因素",
+      "grammar": "As 引导时间状语从句，主句主语 many outside factors，including 列举 factors；its 指 cluster 的。",
+      "listening": "听到 As the cluster grows，接着抓 outside factors，注意 including humidity and temperature 两个具体因素。"
+    },
+    {
+      "index": 27,
+      "start": 282.37,
+      "end": 291.88,
+      "text": "If the water is freezing on a window, for example, random imperfections on the glass surface affect the stacking and create the larger pattern.",
+      "zh": "例如，如果水在窗户上结冰，玻璃表面上的随机瑕疵会影响堆叠，并形成更大的图案。",
+      "phrase": "random imperfections",
+      "meaning": "随机瑕疵",
+      "grammar": "If 引导条件句，主句主语 random imperfections，两个并列谓语 affect 和 create。",
+      "listening": "听到 for example 表示具体条件，然后抓 glass surface 上的 random imperfections，确认它们 affect stacking 并 create larger pattern。"
+    },
+    {
+      "index": 28,
+      "start": 292.7,
+      "end": 298.18,
+      "text": "But scientists do not always know the purpose of a pattern, or even if there is one.",
+      "zh": "但科学家并不总是知道图案的用途，甚至不知道图案是否有用途。",
+      "phrase": "do not always know",
+      "meaning": "并不总是知道",
+      "grammar": "But 表转折，主句 scientists do not always know，宾语是 the purpose；even if there is one 中 one 指代 purpose。",
+      "listening": "听到 But 转折，抓否定 do not always know，以及 purpose 和 even if 的语气。"
+    },
+    {
+      "index": 29,
+      "start": 298.5,
+      "end": 304.12,
+      "text": "The molecular processes involved are simple enough that they might generate a pattern by coincidence.",
+      "zh": "所涉及的分子过程足够简单，以至于它们可能只是偶然生成图案。",
+      "phrase": "by coincidence",
+      "meaning": "偶然地",
+      "grammar": "involved 是过去分词短语后置修饰 processes；simple enough that 引导结果状语从句，they 指 molecular processes。",
+      "listening": "听到 molecular processes involved 和 simple enough，再听 that 后的 might generate a pattern by coincidence，抓住偶然性。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 12,
+      "prompt": "What does the passage say is a pattern in nature?",
+      "answer": "D",
+      "listen": "先区分三个层次：图案因何形成、图案本身是什么、哪些是它的例子。",
+      "evidence": [
+        18
+      ],
+      "clip": [
+        206.87,
+        224.66
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "It is any incidental happening in plants and animals or ice crystals.",
+          "zh": "它是动植物或冰晶中任何偶然发生的事情。",
+          "reason": "原文只提到分子过程可能偶然生成图案，但定义要求有规律的重复排列；偶然发生的事情不一定符合这个特征。",
+          "tag": "定义偷换",
+          "refs": [
+            29
+          ]
+        },
+        {
+          "key": "B",
+          "text": "It is any basic physical or chemical work in designing substances.",
+          "zh": "它是设计物质时任何基本的物理或化学工作。",
+          "reason": "原文说基本物理化学过程是图案形成的原因，它本身不是图案；原文也没有 designing 的含义。",
+          "tag": "主体偷换",
+          "refs": [
+            16
+          ]
+        },
+        {
+          "key": "C",
+          "text": "It is any symmetrical and colorful stripes or spots on organisms.",
+          "zh": "它是生物体上任何对称且色彩斑斓的条纹或斑点。",
+          "reason": "条纹和斑点只是后面的例子之一，图案定义还包括岩石、冰晶等非生物对象；且原文没说对称。",
+          "tag": "以偏概全",
+          "refs": [
+            19
+          ]
+        },
+        {
+          "key": "D",
+          "text": "It is any regularly repeated arrangement of shapes or colors.",
+          "zh": "它是任何有规律地重复的形状或颜色的排列。",
+          "reason": "定义句原词复现，包含‘有规律重复’和‘形状或颜色’两个关键点。",
+          "tag": "原文复现",
+          "refs": [
+            18
+          ]
+        }
+      ],
+      "promptZh": "根据短文，自然界中的图案是什么？",
+      "marks": [
+        {
+          "index": 18,
+          "role": "answer",
+          "option": "D",
+          "quote": "regularly repeated",
+          "reason": "定义中强调有规律地重复。"
+        },
+        {
+          "index": 18,
+          "role": "answer",
+          "option": "D",
+          "quote": "shapes or colors",
+          "reason": "定义的对象是形状或颜色。"
+        },
+        {
+          "index": 29,
+          "role": "trap",
+          "option": "A",
+          "quote": "by coincidence",
+          "reason": "这里说的是过程可能偶然生成图案，不能等同于图案是偶然事件。"
+        },
+        {
+          "index": 16,
+          "role": "trap",
+          "option": "B",
+          "quote": "basic physical or chemical processes",
+          "reason": "这是形成原因，不是图案的定义。"
+        },
+        {
+          "index": 19,
+          "role": "trap",
+          "option": "C",
+          "quote": "colorful stripes and spots on tropical fish",
+          "reason": "这只是例子之一，不能概括定义。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "先听到开头的 A pattern in nature is，这是定义的标志。接着重点抓 regularly repeated 和 shapes or colors，两个要素都在正确选项 D 中原词出现。听到 physical or chemical processes 时可以排除 B，因为那是形成原因；听到 colorful stripes and spots on tropical fish 时要意识到只是例子，不能答 C。",
+          "refs": [
+            16,
+            18,
+            19
+          ]
+        }
+      ],
+      "strategy": "题干问图案的定义。听到 A pattern in nature is 后，重点抓定义中的修饰语。正确选项 D 复现定义原词。",
+      "pairs": [
+        {
+          "phrase": "regularly repeated",
+          "equivalent": "regularly repeated",
+          "note": "原词复现，定义关键。",
+          "index": 18
+        },
+        {
+          "phrase": "arrangement of shapes or colors",
+          "equivalent": "arrangement of shapes or colors",
+          "note": "选项几乎复现定义。",
+          "index": 18
+        }
+      ]
+    },
+    {
+      "number": 13,
+      "prompt": "What gives rise to complex patterns at a larger scale?",
+      "answer": "A",
+      "listen": "四项都在说材料怎样改变。留意列出的具体例子和 those changes 指回什么。",
+      "evidence": [
+        21
+      ],
+      "clip": [
+        225.21,
+        254.24
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Materials undergoing certain processes.",
+          "zh": "经历某些过程的材料。",
+          "reason": "前一句列举干燥、结冰等过程，随后用 those changes 承接，说明正是这些过程形成大尺度图案。",
+          "tag": "同义概括",
+          "refs": [
+            20,
+            21
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Materials exposed to various natural forces.",
+          "zh": "暴露在各种自然力量下的材料。",
+          "reason": "原文说的共同点是材料经历干燥、结冰等具体过程，‘自然力量’过于宽泛，且没有明确提到各种外力。",
+          "tag": "过度概括",
+          "refs": [
+            20,
+            21
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Materials impacted by any change of molecules.",
+          "zh": "受任何分子变化影响的材料。",
+          "reason": "原文提到原子和分子层面的活动，但形成大尺度图案的是具体的过程变化；any 把范围扩大到任意分子变化。",
+          "tag": "范围扩大",
+          "refs": [
+            17,
+            20,
+            21
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Materials going through extremely radical transformations.",
+          "zh": "经历极其剧烈转变的材料。",
+          "reason": "干燥、结冰、起皱等都属于普通过程，原文并未说这些转变是极端的或剧烈的。",
+          "tag": "程度错误",
+          "refs": [
+            20
+          ]
+        }
+      ],
+      "promptZh": "是什么在更大尺度上形成复杂图案？",
+      "marks": [
+        {
+          "index": 21,
+          "role": "answer",
+          "option": "A",
+          "quote": "Those changes",
+          "reason": "指代前文材料经历的过程，是选项A的核心。"
+        },
+        {
+          "index": 21,
+          "role": "answer",
+          "option": "A",
+          "quote": "give rise to complex patterns at a larger scale",
+          "reason": "与题干和选项A直接对应。"
+        },
+        {
+          "index": 26,
+          "role": "trap",
+          "option": "B",
+          "quote": "outside factors",
+          "reason": "外部因素只是影响冰晶形状的一环，不能概括所有图案形成。"
+        },
+        {
+          "index": 17,
+          "role": "trap",
+          "option": "C",
+          "quote": "atoms and molecules",
+          "reason": "原文归结到原子分子层面，但选项中 any change of molecules 扩大了范围。"
+        },
+        {
+          "index": 20,
+          "role": "trap",
+          "option": "D",
+          "quote": "drying, freezing, wrinkling, diffusing and reacting",
+          "reason": "这些是普通过程，没有极端剧烈的含义。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问什么造成大尺度复杂图案。听到 materials undergo processes like drying, freezing 时，先记下材料经历这些过程。紧接着听到 Those changes then give rise to complex patterns at a larger scale，其中的 Those changes 正回指前文列举的过程，所以答案选 A。B 的 natural forces 范围过宽，C 的 any change of molecules 扩大了范围，D 的 extremely radical 是无中生有。",
+          "refs": [
+            20,
+            21
+          ]
+        }
+      ],
+      "strategy": "题干问给大尺度复杂图案提供条件的是什么。听到 Those changes 后要回到上一句找变化是什么，原文列出的 drying、freezing 等都属于材料经历的过程。",
+      "pairs": [
+        {
+          "phrase": "materials undergo processes",
+          "equivalent": "Materials undergoing certain processes",
+          "note": "材料经历特定过程，选项用 undergoing 替换 undergo。",
+          "index": 20
+        },
+        {
+          "phrase": "Those changes",
+          "equivalent": "Materials undergoing certain processes",
+          "note": "指代材料经历的过程，进而形成复杂图案。",
+          "index": 21
+        }
+      ]
+    },
+    {
+      "number": 14,
+      "prompt": "What does the example of frozen crystals on a window show?",
+      "answer": "C",
+      "listen": "C 讲整个形成过程，D 只讲影响因素。听完窗上冰晶的例子，分清中心问题与其中一个步骤。",
+      "evidence": [
+        27
+      ],
+      "clip": [
+        248.51,
+        291.9
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "The beauty of molecular clustering.",
+          "zh": "分子聚集的美。",
+          "reason": "delicate 只说明冰晶的精致外观，例子重点是解释图案如何形成，不是审美。",
+          "tag": "侧重点偏移",
+          "refs": [
+            22,
+            24
+          ]
+        },
+        {
+          "key": "B",
+          "text": "The way for appreciating patterns.",
+          "zh": "欣赏图案的方法。",
+          "reason": "作者让听众想象冰晶，是引出形成过程，并未提供欣赏图案的步骤或方法。",
+          "tag": "无中生有",
+          "refs": [
+            22
+          ]
+        },
+        {
+          "key": "C",
+          "text": "The creation of patterns.",
+          "zh": "图案的形成。",
+          "reason": "例子从设问 What creates that pattern? 开始，逐步解释分子聚集、外部因素和玻璃表面瑕疵如何形成更大图案，C 概括整个例子。",
+          "tag": "例证主旨",
+          "refs": [
+            22,
+            23,
+            24,
+            25,
+            26,
+            27
+          ]
+        },
+        {
+          "key": "D",
+          "text": "The factors affecting clusters.",
+          "zh": "影响分子团的因素。",
+          "reason": "湿度和温度只是影响团簇形状的一个环节，例子还包含分子聚集和表面瑕疵，D 只覆盖一部分。",
+          "tag": "以偏概全",
+          "refs": [
+            24,
+            25,
+            26,
+            27
+          ]
+        }
+      ],
+      "promptZh": "窗上冰晶的例子说明了什么？",
+      "marks": [
+        {
+          "index": 27,
+          "role": "answer",
+          "option": "C",
+          "quote": "create the larger pattern",
+          "reason": "直接说明图案形成，对应 creation of patterns。"
+        },
+        {
+          "index": 27,
+          "role": "answer",
+          "option": "C",
+          "quote": "affect the stacking",
+          "reason": "影响堆叠是形成过程的一步。"
+        },
+        {
+          "index": 22,
+          "role": "trap",
+          "option": "A",
+          "quote": "delicate frozen crystals",
+          "reason": "delicate 只形容外观，例子不是欣赏美。"
+        },
+        {
+          "index": 22,
+          "role": "trap",
+          "option": "B",
+          "quote": "Imagine",
+          "reason": "祈使句引导听众想象，并未给出欣赏方法。"
+        },
+        {
+          "index": 26,
+          "role": "trap",
+          "option": "D",
+          "quote": "outside factors",
+          "reason": "湿度、温度等只是影响因素之一，例子还包括其他环节。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "听到 Imagine delicate frozen crystals on a window 后，马上跟着问句 What creates that pattern? 这是在引出成因。接着听到水结冰时分子 begin clustering together，再听到 many outside factors，最后玻璃表面 random imperfections affect the stacking and create the larger pattern。这一串都在讲图案如何形成，因此选 C。D 只对应其中一个步骤，并非整个例子的功能。",
+          "refs": [
+            22,
+            23,
+            24,
+            26,
+            27
+          ]
+        }
+      ],
+      "strategy": "题干问冰晶例子起到什么作用。这个例子从设问 What creates that pattern? 开始，后面逐步解释分子聚集、外部因素和玻璃表面瑕疵如何形成图案，因此答案是 C。",
+      "pairs": [
+        {
+          "phrase": "create the larger pattern",
+          "equivalent": "The creation of patterns",
+          "note": "动词 create 名词化为 creation，pattern 复现。",
+          "index": 27
+        },
+        {
+          "phrase": "What creates that pattern?",
+          "equivalent": "The creation of patterns",
+          "note": "设问直接引出 creation of patterns。",
+          "index": 23
+        }
+      ]
+    },
+    {
+      "number": 15,
+      "prompt": "What might molecular processes produce, according to the passage?",
+      "answer": "A",
+      "listen": "C 的 random 和 A 的 by accident 很像。听随机性到底说的是玻璃表面，还是图案产生的方式。",
+      "evidence": [
+        29
+      ],
+      "clip": [
+        282.28,
+        304.14
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "A pattern by accident.",
+          "zh": "偶然生成图案。",
+          "reason": "结尾指出分子过程简单到可能偶然产生图案，by coincidence 与 by accident 同义替换。",
+          "tag": "同义替换",
+          "refs": [
+            29
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Patterns for specific purposes.",
+          "zh": "为特定目的形成的图案。",
+          "reason": "原文说科学家并不总是知道图案的用途，甚至不知道是否存在用途，因此不能说是为特定目的形成。",
+          "tag": "原文相反",
+          "refs": [
+            28,
+            29
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Patterns with random imperfections.",
+          "zh": "带有随机瑕疵的图案。",
+          "reason": "随机瑕疵是玻璃表面本身的性质，会影响堆叠并形成图案；但分子过程可能产生的图案并不等于带有瑕疵的图案。",
+          "tag": "细节错位",
+          "refs": [
+            27,
+            29
+          ]
+        },
+        {
+          "key": "D",
+          "text": "A pattern with artificial intervention.",
+          "zh": "带有人工干预的图案。",
+          "reason": "原文解释的都是自然发生的物理化学过程，没有提到人工干预。",
+          "tag": "无中生有",
+          "refs": []
+        }
+      ],
+      "promptZh": "根据短文，分子过程可能产生什么？",
+      "marks": [
+        {
+          "index": 29,
+          "role": "answer",
+          "option": "A",
+          "quote": "generate a pattern by coincidence",
+          "reason": "by coincidence 对应 by accident，generate 对应 produce。"
+        },
+        {
+          "index": 28,
+          "role": "trap",
+          "option": "B",
+          "quote": "purpose of a pattern",
+          "reason": "原文说的是科学家不知道是否有 purpose。"
+        },
+        {
+          "index": 27,
+          "role": "trap",
+          "option": "C",
+          "quote": "random imperfections",
+          "reason": "随机瑕疵是玻璃表面属性，不是分子过程生成的图案。"
+        },
+        {
+          "index": 29,
+          "role": "trap",
+          "option": "D",
+          "quote": "The molecular processes involved",
+          "reason": "这些过程是自然发生的，不含人工干预。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "听到 But scientists do not always know the purpose of a pattern 时，注意转折，说明图案目的不明确。接着听到 molecular processes involved are simple enough that they might generate a pattern by coincidence。by coincidence 和正确选项中的 by accident 是同义替换，因此选 A。前面提到玻璃表面有 random imperfections，但那是表面瑕疵，不是分子过程可能生成的图案，C 偷换了概念。",
+          "refs": [
+            27,
+            28,
+            29
+          ]
+        }
+      ],
+      "strategy": "题干问分子过程可能产生什么。结尾用 But 转折，说明科学家不清楚图案目的，并指出分子过程简单到足以偶然生成图案。A 与 by coincidence 同义替换。",
+      "pairs": [
+        {
+          "phrase": "generate a pattern",
+          "equivalent": "A pattern",
+          "note": "动词 generate 与前文 produce 对应，pattern 复现。",
+          "index": 29
+        },
+        {
+          "phrase": "by coincidence",
+          "equivalent": "by accident",
+          "note": "近义替换。",
+          "index": 29
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "这篇短文从设问‘大自然为什么会形成图案？’入手，先给出总答案：许多物质和生物在形成时都经历相同的基本物理或化学过程，根源在原子分子层面。接着给出图案的定义，即形状或颜色有规律地重复排列，并举了巨人堤道的六边形岩石和热带鱼的条纹斑点作例子。中间用窗上冰晶的例子详细说明形成机制：水分子因弯曲形状聚集成团，外部因素和玻璃表面瑕疵进一步影响堆叠，最终形成肉眼可见的图案。结尾转折，指出科学家并不总知道图案是否有目的，分子过程简单到可能只是偶然生成图案。",
+      "refs": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ]
+    }
+  ]
+}

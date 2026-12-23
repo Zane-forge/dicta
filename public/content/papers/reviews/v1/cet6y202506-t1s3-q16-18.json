@@ -1,0 +1,688 @@
+{
+  "edition": "2025 年 6 月六级 · 第 1 套",
+  "sectionName": "Section C · Recording 1",
+  "titleEn": "How Babies Learn the Value of Effort",
+  "titleZh": "婴儿如何习得努力的价值",
+  "summary": "研究发现自控和坚持能独立于智商提高学业成绩，个人对努力的看法也会影响学业成绩。实验让婴儿观察成人努力或轻松达成目标，再给他们一个顶部大按钮无效的音乐玩具；看过成人坚持成功的婴儿更频繁尝试按按钮。结果说明婴儿不是简单模仿，而是从少量例子中概括出努力的价值并把这种坚持迁移到新任务。",
+  "structure": [
+    {
+      "label": "努力与成绩的关系",
+      "detail": "介绍坚持和努力信念对学业的影响，以及儿童期的关键性",
+      "start": 0,
+      "end": 4
+    },
+    {
+      "label": "婴儿的学习能力与研究问题",
+      "detail": "婴儿善于概括，引出生效努力推断的问题及其可能含义",
+      "start": 5,
+      "end": 10
+    },
+    {
+      "label": "实验流程",
+      "detail": "展示两种成人的行为，引入音乐玩具，并由隐藏按钮让婴儿听到音乐",
+      "start": 11,
+      "end": 15
+    },
+    {
+      "label": "实验结果",
+      "detail": "婴儿按按钮次数差异，以及努力价值判断的形成",
+      "start": 16,
+      "end": 18
+    },
+    {
+      "label": "结论：迁移努力价值",
+      "detail": "婴儿不是模仿，而是概括并把坚持迁移到新任务",
+      "start": 19,
+      "end": 22
+    }
+  ],
+  "difficulty": "本篇涉及实验设计和多重否定，容易把顶部大按钮和隐藏按钮、模仿和概括混在一起。听时先区分研究问题、实验操作和结论，尤其注意 Instead 和 didn't 后面的表述。",
+  "id": "cet6y202506-t1s3-q16-18",
+  "groupId": "cet6y202506-t1-p3-q16-25",
+  "section": "t1s3",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/2025-06-1.json",
+  "title": "Recording 1 · Questions 16–18",
+  "audio": "cet6y202506/audio/cet6y202506-t1-p3.mp3",
+  "passageAudio": {
+    "start": 0,
+    "end": 243.5
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "start": 2.32,
+      "end": 8.76,
+      "text": "Recent studies show that self-control and persistence increase academic outcomes, independence of IQ.",
+      "zh": "近期研究表明，自我控制和坚持能提高学业成绩，且这种作用是独立于智商的。",
+      "phrase": "independence of IQ",
+      "meaning": "独立于智商",
+      "grammar": "主句 Recent studies show 后接宾语从句。self-control and persistence 作主语，increase 是谓语，academic outcomes 是宾语。independence of IQ 表明这种提升不依赖智商。",
+      "listening": "听到 independence of IQ 时，确认前面的 increase academic outcomes 是独立于智商的作用。"
+    },
+    {
+      "index": 1,
+      "start": 9.58,
+      "end": 13.56,
+      "text": "Even our personal beliefs about efforts can affect academic outcomes.",
+      "zh": "甚至我们个人对努力的看法也能影响学业成绩。",
+      "phrase": "personal beliefs about efforts",
+      "meaning": "个人对努力的看法",
+      "grammar": "Even 表示递进，our personal beliefs about efforts 是主语，can affect 是谓语，academic outcomes 是宾语。",
+      "listening": "听到 personal beliefs about efforts 时，留意它影响的是 academic outcomes，而不是其他方面。"
+    },
+    {
+      "index": 2,
+      "start": 14.5,
+      "end": 20.36,
+      "text": "Children who think effort leads to achievement outperform those who believe ability is a fixed trait.",
+      "zh": "认为努力会带来成就的孩子，表现优于那些认为能力是固定特质的孩子。",
+      "phrase": "effort leads to achievement",
+      "meaning": "努力带来成就",
+      "grammar": "句中两个 who 引导的定语从句分别修饰 Children 和 those。拥有前一观念的孩子 outperform 后一类认为能力固定的孩子。",
+      "listening": "听到 Children who think effort leads to achievement 时，等着听 outperform 后的比较对象。"
+    },
+    {
+      "index": 3,
+      "start": 21.56,
+      "end": 29.12,
+      "text": "Given the link between persistence and academic success, decisions about efforts are particularly important in childhood.",
+      "zh": "鉴于坚持与学业成功之间存在联系，关于努力的抉择在童年时期尤为重要。",
+      "phrase": "the link between persistence and academic success",
+      "meaning": "坚持与学业成功之间的联系",
+      "grammar": "Given 引导状语，表示考虑到这一联系。主句 decisions about efforts are particularly important 是主系表结构。",
+      "listening": "听到 Given the link between persistence and academic success 时，确认后面强调的是 childhood。"
+    },
+    {
+      "index": 4,
+      "start": 29.6,
+      "end": 35.66,
+      "text": "Yet, relatively little research has explored how young children learn what's worth the effort.",
+      "zh": "然而，相对而言，很少有研究探讨过幼儿如何学会什么值得付出努力。",
+      "phrase": "what's worth the effort",
+      "meaning": "什么值得努力",
+      "grammar": "Yet 表示转折。relatively little research 作主语，has explored 是谓语，how young children learn... 是宾语从句。",
+      "listening": "听到 Yet 后，注意 little research 和 what's worth the effort。"
+    },
+    {
+      "index": 5,
+      "start": 36.82,
+      "end": 45.44,
+      "text": "We all know that infants are keen observers of the social world, but they're not just idly watching; they are tiny learning machines.",
+      "zh": "我们都知道婴儿是社会世界的敏锐观察者，但他们并非只是无所事事地看着；他们是微小的学习机器。",
+      "phrase": "keen observers of the social world",
+      "meaning": "社会世界的敏锐观察者",
+      "grammar": "but 连接前后转折；分号后 they are tiny learning machines 进一步说明婴儿不仅仅是观察者。",
+      "listening": "听到 but 时，区分观察和 learning machines。"
+    },
+    {
+      "index": 6,
+      "start": 46.2,
+      "end": 53.42,
+      "text": "They can generalize such abstract concepts as causal relationships and social roles from just a few examples.",
+      "zh": "他们能从仅仅几个例子中概括出因果联系和社会角色等抽象概念。",
+      "phrase": "causal relationships and social roles",
+      "meaning": "因果联系和社会角色",
+      "grammar": "They can generalize 后接 such abstract concepts as 引出举例，from just a few examples 是来源状语。",
+      "listening": "听到 generalize 后，抓住 causal relationships 和 social roles 这些抽象概念。"
+    },
+    {
+      "index": 7,
+      "start": 53.42,
+      "end": 59.74,
+      "text": "Even a 15-month-old infant can outperform a high level computer in such tasks.",
+      "zh": "在这类任务中，即使是 15 个月大的婴儿也能胜过高级计算机。",
+      "phrase": "a high level computer",
+      "meaning": "高级计算机",
+      "grammar": "Even 强调婴儿年龄小，can outperform 是谓语，a high level computer 是比较对象，in such tasks 限定范围。",
+      "listening": "听到 Even a 15-month-old infant 时，留意 outperform 的对象。"
+    },
+    {
+      "index": 8,
+      "start": 61.04,
+      "end": 66.72,
+      "text": "Could infants also make broad generalizable inferences from a few examples when it comes to effort?",
+      "zh": "在努力这件事上，婴儿是否也能从少数例子中作出广泛、可推广的推断呢？",
+      "phrase": "broad generalizable inferences",
+      "meaning": "广泛可推广的推断",
+      "grammar": "Could 引导疑问句。make broad generalizable inferences 是核心动作，from a few examples 表来源，when it comes to effort 限定范围。",
+      "listening": "听到 Could infants 后，等待 generalizable inferences，再听 when it comes to effort。"
+    },
+    {
+      "index": 9,
+      "start": 67.2,
+      "end": 71.38,
+      "text": "If so, then maybe persistence isn't simply a character trait.",
+      "zh": "如果真是这样，那么也许坚持不只是简单的性格特质。",
+      "phrase": "a character trait",
+      "meaning": "性格特质",
+      "grammar": "If so 承接上句的假设。maybe 表示可能，persistence isn't simply a character trait 否定了单一解释。",
+      "listening": "听到 If so 后，注意 isn't simply 后面排除了什么。"
+    },
+    {
+      "index": 10,
+      "start": 72.6,
+      "end": 76.96,
+      "text": "Maybe it's flexible and adaptable based on social context.",
+      "zh": "也许它基于社会情境而变化，是灵活且可适应的。",
+      "phrase": "flexible and adaptable",
+      "meaning": "灵活且可适应",
+      "grammar": "主语 it 指的是 persistence。形容词 flexible and adaptable 作表语，based on social context 作为补充说明。",
+      "listening": "听到 flexible and adaptable 时，确认 based on social context。"
+    },
+    {
+      "index": 11,
+      "start": 78.1,
+      "end": 91.82,
+      "text": "To explore this question, we showed 15-month-old babies one of two things—an experimenter working hard to achieve two different goals, or an experimenter who effortlessly reached each goal.",
+      "zh": "为探讨这个问题，我们向 15 个月大的婴儿展示两种情形之一——一位实验员努力去实现两个不同目标，或一位实验员轻松达成每个目标。",
+      "phrase": "one of two things",
+      "meaning": "两种情形之一",
+      "grammar": "To explore this question 是不定式目的状语。showed babies one of two things 是主谓双宾结构，破折号后列出两种情形。",
+      "listening": "听到 one of two things 后，分别抓 working hard 和 effortlessly 两种行为。"
+    },
+    {
+      "index": 12,
+      "start": 92.98,
+      "end": 100.76,
+      "text": "Then we introduced the baby to a novel music toy that seemed as if it could be activated by pushing a big button on top.",
+      "zh": "然后我们给婴儿一个新颖的音乐玩具，这个玩具看起来似乎可以按下顶部的一个大按钮来启动。",
+      "phrase": "a novel music toy",
+      "meaning": "新颖的音乐玩具",
+      "grammar": "that 引导定语从句修饰 toy。as if 表示好像，could be activated 是情态动词被动语态。",
+      "listening": "听到 introduced 后，抓住 novel music toy 和顶部大按钮。"
+    },
+    {
+      "index": 13,
+      "start": 101.64,
+      "end": 105.9,
+      "text": "The button could be pressed down, but didn't actually activate anything.",
+      "zh": "这个按钮可以被按下，但实际上不能启动任何东西。",
+      "phrase": "didn't actually activate anything",
+      "meaning": "实际上不能启动任何东西",
+      "grammar": "but 转折。could be pressed down 表示按钮可以按下，didn't actually activate anything 否定这一动作的实际效果。",
+      "listening": "听到 but 时，确认按钮 didn't actually activate anything。"
+    },
+    {
+      "index": 14,
+      "start": 106.72,
+      "end": 113.9,
+      "text": "Out of sight of the babies, we turned on the music toy with a hidden button so that they heard the toy making music.",
+      "zh": "在婴儿看不到的地方，我们用隐藏按钮打开音乐玩具，好让他们听到玩具发出音乐。",
+      "phrase": "with a hidden button",
+      "meaning": "用隐藏按钮",
+      "grammar": "Out of sight of the babies 是地点状语，we turned on the music toy 是主句，with a hidden button 表示方式，so that 引出目的。",
+      "listening": "听到 Out of sight of the babies 后，留意 turned on the music toy 的方式 with a hidden button。"
+    },
+    {
+      "index": 15,
+      "start": 114.52,
+      "end": 117.68,
+      "text": "We gave the babies the music toy and left the room.",
+      "zh": "我们把音乐玩具交给婴儿，然后离开了房间。",
+      "phrase": "left the room",
+      "meaning": "离开房间",
+      "grammar": "We gave the babies the music toy 是 give 的双宾语结构，and left the room 是并列的后续动作。",
+      "listening": "听到 gave 后，确认婴儿拿到玩具，再听 left the room。"
+    },
+    {
+      "index": 16,
+      "start": 118.44,
+      "end": 130.36,
+      "text": "Then analysts who didn't know which condition each baby was in, watched video tapes of the experiment and counted how many times babies tried to activate the toy by pressing the button.",
+      "zh": "然后，不清楚每个婴儿所处条件的分析人员观看了实验录像，并数出婴儿通过按按钮尝试启动玩具的次数。",
+      "phrase": "watched video tapes",
+      "meaning": "观看录像",
+      "grammar": "analysts 是主语，who didn't know... 是修饰 analysts 的定语从句。主句 watched video tapes and counted...。how many times 引导宾语从句。",
+      "listening": "听到 analysts didn't know which condition 时，留意他们 watched 和 counted 的内容。"
+    },
+    {
+      "index": 17,
+      "start": 131.82,
+      "end": 144.76,
+      "text": "Across one study and a pre-registered duplication, babies who had seen an adult persist and succeed push the button about twice as many times as those who saw an adult effortlessly succeed.",
+      "zh": "在一项研究和一项预先注册的重复研究中，看过成人坚持并成功的婴儿按按钮的次数大约是看过成人轻松成功的婴儿的两倍。",
+      "phrase": "twice as many times as",
+      "meaning": "是…的两倍",
+      "grammar": "Across one study and a pre-registered duplication 是状语。babies 后跟 who 定语从句，push the button about twice as many times as those 是谓语框架，those 指代 babies。",
+      "listening": "听到 babies who had seen an adult persist and succeed 后，抓住 twice as many times 和比较对象。"
+    },
+    {
+      "index": 18,
+      "start": 145.44,
+      "end": 154.2,
+      "text": "In other words, babies learned that effort was valuable after watching just two examples of an adult working hard and succeeding.",
+      "zh": "换句话说，婴儿在仅仅看了两个成人努力并成功的例子后，就明白了努力是有价值的。",
+      "phrase": "effort was valuable",
+      "meaning": "努力是有价值的",
+      "grammar": "In other words 引出总结。that 从句作 learned 的宾语，after watching... 是时间状语。",
+      "listening": "听到 In other words 后，抓住 effort was valuable 和 just two examples。"
+    },
+    {
+      "index": 19,
+      "start": 155.66,
+      "end": 161.2,
+      "text": "Part of what's exciting about this finding is that the babies didn't just imitate the adult's actions.",
+      "zh": "这一发现令人兴奋的部分原因在于，婴儿不只是模仿成人的动作。",
+      "phrase": "didn't just imitate",
+      "meaning": "不只是模仿",
+      "grammar": "Part of what's exciting about this finding 是主语从句，is that 引导表语从句，the babies didn't just imitate 为否定判断。",
+      "listening": "听到 Part of what's exciting 时，注意 didn't just imitate 后面常接相反说明。"
+    },
+    {
+      "index": 20,
+      "start": 161.84,
+      "end": 165.92,
+      "text": "Instead, they generalized the value of effort to a novel task.",
+      "zh": "相反，他们把努力的价值迁移到了一个新任务上。",
+      "phrase": "generalized the value of effort",
+      "meaning": "概括努力的价值",
+      "grammar": "Instead 表示转折。they 指 babies。generalized the value of effort to a novel task 中 to a novel task 是迁移对象。",
+      "listening": "听到 Instead 时，跟住 generalized 和 the value of effort to a novel task。"
+    },
+    {
+      "index": 21,
+      "start": 166.58,
+      "end": 171.02,
+      "text": "The experimenter never demonstrated pushing a button or trying to make music.",
+      "zh": "实验员从未演示过按按钮或尝试奏乐。",
+      "phrase": "never demonstrated",
+      "meaning": "从未演示",
+      "grammar": "The experimenter 作主语，never demonstrated 后接两个并列动名词短语作宾语。",
+      "listening": "听到 never demonstrated 时，注意并列的 pushing a button 和 trying to make music。"
+    },
+    {
+      "index": 22,
+      "start": 171.6,
+      "end": 179.78,
+      "text": "Instead, the babies learned from different examples of effortful actions that the new toy probably also required persistence.",
+      "zh": "相反，婴儿从不同努力行为的例子中认识到，这个新玩具可能也需要坚持。",
+      "phrase": "probably also required persistence",
+      "meaning": "可能也需要坚持",
+      "grammar": "Instead 再次转折。the babies learned that 宾语从句说明判断，from different examples of effortful actions 为来源状语，probably 表可能性。",
+      "listening": "听到 Instead 和 learned from different examples 时，确认新玩具 probably also required persistence。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 16,
+      "prompt": "What does the speaker say even our personal beliefs about effort can do?",
+      "answer": "D",
+      "listen": "注意主语是 personal beliefs about effort，并关注它作用的对象，不要被 IQ 或社交世界带偏。",
+      "evidence": [
+        1
+      ],
+      "clip": [
+        2.25,
+        13.58
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Affect our attitude to novel tasks.",
+          "zh": "影响我们面对新任务的态度。",
+          "reason": "后文实验提到婴儿把努力价值迁移到新任务，但本题讨论的是个人对努力看法的直接作用，原文没有说这种信念会影响对 novel tasks 的 attitude。",
+          "tag": "后文干扰",
+          "refs": [
+            20
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Distinguish us in the social world.",
+          "zh": "让我们在社交世界中脱颖而出。",
+          "reason": "原文说婴儿是社会世界的敏锐观察者，但没有说个人对努力的看法会让我们在社交世界中脱颖而出。",
+          "tag": "嫁接信息",
+          "refs": [
+            5
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Outweigh IQ in importance.",
+          "zh": "比智商更重要。",
+          "reason": "原文 independence of IQ 表示这种影响独立于智商，并非将努力与 IQ 比较重要性。",
+          "tag": "曲解原文",
+          "refs": [
+            0
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Impact academic achievements.",
+          "zh": "影响学业成绩。",
+          "reason": "讲话者直接说 personal beliefs about efforts can affect academic outcomes，academic outcomes 与 academic achievements 同义。",
+          "tag": "同义转述",
+          "refs": [
+            1
+          ]
+        }
+      ],
+      "promptZh": "讲者说，我们个人对努力的看法甚至能够做什么？",
+      "marks": [
+        {
+          "index": 1,
+          "role": "answer",
+          "option": "D",
+          "quote": "can affect academic outcomes",
+          "reason": "直接说明个人对努力的看法会影响学业成绩，对应 D 的 impact academic achievements。"
+        },
+        {
+          "index": 0,
+          "role": "trap",
+          "option": "C",
+          "quote": "independence of IQ",
+          "reason": "原文说独立于智商，不是比 IQ 更重要。"
+        },
+        {
+          "index": 5,
+          "role": "trap",
+          "option": "B",
+          "quote": "social world",
+          "reason": "社交世界是后文观察行为的背景，与个人信念的作用无关。"
+        },
+        {
+          "index": 20,
+          "role": "trap",
+          "option": "A",
+          "quote": "novel task",
+          "reason": "新任务是后文实验中的迁移对象，不是个人信念的影响对象。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问个人对努力的看法能做什么。开头先听到 recent studies 和 self-control and persistence increase academic outcomes，后面紧跟 Even，提示要听递进信息；接着听到 our personal beliefs about efforts can affect academic outcomes，说明作用对象是学业结果，对应 D。注意不要被 independence of IQ 带偏，C 是把独立于智商曲解成比智商更重要。B 和 A 都用了后文 social world 和 novel task 的信息，但不是本题个人信念的作用。",
+          "refs": [
+            0,
+            1,
+            5,
+            20
+          ]
+        }
+      ],
+      "strategy": "用 personal beliefs about effort 定位到原文，抓住 can affect academic outcomes，与 D 的 impact academic achievements 同义替换。",
+      "pairs": [
+        {
+          "index": 1,
+          "phrase": "personal beliefs about efforts",
+          "equivalent": "personal beliefs about effort",
+          "note": "题干用单数 effort，原文用复数 efforts，所指相同。"
+        },
+        {
+          "index": 1,
+          "phrase": "academic outcomes",
+          "equivalent": "academic achievements",
+          "note": "outcomes 与 achievements 同义替换。"
+        }
+      ]
+    },
+    {
+      "number": 17,
+      "prompt": "How did the researchers turn on the music toy in their experiment?",
+      "answer": "A",
+      "listen": "注意区别顶部的大按钮和隐藏按钮，尤其是哪一个能让音乐响起。",
+      "evidence": [
+        14
+      ],
+      "clip": [
+        101.57,
+        113.9
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "By pressing a hidden button.",
+          "zh": "按隐藏按钮。",
+          "reason": "原文提到 researchers turned on the music toy with a hidden button，且是在婴儿看不到的地方操作。",
+          "tag": "原词复现",
+          "refs": [
+            14
+          ]
+        },
+        {
+          "key": "B",
+          "text": "By pushing a big button on top.",
+          "zh": "按顶部大按钮。",
+          "reason": "顶部大按钮只是玩具看起来的启动方式，原文明确说它 didn't actually activate anything。",
+          "tag": "细节混淆",
+          "refs": [
+            12,
+            13
+          ]
+        },
+        {
+          "key": "C",
+          "text": "By pressing two buttons at the same time.",
+          "zh": "同时按两个按钮。",
+          "reason": "原文提到两个按钮，但没有说同时按压。音乐是由隐藏按钮单独启动的。",
+          "tag": "无中生有",
+          "refs": []
+        },
+        {
+          "key": "D",
+          "text": "By helping the babies push the right button.",
+          "zh": "帮助婴儿按正确按钮。",
+          "reason": "研究者是在婴儿看不到的地方操作，然后把玩具给婴儿并离开房间，没有帮助婴儿按按钮。",
+          "tag": "动作错误",
+          "refs": [
+            15
+          ]
+        }
+      ],
+      "promptZh": "研究人员在实验中是如何打开音乐玩具的？",
+      "marks": [
+        {
+          "index": 14,
+          "role": "answer",
+          "option": "A",
+          "quote": "turned on the music toy with a hidden button",
+          "reason": "直接说明研究者用隐藏按钮打开玩具，对应 A。"
+        },
+        {
+          "index": 12,
+          "role": "trap",
+          "option": "B",
+          "quote": "pushing a big button on top",
+          "reason": "这是玩具看起来可被大按钮启动的表述，但并非研究者使用的方式。"
+        },
+        {
+          "index": 13,
+          "role": "trap",
+          "option": "B",
+          "quote": "didn't actually activate anything",
+          "reason": "大按钮按下去不能启动音乐，B 与之相反。"
+        },
+        {
+          "index": 15,
+          "role": "trap",
+          "option": "D",
+          "quote": "left the room",
+          "reason": "研究者离开房间，没有帮助婴儿按按钮。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问研究者怎么让音乐玩具响起来。实验先引入 novel music toy，说它 could be activated by pushing a big button on top，但下一句马上转折说 didn't actually activate anything，所以大按钮是干扰。继续听到 Out of sight of the babies, we turned on the music toy with a hidden button，便可确定真正让玩具响的是隐藏按钮，选 A。D 说研究者帮助婴儿按按钮也不对，原文是研究者把玩具给婴儿后 left the room。",
+          "refs": [
+            12,
+            13,
+            14,
+            15
+          ]
+        }
+      ],
+      "strategy": "定位到实验操作部分，先排除顶部大按钮按不响，再抓住 with a hidden button 作为打开玩具的方式。",
+      "pairs": [
+        {
+          "index": 14,
+          "phrase": "turned on the music toy",
+          "equivalent": "turn on the music toy",
+          "note": "题干动词原形，原文过去式，动作一致。"
+        },
+        {
+          "index": 14,
+          "phrase": "with a hidden button",
+          "equivalent": "By pressing a hidden button",
+          "note": "原文用 with 表方式，选项用 By pressing 表达按下。"
+        }
+      ]
+    },
+    {
+      "number": 18,
+      "prompt": "What could the infants do in the experiment according to the speaker?",
+      "answer": "B",
+      "listen": "把实验提出的问题、婴儿按按钮的次数，以及研究者对结果的解释分开听。",
+      "evidence": [
+        20
+      ],
+      "clip": [
+        131.76,
+        165.92
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Perform difficult tasks successfully just by observing how adults acted.",
+          "zh": "仅靠观察成人行为就成功完成困难任务。",
+          "reason": "实验统计的是婴儿按按钮的次数，而大按钮本身无法启动玩具，婴儿并没有成功完成困难任务。",
+          "tag": "曲解结果",
+          "refs": [
+            13,
+            17
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Make generalizable inferences about persistence from a few examples.",
+          "zh": "从少量例子中作出关于坚持的可推广推断。",
+          "reason": "婴儿看了成人努力成功的少量例子，就把努力的价值概括并迁移到新任务，说明他们能形成关于坚持的可推广推断。",
+          "tag": "原文概括",
+          "refs": [
+            18,
+            20,
+            22
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Adapt themselves to different social contexts.",
+          "zh": "让自己适应不同社交情境。",
+          "reason": "social context 是讲者先前的推测，说明坚持可能是灵活可适应的，实验本身并没有测量婴儿是否适应不同社交情境。",
+          "tag": "概念混淆",
+          "refs": [
+            10
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Work hard to interact with experimenters.",
+          "zh": "努力与实验员互动。",
+          "reason": "实验员把玩具给婴儿后离开了房间，婴儿努力的对象是按玩具按钮，不是与实验员互动。",
+          "tag": "主体偷换",
+          "refs": [
+            15
+          ]
+        }
+      ],
+      "promptZh": "根据讲者，婴儿在实验中能够做到什么？",
+      "marks": [
+        {
+          "index": 20,
+          "role": "answer",
+          "option": "B",
+          "quote": "generalized the value of effort to a novel task",
+          "reason": "直接说明婴儿把努力价值推广到新任务，对应 B 的可推广推断。"
+        },
+        {
+          "index": 19,
+          "role": "turn",
+          "option": "B",
+          "quote": "didn't just imitate",
+          "reason": "先排除简单模仿，提示后面是概括性学习。"
+        },
+        {
+          "index": 21,
+          "role": "support",
+          "option": "B",
+          "quote": "never demonstrated pushing a button",
+          "reason": "研究者没有直接演示按按钮，证明婴儿不是模仿具体动作。"
+        },
+        {
+          "index": 22,
+          "role": "support",
+          "option": "B",
+          "quote": "the new toy probably also required persistence",
+          "reason": "进一步解释婴儿从努力行为例子中推断新玩具需要坚持。"
+        },
+        {
+          "index": 17,
+          "role": "trap",
+          "option": "A",
+          "quote": "push the button about twice as many times",
+          "reason": "实验记录的是按按钮次数，而不是成功完成困难任务。"
+        },
+        {
+          "index": 10,
+          "role": "trap",
+          "option": "C",
+          "quote": "flexible and adaptable based on social context",
+          "reason": "这是对坚持本身灵活性的推测，不是婴儿适应社交情境的证据。"
+        },
+        {
+          "index": 15,
+          "role": "trap",
+          "option": "D",
+          "quote": "left the room",
+          "reason": "研究者离开房间，婴儿没有与实验员互动。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问婴儿在实验中能做到什么。先听到结果：看过成人努力成功的婴儿 push the button about twice as many times，说明他们在任务中表现不同。但讲者立刻说 Part of what's exciting... didn't just imitate，排除简单模仿。接着听到 Instead, they generalized the value of effort to a novel task，这是答案核心：婴儿把努力价值推广到新任务，对应 B 的 generalizable inferences about persistence。后面还强调实验员从未演示按按钮，进一步证明婴儿是从少量努力例子中概括出来的。A 错在 successful，实验只统计尝试次数；C 的 social context 是之前的推测；D 把互动对象搞错了。",
+          "refs": [
+            17,
+            19,
+            20,
+            21,
+            22
+          ]
+        }
+      ],
+      "strategy": "题干问婴儿的能力。实验结果是按按钮次数差异，但关键是讲者的结论：婴儿没有模仿，而是 generalized the value of effort to a novel task。用 Instead 后的内容与 B 对应。",
+      "pairs": [
+        {
+          "index": 20,
+          "phrase": "generalized",
+          "equivalent": "Make generalizable inferences",
+          "note": "概括与可推广推断表达相同能力。"
+        },
+        {
+          "index": 20,
+          "phrase": "the value of effort",
+          "equivalent": "persistence",
+          "note": "努力的价值对应选项中的坚持。"
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "这篇讲座讨论婴儿如何通过少量例子学会努力的价值。开头先提出自控和坚持能提高学业成绩且独立于智商，个人对努力的看法也会影响学业，但幼儿如何判断什么值得努力研究很少。研究者让一组15个月婴儿看成人努力取得成功，另一组看成人轻松成功，然后观察他们面对一个新音乐玩具是否愿意坚持。结果显示看过努力成人的婴儿按无效按钮的次数约为另一组的两倍。关键结论是婴儿并不是在模仿具体动作，而是把努力的价值迁移到了新任务上。听这篇材料时要特别抓住 Instead 和否定表达，区分研究步骤与结论。",
+      "refs": [
+        0,
+        1,
+        4,
+        8,
+        11,
+        14,
+        17,
+        19,
+        20,
+        22
+      ]
+    }
+  ]
+}

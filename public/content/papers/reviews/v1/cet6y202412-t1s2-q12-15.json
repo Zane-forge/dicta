@@ -1,0 +1,776 @@
+{
+  "edition": "2024 年 12 月六级 · 第 1 套",
+  "sectionName": "Section B · Passage 2",
+  "titleEn": "A Fitness App vs. Human Personal Trainers",
+  "titleZh": "健身应用与真人教练",
+  "summary": "四年前 Jenny 陷入健身低谷，锻炼缺乏强度且请不起私教。她发现 Slimmeretics 应用后，输入个人资料获得个性化训练方案，训练变得有趣并减重超过25公斤。不过专家提醒，应用无法理解人类行为，不能完全替代真人教练。",
+  "structure": [
+    {
+      "label": "问题与背景",
+      "detail": "Jenny 四年前的健身困境和私教不可行的原因",
+      "start": 8,
+      "end": 13
+    },
+    {
+      "label": "发现并使用应用",
+      "detail": "Slimmeretics 的输入资料、生成方案和收集反馈流程",
+      "start": 14,
+      "end": 18
+    },
+    {
+      "label": "应用带来的积极变化",
+      "detail": "训练变得有趣、减重明显及数学方法的优势",
+      "start": 19,
+      "end": 24
+    },
+    {
+      "label": "专家观点与局限",
+      "detail": "专家认为应用无法取代真人教练，并解释原因",
+      "start": 25,
+      "end": 32
+    }
+  ],
+  "difficulty": "短文线索较长，前半部分讲过去的问题和解决方案，后半部分突然转向专家观点，容易把应用优点与专家质疑混淆。注意 however 前后的态度变化，以及 virtual coach、personalised、optimal results 等关键词。数字 25 kilograms 和 53 million 也可能造成干扰。",
+  "id": "cet6y202412-t1s2-q12-15",
+  "groupId": "cet6y202412-t1-p2-q9-15",
+  "section": "t1s2",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/2024-12-1.json",
+  "title": "Passage 2 · Questions 12–15",
+  "audio": "cet6y202412/audio/cet6y202412-t1-p2.mp3",
+  "passageAudio": {
+    "start": 165.78,
+    "end": 379.46
+  },
+  "sentences": [
+    {
+      "index": 8,
+      "start": 165.78,
+      "end": 172.22,
+      "text": "Four years ago, Jenny Weiner was in a fitness slump.",
+      "zh": "四年前，珍妮·韦纳陷入了健身低谷。",
+      "phrase": "fitness slump",
+      "meaning": "健身状态下滑，缺乏锻炼动力",
+      "grammar": "时间状语 Four years ago 限定过去。was in a fitness slump 表示处于低迷状态，slump 意为低谷、衰退。",
+      "listening": "抓住 Four years ago 和 fitness slump，确认时间和问题。"
+    },
+    {
+      "index": 9,
+      "start": 172.74,
+      "end": 175.62,
+      "text": "She wanted to improve her physical and mental health.",
+      "zh": "她想改善自己的身心健康。",
+      "phrase": "physical and mental health",
+      "meaning": "身体和心理健康",
+      "grammar": "主语 She 指 Jenny。wanted to do 表示过去的意愿。improve 后接两个并列宾语。",
+      "listening": "注意 wanted to improve，后面 physical 与 mental 并列，捕捉目标。"
+    },
+    {
+      "index": 10,
+      "start": 176.36,
+      "end": 181.4,
+      "text": "However, her workouts lacked intensity without a proper training programme to follow.",
+      "zh": "然而，由于没有合适的训练计划可以遵循，她的锻炼缺乏强度。",
+      "phrase": "lacked intensity",
+      "meaning": "缺乏强度，训练不够有力度",
+      "grammar": "However 表转折，说明与想要改善的目标相矛盾。without 引导原因，说明缺乏强度的根源。",
+      "listening": "先听到 However，预示问题。跟住 lacked intensity，注意 without 后的内容。"
+    },
+    {
+      "index": 11,
+      "start": 182.14,
+      "end": 193.42,
+      "text": "When she went to the gym, her daily ritual predominantly involved easy exercise options like jogging; she avoided more formidable exercises like lifting weights.",
+      "zh": "她去健身房时，日常锻炼主要是一些轻松的项目，比如慢跑；她回避了举重这类更有挑战的训练。",
+      "phrase": "formidable exercises",
+      "meaning": "高难度、有挑战性的运动",
+      "grammar": "When 引导时间状语，daily ritual 指日常习惯。predominantly 表示主要地。like 举例说明。分号后 she avoided 对比。",
+      "listening": "注意 like jogging 和 lifting weights 的对比；听清 easy 与 formidable 的反差。"
+    },
+    {
+      "index": 12,
+      "start": 194.06,
+      "end": 197.48,
+      "text": "A personal trainer who might push her was out of the question.",
+      "zh": "聘请一位可能督促她的私人教练是根本不可能的。",
+      "phrase": "out of the question",
+      "meaning": "不可能的，不予考虑的",
+      "grammar": "who 引导定语从句修饰 trainer。push her 在此意为督促、推动。was out of the question 表否定。",
+      "listening": "听到 out of the question，确认私教方案被排除。"
+    },
+    {
+      "index": 13,
+      "start": 198.34,
+      "end": 200.88,
+      "text": "The extravagant cost was just unaffordable.",
+      "zh": "高昂的费用根本负担不起。",
+      "phrase": "extravagant cost",
+      "meaning": "过高的费用",
+      "grammar": "The extravagant cost 是前文私教费用的概括。unaffordable 否定形容词，说明无法承担。just 加强语气。",
+      "listening": "抓住 cost 和 unaffordable，理解私教不可行的原因。"
+    },
+    {
+      "index": 14,
+      "start": 201.92,
+      "end": 204.48,
+      "text": "She then discovered the fitness phone app Slimmeretics.",
+      "zh": "后来她发现了健身手机应用 Slimmeretics。",
+      "phrase": "discovered",
+      "meaning": "发现，找到",
+      "grammar": "then 表示时间顺序，承接上文。the fitness phone app Slimmeretics 是同位语结构。",
+      "listening": "听到 then discovered，记住应用名称 Slimmeretics。"
+    },
+    {
+      "index": 15,
+      "start": 206.12,
+      "end": 214.42,
+      "text": "To use the app, you first input your profile about your previous training experiences and preferences, as well as your desired goals.",
+      "zh": "使用这款应用时，你首先要输入个人资料，包括之前的训练经历和偏好，以及期望达到的目标。",
+      "phrase": "input your profile",
+      "meaning": "输入你的个人资料",
+      "grammar": "To use the app 是不定式表目的。you 泛指用户。input 是动词，profile 后接 about 说明内容。as well as 连接并列成分。",
+      "listening": "先听 To use the app，然后注意 input 和 about 引出的资料内容。"
+    },
+    {
+      "index": 16,
+      "start": 214.36,
+      "end": 221.72,
+      "text": "A virtual coach then uses that information to suggest a personalised training regime.",
+      "zh": "随后，一位虚拟教练会利用这些信息为你推荐个性化的训练方案。",
+      "phrase": "personalised training regime",
+      "meaning": "个性化的训练计划",
+      "grammar": "A virtual coach 是主语。then 表示下一步。uses 和 to suggest 构成目的。that information 指代前文输入的资料。",
+      "listening": "听到 virtual coach 后，抓住 suggest 和 personalised training regime。"
+    },
+    {
+      "index": 17,
+      "start": 223.14,
+      "end": 229.32,
+      "text": "After the workout, the app's artificial intelligence software system gives feedback from Ms.",
+      "zh": "训练结束后，这款应用的人工智能软件系统会收集来自韦纳女士的反馈。",
+      "phrase": "artificial intelligence software system",
+      "meaning": "人工智能软件系统",
+      "grammar": "After 引导时间状语。gives feedback from Ms. 不完整，句号截断，实际应连下句。",
+      "listening": "注意 After the workout，然后听到 artificial intelligence 和 feedback，先记住反馈来源是 Ms."
+    },
+    {
+      "index": 18,
+      "start": 230.02,
+      "end": 236.04,
+      "text": "Weiner and its other 53 million users around the world to adjust future training sessions.",
+      "zh": "以及全球其他5300万用户的反馈，用于调整未来的训练安排。",
+      "phrase": "adjust future training sessions",
+      "meaning": "调整未来的训练课程",
+      "grammar": "本句是上句的延续，主语仍是 the app's AI system。Weiner 接上句 Ms.，构成 Ms. Weiner。its other 53 million users 表示其他用户。to adjust 表目的。",
+      "listening": "接上句，注意 53 million 这个数字，以及 to adjust 表示用途。"
+    },
+    {
+      "index": 19,
+      "start": 237.36,
+      "end": 237.68,
+      "text": "Now Ms.",
+      "zh": "如今，韦纳女士",
+      "phrase": "Now Ms.",
+      "meaning": "现在，女士",
+      "grammar": "句子不完整，与下句合并。Now 表示时间变化。",
+      "listening": "听到 Now，预感到介绍现在的情况，继续听下句。"
+    },
+    {
+      "index": 20,
+      "start": 238.4,
+      "end": 240.18,
+      "text": "Weiner finds the workouts exciting.",
+      "zh": "韦纳女士觉得这些训练令人兴奋。",
+      "phrase": "finds the workouts exciting",
+      "meaning": "发现训练很有趣/激动人心",
+      "grammar": "主语是 Ms. Weiner（接上句）。find + 宾语 + 形容词 表示觉得……如何。",
+      "listening": "听到 Weiner 后，注意 finds 和 exciting，确认态度变化。"
+    },
+    {
+      "index": 21,
+      "start": 240.23,
+      "end": 243.52,
+      "text": "This is because no two are ever the same.",
+      "zh": "这是因为没有两次训练是完全相同的。",
+      "phrase": "no two are ever the same",
+      "meaning": "从来没有任何两次是相同的",
+      "grammar": "This 指代上一句觉得 exciting 的事实。because 引导原因。no two 指 no two workouts。ever 加强否定。",
+      "listening": "听到 This is because 后，抓住 no two 和 the same，理解原因。"
+    },
+    {
+      "index": 22,
+      "start": 244.42,
+      "end": 248.7,
+      "text": "As a result, the app has helped her to lose more than 25 kilograms.",
+      "zh": "结果，这款应用帮助她减掉了超过25公斤。",
+      "phrase": "lose more than 25 kilograms",
+      "meaning": "减掉超过25公斤体重",
+      "grammar": "As a result 表示结果。has helped 现在完成时，强调影响持续到当前。more than 表示超过。",
+      "listening": "注意 As a result 表示结果，然后捕捉数字 25 kilograms。"
+    },
+    {
+      "index": 23,
+      "start": 249.74,
+      "end": 254.7,
+      "text": "The app's mathematical approach can arrange a more meticulous workout schedule.",
+      "zh": "这款应用基于数学方法，能够安排更加细致周密的训练计划。",
+      "phrase": "meticulous workout schedule",
+      "meaning": "细致入微的训练安排",
+      "grammar": "The app's mathematical approach 是主语。can do 表能力。more meticulous 是形容词比较级。",
+      "listening": "听到 mathematical approach 和 meticulous workout schedule，确认应用的算法优势。"
+    },
+    {
+      "index": 24,
+      "start": 255.42,
+      "end": 257.66,
+      "text": "This has led to optimal results.",
+      "zh": "这带来了最佳效果。",
+      "phrase": "optimal results",
+      "meaning": "最佳结果，理想效果",
+      "grammar": "This 指前文的精细安排。has led to 现在完成时，表示结果。optimal 意为最优的。",
+      "listening": "听到 This has led to，然后记住 optimal results。"
+    },
+    {
+      "index": 25,
+      "start": 258.64,
+      "end": 264.16,
+      "text": "However, some experts think that apps cannot replace human personal trainers.",
+      "zh": "然而，一些专家认为应用无法取代真人私人教练。",
+      "phrase": "cannot replace",
+      "meaning": "无法替代",
+      "grammar": "However 再次转折，引出专家观点。that 引导宾语从句。replace 意为取代。",
+      "listening": "注意 However 后的专家观点，抓住 cannot replace 和 human personal trainers。"
+    },
+    {
+      "index": 26,
+      "start": 264.76,
+      "end": 266.92,
+      "text": "An app cannot understand human behavior.",
+      "zh": "应用无法理解人类行为。",
+      "phrase": "understand human behavior",
+      "meaning": "理解人类行为",
+      "grammar": "主语 An app 泛指此类应用。cannot 表能力不足。human behavior 是人类行为。",
+      "listening": "听到 cannot understand，然后注意 human behavior。"
+    },
+    {
+      "index": 27,
+      "start": 268.08,
+      "end": 272.86,
+      "text": "It will not comprehend that there are competing interests outside of health and fitness.",
+      "zh": "它不会理解在健康与健身之外还存在着相互冲突的利益。",
+      "phrase": "competing interests",
+      "meaning": "相互冲突的利益",
+      "grammar": "It 指 app。will not 表将来否定。comprehend 后接 that 引导的宾语从句。outside of 表示在……之外。",
+      "listening": "注意 competing interests 和 outside of，理解专家所指的复杂情境。"
+    },
+    {
+      "index": 28,
+      "start": 274.42,
+      "end": 278.4,
+      "text": "Additionally, a human trainer can add compassion to the workout.",
+      "zh": "此外，真人教练还能在训练中融入关怀与同情。",
+      "phrase": "add compassion to",
+      "meaning": "给……增添同情心",
+      "grammar": "Additionally 表示递进。a human trainer 与 app 对比。can 表能力。add sth to sth 结构。",
+      "listening": "听到 Additionally，接着 human trainer 和 add compassion，把握真人教练的优势。"
+    },
+    {
+      "index": 29,
+      "start": 279.16,
+      "end": 282.08,
+      "text": "He can also make exercise fun and sustainable.",
+      "zh": "他还能让运动变得有趣且可持续。",
+      "phrase": "make exercise fun and sustainable",
+      "meaning": "让运动有趣且可持续",
+      "grammar": "He 指 a human trainer。make + 宾语 + 形容词 表示使……怎么样。also 承接上句。",
+      "listening": "注意 He can also，然后捕捉 fun 和 sustainable 两个形容词。"
+    },
+    {
+      "index": 30,
+      "start": 283.26,
+      "end": 287.14,
+      "text": "Trainers can monitor whether a person is doing exercises correctly.",
+      "zh": "教练可以监督一个人是否正确地做运动。",
+      "phrase": "monitor whether",
+      "meaning": "监督是否",
+      "grammar": "Trainers 复数泛指。can monitor 后接 whether 引导的宾语从句。correctly 强调动作的准确性。",
+      "listening": "听到 monitor 和 whether，理解监督的内容是动作正确性。"
+    },
+    {
+      "index": 31,
+      "start": 288.22,
+      "end": 290.34,
+      "text": "This can safeguard against injuries.",
+      "zh": "这可以防止受伤。",
+      "phrase": "safeguard against",
+      "meaning": "防范，预防",
+      "grammar": "This 指上一句教练监督动作。can 表可能性。safeguard against sth 固定搭配。",
+      "listening": "听到 This can，然后注意 safeguard against 和 injuries。"
+    },
+    {
+      "index": 32,
+      "start": 291.08,
+      "end": 294.72,
+      "text": "An app cannot perceive such subtleties.",
+      "zh": "应用无法感知这些细微之处。",
+      "phrase": "perceive such subtleties",
+      "meaning": "感知这类细微差别",
+      "grammar": "An app 与 human trainer 对比。cannot 表否定能力。such subtleties 指上文提到的监督动作、防止受伤等细节。",
+      "listening": "听到 cannot perceive，然后注意 such subtleties，总结应用的局限。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 12,
+      "prompt": "What was the problem Jenny Weiner encountered four years ago?",
+      "answer": "C",
+      "listen": "听故事开头，抓四年前已经发生的困难，再把后面找到的工具分开。",
+      "evidence": [
+        10
+      ],
+      "clip": [
+        165.77,
+        181.4
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Her work no longer interested her.",
+          "zh": "工作失去吸引力",
+          "reason": "原文说的是 workouts（锻炼）而非 work（工作），她遇到的是训练缺乏强度，与工作无关。",
+          "tag": "偷换概念",
+          "refs": [
+            10
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Her training app did not fit her.",
+          "zh": "训练应用不合适",
+          "reason": "她后面才发现这款应用，四年前的问题发生在使用应用之前，B 时间顺序错误。",
+          "tag": "时间错误",
+          "refs": [
+            14
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Her fitness fell into a slump.",
+          "zh": "健身陷入低谷",
+          "reason": "开头明确提到 was in a fitness slump，后面的 However 又用 lacked intensity 进一步说明训练陷入低谷，C 准确概括。",
+          "tag": "原文概括",
+          "refs": [
+            8,
+            10
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Her business deteriorated.",
+          "zh": "生意下滑",
+          "reason": "原文讲的是 fitness（健身）而非 business（生意），D 偷换了概念。",
+          "tag": "偷换概念",
+          "refs": [
+            8
+          ]
+        }
+      ],
+      "promptZh": "珍妮·韦纳四年前遇到了什么问题？",
+      "marks": [
+        {
+          "index": 8,
+          "role": "support",
+          "option": "C",
+          "quote": "was in a fitness slump",
+          "reason": "直接点明 Jenny 四年前的状况。"
+        },
+        {
+          "index": 10,
+          "role": "answer",
+          "option": "C",
+          "quote": "lacked intensity",
+          "reason": "进一步说明训练缺乏强度，对应陷入低谷。"
+        },
+        {
+          "index": 10,
+          "role": "trap",
+          "option": "A",
+          "quote": "workouts",
+          "reason": "原文讲锻炼，不是工作。"
+        },
+        {
+          "index": 14,
+          "role": "trap",
+          "option": "B",
+          "quote": "discovered the fitness phone app Slimmeretics",
+          "reason": "应用是后来才发现，不是四年前已有的困难。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问 Jenny 四年前遇到什么问题。开头听到 Four years ago 和 fitness slump，这直指健身低谷，对应 C。后面 However 又补充 workouts lacked intensity，进一步说明训练缺乏强度。A 把 workouts 听成 work，其实原文讲的是锻炼；B 提到的 app 是后来才发现的，不属于四年前的问题；D 的 business 完全未提。锁定开头和 However 后的描述，就能确定选 C。",
+          "refs": [
+            8,
+            10,
+            14
+          ]
+        }
+      ],
+      "strategy": "题干问过去的问题。先用 Four years ago 定位开头，再抓住 fitness slump 和 lacked intensity，确定说的是健身状态下滑。注意 workouts 不是 work，app 是后来才找到的。",
+      "pairs": [
+        {
+          "phrase": "was in a fitness slump",
+          "equivalent": "fell into a slump",
+          "note": "was in 与 fell into 都表示陷入状态，fitness slump 对应题干问题。",
+          "index": 8
+        }
+      ]
+    },
+    {
+      "number": 13,
+      "prompt": "What can the fitness phone app Slimmeretics do according to the passage?",
+      "answer": "B",
+      "listen": "听应用收到哪些输入、接着产出什么结果，分清虚拟教练和人。",
+      "evidence": [
+        16
+      ],
+      "clip": [
+        206.05,
+        221.74
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Help users keep track of their fitness levels.",
+          "zh": "追踪健身水平",
+          "reason": "原文是用户先 input your profile（输入资料），不是持续追踪健身水平，A 把输入功能当成追踪功能。",
+          "tag": "功能混淆",
+          "refs": [
+            15
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Design personalised training programmes.",
+          "zh": "设计个人训练计划",
+          "reason": "原文中 virtual coach suggests a personalised training regime，与 B 的 design personalised training programmes 同义，B 准确。",
+          "tag": "原文概括",
+          "refs": [
+            15,
+            16
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Strengthen ties among users worldwide.",
+          "zh": "加强全球用户联系",
+          "reason": "原文提到 53 million users 是提供反馈以调整训练，没有提到帮助用户互相联系，C 无中生有。",
+          "tag": "无中生有",
+          "refs": [
+            17,
+            18
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Select well-qualified human coaches.",
+          "zh": "挑选真人教练",
+          "reason": "原文明确说 virtual coach，不是 human coaches，应用也不负责挑选真人教练，D 混淆概念。",
+          "tag": "概念混淆",
+          "refs": [
+            16
+          ]
+        }
+      ],
+      "promptZh": "根据文章，健身手机应用 Slimmeretics 能做什么？",
+      "marks": [
+        {
+          "index": 15,
+          "role": "support",
+          "option": "B",
+          "quote": "input your profile",
+          "reason": "应用先要求输入个人资料。"
+        },
+        {
+          "index": 16,
+          "role": "answer",
+          "option": "B",
+          "quote": "personalised training regime",
+          "reason": "虚拟教练据此制定个性化方案。"
+        },
+        {
+          "index": 16,
+          "role": "trap",
+          "option": "D",
+          "quote": "virtual coach",
+          "reason": "教练是虚拟的，不是真人。"
+        },
+        {
+          "index": 15,
+          "role": "trap",
+          "option": "A",
+          "quote": "previous training experiences and preferences",
+          "reason": "强调的是经验和偏好输入，不是持续追踪。"
+        },
+        {
+          "index": 18,
+          "role": "trap",
+          "option": "C",
+          "quote": "its other 53 million users around the world",
+          "reason": "用户数据用于反馈调整训练，不是社交联系。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问 Slimmeretics 能做什么。听到 use the app 后，先出现 input your profile，包括经历、偏好和目标；接着 virtual coach uses that information to suggest a personalised training regime，也就是设计个性化方案，对应 B。A 的 keep track of 与 input 是两回事；C 用 53 million users 干扰，但那些用户是提供反馈，不是互相联系；D 的 human coaches 与 virtual coach 相反。因此选 B。",
+          "refs": [
+            15,
+            16,
+            18
+          ]
+        }
+      ],
+      "strategy": "题干问应用的功能。定位到 use the app 后，先听 input profile，再跟住 virtual coach 和 suggest a personalised training regime。正确选项是这一步骤的概括。",
+      "pairs": [
+        {
+          "phrase": "personalised training regime",
+          "equivalent": "personalised training programmes",
+          "note": "regime 与 programmes 同义，都指训练方案。",
+          "index": 16
+        }
+      ]
+    },
+    {
+      "number": 14,
+      "prompt": "Why does the passage say Jenny Weiner now finds the workouts exciting?",
+      "answer": "A",
+      "listen": "听到 exciting 后等 because，分清给训练增添吸引力的原因和减重结果。",
+      "evidence": [
+        21
+      ],
+      "clip": [
+        223.07,
+        243.54
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "They are never repeated.",
+          "zh": "训练安排从不重复",
+          "reason": "原文 no two are ever the same 与 A 的 never repeated 同义，解释了她觉得 exciting 的原因。",
+          "tag": "同义改写",
+          "refs": [
+            20,
+            21
+          ]
+        },
+        {
+          "key": "B",
+          "text": "They help enrich her life.",
+          "zh": "丰富她的生活",
+          "reason": "原文只说每次训练不同让她觉得有趣，没有提到 enrich her life，B 无中生有。",
+          "tag": "无中生有",
+          "refs": []
+        },
+        {
+          "key": "C",
+          "text": "They are of no extreme intensity.",
+          "zh": "训练强度适中",
+          "reason": "过去提到的 lacked intensity 是她此前的问题，与现在觉得 exciting 的原因无关，C 混淆时间。",
+          "tag": "时间混淆",
+          "refs": [
+            10
+          ]
+        },
+        {
+          "key": "D",
+          "text": "They keep her focused on her goal.",
+          "zh": "帮她坚持目标",
+          "reason": "目标（desired goals）出现在使用应用输入资料的环节，不是她现在觉得训练有趣的原因，D 细节错位。",
+          "tag": "细节错位",
+          "refs": [
+            15
+          ]
+        }
+      ],
+      "promptZh": "为什么文章说珍妮·韦纳现在觉得训练令人兴奋？",
+      "marks": [
+        {
+          "index": 20,
+          "role": "support",
+          "option": "A",
+          "quote": "finds the workouts exciting",
+          "reason": "题干中的 exciting 定位到这里。"
+        },
+        {
+          "index": 21,
+          "role": "answer",
+          "option": "A",
+          "quote": "no two are ever the same",
+          "reason": "解释 exciting 的原因：训练从不重复。"
+        },
+        {
+          "index": 10,
+          "role": "trap",
+          "option": "C",
+          "quote": "lacked intensity",
+          "reason": "这是过去的强度问题，不是现在有趣的原因。"
+        },
+        {
+          "index": 15,
+          "role": "trap",
+          "option": "D",
+          "quote": "desired goals",
+          "reason": "目标是应用输入时的内容，与 exciting 的原因无关。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问为什么现在她觉得训练 exciting。听到 exciting 后要等 because，原文说 no two are ever the same，即没有两次训练相同，A 的 never repeated 正是同义改写。B 的 enrich her life 是无中生有；C 的 intensity 是过去的问题，不是现在有趣的原因；D 的 goal 出现在开头输入资料时，与这里的理由无关。锁定 because 后的内容，选 A。",
+          "refs": [
+            10,
+            15,
+            20,
+            21
+          ]
+        }
+      ],
+      "strategy": "题干问原因。定位到 finds the workouts exciting，然后听到 This is because，直接抓住 no two are ever the same，理解训练从不重复。干扰项常把其他细节拼凑进来。",
+      "pairs": [
+        {
+          "phrase": "no two are ever the same",
+          "equivalent": "never repeated",
+          "note": "no two...same 与 never repeated 同义，都表示不重复。",
+          "index": 21
+        }
+      ]
+    },
+    {
+      "number": 15,
+      "prompt": "What do some experts think of fitness apps like Slimmeretics?",
+      "answer": "A",
+      "listen": "先记软件擅长的事，再听 however 后专家说软件在哪些事上做不来。",
+      "evidence": [
+        26
+      ],
+      "clip": [
+        255.35,
+        266.92
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "They will not be able to take the place of human personal trainers.",
+          "zh": "无法代替真人教练",
+          "reason": "专家明确说 apps cannot replace human personal trainers，后面又说 an app cannot understand human behavior，A 准确概括。",
+          "tag": "原文概括",
+          "refs": [
+            25,
+            26
+          ]
+        },
+        {
+          "key": "B",
+          "text": "They will not be able to comprehend some of the profiles users put in.",
+          "zh": "无法理解用户填的部分资料",
+          "reason": "专家说的是 app 不能理解人类行为（human behavior），不是不能理解用户填写的资料（profiles），B 偷换概念。",
+          "tag": "偷换概念",
+          "refs": [
+            15,
+            26
+          ]
+        },
+        {
+          "key": "C",
+          "text": "They cannot lead to optimal results with their mathematical approach.",
+          "zh": "数学方法不能取得理想结果",
+          "reason": "前文明确说数学方法 has led to optimal results，C 与原文相反。",
+          "tag": "与原文相反",
+          "refs": [
+            23,
+            24
+          ]
+        },
+        {
+          "key": "D",
+          "text": "They cannot match humans in arranging meticulous workout schedules.",
+          "zh": "安排细致计划比不过人",
+          "reason": "文章提到应用的数学方法 can arrange a more meticulous workout schedule，D 却说做不到，与原文相反。",
+          "tag": "与原文相反",
+          "refs": [
+            23
+          ]
+        }
+      ],
+      "promptZh": "一些专家如何看待 Slimmeretics 这类健身应用？",
+      "marks": [
+        {
+          "index": 25,
+          "role": "support",
+          "option": "A",
+          "quote": "cannot replace human personal trainers",
+          "reason": "专家明确表示应用无法替代真人教练。"
+        },
+        {
+          "index": 26,
+          "role": "answer",
+          "option": "A",
+          "quote": "cannot understand human behavior",
+          "reason": "具体说明应用缺乏对人类行为的理解。"
+        },
+        {
+          "index": 24,
+          "role": "trap",
+          "option": "C",
+          "quote": "optimal results",
+          "reason": "这是应用取得的好结果，与选项相反。"
+        },
+        {
+          "index": 23,
+          "role": "trap",
+          "option": "D",
+          "quote": "meticulous workout schedule",
+          "reason": "应用可以安排细致计划，选项却说做不到。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问专家怎么看这类应用。听到 However 后，专家明确说 apps cannot replace human personal trainers，接着解释 an app cannot understand human behavior。A 是这两句的概括：无法取代真人教练。C 和 D 用前文的 optimal results 和 meticulous workout schedule 反向设陷阱，但那些是应用的优点；B 把不能理解行为偷换成不能理解用户输入的资料。因此选 A。",
+          "refs": [
+            23,
+            24,
+            25,
+            26
+          ]
+        }
+      ],
+      "strategy": "题干问专家观点。定位到 However 后的 think that，抓住 cannot replace human personal trainers，再听后面的 cannot understand human behavior 作为支撑。注意不要被前文优点干扰。",
+      "pairs": [
+        {
+          "phrase": "cannot replace human personal trainers",
+          "equivalent": "will not be able to take the place of human personal trainers",
+          "note": "cannot replace 与 will not be able to take the place of 同义，均指无法替代。",
+          "index": 25
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "这篇文章讲 Jenny 从健身低谷到通过手机应用改善训练的故事。四年前她锻炼缺乏强度，又请不起私教；后来发现 Slimmeretics，输入资料后由虚拟教练提供个性化方案，每次训练都不同，帮她减重超过25公斤。后半段转折，专家认为应用不能取代真人教练，因为应用无法理解人类行为，而真人能提供同情、监督动作、防止受伤。听到 however 时要留意态度从肯定转为保留。",
+      "refs": [
+        8,
+        14,
+        16,
+        20,
+        21,
+        25,
+        26
+      ]
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { useLocation, useNavigate, useSearchParams } from "react-router-dom";
 import { Button } from "../../components/Button";
 import { GlassPopover } from "../../components/GlassPopover";
@@ -29,6 +29,8 @@ import {
   type PaperMapBlock,
   type PaperQuestion,
 } from "../../lib/papers/content";
+import { resolveGroupReviewEntries, type ReviewIndexEntry } from "../../lib/papers/reviewContent";
+import { CetReviewWorkspace } from "../cetReview/CetReviewWorkspace";
 import { bookLabel, calendarLabel, testPartLabel } from "../../lib/papers/labels";
 import {
   clearPaperDraft,
@@ -89,6 +91,9 @@ export function PaperReviewSession({
   const [links, setLinks] = useState<NotebookLinksStore>(() => loadNotebookLinks(getLearningStorage()));
   const [spellingTarget, setSpellingTarget] = useState<SpellingConfirmTarget | null>(null);
   const [notice, setNotice] = useState<ToastNotice | null>(null);
+  const [reviewEntries, setReviewEntries] = useState<readonly ReviewIndexEntry[] | null>(null);
+  const [detailQuestion, setDetailQuestion] = useState<number | null>(null);
+  const autoOpenedFocusRef = useRef(false);
   const player = useSegmentPlayer(paperAudioUrl(detail.audio));
   const mapBlock = useMemo<PaperMapBlock | null>(
     () => detail.blocks.find((block): block is PaperMapBlock => block.kind === "map") ?? null,
@@ -100,11 +105,56 @@ export function PaperReviewSession({
   const errorCounts = useMemo(() => paperErrorCounts(attempt.items), [attempt.items]);
   const wrongCount = attempt.total - attempt.correct;
 
+  const isCetGroup = useMemo(() => {
+    const exam = examOfBookId(detail.bookId, detail.exam);
+    return exam === "cet4" || exam === "cet6";
+  }, [detail.bookId, detail.exam]);
+
+  const coveredQuestionSet = useMemo(() => {
+    const set = new Set<number>();
+    if (!reviewEntries) return set;
+    for (const entry of reviewEntries) {
+      for (const n of entry.questionNumbers) set.add(n);
+    }
+    return set;
+  }, [reviewEntries]);
+
   useEffect(() => {
-    if (!focusQ) return;
+    if (!isCetGroup) {
+      setReviewEntries(null);
+      setDetailQuestion(null);
+      return;
+    }
+    const controller = new AbortController();
+    let live = true;
+    void resolveGroupReviewEntries(detail.id, controller.signal)
+      .then((entries) => {
+        if (!live) return;
+        setReviewEntries(entries && entries.length > 0 ? entries : null);
+      })
+      .catch(() => {
+        if (live) setReviewEntries(null);
+      });
+    return () => {
+      live = false;
+      controller.abort();
+    };
+  }, [detail.id, isCetGroup]);
+
+  // 错题本带 ?q=题号 直达时，已收录四六级题组自动打开新版三栏逐题精讲
+  useEffect(() => {
+    if (!focusQ || autoOpenedFocusRef.current) return;
+    if (coveredQuestionSet.has(focusQ)) {
+      autoOpenedFocusRef.current = true;
+      setDetailQuestion(focusQ);
+    }
+  }, [coveredQuestionSet, focusQ]);
+
+  useEffect(() => {
+    if (!focusQ || detailQuestion !== null) return;
     const node = document.querySelector<HTMLElement>(`[data-review-q="${focusQ}"]`);
     node?.scrollIntoView({ block: "center" });
-  }, [focusQ]);
+  }, [focusQ, detailQuestion]);
 
   useEffect(() => {
     if (!showNextGroup) {
@@ -201,7 +251,23 @@ export function PaperReviewSession({
             });
           }
         : undefined;
-      return { questionSaved, sentenceSaved, wordState: "none", onToggleQuestion, onToggleSentence, onGoIntensive };
+      const firstNum = entry.numbers[0];
+      const onOpenDetailReview =
+        entry.kind === "choice" && firstNum !== undefined && coveredQuestionSet.has(firstNum)
+          ? () => {
+              player.stop();
+              setDetailQuestion(firstNum);
+            }
+          : undefined;
+      return {
+        questionSaved,
+        sentenceSaved,
+        wordState: "none",
+        onToggleQuestion,
+        onToggleSentence,
+        onGoIntensive,
+        onOpenDetailReview,
+      };
     }
 
     const isConfirmedWrong = hasPaperWordWrong(links, attempt.id, detail.id, entry.question.number);
@@ -277,6 +343,30 @@ export function PaperReviewSession({
     navigate(redoPath ?? `/papers/${detail.id}`);
   }
 
+  const firstCoveredQuestion = useMemo(() => {
+    if (!reviewEntries || reviewEntries.length === 0) return null;
+    if (filter === "wrong") {
+      const wrongHit = visible.find((entry) => entry.numbers.some((n) => coveredQuestionSet.has(n)));
+      const found = wrongHit?.numbers.find((n) => coveredQuestionSet.has(n));
+      if (found !== undefined) return found;
+    }
+    return reviewEntries[0]?.questionNumbers[0] ?? null;
+  }, [coveredQuestionSet, filter, reviewEntries, visible]);
+
+  if (detailQuestion !== null && reviewEntries && reviewEntries.length > 0) {
+    return (
+      <CetReviewWorkspace
+        detail={detail}
+        attempt={attempt}
+        initialQuestionNumber={detailQuestion}
+        wrongOnly={filter === "wrong"}
+        backSummaryLabel="返回成绩单"
+        onBackToSummary={() => setDetailQuestion(null)}
+        onFallbackLegacy={() => setDetailQuestion(null)}
+      />
+    );
+  }
+
   return (
     <div className={styles.shell}>
       <header className={styles.top}>
@@ -309,6 +399,18 @@ export function PaperReviewSession({
           <GlassPopover padding="sm" fill>
             <div className={styles.listHead}>
               <UnderlineTabs label={copy.paperReview} value={filter} options={tabs} onChange={setFilter} />
+              {firstCoveredQuestion !== null ? (
+                <Button
+                  variant="local"
+                  size="compact"
+                  onClick={() => {
+                    player.stop();
+                    setDetailQuestion(firstCoveredQuestion);
+                  }}
+                >
+                  进入逐题精讲 ›
+                </Button>
+              ) : null}
               {mapBlock ? (
                 <Button variant="local" size="compact" onClick={() => setShowMap((open) => !open)}>
                   {showMap ? copy.paperMapHide : copy.paperMapShow}

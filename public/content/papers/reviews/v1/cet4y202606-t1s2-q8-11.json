@@ -1,0 +1,858 @@
+{
+  "edition": "2026 年 6 月四级 · 第 1 套",
+  "sectionName": "Section B · Conversation 1",
+  "titleEn": "A Chat About Museums and Sightseeing",
+  "titleZh": "博物馆与老城观光对话",
+  "summary": "男士参观博物馆后最喜欢硬币收藏，女士则和凯茜逛了老城区，觉得街道虽窄但很迷人。两人感叹八月游客众多，随后商量明天一起去有西班牙台阶的广场，女士要先征求凯茜的意见。",
+  "structure": [
+    {
+      "label": "见面与男生的博物馆之行",
+      "detail": "女生问候男生，男生介绍博物馆和最喜欢的展品",
+      "start": 0,
+      "end": 6
+    },
+    {
+      "label": "女生的老城区游览",
+      "detail": "女生描述老城区和特莱维喷泉，两人感慨八月拥挤",
+      "start": 7,
+      "end": 15
+    },
+    {
+      "label": "明天的计划与西班牙台阶广场",
+      "detail": "男生提出两个计划，女生询问并了解广场信息",
+      "start": 16,
+      "end": 26
+    },
+    {
+      "label": "商量结伴同游",
+      "detail": "女生请求加入，男生同意，女生表示先问凯茜",
+      "start": 27,
+      "end": 31
+    }
+  ],
+  "difficulty": "对话在多个地点和人物之间快速切换，信息点分散。需区分男士和女士各自参观过的地点与计划中的地点；代词 her、it 需结合前文判断。听时注意 but、favorite、I was thinking of 等信号词。",
+  "id": "cet4y202606-t1s2-q8-11",
+  "groupId": "cet4y202606-t1-p2-q8-15",
+  "section": "t1s2",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/cet4-2026-06-1.json",
+  "title": "Conversation 1 · Questions 8–11",
+  "audio": "cet4y202606/audio/cet4y202606-t1-p2.mp3",
+  "passageAudio": {
+    "start": 0,
+    "end": 184.76
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "start": 1.37,
+      "end": 5.47,
+      "text": "Hey, Mike, what do you think of the museum you visited today?",
+      "zh": "嘿，迈克，你觉得你今天参观的博物馆怎么样？",
+      "phrase": "what do you think of",
+      "meaning": "你觉得……怎么样",
+      "grammar": "这是一个特殊疑问句，you visited today 是省略 that 的定语从句，修饰 museum。",
+      "listening": "先抓住 museum，再听 what do you think of，确认是在询问对方对博物馆的看法。"
+    },
+    {
+      "index": 1,
+      "start": 5.47,
+      "end": 6.37,
+      "text": "Hey, Sue.",
+      "zh": "嘿，苏。",
+      "phrase": "Hey",
+      "meaning": "嘿，表示问候或引起注意",
+      "grammar": "独立问候语，用于回应对方。",
+      "listening": "听到 Sue，确认男士在回应谁。"
+    },
+    {
+      "index": 2,
+      "start": 6.37,
+      "end": 9.27,
+      "text": "The museum is great, very interesting.",
+      "zh": "博物馆很棒，非常有趣。",
+      "phrase": "very interesting",
+      "meaning": "非常有趣",
+      "grammar": "两个形容词 great 和 interesting 作并列表语，very 修饰 interesting。",
+      "listening": "听清 great 和 very interesting，两者都是正面评价。"
+    },
+    {
+      "index": 3,
+      "start": 9.27,
+      "end": 11.87,
+      "text": "They have loads of stuff there on display.",
+      "zh": "那里展出的东西特别多。",
+      "phrase": "loads of stuff",
+      "meaning": "大量的东西",
+      "grammar": "they 指代博物馆，on display 是介词短语作后置定语，修饰 stuff。",
+      "listening": "抓住 loads of 这个表示量大的短语，避免只听到 stuff。"
+    },
+    {
+      "index": 4,
+      "start": 11.87,
+      "end": 19.37,
+      "text": "The primitive tools early humans used tell a lot about their life, but my favorite is the coin collection.",
+      "zh": "早期人类使用的原始工具能说明很多关于他们生活的情况，但我最喜欢的是硬币收藏。",
+      "phrase": "primitive tools",
+      "meaning": "原始工具",
+      "grammar": "主语是 The primitive tools，early humans used 是定语从句。but 连接转折，my favorite 表示最喜欢的展品。",
+      "listening": "先听 primitive tools 和 tell a lot，重点听 but 后 my favorite 和 coin collection。"
+    },
+    {
+      "index": 5,
+      "start": 19.37,
+      "end": 23.03,
+      "text": "They have some coins that are over 2,000 years old.",
+      "zh": "他们有一些超过两千年历史的硬币。",
+      "phrase": "over 2,000 years old",
+      "meaning": "超过两千年历史",
+      "grammar": "that are over 2,000 years old 是定语从句，修饰 coins。over 表示超过。",
+      "listening": "听到 coins 后，抓住 over 2,000 years old，确认硬币的年代。"
+    },
+    {
+      "index": 6,
+      "start": 23.03,
+      "end": 24.25,
+      "text": "That sounds cool.",
+      "zh": "听起来很酷。",
+      "phrase": "sounds cool",
+      "meaning": "听起来很棒",
+      "grammar": "That 指代上文提到的硬币收藏，sounds 是系动词，cool 作表语。",
+      "listening": "听到 cool，确认对方对硬币收藏的正面反应。"
+    },
+    {
+      "index": 7,
+      "start": 24.25,
+      "end": 26.59,
+      "text": "Yeah, what did you do today?",
+      "zh": "是啊，你今天做了什么？",
+      "phrase": "what did you do",
+      "meaning": "你做了什么",
+      "grammar": "一般过去时的特殊疑问句，询问对方今天已经做过的事。",
+      "listening": "听到 what did you do 和 today，转移话题到对方。"
+    },
+    {
+      "index": 8,
+      "start": 26.59,
+      "end": 30.05,
+      "text": "Kathy and I just wandered through the old city centre.",
+      "zh": "凯茜和我刚在老城区里逛了逛。",
+      "phrase": "wandered through",
+      "meaning": "漫步穿过",
+      "grammar": "Kathy and I 是并列主语，wandered 是过去式，the old city centre 是地点。",
+      "listening": "先听 Kathy and I，确定是女士和另一个人的行动，再听 old city centre。"
+    },
+    {
+      "index": 9,
+      "start": 30.55,
+      "end": 33.87,
+      "text": "The streets are narrow but beautiful with plenty of charm.",
+      "zh": "街道很窄，但很漂亮，充满魅力。",
+      "phrase": "narrow but beautiful",
+      "meaning": "狭窄但美丽",
+      "grammar": "but 连接两个形成对比的形容词，with plenty of charm 是介词短语补充说明。",
+      "listening": "先听 narrow，再等 but 后的 beautiful 和 plenty of charm，确认最终态度。"
+    },
+    {
+      "index": 10,
+      "start": 34.47,
+      "end": 37.37,
+      "text": "We saw the Trevi Fountain, which is in all the guidebooks.",
+      "zh": "我们看了特莱维喷泉，所有旅游指南上都有它。",
+      "phrase": "in all the guidebooks",
+      "meaning": "在所有旅游指南里",
+      "grammar": "which 引导非限制性定语从句，修饰 Trevi Fountain，补充说明出现频率。",
+      "listening": "听 Trevi Fountain，再听 guidebooks，确认喷泉的知名度。"
+    },
+    {
+      "index": 11,
+      "start": 37.89,
+      "end": 38.79,
+      "text": "How do you like it?",
+      "zh": "你觉得它怎么样？",
+      "phrase": "How do you like it",
+      "meaning": "你觉得它怎么样",
+      "grammar": "询问看法的常用句型，it 指代上文提到的喷泉。",
+      "listening": "听到 How do you like it，确认询问对象是喷泉。"
+    },
+    {
+      "index": 12,
+      "start": 39.07,
+      "end": 42.51,
+      "text": "It's very pretty, but it was overcrowded with tourists.",
+      "zh": "它很漂亮，但挤满了游客。",
+      "phrase": "overcrowded with tourists",
+      "meaning": "挤满游客",
+      "grammar": "it 指喷泉，but 前是正面评价，but 后是负面状况，过去式表示当时见到的情景。",
+      "listening": "先听 very pretty，再听 but 后 overcrowded，注意前后对比。"
+    },
+    {
+      "index": 13,
+      "start": 43.45,
+      "end": 45.57,
+      "text": "Yeah, well, it's crowded everywhere.",
+      "zh": "是啊，到处都很拥挤。",
+      "phrase": "crowded everywhere",
+      "meaning": "到处都很拥挤",
+      "grammar": "it 指整体环境，everywhere 强调范围广泛。",
+      "listening": "听 crowded everywhere，确认不只是单个景点人多。"
+    },
+    {
+      "index": 14,
+      "start": 46.09,
+      "end": 49.17,
+      "text": "It is August after all, the busiest month of the year.",
+      "zh": "毕竟是八月，一年中最忙的月份。",
+      "phrase": "after all",
+      "meaning": "毕竟",
+      "grammar": "after all 是插入语，表示解释原因；the busiest month 是 August 的同位语。",
+      "listening": "听到 August 后，听 busiest month，理解拥挤的原因。"
+    },
+    {
+      "index": 15,
+      "start": 49.69,
+      "end": 53.47,
+      "text": "Yes, it's like the whole world is here on holiday, including us.",
+      "zh": "是啊，好像全世界都来这里度假了，包括我们。",
+      "phrase": "the whole world is here on holiday",
+      "meaning": "全世界都来这里度假",
+      "grammar": "it's like 引导比喻，including us 补充说明自己也包含在内。",
+      "listening": "听 the whole world 和 including us，体会人多和自嘲语气。"
+    },
+    {
+      "index": 16,
+      "start": 53.99,
+      "end": 54.81,
+      "text": "What will you do tomorrow?",
+      "zh": "你明天打算做什么？",
+      "phrase": "What will you do",
+      "meaning": "你明天将做什么",
+      "grammar": "一般将来时的特殊疑问句，明确询问明天的计划。",
+      "listening": "听 tomorrow 和 will，确认是计划未来。"
+    },
+    {
+      "index": 17,
+      "start": 54.81,
+      "end": 57.11,
+      "text": "I haven't decided yet.",
+      "zh": "我还没决定。",
+      "phrase": "haven't decided yet",
+      "meaning": "还没决定",
+      "grammar": "现在完成时否定式，yet 表示尚未发生。",
+      "listening": "听到 haven't decided yet，说明没有明确安排。"
+    },
+    {
+      "index": 18,
+      "start": 57.73,
+      "end": 62.57,
+      "text": "I was thinking of doing what you did today—wandering the old streets and taking pictures.",
+      "zh": "我本来想跟你今天一样——在老街上逛逛，拍拍照。",
+      "phrase": "I was thinking of doing",
+      "meaning": "我原本在考虑做",
+      "grammar": "was thinking of 后接动名词 doing，表示之前考虑但未最终决定的计划。破折号后是具体内容。",
+      "listening": "先听 doing what you did，再听 wandering 和 taking pictures。"
+    },
+    {
+      "index": 19,
+      "start": 63.21,
+      "end": 66.57,
+      "text": "I was also thinking of visiting the square with the Spanish steps.",
+      "zh": "我还在想去看看那个有西班牙台阶的广场。",
+      "phrase": "the square with the Spanish steps",
+      "meaning": "带西班牙台阶的广场",
+      "grammar": "with 介词短语修饰 square，说明其标志性特征。",
+      "listening": "听 also thinking of visiting 和 Spanish steps，确认另一个候选地点。"
+    },
+    {
+      "index": 20,
+      "start": 67.09,
+      "end": 67.75,
+      "text": "What is that?",
+      "zh": "那是什么？",
+      "phrase": "What is that",
+      "meaning": "那是什么",
+      "grammar": "特殊疑问句，表示不知道，询问信息。",
+      "listening": "听到 What is that，确认对方不知道所说的地点。"
+    },
+    {
+      "index": 21,
+      "start": 67.97,
+      "end": 69.03,
+      "text": "I haven't heard of it.",
+      "zh": "我没听说过。",
+      "phrase": "haven't heard of it",
+      "meaning": "没听说过它",
+      "grammar": "现在完成时否定，it 指代上文提到的西班牙台阶广场。",
+      "listening": "听 haven't heard of，确认对方缺乏背景知识。"
+    },
+    {
+      "index": 22,
+      "start": 69.19,
+      "end": 75.75,
+      "text": "It's a square where on one side, there are some very wide steps with flowers that go up to a church.",
+      "zh": "那是一个广场，广场的一侧有一些很宽的台阶，台阶上有花，一直通到一座教堂。",
+      "phrase": "wide steps with flowers",
+      "meaning": "带鲜花的宽台阶",
+      "grammar": "where 引导定语从句修饰 square；with flowers 修饰 steps；that go up to a church 是 steps 的定语从句。",
+      "listening": "先听 a square，然后听 on one side，再抓 wide steps with flowers 和 go up to a church，理解空间位置。"
+    },
+    {
+      "index": 23,
+      "start": 76.31,
+      "end": 78.39,
+      "text": "It's also in all the tourist guidebooks.",
+      "zh": "它也在所有旅游指南里。",
+      "phrase": "in all the tourist guidebooks",
+      "meaning": "在所有旅游指南里",
+      "grammar": "also 表示与前面提到的喷泉类似，it 指代广场。",
+      "listening": "听 also 和 tourist guidebooks，确认广场同样著名。"
+    },
+    {
+      "index": 24,
+      "start": 78.81,
+      "end": 80.25,
+      "text": "It's very famous and pretty.",
+      "zh": "它很有名，也很漂亮。",
+      "phrase": "very famous and pretty",
+      "meaning": "非常有名且漂亮",
+      "grammar": "两个形容词由 and 连接，作并列表语。",
+      "listening": "直接抓 famous 和 pretty，这是对广场的核心评价。"
+    },
+    {
+      "index": 25,
+      "start": 80.99,
+      "end": 82.97,
+      "text": "I was also thinking of seeing that tomorrow.",
+      "zh": "我本来也在想明天去看看它。",
+      "phrase": "seeing that tomorrow",
+      "meaning": "明天去看它",
+      "grammar": "was thinking of 后接动名词 seeing，that 指代西班牙台阶广场。",
+      "listening": "听 seeing that 和 tomorrow，确认明天的计划。"
+    },
+    {
+      "index": 26,
+      "start": 83.74,
+      "end": 84.81,
+      "text": "It sounds very nice.",
+      "zh": "听起来很不错。",
+      "phrase": "sounds very nice",
+      "meaning": "听起来很好",
+      "grammar": "It 指代上文描述的广场，sounds 是系动词。",
+      "listening": "听到 very nice，确认对方对广场的正面兴趣。"
+    },
+    {
+      "index": 27,
+      "start": 84.81,
+      "end": 87.07,
+      "text": "Do you mind if Kathy and I join you tomorrow?",
+      "zh": "你介意明天凯茜和我加入你们吗？",
+      "phrase": "Do you mind if",
+      "meaning": "你介意……吗",
+      "grammar": "Do you mind if 后接从句，用于礼貌地提出请求。join you 表示加入对方。",
+      "listening": "先听 Do you mind，再听 Kathy and I join you，确认请求内容。"
+    },
+    {
+      "index": 28,
+      "start": 87.63,
+      "end": 88.19,
+      "text": "Not at all.",
+      "zh": "完全不介意。",
+      "phrase": "Not at all",
+      "meaning": "一点也不",
+      "grammar": "固定表达，用于否定回答 Do you mind，表示完全同意。",
+      "listening": "听到 Not at all，确认对方同意。"
+    },
+    {
+      "index": 29,
+      "start": 88.59,
+      "end": 91.07,
+      "text": "I spent the whole day today pretty much alone.",
+      "zh": "我今天一整天几乎都是一个人。",
+      "phrase": "pretty much alone",
+      "meaning": "几乎独自一人",
+      "grammar": "pretty much 修饰形容词 alone，表示程度；spent 后接 the whole day 作时间状语。",
+      "listening": "听 alone，了解男士今天的状态。"
+    },
+    {
+      "index": 30,
+      "start": 91.57,
+      "end": 94.51,
+      "text": "Doing tourist stuff with others would be a welcome change.",
+      "zh": "跟别人一起做观光的事会是个不错的改变。",
+      "phrase": "a welcome change",
+      "meaning": "一个受欢迎的转变",
+      "grammar": "动名词短语 Doing tourist stuff with others 作主语，would be 表示委婉推测。",
+      "listening": "听 with others 和 welcome change，理解男士对结伴的态度。"
+    },
+    {
+      "index": 31,
+      "start": 94.85,
+      "end": 98.11,
+      "text": "Let me ask her first, but I'm sure she'll be up for it.",
+      "zh": "我先问问她，但我相信她会愿意的。",
+      "phrase": "ask her first",
+      "meaning": "先问她",
+      "grammar": "Let me do 表示自己将要做某事；but 后 I'm sure 表示确信。her 指 Kathy，it 指上文提到的广场。",
+      "listening": "抓住 ask her first，联系前文确定 her 和 it 分别指谁、指什么。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 8,
+      "prompt": "What exhibits does the man like best in the museum he visited?",
+      "answer": "A",
+      "listen": "展品列了好几种，留心转折后男士怎样表达个人最喜欢哪一种。",
+      "evidence": [
+        4
+      ],
+      "clip": [
+        9.2,
+        19.47
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "The coin collection.",
+          "zh": "硬币收藏。",
+          "reason": "男士先评价原始工具，转折后用 favorite 点出收藏的硬币。这才回答 like best。",
+          "tag": "原词复现",
+          "refs": [
+            4
+          ]
+        },
+        {
+          "key": "B",
+          "text": "The primitive tools.",
+          "zh": "原始工具。",
+          "reason": "他觉得原始工具能反映早期人类的生活，随后才说到自己的最爱。",
+          "tag": "转折前信息",
+          "refs": [
+            4
+          ]
+        },
+        {
+          "key": "C",
+          "text": "The ancient ornaments.",
+          "zh": "古代饰品。",
+          "reason": "男士谈到工具和钱币，没有介绍古代饰品。",
+          "tag": "无中生有",
+          "refs": []
+        },
+        {
+          "key": "D",
+          "text": "The 2,000-year-old clothes.",
+          "zh": "有两千年历史的服装。",
+          "reason": "两千多年说的是一些硬币的年代，选项把物品换成了衣服。",
+          "tag": "主体偷换",
+          "refs": [
+            5
+          ]
+        }
+      ],
+      "promptZh": "男士最喜欢博物馆里哪种展品？",
+      "marks": [
+        {
+          "index": 4,
+          "role": "answer",
+          "option": "A",
+          "quote": "my favorite is the coin collection",
+          "reason": "favorite 直接点明最喜欢的是硬币收藏，对应选项 A。"
+        },
+        {
+          "index": 4,
+          "role": "trap",
+          "option": "B",
+          "quote": "primitive tools",
+          "reason": "原始工具在转折前被提及，但不是最爱。"
+        },
+        {
+          "index": 5,
+          "role": "trap",
+          "option": "D",
+          "quote": "2,000 years old",
+          "reason": "原文说的是硬币年代，选项偷换成衣服。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问男士最喜欢博物馆里哪种展品。听到 primitive tools 时先别急着选 B，句中 tell a lot 只是说明原始工具的价值。真正的重点在 but 之后，跟住 my favorite is the coin collection，就能确定他最喜欢的是硬币收藏，选 A。D 里 2,000-year-old 的干扰来自后面对硬币年代的补充。",
+          "refs": [
+            4,
+            5
+          ]
+        }
+      ],
+      "strategy": "题干问 like best，先定位 favorite 或表达偏好的内容。听到 primitive tools 时标记为“他认可但不是最爱”，等 but 后面再说出真正的偏好。听到 coin collection 与 A 完全对应。",
+      "pairs": [
+        {
+          "phrase": "the coin collection",
+          "equivalent": "The coin collection",
+          "note": "原词复现，大小写无关，指向同一展品。",
+          "index": 4
+        },
+        {
+          "phrase": "my favorite is",
+          "equivalent": "like best",
+          "note": "favorite 与 like best 同义，都表示最喜欢的。",
+          "index": 4
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "prompt": "What does the woman say about the old city centre?",
+      "answer": "A",
+      "listen": "把老城区街道、喷泉、西班牙台阶分开记，听清女士在形容哪一处。",
+      "evidence": [
+        9
+      ],
+      "clip": [
+        26.52,
+        33.97
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "It is charming with narrow but beautiful streets.",
+          "zh": "这里虽然街道狭窄，但很迷人美丽。",
+          "reason": "女士刚说逛了老城区，紧接着形容街道虽窄却漂亮、有魅力；这三个特点都落在街道上。",
+          "tag": "同义改写",
+          "refs": [
+            9
+          ]
+        },
+        {
+          "key": "B",
+          "text": "It attracts visitors from every corner of the world.",
+          "zh": "它吸引着来自世界各地的游客。",
+          "reason": "“好像全世界都来度假了”是在感叹八月到处拥挤，范围包括整座城市。",
+          "tag": "过度引申",
+          "refs": [
+            15
+          ]
+        },
+        {
+          "key": "C",
+          "text": "It has flowers displayed around the Trevi Fountain.",
+          "zh": "特莱维喷泉周围摆放着鲜花。",
+          "reason": "花出现在男士后来介绍的西班牙台阶；女士形容喷泉漂亮、游人多。",
+          "tag": "地点偷换",
+          "refs": [
+            22
+          ]
+        },
+        {
+          "key": "D",
+          "text": "It is more attractive than the pictures in guidebooks.",
+          "zh": "它比旅游指南中的图片更有吸引力。",
+          "reason": "女士说旅行指南都会介绍特雷维喷泉，没有拿实景和指南里的照片作比较。",
+          "tag": "过度比较",
+          "refs": [
+            10
+          ]
+        }
+      ],
+      "promptZh": "女士是如何描述老城区的？",
+      "marks": [
+        {
+          "index": 9,
+          "role": "answer",
+          "option": "A",
+          "quote": "narrow but beautiful with plenty of charm",
+          "reason": "这句话直接概括了街道狭窄、美丽且有魅力的特点，对应 A。"
+        },
+        {
+          "index": 15,
+          "role": "trap",
+          "option": "B",
+          "quote": "the whole world is here on holiday",
+          "reason": "原文是形容八月到处人多，并不是说老城区吸引全球游客。"
+        },
+        {
+          "index": 22,
+          "role": "trap",
+          "option": "C",
+          "quote": "wide steps with flowers",
+          "reason": "花在西班牙台阶上，不是特莱维喷泉周围。"
+        },
+        {
+          "index": 10,
+          "role": "trap",
+          "option": "D",
+          "quote": "in all the guidebooks",
+          "reason": "原文只说喷泉在指南里，没有与图片比较吸引力。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问女士对老城区的评价。听到 the old city centre 后注意后面的 streets，先听到 narrow，可能有负面感觉，但 but 后面 beautiful 和 plenty of charm 才是重点，对应 A 的 charming with narrow but beautiful streets。B 的全世界来度假是在后面谈论八月拥挤，不是老城区特点；C 的花出现在男士描述的西班牙台阶；D 的指南对比原文没说。",
+          "refs": [
+            9,
+            10,
+            15,
+            22
+          ]
+        }
+      ],
+      "strategy": "题干问女士对老城区的描述。先定位 old city centre，再听她对其特点的形容词。用 but 区分表面印象和最终评价，正确答案是同义浓缩。",
+      "pairs": [
+        {
+          "phrase": "narrow but beautiful",
+          "equivalent": "narrow but beautiful streets",
+          "note": "选项复现了狭窄但美丽的街道，增加了 streets 点明对象。",
+          "index": 9
+        },
+        {
+          "phrase": "plenty of charm",
+          "equivalent": "charming",
+          "note": "charm 名词转形容词 charming，表达富有魅力。",
+          "index": 9
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "prompt": "What does the man say about the square with the Spanish steps?",
+      "answer": "B",
+      "listen": "题目只问西班牙台阶所在的广场，听男士对它的评价和方位描述。",
+      "evidence": [
+        24
+      ],
+      "clip": [
+        67.9,
+        80.35
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "It is covered with wild grass.",
+          "zh": "广场上长满了野草。",
+          "reason": "男士看见的是台阶上的花；选项把植物改成了铺满广场的野草。",
+          "tag": "细节偷换",
+          "refs": [
+            22
+          ]
+        },
+        {
+          "key": "B",
+          "text": "It is very famous and pretty.",
+          "zh": "它非常著名，也很漂亮。",
+          "reason": "男士说旅行指南都收录了这个广场，随后直接评价它有名、漂亮。",
+          "tag": "原词复现",
+          "refs": [
+            24
+          ]
+        },
+        {
+          "key": "C",
+          "text": "It is located away from an old church.",
+          "zh": "它远离一座古老的教堂。",
+          "reason": "台阶往上通向教堂，选项却把广场说成远离教堂。",
+          "tag": "关系颠倒",
+          "refs": [
+            22
+          ]
+        },
+        {
+          "key": "D",
+          "text": "It is surrounded by Spanish-style houses.",
+          "zh": "它周围环绕着西班牙风格的房屋。",
+          "reason": "Spanish 是台阶名称的一部分；男士没有描述周围房屋的建筑风格。",
+          "tag": "名称曲解",
+          "refs": [
+            19
+          ]
+        }
+      ],
+      "promptZh": "男士如何描述有西班牙台阶的广场？",
+      "marks": [
+        {
+          "index": 24,
+          "role": "answer",
+          "option": "B",
+          "quote": "very famous and pretty",
+          "reason": "直接评价广场有名且漂亮，对应 B。"
+        },
+        {
+          "index": 22,
+          "role": "trap",
+          "option": "A",
+          "quote": "wide steps with flowers",
+          "reason": "原文是台阶上有花，不是长满野草。"
+        },
+        {
+          "index": 22,
+          "role": "trap",
+          "option": "C",
+          "quote": "go up to a church",
+          "reason": "台阶向上通往教堂，选项却反过来说广场远离教堂。"
+        },
+        {
+          "index": 19,
+          "role": "trap",
+          "option": "D",
+          "quote": "Spanish steps",
+          "reason": "Spanish 只是台阶名称的一部分，与房屋风格无关。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问男士对西班牙台阶广场的评价。定位 the square with the Spanish steps，男士先介绍一侧台阶上有花并通向教堂，但真正的评价在最后：It's very famous and pretty. 听到 very famous and pretty 对应 B。A 的 wild grass 是台阶上的 flowers 换概念；C 把 go up to a church 说成远离教堂；D 的 Spanish-style houses 是对 Spanish steps 的过度引申。",
+          "refs": [
+            19,
+            22,
+            24
+          ]
+        }
+      ],
+      "strategy": "题干问男士对西班牙台阶广场的评价。注意他先用 where 描述布局，形容词 famous 和 pretty 才是评价，对应 B。干扰项常把布局细节改成相反或无关内容。",
+      "pairs": [
+        {
+          "phrase": "very famous and pretty",
+          "equivalent": "very famous and pretty",
+          "note": "原文与选项完全一致。",
+          "index": 24
+        },
+        {
+          "phrase": "the square with the Spanish steps",
+          "equivalent": "the square with the Spanish steps",
+          "note": "题干关键词原词复现。",
+          "index": 19
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "prompt": "What does the woman say she is going to do first?",
+      "answer": "C",
+      "listen": "女士说要先问 Kathy，听前一句已经提出了哪项具体安排。",
+      "evidence": [
+        31
+      ],
+      "clip": [
+        91.5,
+        98.21
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Ask Kathy what her plan is.",
+          "zh": "问凯茜有什么计划。",
+          "reason": "谈话已经有了明确的游览地点，女士准备征求 Kathy 对这项安排的意见。",
+          "tag": "范围过宽",
+          "refs": [
+            31
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Tell Kathy Mike will join them.",
+          "zh": "告诉凯茜迈克会加入他们。",
+          "reason": "女士提出的是她和 Kathy 加入 Mike 的行程，这一项把加入的一方换成了 Mike。",
+          "tag": "人物错位",
+          "refs": [
+            31
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Ask Kathy if she'd like to see the square.",
+          "zh": "问凯茜是否愿意去看看那个广场。",
+          "reason": "她先问能否一起去广场，再说要先问 Kathy。把 her 和 it 对回前文，就是问 Kathy 想不想同去。",
+          "tag": "代词回指",
+          "refs": [
+            27,
+            31
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Tell Kathy Mike would like to have a change.",
+          "zh": "告诉凯茜迈克想换换环境。",
+          "reason": "“换个方式也好”是 Mike 谈结伴游览的感受，女士准备向 Kathy 确认的是行程。",
+          "tag": "张冠李戴",
+          "refs": [
+            30
+          ]
+        }
+      ],
+      "promptZh": "女士说她接下来首先要做什么？",
+      "marks": [
+        {
+          "index": 31,
+          "role": "answer",
+          "option": "C",
+          "quote": "Let me ask her first",
+          "reason": "先问 Kathy 是女士的第一动作，her 指 Kathy。"
+        },
+        {
+          "index": 31,
+          "role": "support",
+          "option": "C",
+          "quote": "she'll be up for it",
+          "reason": "她相信 Kathy 会愿意，it 指去看广场。"
+        },
+        {
+          "index": 27,
+          "role": "support",
+          "option": "C",
+          "quote": "Do you mind if Kathy and I join you tomorrow",
+          "reason": "女士提出和 Kathy 一起加入，为后文 ask her 铺垫。"
+        },
+        {
+          "index": 30,
+          "role": "trap",
+          "option": "D",
+          "quote": "a welcome change",
+          "reason": "change 是男士的感受，不是女士要告诉 Kathy 的内容。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问女士说接下来先做什么。结尾听到 Let me ask her first，主语是女士。her 指 Kathy，it 回指上文西班牙台阶广场。女士提出和 Kathy 加入男士，所以是先问 Kathy 是否愿意去看广场，选 C。B 把加入方说成 Mike，D 的 change 是男士的感受。",
+          "refs": [
+            27,
+            30,
+            31
+          ]
+        }
+      ],
+      "strategy": "题干问女士 first 做什么。定位 Let me ask her first，弄清代词 her 指 Kathy、it 指广场。上一句女士询问能否和 Kathy 加入男士，所以 first 是征得 Kathy 同意。",
+      "pairs": [
+        {
+          "phrase": "ask her first",
+          "equivalent": "Ask Kathy",
+          "note": "her 回指 Kathy，first 对应先做。",
+          "index": 31
+        },
+        {
+          "phrase": "she'll be up for it",
+          "equivalent": "if she'd like",
+          "note": "她愿意即她想不想去，it 指看广场。",
+          "index": 31
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "这段对话发生在两位游客之间，先聊各自当天的活动，再商量明天的计划。男士参观了博物馆，提到原始工具后重点说自己最喜欢硬币收藏。女士则和凯茜逛了老城区，觉得街道虽窄但很美，还看了特莱维喷泉，感叹八月人多。接着男士说明天想逛老街拍照，或者去有西班牙台阶的广场。女士没听说过那里，男士解释后她提议和凯茜加入，男士同意。结尾女士说先问凯茜，但相信她会愿意。理解时抓住 but 后 favorite 和代词 her、it 的回指。",
+      "refs": [
+        0,
+        4,
+        8,
+        9,
+        10,
+        14,
+        19,
+        22,
+        27,
+        31
+      ]
+    }
+  ]
+}

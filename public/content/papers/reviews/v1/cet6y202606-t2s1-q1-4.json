@@ -1,0 +1,769 @@
+{
+  "edition": "2026 年 6 月六级 · 第 2 套",
+  "sectionName": "Section A · Conversation 1",
+  "titleEn": "A Wedding Anniversary Trip to Barcelona",
+  "titleZh": "结婚周年巴塞罗那之旅",
+  "summary": "男士计划与妻子去巴塞罗那庆祝结婚十周年，但住宿难找。女士建议在很棒的地方住几晚，其余时间住到海岸更远处，用便宜住处抵消昂贵花费。他还想到租车进城。男士感谢帮助，并提到妻子恐高，不能去教堂塔顶。",
+  "structure": [
+    {
+      "label": "计划与目的地",
+      "detail": "男士说明结婚十周年旅行和巴塞罗那",
+      "start": 0,
+      "end": 3
+    },
+    {
+      "label": "女士分享对巴塞罗那的喜爱",
+      "detail": "赞美城市、美食和仍在修建的教堂",
+      "start": 4,
+      "end": 9
+    },
+    {
+      "label": "住宿困难与解决建议",
+      "detail": "男士焦虑找不到住处，女士建议分两处住",
+      "start": 10,
+      "end": 18
+    },
+    {
+      "label": "教堂提醒与结束帮助",
+      "detail": "推荐登顶教堂，男士提到妻子恐高",
+      "start": 19,
+      "end": 23
+    }
+  ],
+  "difficulty": "对话细节较多，涉及周年纪念、目的地、住宿难题和建议方案。听时注意 but 转折引出核心问题，结尾提到 heights 是关键，不要被 romantic 或 logistics 等词带偏。",
+  "id": "cet6y202606-t2s1-q1-4",
+  "groupId": "cet6y202606-t2-p1-q1-8",
+  "section": "t2s1",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/2026-06-2.json",
+  "title": "Conversation 1 · Questions 1–4",
+  "audio": "cet6y202606/audio/cet6y202606-t2-p1.mp3",
+  "passageAudio": {
+    "start": 0,
+    "end": 185.13
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "start": 2.05,
+      "end": 4.91,
+      "text": "Hi, Frank, are you working through your lunch hour again?",
+      "zh": "嗨，弗兰克，你又在用午休时间工作吗？",
+      "phrase": "work through",
+      "meaning": "连续工作，不休息地度过",
+      "grammar": "一般疑问句，现在进行时，表示正在发生的动作。",
+      "listening": "抓 working through 和 lunch hour，判断对方是不是在忙。"
+    },
+    {
+      "index": 1,
+      "start": 5.47,
+      "end": 6.41,
+      "text": "No, not at all.",
+      "zh": "不，完全不是。",
+      "phrase": "not at all",
+      "meaning": "一点也不",
+      "grammar": "省略句，回答一般疑问句的否定。",
+      "listening": "听到 No 先记否定，not at all 强调。"
+    },
+    {
+      "index": 2,
+      "start": 6.63,
+      "end": 17.13,
+      "text": "It's my 10th wedding anniversary next week, and I promised Jane that I would book a city break for us, as I have annual leave to take, and it would be nice to celebrate somewhere warm.",
+      "zh": "下周是我结婚十周年，我答应简为我们预订一次城市短假，因为我有年假可休，而且去暖和的地方庆祝会很不错。",
+      "phrase": "city break",
+      "meaning": "城市短假",
+      "grammar": "It's 开头说明时间；promised 后接 that 从句，as 引出原因，and 并列第三个理由。",
+      "listening": "抓 10th wedding anniversary 和 promised Jane，再听 book a city break，明确计划。"
+    },
+    {
+      "index": 3,
+      "start": 17.71,
+      "end": 19.73,
+      "text": "So, I'm trying to book something in Barcelona.",
+      "zh": "所以我正试着在巴塞罗那预订些什么。",
+      "phrase": "book something",
+      "meaning": "预订",
+      "grammar": "so 承接原因，be trying to do 表示正在尝试。",
+      "listening": "听到 Barcelona，确认目的地。"
+    },
+    {
+      "index": 4,
+      "start": 20.55,
+      "end": 21.59,
+      "text": "That sounds so romantic.",
+      "zh": "那听起来真浪漫。",
+      "phrase": "sound romantic",
+      "meaning": "听起来浪漫",
+      "grammar": "That 指代前面说的旅行计划。",
+      "listening": "抓住 romantic 是评价。"
+    },
+    {
+      "index": 5,
+      "start": 22.21,
+      "end": 23.21,
+      "text": "I adore Barcelona.",
+      "zh": "我很喜欢巴塞罗那。",
+      "phrase": "adore",
+      "meaning": "非常喜爱",
+      "grammar": "短句，I adore 直接表达喜爱。",
+      "listening": "留意 adore 的重音。"
+    },
+    {
+      "index": 6,
+      "start": 23.75,
+      "end": 26.17,
+      "text": "It's such a fabulous cosmopolitan city.",
+      "zh": "它真是个迷人的国际大都市。",
+      "phrase": "cosmopolitan",
+      "meaning": "国际化的",
+      "grammar": "such a + adj + n 强调程度。",
+      "listening": "听清 fabulous 和 cosmopolitan 两个形容词。"
+    },
+    {
+      "index": 7,
+      "start": 26.75,
+      "end": 34.87,
+      "text": "There's so much to do there, excellent food, and that cathedral that they are still building after about 150 years.",
+      "zh": "那里有太多可做的，有美食，还有那座建了约150年仍在修建的大教堂。",
+      "phrase": "still building",
+      "meaning": "仍在建造",
+      "grammar": "so much to do 表量大，that cathedral 后接定语从句 they are still building。",
+      "listening": "先听 so much to do，然后分项：excellent food, cathedral，注意后置定语 still building。"
+    },
+    {
+      "index": 8,
+      "start": 35.33,
+      "end": 36.07,
+      "text": "Very cool.",
+      "zh": "非常酷。",
+      "phrase": "cool",
+      "meaning": "棒的；酷的",
+      "grammar": "省略句，评价前文。",
+      "listening": "听评价词。"
+    },
+    {
+      "index": 9,
+      "start": 36.07,
+      "end": 37.09,
+      "text": "I know.",
+      "zh": "我知道。",
+      "phrase": "I know",
+      "meaning": "我同意；我知道",
+      "grammar": "表示认同。",
+      "listening": "认同语气。"
+    },
+    {
+      "index": 10,
+      "start": 37.51,
+      "end": 42.13,
+      "text": "But the anniversary is looming, and I'm still scrambling to find accommodation.",
+      "zh": "但周年纪念日临近了，我还在手忙脚乱地找住处。",
+      "phrase": "looming",
+      "meaning": "逼近",
+      "grammar": "but 转折，and 并列现在进行时。",
+      "listening": "听到 but 后抓 looming 和 scrambling to find accommodation。"
+    },
+    {
+      "index": 11,
+      "start": 42.81,
+      "end": 46.59,
+      "text": "Everything is either wildly expensive or already fully booked.",
+      "zh": "所有地方要么贵得离谱，要么已经被订满了。",
+      "phrase": "wildly expensive",
+      "meaning": "极其昂贵",
+      "grammar": "either...or... 二选一，两个形容词/分词描述房源状况。",
+      "listening": "抓住 either...or... 两边情况。"
+    },
+    {
+      "index": 12,
+      "start": 46.95,
+      "end": 48.99,
+      "text": "I'm starting to feel a bit frantic.",
+      "zh": "我开始感到有点抓狂。",
+      "phrase": "frantic",
+      "meaning": "抓狂的，慌乱",
+      "grammar": "start to feel 开始感到。",
+      "listening": "听见 frantic 确认心情。"
+    },
+    {
+      "index": 13,
+      "start": 49.49,
+      "end": 63.71,
+      "text": "Well, if you are going for a whole week, why don't you do a couple of nights in somewhere really glamorous, and then do the rest of the week a bit further up the coast, where the accommodation is cheaper, and that will offset the cost of the expensive place?",
+      "zh": "嗯，如果你要去整整一周，为什么不在某个很棒的地方住几晚，然后这一周剩下的时间住到海岸稍远一点、住宿更便宜的地方，这样就能抵消昂贵地方的花费。",
+      "phrase": "offset the cost",
+      "meaning": "抵消花费",
+      "grammar": "if 条件句 + 建议 why don't you... 后接并列的 do a couple of nights 和 do the rest of the week。where 引导定语从句修饰 coast 附近地方。",
+      "listening": "先抓 why don't you，再分两段：couple of nights glamorous，rest of week further up coast cheaper；注意 offset。"
+    },
+    {
+      "index": 14,
+      "start": 64.64,
+      "end": 66.07,
+      "text": "That might be a good plan.",
+      "zh": "那也许是个好计划。",
+      "phrase": "might be",
+      "meaning": "可能是",
+      "grammar": "might 表不确定。",
+      "listening": "听到 might be，不要当成完全肯定。"
+    },
+    {
+      "index": 15,
+      "start": 66.07,
+      "end": 70.89,
+      "text": "It's not too expensive to rent a car, so we could still drive into the city.",
+      "zh": "租车不太贵，所以我们仍可以开车进城。",
+      "phrase": "not too expensive",
+      "meaning": "不太贵",
+      "grammar": "it 作形式主语，真主语是 to rent a car；so 引出结果。",
+      "listening": "先听 not too expensive，再看 so 后 drive into the city。"
+    },
+    {
+      "index": 16,
+      "start": 71.75,
+      "end": 79.71,
+      "text": "Yes, there are lots of places outside the city that have pools and are all inclusive, so we wouldn't even need to pay for food or drinks.",
+      "zh": "是的，城外有很多地方有泳池而且全包，所以我们甚至不需要付餐饮费。",
+      "phrase": "all inclusive",
+      "meaning": "全包",
+      "grammar": "定语从句 that have pools and are all inclusive 修饰 places；so 引出结果。",
+      "listening": "抓 outside the city 和 all inclusive，注意 wouldn't need to pay。"
+    },
+    {
+      "index": 17,
+      "start": 80.43,
+      "end": 83.25,
+      "text": "I'll send a query now about the dates we're interested in.",
+      "zh": "我现在就发个询问，说明我们感兴趣的日期。",
+      "phrase": "send a query",
+      "meaning": "发询问",
+      "grammar": "一般将来时 will，about 引出询问内容。",
+      "listening": "抓 send a query 和 dates。"
+    },
+    {
+      "index": 18,
+      "start": 83.87,
+      "end": 84.97,
+      "text": "That sounds perfect.",
+      "zh": "那听起来完美。",
+      "phrase": "sounds perfect",
+      "meaning": "听起来完美",
+      "grammar": "评价。",
+      "listening": "肯定回应。"
+    },
+    {
+      "index": 19,
+      "start": 85.29,
+      "end": 88.39,
+      "text": "I'm sure that Jane will be absolutely thrilled to bits.",
+      "zh": "我相信简会高兴得不得了。",
+      "phrase": "thrilled to bits",
+      "meaning": "高兴极了",
+      "grammar": "be sure that 后接将来时；absolutely 强调程度。",
+      "listening": "抓 thrilled to bits，确认简会高兴。"
+    },
+    {
+      "index": 20,
+      "start": 88.97,
+      "end": 91.13,
+      "text": "I really do recommend visiting that cathedral.",
+      "zh": "我真的推荐参观那座大教堂。",
+      "phrase": "recommend doing",
+      "meaning": "推荐做",
+      "grammar": "do 强调 recommend；visiting 动名词作宾语。",
+      "listening": "抓 recommend visiting。"
+    },
+    {
+      "index": 21,
+      "start": 91.13,
+      "end": 98.39,
+      "text": "You can go all the way up to the top of it, but you need to go up a really steep spiral staircase to get there.",
+      "zh": "你可以一路爬到顶部，但你需要爬一段很陡的螺旋楼梯才能到那里。",
+      "phrase": "spiral staircase",
+      "meaning": "螺旋楼梯",
+      "grammar": "but 转折，need to do 需要做；to get there 表目的。",
+      "listening": "先听 can go all the way up，but 后注意 really steep spiral staircase。"
+    },
+    {
+      "index": 22,
+      "start": 99.29,
+      "end": 105.07,
+      "text": "Considering Jane is terrified of heights, I think if I tried to make her do that, I would come back divorced.",
+      "zh": "考虑到简恐高，我觉得如果我试图让她爬上去，我会离婚的。",
+      "phrase": "be terrified of",
+      "meaning": "非常害怕",
+      "grammar": "considering 引导原因；主句 I think 后接 if 条件虚拟语气；terrified of heights 固定搭配。",
+      "listening": "抓 terrified of heights，这是关键，后面的 divorced 是夸张。"
+    },
+    {
+      "index": 23,
+      "start": 105.83,
+      "end": 109.63,
+      "text": "Thanks for the help though; it was turning into a logistical nightmare.",
+      "zh": "不过还是谢谢你的帮助；这事本来都要变成后勤噩梦了。",
+      "phrase": "logistical nightmare",
+      "meaning": "后勤噩梦，指安排上极麻烦",
+      "grammar": "though 表转折；was turning into 过去进行时表示即将变成，强调此前状态。",
+      "listening": "抓 thanks for help 和 logistical nightmare。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 1,
+      "prompt": "What is the man planning to do?",
+      "answer": "A",
+      "listen": "四项都是出行安排。留意男士为什么去、妻子是否知情，以及他的假期是否已有着落。",
+      "evidence": [
+        2
+      ],
+      "clip": [
+        5.4,
+        17.15
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Celebrate his 10th wedding anniversary.",
+          "zh": "庆祝结婚十周年",
+          "reason": "十周年和庆祝旅行在同一句里连在一起。",
+          "tag": "原文概括",
+          "refs": [
+            2
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Celebrate his promotion in Barcelona.",
+          "zh": "庆祝升职",
+          "reason": "男士确实选了巴塞罗那，庆祝的事却是结婚十周年。晋升在原文中没有提及。",
+          "tag": "无中生有",
+          "refs": []
+        },
+        {
+          "key": "C",
+          "text": "Give his wife a pleasant surprise.",
+          "zh": "给妻子惊喜",
+          "reason": "他已和妻子约好出行；录音没有交代他准备给她惊喜。",
+          "tag": "无中生有",
+          "refs": [
+            2
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Ask for leave to visit Barcelona.",
+          "zh": "为去巴塞罗那请假",
+          "reason": "have annual leave to take 是“有年假可休”，申请休假没有被列入计划。",
+          "tag": "偷换概念",
+          "refs": [
+            2
+          ]
+        }
+      ],
+      "promptZh": "男士打算做什么？",
+      "marks": [
+        {
+          "index": 2,
+          "role": "answer",
+          "option": "A",
+          "quote": "my 10th wedding anniversary",
+          "reason": "明确男士要庆祝的事件。"
+        },
+        {
+          "index": 2,
+          "role": "answer",
+          "option": "A",
+          "quote": "celebrate somewhere warm",
+          "reason": "庆祝旅行的目的，选项保留庆祝。"
+        },
+        {
+          "index": 2,
+          "role": "trap",
+          "option": "C",
+          "quote": "I promised Jane",
+          "reason": "已经告诉妻子，不是惊喜。"
+        },
+        {
+          "index": 2,
+          "role": "trap",
+          "option": "D",
+          "quote": "annual leave to take",
+          "reason": "是有年假可休，不是申请请假。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问男士打算做什么。开头女士问他是不是午饭时间又工作，他否定后马上说明下周是结婚十周年，并提到已答应 Jane 预订一次城市短假。听到 10th wedding anniversary 和 book a city break，就知道核心是周年旅行，选 A。B 把庆祝对象换成升职；D 里的 leave 来自 annual leave to take，表示有年假可休，不是要请假。",
+          "refs": [
+            2,
+            3
+          ]
+        }
+      ],
+      "strategy": "题干问男士的计划。开头否定加班后，男士用 10th wedding anniversary 和 book a city break 说明目的。正确选项 A 概括为庆祝结婚十周年。B、D 分别产生晋升和请假，C 把已经和妻子说好的事当成惊喜。",
+      "pairs": [
+        {
+          "phrase": "my 10th wedding anniversary",
+          "equivalent": "10th wedding anniversary",
+          "note": "周年纪念原词复现。",
+          "index": 2
+        },
+        {
+          "phrase": "celebrate somewhere warm",
+          "equivalent": "Celebrate",
+          "note": "庆祝行为，具体地点概括为周年旅行。",
+          "index": 2
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "prompt": "Why is the man starting to feel a bit frantic?",
+      "answer": "A",
+      "listen": "都在猜他为什么着急。女士夸完城市后，留意男士用 but 转到哪件还没办妥的事。",
+      "evidence": [
+        11
+      ],
+      "clip": [
+        36.01,
+        49.01
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "He is unable to find some inexpensive accommodation.",
+          "zh": "找不到便宜住处",
+          "reason": "缺的是既有空房又付得起的住处。",
+          "tag": "同义改写",
+          "refs": [
+            11
+          ]
+        },
+        {
+          "key": "B",
+          "text": "There are few warm places to go at this time of the year.",
+          "zh": "找不到暖和的地方",
+          "reason": "想去暖和的地方是出行偏好，他已经选了巴塞罗那。",
+          "tag": "定位偏差",
+          "refs": [
+            2
+          ]
+        },
+        {
+          "key": "C",
+          "text": "There is so much for him to do before going on vacation.",
+          "zh": "度假前待办太多",
+          "reason": "他点出的是订房这一个难题，没有列出一大堆待办。",
+          "tag": "过度推断",
+          "refs": [
+            7
+          ]
+        },
+        {
+          "key": "D",
+          "text": "He is afraid Barcelona may not be so fabulous as expected.",
+          "zh": "担心巴塞罗那不够好",
+          "reason": "女士夸城市很棒，男士也表示认同。",
+          "tag": "反向干扰",
+          "refs": [
+            6
+          ]
+        }
+      ],
+      "promptZh": "男士为什么开始感到有点抓狂？",
+      "marks": [
+        {
+          "index": 11,
+          "role": "answer",
+          "option": "A",
+          "quote": "Everything is either wildly expensive or already fully booked",
+          "reason": "说明所有住处要么太贵要么已订满，导致找不到便宜住处。"
+        },
+        {
+          "index": 2,
+          "role": "trap",
+          "option": "B",
+          "quote": "somewhere warm",
+          "reason": "暖和只是期望的旅行地点，不是找不到住处的理由。"
+        },
+        {
+          "index": 7,
+          "role": "trap",
+          "option": "C",
+          "quote": "There's so much to do there",
+          "reason": "这是女士对巴塞罗那的赞美，不是男士待办事项。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问男士为什么开始感到抓狂。听到 but 转折，前面是赞美，后面说周年纪念临近，但仍在找住处。接着听到 Everything is either wildly expensive or already fully booked，这是直接原因：所有地方要么太贵要么订满，便宜住处难找，选 A。B 里 warm 只是他之前想去暖和的地方庆祝，不是当前问题。",
+          "refs": [
+            2,
+            10,
+            11
+          ]
+        }
+      ],
+      "strategy": "题干锁定 frantic。女士赞美后，男士用 but 转到住宿，然后给出 either...or... 的解释。正确选项 A 把昂贵或订满概括为找不到便宜住处。B 借用 warm，C 借用 so much to do，D 反向干扰。",
+      "pairs": [
+        {
+          "phrase": "wildly expensive or already fully booked",
+          "equivalent": "unable to find some inexpensive accommodation",
+          "note": "昂贵或订满意味着没有便宜住处。",
+          "index": 11
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "prompt": "What does the woman suggest the man do?",
+      "answer": "B",
+      "listen": "A、C 都有省钱的细节；B、D 都在说住哪里。把女士给的建议和之后谈的具体安排分开记。",
+      "evidence": [
+        13
+      ],
+      "clip": [
+        46.94,
+        63.73
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Rent a car to drive into the city and scenic spots so as to save the expenses on transportation.",
+          "zh": "租车省交通费",
+          "reason": "租车是男士接受建议后想到的进城方式。",
+          "tag": "主体偷换",
+          "refs": [
+            15
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Spend a couple of nights in a glamorous hotel and the rest of the week in inexpensive places.",
+          "zh": "贵的住几晚，再换便宜住处",
+          "reason": "贵几晚、便宜几晚的组合正好能抵消部分花费。",
+          "tag": "原文概括",
+          "refs": [
+            13
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Find all-inclusive accommodation to eliminate the need to pay for food and drinks.",
+          "zh": "订含餐饮的住宿",
+          "reason": "包餐饮是后面补充的住宿优点，漏掉了女士分两处住的建议。",
+          "tag": "遗漏核心",
+          "refs": [
+            16
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Stay in a hotel away from the coast where the accommodation is less expensive.",
+          "zh": "搬到远离海岸的酒店",
+          "reason": "further up the coast 是继续沿海岸走，D 把位置改成了远离海岸。",
+          "tag": "地点偷换",
+          "refs": [
+            13
+          ]
+        }
+      ],
+      "promptZh": "女士建议男士做什么？",
+      "marks": [
+        {
+          "index": 13,
+          "role": "answer",
+          "option": "B",
+          "quote": "a couple of nights in somewhere really glamorous",
+          "reason": "对应“在好地方住几晚”。"
+        },
+        {
+          "index": 13,
+          "role": "answer",
+          "option": "B",
+          "quote": "the rest of the week a bit further up the coast, where the accommodation is cheaper",
+          "reason": "对应“其余时间住便宜地方，并以差价抵消”。"
+        },
+        {
+          "index": 15,
+          "role": "trap",
+          "option": "A",
+          "quote": "rent a car",
+          "reason": "租车是男士的补充，不是女士建议。"
+        },
+        {
+          "index": 16,
+          "role": "trap",
+          "option": "C",
+          "quote": "all inclusive",
+          "reason": "全包是男士提到的好处，不是女士建议。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问女士建议男士做什么。听到 why don't you 后，注意她提两个住宿阶段：couple of nights in somewhere really glamorous，然后 rest of week further up coast，accommodation cheaper，用便宜的抵消贵的。选 B。后来男士说租车，女士接 all inclusive 等，都不是女士建议，是后续补充，所以 A、C 排除。",
+          "refs": [
+            13,
+            15,
+            16
+          ]
+        }
+      ],
+      "strategy": "题干锁定 woman suggest。女士用 why don't you 给出分两处住的方案，用 cheaper 抵消昂贵花费。正确选项 B 概括为住几晚豪华旅馆，其余时间住便宜地方。A 租车、C 全包都是后续补充，不是女士建议。",
+      "pairs": [
+        {
+          "phrase": "a couple of nights",
+          "equivalent": "a couple of nights",
+          "note": "原词复现。",
+          "index": 13
+        },
+        {
+          "phrase": "somewhere really glamorous",
+          "equivalent": "a glamorous hotel",
+          "note": "原文“很棒的地方”在选项中写作“豪华酒店”。",
+          "index": 13
+        },
+        {
+          "phrase": "the rest of the week",
+          "equivalent": "the rest of the week",
+          "note": "原词复现。",
+          "index": 13
+        },
+        {
+          "phrase": "where the accommodation is cheaper",
+          "equivalent": "inexpensive places",
+          "note": "住宿更便宜对应便宜住处。",
+          "index": 13
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "prompt": "What does the man say about his wife Jane?",
+      "answer": "D",
+      "listen": "留意哪些评价出自同事，哪些是丈夫对 Jane 的描述。",
+      "evidence": [
+        22
+      ],
+      "clip": [
+        91.06,
+        105.09
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "She is sure to like the cathedral.",
+          "zh": "妻子会喜欢大教堂",
+          "reason": "建议参观教堂的是同事，丈夫反而担心登高会吓到 Jane。",
+          "tag": "主体偷换",
+          "refs": [
+            20
+          ]
+        },
+        {
+          "key": "B",
+          "text": "She is a romantic at heart.",
+          "zh": "妻子很浪漫",
+          "reason": "同事用 romantic 形容旅行安排，没有评价 Jane 的性格。",
+          "tag": "主体偷换",
+          "refs": [
+            4
+          ]
+        },
+        {
+          "key": "C",
+          "text": "She is no good at logistics.",
+          "zh": "妻子不擅长安排行程",
+          "reason": "logistical nightmare 是丈夫形容自己安排旅行的困难。",
+          "tag": "主语偷换",
+          "refs": [
+            23
+          ]
+        },
+        {
+          "key": "D",
+          "text": "She is scared of heights.",
+          "zh": "妻子恐高",
+          "reason": "丈夫明说她恐高，后面拿离婚开玩笑只是强调害怕的程度。",
+          "tag": "同义改写",
+          "refs": [
+            22
+          ]
+        }
+      ],
+      "promptZh": "男士说他的妻子简怎样？",
+      "marks": [
+        {
+          "index": 22,
+          "role": "answer",
+          "option": "D",
+          "quote": "Jane is terrified of heights",
+          "reason": "直接说明妻子恐高。"
+        },
+        {
+          "index": 20,
+          "role": "trap",
+          "option": "A",
+          "quote": "recommend visiting that cathedral",
+          "reason": "推荐教堂的是女士，不是丈夫说简喜欢。"
+        },
+        {
+          "index": 4,
+          "role": "trap",
+          "option": "B",
+          "quote": "so romantic",
+          "reason": "这是女士对男士旅行安排的评价，与妻子性格无关。"
+        },
+        {
+          "index": 23,
+          "role": "trap",
+          "option": "C",
+          "quote": "logistical nightmare",
+          "reason": "这是男士形容自己安排旅行的困难，不是评价简。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问男士说自己的妻子 Jane 怎么样。女士推荐教堂，说可以登顶但要爬陡峭螺旋楼梯。男士说 Considering Jane is terrified of heights，如果让她做会离婚。直接选 D。之前 romantic 是女士形容旅行，不是简；logistical nightmare 是男士说安排旅行困难，不是简不擅长。",
+          "refs": [
+            20,
+            21,
+            22,
+            23
+          ]
+        }
+      ],
+      "strategy": "题干问男士对 Jane 的描述。结尾女士提到教堂塔顶，男士用 Considering 引出 Jane 的恐高，并用离婚开玩笑强调。正确选项 D 用 scared of heights 同义替换 terrified of heights。A、B、C 都偷换了说话人或主语。",
+      "pairs": [
+        {
+          "phrase": "terrified of heights",
+          "equivalent": "scared of heights",
+          "note": "同义表达。",
+          "index": 22
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "这段对话发生在午休时间。男士弗兰克并没有加班，而是在给即将到来的结婚十周年订旅行，目的地是巴塞罗那。女士很喜欢这座城市，但男士真正发愁的是住宿：要么太贵，要么订满。女士建议他在很棒的地方住几晚，其余时间住到海岸更远处，用便宜住处抵消昂贵花费。男士觉得可行，还想到租车进城。最后女士推荐参观大教堂，男士却担心妻子简恐高，不敢让她登顶。结尾他感谢女士，说安排原本快变成一场噩梦。",
+      "refs": [
+        0,
+        2,
+        10,
+        11,
+        13,
+        15,
+        16,
+        20,
+        22,
+        23
+      ]
+    }
+  ]
+}

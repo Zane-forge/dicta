@@ -1,0 +1,978 @@
+{
+  "edition": "2024 年 12 月六级 · 第 2 套",
+  "sectionName": "Section A · Conversation 2",
+  "titleEn": "Beef and Car Wash Business Projects",
+  "titleZh": "牛肉与洗车：期末商业项目选题",
+  "summary": "对话双方交流各自的期末商业项目想法。一人计划做国内牛肉市场的养牛场案例研究，并解释牛肉消费增长、进口成本高、国内养牛有潜力。另一人计划做大型自助洗车，面向大城市高端顾客，通过设备和服务赚取溢价。",
+  "structure": [
+    {
+      "label": "询问与谦让",
+      "detail": "两人互相确认已选好期末项目，并让对方先说",
+      "start": 23,
+      "end": 28
+    },
+    {
+      "label": "第一个项目：牛肉案例研究",
+      "detail": "一人提出做牛肉案例研究，另一人称赞并询问来源",
+      "start": 29,
+      "end": 36
+    },
+    {
+      "label": "牛肉项目的理由",
+      "detail": "牛肉消费增长、进口费用高、国内养牛有潜力",
+      "start": 37,
+      "end": 45
+    },
+    {
+      "label": "赞同与转场",
+      "detail": "另一人鼓励认真研究，并让对方介绍自己的选题",
+      "start": 46,
+      "end": 51
+    },
+    {
+      "label": "第二个项目：洗车",
+      "detail": "另一人提出洗车方案，对方评价市场广阔",
+      "start": 52,
+      "end": 57
+    },
+    {
+      "label": "洗车方案的具体定位",
+      "detail": "大型自助洗车，面向大城市高端客户，靠设备和服务赚取溢价",
+      "start": 58,
+      "end": 61
+    }
+  ],
+  "difficulty": "对话信息密集，两个项目切换较快，牛肉消费和洗车市场都出现多个数据或限定。注意听 but、so、why not 等逻辑词，以及评价语 makes perfect sense、vast and continual market 分别指向哪个方案。还要区分提议者与附和者，避免把两人的观点混在一起。",
+  "id": "cet6y202412-t2s1-q5-8",
+  "groupId": "cet6y202412-t2-p1-q1-8",
+  "section": "t2s1",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/2024-12-2.json",
+  "title": "Conversation 2 · Questions 5–8",
+  "audio": "cet6y202412/audio/cet6y202412-t2-p1.mp3",
+  "passageAudio": {
+    "start": 195.09,
+    "end": 395.8
+  },
+  "sentences": [
+    {
+      "index": 23,
+      "start": 197.78,
+      "end": 202.04,
+      "text": "Have you decided yet what your end-of-semester business project will be on?",
+      "zh": "你决定好期末商业项目要做什么了吗？",
+      "phrase": "end-of-semester business project",
+      "meaning": "期末商业项目",
+      "grammar": "Have you decided 是现在完成时，yet 用于疑问句。what 引导的名词性从句作 decided 的宾语。",
+      "listening": "先听到 Have you decided，再抓住 end-of-semester business project，确认问的是项目选题。"
+    },
+    {
+      "index": 24,
+      "start": 202.34,
+      "end": 202.64,
+      "text": "Yes.",
+      "zh": "决定了。",
+      "phrase": "Yes",
+      "meaning": "是的",
+      "grammar": "单字答语，肯定回答。",
+      "listening": "简短的肯定回答，接着可能反问对方。"
+    },
+    {
+      "index": 25,
+      "start": 203.02,
+      "end": 203.64,
+      "text": "How about you?",
+      "zh": "你呢？",
+      "phrase": "How about",
+      "meaning": "……怎么样",
+      "grammar": "口语省略式，承接上文省略了 decided what your project will be on。",
+      "listening": "听到 How about you 时，知道对方在反问同一问题。"
+    },
+    {
+      "index": 26,
+      "start": 204.88,
+      "end": 205.36,
+      "text": "Yes.",
+      "zh": "我也决定了。",
+      "phrase": "Yes",
+      "meaning": "是的",
+      "grammar": "又一个单字肯定回答，说明双方都已确定选题。",
+      "listening": "第二个 Yes，确认两人都已决定。"
+    },
+    {
+      "index": 27,
+      "start": 205.82,
+      "end": 206.2,
+      "text": "Go on.",
+      "zh": "继续说。",
+      "phrase": "Go on",
+      "meaning": "继续",
+      "grammar": "祈使句，表示让对方接着说。",
+      "listening": "听到 Go on 说明刚才的话可能只说了一半或没展开。"
+    },
+    {
+      "index": 28,
+      "start": 206.64,
+      "end": 207.4,
+      "text": "You go first.",
+      "zh": "你先来。",
+      "phrase": "go first",
+      "meaning": "先做；先说",
+      "grammar": "祈使句，you 作主语强调对方先。",
+      "listening": "抓住 go first，确定谁先介绍。"
+    },
+    {
+      "index": 29,
+      "start": 208.1,
+      "end": 209.6,
+      "text": "I am going to do it about beef.",
+      "zh": "我打算做关于牛肉的（项目）。",
+      "phrase": "be going to do",
+      "meaning": "打算做",
+      "grammar": "be going to 表示计划。it 指代上文的 end-of-semester business project。",
+      "listening": "听到 beef 知道她的选题方向。"
+    },
+    {
+      "index": 30,
+      "start": 210.58,
+      "end": 210.76,
+      "text": "Beef?",
+      "zh": "牛肉？",
+      "phrase": "Beef",
+      "meaning": "牛肉",
+      "grammar": "单个名词用升调表达惊讶或确认。",
+      "listening": "升调表示不敢相信或确认。"
+    },
+    {
+      "index": 31,
+      "start": 211.3,
+      "end": 212.24,
+      "text": "Yeah, beef.",
+      "zh": "对，牛肉。",
+      "phrase": "Yeah",
+      "meaning": "是的",
+      "grammar": "确认对方的重复，beef 再次出现。",
+      "listening": "再次确认。"
+    },
+    {
+      "index": 32,
+      "start": 212.84,
+      "end": 218.84,
+      "text": "I'm going to design a business case study for a cow farm that supplies beef for the domestic market.",
+      "zh": "我打算为一个供应国内市场的养牛场设计一个商业案例研究。",
+      "phrase": "business case study",
+      "meaning": "商业案例研究",
+      "grammar": "that supplies beef for the domestic market 是定语从句修饰 cow farm，说明养牛场的用途。",
+      "listening": "听完 design a business case study 后，注意 for a cow farm 和 domestic market。"
+    },
+    {
+      "index": 33,
+      "start": 218.84,
+      "end": 221.98,
+      "text": "Well, that sounds very interesting and original.",
+      "zh": "嗯，这听起来非常有趣且新颖。",
+      "phrase": "sounds very interesting and original",
+      "meaning": "听起来非常有趣和新颖",
+      "grammar": "that 指代上句的牛肉案例研究想法。",
+      "listening": "抓住 interesting 和 original 两个褒义词，表示认可。"
+    },
+    {
+      "index": 34,
+      "start": 223.06,
+      "end": 224.7,
+      "text": "Wherever did you get that idea?",
+      "zh": "你到底从哪儿得到这个想法的？",
+      "phrase": "Wherever did you get",
+      "meaning": "你到底从哪里得到",
+      "grammar": "wherever 用来加强疑问语气，did 提前构成疑问句。",
+      "listening": "听清 Wherever did you get，注意这是在询问出处。"
+    },
+    {
+      "index": 35,
+      "start": 225.18,
+      "end": 225.78,
+      "text": "I don't know.",
+      "zh": "我不知道。",
+      "phrase": "I don't know",
+      "meaning": "我不知道",
+      "grammar": "简单否定句。",
+      "listening": "简短回答，说明没有明确出处。"
+    },
+    {
+      "index": 36,
+      "start": 225.94,
+      "end": 227.44,
+      "text": "It just came to me, I guess.",
+      "zh": "我想就是突然想到的。",
+      "phrase": "came to me",
+      "meaning": "（想法）突然出现在我脑中",
+      "grammar": "It 指代 the idea，came to me 表示偶然想到，I guess 表不确定。",
+      "listening": "听到 came to me 和 I guess，说明想法来得偶然。"
+    },
+    {
+      "index": 37,
+      "start": 228.1,
+      "end": 229.04,
+      "text": "But think about it.",
+      "zh": "但是想想看。",
+      "phrase": "think about it",
+      "meaning": "考虑一下",
+      "grammar": "祈使句，引出后面解释的理由。",
+      "listening": "听到 But think about it，预示接下来会是论证。"
+    },
+    {
+      "index": 38,
+      "start": 229.7,
+      "end": 233.3,
+      "text": "Beef consumption has been rising strongly over the past 20 years.",
+      "zh": "过去20年间牛肉消费量一直在强劲增长。",
+      "phrase": "Beef consumption",
+      "meaning": "牛肉消费量",
+      "grammar": "现在完成进行时 has been rising 强调从过去持续到现在的增长。",
+      "listening": "抓住 Beef consumption 和 rising，注意时间范围 over the past 20 years。"
+    },
+    {
+      "index": 39,
+      "start": 233.72,
+      "end": 240.5,
+      "text": "As the economy continues to grow, consumer demand is expected to continue to increase for the foreseeable future.",
+      "zh": "随着经济持续增长，消费者需求预计在可预见的未来还会继续增加。",
+      "phrase": "is expected to",
+      "meaning": "预计会",
+      "grammar": "As 引导时间/原因状语从句，主句用被动语态 is expected to continue。",
+      "listening": "先听 As the economy continues to grow，再跟 consumer demand 和 increase。"
+    },
+    {
+      "index": 40,
+      "start": 241.28,
+      "end": 246.0,
+      "text": "And currently, most of the beef is imported, which brings with it added fees.",
+      "zh": "而且目前大部分牛肉靠进口，这带来了额外费用。",
+      "phrase": "added fees",
+      "meaning": "附加费用",
+      "grammar": "which 引导非限制性定语从句，指代前面整句内容。",
+      "listening": "听到 most of the beef is imported，跟住 added fees。"
+    },
+    {
+      "index": 41,
+      "start": 247.33,
+      "end": 249.16,
+      "text": "So why not raise cattle here?",
+      "zh": "那为什么不在这里养牛呢？",
+      "phrase": "why not raise cattle here",
+      "meaning": "为什么不在这里养牛",
+      "grammar": "Why not 加动词原形表示提出建议。",
+      "listening": "注意 Why not 开头的提议语气。"
+    },
+    {
+      "index": 42,
+      "start": 249.1,
+      "end": 250.2,
+      "text": "Of course.",
+      "zh": "当然。",
+      "phrase": "Of course",
+      "meaning": "当然",
+      "grammar": "表同意的简略答语。",
+      "listening": "简短的赞成，预示后面还有补充。"
+    },
+    {
+      "index": 43,
+      "start": 250.86,
+      "end": 252.02,
+      "text": "Makes perfect sense.",
+      "zh": "完全说得通。",
+      "phrase": "Makes perfect sense",
+      "meaning": "非常有道理",
+      "grammar": "省略了主语 It，口语中常见。",
+      "listening": "抓 makes perfect sense，这是直接赞同前一句的提议。"
+    },
+    {
+      "index": 44,
+      "start": 252.46,
+      "end": 254.36,
+      "text": "There's plenty of land out west.",
+      "zh": "西部有大量土地。",
+      "phrase": "plenty of land",
+      "meaning": "大量的土地",
+      "grammar": "There's plenty of 后接不可数名词 land。",
+      "listening": "听清 plenty of land 和 out west。"
+    },
+    {
+      "index": 45,
+      "start": 254.8,
+      "end": 259.36,
+      "text": "So, if done right, it should be very profitable to raise our own cattle.",
+      "zh": "所以，如果做得好，自己养牛应该会非常赚钱。",
+      "phrase": "if done right",
+      "meaning": "如果做得正确",
+      "grammar": "if done right 是省略主语和 be 的被动结构，it 是形式主语指 raise our own cattle。",
+      "listening": "听到 So, if done right，再抓 profitable，表示结论。"
+    },
+    {
+      "index": 46,
+      "start": 260.16,
+      "end": 260.54,
+      "text": "Exactly.",
+      "zh": "完全正确。",
+      "phrase": "Exactly",
+      "meaning": "正是如此",
+      "grammar": "副词单独成句，表示强烈同意。",
+      "listening": "简短的 Exactly 表示对上一段总结的认可。"
+    },
+    {
+      "index": 47,
+      "start": 261.92,
+      "end": 264.38,
+      "text": "Seriously, that sounds like a great idea.",
+      "zh": "说真的，这听起来是个好主意。",
+      "phrase": "Seriously",
+      "meaning": "说真的",
+      "grammar": "Seriously 表强调，that 指代养牛的提议。",
+      "listening": "先听 Seriously 表示认真的语气，再听 great idea。"
+    },
+    {
+      "index": 48,
+      "start": 264.94,
+      "end": 268.34,
+      "text": "You should genuinely look into it once we get our degrees.",
+      "zh": "等我们拿到学位后，你真的应该认真研究一下这个。",
+      "phrase": "look into it",
+      "meaning": "调查研究",
+      "grammar": "once 引导时间状语从句，genuinely 加强语气。",
+      "listening": "抓 You should genuinely look into it，注意 once we get our degrees。"
+    },
+    {
+      "index": 49,
+      "start": 268.92,
+      "end": 269.3,
+      "text": "Thanks.",
+      "zh": "谢谢。",
+      "phrase": "Thanks",
+      "meaning": "谢谢",
+      "grammar": "礼貌回应。",
+      "listening": "简短的感谢。"
+    },
+    {
+      "index": 50,
+      "start": 269.84,
+      "end": 271.06,
+      "text": "So, your turn now.",
+      "zh": "那么，现在轮到你了。",
+      "phrase": "your turn",
+      "meaning": "轮到你了",
+      "grammar": "省略句，含义是 it's your turn now。",
+      "listening": "听到 So, your turn now，话题转换到另一人。"
+    },
+    {
+      "index": 51,
+      "start": 271.46,
+      "end": 273.16,
+      "text": "What are you doing your case study on?",
+      "zh": "你的案例研究是做什么的？",
+      "phrase": "case study",
+      "meaning": "案例研究",
+      "grammar": "What are you doing... on? 介词 on 后置，询问选题。",
+      "listening": "听清 What are you doing your case study on，等待对方说主题。"
+    },
+    {
+      "index": 52,
+      "start": 273.1,
+      "end": 280.18,
+      "text": "I was thinking about a car wash, but it now seems like such a boring notion after hearing your brilliant idea.",
+      "zh": "我本来想的是洗车，但听了你的好点子之后，我的想法现在似乎太平淡了。",
+      "phrase": "boring notion",
+      "meaning": "无聊的想法",
+      "grammar": "was thinking 表示原本的想法，but 转折，after hearing 时间状语。",
+      "listening": "先抓住 I was thinking about a car wash，but 转折说明他对自己想法不自信。"
+    },
+    {
+      "index": 53,
+      "start": 280.78,
+      "end": 281.12,
+      "text": "That's cool.",
+      "zh": "那挺酷的。",
+      "phrase": "That's cool",
+      "meaning": "那很不错",
+      "grammar": "短句，表示认同。",
+      "listening": "简短的肯定，鼓励对方说下去。"
+    },
+    {
+      "index": 54,
+      "start": 281.36,
+      "end": 282.4,
+      "text": "I could see that working.",
+      "zh": "我觉得那能行。",
+      "phrase": "see that working",
+      "meaning": "认为可行",
+      "grammar": "see sth doing 表示预见某事发生。",
+      "listening": "抓 I could see that working，表示支持。"
+    },
+    {
+      "index": 55,
+      "start": 282.94,
+      "end": 288.08,
+      "text": "After all, there's plenty of cars about and those aren't going away any time soon.",
+      "zh": "毕竟周围有很多车，而且这些车短期内不会消失。",
+      "phrase": "After all",
+      "meaning": "毕竟",
+      "grammar": "there's plenty of cars 是口语中 there's 接复数名词。",
+      "listening": "听 After all 引出理由，plenty of cars 和 aren't going away。"
+    },
+    {
+      "index": 56,
+      "start": 288.66,
+      "end": 292.44,
+      "text": "While many people don't care how their car looks, many other people do.",
+      "zh": "虽然很多人不在意车的外观，但也有很多人很在意。",
+      "phrase": "While",
+      "meaning": "虽然",
+      "grammar": "while 引导让步状语从句表示对比，do 替代 care。",
+      "listening": "先听 While 表示对比，注意 many people don't care 和 many others do。"
+    },
+    {
+      "index": 57,
+      "start": 292.82,
+      "end": 295.64,
+      "text": "You got yourself a vast and continual market.",
+      "zh": "你拥有一个广阔而持续的市场。",
+      "phrase": "vast and continual",
+      "meaning": "广阔而持续的",
+      "grammar": "You got yourself 是口语表达，相当于 you have。",
+      "listening": "抓 vast and continual market，这是对洗车市场的评价。"
+    },
+    {
+      "index": 58,
+      "start": 296.8,
+      "end": 297.18,
+      "text": "Right.",
+      "zh": "对。",
+      "phrase": "Right",
+      "meaning": "对",
+      "grammar": "简短的同意。",
+      "listening": "简短回应，准备补充细节。"
+    },
+    {
+      "index": 59,
+      "start": 297.18,
+      "end": 305.58,
+      "text": "So the idea is a large self-cleaning car wash, but I mean really big and well-outfitted like they have in America.",
+      "zh": "所以这个想法是做一个大型自助洗车场，但我的意思是像美国那样真正大型、设备精良的。",
+      "phrase": "self-cleaning car wash",
+      "meaning": "自助洗车场",
+      "grammar": "but I mean 用于进一步解释，like they have in America 作方式状语。",
+      "listening": "听清 self-cleaning car wash 和 really big and well-outfitted。"
+    },
+    {
+      "index": 60,
+      "start": 306.22,
+      "end": 310.64,
+      "text": "I was thinking of having it cater to high-end consumers in large cities.",
+      "zh": "我本来想让它面向大城市的high-end消费者。",
+      "phrase": "cater to",
+      "meaning": "面向、迎合",
+      "grammar": "I was thinking of having it 中 it 指洗车场，cater to 后接目标客户。",
+      "listening": "抓 cater to high-end consumers 和 large cities。"
+    },
+    {
+      "index": 61,
+      "start": 311.24,
+      "end": 318.22,
+      "text": "It could charge a profitable markup by offering just a bit more technical equipment and professional service than competitors.",
+      "zh": "它可以通过提供比竞争对手稍多一点的技术设备和专业服务来收取可观的加价。",
+      "phrase": "profitable markup",
+      "meaning": "可观的加价",
+      "grammar": "by offering... 表示方式，than competitors 是比较对象。",
+      "listening": "听清 charge a profitable markup 和 technical equipment, professional service。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 5,
+      "prompt": "What are the speakers mainly talking about in the conversation?",
+      "answer": "D",
+      "listen": "两人轮流报想法。先听他们为什么交流，再观察两人报的是不同主题，还是不同研究手段。",
+      "evidence": [
+        52
+      ],
+      "clip": [
+        197.77,
+        280.18
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Their decision on investigating beef consumption.",
+          "zh": "决定调查牛肉消费",
+          "tag": "以偏概全",
+          "reason": "对话不是只围绕牛肉，也不是调查决策，而是介绍两个不同项目。",
+          "refs": [
+            29,
+            32
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Their original ideas about the domestic market.",
+          "zh": "国内市场的创意",
+          "tag": "以偏概全",
+          "reason": "国内牛肉市场只是第一个项目的背景，不是全篇话题。",
+          "refs": [
+            32
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Their different approaches to a case study.",
+          "zh": "案例研究的方法差异",
+          "tag": "混淆概念",
+          "reason": "两人都提到 case study，但对话比较的是选题内容，不是研究方法。",
+          "refs": [
+            32,
+            52
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Their end-of-semester business projects.",
+          "zh": "期末商业项目选题",
+          "tag": "原文概括",
+          "reason": "开头询问、两人轮流介绍自己的项目想法，都在围绕期末商业项目。",
+          "refs": [
+            23,
+            29,
+            52
+          ]
+        }
+      ],
+      "promptZh": "两人在对话中主要在讨论什么？",
+      "marks": [
+        {
+          "index": 23,
+          "role": "support",
+          "option": "D",
+          "quote": "end-of-semester business project",
+          "reason": "开头点明谈论的主题是期末商业项目。"
+        },
+        {
+          "index": 29,
+          "role": "support",
+          "option": "D",
+          "quote": "I am going to do it about beef",
+          "reason": "一方介绍自己的项目选题。"
+        },
+        {
+          "index": 52,
+          "role": "answer",
+          "option": "D",
+          "quote": "I was thinking about a car wash",
+          "reason": "另一方介绍自己的项目想法，证明对话围绕两人的项目展开。"
+        },
+        {
+          "index": 32,
+          "role": "trap",
+          "option": "B",
+          "quote": "domestic market",
+          "reason": "国内市场只是牛肉方案的一部分，不能概括全篇。"
+        },
+        {
+          "index": 32,
+          "role": "trap",
+          "option": "A",
+          "quote": "case study",
+          "reason": "这是作业形式，不是话题核心。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "对话一开始就问 Have you decided yet what your end-of-semester business project will be on? 直接点明话题。接着一人说做牛肉案例研究，另一人原本想做洗车，并说听了对方好主意后觉得自己的无聊。两人轮流介绍的就是各自的期末 business project 选题，所以选 D。A 和 B 都只抓了牛肉和国内市场，是第一个项目的一部分；C 的 approaches 在原文没有比较。",
+          "refs": [
+            23,
+            29,
+            52
+          ]
+        }
+      ],
+      "strategy": "主旨题的开头问句和双方轮流介绍项目。听第一句 Have you decided... business project 就知道贯穿话题。之后一人说牛肉案例研究，另一人最初想洗车，两人讨论自己的项目想法。听到 beef 或 car wash 只是个别例子，case study 是作业形式，不是方法对比。",
+      "pairs": []
+    },
+    {
+      "number": 6,
+      "prompt": "What does the man say makes perfect sense?",
+      "answer": "C",
+      "listen": "先听牛肉主要从哪里来，再留意男生的赞同紧接在哪个提议后。",
+      "evidence": [
+        43
+      ],
+      "clip": [
+        246.48,
+        259.38
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Expanding farmland out west.",
+          "zh": "扩大西部农地",
+          "tag": "过度推断",
+          "reason": "原文说西部有大量土地，是养牛的支持条件，并没有提出扩大农地。",
+          "refs": [
+            44
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Importing most of the beef.",
+          "zh": "进口大部分牛肉",
+          "tag": "反向干扰",
+          "reason": "大部分靠进口是目前的问题，男生赞同的是改变这一现状。",
+          "refs": [
+            40
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Raising cattle domestically.",
+          "zh": "在国内养牛",
+          "tag": "同义转述",
+          "reason": "男生说 makes perfect sense 直接回应前面 why not raise cattle here 的提议。",
+          "refs": [
+            41,
+            43,
+            44,
+            45
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Continuing to boost economic growth.",
+          "zh": "继续推动经济增长",
+          "tag": "无关干扰",
+          "reason": "经济增长是用来解释牛肉需求上升的背景，不是男生赞同的建议。",
+          "refs": [
+            39
+          ]
+        }
+      ],
+      "promptZh": "男士觉得什么很有道理？",
+      "marks": [
+        {
+          "index": 41,
+          "role": "support",
+          "option": "C",
+          "quote": "why not raise cattle here",
+          "reason": "这正是国内养牛的提议。"
+        },
+        {
+          "index": 43,
+          "role": "answer",
+          "option": "C",
+          "quote": "Makes perfect sense.",
+          "reason": "男生直接赞同前一句的养牛提议。"
+        },
+        {
+          "index": 40,
+          "role": "trap",
+          "option": "B",
+          "quote": "most of the beef is imported",
+          "reason": "进口是现状，不是被赞同的内容。"
+        },
+        {
+          "index": 44,
+          "role": "trap",
+          "option": "A",
+          "quote": "plenty of land out west",
+          "reason": "土地多是支持条件，选项却改成扩大农地。"
+        },
+        {
+          "index": 39,
+          "role": "trap",
+          "option": "D",
+          "quote": "is expected to continue to increase",
+          "reason": "需求增长只是背景，不是提议。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "先听到男生说 Makes perfect sense，这是对前一句建议的直接赞同。往前听女生提议 So why not raise cattle here? 前面又解释了牛肉消费增长、进口费用高、西部土地多，所以男生赞同的是在国内养牛。B 把进口牛肉说成建议，A 把土地多偷换成扩大农地，D 只是经济背景。听的时候要把 makes perfect sense 和紧跟的 that 回指内容对应起来。",
+          "refs": [
+            41,
+            43,
+            44,
+            45
+          ]
+        }
+      ],
+      "strategy": "题目问男生觉得什么 makes perfect sense。听到 makes perfect sense 时，要向上找被赞同的具体建议。前一句是 Why not raise cattle here，再往前还给出了进口费用高、西部土地多等理由，因此 C 是国内养牛。A 把 land 篡改为扩大农地，B 把现状说成建议，D 只是背景信息。",
+      "pairs": [
+        {
+          "phrase": "raise cattle here",
+          "equivalent": "Raising cattle domestically",
+          "note": "同义转述：在国内养牛。",
+          "index": 41
+        },
+        {
+          "phrase": "Makes perfect sense",
+          "equivalent": "makes perfect sense",
+          "note": "题干原词复现，定位赞同句。",
+          "index": 43
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "prompt": "What business does the woman say has a vast and continual market?",
+      "answer": "D",
+      "listen": "话题中途从牛肉切到洗车。听到 market 时先找此刻两人在评价谁的主意。",
+      "evidence": [
+        57
+      ],
+      "clip": [
+        271.4,
+        295.64
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Technical equipment.",
+          "zh": "技术设备",
+          "tag": "细节干扰",
+          "reason": "技术设备是后来洗车场的服务配置，不是生意本身。",
+          "refs": [
+            61
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Business consultancy.",
+          "zh": "商业咨询",
+          "tag": "无中生有",
+          "reason": "business project 指课程作业，对话没有任何咨询公司构想。",
+          "refs": []
+        },
+        {
+          "key": "C",
+          "text": "Beef.",
+          "zh": "牛肉",
+          "tag": "对象错误",
+          "reason": "牛肉需求虽然增长，但 vast and continual 是评价洗车方案。",
+          "refs": [
+            38
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Carwashing.",
+          "zh": "洗车业",
+          "tag": "原文概括",
+          "reason": "车多、很多人在意外观，因此女士认为洗车有广阔持续的市场。",
+          "refs": [
+            52,
+            55,
+            56,
+            57
+          ]
+        }
+      ],
+      "promptZh": "女士说哪种生意拥有广阔而持续的市场？",
+      "marks": [
+        {
+          "index": 57,
+          "role": "answer",
+          "option": "D",
+          "quote": "vast and continual market",
+          "reason": "这是女士对洗车方案市场前景的评价。"
+        },
+        {
+          "index": 52,
+          "role": "support",
+          "option": "D",
+          "quote": "a car wash",
+          "reason": "评价对象是洗车方案。"
+        },
+        {
+          "index": 55,
+          "role": "support",
+          "option": "D",
+          "quote": "plenty of cars about",
+          "reason": "车多支撑市场广阔。"
+        },
+        {
+          "index": 56,
+          "role": "support",
+          "option": "D",
+          "quote": "many other people do",
+          "reason": "很多人在意车外观，说明存在需求。"
+        },
+        {
+          "index": 38,
+          "role": "trap",
+          "option": "C",
+          "quote": "Beef consumption has been rising strongly",
+          "reason": "牛肉需求也在上升，但不是本句所指市场。"
+        },
+        {
+          "index": 61,
+          "role": "trap",
+          "option": "A",
+          "quote": "technical equipment",
+          "reason": "技术设备只是服务内容，不是生意本身。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "女士说 You got yourself a vast and continual market 是在评价男生提出的洗车方案。往前听到男生说 I was thinking about a car wash，女士还说 there's plenty of cars、many other people do care about their car looks，这些都在说车多、有需求，所以市场广阔。牛肉消费虽然也增长，但与本句无关。选 D。",
+          "refs": [
+            52,
+            55,
+            56,
+            57
+          ]
+        }
+      ],
+      "strategy": "听到 vast and continual market 时，确定它修饰什么。往前听 car wash、plenty of cars、many people care how their car looks，可以判断这句评价的是洗车业，而不是牛肉。A 的技术设备是后续细节，B 无中生有。",
+      "pairs": [
+        {
+          "phrase": "vast and continual market",
+          "equivalent": "a vast and continual market",
+          "note": "题干原词复现。",
+          "index": 57
+        },
+        {
+          "phrase": "a car wash",
+          "equivalent": "Carwashing",
+          "note": "同义改写，指洗车业。",
+          "index": 52
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "prompt": "Who would the man's imagined business cater to?",
+      "answer": "B",
+      "listen": "先分清总体市场有多大，再听男生实际想服务哪群人，以及如何向他们收费。",
+      "evidence": [
+        60
+      ],
+      "clip": [
+        297.11,
+        318.24
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Car owners of all walks of life.",
+          "zh": "各行各业的车主",
+          "tag": "范围扩大",
+          "reason": "原文前文提车多，但实际目标客群缩小为大城市高端顾客。",
+          "refs": [
+            55
+          ]
+        },
+        {
+          "key": "B",
+          "text": "High-end customers in big cities.",
+          "zh": "大城市的高端顾客",
+          "tag": "同义改写",
+          "reason": "high-end consumers 和 large cities 分别对应 B 中的 high-end customers 和 big cities。",
+          "refs": [
+            60
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Consumers craving for professional service.",
+          "zh": "偏好专业服务的消费者",
+          "tag": "混淆对象",
+          "reason": "专业服务是店铺卖点，原文对客群另有明确界定，不是所有追求专业服务的人。",
+          "refs": [
+            61
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Well-off dealers seeking a profitable markup.",
+          "zh": "想加价获利的富裕经销商",
+          "tag": "主体偷换",
+          "reason": "赚取 markup 的是经营者，目标客户是消费者。",
+          "refs": [
+            61
+          ]
+        }
+      ],
+      "promptZh": "男士想象中的生意面向谁？",
+      "marks": [
+        {
+          "index": 60,
+          "role": "answer",
+          "option": "B",
+          "quote": "high-end consumers in large cities",
+          "reason": "直接对应 B 的高端顾客在大城市。"
+        },
+        {
+          "index": 55,
+          "role": "trap",
+          "option": "A",
+          "quote": "plenty of cars about",
+          "reason": "车多指总体车辆多，但目标客群被限定为高端群体。"
+        },
+        {
+          "index": 61,
+          "role": "trap",
+          "option": "C",
+          "quote": "professional service",
+          "reason": "专业服务是卖点，不是目标客群。"
+        },
+        {
+          "index": 61,
+          "role": "trap",
+          "option": "D",
+          "quote": "profitable markup",
+          "reason": "加价收益属于经营者，不是顾客属性。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "男生先说自己想法是大型自助洗车，接着 I was thinking of having it cater to high-end consumers in large cities。听到 high-end consumers 和 large cities 就能直接对应 B 的 High-end customers in big cities。A 把范围说成所有车主；C 只抓专业服务这个卖点；D 说经销商想加价，主体是经营者而不是顾客。",
+          "refs": [
+            60
+          ]
+        }
+      ],
+      "strategy": "听到 I was thinking of having it cater to 后，紧跟的 high-end consumers in large cities 就是答案。B 将 consumers 替换成 customers，large 替换成 big，是常见同义改写。A 扩大了范围，C 只抓住服务卖点，D 把经营者与顾客混淆。",
+      "pairs": [
+        {
+          "phrase": "high-end consumers",
+          "equivalent": "High-end customers",
+          "note": "同义替换：消费者换成顾客。",
+          "index": 60
+        },
+        {
+          "phrase": "large cities",
+          "equivalent": "big cities",
+          "note": "大城市同义替换。",
+          "index": 60
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "这段对话围绕两个学生的期末商业项目展开。开头互相确认已经选好题目，其中一人想做牛肉案例研究，理由包括牛肉消费增长、进口费用高、国内有土地养牛。另一人原本想做洗车，听了对方想法后觉得自己的无聊，但对方鼓励说车多、有人在意外观，市场广阔。结尾进一步把洗车方案定位为面向大城市高端客户，靠设备和服务收费。听懂时注意双方各自的项目主题和相互评价，别把某一方的论据当成另一方的项目。",
+      "refs": [
+        23,
+        29,
+        32,
+        38,
+        40,
+        41,
+        52,
+        55,
+        57,
+        60
+      ]
+    }
+  ]
+}

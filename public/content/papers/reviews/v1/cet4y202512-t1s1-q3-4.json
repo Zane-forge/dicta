@@ -1,0 +1,412 @@
+{
+  "edition": "2025 年 12 月四级 · 第 1 套",
+  "sectionName": "Section A · News Report 2",
+  "titleEn": "Special Olympics Spring Games Return to Fayetteville",
+  "titleZh": "特殊奥林匹克春季运动会重返费耶特维尔",
+  "summary": "新闻预告特殊奥林匹克春季运动会将在不到一个月后重返费耶特维尔，这是五年来首次举办，地点在卫理公会大学。组织者预计约有一百名运动员参赛，并设有多个比赛项目和儿童活动。组织者认为看到特殊需要运动员获胜很有意义，同时招募志愿者帮助赛事成功。",
+  "structure": [
+    {
+      "label": "宣布赛事回归",
+      "detail": "不到一个月后重返并首次五年回归，地点在卫理公会大学",
+      "start": 7,
+      "end": 9
+    },
+    {
+      "label": "赛事组织与项目",
+      "detail": "组织者表达期待，预计参赛人数和可选项目，设儿童活动",
+      "start": 10,
+      "end": 13
+    },
+    {
+      "label": "意义与志愿者招募",
+      "detail": "组织者谈到看到特殊需要运动员获胜的成就感，并欢迎志愿者报名",
+      "start": 14,
+      "end": 16
+    }
+  ],
+  "difficulty": "年份、地点和数字信息密集，容易把场地、五年间隔和约百名参赛者混入干扰项。注意听清各信息的归属，并在组织者引语中区分他本人感慨的内容与志愿者招募信息。",
+  "id": "cet4y202512-t1s1-q3-4",
+  "groupId": "cet4y202512-t1-p1-q1-7",
+  "section": "t1s1",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/cet4-2025-12-1.json",
+  "title": "News Report 2 · Questions 3–4",
+  "audio": "cet4y202512/audio/cet4y202512-t1-p1.mp3",
+  "passageAudio": {
+    "start": 104.44,
+    "end": 212.43
+  },
+  "sentences": [
+    {
+      "index": 7,
+      "start": 106.8,
+      "end": 111.84,
+      "text": "In less than a month, the Special Olympics Spring Games will make a return to Fayetteville.",
+      "zh": "不到一个月，特殊奥林匹克春季运动会将重返费耶特维尔。",
+      "phrase": "make a return",
+      "meaning": "重返，回归",
+      "grammar": "In less than a month 作时间状语，说明时间接近。the Special Olympics Spring Games 是主语，will 表将来。",
+      "listening": "先抓住 In less than a month 的时态，再听 the Special Olympics Spring Games 和 return。"
+    },
+    {
+      "index": 8,
+      "start": 113.1,
+      "end": 116.02,
+      "text": "The Games are coming back for the first time in five years.",
+      "zh": "该运动会是五年来首次回归。",
+      "phrase": "for the first time in five years",
+      "meaning": "五年来第一次",
+      "grammar": "The Games 指上一篇的运动会。现在进行时 are coming back 表达即将发生，for the first time 强调间隔之久。",
+      "listening": "听完 The Games 注意 coming back，再数 five years。别把回归年份听成活动时长。"
+    },
+    {
+      "index": 9,
+      "start": 116.94,
+      "end": 119.9,
+      "text": "The event will take place at Methodist University.",
+      "zh": "赛事将在卫理公会大学举行。",
+      "phrase": "take place",
+      "meaning": "举行，举办",
+      "grammar": "The event 指这场运动会。will take place at 后接地点，交代具体举办地。",
+      "listening": "听到 The event 后，跟住 take place at，确认地点是 Methodist University。"
+    },
+    {
+      "index": 10,
+      "start": 121.16,
+      "end": 128.96,
+      "text": "Event organizer Benjamin Kowalczyk says he's excited that athletes will get a chance to come back and demonstrate their abilities.",
+      "zh": "活动组织者本杰明·科瓦尔奇克说，他很高兴运动员们能有机会重返赛场并展示自己的能力。",
+      "phrase": "demonstrate their abilities",
+      "meaning": "展示他们的能力",
+      "grammar": "says 后接宾语从句。he's excited that... 表示兴奋的原因，从句中 athletes 是主体。",
+      "listening": "先抓住 says he's excited，再听 that 后 athletes 和 demonstrate their abilities。"
+    },
+    {
+      "index": 11,
+      "start": 130.68,
+      "end": 134.76,
+      "text": "Organizers expect about 100 athletes will come out to compete in Fayetteville.",
+      "zh": "组织者预计约有 100 名运动员将来到费耶特维尔参赛。",
+      "phrase": "come out to compete",
+      "meaning": "出来参赛",
+      "grammar": "expect 后接省略 that 的宾语从句。about 100 athletes 表示粗略人数。",
+      "listening": "听到 about 100 athletes 时，留意数量并非确切，后面 come out to compete 交代目的。"
+    },
+    {
+      "index": 12,
+      "start": 135.54,
+      "end": 140.92,
+      "text": "They will have a variety of events to choose from, including running, throwing, and jumping.",
+      "zh": "他们将有多种项目可选，包括跑步、投掷和跳跃。",
+      "phrase": "a variety of events",
+      "meaning": "多种项目",
+      "grammar": "They 指代前面提到的运动员。to choose from 修饰 events，including 列举具体项目。",
+      "listening": "听到 a variety of events 后，继续听 including 后面的 running、throwing 和 jumping。"
+    },
+    {
+      "index": 13,
+      "start": 141.7,
+      "end": 144.12,
+      "text": "There will also be a fun tent for children.",
+      "zh": "还会有一个儿童趣味帐篷。",
+      "phrase": "fun tent",
+      "meaning": "趣味帐篷",
+      "grammar": "There will also be 表示还将有。for children 说明服务对象。",
+      "listening": "听到 also 时留意补充内容，接着抓 fun tent 和 for children。"
+    },
+    {
+      "index": 14,
+      "start": 145.72,
+      "end": 150.1,
+      "text": "Kowalczyk said it's rewarding to see athletes with special needs triumph in the Games.",
+      "zh": "科瓦尔奇克说，看到有特殊需要的运动员在运动会上获胜非常有意义。",
+      "phrase": "triumph in the Games",
+      "meaning": "在运动会上取得胜利",
+      "grammar": "it's rewarding to see... 为形式主语句型，真正主语是不定式短语。athletes with special needs 是 see 的宾语。",
+      "listening": "听到 rewarding to see 后，不要停，继续听谁做了什么。triumph in the Games 是关键结果。"
+    },
+    {
+      "index": 15,
+      "start": 150.98,
+      "end": 160.08,
+      "text": "For anyone who wants to help make this year's Games a massive success, there are still opportunities to volunteer for Fayetteville's Special Olympics.",
+      "zh": "任何想帮助本届运动会取得巨大成功的人，仍有机会成为费耶特维尔特奥会的志愿者。",
+      "phrase": "opportunities to volunteer",
+      "meaning": "做志愿者的机会",
+      "grammar": "For anyone who wants... 是状语，who 引导定语从句修饰 anyone。there are still opportunities 说明仍有名额。",
+      "listening": "听到 anyone who wants to help 后，注意后面 opportunities to volunteer，而不是其他帮忙方式。"
+    },
+    {
+      "index": 16,
+      "start": 161.68,
+      "end": 165.34,
+      "text": "Organizers encourage them to visit the Games' website to sign up.",
+      "zh": "组织者鼓励他们访问运动会网站报名。",
+      "phrase": "visit the Games' website to sign up",
+      "meaning": "访问运动会网站报名",
+      "grammar": "encourage them to visit... 是不定式结构。them 指上一句想帮忙的人。",
+      "listening": "听到 encourage them 后，跟住 visit the Games' website to sign up，确认报名途径。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 3,
+      "prompt": "What will Fayetteville witness in less than a month?",
+      "answer": "C",
+      "listen": "听不到一个月后将举办什么，别把场地、人数和相隔年数拼成另一个活动。",
+      "evidence": [
+        7
+      ],
+      "clip": [
+        106.73,
+        111.94
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "The 100th anniversary celebration of Methodist University.",
+          "zh": "卫理公会大学的百年校庆庆典。",
+          "reason": "原文说赛事在 Methodist University 举行，约 100 名运动员参赛。A 把地点和人数重新组合成不存在的事件。",
+          "tag": "地点与数字拼凑",
+          "refs": [
+            9,
+            11
+          ]
+        },
+        {
+          "key": "B",
+          "text": "The first important political event in the next five years.",
+          "zh": "未来五年中第一个重要的政治活动。",
+          "reason": "five years 是赛事停办到回归的间隔。B 把它改成政治活动，且文中没有政治相关表述。",
+          "tag": "时间曲解",
+          "refs": [
+            8
+          ]
+        },
+        {
+          "key": "C",
+          "text": "The opening of the Special Olympics Spring Games.",
+          "zh": "特殊奥林匹克春季运动会的开幕。",
+          "reason": "开头预告不到一个月 Special Olympics Spring Games 将重返，对应 C 的赛事开幕。",
+          "tag": "原文概括",
+          "refs": [
+            7
+          ]
+        },
+        {
+          "key": "D",
+          "text": "The reunion of this year's Olympic gold medalists.",
+          "zh": "今年奥运会金牌得主的重聚。",
+          "reason": "原文只提到 Special Olympics，未提到奥运金牌选手或重聚。",
+          "tag": "无中生有",
+          "refs": []
+        }
+      ],
+      "promptZh": "不到一个月后费耶特维尔将见证什么？",
+      "marks": [
+        {
+          "index": 7,
+          "role": "answer",
+          "option": "C",
+          "quote": "the Special Olympics Spring Games will make a return",
+          "reason": "赛事将在不到一个月后回归，与 C 项内容对应。"
+        },
+        {
+          "index": 9,
+          "role": "trap",
+          "option": "A",
+          "quote": "Methodist University",
+          "reason": "这是赛事举办地，不是校庆主体。"
+        },
+        {
+          "index": 11,
+          "role": "trap",
+          "option": "A",
+          "quote": "about 100 athletes",
+          "reason": "100 是预期参赛人数，不是大学第 100 年。"
+        },
+        {
+          "index": 8,
+          "role": "trap",
+          "option": "B",
+          "quote": "for the first time in five years",
+          "reason": "五年指两次赛事间隔，不涉及政治活动。"
+        },
+        {
+          "index": 15,
+          "role": "trap",
+          "option": "D",
+          "quote": "Special Olympics",
+          "reason": "听到 Olympics 容易误以为奥运会金牌选手，但原文是 Special Olympics。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问不到一个月后费耶特维尔将见证什么。开头听到 In less than a month，紧接着 the Special Olympics Spring Games will make a return，就能确定是春季特奥会回归，选 C。听到 five years 先别急着选 B，那是说明时隔五年，不是未来五年第一个政治活动。Methodist University 和 about 100 athletes 分别只是地点和人数，拼不出选项 A 所说的校庆。",
+          "refs": [
+            7,
+            8,
+            9,
+            11
+          ]
+        }
+      ],
+      "strategy": "题干中的 In less than a month 直接对应开头的时间状语。答案预告的是一件即将发生的活动，重点关注 the Special Olympics Spring Games 和 make a return。干扰项分别从地点、五年和人数提取信息，需排除修饰成分。",
+      "pairs": [
+        {
+          "phrase": "In less than a month",
+          "equivalent": "less than a month",
+          "note": "题干同义复用时间状语。",
+          "index": 7
+        },
+        {
+          "phrase": "the Special Olympics Spring Games",
+          "equivalent": "Special Olympics Spring Games",
+          "note": "赛事名称完整保留。",
+          "index": 7
+        },
+        {
+          "phrase": "make a return",
+          "equivalent": "opening",
+          "note": "回归意味着赛事即将开幕。",
+          "index": 7
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "prompt": "What did Benjamin Kowalczyk say is rewarding to see?",
+      "answer": "B",
+      "listen": "锁定组织者说“看见……很有意义”后面紧跟的人物和动作。",
+      "evidence": [
+        14
+      ],
+      "clip": [
+        141.63,
+        150.2
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Volunteers visit the Games' website to sign up.",
+          "zh": "志愿者访问运动会网站报名参加。",
+          "reason": "访问网站报名是组织者发出的邀请，并非他感慨的场景。",
+          "tag": "来源错位",
+          "refs": [
+            16
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Athletes with special needs triumph in the Games.",
+          "zh": "有特殊需要的运动员在运动会上取得胜利。",
+          "reason": "组织者原话 it's rewarding to see athletes with special needs triumph in the Games，人物、动作与 B 完全一致。",
+          "tag": "原词复现",
+          "refs": [
+            14
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Organizers devote their time and energy to the Games.",
+          "zh": "组织者为运动会投入他们的时间和精力。",
+          "reason": "原文提到组织者安排活动，但没有说他们为自己投入时间和精力而欣慰。",
+          "tag": "原文未提",
+          "refs": []
+        },
+        {
+          "key": "D",
+          "text": "Children play in a fun tent and enjoy themselves fully.",
+          "zh": "孩子们在趣味帐篷里玩耍并尽情享受。",
+          "reason": "fun tent 只是赛事配套，令组织者感到 rewarding 的是运动员的表现。",
+          "tag": "细节错位",
+          "refs": [
+            13
+          ]
+        }
+      ],
+      "promptZh": "本杰明·科瓦尔奇克说看到什么是有意义的？",
+      "marks": [
+        {
+          "index": 14,
+          "role": "answer",
+          "option": "B",
+          "quote": "it's rewarding to see athletes with special needs triumph in the Games",
+          "reason": "引语中直接说明令人有成就感的内容。"
+        },
+        {
+          "index": 10,
+          "role": "trap",
+          "option": "C",
+          "quote": "Event organizer",
+          "reason": "只是提到组织者身份，并未说他们投入时间精力。"
+        },
+        {
+          "index": 16,
+          "role": "trap",
+          "option": "A",
+          "quote": "visit the Games' website to sign up",
+          "reason": "这是给志愿者的报名方式，不是令组织者欣慰的场景。"
+        },
+        {
+          "index": 13,
+          "role": "trap",
+          "option": "D",
+          "quote": "a fun tent for children",
+          "reason": "儿童活动是配套项目，与组织者感动的内容不同。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问组织者说看到什么令人欣慰。听到 Kowalczyk said it's rewarding to see 后，不要停。后面紧接 athletes with special needs triumph in the Games，这就是答案，选 B。听到 website to sign up 是给志愿者的报名方式，A 换成了他感慨的内容；fun tent 只是儿童活动，D 也错位。",
+          "refs": [
+            10,
+            13,
+            14,
+            16
+          ]
+        }
+      ],
+      "strategy": "题干问组织者觉得什么 rewarding。答案出现在 he said 之后，抓 it's rewarding to see 后面的宾语。重点关注 athletes with special needs 和 triumph in the Games。其他选项分别来自志愿者报名、组织者投入和儿童帐篷。",
+      "pairs": [
+        {
+          "phrase": "rewarding to see",
+          "equivalent": "rewarding to see",
+          "note": "题干原词复现。",
+          "index": 14
+        },
+        {
+          "phrase": "athletes with special needs",
+          "equivalent": "Athletes with special needs",
+          "note": "人物身份完全一致。",
+          "index": 14
+        },
+        {
+          "phrase": "triumph in the Games",
+          "equivalent": "triumph in the Games",
+          "note": "动作与场景原词复现。",
+          "index": 14
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "这篇新闻介绍特殊奥林匹克春季运动会即将重返费耶特维尔。开头先交代不到一个月后举行，并强调是五年来首次回归，地点在卫理公会大学。接着组织者表达对运动员展示能力的期待，预计约一百人参赛，项目有跑、投掷和跳跃，另设儿童趣味帐篷。组织者还说，看到有特殊需要的运动员在赛场上获胜很有意义。结尾呼吁愿意帮忙的人上网报名做志愿者。",
+      "refs": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ]
+    }
+  ]
+}

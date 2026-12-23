@@ -1,0 +1,744 @@
+{
+  "edition": "2024 年 12 月六级 · 第 2 套",
+  "sectionName": "Section C · Recording 3",
+  "titleEn": "Why Smells Trigger Emotional Memories",
+  "titleZh": "为什么气味会触发情绪记忆",
+  "summary": "讲者探讨气味为何能触发强烈的情绪记忆。大脑中处理气味、情绪和记忆的区域直接相连，气味是唯一能直达这些中枢的感觉。气味唤起的记忆与普通记忆一样可能失准和改变，但强烈的情绪常让人误以为它准确。",
+  "structure": [
+    {
+      "label": "引入：嗅觉唤起记忆",
+      "detail": "用面包香引出气味唤回记忆的现象",
+      "start": 41,
+      "end": 44
+    },
+    {
+      "label": "问题与答案",
+      "detail": "提出为何气味触发情绪记忆，并指出脑区相连",
+      "start": 45,
+      "end": 46
+    },
+    {
+      "label": "神经通路",
+      "detail": "气味从嗅觉区传递到情绪和记忆中枢的直接路径",
+      "start": 47,
+      "end": 50
+    },
+    {
+      "label": "记忆激活与情境",
+      "detail": "情绪先于记忆，以及情境在找回记忆中的作用",
+      "start": 51,
+      "end": 58
+    },
+    {
+      "label": "记忆的缺点",
+      "detail": "气味唤起的记忆同样会失准和改变",
+      "start": 59,
+      "end": 62
+    }
+  ],
+  "difficulty": "本段涉及神经科学术语如 chemical particle、brain regions、adjacent area，长句信息密集。关键是要抓住气味信息从嗅觉区到情绪区再到记忆区的路线，以及情境在回忆中的作用。注意转折词 but 和 because 引导的解释。",
+  "id": "cet6y202412-t2s3-q22-25",
+  "groupId": "cet6y202412-t2-p3-q16-25",
+  "section": "t2s3",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/2024-12-2.json",
+  "title": "Recording 3 · Questions 22–25",
+  "audio": "cet6y202412/audio/cet6y202412-t2-p3.mp3",
+  "passageAudio": {
+    "start": 483.41,
+    "end": 740.45
+  },
+  "sentences": [
+    {
+      "index": 41,
+      "start": 485.73,
+      "end": 488.25,
+      "text": "We all know that the sense of smell is powerful.",
+      "zh": "我们都知道嗅觉很强大。",
+      "phrase": "sense of smell",
+      "meaning": "嗅觉",
+      "grammar": "简单句，that 引导宾语从句。",
+      "listening": "抓住 powerful 前的 sense of smell，确认话题从嗅觉开始。"
+    },
+    {
+      "index": 42,
+      "start": 489.09,
+      "end": 492.85,
+      "text": "The delicious scent of bread, for example, can act like a time machine.",
+      "zh": "例如，面包的香味就像一台时光机。",
+      "phrase": "act like",
+      "meaning": "表现得像",
+      "grammar": "for example 是插入语，can act like 是比喻用法。",
+      "listening": "听到 bread 后等 can act like，理解时光机的比喻。"
+    },
+    {
+      "index": 43,
+      "start": 493.59,
+      "end": 496.85,
+      "text": "One sniff can bring back a memory from many years ago.",
+      "zh": "闻一下就能带回多年前的记忆。",
+      "phrase": "bring back",
+      "meaning": "带回，唤起",
+      "grammar": "One sniff 作主语，can bring back 表示可能性。",
+      "listening": "抓住 One sniff 和 bring back a memory，体会气味的唤起作用。"
+    },
+    {
+      "index": 44,
+      "start": 497.89,
+      "end": 503.09,
+      "text": "Indeed, scent particles, in general, can revive memories that have been long forgotten.",
+      "zh": "事实上，一般来说，气味颗粒能够唤醒被遗忘已久的记忆。",
+      "phrase": "in general",
+      "meaning": "一般来说",
+      "grammar": "Indeed 加强语气，that have been long forgotten 是定语从句修饰 memories。",
+      "listening": "听到 scent particles 后留意 in general，再听 revive 和 long forgotten。"
+    },
+    {
+      "index": 45,
+      "start": 504.03,
+      "end": 509.25,
+      "text": "But why do smells sometimes trigger powerful memories, especially emotional ones?",
+      "zh": "但为什么气味有时会触发强烈的记忆，尤其是情绪性记忆？",
+      "phrase": "trigger",
+      "meaning": "触发",
+      "grammar": "why 引导特殊疑问句，especially emotional ones 补充说明。",
+      "listening": "听 why 和 trigger，特别留意 emotional ones 这个限定。"
+    },
+    {
+      "index": 46,
+      "start": 510.23,
+      "end": 516.25,
+      "text": "The short answer is that the brain regions that handle smells, memories and emotions are linked.",
+      "zh": "简短的回答是，大脑中处理气味、记忆和情绪的区域是相互连接的。",
+      "phrase": "are linked",
+      "meaning": "相互连接",
+      "grammar": "that 从句作表语，其中 handle 并列三个宾语。",
+      "listening": "听到 brain regions 后抓住 handle smells, memories and emotions 和 are linked。"
+    },
+    {
+      "index": 47,
+      "start": 517.79,
+      "end": 528.87,
+      "text": "A scent is a chemical particle that floats in through the nose and into the region of the brain responsible for smell, where the sensation is first processed into a form that the brain can read.",
+      "zh": "气味是一种化学颗粒，它通过鼻子飘入大脑负责嗅觉的区域，在那里这种感觉首先被加工成大脑能够解读的形式。",
+      "phrase": "floats in",
+      "meaning": "飘入",
+      "grammar": "that 从句修饰 particle，where 指代前面的 region，说明后续加工。",
+      "listening": "听 chemical particle 和 floats in through the nose，把握气味的行进路线。"
+    },
+    {
+      "index": 48,
+      "start": 529.81,
+      "end": 542.17,
+      "text": "Brain cells then carry that information to the area of the brain where emotions are processed, and then to an adjacent area of the brain where learning and memory formation take place.",
+      "zh": "然后脑细胞将这些信息传递到处理情绪的大脑区域，再传到相邻的负责学习和记忆形成的区域。",
+      "phrase": "carry that information",
+      "meaning": "传递信息",
+      "grammar": "Brain cells 作主语，两个 to 表示路线；and then to 引出下一站。",
+      "listening": "听 carry that information to... and then to...，跟住路线顺序。"
+    },
+    {
+      "index": 49,
+      "start": 543.21,
+      "end": 549.53,
+      "text": "Scents are the only sensations that travel such a direct path to the emotional and memory centers of the brain.",
+      "zh": "气味是唯一以如此直接的路径到达大脑情绪和记忆中枢的感觉。",
+      "phrase": "direct path",
+      "meaning": "直接路径",
+      "grammar": "only sensations 强调唯一性，that 从句说明直达两个中枢。",
+      "listening": "听 Scents 和 only sensations，以及 direct path 通向的两个中心。"
+    },
+    {
+      "index": 50,
+      "start": 549.97,
+      "end": 562.51,
+      "text": "That results in an intimate connection between emotions, memories and scents, which is why memories triggered by scents are experienced as more emotional than those triggered by sight or sound.",
+      "zh": "这导致情绪、记忆和气味之间形成紧密联系，这就是为什么由气味触发的记忆比由视觉或声音触发的记忆让人感觉更情绪化。",
+      "phrase": "intimate connection",
+      "meaning": "紧密联系",
+      "grammar": "That 指上句，which 引导非限制性定语从句，解释结果。",
+      "listening": "听 That results in 和 more emotional than sight or sound，体会对比。"
+    },
+    {
+      "index": 51,
+      "start": 564.03,
+      "end": 567.35,
+      "text": "Let's take a closer look at how those memories are activated.",
+      "zh": "让我们更仔细地看看这些记忆是如何被激活的。",
+      "phrase": "take a closer look",
+      "meaning": "仔细看看",
+      "grammar": "Let's 引导祈使句，how 从句作宾语。",
+      "listening": "听 take a closer look at how those memories are activated。"
+    },
+    {
+      "index": 52,
+      "start": 568.65,
+      "end": 579.41,
+      "text": "Usually, when a person smells something that's connected to a meaningful event in their past, they'll first have an emotional response to the sensation and then a memory might follow.",
+      "zh": "通常，当一个人闻到与过去有意义的事件相关的气味时，他们首先会对这种感觉产生情绪反应，然后记忆才可能出现。",
+      "phrase": "meaningful event",
+      "meaning": "有意义的事件",
+      "grammar": "when 引导时间状语从句，主句用 first... and then... 表示顺序。",
+      "listening": "听 first 和 then，区分情绪反应和记忆的先后。"
+    },
+    {
+      "index": 53,
+      "start": 580.53,
+      "end": 583.33,
+      "text": "But sometimes, the memory doesn't come to the surface.",
+      "zh": "但有时，记忆不会浮出水面。",
+      "phrase": "come to the surface",
+      "meaning": "浮出表面",
+      "grammar": "But sometimes 表示转折，doesn't 否定。",
+      "listening": "听 But sometimes 和 doesn't come to the surface。"
+    },
+    {
+      "index": 54,
+      "start": 584.01,
+      "end": 589.69,
+      "text": "The person might feel the emotion of something that happened in the past but won't remember what they experienced.",
+      "zh": "这个人可能会感受到过去发生的事情的情绪，却记不起自己经历了什么。",
+      "phrase": "won't remember",
+      "meaning": "不会记得",
+      "grammar": "might feel... but won't remember... 形成对比。",
+      "listening": "听 might feel the emotion 和 but won't remember，注意反差。"
+    },
+    {
+      "index": 55,
+      "start": 590.59,
+      "end": 592.61,
+      "text": "What causes this baffling phenomenon?",
+      "zh": "是什么导致了这种令人困惑的现象？",
+      "phrase": "baffling phenomenon",
+      "meaning": "令人困惑的现象",
+      "grammar": "What 引导问句，this 指前面只有情绪没有记忆的情况。",
+      "listening": "听 What causes 和 baffling phenomenon。"
+    },
+    {
+      "index": 56,
+      "start": 593.81,
+      "end": 595.51,
+      "text": "The explanation is context.",
+      "zh": "解释就是情境。",
+      "phrase": "The explanation is",
+      "meaning": "解释是",
+      "grammar": "简单句，直接给出答案。",
+      "listening": "听 The explanation is 后直接抓 context。"
+    },
+    {
+      "index": 57,
+      "start": 596.43,
+      "end": 605.99,
+      "text": "Imagine this scenario—a person is walking down the street smelling a scent that they first encountered decades ago, which activates an emotional response.",
+      "zh": "想象这个场景——一个人走在街上，闻到一种几十年前第一次遇到的气味，这激活了情绪反应。",
+      "phrase": "first encountered",
+      "meaning": "第一次遇到",
+      "grammar": "Imagine this scenario 引出例子，which 指代前面整句。",
+      "listening": "听 decades ago 和 emotional response，把握例子的核心。"
+    },
+    {
+      "index": 58,
+      "start": 606.91,
+      "end": 620.53,
+      "text": "If the person had first come across that smell in a very different context, it will be much more difficult to recover the associated memory, because the brain uses the context to give meaning to the information and find that memory.",
+      "zh": "如果这个人第一次遇到那种气味是在一个非常不同的情境中，那么恢复相关记忆就会困难得多，因为大脑利用情境赋予信息意义并找到那段记忆。",
+      "phrase": "come across",
+      "meaning": "遇到",
+      "grammar": "If 引导条件句，because 引导原因状语从句。",
+      "listening": "听 very different context 和 because the brain uses context，理解情境的作用。"
+    },
+    {
+      "index": 59,
+      "start": 621.67,
+      "end": 628.37,
+      "text": "The special nature of memories brought back by scents notwithstanding, they have the same drawbacks as other memories.",
+      "zh": "尽管由气味唤起的记忆具有特殊性质，但它们与其他记忆有相同的缺点。",
+      "phrase": "notwithstanding",
+      "meaning": "尽管",
+      "grammar": "让步结构，主句指出相同缺点。",
+      "listening": "听 notwithstanding 后接 same drawbacks，注意话题转折。"
+    },
+    {
+      "index": 60,
+      "start": 628.93,
+      "end": 632.41,
+      "text": "They aren't always accurate, and they can change over time.",
+      "zh": "它们并不总是准确的，而且会随时间改变。",
+      "phrase": "aren't always accurate",
+      "meaning": "并不总是准确",
+      "grammar": "两个并列句，列出两个缺点。",
+      "listening": "听 aren't always accurate 和 can change over time，抓住两点。"
+    },
+    {
+      "index": 61,
+      "start": 633.07,
+      "end": 637.63,
+      "text": "In fact, each time we remember something, that memory can become distorted.",
+      "zh": "事实上，每次我们记起某事，那段记忆就可能被扭曲。",
+      "phrase": "become distorted",
+      "meaning": "变得扭曲",
+      "grammar": "In fact 加强语气，each time 引导时间状语从句。",
+      "listening": "听 each time 和 become distorted，进一步说明会改变。"
+    },
+    {
+      "index": 62,
+      "start": 638.69,
+      "end": 650.67,
+      "text": "But, because of the strong emotional associations these memories evoke, people who remember something due to a scent are often convinced that the memories are accurate, even when they aren't.",
+      "zh": "但是，由于这些记忆唤起的强烈情绪联想，因气味而记起某事的人常常确信这些记忆是准确的，即使它们并不准确。",
+      "phrase": "convinced",
+      "meaning": "确信",
+      "grammar": "But 转折，because of 引导原因，people who... 作主语，even when 引导让步。",
+      "listening": "听 convinced 和 even when they aren't accurate，注意人们的主观确信与事实不符。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 22,
+      "prompt": "What question does the speaker try to answer in this talk?",
+      "answer": "A",
+      "listen": "先分清开头的面包例子和随后讲者亲自提出的问题，听 why 后有没有特别限定记忆类型。",
+      "evidence": [
+        45
+      ],
+      "clip": [
+        497.79,
+        516.27
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Why smells can activate emotional memories.",
+          "zh": "为何气味唤起情绪记忆",
+          "reason": "why 和 especially emotional ones 同时对上。",
+          "tag": "原文概括",
+          "refs": [
+            45
+          ]
+        },
+        {
+          "key": "B",
+          "text": "How powerful the sense of smell can become.",
+          "zh": "嗅觉力量能有多强",
+          "reason": "「嗅觉很强」是开头的陈述，讲者追问的是原因。",
+          "tag": "问题混淆",
+          "refs": [
+            41
+          ]
+        },
+        {
+          "key": "C",
+          "text": "How scent particles revive memories forgotten.",
+          "zh": "气味颗粒怎样恢复被忘的记忆",
+          "reason": "颗粒与脑区用于解释机制，选项漏了最重要的情绪特点。",
+          "tag": "遗漏关键",
+          "refs": [
+            44
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Why the scent of bread has a strong mental impact.",
+          "zh": "面包香为何有强烈心理作用",
+          "reason": "面包是引出普遍现象的例子。",
+          "tag": "以偏概全",
+          "refs": [
+            42
+          ]
+        }
+      ],
+      "promptZh": "讲者在演讲中试图回答什么问题？",
+      "marks": [
+        {
+          "index": 45,
+          "role": "answer",
+          "option": "A",
+          "quote": "why do smells sometimes trigger powerful memories, especially emotional ones",
+          "reason": "明确讲者提出的问题，特别强调情绪性记忆。"
+        },
+        {
+          "index": 41,
+          "role": "trap",
+          "option": "B",
+          "quote": "the sense of smell is powerful",
+          "reason": "这里只是陈述嗅觉强大，但不是讲者要回答的问题。"
+        },
+        {
+          "index": 44,
+          "role": "trap",
+          "option": "C",
+          "quote": "revive memories that have been long forgotten",
+          "reason": "只提到恢复被遗忘的记忆，没有点出情绪这一核心。"
+        },
+        {
+          "index": 42,
+          "role": "trap",
+          "option": "D",
+          "quote": "delicious scent of bread",
+          "reason": "面包香只是引出话题的例子。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "开头先听到嗅觉很强大和面包香的例子，这些只是铺垫。随后听到 But why do smells sometimes trigger powerful memories 时，这是讲者亲自提出的问题。especially emotional ones 点出关键限定，说明问题特别针对情绪性记忆。对应选项时，A 保留了 why 和 emotional memories，其他选项只抓住开头的 powerful 或面包例子，漏掉核心。",
+          "refs": [
+            42,
+            44,
+            45
+          ]
+        }
+      ],
+      "strategy": "题干问讲者要回答的核心问题。定位到 But 后的 why 问句，问题明确提到 emotional memories。把选项与原文对应：A 原词概括，B 只停留在力量描述，C 漏掉情绪，D 是例子。",
+      "pairs": [
+        {
+          "phrase": "why do smells sometimes trigger powerful memories",
+          "equivalent": "Why smells can activate emotional memories",
+          "note": "同义改写：trigger≈activate，冒号后补充情绪性记忆。",
+          "index": 45
+        },
+        {
+          "phrase": "especially emotional ones",
+          "equivalent": "emotional memories",
+          "note": "原文特别强调情绪性记忆，选项直接复现。",
+          "index": 45
+        }
+      ]
+    },
+    {
+      "number": 23,
+      "prompt": "What is said to result in an intimate connection between emotions, memories and scents?",
+      "answer": "D",
+      "listen": "沿录音记信号路线，听到 direct path 时别漏掉它通往几个地方。",
+      "evidence": [
+        49
+      ],
+      "clip": [
+        529.74,
+        554.83
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "The brain cells' processing of memories experienced as strongly emotional.",
+          "zh": "脑细胞加工强烈情绪记忆",
+          "reason": "顺序是气味信息被传到不同脑区，这项只提已有的强烈情绪记忆。",
+          "tag": "因果倒置",
+          "refs": [
+            50
+          ]
+        },
+        {
+          "key": "B",
+          "text": "The activation of the brain's emotion processing area by chemical particles.",
+          "zh": "化学颗粒激活情绪处理区",
+          "reason": "只提情绪一区；原文还专门提到记忆中枢。",
+          "tag": "遗漏关键",
+          "refs": [
+            48
+          ]
+        },
+        {
+          "key": "C",
+          "text": "The interaction between chemical particles and the brain cells responsible for smell.",
+          "zh": "化学颗粒与嗅觉细胞相互作用",
+          "reason": "颗粒如何被感知是前面的起点，没解释三者为何联系密切。",
+          "tag": "范围过窄",
+          "refs": [
+            47
+          ]
+        },
+        {
+          "key": "D",
+          "text": "The sensations of scents going directly to the brain's emotional and memory centers.",
+          "zh": "气味感觉直通情绪与记忆中枢",
+          "reason": "直接路径和两个终点都具备，下一句明确接上结果。",
+          "tag": "原文概括",
+          "refs": [
+            49,
+            50
+          ]
+        }
+      ],
+      "promptZh": "什么被认为导致了情绪、记忆和气味之间的紧密联系？",
+      "marks": [
+        {
+          "index": 49,
+          "role": "answer",
+          "option": "D",
+          "quote": "travel such a direct path to the emotional and memory centers of the brain",
+          "reason": "直接路径通向两个中枢，是产生紧密联系的原因。"
+        },
+        {
+          "index": 48,
+          "role": "trap",
+          "option": "B",
+          "quote": "where emotions are processed",
+          "reason": "只提到情绪区，漏掉记忆区。"
+        },
+        {
+          "index": 47,
+          "role": "trap",
+          "option": "C",
+          "quote": "A scent is a chemical particle that floats in through the nose and into the region of the brain responsible for smell",
+          "reason": "这是气味感知的起点，不足以解释三者的紧密联系。"
+        },
+        {
+          "index": 50,
+          "role": "trap",
+          "option": "A",
+          "quote": "experienced as more emotional",
+          "reason": "这是紧密联系导致的结果，而非原因。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问造成情绪、记忆和气味紧密联系的原因。听到前面句子时，注意气味信息先到嗅觉区，然后由脑细胞传到处理情绪的区域，再到学习记忆区。接着听到“Scents are the only sensations that travel such a direct path”，这里的 direct path 直接通向两个中心，所以选 D。B 只提情绪区，C 只讲嗅觉起点，A 把因果倒置。",
+          "refs": [
+            48,
+            49,
+            50
+          ]
+        }
+      ],
+      "strategy": "题干问导致 intimate connection 的原因。定位到 direct path 句，答案 D 概括了“气味感觉直达情绪和记忆中枢”。干扰项分别只提一个脑区或把起点搞混。",
+      "pairs": [
+        {
+          "phrase": "travel such a direct path",
+          "equivalent": "going directly",
+          "note": "用 travel such a direct path 表达 go directly。",
+          "index": 49
+        },
+        {
+          "phrase": "the emotional and memory centers of the brain",
+          "equivalent": "the brain's emotional and memory centers",
+          "note": "语序调整，意思一致。",
+          "index": 49
+        },
+        {
+          "phrase": "Scents",
+          "equivalent": "scents",
+          "note": "主语对应，选项加了 sensations。",
+          "index": 49
+        }
+      ]
+    },
+    {
+      "number": 24,
+      "prompt": "What does the brain use to give meaning to information and find a memory?",
+      "answer": "D",
+      "listen": "一个人闻到熟悉的气味却只想起情绪，听讲者用哪个词直接解释，再听街头例子怎样验证。",
+      "evidence": [
+        58
+      ],
+      "clip": [
+        598.08,
+        620.55
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Imagination.",
+          "zh": "想象",
+          "reason": "imagine 只是邀请听众设想一个例子。",
+          "tag": "原文干扰",
+          "refs": [
+            57
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Association.",
+          "zh": "联想",
+          "reason": "前文提气味和往事相连，此处解释的是情境能否匹配。",
+          "tag": "概念混淆",
+          "refs": [
+            58
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Experience.",
+          "zh": "经历",
+          "reason": "经历是被回忆的内容，帮助定位它的是情境。",
+          "tag": "对象错误",
+          "refs": [
+            54,
+            57
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Context.",
+          "zh": "当时的情境",
+          "reason": "讲者在解释和举例时两次点出 context。",
+          "tag": "原词复现",
+          "refs": [
+            58
+          ]
+        }
+      ],
+      "promptZh": "大脑用什么赋予信息意义并找到记忆？",
+      "marks": [
+        {
+          "index": 58,
+          "role": "answer",
+          "option": "D",
+          "quote": "the brain uses the context to give meaning to the information and find that memory",
+          "reason": "直接说明大脑使用情境来赋予意义并找到记忆。"
+        },
+        {
+          "index": 57,
+          "role": "trap",
+          "option": "A",
+          "quote": "Imagine this scenario",
+          "reason": "imagine 只是引出例子，不是答案。"
+        },
+        {
+          "index": 54,
+          "role": "trap",
+          "option": "C",
+          "quote": "what they experienced",
+          "reason": "经历是被回忆的内容，不是帮助找回记忆的工具。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问大脑靠什么赋予意义并找到记忆。先听到讲者提出 baffling phenomenon，然后直接说 The explanation is context，接着用街头例子说明，如果第一次闻到味道的情境不同，会很难恢复记忆，因为大脑使用情境来赋予意义并找到记忆。听到 because the brain uses the context 时确定选 D。A 的 imagine 只是引出例子，不是答案。",
+          "refs": [
+            56,
+            57,
+            58
+          ]
+        }
+      ],
+      "strategy": "题干问大脑依靠什么来找回记忆。定位到 “The explanation is context” 或 because 后的 “the brain uses the context to give meaning...”。答案 D 直接。其他选项如 imagination 只是例子中的 imagine，association 和 experience 不是直接依据。",
+      "pairs": [
+        {
+          "phrase": "the brain uses the context",
+          "equivalent": "Context",
+          "note": "直接回答题干所问，原词对应。",
+          "index": 58
+        },
+        {
+          "phrase": "give meaning to the information and find that memory",
+          "equivalent": "give meaning to information and find a memory",
+          "note": "题干复现，仅把 the 改成 a。",
+          "index": 58
+        }
+      ]
+    },
+    {
+      "number": 25,
+      "prompt": "What drawback do memories of scents share with other memories?",
+      "answer": "A",
+      "listen": "上一段讲怎样把记忆找回来；转到 drawbacks 后，留意对记忆本身提出的两条限制。",
+      "evidence": [
+        60
+      ],
+      "clip": [
+        606.9,
+        632.43
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Inaccuracy and alterability.",
+          "zh": "会失准也会改变",
+          "reason": "一是不总准确，二是会随时间改变，后面还举回忆时发生扭曲的例子。",
+          "tag": "原文概括",
+          "refs": [
+            60
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Susceptibility to polar interpretations.",
+          "zh": "易被作出截然相反的解读",
+          "reason": "举的例子是回忆时细节可能变形，原声未提相反的解读。",
+          "tag": "无中生有",
+          "refs": []
+        },
+        {
+          "key": "C",
+          "text": "Being personal and individualistic.",
+          "zh": "高度私人化和个体化",
+          "reason": "讲者点出两项缺点：容易失准，也会随时间变化。",
+          "tag": "无中生有",
+          "refs": []
+        },
+        {
+          "key": "D",
+          "text": "Being dependent on relevant scenarios.",
+          "zh": "依赖相关情境",
+          "reason": "情境影响的是回忆能否被找回，属于上一层解释。",
+          "tag": "原因混淆",
+          "refs": [
+            58
+          ]
+        }
+      ],
+      "promptZh": "气味唤起的记忆与其他记忆共有什么缺点？",
+      "marks": [
+        {
+          "index": 60,
+          "role": "answer",
+          "option": "A",
+          "quote": "aren't always accurate, and they can change over time",
+          "reason": "两点缺点直接对应 Inaccuracy and alterability。"
+        },
+        {
+          "index": 58,
+          "role": "trap",
+          "option": "D",
+          "quote": "uses the context to give meaning to the information and find that memory",
+          "reason": "情境影响的是找回记忆，不是记忆本身的缺点。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问气味记忆与其他记忆的共同缺点。听到 They have the same drawbacks as other memories 后，跟住 aren't always accurate 和 can change over time，这两点合起来就是 A 的 Inaccuracy and alterability。后面还补充 each time we remember something, that memory can become distorted，进一步说明会改变。D 把情境的作用当成缺点，不对。",
+          "refs": [
+            59,
+            60,
+            61
+          ]
+        }
+      ],
+      "strategy": "题干问共同缺点。定位到 They aren't always accurate, and they can change over time. 对应 A 的 Inaccuracy and alterability。干扰项 B 和 D 分别是过度推断和混淆原因。",
+      "pairs": [
+        {
+          "phrase": "aren't always accurate",
+          "equivalent": "Inaccuracy",
+          "note": "名词化改写：不总是准确＝会失准。",
+          "index": 60
+        },
+        {
+          "phrase": "can change over time",
+          "equivalent": "alterability",
+          "note": "会随时间改变＝可变性。",
+          "index": 60
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "讲者从面包香引入气味能唤回记忆的现象，然后提出问题：为什么气味有时会触发强烈的情绪记忆？大脑中处理气味、情绪和记忆的区域直接相连，气味是唯一能直达情绪和记忆中枢的感觉，因此气味唤起的记忆比视觉或声音唤起的更情绪化。接着解释记忆激活有时只有情绪没有记忆，原因是情境；最后指出气味唤起的记忆和其他记忆一样会失准和改变，但人们常因强烈情绪而误以为准确。",
+      "refs": [
+        42,
+        45,
+        46,
+        49,
+        50,
+        56,
+        58,
+        60,
+        62
+      ]
+    }
+  ]
+}

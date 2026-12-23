@@ -1,0 +1,398 @@
+{
+  "edition": "2025 年 6 月四级 · 第 1 套",
+  "sectionName": "Section A · News Report 1",
+  "titleEn": "The Corn Kid Becomes Corn Ambassador",
+  "titleZh": "爱吃玉米的男孩成为玉米大使",
+  "summary": "7岁的塔里克因往玉米上抹黄油并大赞好吃而意外走红，被称为“玉米小子”，并成为南达科他州官方玉米大使。他和家人受邀前往该州的玉米宫参加荣誉典礼，官员希望借此宣传当地的旅游业和农业。",
+  "structure": [
+    {
+      "label": "起因与走红",
+      "detail": "塔里克抹黄油让玉米更美味，从而出名并获得大使称号",
+      "start": 0,
+      "end": 4
+    },
+    {
+      "label": "玉米产业与男孩态度",
+      "detail": "南达科他州玉米的重要性以及塔里克对大家的建议",
+      "start": 5,
+      "end": 7
+    },
+    {
+      "label": "受邀参加典礼",
+      "detail": "一家人前往玉米宫，官员借机宣传两大产业",
+      "start": 8,
+      "end": 10
+    }
+  ],
+  "difficulty": "人名 Tariq、地名 South Dakota 和“玉米”相关词汇反复出现，容易把男孩的个人行为与州产业背景混在一起。听题时要分清问题问的是谁、做了什么、目的是什么，尤其注意表示原因和目的的 to、after、because 等连接词，以及黄油、仪式等具体动作名词。",
+  "id": "cet4y202506-t1s1-q1-2",
+  "groupId": "cet4y202506-t1-p1-q1-7",
+  "section": "t1s1",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/cet4-2025-06-1.json",
+  "title": "News Report 1 · Questions 1–2",
+  "audio": "cet4y202506/audio/cet4y202506-t1-p1.mp3",
+  "passageAudio": {
+    "start": 0,
+    "end": 119.48
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "start": 2.03,
+      "end": 7.41,
+      "text": "Everything changed for 7-year-old Tariq when he slapped some butter on an ear of corn.",
+      "zh": "7岁的塔里克往一根玉米上涂了些黄油，从那一刻起一切都变了。",
+      "phrase": "slapped some butter on",
+      "meaning": "往……上随意地涂了一些黄油",
+      "grammar": "主句交代变化，when 引导时间状语从句说明变化发生的时机。he 指 7-year-old Tariq，slapped 是过去式。",
+      "listening": "先抓住 7-year-old 和 slapped some butter on，确认故事起因。"
+    },
+    {
+      "index": 1,
+      "start": 8.13,
+      "end": 11.61,
+      "text": "He knew it tasted good, but butter made it better.",
+      "zh": "他知道玉米本身就好吃，但黄油让它更美味。",
+      "phrase": "made it better",
+      "meaning": "使它变得更好吃",
+      "grammar": "but 连接两个分句，前面说玉米本身好吃，后面强调黄油让味道提升。it 都指玉米。",
+      "listening": "听清 but 后面的 butter made it better，这就是让玉米变好吃的原因。"
+    },
+    {
+      "index": 2,
+      "start": 11.61,
+      "end": 19.05,
+      "text": "His passion for produce got him a position as South Dakota's official Corn Ambassador.",
+      "zh": "他对农产品的热爱为他赢得了南达科他州官方“玉米大使”的职位。",
+      "phrase": "passion for produce",
+      "meaning": "对农产品的热情",
+      "grammar": "主语是 His passion for produce，got him a position 表示“为他赢得一个职位”，as 后是职位名称。",
+      "listening": "抓住 got him a position 和 Corn Ambassador，确认他获得的身份。"
+    },
+    {
+      "index": 3,
+      "start": 20.65,
+      "end": 26.23,
+      "text": "Tariq's profession of love for his favorite vegetable earned him the name \"the Corn Kid\".",
+      "zh": "塔里克公开表达对最爱蔬菜的喜爱，因此得名“玉米小子”。",
+      "phrase": "profession of love",
+      "meaning": "公开表达喜爱",
+      "grammar": "主语 Tariq's profession of love 是名词短语，earned him the name 是双宾语结构。the Corn Kid 是称号。",
+      "listening": "听到 love for his favorite vegetable，再抓住 the Corn Kid，注意这个称呼的由来。"
+    },
+    {
+      "index": 4,
+      "start": 27.33,
+      "end": 33.49,
+      "text": "This was after his online interview attracted millions of views and was made into a song.",
+      "zh": "这发生在他的在线采访吸引数百万观看并被改编成歌曲之后。",
+      "phrase": "attracted millions of views",
+      "meaning": "吸引了数百万次观看",
+      "grammar": "This 指上一句得名这件事。after 引导时间从句，从句有两个并列谓语 attracted 和 was made。",
+      "listening": "先听 after his online interview，再跟住 millions of views 和 made into a song，了解走红经过。"
+    },
+    {
+      "index": 5,
+      "start": 34.81,
+      "end": 38.45,
+      "text": "South Dakota is one of the top corn producers in America.",
+      "zh": "南达科他州是美国最大的玉米产地之一。",
+      "phrase": "one of the top ... producers",
+      "meaning": "最重要的生产地之一",
+      "grammar": "one of + 复数名词作表语，表示“其中之一”，谓语用单数 is。",
+      "listening": "抓住 top corn producers 和 in America，确认该州在玉米产业中的地位。"
+    },
+    {
+      "index": 6,
+      "start": 38.45,
+      "end": 42.29,
+      "text": "The corn provides nourishment across the globe.",
+      "zh": "这些玉米为全球各地提供营养。",
+      "phrase": "provides nourishment",
+      "meaning": "提供营养",
+      "grammar": "The corn 指该州出产的玉米，provides 是第三人称单数，across the globe 说明范围。",
+      "listening": "听到 nourishment 和 across the globe，确认玉米对世界的影响。"
+    },
+    {
+      "index": 7,
+      "start": 43.61,
+      "end": 51.35,
+      "text": "Tariq said, \"Not everyone has to like corn, but everyone should definitely try it, especially with butter.",
+      "zh": "塔里克说：“不是每个人都必须喜欢玉米，但每个人都绝对应该尝一尝，尤其是配上黄油。”",
+      "phrase": "definitely try",
+      "meaning": "一定要尝试",
+      "grammar": "said 后接直接引语。not everyone 表示部分否定，but 转折后 everyone should definitely try 表达建议，especially with butter 补充方式。",
+      "listening": "听清 not everyone 和 but everyone should definitely try，再抓住 especially with butter，理解他的推荐。"
+    },
+    {
+      "index": 8,
+      "start": 52.65,
+      "end": 60.05,
+      "text": "Tariq and his family were invited to South Dakota to attend the honorary ceremony at the state's Corn Palace.",
+      "zh": "塔里克一家受邀前往南达科他州，在该州的玉米宫参加荣誉典礼。",
+      "phrase": "attend the honorary ceremony",
+      "meaning": "参加荣誉典礼",
+      "grammar": "被动语态 were invited 表示受邀，to attend 是不定式作目的状语，at the state's Corn Palace 是地点。",
+      "listening": "抓住 were invited to South Dakota，再跟住 to attend the honorary ceremony，听清他们的行程目的。"
+    },
+    {
+      "index": 9,
+      "start": 60.05,
+      "end": 68.05,
+      "text": "Officials wanted to highlight South Dakota's two largest industries: tourism and agriculture.",
+      "zh": "官员们想借此推介南达科他州的两大产业：旅游业和农业。",
+      "phrase": "wanted to highlight",
+      "meaning": "想要突出、推介",
+      "grammar": "wanted to highlight 后接名词短语，冒号列举两大产业：tourism and agriculture。",
+      "listening": "抓 wanted to highlight 和 two largest industries，再听清 tourism 和 agriculture 两个产业名称。"
+    },
+    {
+      "index": 10,
+      "start": 69.31,
+      "end": 73.63,
+      "text": "Tariq couldn't believe his eyes when he saw the palace made of corn.",
+      "zh": "塔里克看到玉米建成的宫殿时，简直不敢相信自己的眼睛。",
+      "phrase": "couldn't believe his eyes",
+      "meaning": "不敢相信自己的眼睛",
+      "grammar": "couldn't believe his eyes 是固定表达，when 引导时间从句，made of corn 是过去分词短语修饰 palace。",
+      "listening": "听到 couldn't believe his eyes，再跟住 palace made of corn，感受他看到玉米宫时的惊讶。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 1,
+      "prompt": "How did Tariq make corn taste better?",
+      "answer": "A",
+      "listen": "四项都在说怎样处理玉米，留心让味道变好的那个动作。",
+      "evidence": [
+        1
+      ],
+      "clip": [
+        1.96,
+        11.71
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "By slapping some butter on it.",
+          "zh": "在玉米上涂一些黄油。",
+          "reason": "开头说塔里克往玉米上涂黄油，紧接着听到黄油让它更好吃。题干问的是让味道变好的方式，A 正是这个动作。",
+          "tag": "原文概括",
+          "refs": [
+            0,
+            1
+          ]
+        },
+        {
+          "key": "B",
+          "text": "By enhancing its nourishment.",
+          "zh": "通过增强其营养价值。",
+          "reason": "营养是后文说玉米对全球人们的价值，并不是塔里克让玉米变好吃的做法。",
+          "tag": "答非所问",
+          "refs": [
+            6
+          ]
+        },
+        {
+          "key": "C",
+          "text": "By growing it in South Dakota.",
+          "zh": "通过在 South Dakota 种植它。",
+          "reason": "南达科他州是玉米产地，但原文没有说塔里克在那里种玉米，也不是让味道变好的方法。",
+          "tag": "地点干扰",
+          "refs": [
+            5
+          ]
+        },
+        {
+          "key": "D",
+          "text": "By cooking it in vegetable oil.",
+          "zh": "通过用植物油烹饪它。",
+          "reason": "原文提到的是黄油，选项换成了植物油，与原文不符。",
+          "tag": "偷换概念",
+          "refs": [
+            0
+          ]
+        }
+      ],
+      "promptZh": "塔里克是怎么让玉米更好吃的？",
+      "marks": [
+        {
+          "index": 1,
+          "role": "answer",
+          "option": "A",
+          "quote": "butter made it better",
+          "reason": "直接说明黄油让玉米更好吃。"
+        },
+        {
+          "index": 0,
+          "role": "support",
+          "option": "A",
+          "quote": "slapped some butter on",
+          "reason": "选项中的抹黄油动作来自这里。"
+        },
+        {
+          "index": 6,
+          "role": "trap",
+          "option": "B",
+          "quote": "provides nourishment",
+          "reason": "选项 B 借营养一词干扰，但原文说的是玉米本身的作用。"
+        },
+        {
+          "index": 5,
+          "role": "trap",
+          "option": "C",
+          "quote": "top corn producers",
+          "reason": "选项 C 用产地干扰，但原文说的是州，不是男孩的行为。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问塔里克让玉米更好吃的方法。开头先听到他往玉米上涂黄油，接着听到 He knew it tasted good, but butter made it better，转折后的 butter made it better 直接对应 A。B 的营养来自后文玉米对全球的作用，与味道无关；C 的 South Dakota 是产地，D 的植物油原文根本没有提到。",
+          "refs": [
+            0,
+            1,
+            5,
+            6
+          ]
+        }
+      ],
+      "strategy": "题干问让味道变好的方式。先用 corn taste better 定位到开头，注意动作和转折词 but，确认是黄油。B/C/D 分别用营养、产地、植物油干扰。",
+      "pairs": [
+        {
+          "phrase": "slapped some butter on",
+          "equivalent": "slapping some butter on it",
+          "note": "动作一致，选项将过去式改为动名词形式并补充 it。",
+          "index": 0
+        },
+        {
+          "phrase": "butter made it better",
+          "equivalent": "make corn taste better",
+          "note": "原文说黄油让玉米更好吃，题干问的就是让玉米变好吃的方法。",
+          "index": 1
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "prompt": "Why were Tariq and his family invited to South Dakota?",
+      "answer": "B",
+      "listen": "选项都是出行目的，听清谁邀请全家、去那里做什么。",
+      "evidence": [
+        8
+      ],
+      "clip": [
+        43.54,
+        60.15
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "To introduce their corn to tourists.",
+          "zh": "向游客介绍他们的玉米。",
+          "reason": "原文提到旅游业是官员想宣传的产业，但并没有说这一家人要向游客介绍玉米。",
+          "tag": "主体偷换",
+          "refs": [
+            9
+          ]
+        },
+        {
+          "key": "B",
+          "text": "To attend an honorary ceremony.",
+          "zh": "参加一个荣誉典礼。",
+          "reason": "原文直接说一家人受邀去南达科他州参加在玉米宫举行的荣誉典礼，B 是原文的概括。",
+          "tag": "原文概括",
+          "refs": [
+            8
+          ]
+        },
+        {
+          "key": "C",
+          "text": "To share experience with other corn growers.",
+          "zh": "与其他玉米种植者分享经验。",
+          "reason": "报道只说男孩因喜欢玉米出名，完全没有提到与其他种植者交流经验。",
+          "tag": "原文未提",
+          "refs": []
+        },
+        {
+          "key": "D",
+          "text": "To exhibit their corn at the state's Corn Palace.",
+          "zh": "在该州的玉米宫展示他们的玉米。",
+          "reason": "玉米宫是举行典礼的地点，但一家人是去参加典礼，不是去展示玉米。",
+          "tag": "地点干扰",
+          "refs": [
+            8
+          ]
+        }
+      ],
+      "promptZh": "塔里克一家为什么受邀去南达科他州？",
+      "marks": [
+        {
+          "index": 8,
+          "role": "answer",
+          "option": "B",
+          "quote": "attend the honorary ceremony",
+          "reason": "直接表明受邀目的。"
+        },
+        {
+          "index": 8,
+          "role": "trap",
+          "option": "D",
+          "quote": "the state's Corn Palace",
+          "reason": "选项 D 借地点干扰，但原句说是在这里参加典礼，不是展示玉米。"
+        },
+        {
+          "index": 9,
+          "role": "trap",
+          "option": "A",
+          "quote": "tourism",
+          "reason": "选项 A 中的 tourists 与 tourism 相关，但原文是官员想宣传的产业，不是一家人的目的。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问一家人受邀的原因。听到 Tariq and his family were invited to South Dakota 后，直接跟住 to attend，就能确定是参加荣誉典礼，B 正确。A 的 tourism 出现在后一句，是官员想宣传的产业；D 的 Corn Palace 只是举行典礼的地点；C 的种植经验交流全文没有出现。",
+          "refs": [
+            8,
+            9
+          ]
+        }
+      ],
+      "strategy": "题干锁定 invited 的原因。听到 were invited to 后，抓后面的 to attend，地点 Corn Palace 只起修饰作用。后一句的 tourism 和 agriculture 是官员的目的，不是这家人的目的。",
+      "pairs": [
+        {
+          "phrase": "were invited to",
+          "equivalent": "were Tariq and his family invited to",
+          "note": "题干将被动语态还原为疑问句形式，定位一致。",
+          "index": 8
+        },
+        {
+          "phrase": "attend the honorary ceremony",
+          "equivalent": "attend an honorary ceremony",
+          "note": "定冠词改为不定冠词，核心动作和名词一致。",
+          "index": 8
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "这条新闻讲的是一个爱吃玉米的男孩意外走红的故事。7岁的塔里克往玉米上抹了黄油，觉得特别好吃，后来因为公开表达对玉米的喜爱，成了南达科他州的玉米大使，还被称为“玉米小子”。他的在线采访获得数百万播放，甚至被改编成歌。南达科他州是美国玉米主产区之一，玉米为全球提供营养。塔里克说不是每个人都必须喜欢玉米，但都应该试试加黄油。最后他和家人受邀到玉米宫参加荣誉典礼，官员也想借他宣传该州旅游业和农业。",
+      "refs": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    }
+  ]
+}

@@ -1,0 +1,679 @@
+{
+  "edition": "2025 年 12 月四级 · 第 1 套",
+  "sectionName": "Section B · Conversation 2",
+  "titleEn": "Jetlag and Fear of Flying",
+  "titleZh": "时差反应与飞行恐惧",
+  "summary": "对话围绕一个关于航空旅行的电视节目展开。男士对克服时差的部分感兴趣，并决定下次长途飞行时尝试节目中专家的建议。女士虽然时差困扰小，但害怕飞行，并纠正男士关于恐飞比例的说法，认为问题值得关注。",
+  "structure": [
+    {
+      "label": "讨论电视节目与专家建议",
+      "detail": "男士问女士是否看了节目，并对克服时差的部分表示有趣；女士惊讶专家建议不吃东西、不睡觉。",
+      "start": 23,
+      "end": 26
+    },
+    {
+      "label": "文章相反建议与男士决定",
+      "detail": "女士提到过去读的文章给出相反建议，男士因专家有研究支持，决定下次尝试。",
+      "start": 27,
+      "end": 29
+    },
+    {
+      "label": "个人时差与飞行恐惧",
+      "detail": "男士时差问题大，女士幸运仍能适应；女士怕飞，并谈及母亲和自己的焦虑，男士同意节目相关部分太短。",
+      "start": 30,
+      "end": 38
+    },
+    {
+      "label": "恐飞比例纠正与结论",
+      "detail": "男士说20%的人怕飞，女士纠正为四分之一，认为问题普遍值得关注。",
+      "start": 39,
+      "end": 40
+    }
+  ],
+  "difficulty": "本篇的主要难点是区分两类相反建议：文章中的正常饮食与小睡，和电视专家的不吃不睡。另外要抓住女士对数字的纠正（20% 到 a quarter）以及说话人身份的转换。听时注意转折词 Actually 和总结词 so。",
+  "id": "cet4y202512-t1s2-q12-15",
+  "groupId": "cet4y202512-t1-p2-q8-15",
+  "section": "t1s2",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/cet4-2025-12-1.json",
+  "title": "Conversation 2 · Questions 12–15",
+  "audio": "cet4y202512/audio/cet4y202512-t1-p2.mp3",
+  "passageAudio": {
+    "start": 176.31,
+    "end": 362.51
+  },
+  "sentences": [
+    {
+      "index": 23,
+      "start": 178.47,
+      "end": 182.29,
+      "text": "Did you see that television program on air travel last night?",
+      "zh": "你昨晚看了那个关于航空旅行的电视节目吗？",
+      "phrase": "on air travel",
+      "meaning": "关于航空旅行的",
+      "grammar": "该句为一般过去时的一般疑问句，Did 提前表疑问。that television program 特指某个电视节目，on air travel 是介词短语作后置定语。",
+      "listening": "先听 Did you see，然后注意 that television program 后接的 on air travel，确认节目主题。"
+    },
+    {
+      "index": 24,
+      "start": 182.95,
+      "end": 183.03,
+      "text": "Yes.",
+      "zh": "看了。",
+      "phrase": "Yes",
+      "meaning": "用作肯定回答",
+      "grammar": "独立的肯定回答，省略了完整句子。",
+      "listening": "听到 Yes 即可确认对方看了该节目。"
+    },
+    {
+      "index": 25,
+      "start": 183.55,
+      "end": 186.09,
+      "text": "The part about overcoming jetlag was interesting.",
+      "zh": "关于克服时差反应的部分很有趣。",
+      "phrase": "overcoming jetlag",
+      "meaning": "克服时差反应",
+      "grammar": "The part 是主语，about overcoming jetlag 是介词短语修饰 part，其中 overcoming 是动名词。was interesting 是系表结构。",
+      "listening": "抓住 The part about 后面的 overcoming jetlag，注意 interesting 表示评价。"
+    },
+    {
+      "index": 26,
+      "start": 186.73,
+      "end": 192.79,
+      "text": "I was surprised that the expert recommended not eating for the entire journey and avoiding sleeping on the plane.",
+      "zh": "我很惊讶，专家建议整个旅程不吃东西，并且避免在飞机上睡觉。",
+      "phrase": "recommended not eating",
+      "meaning": "建议不要进食",
+      "grammar": "was surprised 后接 that 从句。recommended 后接两个并列的动名词短语（否定式 not eating 和 avoiding sleeping），共同作 recommended 的宾语。",
+      "listening": "先听到 surprised 表示惊讶，然后注意 recommended 后的 not eating 和 avoiding sleeping 两条相反建议。"
+    },
+    {
+      "index": 27,
+      "start": 193.71,
+      "end": 198.89,
+      "text": "I was too, as I read an article on the subject in the past that suggested the opposite.",
+      "zh": "我也是，因为我过去读过一篇关于这个主题的文章，那篇文章的建议正好相反。",
+      "phrase": "suggested the opposite",
+      "meaning": "提出了相反的建议",
+      "grammar": "I was too 是省略句，承接上文的 surprised。as 引导原因状语从句，that 引导定语从句修饰 article。suggested the opposite 表示该文章建议相反。",
+      "listening": "听到 I was too 表示同样惊讶，然后注意 as 后 read an article 和 suggested the opposite。"
+    },
+    {
+      "index": 28,
+      "start": 199.97,
+      "end": 207.15,
+      "text": "It claimed that it was important not to miss meals and that taking a nap on the plane was the best way to adjust to a new time zone.",
+      "zh": "文章声称，不误餐很重要，而且在飞机上小睡是适应新时区的最佳方式。",
+      "phrase": "not to miss meals",
+      "meaning": "不要错过用餐",
+      "grammar": "It claimed 后接两个 that 引导的并列宾语从句。第一个从句中 it was important not to miss meals 里 it 作形式主语；第二个从句中 taking a nap on the plane 是动名词短语作主语。",
+      "listening": "听到 claimed 后注意两个 that 从句：第一个 not to miss meals，第二个 taking a nap... best way。"
+    },
+    {
+      "index": 29,
+      "start": 208.27,
+      "end": 216.17,
+      "text": "Well, the expert on the show did cite research supporting her recommendations, so I guess I'll give it a try next time I fly a long distance.",
+      "zh": "嗯，节目里的专家确实引用了支持她建议的研究，所以我想下次长途飞行时我会试试。",
+      "phrase": "cite research",
+      "meaning": "引用研究",
+      "grammar": "did cite 是强调句，表示确实引用。supporting her recommendations 是现在分词短语作后置定语。so 引导结果状语从句，I guess 是插入语，give it a try 是尝试的意思。",
+      "listening": "听到 did cite research 强调专家有依据，然后注意 so 后 I'll give it a try，表示男士的决定。"
+    },
+    {
+      "index": 30,
+      "start": 217.35,
+      "end": 223.37,
+      "text": "Jetlag is a big problem for me and has been for the last few years, even though I never suffered from it before.",
+      "zh": "时差反应对我来说是个大问题，过去几年一直如此，尽管我以前从未受过影响。",
+      "phrase": "suffer from",
+      "meaning": "遭受",
+      "grammar": "and 连接两个并列谓语 is 和 has been（后省略 a big problem for me）。even though 引导让步状语从句，表示前后对比。",
+      "listening": "听到 Jetlag is a big problem for me，然后注意 even though 后的 never suffered from it before，表示以前没有。"
+    },
+    {
+      "index": 31,
+      "start": 223.37,
+      "end": 233.65,
+      "text": "Well, she did say that jetlag often becomes more of a problem after 40, so I guess I'm lucky that I can still adjust to different time zones well.",
+      "zh": "嗯，她确实说过时差反应在40岁以后常常更成问题，所以我想我很幸运，我现在仍然能很好地适应不同的时区。",
+      "phrase": "adjust to",
+      "meaning": "适应",
+      "grammar": "she did say 表示强调。that 引导宾语从句，so 引导结果状语从句。I'm lucky that... 中 that 引导宾语从句，说明幸运的原因。",
+      "listening": "听到 she did say 后，注意 after 40 和 so I guess，然后听 lucky 和 can still adjust to different time zones well。"
+    },
+    {
+      "index": 32,
+      "start": 234.29,
+      "end": 236.51,
+      "text": "My problem is I'm afraid to fly.",
+      "zh": "我的问题是我害怕飞行。",
+      "phrase": "afraid to fly",
+      "meaning": "害怕飞行",
+      "grammar": "My problem is 后接省略 that 的表语从句。afraid to do 表示害怕做某事。",
+      "listening": "听到 My problem is 后，注意 I'm afraid to fly。"
+    },
+    {
+      "index": 33,
+      "start": 236.85,
+      "end": 238.47,
+      "text": "Oh, I didn't know that.",
+      "zh": "哦，我不知道那件事。",
+      "phrase": "didn't know",
+      "meaning": "不知道",
+      "grammar": "一般过去时表示之前不知道，暗含现在已了解。",
+      "listening": "听到 Oh 和 didn't know that，表示惊讶。"
+    },
+    {
+      "index": 34,
+      "start": 239.11,
+      "end": 247.25,
+      "text": "Actually, my mother is terrified of airplanes to the point where she can't even fly, so our family vacations were always by car or train.",
+      "zh": "实际上，我母亲非常害怕飞机，以至于她甚至不能坐飞机，所以我们家的假期总是坐汽车或火车。",
+      "phrase": "to the point where",
+      "meaning": "达到……的程度",
+      "grammar": "be terrified of 表示害怕。to the point where 引导结果状语从句，表示程度。so 引导结果状语从句，说明家庭度假方式。",
+      "listening": "听到 my mother is terrified of airplanes 后，注意 to the point where she can't even fly，最后 so 后 family vacations were always by car or train。"
+    },
+    {
+      "index": 35,
+      "start": 247.63,
+      "end": 249.03,
+      "text": "I'm not as bad as that.",
+      "zh": "我没那么严重。",
+      "phrase": "not as bad as",
+      "meaning": "不像……那么糟糕",
+      "grammar": "as...as 比较结构，表示程度不如。",
+      "listening": "听到 I'm not as bad as that，表示比较。"
+    },
+    {
+      "index": 36,
+      "start": 249.03,
+      "end": 259.31,
+      "text": "I just get anxious before I fly and feel nervous the whole time we're in the air, which is why I was hoping the television program would cover that topic more than it did.",
+      "zh": "我只是在飞行前会焦虑，而且在我们飞在空中的整个过程中都会紧张，这就是为什么我希望电视节目能更多地涉及那个话题，但它并没有那么多。",
+      "phrase": "get anxious",
+      "meaning": "变得焦虑",
+      "grammar": "before I fly 是时间状语从句，and 连接两个并列谓语 get anxious 和 feel nervous。the whole time we're in the air 作时间状语，which 引导非限制性定语从句，why 引导表语从句解释原因。more than it did 是比较结构，表示节目涉及较少。",
+      "listening": "听到 get anxious before I fly 和 feel nervous，然后 which is why 引出希望，注意 more than it did 表示希望多于实际。"
+    },
+    {
+      "index": 37,
+      "start": 259.31,
+      "end": 259.75,
+      "text": "Yeah.",
+      "zh": "是的。",
+      "phrase": "Yeah",
+      "meaning": "表示同意",
+      "grammar": "口语中的肯定回应。",
+      "listening": "听到 Yeah 表示同意。"
+    },
+    {
+      "index": 38,
+      "start": 260.15,
+      "end": 264.57,
+      "text": "That segment was too brief, especially as so many people have that problem.",
+      "zh": "那部分太简短了，特别是考虑到有那么多人都存在这个问题。",
+      "phrase": "too brief",
+      "meaning": "太简短",
+      "grammar": "especially as 引导原因状语从句，as 表示因为，so many people 表示很多。",
+      "listening": "听到 That segment was too brief，然后 especially as 引出原因 so many people have that problem。"
+    },
+    {
+      "index": 39,
+      "start": 265.09,
+      "end": 267.93,
+      "text": "She said 20% of people are afraid to fly.",
+      "zh": "她说20%的人害怕飞行。",
+      "phrase": "20% of people",
+      "meaning": "百分之二十的人",
+      "grammar": "She said 后接宾语从句，20% of people 作主语，are afraid to fly 是谓语。百分比表达法。",
+      "listening": "注意数字20%，然后听 are afraid to fly。"
+    },
+    {
+      "index": 40,
+      "start": 268.53,
+      "end": 274.51,
+      "text": "Actually, it was a quarter of people, so the problem really is widespread and deserves attention.",
+      "zh": "实际上，是四分之一的人，所以这个问题确实很普遍，值得关注。",
+      "phrase": "a quarter of",
+      "meaning": "四分之一",
+      "grammar": "Actually 表示纠正，it was a quarter of people 是系表结构。so 引导结果状语从句，really is 强调，deserves attention 表示值得关注。",
+      "listening": "听到 Actually 表示转折，然后 a quarter of people 与前面的20%对比，最后 deserves attention 是结论。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 12,
+      "prompt": "What part of the TV program does the man say was interesting?",
+      "answer": "A",
+      "listen": "把哪部分节目令男士感兴趣，与该部分专家给出的两条建议分开。",
+      "evidence": [
+        25
+      ],
+      "clip": [
+        182.88,
+        186.19
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "The part about getting over jetlag.",
+          "zh": "关于克服时差反应的部分。",
+          "tag": "同义概括",
+          "reason": "原文直接说 The part about overcoming jetlag was interesting，其中 getting over 与 overcoming 同义，指克服时差的部分有趣。",
+          "refs": [
+            25
+          ]
+        },
+        {
+          "key": "B",
+          "text": "The part about air travel in the past.",
+          "zh": "关于过去航空旅行的部分。",
+          "tag": "无中生有",
+          "reason": "原文提到 a television program on air travel，但并未讨论过去航空旅行，该选项无依据。",
+          "refs": []
+        },
+        {
+          "key": "C",
+          "text": "The part about not eating on board the plane.",
+          "zh": "关于不在飞机上进食的部分。",
+          "tag": "细节干扰",
+          "reason": "not eating 是节目中专家的一条建议，属于节目内容，但不是男士评价有趣的部分。",
+          "refs": [
+            26
+          ]
+        },
+        {
+          "key": "D",
+          "text": "The part about avoiding sleeping on the plane.",
+          "zh": "关于避免在飞机上睡觉的部分。",
+          "tag": "细节干扰",
+          "reason": "avoiding sleeping 同样是专家建议，不是男士感兴趣的主题。",
+          "refs": [
+            26
+          ]
+        }
+      ],
+      "promptZh": "男士说电视节目的哪个部分很有趣？",
+      "marks": [
+        {
+          "index": 25,
+          "role": "answer",
+          "option": "A",
+          "quote": "overcoming jetlag",
+          "reason": "与选项 A 的 getting over jetlag 同义，是节目有趣的部分。"
+        },
+        {
+          "index": 25,
+          "role": "answer",
+          "option": "A",
+          "quote": "was interesting",
+          "reason": "对应题干中的 was interesting，直接表明男士的评价。"
+        },
+        {
+          "index": 26,
+          "role": "trap",
+          "option": "C",
+          "quote": "not eating",
+          "reason": "这是节目中的一条具体建议，不是男士认为有趣的部分。"
+        },
+        {
+          "index": 26,
+          "role": "trap",
+          "option": "D",
+          "quote": "avoiding sleeping",
+          "reason": "这也是建议之一，干扰对节目有趣主题的判断。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题目问男士对节目哪部分感兴趣。开头男士问对方有没有看昨晚关于航空旅行的节目，对方肯定后，男士直接说 The part about overcoming jetlag was interesting。听到 overcoming jetlag 就是答案线索，它和 A 项的 getting over jetlag 同义。后面会出现专家关于不吃东西和避免睡觉的建议，那些是节目段落里的具体内容，容易干扰，但不是让男士感兴趣的部分。所以选 A。",
+          "refs": [
+            23,
+            25,
+            26
+          ]
+        }
+      ],
+      "strategy": "题干问男士认为节目哪个部分有趣。先定位男士对节目的评价，抓住 overcoming jetlag 这一关键，后面提到的具体建议只是该部分的细节。",
+      "pairs": [
+        {
+          "phrase": "overcoming jetlag",
+          "equivalent": "getting over jetlag",
+          "note": "同义改写，overcome 与 get over 意思相同。",
+          "index": 25
+        },
+        {
+          "phrase": "was interesting",
+          "equivalent": "was interesting",
+          "note": "原词复现，直接对应题干。",
+          "index": 25
+        }
+      ]
+    },
+    {
+      "number": 13,
+      "prompt": "What does the man say he will do next time he flies a long distance?",
+      "answer": "D",
+      "listen": "文章和电视专家给出相反建议，听男士决定下次采纳哪一方。",
+      "evidence": [
+        29
+      ],
+      "clip": [
+        199.9,
+        216.27
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Take a nap to adjust to a new time zone.",
+          "zh": "小睡一会儿以适应新时区。",
+          "tag": "来源错位",
+          "reason": "take a nap 是女士读过的文章里的建议，并非男士决定尝试的做法。",
+          "refs": [
+            28
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Have meals as usual to stay away from hunger.",
+          "zh": "像平常一样进餐以避免饥饿。",
+          "tag": "来源错位",
+          "reason": "not to miss meals 对应照常吃饭，也来自文章，与电视专家建议相反。",
+          "refs": [
+            28
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Concentrate on reading articles recommended by experts.",
+          "zh": "专注阅读专家推荐的文章。",
+          "tag": "无中生有",
+          "reason": "原文只提到专家引用研究，并未说男士打算阅读文章。",
+          "refs": []
+        },
+        {
+          "key": "D",
+          "text": "Try following the advice given by the expert on the show.",
+          "zh": "尝试遵循节目中专家给出的建议。",
+          "tag": "概括总结",
+          "reason": "男士说 expert did cite research，so I guess I'll give it a try，表明他愿意照专家的建议做。",
+          "refs": [
+            29
+          ]
+        }
+      ],
+      "promptZh": "男士说他下次长途飞行时会怎么做？",
+      "marks": [
+        {
+          "index": 29,
+          "role": "answer",
+          "option": "D",
+          "quote": "I'll give it a try",
+          "reason": "对应选项 D 中的 Try following，表示决定尝试。"
+        },
+        {
+          "index": 29,
+          "role": "answer",
+          "option": "D",
+          "quote": "the expert on the show",
+          "reason": "对应选项 D 中的 given by the expert on the show。"
+        },
+        {
+          "index": 28,
+          "role": "trap",
+          "option": "A",
+          "quote": "taking a nap",
+          "reason": "这是文章中的建议，男士并未决定采纳。"
+        },
+        {
+          "index": 28,
+          "role": "trap",
+          "option": "B",
+          "quote": "not to miss meals",
+          "reason": "文章建议不要错过用餐，与电视专家建议相反。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题目问男士下次长途飞行会怎么做。先听到文章和电视专家给出相反建议：文章说不误餐、机上小睡，电视专家建议不吃东西、不睡。随后男士说 the expert on the show did cite research，表示专家有研究支持，然后说 I guess I'll give it a try next time I fly a long distance。give it a try 就是决定尝试，指的是遵循电视专家的建议，对应 D。文章的建议是干扰，男士没有采纳。选 D。",
+          "refs": [
+            27,
+            28,
+            29
+          ]
+        }
+      ],
+      "strategy": "题干锁定男士下次长途飞行的决定。先听出文章和电视专家建议相反，然后注意男士在最后表态：因为专家有研究支持，他愿意试一试。抓住 give it a try 和 next time I fly a long distance。",
+      "pairs": [
+        {
+          "phrase": "I'll give it a try",
+          "equivalent": "Try following",
+          "note": "give it a try 与 Try 同义，表示尝试采纳建议。",
+          "index": 29
+        },
+        {
+          "phrase": "the expert on the show",
+          "equivalent": "the expert on the show",
+          "note": "原词复现，指明建议来源。",
+          "index": 29
+        },
+        {
+          "phrase": "next time I fly a long distance",
+          "equivalent": "next time he flies a long distance",
+          "note": "时态人称转换，均指下次长途飞行。",
+          "index": 29
+        }
+      ]
+    },
+    {
+      "number": 14,
+      "prompt": "Why does the woman think she is lucky?",
+      "answer": "C",
+      "listen": "女士对时差和坐飞机有两种不同的感受，听她把哪件事称作幸运。",
+      "evidence": [
+        31
+      ],
+      "clip": [
+        217.28,
+        233.75
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "She does not have any problem flying.",
+          "zh": "她乘飞机没有任何问题。",
+          "tag": "过度推断",
+          "reason": "原文中她明确说自己 afraid to fly，并非没有任何问题。",
+          "refs": [
+            32
+          ]
+        },
+        {
+          "key": "B",
+          "text": "She can spend a lot of time vacationing.",
+          "zh": "她可以花大量时间度假。",
+          "tag": "无中生有",
+          "reason": "原文提到家庭度假是在男士叙述其母亲时出现，与女士幸运无关。",
+          "refs": []
+        },
+        {
+          "key": "C",
+          "text": "She does not have to worry about jetlag.",
+          "zh": "她不必担心时差反应。",
+          "tag": "同义概括",
+          "reason": "她说自己 can still adjust to different time zones well，所以幸运的是时差困扰小。",
+          "refs": [
+            31
+          ]
+        },
+        {
+          "key": "D",
+          "text": "She has been well treated when traveling.",
+          "zh": "她在旅行时得到了很好的待遇。",
+          "tag": "无中生有",
+          "reason": "原文没有提及旅行中受到的待遇。",
+          "refs": []
+        }
+      ],
+      "promptZh": "女士为什么觉得自己很幸运？",
+      "marks": [
+        {
+          "index": 31,
+          "role": "answer",
+          "option": "C",
+          "quote": "I'm lucky",
+          "reason": "直接表达幸运，定位答案。"
+        },
+        {
+          "index": 31,
+          "role": "answer",
+          "option": "C",
+          "quote": "can still adjust to different time zones well",
+          "reason": "对应选项 C 的不必担心时差反应。"
+        },
+        {
+          "index": 32,
+          "role": "trap",
+          "option": "A",
+          "quote": "afraid to fly",
+          "reason": "她实际害怕飞行，与选项 A 冲突。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题目问女士为什么觉得自己幸运。男士先说 jetlag 是他的大问题，随后女士说专家认为40岁后时差问题更严重，接着她说 I guess I'm lucky that I can still adjust to different time zones well。关键是 lucky 和 adjust to different time zones well，说明她还能适应时差，所以不用太担心 jetlag，对应 C。注意她后面提到害怕飞行，但那是另一个问题，不要混淆。选 C。",
+          "refs": [
+            30,
+            31,
+            32
+          ]
+        }
+      ],
+      "strategy": "题干问女士幸运的原因。先听到男士讲自己时差问题大，然后女士回应专家称40岁后问题更严重，接着说她仍能适应不同时区所以 lucky。抓住 lucky 和 adjust to different time zones well。",
+      "pairs": [
+        {
+          "phrase": "I'm lucky",
+          "equivalent": "she is lucky",
+          "note": "人称转换，题干问女士，原文是第一人称。",
+          "index": 31
+        },
+        {
+          "phrase": "can still adjust to different time zones well",
+          "equivalent": "does not have to worry about jetlag",
+          "note": "能适应时区即不必担心时差，同义概括。",
+          "index": 31
+        }
+      ]
+    },
+    {
+      "number": 15,
+      "prompt": "Why does the woman think the problem of being afraid to fly deserves attention?",
+      "answer": "D",
+      "listen": "一人先报比例，另一人接着纠正；记下女士最后确认的数值。",
+      "evidence": [
+        40
+      ],
+      "clip": [
+        265.02,
+        274.61
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "It has caused heavy losses to many airlines.",
+          "zh": "它给许多航空公司造成了重大损失。",
+          "tag": "无中生有",
+          "reason": "女士只提到受影响人数的比例，没有提及航空公司损失。",
+          "refs": []
+        },
+        {
+          "key": "B",
+          "text": "It impacts female travelers more seriously.",
+          "zh": "它对女性旅客的影响更严重。",
+          "tag": "无中生有",
+          "reason": "原文只给出总体比例，没有性别比较。",
+          "refs": []
+        },
+        {
+          "key": "C",
+          "text": "It has long been ignored by many experts.",
+          "zh": "它长期以来被许多专家忽视。",
+          "tag": "过度推断",
+          "reason": "节目段落太短不等于专家长期忽略，原文没有这一说法。",
+          "refs": []
+        },
+        {
+          "key": "D",
+          "text": "It affects twenty-five percent of people.",
+          "zh": "它影响百分之二十五的人。",
+          "tag": "数字改写",
+          "reason": "女士把男士说的20%纠正为 a quarter of people，即25%，并说因此问题普遍，值得关注。",
+          "refs": [
+            40
+          ]
+        }
+      ],
+      "promptZh": "女士为什么认为害怕飞行的问题值得关注？",
+      "marks": [
+        {
+          "index": 40,
+          "role": "answer",
+          "option": "D",
+          "quote": "a quarter of people",
+          "reason": "四分之一即25%，对应选项 D 的 twenty-five percent of people。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题目问女士为什么认为害怕飞行的问题值得关注。在前面男士说 She said 20% of people are afraid to fly 后，女士用 Actually 纠正，说 it was a quarter of people，也就是四分之一，即25%。她接着说 the problem really is widespread and deserves attention，说明比例高、问题普遍，所以值得关注，对应 D。注意听 Actually 后的纠正数字。选 D。",
+          "refs": [
+            39,
+            40
+          ]
+        }
+      ],
+      "strategy": "题干问女士认为问题值得关注的原因。先听到男士说20%，女士用 Actually 纠正为 a quarter of people，然后说明 widespread 和 deserves attention。关键是 a quarter 等于25%。",
+      "pairs": [
+        {
+          "phrase": "a quarter of people",
+          "equivalent": "twenty-five percent of people",
+          "note": "四分之一即百分之二十五，数字同义。",
+          "index": 40
+        },
+        {
+          "phrase": "deserves attention",
+          "equivalent": "deserves attention",
+          "note": "原词复现，直接对应题干。",
+          "index": 40
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "这段对话围绕一个关于航空旅行的电视节目展开。男士先说自己对克服时差的部分感兴趣，并惊讶于专家建议全程不吃东西、机上不睡觉。接着两人提到一篇旧文章给出相反建议，男士因为专家有研究支持，决定下次长途飞行试试。话题转到个人情况：男士长期受时差困扰，女士则幸运还能适应时差，但她害怕飞行，并提到母亲恐飞更严重。最后男士说专家称20%的人怕飞，女士纠正为四分之一，认为问题普遍值得关注。",
+      "refs": [
+        23,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        34,
+        36,
+        38,
+        39,
+        40
+      ]
+    }
+  ]
+}

@@ -1,0 +1,750 @@
+{
+  "edition": "2025 年 6 月四级 · 第 2 套",
+  "sectionName": "Section C · Passage 3",
+  "titleEn": "A High-Quality Food Business Built on Waste",
+  "titleZh": "从食品浪费中做出高品质生意",
+  "summary": "短文先指出英国零售业每年浪费食品约20万吨，主要来自超市，但独立高端供应商也有少量高质量食品被浪费。法国创业者 Sophie André 在伦敦创办高端手工食品配送服务，后来利用因尺寸形状问题产生的剩余食材开展餐饮业务。与单纯重新分配废食的项目不同，她的公司 Elysia 强调提供高质量产品，并凭借稳定的剩余供应维持菜单和经营。",
+  "structure": [
+    {
+      "label": "英国食品浪费与高端供应商",
+      "detail": "零售浪费主要来自超市，独立高端供应商规模小但质量高",
+      "start": 24,
+      "end": 29
+    },
+    {
+      "label": "Sophie André 的创业起点",
+      "detail": "她搬到伦敦，开始配送高端手工食品",
+      "start": 30,
+      "end": 33
+    },
+    {
+      "label": "与传统食物减废项目的不同",
+      "detail": "不单是重新分配，而是提供高质量产品",
+      "start": 34,
+      "end": 35
+    },
+    {
+      "label": "Elysia 的产品与稳定供应",
+      "detail": "供应稳定使菜单保持规律，公司和客户都受益",
+      "start": 36,
+      "end": 41
+    }
+  ],
+  "difficulty": "数字和比例容易出现张冠李戴，200,000 tonnes 是年度总量，less than one per cent 属于独立高端供应商，都不应直接套到其他对象。比较项目时抓住 not simply ... but to provide a high-quality product。结尾的 surplus、supply、menus 构成因果链，需要按顺序分清哪项是条件，哪项是结果。",
+  "id": "cet4y202506-t2s3-q22-25",
+  "groupId": "cet4y202506-t2-p3-q16-25",
+  "section": "t2s3",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/cet4-2025-06-2.json",
+  "title": "Passage 3 · Questions 22–25",
+  "audio": "cet4y202506/audio/cet4y202506-t2-p3.mp3",
+  "passageAudio": {
+    "start": 350.93,
+    "end": 551.89
+  },
+  "sentences": [
+    {
+      "index": 24,
+      "start": 352.01,
+      "end": 360.11,
+      "text": "The vast majority of the UK's 200,000 tonnes of retail sector's annual food waste comes from supermarkets.",
+      "zh": "英国零售业每年20万吨的食品浪费中，绝大部分来自超市。",
+      "phrase": "the vast majority of",
+      "meaning": "绝大多数",
+      "grammar": "主语是 the vast majority，谓语 comes；of 后接后置修饰 annual food waste；retail sector's 表示零售业的。",
+      "listening": "听到数字 200,000 tonnes 时注意 annual，后面 comes from 引出主要来源。"
+    },
+    {
+      "index": 25,
+      "start": 361.29,
+      "end": 366.33,
+      "text": "But it's a problem that impacts independent luxury food suppliers too.",
+      "zh": "但这个问题也影响到独立的高端食品供应商。",
+      "phrase": "impact",
+      "meaning": "影响",
+      "grammar": "But 表转折，it 指上一句食品浪费问题；that 引导定语从句修饰 problem。",
+      "listening": "听到 But 后注意另外受影响的对象；independent luxury food suppliers 为关键词。"
+    },
+    {
+      "index": 26,
+      "start": 367.01,
+      "end": 368.29,
+      "text": "The scale is small.",
+      "zh": "这种浪费的规模很小。",
+      "phrase": "scale",
+      "meaning": "规模",
+      "grammar": "The scale 指上一句独立高端供应商的浪费规模；is small 直接说明。",
+      "listening": "听到 scale 后注意形容词 small，与前面的 vast majority 形成对比。"
+    },
+    {
+      "index": 27,
+      "start": 368.95,
+      "end": 374.11,
+      "text": "It's estimated at less than one per cent of the UK's food waste total.",
+      "zh": "据估计，它不到英国食品浪费总量的百分之一。",
+      "phrase": "estimate at",
+      "meaning": "估计为",
+      "grammar": "It 指上一句 independent luxury suppliers 的浪费规模；less than one per cent 说明占比很小。",
+      "listening": "听到 less than one per cent 时，确认是总量中的比例，不要与 200,000 tonnes 混。"
+    },
+    {
+      "index": 28,
+      "start": 374.79,
+      "end": 377.85,
+      "text": "But the quality from these suppliers is high.",
+      "zh": "但这些供应商提供的食品质量很高。",
+      "phrase": "quality",
+      "meaning": "质量",
+      "grammar": "But 表转折；from these suppliers 是后置修饰 quality。",
+      "listening": "听到 But the quality 后，注意 high，后面举例子说明高价值食品。"
+    },
+    {
+      "index": 29,
+      "start": 378.65,
+      "end": 386.55,
+      "text": "Everything from specialist cheeses to sought-after coffee beans gets thrown away every day in the current food system.",
+      "zh": "从特色奶酪到抢手的咖啡豆，各种食品每天都被扔进当前的食品体系。",
+      "phrase": "sought-after",
+      "meaning": "受欢迎的，抢手的",
+      "grammar": "Everything 是主语，from...to... 表示范围；gets thrown away 是被动语态，描述这些优质食品被丢弃的情况。",
+      "listening": "听到 from...to... 后抓住两端例子，结尾 every day 说明频率。"
+    },
+    {
+      "index": 30,
+      "start": 386.55,
+      "end": 391.53,
+      "text": "This is where French entrepreneur Sophie André comes in.",
+      "zh": "这正是法国创业者索菲·安德烈介入的地方。",
+      "phrase": "come in",
+      "meaning": "介入，起作用",
+      "grammar": "This 指上文的食品浪费问题；where 引导表语从句，说明背景。",
+      "listening": "听到 This is where 后注意人名，表示新人物出场。"
+    },
+    {
+      "index": 31,
+      "start": 392.09,
+      "end": 400.69,
+      "text": "In 2016 she moved to London and began by setting up a business delivering luxury hand-made food across the city.",
+      "zh": "2016 年，她搬到伦敦，创办了一家公司，在伦敦各地配送高端手工食品。",
+      "phrase": "set up",
+      "meaning": "创办，建立",
+      "grammar": "In 2016 时间状语；moved 和 began 并列；by setting up... 说明创业方式；delivering... 为现在分词短语作后置定语修饰 business。",
+      "listening": "听到 In 2016 后注意 moved to London；重点抓 setting up a business delivering...，回答创业业务。"
+    },
+    {
+      "index": 32,
+      "start": 401.61,
+      "end": 404.83,
+      "text": "\"Food delivery seems to be a big thing here,\" she says.",
+      "zh": "她说：“食品配送在这里似乎是件大事。”",
+      "phrase": "a big thing",
+      "meaning": "重要或流行的事",
+      "grammar": "直接引语，seems to be 表示推测；here 指伦敦。",
+      "listening": "听到引语后，注意 Food delivery 和 big thing，说明她观察到的市场。"
+    },
+    {
+      "index": 33,
+      "start": 405.63,
+      "end": 408.47,
+      "text": "\"So I started delivering products by bicycle.",
+      "zh": "“于是我开始骑自行车配送产品。”",
+      "phrase": "by bicycle",
+      "meaning": "骑自行车",
+      "grammar": "So 承接上文；started delivering 表明动作；by bicycle 是配送方式。",
+      "listening": "听到 started delivering 后注意 by bicycle，不要与租自行车混淆。"
+    },
+    {
+      "index": 34,
+      "start": 409.15,
+      "end": 420.53,
+      "text": "Talking with local producers I learned that a small part of the production is sometimes wasted due to problems with size or shape, but the quality of the products remains unchanged.",
+      "zh": "在与当地生产商交谈时，我了解到，由于尺寸或形状问题，有时会有一小部分产品被浪费，但产品质量保持不变。",
+      "phrase": "due to",
+      "meaning": "由于",
+      "grammar": "Talking with... 现在分词作时间状语；that 引导 learned 的宾语从句；从句中 a small part... is wasted 为主干；but 后并列说明质量不变。",
+      "listening": "听到 Talking with local producers 后，注意 due to 后面原因 size or shape，结尾 but 后 quality remains unchanged。"
+    },
+    {
+      "index": 35,
+      "start": 421.81,
+      "end": 431.67,
+      "text": "Unlike many food waste projects that have sprung up in recent years, the idea is not simply to redistribute waste food, but to provide a high-quality product.",
+      "zh": "与近年来涌现的许多食品浪费项目不同，这个想法不是简单地重新分配废弃食品，而是提供高质量的产品。",
+      "phrase": "spring up",
+      "meaning": "涌现",
+      "grammar": "Unlike many food waste projects 前置比较；that 引导定语从句修饰 projects；主句 the idea is not... but... 对比否定与肯定。",
+      "listening": "听到 Unlike 后注意比较对象；跟住 not simply to... but to...，后者为重点。"
+    },
+    {
+      "index": 36,
+      "start": 432.89,
+      "end": 439.53,
+      "text": "André's company Elysia offers breakfasts and snacks specifically aimed at business meetings and events.",
+      "zh": "安德烈的公司 Elysia 提供专门针对商务会议和活动的早餐和零食。",
+      "phrase": "aim at",
+      "meaning": "针对，面向",
+      "grammar": "André's company Elysia 为主语；offers 谓语；aimed at... 过去分词短语修饰 breakfasts and snacks。",
+      "listening": "听到 Elysia 后注意 offers 后产品，结尾 aimed at 说明目标客户。"
+    },
+    {
+      "index": 37,
+      "start": 439.53,
+      "end": 447.43,
+      "text": "Once sourced, Elysia uses waste products to create \"simple, natural, straightforward\" meals and snacks.",
+      "zh": "一旦采购到食材，Elysia 就利用废弃产品制作“简单、天然、直接”的餐食和零食。",
+      "phrase": "once sourced",
+      "meaning": "一旦获得供应",
+      "grammar": "Once sourced 为省略主语的时间状语；主句 Elysia uses waste products to create...；to create 表目的。",
+      "listening": "听到 Once sourced 后，注意 uses waste products 和 create 后的描述，区分原料与成品。"
+    },
+    {
+      "index": 38,
+      "start": 448.41,
+      "end": 451.49,
+      "text": "Perhaps unlike other waste food, the supply is regular.",
+      "zh": "也许与其他废弃食品不同，这种供应是稳定的。",
+      "phrase": "regular",
+      "meaning": "规律的，稳定的",
+      "grammar": "Perhaps unlike other waste food 是插入语；the supply is regular 为主句。",
+      "listening": "听到 Perhaps unlike 后，注意 the supply 和 regular，这是与普通废弃食品的差异。"
+    },
+    {
+      "index": 39,
+      "start": 452.45,
+      "end": 455.31,
+      "text": "Suppliers will always have a certain amount of surplus.",
+      "zh": "供应商总会有一定数量的剩余。",
+      "phrase": "a certain amount of",
+      "meaning": "一定数量的",
+      "grammar": "Suppliers 为主语；will always have 表将来和确定性；a certain amount of surplus 为宾语。",
+      "listening": "听到 Suppliers will always have 后，注意 surplus，说明剩余是常态。"
+    },
+    {
+      "index": 40,
+      "start": 456.21,
+      "end": 458.33,
+      "text": "So the menus remain regular too.",
+      "zh": "因此菜单也能保持稳定。",
+      "phrase": "remain",
+      "meaning": "保持",
+      "grammar": "So 表结果；the menus 为主语；remain regular 说明现状；too 指与 supply 一致。",
+      "listening": "听到 So 后注意结果，menus remain regular 说明供应稳定带来的结果。"
+    },
+    {
+      "index": 41,
+      "start": 459.17,
+      "end": 462.65,
+      "text": "André believes this benefits both her business and her customers.",
+      "zh": "安德烈认为这对她的公司和客户都有好处。",
+      "phrase": "benefit",
+      "meaning": "使受益",
+      "grammar": "André believes 后省略 that；this 指上文的稳定供应和菜单；both...and... 连接两个受益对象。",
+      "listening": "听到 André believes 后注意 this，再听 both...and... 谁受益。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 22,
+      "prompt": "What do we learn about the UK's retail sector food waste?",
+      "answer": "B",
+      "listen": "听清年总量属于哪个行业，再留意绝大部分出自哪类商家。",
+      "evidence": [
+        24
+      ],
+      "clip": [
+        351.94,
+        360.21
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "It amounts to 2,000 tons daily.",
+          "zh": "它每天达到2000吨。",
+          "reason": "原文给的是每年20万吨，选项换成每日2000吨，既改时间也改数字。",
+          "tag": "数字偏差",
+          "refs": [
+            24
+          ]
+        },
+        {
+          "key": "B",
+          "text": "It mostly comes from supermarkets.",
+          "zh": "它主要来自超市。",
+          "reason": "英国零售业每年浪费的食物中，绝大部分来自超市，正好回答主要来源。",
+          "tag": "原文概括",
+          "refs": [
+            24
+          ]
+        },
+        {
+          "key": "C",
+          "text": "It is estimated at 11% of the UK's total food supply.",
+          "zh": "它估计占英国食品供应总量的11%。",
+          "reason": "原文中 less than one per cent 说的是独立高端供应商占英国食品浪费总量的比例，不是零售浪费占食品供应的11%。",
+          "tag": "主体偷换",
+          "refs": [
+            27
+          ]
+        },
+        {
+          "key": "D",
+          "text": "It has a lot to do with independent luxury food suppliers.",
+          "zh": "它与独立的奢侈食品供应商有很大关系。",
+          "reason": "独立高端供应商也有浪费，但后文说明其规模很小，不能说与零售总量有重大关系。",
+          "tag": "过度推断",
+          "refs": [
+            25,
+            26
+          ]
+        }
+      ],
+      "promptZh": "关于英国的零售业食品浪费，我们了解到什么？",
+      "marks": [
+        {
+          "index": 24,
+          "role": "answer",
+          "option": "B",
+          "quote": "The vast majority",
+          "reason": "对应选项中的 mostly。"
+        },
+        {
+          "index": 24,
+          "role": "answer",
+          "option": "B",
+          "quote": "comes from supermarkets",
+          "reason": "直接对应选项中的 supermarkets 来源。"
+        },
+        {
+          "index": 24,
+          "role": "trap",
+          "option": "A",
+          "quote": "200,000 tonnes",
+          "reason": "原文是年度总量，选项改成每日2000吨。"
+        },
+        {
+          "index": 25,
+          "role": "trap",
+          "option": "D",
+          "quote": "independent luxury food suppliers",
+          "reason": "这里只说也影响到这些供应商，不能推出与零售浪费总量有很大关系。"
+        },
+        {
+          "index": 27,
+          "role": "trap",
+          "option": "C",
+          "quote": "less than one per cent",
+          "reason": "该比例属于独立高端供应商，且对象是食品浪费总量，不是全国食品供应。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问英国零售业食品浪费的整体情况。开头先听到 200,000 tonnes 和 annual food waste，再跟住 comes from supermarkets，就能锁定主要来源是超市，选 B。听到 200,000 tonnes 别急着选 A，原文说的是年度总量，不是每日2000吨。后面出现 less than one per cent 时，那是独立高端供应商的占比，不适用于零售业。",
+          "refs": [
+            24,
+            25,
+            27
+          ]
+        }
+      ],
+      "strategy": "题干问英国零售业食品浪费的整体情况。先抓 annual food waste 和 comes from supermarkets，majority 对应 mostly。",
+      "pairs": [
+        {
+          "phrase": "The vast majority",
+          "equivalent": "mostly",
+          "note": "同义替换，表示主要部分。",
+          "index": 24
+        },
+        {
+          "phrase": "comes from supermarkets",
+          "equivalent": "comes from supermarkets",
+          "note": "原词复现，来源一致。",
+          "index": 24
+        }
+      ]
+    },
+    {
+      "number": 23,
+      "prompt": "What does Sophie André's business do in London?",
+      "answer": "C",
+      "listen": "留心创业时的主营业务，把配送方式、商品举例和后来的项目宗旨分开。",
+      "evidence": [
+        31
+      ],
+      "clip": [
+        386.48,
+        400.79
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "It rents bicycles to deliver food.",
+          "zh": "它出租自行车来配送食品。",
+          "reason": "她骑自行车送货，未经营单车出租。",
+          "tag": "动作偷换",
+          "refs": [
+            33
+          ]
+        },
+        {
+          "key": "B",
+          "text": "It sells sought-after coffee beans.",
+          "zh": "它销售抢手的咖啡豆。",
+          "reason": "咖啡豆是高端食品遭浪费的例子，不是她公司的业务。",
+          "tag": "原文未提",
+          "refs": [
+            29
+          ]
+        },
+        {
+          "key": "C",
+          "text": "It delivers luxury hand-made food.",
+          "zh": "它配送奢侈的手工制作食品。",
+          "reason": "她在伦敦创办的业务是全城配送高档手工食品，选项同时保留了商品和动作。",
+          "tag": "原词复现",
+          "refs": [
+            31
+          ]
+        },
+        {
+          "key": "D",
+          "text": "It recycles waste food from the city.",
+          "zh": "它回收利用来自城市的废弃食品。",
+          "reason": "利用剩余食材是后文展开的做法，这里介绍她最初的配送业务。",
+          "tag": "时态与动作",
+          "refs": [
+            37
+          ]
+        }
+      ],
+      "promptZh": "Sophie André 的公司在伦敦做什么？",
+      "marks": [
+        {
+          "index": 31,
+          "role": "answer",
+          "option": "C",
+          "quote": "setting up a business",
+          "reason": "说明这是她在伦敦创办的业务。"
+        },
+        {
+          "index": 31,
+          "role": "answer",
+          "option": "C",
+          "quote": "delivering luxury hand-made food",
+          "reason": "对应配送豪华手工食品的核心业务。"
+        },
+        {
+          "index": 33,
+          "role": "trap",
+          "option": "A",
+          "quote": "by bicycle",
+          "reason": "自行车是配送方式，不是出租业务。"
+        },
+        {
+          "index": 29,
+          "role": "trap",
+          "option": "B",
+          "quote": "sought-after coffee beans",
+          "reason": "这是高端食品被浪费的例子，不是她的销售商品。"
+        },
+        {
+          "index": 37,
+          "role": "trap",
+          "option": "D",
+          "quote": "uses waste products",
+          "reason": "利用废弃食材是后来的做法，且不是回收城市废弃物。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问 Sophie André 在伦敦的业务。听到 In 2016 she moved to London 后，重点抓 setting up a business delivering luxury hand-made food，就能确定她创办的是高端手工食品配送，选 C。听到 by bicycle 是配送方式，不要误以为出租自行车。后面的 coffee beans 和 waste products 都不是她最初的业务内容。",
+          "refs": [
+            29,
+            31,
+            33,
+            37
+          ]
+        }
+      ],
+      "strategy": "题干问 Sophie André 在伦敦的业务是什么。定位 In 2016 she moved to London，接着 setting up a business delivering luxury hand-made food 同时给出业务和商品。",
+      "pairs": [
+        {
+          "phrase": "setting up a business",
+          "equivalent": "It",
+          "note": "指代她创办的公司。",
+          "index": 31
+        },
+        {
+          "phrase": "delivering luxury hand-made food",
+          "equivalent": "delivers luxury hand-made food",
+          "note": "动词形式调整，核心动作和商品一致。",
+          "index": 31
+        }
+      ]
+    },
+    {
+      "number": 24,
+      "prompt": "In what way does Sophie André's business differ from many food waste projects?",
+      "answer": "D",
+      "listen": "比较普通食物减废项目与她的项目，两者在最终交付给顾客的东西上差在哪里。",
+      "evidence": [
+        35
+      ],
+      "clip": [
+        409.08,
+        431.77
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "It pays special attention to the size and shape of its products.",
+          "zh": "它特别关注其产品的大小和形状。",
+          "reason": "尺寸形状解释了食材为什么剩余，不是她项目的独特目标。",
+          "tag": "原因混淆",
+          "refs": [
+            34
+          ]
+        },
+        {
+          "key": "B",
+          "text": "It tries to escape the constraints of the current food system.",
+          "zh": "它试图摆脱当前食品系统的限制。",
+          "reason": "原文只提到当前食品体系中有浪费，没有表述她要脱离该体系。",
+          "tag": "过度推断",
+          "refs": [
+            29
+          ]
+        },
+        {
+          "key": "C",
+          "text": "It cooperates closely with local producers.",
+          "zh": "它与当地生产商密切合作。",
+          "reason": "她确实与供应商交谈以了解浪费，但比较项目时强调成品质量，不是合作程度。",
+          "tag": "原文未提",
+          "refs": [
+            34
+          ]
+        },
+        {
+          "key": "D",
+          "text": "It aims to provide high-quality products.",
+          "zh": "它旨在提供高质量的产品。",
+          "reason": "许多项目重在重新分发剩余食品，她还要把食材做成优质产品，差别就在成品质量。",
+          "tag": "同义改写",
+          "refs": [
+            35
+          ]
+        }
+      ],
+      "promptZh": "Sophie André 的公司与许多食品浪费项目有何不同？",
+      "marks": [
+        {
+          "index": 35,
+          "role": "answer",
+          "option": "D",
+          "quote": "Unlike many food waste projects",
+          "reason": "题干问差异，这里直接比较其他项目。"
+        },
+        {
+          "index": 35,
+          "role": "answer",
+          "option": "D",
+          "quote": "but to provide a high-quality product",
+          "reason": "核心差异是提供高质量产品。"
+        },
+        {
+          "index": 34,
+          "role": "trap",
+          "option": "A",
+          "quote": "size or shape",
+          "reason": "尺寸形状是产品被浪费的原因，不是项目卖点。"
+        },
+        {
+          "index": 29,
+          "role": "trap",
+          "option": "B",
+          "quote": "current food system",
+          "reason": "只是说明现有体系中有浪费，未涉及摆脱限制。"
+        },
+        {
+          "index": 34,
+          "role": "trap",
+          "option": "C",
+          "quote": "Talking with local producers",
+          "reason": "与生产商交谈不等于密切合作，也不在题干比较中。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问她的项目和其他食品浪费项目有何不同。听到 Unlike many food waste projects 就要集中比较。跟住 not simply to redistribute waste food 是否定普通做法，but to provide a high-quality product 才是她的目标，因此选 D。size or shape 只是剩余产生的原因，local producers 也不是差异点。",
+          "refs": [
+            29,
+            34,
+            35
+          ]
+        }
+      ],
+      "strategy": "题干问差异点。听到 Unlike many food waste projects 就锁定比较句，not simply to redistribute waste food 是否定，but 后才是她的目标。",
+      "pairs": [
+        {
+          "phrase": "Unlike many food waste projects",
+          "equivalent": "differ from many food waste projects",
+          "note": "不同与差异同义。",
+          "index": 35
+        },
+        {
+          "phrase": "to provide a high-quality product",
+          "equivalent": "to provide high-quality products",
+          "note": "单复数调整，核心相同。",
+          "index": 35
+        }
+      ]
+    },
+    {
+      "number": 25,
+      "prompt": "Why will suppliers always have a certain amount of surplus?",
+      "answer": "A",
+      "listen": "依次听固定余量、稳定供货和稳定菜单，留心三者的先后关系。",
+      "evidence": [
+        38,
+        39,
+        40
+      ],
+      "clip": [
+        439.46,
+        458.43
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "To ensure a regular supply.",
+          "zh": "为了确保有规律的供应。",
+          "reason": "供应商总有一定余量，所以公司能稳定取得食材，供应得以保持规律。",
+          "tag": "因果概括",
+          "refs": [
+            38,
+            39,
+            40
+          ]
+        },
+        {
+          "key": "B",
+          "text": "To maintain a unique menu.",
+          "zh": "为了保持独特的菜单。",
+          "reason": "原文说菜单能保持稳定，选项换成保持独特。",
+          "tag": "原词干扰",
+          "refs": [
+            40
+          ]
+        },
+        {
+          "key": "C",
+          "text": "To make up for the waste products.",
+          "zh": "为了弥补废弃产品。",
+          "reason": "余货本身被利用，文中没说用它弥补废品。",
+          "tag": "动作偷换",
+          "refs": [
+            37
+          ]
+        },
+        {
+          "key": "D",
+          "text": "To meet customers' urgent demand.",
+          "zh": "为了满足顾客的紧急需求。",
+          "reason": "讲者谈日常可预期的供应，没有紧急需求。",
+          "tag": "无中生有",
+          "refs": [
+            41
+          ]
+        }
+      ],
+      "promptZh": "为什么供应商总会有一定数量的剩余？",
+      "marks": [
+        {
+          "index": 38,
+          "role": "answer",
+          "option": "A",
+          "quote": "the supply is regular",
+          "reason": "对应选项中的 regular supply。"
+        },
+        {
+          "index": 39,
+          "role": "answer",
+          "option": "A",
+          "quote": "a certain amount of surplus",
+          "reason": "剩余是稳定供应的基础条件。"
+        },
+        {
+          "index": 40,
+          "role": "trap",
+          "option": "B",
+          "quote": "menus remain regular",
+          "reason": "原文说菜单稳定，选项改为独特菜单。"
+        },
+        {
+          "index": 37,
+          "role": "trap",
+          "option": "C",
+          "quote": "waste products",
+          "reason": "废弃产品被用来制作餐食，不是用来弥补废品。"
+        },
+        {
+          "index": 41,
+          "role": "trap",
+          "option": "D",
+          "quote": "customers",
+          "reason": "文中提到客户受益，但没有紧急需求。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题目问供应商为什么会剩余，实际考察这段因果链。先听到 supply is regular，接着 Suppliers will always have a certain amount of surplus，最后 so menus remain regular。题干中的 surplus 是给定条件，A 的 regular supply 是这段要强调的结果，因此选 A。听到 menus remain regular 时不要误选 unique menu，customer 后面也没有紧急需求。",
+          "refs": [
+            37,
+            38,
+            39,
+            40,
+            41
+          ]
+        }
+      ],
+      "strategy": "题干锁定 surplus。定位到最后三句，先有 supply is regular，再有 Suppliers will always have a certain amount of surplus，最后 menus remain regular，稳定供应是核心信息。",
+      "pairs": [
+        {
+          "phrase": "the supply is regular",
+          "equivalent": "a regular supply",
+          "note": "原词复现，词性调整。",
+          "index": 38
+        },
+        {
+          "phrase": "Suppliers will always have a certain amount of surplus",
+          "equivalent": "ensure a regular supply",
+          "note": "供应商总有剩余，保证了稳定供给。",
+          "index": 39
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "这篇短文先指出英国零售业每年浪费约20万吨食品，主要来自超市，但独立高端供应商也有少量高质量食品被浪费。接着引入法国创业者 Sophie André，她在伦敦创办高端手工食品配送，后来了解到生产商常因尺寸形状问题产生剩余。她的公司 Elysia 用这些剩余食材制作高质量简餐，供应商务会议。与单纯重新分配废食的项目不同，她强调产品质量；供应商总有剩余使供应和菜单都保持稳定，最终让公司和客户都受益。",
+      "refs": [
+        24,
+        25,
+        29,
+        31,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41
+      ]
+    }
+  ]
+}

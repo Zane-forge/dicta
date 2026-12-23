@@ -1,0 +1,393 @@
+{
+  "edition": "2025 年 6 月四级 · 第 1 套",
+  "sectionName": "Section A · News Report 2",
+  "titleEn": "Arrests in Marion County Mail Thefts",
+  "titleZh": "马里恩县邮件盗窃案嫌疑人被捕",
+  "summary": "周四宣布逮捕两人，他们涉嫌多次从美国邮政局在马里恩县的收件箱中偷取邮件，并持有被盗邮政钥匙。调查视频拍到两人把偷来的邮件装进自己的车里，钥匙也被警方追回。两人分别因邮件盗窃和持有钥匙面临不同年限的联邦监禁。",
+  "structure": [
+    {
+      "label": "逮捕通报",
+      "detail": "两人被捕及涉及的邮件盗窃和持有钥匙罪名",
+      "start": 11,
+      "end": 13
+    },
+    {
+      "label": "嫌疑人作案概况",
+      "detail": "两名 23 岁男子多次偷邮件，持续约四个月",
+      "start": 14,
+      "end": 15
+    },
+    {
+      "label": "调查取证",
+      "detail": "监控视频和追回邮政钥匙",
+      "start": 16,
+      "end": 17
+    },
+    {
+      "label": "可能刑罚",
+      "detail": "两项罪名分别对应的最高刑期",
+      "start": 18,
+      "end": 18
+    }
+  ],
+  "difficulty": "人物、罪名、年龄和年限集中出现，容易把 23 岁、约四个月、五年和十年混在一起。听数字时先看它跟的是年龄、作案时长还是最高刑期；听到 up to 就准备记后面的年限，并把五年对应邮件盗窃、十年对应持有钥匙。",
+  "id": "cet4y202506-t1s1-q3-4",
+  "groupId": "cet4y202506-t1-p1-q1-7",
+  "section": "t1s1",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/cet4-2025-06-1.json",
+  "title": "News Report 2 · Questions 3–4",
+  "audio": "cet4y202506/audio/cet4y202506-t1-p1.mp3",
+  "passageAudio": {
+    "start": 119.48,
+    "end": 229.11
+  },
+  "sentences": [
+    {
+      "index": 11,
+      "start": 121.71,
+      "end": 124.03,
+      "text": "Two arrests were announced Thursday.",
+      "zh": "周四，官方宣布逮捕了两人。",
+      "phrase": "Two arrests",
+      "meaning": "两起逮捕",
+      "grammar": "本句用被动语态，先交代逮捕数量和时间。",
+      "listening": "开头抓 Two arrests，再听 Thursday 确认时间。"
+    },
+    {
+      "index": 12,
+      "start": 124.87,
+      "end": 128.69,
+      "text": "The arrests were in connection with a string of mail thefts from U.S.",
+      "zh": "这些逮捕与一连串邮件盗窃案有关，邮件来自美国……",
+      "phrase": "in connection with",
+      "meaning": "与……有关",
+      "grammar": "The arrests 是主句主语，were in connection with 引出逮捕原因。from U.S. 与下一句 Postal Service's collection boxes 跨句构成完整地点。",
+      "listening": "先听懂 in connection with 表示逮捕与指控有关，句尾 from U.S. 不要断开，继续等 Postal Service。"
+    },
+    {
+      "index": 13,
+      "start": 130.03,
+      "end": 137.77,
+      "text": "Postal Service's collection boxes in Marion County and for the possession of a stolen postal key, according to the Department of Justice.",
+      "zh": "这些邮件是从美国邮政局设在马里恩县的收件箱中被盗的，逮捕还与持有被盗邮政钥匙有关，司法部表示。",
+      "phrase": "possession",
+      "meaning": "持有，占有",
+      "grammar": "collection boxes 承接上句，是邮件被盗地点；and for the possession of a stolen postal key 与前面 in connection with 并列，说明第二项指控。according to the Department of Justice 交代消息来源。",
+      "listening": "听到 Postal Service 后确认案发单位，接着抓 Marion County；for the possession of 后面是 a stolen postal key，别把 key 听成 boxes。"
+    },
+    {
+      "index": 14,
+      "start": 138.93,
+      "end": 152.55,
+      "text": "Jordan Jax and Tarod Goodman, both 23, were arrested after evidence gathered in an investigation showed the pair stole mail on multiple occasions using a postal key, according to a news release.",
+      "zh": "据一份新闻稿称，乔丹·贾克斯和塔罗德·古德曼均为 23 岁。调查收集的证据显示，两人多次使用邮政钥匙偷取邮件，随后他们被逮捕。",
+      "phrase": "on multiple occasions",
+      "meaning": "多次",
+      "grammar": "after 引导时间状语从句，说明逮捕发生在调查证据出来之后。从句里 evidence gathered in an investigation showed 后接 that 从句，the pair 指前面的两人，using a postal key 是偷邮件的手段。",
+      "listening": "先抓两个人名和 both 23；听到 evidence showed 后，重点等 stole mail on multiple occasions。"
+    },
+    {
+      "index": 15,
+      "start": 153.63,
+      "end": 157.07,
+      "text": "Jax and Goodman stole mail for around four months.",
+      "zh": "贾克斯和古德曼偷取邮件持续了大约四个月。",
+      "phrase": "for around four months",
+      "meaning": "持续约四个月",
+      "grammar": "一般过去时 stole 表示过去一段时间的动作，around 表示约数，不是确切天数。",
+      "listening": "抓住 stole mail 后面跟的时间段 four months，这个词组与紧接着的年份数字要分开记。"
+    },
+    {
+      "index": 16,
+      "start": 157.85,
+      "end": 166.41,
+      "text": "Investigators reviewed videos of the collection boxes; the video showed the two men loading the stolen mail into Jax's vehicle.",
+      "zh": "调查人员查看了收件箱的监控视频；视频显示两人把偷来的邮件装进贾克斯的车里。",
+      "phrase": "loading … into",
+      "meaning": "把……装进",
+      "grammar": "分号连接两个分句，the video 指前面 videos 中的画面。showed 后接 the two men loading...，loading 是现在分词作补语，说明画面内容。",
+      "listening": "听到 reviewed videos 后，注意 loading the stolen mail into Jax's vehicle，装车的是偷来的邮件。"
+    },
+    {
+      "index": 17,
+      "start": 167.29,
+      "end": 173.49,
+      "text": "Investigators were also able to recover the key that was used to open the collection boxes.",
+      "zh": "调查人员还成功找回了用于打开收件箱的那把钥匙。",
+      "phrase": "recover",
+      "meaning": "追回，找回",
+      "grammar": "were able to recover 表示成功追回。that was used to open the collection boxes 是定语从句，修饰 the key，说明钥匙的用途。",
+      "listening": "听到 able to recover 后，确认宾语是 the key；后面的 used to open 是用途，不是打开箱子这个动作的结果。"
+    },
+    {
+      "index": 18,
+      "start": 174.69,
+      "end": 183.03,
+      "text": "Jax and Goodman each face up to five years in federal prison in the mail thefts and up to ten years for possession of the postal key.",
+      "zh": "贾克斯和古德曼每人因邮件盗窃面临最高五年联邦监禁，因持有邮政钥匙面临最高十年。",
+      "phrase": "face up to",
+      "meaning": "面临最高……刑罚",
+      "grammar": "each face 表示两人分别面临。and 连接两项刑罚：in the mail thefts 对应五年，for possession of the postal key 对应十年。up to 表示上限，不一定是最终刑期。",
+      "listening": "先听到 each face up to，马上准备记数字；把 five years 对应 mail thefts，把 ten years 对应 possession of the postal key。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 3,
+      "prompt": "What did Jordan Jax and Tarod Goodman do according to a news release?",
+      "answer": "A",
+      "listen": "听清两人反复做的动作，并把作案物品和被盗物品分开。",
+      "evidence": [
+        14
+      ],
+      "clip": [
+        129.96,
+        152.65
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Stole mail several times.",
+          "zh": "多次盗窃邮件。",
+          "reason": "调查证据显示他们 stole mail on multiple occasions，multiple occasions 与 several times 同义，动作和频率都吻合。",
+          "tag": "原文同义改写",
+          "refs": [
+            14
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Forged postal keys illegally.",
+          "zh": "非法伪造邮政钥匙。",
+          "reason": "原文说的是 possession of a stolen postal key，钥匙是被盗的，不是伪造的。",
+          "tag": "动作替换",
+          "refs": [
+            13
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Attacked postmen on multiple occasions.",
+          "zh": "多次袭击邮递员。",
+          "reason": "原文只提到多次偷邮件，multiple occasions 修饰的是偷邮件，不是袭击邮递员。",
+          "tag": "无中生有",
+          "refs": [
+            14,
+            15
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Broke a number of postal collection boxes.",
+          "zh": "破坏了多个邮政收集箱。",
+          "reason": "原文说 key was used to open the collection boxes，是打开收件箱，不是破坏。",
+          "tag": "动作替换",
+          "refs": [
+            17
+          ]
+        }
+      ],
+      "promptZh": "根据新闻稿，乔丹·贾克斯和塔罗德·古德曼做了什么？",
+      "marks": [
+        {
+          "index": 14,
+          "role": "answer",
+          "option": "A",
+          "quote": "stole mail on multiple occasions",
+          "reason": "直接对应选项 A 的多次盗邮件。"
+        },
+        {
+          "index": 14,
+          "role": "support",
+          "option": "A",
+          "quote": "using a postal key",
+          "reason": "说明作案方式是使用邮政钥匙。"
+        },
+        {
+          "index": 13,
+          "role": "trap",
+          "option": "B",
+          "quote": "stolen postal key",
+          "reason": "钥匙是被盗的，不是伪造的。"
+        },
+        {
+          "index": 15,
+          "role": "trap",
+          "option": "C",
+          "quote": "stole mail for around four months",
+          "reason": "这里说的是偷邮件持续约四个月，不是袭击邮递员。"
+        },
+        {
+          "index": 17,
+          "role": "trap",
+          "option": "D",
+          "quote": "open the collection boxes",
+          "reason": "钥匙用来打开收件箱，并非破坏箱子。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问新闻稿里两人做了什么。听到人名 Jordan Jax and Tarod Goodman 后，重点等 evidence ... showed 后面的内容。原词是 `stole mail on multiple occasions`，选项 A 把它简化为 stole mail several times。听到 postal key 时要分清：`stolen postal key` 说明钥匙是偷来的，B 改成了伪造。后面的 `for around four months` 只是说明持续时间，不是袭击邮递员；`open the collection boxes` 是打开箱子，不是破坏。",
+          "refs": [
+            13,
+            14,
+            15,
+            17
+          ]
+        }
+      ],
+      "strategy": "题干用人名和 news release 定位。人名之后紧跟调查证据，重点听 evidence ... showed 后面的动作。postal key 和 collection boxes 可能成为干扰，但它们分别指作案工具和案发位置，不能替代偷邮件这个核心动作。",
+      "pairs": [
+        {
+          "index": 14,
+          "phrase": "Jordan Jax and Tarod Goodman",
+          "equivalent": "Jordan Jax and Tarod Goodman",
+          "note": "新闻稿中的人名与题干完全一致。"
+        },
+        {
+          "index": 14,
+          "phrase": "stole mail on multiple occasions",
+          "equivalent": "Stole mail several times",
+          "note": "multiple occasions 与 several times 同义替换。"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "prompt": "What do Jordan Jax and Tarod Goodman face?",
+      "answer": "D",
+      "listen": "听数字时分别记下两项罪名和最长刑期，别把年龄算进去。",
+      "evidence": [
+        18
+      ],
+      "clip": [
+        167.22,
+        183.13
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "A sentence for life.",
+          "zh": "终身监禁。",
+          "reason": "原文给出的都是具体年限，face up to 表示最高年限，不是终身监禁。",
+          "tag": "原文未提",
+          "refs": [
+            18
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Loss of all their possessions.",
+          "zh": "失去所有财产。",
+          "reason": "possessions 和 possession 只是同根词；这里的 possession of the postal key 是持有钥匙的罪名，不是没收财产。",
+          "tag": "词义混淆",
+          "refs": [
+            13,
+            18
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Twenty-three years' hard labor.",
+          "zh": "二十三年苦役。",
+          "reason": "23 是两人年龄，不是刑期；也没有提到苦役。",
+          "tag": "数字混淆",
+          "refs": [
+            14,
+            18
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Up to fifteen years in prison.",
+          "zh": "最高十五年监禁。",
+          "reason": "邮件盗窃最高五年，持有邮政钥匙最高十年，两项上限相加为十五年。",
+          "tag": "同义转述",
+          "refs": [
+            18
+          ]
+        }
+      ],
+      "promptZh": "乔丹·贾克斯和塔罗德·古德曼面临什么？",
+      "marks": [
+        {
+          "index": 18,
+          "role": "answer",
+          "option": "D",
+          "quote": "up to five years",
+          "reason": "邮件盗窃对应的最高刑期为五年。"
+        },
+        {
+          "index": 18,
+          "role": "answer",
+          "option": "D",
+          "quote": "up to ten years",
+          "reason": "持有邮政钥匙对应的最高刑期为十年。"
+        },
+        {
+          "index": 18,
+          "role": "trap",
+          "option": "A",
+          "quote": "each face",
+          "reason": "他们只是面临有上限的刑期，而非终身监禁。"
+        },
+        {
+          "index": 14,
+          "role": "trap",
+          "option": "C",
+          "quote": "both 23",
+          "reason": "23 是两人的年龄，不是刑期。"
+        },
+        {
+          "index": 13,
+          "role": "trap",
+          "option": "B",
+          "quote": "possession of a stolen postal key",
+          "reason": "这是持有被盗钥匙的罪名，并非失去财产。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问两人面临什么，答案在结尾。先听 `each face up to`，表示紧接着的是处罚。后面 `up to five years` 对应邮件盗窃，`up to ten years` 对应持有邮政钥匙，两项最高年限相加就是选项 D 的十五年。前面出现的 23 是年龄；possession 在这里是占有钥匙的罪名，不是没收财产；也没有终身监禁。",
+          "refs": [
+            13,
+            14,
+            18
+          ]
+        }
+      ],
+      "strategy": "题干问 face 的结果，定位结尾的 each face up to。把两个 up to 对应不同罪名分开记：五年对应 mail thefts，十年对应 possession of the postal key。两者相加才是正确选项的最高十五年，不能把年龄 23 或四个月当成刑期。",
+      "pairs": [
+        {
+          "index": 18,
+          "phrase": "Jax and Goodman each face",
+          "equivalent": "Jordan Jax and Tarod Goodman face",
+          "note": "两名嫌疑人与题干一致，face 对应题干的 face。"
+        },
+        {
+          "index": 18,
+          "phrase": "federal prison",
+          "equivalent": "prison",
+          "note": "选项合并为 in prison，监禁性质一致。"
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "这篇新闻先通报一起邮件盗窃案：两人被逮捕，原因是他们多次从美国邮政局的收件箱里偷邮件，还持有一把偷来的邮政钥匙。听到 `a string of mail thefts` 可以判断涉案次数不少；后面出现的 `stolen postal key` 说明钥匙是被盗来的，不是伪造。调查人员查看监控后发现两人把偷来的邮件装进贾克斯的车里，并追回了开箱钥匙。最后两项年限要分开记：五年对应邮件盗窃，十年对应持有钥匙。",
+      "refs": [
+        11,
+        12,
+        13,
+        14,
+        16,
+        17,
+        18
+      ]
+    }
+  ]
+}

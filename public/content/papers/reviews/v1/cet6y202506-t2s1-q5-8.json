@@ -1,0 +1,777 @@
+{
+  "edition": "2025 年 6 月六级 · 第 2 套",
+  "sectionName": "Section A · Conversation 2",
+  "titleEn": "A Fashion Designer's Latest Collection",
+  "titleZh": "一位时装设计师的最新系列",
+  "summary": "这是一段主持人对女设计师克莱门汀·奥尔特加的采访。她介绍了自己偏爱模糊、加入荒诞感的设计风格，并讲述了本季披肩的灵感来自亚洲山村刺绣，最终用闪光粉在丝绒披肩上创作出华丽又阳刚的效果。主持人总结该系列打破刻板印象，并期待她未来的作品。",
+  "structure": [
+    {
+      "label": "开场与介绍",
+      "detail": "主持人介绍女设计师并询问本季造型",
+      "start": 39,
+      "end": 41
+    },
+    {
+      "label": "设计风格与理念",
+      "detail": "女设计师描述偏爱模糊风格并尝试融入荒诞元素",
+      "start": 42,
+      "end": 44
+    },
+    {
+      "label": "配饰反响与披肩样例",
+      "detail": "配饰影响评论家，披肩让观众困惑，主持人询问灵感",
+      "start": 45,
+      "end": 47
+    },
+    {
+      "label": "灵感来源与创作过程",
+      "detail": "亚洲山村刺绣带来灵感，改用闪光粉在披肩上创作",
+      "start": 48,
+      "end": 54
+    },
+    {
+      "label": "融合相反风格与搭配",
+      "detail": "主持人评价披肩，设计师解释有意融合对立风格",
+      "start": 55,
+      "end": 59
+    },
+    {
+      "label": "总结与展望",
+      "detail": "主持人总结系列的成功并期待未来作品",
+      "start": 60,
+      "end": 63
+    }
+  ],
+  "difficulty": "访谈信息密集，出现多个时尚术语和评价词，还穿插主持人总结。注意区分设计师自己的偏好、具体创作过程和主持人评价，尤其是 signature touch 不是签名，come up with next 才表示期待。",
+  "id": "cet6y202506-t2s1-q5-8",
+  "groupId": "cet6y202506-t2-p1-q1-8",
+  "section": "t2s1",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/2025-06-2.json",
+  "title": "Conversation 2 · Questions 5–8",
+  "audio": "cet6y202506/audio/cet6y202506-t2-p1.mp3",
+  "passageAudio": {
+    "start": 197.87,
+    "end": 395.53
+  },
+  "sentences": [
+    {
+      "index": 39,
+      "start": 199.91,
+      "end": 207.53,
+      "text": "We're here with Clementine Ortega, head designer of the private fashion label L'Orange, to discuss her latest collection.",
+      "zh": "今天我们请到了私人时尚品牌 L'Orange 的首席设计师克莱门汀·奥尔特加，来谈谈她的最新系列。",
+      "phrase": "latest collection",
+      "meaning": "最新系列",
+      "grammar": "We're here with 介绍嘉宾，head designer 是同位语，to discuss 表示目的。",
+      "listening": "开场先听人物身份，再抓 to discuss 后面的内容。"
+    },
+    {
+      "index": 40,
+      "start": 207.97,
+      "end": 208.35,
+      "text": "Ms.",
+      "zh": "女士。",
+      "phrase": "Ms.",
+      "meaning": "女士（称呼）",
+      "grammar": "称呼语，与下一句的 Ortega 构成完整称谓。",
+      "listening": "听到 Ms. 后，再接下一句 Ortega 确认称呼对象。"
+    },
+    {
+      "index": 41,
+      "start": 208.71,
+      "end": 211.43,
+      "text": "Ortega, how would you describe this season's look?",
+      "zh": "奥尔特加，您会如何描述本季的造型？",
+      "phrase": "this season's look",
+      "meaning": "本季的造型",
+      "grammar": "特殊疑问句，询问对方如何描述某物。",
+      "listening": "抓 how would you describe 后面的 this season's look。"
+    },
+    {
+      "index": 42,
+      "start": 212.15,
+      "end": 219.53,
+      "text": "To be honest, my preferred style has always been on the ambiguous side, and I think this collection is even more so.",
+      "zh": "说实话，我一直偏爱模棱两可的风格，我觉得这个系列更是如此。",
+      "phrase": "on the ambiguous side",
+      "meaning": "偏模糊、模棱两可的一面",
+      "grammar": "先描述长期偏好的风格，再用 even more so 比较本系列。",
+      "listening": "听到 To be honest，注意 my preferred style 和 ambiguous。"
+    },
+    {
+      "index": 43,
+      "start": 220.13,
+      "end": 223.57,
+      "text": "I try not to adhere to social norms and expectations.",
+      "zh": "我尽量不固守社会规范和期待。",
+      "phrase": "adhere to",
+      "meaning": "遵守，坚持",
+      "grammar": "try not to 后接动词原形 adhere，表示否定意图。",
+      "listening": "听到 try not to 后，抓 adhere to 的宾语 norms 和 expectations。"
+    },
+    {
+      "index": 44,
+      "start": 224.09,
+      "end": 229.29,
+      "text": "Rather, I always try to incorporate something slightly absurd into my aesthetic.",
+      "zh": "相反，我总是努力在我的审美里加入一点荒诞的东西。",
+      "phrase": "incorporate ... into",
+      "meaning": "把……融入",
+      "grammar": "Rather 表转折，always try to incorporate 强调长期主动行为。",
+      "listening": "听到 Rather，注意后面 always try to incorporate 和 slightly absurd。"
+    },
+    {
+      "index": 45,
+      "start": 229.97,
+      "end": 234.57,
+      "text": "The assortments of accessories in this collection have had quite the impact on critics.",
+      "zh": "这个系列中的配饰组合对评论家们产生了相当大的影响。",
+      "phrase": "have had quite the impact on",
+      "meaning": "对……产生了相当大的影响",
+      "grammar": "主语较长，谓语 have had，宾语 impact on critics。",
+      "listening": "听主语 accessories in this collection，再抓 impact on critics。"
+    },
+    {
+      "index": 46,
+      "start": 234.57,
+      "end": 240.59,
+      "text": "The dazzling cape deployed at the end of the show, for example, bewildered many in the audience.",
+      "zh": "比如，秀场最后展示的那件耀眼的披肩让许多观众感到困惑。",
+      "phrase": "bewildered",
+      "meaning": "使困惑",
+      "grammar": "主语 the dazzling cape，后置修饰 deployed at the end of the show，谓语 bewildered。",
+      "listening": "听到 for example 引出例子，抓 cape 和 bewildered。"
+    },
+    {
+      "index": 47,
+      "start": 241.27,
+      "end": 243.29,
+      "text": "What was your inspiration for this piece?",
+      "zh": "您设计这件作品的灵感是什么？",
+      "phrase": "inspiration for this piece",
+      "meaning": "这件作品的灵感",
+      "grammar": "特殊疑问句，询问灵感来源。",
+      "listening": "听 What was your inspiration，对象是 this piece。"
+    },
+    {
+      "index": 48,
+      "start": 243.87,
+      "end": 251.71,
+      "text": "Over the summer, I traveled through rural mountain villages throughout Asia in search of handicrafts to decorate my new studio with.",
+      "zh": "夏天的时候，我游历了亚洲各地的山村，寻找手工艺品来装饰我的新工作室。",
+      "phrase": "in search of",
+      "meaning": "寻找",
+      "grammar": "时间状语 Over the summer，主句 I traveled，目的 in search of handicrafts，不定式 to decorate。",
+      "listening": "听 traveled through 后面的地点，再抓 in search of 和 handicrafts。"
+    },
+    {
+      "index": 49,
+      "start": 252.27,
+      "end": 256.45,
+      "text": "The embroidery done by the women in a particular village was so exquisite.",
+      "zh": "某个村子里妇女们做的刺绣精美极了。",
+      "phrase": "exquisite",
+      "meaning": "精美的",
+      "grammar": "主语 the embroidery，后置修饰 done by women，谓语 was exquisite。",
+      "listening": "抓住 embroidery 和 exquisite，注意地点 in a particular village。"
+    },
+    {
+      "index": 50,
+      "start": 256.89,
+      "end": 258.59,
+      "text": "I couldn't stop thinking about it.",
+      "zh": "我忍不住一直想着它。",
+      "phrase": "couldn't stop thinking about",
+      "meaning": "忍不住一直想",
+      "grammar": "couldn't stop doing 表示忍不住一直做某事。",
+      "listening": "听 couldn't stop 后面的 thinking about it。"
+    },
+    {
+      "index": 51,
+      "start": 258.59,
+      "end": 262.13,
+      "text": "Trying to recreate their designs would have been futile.",
+      "zh": "试图复制她们的设计是徒劳的。",
+      "phrase": "futile",
+      "meaning": "徒劳的",
+      "grammar": "动名词短语作主语，would have been 虚拟表述。",
+      "listening": "听 Trying to recreate 和 futile，理解复制无效。"
+    },
+    {
+      "index": 52,
+      "start": 262.59,
+      "end": 265.77,
+      "text": "So instead, I applied my own eccentric approach.",
+      "zh": "所以，我转而采用了自己古怪的方法。",
+      "phrase": "applied my own eccentric approach",
+      "meaning": "采用了个人古怪的方法",
+      "grammar": "So instead 承上转折，applied 谓语。",
+      "listening": "听到 So instead，注意后面 applied my own eccentric approach。"
+    },
+    {
+      "index": 53,
+      "start": 266.63,
+      "end": 271.25,
+      "text": "Using glitter, I drew similar intricate patterns onto the velvet cape.",
+      "zh": "我用闪光粉在丝绒披肩上画出相似的复杂图案。",
+      "phrase": "intricate patterns",
+      "meaning": "复杂的图案",
+      "grammar": "现在分词 Using glitter 作方式状语，主句 I drew...。",
+      "listening": "听 Using glitter 和 drew similar intricate patterns，确认材料与位置。"
+    },
+    {
+      "index": 54,
+      "start": 271.93,
+      "end": 275.89,
+      "text": "This ended up in the glamorous, luminous look that concluded the show.",
+      "zh": "最终呈现出华丽发光的效果，为整场秀压轴。",
+      "phrase": "ended up in",
+      "meaning": "最终成为",
+      "grammar": "This 指前面的绘制，ended up in 后接名词短语，that 定语从句修饰 look。",
+      "listening": "听 This ended up in 后面的 glamorous, luminous look。"
+    },
+    {
+      "index": 55,
+      "start": 276.41,
+      "end": 281.41,
+      "text": "It was indeed majestic, and yet, dare I say, masculine at the same time.",
+      "zh": "它确实很华丽，但我敢说，同时又很有阳刚之气。",
+      "phrase": "dare I say",
+      "meaning": "我敢说",
+      "grammar": "插入语 dare I say，表达主观看法；yet 表示转折。",
+      "listening": "听 It was majestic，再听 yet 和 masculine，注意两个看似矛盾的描述。"
+    },
+    {
+      "index": 56,
+      "start": 281.41,
+      "end": 283.41,
+      "text": "Well, yes, that was intentional.",
+      "zh": "嗯，是的，那是有意为之。",
+      "phrase": "intentional",
+      "meaning": "有意的",
+      "grammar": "that 指主持人刚说的 masculine 特点，was intentional 说明是设计意图。",
+      "listening": "听 Well, yes 确认后，抓住 intentional。"
+    },
+    {
+      "index": 57,
+      "start": 283.99,
+      "end": 288.63,
+      "text": "I like to merge styles that are often at opposite ends of the fashion spectrum.",
+      "zh": "我喜欢把时尚领域里经常对立的两端风格融合在一起。",
+      "phrase": "at opposite ends of the fashion spectrum",
+      "meaning": "在时尚领域相反的两端",
+      "grammar": "I like to merge 后面接 styles；that 定语从句修饰 styles，说明相反。",
+      "listening": "听 like to merge 后面的 styles 和 opposite ends。"
+    },
+    {
+      "index": 58,
+      "start": 289.33,
+      "end": 295.95,
+      "text": "Hence, the sparkling cape was paired with a traditional power suit you would typically see in a business setting.",
+      "zh": "因此，这件闪闪发光的披肩搭配了一套在商务场合常见的传统权力套装。",
+      "phrase": "was paired with",
+      "meaning": "与……搭配",
+      "grammar": "Hence 表示结果，主语 cape，谓语 was paired with，后接 power suit。",
+      "listening": "听 sparkling cape 和 paired with 后面的 power suit。"
+    },
+    {
+      "index": 59,
+      "start": 296.41,
+      "end": 299.31,
+      "text": "It was sensational, if I do say so myself.",
+      "zh": "如果让我自己说，它确实轰动一时。",
+      "phrase": "if I do say so myself",
+      "meaning": "不是我自夸，但确实如此",
+      "grammar": "插入语，主句 It was sensational。",
+      "listening": "听 sensational，注意插入语表达自豪。"
+    },
+    {
+      "index": 60,
+      "start": 300.11,
+      "end": 301.41,
+      "text": "Spectacular for sure!",
+      "zh": "绝对精彩！",
+      "phrase": "for sure",
+      "meaning": "确实，肯定",
+      "grammar": "省略句，表示赞同。",
+      "listening": "听 Spectacular 和 for sure。"
+    },
+    {
+      "index": 61,
+      "start": 301.83,
+      "end": 303.25,
+      "text": "A stunning show all around.",
+      "zh": "整场秀各方面都令人惊叹。",
+      "phrase": "all around",
+      "meaning": "在各方面，整体上",
+      "grammar": "名词短语，stunning 描述 show all around。",
+      "listening": "听 stunning show 和 all around。"
+    },
+    {
+      "index": 62,
+      "start": 303.87,
+      "end": 313.05,
+      "text": "Going against stereotypes, the incorporation of indigenous aspects, along with your underlying signature touch, made this collection a statement of the season.",
+      "zh": "打破刻板印象，融入本土元素，再加上你内在的标志性风格，让这个系列成为本季的宣言。",
+      "phrase": "a statement of the season",
+      "meaning": "本季的宣言",
+      "grammar": "现在分词短语作状语，主语是 the incorporation... along with...，谓语 made，宾语补足语 a statement。",
+      "listening": "听 Going against stereotypes 和 made this collection a statement。"
+    },
+    {
+      "index": 63,
+      "start": 313.65,
+      "end": 320.03,
+      "text": "You have proven yourself a formidable young designer, and we can't wait to see what creations you come up with next.",
+      "zh": "你已经证明了自己是一位出色的年轻设计师，我们迫不及待想看到你接下来会创作什么。",
+      "phrase": "can't wait to see",
+      "meaning": "迫不及待想看",
+      "grammar": "并列句，前半句 proven yourself a designer，后半句 can't wait to see + what 引导宾语从句。",
+      "listening": "听 can't wait to see 后面的 what creations，抓住期待对象。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 5,
+      "prompt": "What are the speakers mainly talking about?",
+      "answer": "B",
+      "listen": "开场可能同时给出品牌、人物身份和访谈主题。听到 to discuss 时，抓它后面的内容。",
+      "evidence": [
+        39
+      ],
+      "clip": [
+        199.9,
+        207.55
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "The private label \"L'Orange\".",
+          "zh": "L’Orange 品牌本身",
+          "reason": "L'Orange 是女设计师所属的品牌，访谈里重点谈她的作品。",
+          "tag": "主体混淆",
+          "refs": [
+            39
+          ]
+        },
+        {
+          "key": "B",
+          "text": "The woman's latest collection.",
+          "zh": "女设计师的最新系列",
+          "reason": "开头宣布要聊她的最新系列，后面逐一谈到系列的风格、披肩和灵感。",
+          "tag": "原文概括",
+          "refs": [
+            39
+          ]
+        },
+        {
+          "key": "C",
+          "text": "This season's new fashion.",
+          "zh": "本季整体流行趋势",
+          "reason": "主持人问本季造型，但举例始终围绕女设计师这一系列。",
+          "tag": "过度概括",
+          "refs": [
+            41
+          ]
+        },
+        {
+          "key": "D",
+          "text": "The head designer's role.",
+          "zh": "首席设计师的职责",
+          "reason": "首席设计师是她的身份，访谈没有讨论这一职位的职责。",
+          "tag": "以偏概全",
+          "refs": [
+            39
+          ]
+        }
+      ],
+      "promptZh": "说话者主要在谈论什么？",
+      "marks": [
+        {
+          "index": 39,
+          "role": "trap",
+          "option": "D",
+          "quote": "head designer",
+          "reason": "这是她的职位，并非访谈主题。"
+        },
+        {
+          "index": 39,
+          "role": "trap",
+          "option": "A",
+          "quote": "private fashion label L'Orange",
+          "reason": "品牌名称出现在人物介绍中，只是修饰身份。"
+        },
+        {
+          "index": 39,
+          "role": "answer",
+          "option": "B",
+          "quote": "her latest collection",
+          "reason": "直接点明访谈主题。"
+        },
+        {
+          "index": 41,
+          "role": "trap",
+          "option": "C",
+          "quote": "this season's look",
+          "reason": "主持人询问本季造型，但并非整体时尚趋势。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "开头主持人介绍嘉宾时，先听到 head designer 和 L'Orange，这些是身份和品牌，不是讨论对象。听到 to discuss 后，紧跟 her latest collection，点明整个访谈围绕女设计师的最新系列展开。后面虽然问 this season's look，但只是追问这个系列的具体呈现，所以选 B。",
+          "refs": [
+            39,
+            41
+          ]
+        }
+      ],
+      "strategy": "题干问主旨。开场介绍人物后，根据 to discuss 后面的内容判断讨论对象。品牌、职位和季节造型都是相关信息，但不是主线。",
+      "pairs": [
+        {
+          "phrase": "latest collection",
+          "equivalent": "latest collection",
+          "note": "原文与正确选项原词复现。",
+          "index": 39
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "prompt": "What does the woman say she always tries to incorporate into her aesthetic?",
+      "answer": "C",
+      "listen": "听女设计师用哪些词描述自己的风格，分清已经呈现出来的样子和她主动想加进去的元素。",
+      "evidence": [
+        42,
+        44
+      ],
+      "clip": [
+        212.15,
+        229.31
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Something reflecting the social norms.",
+          "zh": "体现社会规范",
+          "reason": "她明确说自己尽量不遵循社会规范。",
+          "tag": "反义干扰",
+          "refs": [
+            43
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Something meeting public expectations.",
+          "zh": "符合大众期待",
+          "reason": "expectations 出现在她尽量摆脱的规范和期待里。",
+          "tag": "反义干扰",
+          "refs": [
+            43
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Something slightly absurd.",
+          "zh": "加入一点荒诞感",
+          "reason": "always try to incorporate 后面直接接 something slightly absurd。",
+          "tag": "原词复现",
+          "refs": [
+            42,
+            44
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Something a bit ambiguous.",
+          "zh": "带一点模糊感",
+          "reason": "ambiguous 是对她平时的风格和这一系列整体观感的描述。",
+          "tag": "细节干扰",
+          "refs": [
+            42
+          ]
+        }
+      ],
+      "promptZh": "女设计师说她总是努力将什么融入她的审美？",
+      "marks": [
+        {
+          "index": 42,
+          "role": "trap",
+          "option": "D",
+          "quote": "on the ambiguous side",
+          "reason": "描述她一贯风格，不是主动融入的元素。"
+        },
+        {
+          "index": 43,
+          "role": "trap",
+          "option": "A",
+          "quote": "social norms",
+          "reason": "她明确不遵守社会规范。"
+        },
+        {
+          "index": 43,
+          "role": "trap",
+          "option": "B",
+          "quote": "expectations",
+          "reason": "她明确不遵循期待。"
+        },
+        {
+          "index": 44,
+          "role": "answer",
+          "option": "C",
+          "quote": "always try to incorporate something slightly absurd",
+          "reason": "正是题干所问的主动融入元素。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问 she always tries to incorporate。先听到 her preferred style has always been on the ambiguous side，这里的 ambiguous 对应 D，但说的是整体风格。接着听到 try not to adhere to social norms and expectations，排除 A 和 B。Rather 转折后跟 always try to incorporate something slightly absurd into my aesthetic，直接对应 C。",
+          "refs": [
+            42,
+            43,
+            44
+          ]
+        }
+      ],
+      "strategy": "题干问 always tries to incorporate。听到 always 后注意后面动词短语，并用 Rather 区分否定和肯定。",
+      "pairs": [
+        {
+          "phrase": "slightly absurd",
+          "equivalent": "slightly absurd",
+          "note": "原文与正确选项原词复现。",
+          "index": 44
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "prompt": "What does the woman say she likes to do?",
+      "answer": "A",
+      "listen": "听完整的设计故事。将灵感、实际画花纹的位置、别人看到的效果和女设计师自己说的偏好分开。",
+      "evidence": [
+        57
+      ],
+      "clip": [
+        281.34,
+        288.65
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Merge styles often at opposite ends of the fashion spectrum.",
+          "zh": "融合两种相反的时尚风格",
+          "reason": "她直接说喜欢把彼此反差很大的风格结合在一起。",
+          "tag": "原词复现",
+          "refs": [
+            57
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Learn from the designs of the Asian rural mountain villagers.",
+          "zh": "借鉴亚洲山村设计",
+          "reason": "山村刺绣给了这件作品灵感，她随后说明直接复刻行不通。",
+          "tag": "细节干扰",
+          "refs": [
+            49,
+            51
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Make velvet capes look both majestic and masculine.",
+          "zh": "让丝绒披肩显得华丽又阳刚",
+          "reason": "华丽又阳刚是主持人对舞台效果的描述，女设计师讲的长期偏好是融合相反风格。",
+          "tag": "张冠李戴",
+          "refs": [
+            55
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Draw intricate patterns onto a traditional power suit.",
+          "zh": "在传统商务套装上画复杂花纹",
+          "reason": "她把图案画在丝绒披肩上，商务套装是后来和披肩搭配的。",
+          "tag": "偷换对象",
+          "refs": [
+            53,
+            58
+          ]
+        }
+      ],
+      "promptZh": "女设计师说她喜欢做什么？",
+      "marks": [
+        {
+          "index": 49,
+          "role": "trap",
+          "option": "B",
+          "quote": "The embroidery done by the women in a particular village",
+          "reason": "这是灵感来源，不是她喜欢做的事。"
+        },
+        {
+          "index": 53,
+          "role": "trap",
+          "option": "D",
+          "quote": "drew similar intricate patterns onto the velvet cape",
+          "reason": "图案画在披肩上，不是套装。"
+        },
+        {
+          "index": 55,
+          "role": "trap",
+          "option": "C",
+          "quote": "majestic, and yet, dare I say, masculine",
+          "reason": "主持人对效果的描述，不是设计师自己的喜好表达。"
+        },
+        {
+          "index": 57,
+          "role": "answer",
+          "option": "A",
+          "quote": "like to merge styles that are often at opposite ends of the fashion spectrum",
+          "reason": "直接对应题干中的 likes to do。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问女设计师喜欢做什么。中间她讲旅行和刺绣，说明灵感来源，但不是她的长期偏好。她说 Trying to recreate their designs would have been futile，这排除 B。主持人评价披肩 majestic and masculine 后，她先承认 intentional，接着明确说 I like to merge styles that are often at opposite ends of the fashion spectrum，对应 A。D 把画花纹的对象说成套装，实际是披肩。",
+          "refs": [
+            49,
+            51,
+            53,
+            55,
+            57
+          ]
+        }
+      ],
+      "strategy": "题干问 woman likes to do。重点定位 I like to 后接的动作。不要被灵感来源、具体画法和主持人评价带偏。",
+      "pairs": [
+        {
+          "phrase": "at opposite ends of the fashion spectrum",
+          "equivalent": "at opposite ends of the fashion spectrum",
+          "note": "原文与正确选项原词复现。",
+          "index": 57
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "prompt": "What is the man looking forward to?",
+      "answer": "B",
+      "listen": "听结束时的期待句。遇到 signature 和 indigenous，先看它们描述眼下系列，还是预告下一步。",
+      "evidence": [
+        63
+      ],
+      "clip": [
+        303.8,
+        320.15
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Obtaining the woman's signature.",
+          "zh": "得到女设计师亲笔签名",
+          "reason": "这里的 signature 修饰 touch，意思是标志性个人风格。",
+          "tag": "词义干扰",
+          "refs": [
+            62
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Seeing the woman's new creations.",
+          "zh": "看到她将来的作品",
+          "reason": "主持人明确说迫不及待想看她接下来会创作什么。",
+          "tag": "原词复现",
+          "refs": [
+            63
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Incorporating indigenous aspects into his work.",
+          "zh": "把本土元素用进自己的作品",
+          "reason": "融入本土元素的是女设计师的系列，主持人没说自己也会这样做。",
+          "tag": "主体偷换",
+          "refs": [
+            62
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Sharing more ideas with the woman next time.",
+          "zh": "下回再交换更多想法",
+          "reason": "未来的期待是看见作品，没提出继续交流想法的安排。",
+          "tag": "原文未提",
+          "refs": []
+        }
+      ],
+      "promptZh": "男士在期待什么？",
+      "marks": [
+        {
+          "index": 62,
+          "role": "trap",
+          "option": "A",
+          "quote": "underlying signature touch",
+          "reason": "signature 修饰 touch，并非亲笔签名。"
+        },
+        {
+          "index": 62,
+          "role": "trap",
+          "option": "C",
+          "quote": "the incorporation of indigenous aspects",
+          "reason": "这是现有系列特点，不是男士要做的事情。"
+        },
+        {
+          "index": 63,
+          "role": "answer",
+          "option": "B",
+          "quote": "can't wait to see what creations you come up with next",
+          "reason": "直接点明期待她未来的作品。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问男士期待什么。前半句他总结这个系列，出现 signature touch 和 incorporation of indigenous aspects，都在描述现有作品，排除 A 和 C。接着 we can't wait to see what creations you come up with next，明确说期待她接下来的作品，对应 B。D 在结尾没有依据。",
+          "refs": [
+            62,
+            63
+          ]
+        }
+      ],
+      "strategy": "题干问男士的期待。注意结尾 can't wait to see 后面的内容。同时区分 signature 是风格标签而非签名。",
+      "pairs": [
+        {
+          "phrase": "creations",
+          "equivalent": "creations",
+          "note": "原文与正确选项原词复现。",
+          "index": 63
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "这是一段主持人和设计师的访谈。开头主持人介绍克莱门汀·奥尔特加，点明要谈她的最新系列。设计师先说自己一直偏爱模糊的风格，并会加入一点荒诞感；本季配饰也大受评论家好评，比如最后压轴的披肩。谈到这件作品的灵感，她提到在亚洲山村看到的精美刺绣，但觉得复制没有意义，于是用闪光粉在丝绒披肩上画出相似图案，最终形成华丽又阳刚的效果。她还解释自己喜欢把对立的时尚风格组合在一起，比如让披肩搭配权力套装。最后主持人总结这是一个打破刻板印象的本季宣言，并期待她接下来的新作品。",
+      "refs": [
+        39,
+        42,
+        44,
+        45,
+        46,
+        48,
+        49,
+        51,
+        52,
+        53,
+        55,
+        57,
+        58,
+        62,
+        63
+      ]
+    }
+  ]
+}

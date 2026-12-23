@@ -1,0 +1,653 @@
+{
+  "edition": "2024 年 12 月四级 · 第 1 套",
+  "sectionName": "Section B · Conversation 1",
+  "titleEn": "Buying a New Phone on Credit",
+  "titleZh": "用信用卡买新手机",
+  "summary": "男士想再去市中心买一部新手机，还因办公室同事的手机更高级而感到难为情。女士提醒他刚毕业不久，没必要为面子用信用卡买非必需品，并举出同事赊购成瘾欠债的例子。男士却坚持自己不会陷入同样的处境。",
+  "structure": [
+    {
+      "label": "提出买手机与初期反应",
+      "detail": "男士宣布买机，女士质疑，男士猜测对方看法",
+      "start": 0,
+      "end": 3
+    },
+    {
+      "label": "女士真正的疑问",
+      "detail": "负担能力与浪费的补充意见",
+      "start": 4,
+      "end": 5
+    },
+    {
+      "label": "男士的动机",
+      "detail": "同事手机让他难堪，用信用卡消费",
+      "start": 6,
+      "end": 7
+    },
+    {
+      "label": "女士的劝阻",
+      "detail": "工作不久，没必要在意手机",
+      "start": 8,
+      "end": 10
+    },
+    {
+      "label": "男士反驳与女士警告",
+      "detail": "免息优惠、同事欠债事例和男士的自信",
+      "start": 11,
+      "end": 15
+    }
+  ],
+  "difficulty": "对话围绕换手机和信用卡消费展开，需要区分女士真正想了解的问题和她后来补充的浪费评价。听优惠时注意免的是利息而不是手机价格；听同事例子时，要理清赊购、坏习惯和欠债之间的因果，避免把男士的猜测当成事实。",
+  "id": "cet4y202412-t1s2-q8-11",
+  "groupId": "cet4y202412-t1-p2-q8-15",
+  "section": "t1s2",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/cet4-2024-12-1.json",
+  "title": "Conversation 1 · Questions 8–11",
+  "audio": "cet4y202412/audio/cet4y202412-t1-p2.mp3",
+  "passageAudio": {
+    "start": 0,
+    "end": 174.92
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "start": 1.89,
+      "end": 4.79,
+      "text": "I'm going to the city centre to buy a new phone today.",
+      "zh": "我今天要去市中心买一部新手机。",
+      "phrase": "be going to",
+      "meaning": "打算做某事",
+      "grammar": "现在进行时表将来打算，to the city centre 是地点。",
+      "listening": "先抓 city centre 和 buy a new phone，确认男士的计划。"
+    },
+    {
+      "index": 1,
+      "start": 5.47,
+      "end": 8.01,
+      "text": "Didn't you buy a new phone just two months ago?",
+      "zh": "你不是两个月前刚买了一部新手机吗？",
+      "phrase": "Didn't you",
+      "meaning": "难道不是……吗",
+      "grammar": "否定疑问句，表达对男士又买手机的惊讶。",
+      "listening": "注意 didn't 和 two months ago，抓住买手机的具体时间。"
+    },
+    {
+      "index": 2,
+      "start": 8.57,
+      "end": 12.17,
+      "text": "It was three months ago, and I already know what you're going to say.",
+      "zh": "是三个月前，而且我已经知道你要说什么了。",
+      "phrase": "already know",
+      "meaning": "已经知道",
+      "grammar": "and 连接两个并列句，what 引导宾语从句。",
+      "listening": "抓住 It was 后的时间，随后的 and I already know 提示下面要说到对方的观点。"
+    },
+    {
+      "index": 3,
+      "start": 12.37,
+      "end": 15.21,
+      "text": "You're thinking I shouldn't replace my phone this soon.",
+      "zh": "你会觉得我不该这么快就换手机。",
+      "phrase": "replace",
+      "meaning": "更换，替换",
+      "grammar": "省略 that 的宾语从句，shouldn't 表示不应该。",
+      "listening": "听到 shouldn't replace，注意 this soon 强调时间过早。"
+    },
+    {
+      "index": 4,
+      "start": 16.31,
+      "end": 19.87,
+      "text": "No, actually, I was wondering how you could possibly afford a new phone.",
+      "zh": "不，其实我刚才在想，你怎么可能负担得起一部新手机。",
+      "phrase": "could possibly afford",
+      "meaning": "怎么可能负担得起",
+      "grammar": "how 引导宾语从句，possibly 表可能性。",
+      "listening": "听到 No actually 表示转折，跟住 how 后面的 afford。"
+    },
+    {
+      "index": 5,
+      "start": 20.25,
+      "end": 26.91,
+      "text": "But now that you mention it, I do think getting another phone so soon is wasteful, regardless of the cost.",
+      "zh": "不过既然你提到了，我确实觉得这么快又买一部手机很浪费，不管花多少钱。",
+      "phrase": "now that you mention it",
+      "meaning": "既然你提到了",
+      "grammar": "now that 引导原因状语从句，do 强调动词 think，动名词短语作宾语。",
+      "listening": "听清 now that 和后面 is wasteful，区分女士补充的观点。"
+    },
+    {
+      "index": 6,
+      "start": 27.59,
+      "end": 35.11,
+      "text": "Maybe you're right, but the thing is, everyone at the office has a nice, expensive phone, and I'm a little embarrassed by mine.",
+      "zh": "也许你说得对，但问题是，办公室里每个人都有漂亮又昂贵的手机，我的手机让我有点难为情。",
+      "phrase": "the thing is",
+      "meaning": "问题是，关键是",
+      "grammar": "the thing is 引出真正原因，and 连接两个并列分句。",
+      "listening": "注意 but the thing is 后的 everyone at the office 和 embarrassed。"
+    },
+    {
+      "index": 7,
+      "start": 35.57,
+      "end": 39.87,
+      "text": "I just got a credit card, so I thought I might as well buy a new phone.",
+      "zh": "我刚办了一张信用卡，所以我想不如买部新手机。",
+      "phrase": "might as well",
+      "meaning": "不妨，不如",
+      "grammar": "so 表结果，I just got 是刚刚拿到，thought 后接宾语从句。",
+      "listening": "先抓住 just got a credit card，再听 might as well buy 的动机。"
+    },
+    {
+      "index": 8,
+      "start": 40.53,
+      "end": 43.63,
+      "text": "I don't think buying a phone on credit is a good idea.",
+      "zh": "我认为用信用卡分期买手机不是个好主意。",
+      "phrase": "on credit",
+      "meaning": "用信贷，分期付款",
+      "grammar": "动名词短语 buying... 作 think 的宾语，否定前移。",
+      "listening": "听到 I don't think 后是 buying a phone on credit，注意 on credit 这种支付方式。"
+    },
+    {
+      "index": 9,
+      "start": 45.02,
+      "end": 46.95,
+      "text": "Look, you've only been working for five months now.",
+      "zh": "听着，你到现在才工作五个月。",
+      "phrase": "only been working",
+      "meaning": "只工作了",
+      "grammar": "现在完成进行时，强调持续至今，only 表示时间短。",
+      "listening": "抓 Look 后 you've only been working，five months 说明工作不久。"
+    },
+    {
+      "index": 10,
+      "start": 46.95,
+      "end": 53.51,
+      "text": "People understand that you are a recent graduate, and I doubt anyone cares about your phone other than yourself.",
+      "zh": "大家明白你刚毕业，而且我怀疑除了你自己，没有人会在乎你的手机。",
+      "phrase": "other than",
+      "meaning": "除了",
+      "grammar": "that 引导宾语从句，and 连接并列句子，doubt 表怀疑。",
+      "listening": "注意 recent graduate 和 other than yourself，听清“别人不在乎”。"
+    },
+    {
+      "index": 11,
+      "start": 54.45,
+      "end": 61.41,
+      "text": "Maybe you're right, but the credit card has a very good special offer, where I don't pay any interest for six months.",
+      "zh": "也许你说得对，但信用卡有个很好的特别优惠，六个月内不用付任何利息。",
+      "phrase": "special offer",
+      "meaning": "特别优惠",
+      "grammar": "where 引导定语从句修饰 offer，don't pay any interest 否定。",
+      "listening": "听清 special offer 和后面的 no interest / six months，明确优惠内容。"
+    },
+    {
+      "index": 12,
+      "start": 62.09,
+      "end": 66.25,
+      "text": "I'll be able to pay for the phone well before that period is over.",
+      "zh": "我会在那段期限结束之前就付清手机款。",
+      "phrase": "well before",
+      "meaning": "在……之前很早",
+      "grammar": "well before 强调早于期限，be able to 表能力。",
+      "listening": "抓 well before 和 that period，确认他有能力提前还清。"
+    },
+    {
+      "index": 13,
+      "start": 66.63,
+      "end": 70.99,
+      "text": "I still think it's a bad idea to use a credit card for something you don't need.",
+      "zh": "我仍然认为，用信用卡去买你不需要的东西不是好主意。",
+      "phrase": "something you don't need",
+      "meaning": "你不需要的东西",
+      "grammar": "it 作形式宾语，真正宾语是不定式短语，you don't need 是定语从句。",
+      "listening": "听到 still think，注意对象是 something you don't need。"
+    },
+    {
+      "index": 14,
+      "start": 70.99,
+      "end": 80.03,
+      "text": "One of my colleagues bought a lot of things on credit during her first year of work, and it became a bad habit, and she accumulated a lot of debt.",
+      "zh": "我有一个同事在工作的第一年用信用卡买了很多东西，后来这变成了坏习惯，还累积了很多债务。",
+      "phrase": "accumulated a lot of debt",
+      "meaning": "累积了很多债务",
+      "grammar": "and 连接三个并列句，主语从 colleague 变为 it 再到 she。",
+      "listening": "抓住 bought a lot on credit、became a bad habit、accumulated debt 三部分，理清因果顺序。"
+    },
+    {
+      "index": 15,
+      "start": 81.29,
+      "end": 88.63,
+      "text": "Well, I can see how that might happen to someone, and I'm sure she regrets it, but I know it won't happen to me.",
+      "zh": "嗯，我能明白有人会变成这样，我也肯定她很后悔，但我知道这不会发生在我身上。",
+      "phrase": "it won't happen to me",
+      "meaning": "这种事不会发生在我身上",
+      "grammar": "how 引导宾语从句，but 转折，won't 表将来否定。",
+      "listening": "注意 but 之后 I know it won't happen to me，听出他的自信和反驳。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 8,
+      "prompt": "What does the woman say she was actually wondering about?",
+      "answer": "B",
+      "listen": "听正文时先留意 actually 后的真问题。",
+      "evidence": [
+        4
+      ],
+      "clip": [
+        12.3,
+        19.97
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Why the man is so anxious to buy a new phone.",
+          "zh": "为什么男士如此急于购买新手机。",
+          "reason": "今天进城换手机是男士说的计划。女士听完真正想问的是钱从哪里来，并没追问他为何这么着急。",
+          "tag": "过度推断",
+          "refs": [
+            0
+          ]
+        },
+        {
+          "key": "B",
+          "text": "How the man could possibly afford a new phone.",
+          "zh": "男士怎么可能负担得起新手机。",
+          "reason": "actually, I was wondering 引出女士真正的问题。afford a new phone 就是负担得起新手机，她问的是钱从哪里来。",
+          "tag": "同义替换",
+          "refs": [
+            4
+          ]
+        },
+        {
+          "key": "C",
+          "text": "How the man got into the habit of being wasteful.",
+          "zh": "男士是如何养成浪费习惯的。",
+          "reason": "女士后来确实评价这么快换手机很浪费，那是她补充的意见。她没问男士怎样养成了浪费的习惯。",
+          "tag": "时序错位",
+          "refs": [
+            5
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Why the man is so fond of using his credit card.",
+          "zh": "为什么男士如此喜欢使用信用卡。",
+          "reason": "信用卡是女士发问后，男士才提出来的买手机办法。女士起初还不知道他刚办了卡。",
+          "tag": "时序错位",
+          "refs": [
+            7
+          ]
+        }
+      ],
+      "promptZh": "女士说她实际上在想什么？",
+      "marks": [
+        {
+          "index": 0,
+          "role": "trap",
+          "option": "A",
+          "quote": "buy a new phone today",
+          "reason": "这是男士要买手机的计划，焦虑与否并未说明。"
+        },
+        {
+          "index": 4,
+          "role": "answer",
+          "option": "B",
+          "quote": "how you could possibly afford a new phone",
+          "reason": "对应正确项，女士真正想知道负担能力。"
+        },
+        {
+          "index": 5,
+          "role": "trap",
+          "option": "C",
+          "quote": "wasteful",
+          "reason": "女士补充说浪费，但不是她本来想问的问题。"
+        },
+        {
+          "index": 7,
+          "role": "trap",
+          "option": "D",
+          "quote": "I just got a credit card",
+          "reason": "信用卡在男士下一句才出现，并非女士发问时关心的对象。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "开头男士说要去市中心买新手机，女士用反问表示他两个月前刚买过。男士纠正说三个月，并猜女士要指责他换得太快。听到 No, actually 后，注意女士真正的问题是 how 和 afford。她想知道男士怎么负担得起新手机，所以选 B。C 里 wasteful 是女士顺着男士的话补充的看法，D 里 credit card 到后面才出现。",
+          "refs": [
+            0,
+            2,
+            4,
+            5,
+            7
+          ]
+        }
+      ],
+      "strategy": "题干问女士真正在想什么。听到 No, actually 后立即转入真问题，重点抓 how 和 afford。B 直接对应 afford a new phone；wasteful 是女士后来补充的评价，credit card 是男士才提出的支付方式，都不是问题的落点。",
+      "pairs": [
+        {
+          "phrase": "how you could possibly afford a new phone",
+          "equivalent": "How the man could possibly afford a new phone",
+          "note": "把第二人称改为第三人称，意思是负担能力。",
+          "index": 4
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "prompt": "Why is the man a little embarrassed by the phone he's using now?",
+      "answer": "C",
+      "listen": "听正文时先留意跟谁比较。",
+      "evidence": [
+        6
+      ],
+      "clip": [
+        20.18,
+        35.21
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "It is not in fashion any more.",
+          "zh": "它已经不再流行了。",
+          "reason": "男士比较的是自己的手机和同事昂贵、漂亮的手机。谈话里没有人说这款手机已经过时。",
+          "tag": "原文未提",
+          "refs": []
+        },
+        {
+          "key": "B",
+          "text": "It goes out of order frequently.",
+          "zh": "它经常出现故障。",
+          "reason": "男士提到同事的手机让自己觉得丢脸，没提过死机或经常出故障。",
+          "tag": "原文未提",
+          "refs": []
+        },
+        {
+          "key": "C",
+          "text": "It is not as fancy as his colleagues'.",
+          "zh": "它不如他同事的手机高级。",
+          "reason": "同事个个有又好又贵的手机，他接着说 embarrassed by mine，即跟同事一比就觉得自己的手机拿不出手。",
+          "tag": "同义替换",
+          "refs": [
+            6
+          ]
+        },
+        {
+          "key": "D",
+          "text": "It lacks functions office work requires.",
+          "zh": "它缺少办公工作所需的功能。",
+          "reason": "office 交代的是和谁比较——办公室里的同事。男士没有提到哪项工作因手机功能不足而做不了。",
+          "tag": "过度推断",
+          "refs": [
+            6
+          ]
+        }
+      ],
+      "promptZh": "为什么男士对现在用的手机感到有些难为情？",
+      "marks": [
+        {
+          "index": 6,
+          "role": "answer",
+          "option": "C",
+          "quote": "everyone at the office has a nice, expensive phone",
+          "reason": "同事手机昂贵，说明比较对象。"
+        },
+        {
+          "index": 6,
+          "role": "answer",
+          "option": "C",
+          "quote": "a little embarrassed by mine",
+          "reason": "他自己感到难堪，对应选项中的不如同事。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "男士先承认女士可能说得对，接着用 but the thing is 引出真实原因。重点听 everyone at the office 和 nice, expensive phone，说明同事们的手机又贵又好；随后他讲 embarrassed by mine，对比之下自己很难堪。所以选 C。office 只是交代比较对象，不代表手机缺少工作功能；谈话里也没说他的手机过时或常坏。",
+          "refs": [
+            6
+          ]
+        }
+      ],
+      "strategy": "题干问男士为什么对自己的手机感到难堪。听到 embarrassed by mine 后往前找与谁比较：everyone at the office has a nice, expensive phone。答案 C 是对这种比较关系的概括。A/B/D 分别引入过时、故障和工作需求，原文均未提及。",
+      "pairs": [
+        {
+          "phrase": "everyone at the office has a nice, expensive phone",
+          "equivalent": "not as fancy as his colleagues'",
+          "note": "同事的手机高级，反衬他的手机相形见绌。",
+          "index": 6
+        },
+        {
+          "phrase": "a little embarrassed by mine",
+          "equivalent": "not as fancy as his colleagues'",
+          "note": "自己感到窘迫，正因手机不如同事。",
+          "index": 6
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "prompt": "What does the man say about the credit card he just got?",
+      "answer": "D",
+      "listen": "听正文时先留意免的是什么。",
+      "evidence": [
+        11
+      ],
+      "clip": [
+        46.88,
+        61.51
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "It enables him to buy a new phone at a more favorable price.",
+          "zh": "它使他能够以更优惠的价格购买新手机。",
+          "reason": "优惠落在借款利息上，六个月内免息。店里那部手机的售价并没有因此打折。",
+          "tag": "概念混淆",
+          "refs": [
+            11
+          ]
+        },
+        {
+          "key": "B",
+          "text": "It is a special offer to recent college graduates working in offices.",
+          "zh": "这是为刚毕业在办公室工作的大学生提供的特别优惠。",
+          "reason": "刚毕业、上班才五个月说的是男士本人。女士提这些是劝他量力消费，办卡优惠没有限定毕业生身份。",
+          "tag": "张冠李戴",
+          "refs": [
+            10
+          ]
+        },
+        {
+          "key": "C",
+          "text": "It is available to office workers who have a good enough credit score.",
+          "zh": "信用评分足够好的办公室职员可以办理。",
+          "reason": "credit 在这里组成“信用卡”。男士介绍的是免息期限，没提信用评分或办公室职员的办卡门槛。",
+          "tag": "原文未提",
+          "refs": []
+        },
+        {
+          "key": "D",
+          "text": "It allows him to borrow money without paying interest for six months.",
+          "zh": "它允许他借款六个月不用支付利息。",
+          "reason": "no interest 表示不用付利息，for six months 表示这个信用卡优惠持续六个月。听到优惠还要辨清免的是利息。",
+          "tag": "原词复现",
+          "refs": [
+            11
+          ]
+        }
+      ],
+      "promptZh": "男士是怎么描述他刚拿到的信用卡的？",
+      "marks": [
+        {
+          "index": 10,
+          "role": "trap",
+          "option": "B",
+          "quote": "recent graduate",
+          "reason": "刚毕业是男士自身状况，不是办卡优惠条件。"
+        },
+        {
+          "index": 11,
+          "role": "answer",
+          "option": "D",
+          "quote": "I don't pay any interest for six months",
+          "reason": "免息六个月对应 D 的借款六个月不收利息。"
+        },
+        {
+          "index": 11,
+          "role": "trap",
+          "option": "A",
+          "quote": "special offer",
+          "reason": "优惠被误听成手机价格折扣，实际免的是利息。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "男士在承认女士可能说得对之后，开始介绍信用卡的好优惠。听到 credit card 和 special offer 时先别急着选 A，因为接下来的 where 才说明优惠内容：I don't pay any interest for six months，也就是六个月内借款免息。抓住 no interest 和 for six months 即可对应 D。B 的毕业生身份和 C 的信用评分在原文都没有涉及。",
+          "refs": [
+            10,
+            11
+          ]
+        }
+      ],
+      "strategy": "题干问男士对信用卡的说法。先定位 credit card，再听 special offer 后的 where 从句。关键是 no interest 和 for six months，对应 D。special offer 本身不代表手机更便宜，A 混淆了优惠内容。",
+      "pairs": [
+        {
+          "phrase": "I don't pay any interest for six months",
+          "equivalent": "borrow money without paying interest for six months",
+          "note": "原文的免息期与选项的借款六个月不收利息一致。",
+          "index": 11
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "prompt": "What do we learn about one of the woman's colleagues?",
+      "answer": "B",
+      "listen": "听正文时先留意一次消费还是习惯。",
+      "evidence": [
+        14
+      ],
+      "clip": [
+        66.56,
+        80.13
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "She borrowed money to pay her debt.",
+          "zh": "她借钱来偿还债务。",
+          "reason": "同事赊购了许多东西，结果欠下债务。选项又多出一个动作：为还旧债而借新钱。",
+          "tag": "无中生有",
+          "refs": [
+            14
+          ]
+        },
+        {
+          "key": "B",
+          "text": "She developed a habit of overspending.",
+          "zh": "她养成了过度消费的习惯。",
+          "reason": "bought a lot on credit 是刷卡买了很多东西，became a bad habit 说明过度消费变成了习惯，之后便欠了很多债。",
+          "tag": "同义替换",
+          "refs": [
+            14
+          ]
+        },
+        {
+          "key": "C",
+          "text": "She enjoys buying a lot of fancy things.",
+          "zh": "她喜欢购买很多高级物品。",
+          "reason": "她买得多，原话强调赊账购物成了习惯。喜欢买高档货需要知道她的喜好和商品档次，这两点都没交代。",
+          "tag": "过度推断",
+          "refs": [
+            14
+          ]
+        },
+        {
+          "key": "D",
+          "text": "She regrets ignoring the woman's advice.",
+          "zh": "她后悔没有听从女士的建议。",
+          "reason": "“她肯定后悔”是男士听完后的猜测。故事里也没有女士给同事提建议、同事没听的情节。",
+          "tag": "过度推断",
+          "refs": [
+            15
+          ]
+        }
+      ],
+      "promptZh": "我们从女士的一位同事身上了解到什么？",
+      "marks": [
+        {
+          "index": 14,
+          "role": "answer",
+          "option": "B",
+          "quote": "bought a lot of things on credit",
+          "reason": "大量赊购，对应过度消费。"
+        },
+        {
+          "index": 14,
+          "role": "answer",
+          "option": "B",
+          "quote": "it became a bad habit",
+          "reason": "坏习惯对应 habit of overspending。"
+        },
+        {
+          "index": 14,
+          "role": "trap",
+          "option": "A",
+          "quote": "accumulated a lot of debt",
+          "reason": "债务是结果，不是又借新债还旧债。"
+        },
+        {
+          "index": 15,
+          "role": "trap",
+          "option": "D",
+          "quote": "I'm sure she regrets it",
+          "reason": "后悔是男士的推测，不是同事自己的陈述。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "女士劝男士不要用信用卡买不需要的物品，并举例说明。重点听 One of my colleagues 后的动作：她 bought a lot of things on credit，然后 it became a bad habit，最后 accumulated a lot of debt。这三个短句构成因果，核心是赊购成习惯，所以选 B。A 中借钱还债是额外动作；D 说同事后悔没听劝，但 regret 是男士在结尾的猜测，原文并未证明。",
+          "refs": [
+            14,
+            15
+          ]
+        }
+      ],
+      "strategy": "题干问女士同事的情况。定位 One of my colleagues 后，连续听到 bought a lot on credit、became a bad habit 和 accumulated debt。选项 B 是对前两步的概括。A 把债务结果偷换成借钱还债，D 把男士的猜想当事实。",
+      "pairs": [
+        {
+          "phrase": "bought a lot of things on credit",
+          "equivalent": "developed a habit of overspending",
+          "note": "过度消费即大量赊购。",
+          "index": 14
+        },
+        {
+          "phrase": "it became a bad habit",
+          "equivalent": "developed a habit",
+          "note": "坏习惯对应养成了习惯。",
+          "index": 14
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "对话讲的是男士想再买一部新手机，女士质疑他怎么负担得起，他却坚持要买。男士因办公室同事都用高档手机而感到难堪，又刚拿到一张信用卡，便想用它消费。女士先劝他工作才五个月，没人会在意他的手机，再举同事赊购成瘾、欠下债务的例子警告他。男士承认别人可能后悔，却相信自己不会这样。注意 now that you mention it 表示女士顺着他的话补充新看法，might as well 则透露出男士把办卡当成了买手机的由头。",
+      "refs": [
+        0,
+        4,
+        6,
+        7,
+        9,
+        10,
+        14,
+        15
+      ]
+    }
+  ]
+}

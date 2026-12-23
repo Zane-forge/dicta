@@ -1,0 +1,715 @@
+{
+  "edition": "2025 年 12 月六级 · 第 1 套",
+  "sectionName": "Section C · Recording 3",
+  "titleEn": "The Revival and Operation of Bed-and-Breakfasts",
+  "titleZh": "民宿的复兴与经营",
+  "summary": "越来越多的人因各种原因旅行，却普遍抱怨住宿缺少人情味。民宿因个性化服务重新流行，在欧洲有深厚传统，在美国也并非新事。想经营民宿需依次考虑房产位置、家庭生活方式和收入机会。",
+  "structure": [
+    {
+      "label": "旅行增多与共同抱怨",
+      "detail": "各种原因旅行，但都抱怨住宿缺少人情味",
+      "start": 44,
+      "end": 46
+    },
+    {
+      "label": "住宿雷同与转向民宿",
+      "detail": "商务旅客和游客的疲惫感，旅行者转向家庭式接待",
+      "start": 47,
+      "end": 48
+    },
+    {
+      "label": "民宿定义与欧洲传统",
+      "detail": "私人住宅提供个性化住宿早餐，欧洲游览经典方式",
+      "start": 49,
+      "end": 50
+    },
+    {
+      "label": "美国历史与近期复兴",
+      "detail": "殖民时期已有传统，近年重新流行",
+      "start": 51,
+      "end": 53
+    },
+    {
+      "label": "首要考虑：房产与位置",
+      "detail": "经营前先看房产建筑和地点",
+      "start": 54,
+      "end": 55
+    },
+    {
+      "label": "位置或特色设施",
+      "detail": "知名目的地或独特设施可吸引远客",
+      "start": 56,
+      "end": 57
+    },
+    {
+      "label": "家庭生活方式",
+      "detail": "成员是否喜欢接待访客，能否承担额外家务",
+      "start": 58,
+      "end": 59
+    },
+    {
+      "label": "财务现实",
+      "detail": "收入机会要现实，通常需五个房间稳定出租",
+      "start": 60,
+      "end": 61
+    }
+  ],
+  "difficulty": "本篇讨论民宿兴起和经营条件，信息密度高，尤其是说明商务旅客和游客感受的长句容易跟丢主干。后面用 first、another、final 分层列举三个经营因素，需要紧跟序数词和其后名词，避免把成本、房间数和收入机会混在一起。",
+  "id": "cet6y202512-t1s3-q22-25",
+  "groupId": "cet6y202512-t1-p3-q16-25",
+  "section": "t1s3",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/2025-12-1.json",
+  "title": "Recording 3 · Questions 22–25",
+  "audio": "cet6y202512/audio/cet6y202512-t1-p3.mp3",
+  "passageAudio": {
+    "start": 462.36,
+    "end": 706.14
+  },
+  "sentences": [
+    {
+      "index": 44,
+      "start": 463.36,
+      "end": 467.28,
+      "text": "More and more people travel for a variety of reasons.",
+      "zh": "越来越多的人因为各种各样的原因出行。",
+      "phrase": "a variety of",
+      "meaning": "各种各样的",
+      "grammar": "More and more 表示越来越多，主语 people 后直接跟 travel。for a variety of reasons 表示出行原因多样。",
+      "listening": "先抓住 people travel，再听 for 后面出现的 reasons。"
+    },
+    {
+      "index": 45,
+      "start": 467.98,
+      "end": 472.54,
+      "text": "Many are tourists, but many venture forth on personal or professional business.",
+      "zh": "很多人是游客，但也有许多人因个人或商务事务出行。",
+      "phrase": "venture forth",
+      "meaning": "外出旅行，启程",
+      "grammar": "but 连接两个并列句。many 分别指很多旅行者。venture forth 后接 on，说明出行目的。personal or professional business 是两类事务。",
+      "listening": "听到 but 后注意后半句补充的另一类旅行目的。跟住 on personal or professional business。"
+    },
+    {
+      "index": 46,
+      "start": 472.48,
+      "end": 479.64,
+      "text": "Whatever the reason for traveling, a common complaint of travelers is the impersonal accommodations they find.",
+      "zh": "无论出行原因为何，旅客们普遍抱怨他们遇到的住宿缺少人情味。",
+      "phrase": "impersonal accommodations",
+      "meaning": "缺乏个性、服务冷淡的住宿",
+      "grammar": "Whatever 引导让步状语从句。主句主语是 a common complaint，表语是 the impersonal accommodations。they find 作定语修饰 accommodations。",
+      "listening": "前半句扫过 whatever，重点等 common complaint 后面的名词。听到 impersonal accommodations 即可确认抱怨对象。"
+    },
+    {
+      "index": 47,
+      "start": 480.5,
+      "end": 500.5,
+      "text": "After spending five consecutive nights in five similar hotels, the business traveler may find it difficult to remember what happened from day to day, or even what towns were visited, and the tourist may get the mistaken impression that all cities are pretty much the same, at least as far as decoration, food and service are concerned.",
+      "zh": "连续五晚住在五家相似的酒店后，商务旅客可能很难记起每天发生过什么，甚至去过哪些城镇；游客则可能误以为所有城市都大同小异，至少在装饰、食物和服务方面如此。",
+      "phrase": "consecutive",
+      "meaning": "连续的",
+      "grammar": "After spending... 是时间状语。主句 the business traveler may find... 中 it 作形式宾语，真正宾语是 to remember...。and 后并列 the tourist may get...，that 引导同位语从句说明 impression 的内容。",
+      "listening": "跟住 After spending，重点听 five consecutive nights 和 similar hotels。后面 and 引出 tourist 的感受，注意 find it difficult 和 get the mistaken impression 两个结果。"
+    },
+    {
+      "index": 48,
+      "start": 502.54,
+      "end": 510.32,
+      "text": "To combat this sense of impersonal sameness, travelers are taking advantage of in-home hospitality or Bed and Breakfast arrangements.",
+      "zh": "为了消除这种千篇一律、缺乏个性的感觉，旅行者开始利用家庭式接待或住宿加早餐安排。",
+      "phrase": "take advantage of",
+      "meaning": "利用",
+      "grammar": "To combat... 表示目的。主语 travelers 后 are taking advantage of 是现在进行时，后接 in-home hospitality 或 Bed and Breakfast arrangements 两个并列宾语。",
+      "listening": "听到 To combat，注意前面提到的问题。后面跟住 taking advantage of，听清转向的两种家庭式住宿。"
+    },
+    {
+      "index": 49,
+      "start": 511.18,
+      "end": 519.56,
+      "text": "B&Bs, I mean, Bed and Breakfast arrangements are private homes which offer lodging and breakfast in a very personalized, friendly setting.",
+      "zh": "我指的是，住宿加早餐安排就是把私人住宅提供住宿和早餐，环境非常个性化和友好。",
+      "phrase": "lodging",
+      "meaning": "住宿",
+      "grammar": "I mean 是插入语，进一步说明 B&Bs。主句 Bed and Breakfast arrangements are private homes，which 引导定语从句修饰 homes，offer 后接 lodging and breakfast。",
+      "listening": "先听到 B&Bs，再听 I mean 后的完整名称。重点抓住 private homes 和 offer 后的两项内容。"
+    },
+    {
+      "index": 50,
+      "start": 520.88,
+      "end": 525.64,
+      "text": "For decades, B&Bs have been the classic way to visit Europe, especially the British Isles.",
+      "zh": "几十年来，民宿一直是游览欧洲，尤其是不列颠群岛的经典方式。",
+      "phrase": "For decades",
+      "meaning": "几十年来",
+      "grammar": "For decades 是时间状语，句子用现在完成时 have been，说明持续状态。classic way 后接 to visit Europe，especially 进一步突出 British Isles。",
+      "listening": "先抓 For decades 和 have been，听清经典方式的适用范围。especially 后注意 British Isles。"
+    },
+    {
+      "index": 51,
+      "start": 526.0,
+      "end": 529.12,
+      "text": "And in fact, they are not really a new idea in America.",
+      "zh": "事实上，民宿在美国也不是什么新点子。",
+      "phrase": "in fact",
+      "meaning": "事实上",
+      "grammar": "And in fact 起强调作用。they 指 B&Bs。not really 用来软化否定，表示并非全新。",
+      "listening": "听到 And in fact，留意后面否定 not really。这句话是对前面欧洲经典说法的补充。"
+    },
+    {
+      "index": 52,
+      "start": 529.02,
+      "end": 539.0,
+      "text": "The tradition dates back to colonial times when inns were few and far between, and the weary traveler had to depend on the kindness of strangers for a meal and a bed.",
+      "zh": "这一传统可以追溯到殖民时期，当时客栈稀少，疲惫的旅行者不得不依靠陌生人的善意来获得一顿饭和一张床。",
+      "phrase": "few and far between",
+      "meaning": "稀少，不常见",
+      "grammar": "主句是 The tradition dates back to colonial times。when 引导定语从句修饰 colonial times，从句由 and 连接两部分，had to depend on 表示过去不得不。",
+      "listening": "听到 dates back to 定位时间。跟住 colonial times 后的 when，从句里先听 inns were few and far between，再听 depend on the kindness of strangers。"
+    },
+    {
+      "index": 53,
+      "start": 539.88,
+      "end": 544.52,
+      "text": "But the revival of B&Bs as desirable accommodations is a fairly recent phenomenon.",
+      "zh": "但民宿作为理想住宿重新流行起来，却是相当近期的事情。",
+      "phrase": "revival",
+      "meaning": "复兴，重新流行",
+      "grammar": "但 the revival of B&Bs... 是主语，as desirable accommodations 说明其性质，is 表语 a fairly recent phenomenon。fairly 表示程度。",
+      "listening": "先听到 But 表示对比，注意 revival，后面听 fairly recent phenomenon，理解美国情况与殖民时期的区别。"
+    },
+    {
+      "index": 54,
+      "start": 546.18,
+      "end": 553.06,
+      "text": "If the idea of operating a B&B arouses your interest, there are several factors to consider before plunging into this business.",
+      "zh": "如果经营民宿的想法引起了你的兴趣，在投身这一行之前有几个因素需要考虑。",
+      "phrase": "plunge into",
+      "meaning": "贸然投入，投身于",
+      "grammar": "If 引导条件状语从句。主句 there are several factors to consider。before plunging into... 是时间状语，plunge into 表示冒险进入。",
+      "listening": "前半句是假设条件，听到 If the idea，重点等 there are several factors。before 后露出本段核心，经营前要想清楚。"
+    },
+    {
+      "index": 55,
+      "start": 553.68,
+      "end": 558.48,
+      "text": "The first consideration is your property, not only the building itself, but the location.",
+      "zh": "首先要考虑的是你的房产，不仅是建筑本身，还有位置。",
+      "phrase": "property",
+      "meaning": "房产，财产",
+      "grammar": "主句 The first consideration is your property。not only... but (also)... 结构补充说明房产包含两方面：建筑本身和位置。",
+      "listening": "抓住 first consideration 和 property。后面 not only... but... 听清两个并列方面。"
+    },
+    {
+      "index": 56,
+      "start": 559.02,
+      "end": 570.06,
+      "text": "If you live near a famous historical site or in a popular destination, such as New York City or Washington, D.C., your home can be fairly simple, yet still do well as a B&B.",
+      "zh": "如果你住在著名历史遗址附近或纽约、华盛顿特区等热门目的地，你的房子即使很简朴，也能作为民宿经营得很好。",
+      "phrase": "do well",
+      "meaning": "经营得好，表现不错",
+      "grammar": "If 引导条件状语从句，such as 举例说明热门目的地。主句 your home can be fairly simple，yet still do well 表示让步转折。",
+      "listening": "先抓 If you live near，听清位置优势。主句里的 yet still do well 是关键，说明简朴也能成功。"
+    },
+    {
+      "index": 57,
+      "start": 571.56,
+      "end": 583.78,
+      "text": "On the other hand, if your home is architecturally unique or has facilities for the traveler, such as a private entrance, private bath or swimming pool, people may be willing to go some distance to reach you.",
+      "zh": "另一方面，如果你的房子建筑风格独特，或具备供旅行者使用的设施，如独立入口、私人浴室或游泳池，人们可能愿意走很远的路来你这里。",
+      "phrase": "be willing to",
+      "meaning": "愿意做某事",
+      "grammar": "On the other hand 引出另一种情况。if 从句包含两个并列条件：is architecturally unique 或 has facilities。such as 举出设施例子。主句 people may be willing...。",
+      "listening": "先听 On the other hand，表示与前一种位置优势不同。if 从句里重点抓 unique 或 facilities，主句等 go some distance。"
+    },
+    {
+      "index": 58,
+      "start": 583.78,
+      "end": 588.5,
+      "text": "Another important factor is the lifestyle of you and your family.",
+      "zh": "另一个重要因素是你和家人的生活方式。",
+      "phrase": "lifestyle",
+      "meaning": "生活方式",
+      "grammar": "Another important factor 是主语，is 后表语 the lifestyle。of you and your family 修饰 lifestyle，表示属于你和家人的生活状态。",
+      "listening": "听到 Another important factor，跟上 lifestyle。这里开始谈经营民宿对日常生活的影响。"
+    },
+    {
+      "index": 59,
+      "start": 589.48,
+      "end": 603.8,
+      "text": "You must take into account whether all members of the family truly enjoy visitors, want to repeatedly discuss local sites and activities, and have the time and energy to handle the additional cooking, cleaning, laundry and the bookkeeping involved.",
+      "zh": "你必须考虑家里所有成员是否真的喜欢接待访客，是否愿意反复介绍当地景点和活动，以及是否有时间和精力处理随之而来的额外做饭、打扫、洗衣和记账工作。",
+      "phrase": "take into account",
+      "meaning": "把……考虑在内",
+      "grammar": "must take into account 后接 whether 引导的宾语从句。从句三个并列谓语：enjoy visitors, want to discuss..., have time and energy...。to handle the additional... 不定式作 purpose，说明时间精力用途。",
+      "listening": "先抓 take into account 和 whether，接下来的三个并列部分用逗号和 and 串联。重点听 enjoy、discuss、have the time and energy 三个动作。"
+    },
+    {
+      "index": 60,
+      "start": 605.0,
+      "end": 611.0,
+      "text": "The final consideration is a financial one, potential B&B hosts must be realistic about opportunities for income.",
+      "zh": "最后一项考虑是财务方面的：潜在的民宿房东必须对赚钱机会持现实态度。",
+      "phrase": "realistic about",
+      "meaning": "对……持现实态度",
+      "grammar": "前一个分句 The final consideration is a financial one 点明主题；后面的 potential B&B hosts must be realistic... 是完整主句，两个分句间仅用逗号连接，听力中可理解为口语的顺承。",
+      "listening": "先抓 final consideration 和 financial。后半句等 must be realistic about，听清 realistic 的宾语是 opportunities for income。"
+    },
+    {
+      "index": 61,
+      "start": 614.0,
+      "end": 623.28,
+      "text": "While B&Bs usually have low initial costs, experts estimate it would take at least five rooms rented regularly for the host to earn a living from B&B.",
+      "zh": "虽然民宿通常初始成本较低，但专家估计，房东至少要稳定出租五个房间才能靠民宿谋生。",
+      "phrase": "initial costs",
+      "meaning": "初始成本",
+      "grammar": "While 引导让步状语从句，表示虽然。主句 experts estimate 后接宾语从句。it would take... 中 it 是形式主语，真正主语是 to earn a living...。at least five rooms rented regularly 是所需条件。",
+      "listening": "先抓 While 和 low initial costs。主句 estimate 后重点听 at least five rooms 和 earn a living，理清需要多少房间才能维生。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 22,
+      "prompt": "What does the speaker say travelers commonly complain about?",
+      "answer": "C",
+      "listen": "先把游客和出差者记作两类人，再听双方共同抱怨的对象。",
+      "evidence": [
+        46
+      ],
+      "clip": [
+        467.91,
+        479.66
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "The ill treatment they get as tourists.",
+          "zh": "游客被亏待",
+          "tag": "原文未提",
+          "reason": "原文只说住宿缺少个性和人情味，没有说游客受到虐待或不公对待。",
+          "refs": [
+            46
+          ]
+        },
+        {
+          "key": "B",
+          "text": "The nonprofessional business they see.",
+          "zh": "遇到不专业的生意",
+          "tag": "概念混淆",
+          "reason": "原文 professional business 表示因公出行，不是说生意不专业。",
+          "refs": [
+            45
+          ]
+        },
+        {
+          "key": "C",
+          "text": "The impersonal accommodations.",
+          "zh": "住宿缺少人情味",
+          "tag": "原词复现",
+          "reason": "impersonal 与 accommodations 连在一起，是旅行者共同抱怨的内容。",
+          "refs": [
+            46
+          ]
+        },
+        {
+          "key": "D",
+          "text": "The many adventures on their way.",
+          "zh": "路上冒险多",
+          "tag": "词汇干扰",
+          "reason": "venture forth 表示出行，不是说冒险多带来困扰。",
+          "refs": [
+            45
+          ]
+        }
+      ],
+      "promptZh": "讲话者说旅行者普遍抱怨什么？",
+      "marks": [
+        {
+          "index": 46,
+          "role": "answer",
+          "option": "C",
+          "quote": "impersonal accommodations",
+          "reason": "直接对应正确选项，说明抱怨对象。"
+        },
+        {
+          "index": 46,
+          "role": "trap",
+          "option": "A",
+          "quote": "common complaint",
+          "reason": "原文存在抱怨，但内容不是亏待游客。"
+        },
+        {
+          "index": 45,
+          "role": "trap",
+          "option": "B",
+          "quote": "professional business",
+          "reason": "这里指因公出行，与不专业生意无关。"
+        },
+        {
+          "index": 45,
+          "role": "trap",
+          "option": "D",
+          "quote": "venture forth",
+          "reason": "出行被误听成冒险。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问旅行者普遍抱怨什么。听到 Whatever the reason for traveling 后，重点紧跟 a common complaint。后面 the impersonal accommodations 直接对应 C。B 里的 professional business 在上一句出现，但那是说很多人出差，不是抱怨。A 的 ill treatment 原文没有，D 的 adventures 是把 venture forth 听混。答案 C。",
+          "refs": [
+            45,
+            46
+          ]
+        }
+      ],
+      "strategy": "题干问旅行者普遍抱怨什么。用 common complaint 和 travelers 定位，后面表语 the impersonal accommodations 直接给出答案。B 中 professional business 指向上一句的出行目的，A 和 D 则是原文未提及或把 travel 相关词听偏。",
+      "pairs": [
+        {
+          "phrase": "the impersonal accommodations",
+          "equivalent": "The impersonal accommodations.",
+          "note": "题干询问抱怨内容，正确选项原词复现。",
+          "index": 46
+        }
+      ]
+    },
+    {
+      "number": 23,
+      "prompt": "What is said about Bed and Breakfast arrangements?",
+      "answer": "A",
+      "listen": "留意地域和时间。听清什么在欧洲延续多年，又有什么在美国是近年重新流行的。",
+      "evidence": [
+        50
+      ],
+      "clip": [
+        511.11,
+        529.14
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "They have been the classic way to visit Europe.",
+          "zh": "游欧洲的经典方式",
+          "tag": "原词复现",
+          "reason": "原声说几十年来民宿一直是游欧洲的经典方式，与 A 一致。",
+          "refs": [
+            50
+          ]
+        },
+        {
+          "key": "B",
+          "text": "They attract tourists with location and decoration.",
+          "zh": "靠地段装潢招客",
+          "tag": "杂糅信息",
+          "reason": "地段和装饰在后面经营条件中出现，不是说民宿都靠这些吸引客人。",
+          "refs": [
+            47,
+            55
+          ]
+        },
+        {
+          "key": "C",
+          "text": "They have long been competing with chain hotels.",
+          "zh": "长期与连锁酒店竞争",
+          "tag": "原文未提",
+          "reason": "前面比较住宿体验，没有说存在长期商业竞争。",
+          "refs": []
+        },
+        {
+          "key": "D",
+          "text": "They are in fact a completely new idea in America.",
+          "zh": "在美国是全新概念",
+          "tag": "与原文相反",
+          "reason": "美国殖民时代已有相似传统，近年只是重新兴起。",
+          "refs": [
+            51,
+            52,
+            53
+          ]
+        }
+      ],
+      "promptZh": "关于住宿加早餐安排，讲话者说了什么？",
+      "marks": [
+        {
+          "index": 50,
+          "role": "answer",
+          "option": "A",
+          "quote": "the classic way to visit Europe",
+          "reason": "直接对应正确选项。"
+        },
+        {
+          "index": 51,
+          "role": "trap",
+          "option": "D",
+          "quote": "not really a new idea in America",
+          "reason": "说明美国并非新概念。"
+        },
+        {
+          "index": 55,
+          "role": "trap",
+          "option": "B",
+          "quote": "location",
+          "reason": "位置只是经营房产的考虑因素，并非民宿本身靠它吸引游客。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问关于民宿的说法。听到 For decades, B&Bs have been the classic way to visit Europe，直接对应 A。接着听到 they are not really a new idea in America 和后面的 revival，说明 D 说全新概念不对。B 的位置和装饰会到后面经营部分才出现，不是民宿本身的普遍说法。选 A。",
+          "refs": [
+            50,
+            51,
+            53
+          ]
+        }
+      ],
+      "strategy": "题干问关于民宿的说法。定位到 For decades 和 classic way，体现欧洲长期传统。D 的 completely new 与后文 not really a new idea 和 revival 矛盾。B 的 location 和 decoration 是后文经营细节，不是这里对民宿的总体表述。",
+      "pairs": [
+        {
+          "phrase": "the classic way to visit Europe",
+          "equivalent": "the classic way to visit Europe",
+          "note": "正确选项原词复现。",
+          "index": 50
+        }
+      ]
+    },
+    {
+      "number": 24,
+      "prompt": "What is the first thing you have to consider if you want to start a B&B business?",
+      "answer": "C",
+      "listen": "条件可能会列好几项，把 first、another、final 依次和后面的名词连起来。",
+      "evidence": [
+        55
+      ],
+      "clip": [
+        546.05,
+        558.48
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Your financial status.",
+          "zh": "经济状况",
+          "tag": "顺序混淆",
+          "reason": "财务被列为最后一项，不是首先要考虑的。",
+          "refs": [
+            60
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Your family's consent.",
+          "zh": "家人同意",
+          "tag": "顺序混淆",
+          "reason": "家庭成员是否乐于接客是后面另提的因素，不是第一项。",
+          "refs": [
+            58,
+            59
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Your property.",
+          "zh": "自己的房产",
+          "tag": "原词复现",
+          "reason": "第一个条件明确叫 property，包含建筑本身与位置。",
+          "refs": [
+            55
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Your personality.",
+          "zh": "个人性格",
+          "tag": "概念偷换",
+          "reason": "原文提到的是一家人的生活方式，不是个人性格。",
+          "refs": [
+            58
+          ]
+        }
+      ],
+      "promptZh": "想开民宿首先要考虑什么？",
+      "marks": [
+        {
+          "index": 55,
+          "role": "answer",
+          "option": "C",
+          "quote": "The first consideration is your property",
+          "reason": "明确第一项是房产。"
+        },
+        {
+          "index": 60,
+          "role": "trap",
+          "option": "A",
+          "quote": "financial one",
+          "reason": "财务是最后一项，不是第一项。"
+        },
+        {
+          "index": 58,
+          "role": "trap",
+          "option": "B",
+          "quote": "lifestyle",
+          "reason": "原文谈生活方式，不是家人同意。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问开民宿首先考虑什么。听到 If the idea of operating a B&B 后，留意 several factors to consider。紧跟 The first consideration is your property，not only... but the location。C 直接对应。A 财务和 B 家人是后面 another、final 提到的因素，不是第一项。选 C。",
+          "refs": [
+            54,
+            55,
+            58,
+            60
+          ]
+        }
+      ],
+      "strategy": "题干锁定 first 和 consider。用 The first consideration 定位，后面紧跟 your property。A 对应 final consideration，B 对应 another important factor。把握序数词与名词的对应即可排除。",
+      "pairs": [
+        {
+          "phrase": "The first consideration",
+          "equivalent": "the first thing",
+          "note": "题干问首要考虑，原文用序数词 first 定序。",
+          "index": 55
+        },
+        {
+          "phrase": "your property",
+          "equivalent": "Your property.",
+          "note": "正确选项原词复现。",
+          "index": 55
+        }
+      ]
+    },
+    {
+      "number": 25,
+      "prompt": "What does the speaker say potential B&B hosts must be realistic about?",
+      "answer": "D",
+      "listen": "听到 financial 时，先保留成本和收入两个方向，等 realistic about 的宾语。",
+      "evidence": [
+        60
+      ],
+      "clip": [
+        589.41,
+        612.53
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Costs for starting the business.",
+          "zh": "开业成本",
+          "tag": "条件混淆",
+          "reason": "低启动成本是后面让步部分的内容，不是 realistic about 的直接宾语。",
+          "refs": [
+            61
+          ]
+        },
+        {
+          "key": "B",
+          "text": "The number of guests to receive.",
+          "zh": "接待客人数",
+          "tag": "数字干扰",
+          "reason": "five 修饰房间数，录音没有要求估算宾客人数。",
+          "refs": [
+            61
+          ]
+        },
+        {
+          "key": "C",
+          "text": "The facilities to provide.",
+          "zh": "要提供的设施",
+          "tag": "定位错误",
+          "reason": "设施属于较早的房产住宿条件话题。",
+          "refs": [
+            57
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Opportunities for income.",
+          "zh": "赚钱的可能性",
+          "tag": "原词复现",
+          "reason": "讲者明确要求现实估计收入机会，五间房的例子也围绕能否维生展开。",
+          "refs": [
+            60,
+            61
+          ]
+        }
+      ],
+      "promptZh": "讲话者说潜在民宿房东必须对什么保持现实态度？",
+      "marks": [
+        {
+          "index": 60,
+          "role": "answer",
+          "option": "D",
+          "quote": "opportunities for income",
+          "reason": "直接对应正确选项。"
+        },
+        {
+          "index": 61,
+          "role": "trap",
+          "option": "A",
+          "quote": "low initial costs",
+          "reason": "成本出现在让步状语里，不是 realistic about 的内容。"
+        },
+        {
+          "index": 61,
+          "role": "trap",
+          "option": "B",
+          "quote": "five rooms",
+          "reason": "数字修饰房间数，不是宾客人数。"
+        },
+        {
+          "index": 57,
+          "role": "trap",
+          "option": "C",
+          "quote": "facilities",
+          "reason": "设施属于前文房产条件。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问潜在民宿房东必须对什么保持现实。听到 The final consideration is a financial one 后，注意后半句 must be realistic about opportunities for income。D 是原词复现。后面 While 引出低启动成本，A 属于让步内容，不是 realistic about 的宾语；five rooms 是维持生计的条件，不要误选 B。选 D。",
+          "refs": [
+            60,
+            61
+          ]
+        }
+      ],
+      "strategy": "题干锁定 must be realistic about。紧跟的 opportunities for income 就是答案。A 的 costs 位于 While 让步从句，C 的 facilities 在前文，B 把 five rooms 误读为接待人数。抓住介词 about 的宾语即可。",
+      "pairs": [
+        {
+          "phrase": "realistic about",
+          "equivalent": "must be realistic about",
+          "note": "题干复现该短语，提示后面内容。",
+          "index": 60
+        },
+        {
+          "phrase": "opportunities for income",
+          "equivalent": "Opportunities for income.",
+          "note": "正确选项原词复现。",
+          "index": 60
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "这篇讲话先指出现象：越来越多的人旅行，却普遍抱怨住宿缺少人情味。为摆脱这种千篇一律，旅行者转向家庭式民宿。民宿以个性化接待著称，在欧洲是几十年的经典，在美国也源于殖民时期，但重新流行则是近期现象。后文转向想开民宿的人，需依次考虑房产位置、家庭成员是否能接受频繁接待，以及对收入机会保持现实。",
+      "refs": [
+        44,
+        46,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        58,
+        60,
+        61
+      ]
+    }
+  ]
+}

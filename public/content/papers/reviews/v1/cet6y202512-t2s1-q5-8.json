@@ -1,0 +1,747 @@
+{
+  "edition": "2025 年 12 月六级 · 第 2 套",
+  "sectionName": "Section A · Conversation 2",
+  "titleEn": "How Managers Can Get Along with Young Workers",
+  "titleZh": "管理者如何与年轻员工相处",
+  "summary": "对话从反驳年轻人工作态度差的看法切入，指出这一代人与其他世代一样多元。男士建议管理者主动了解年轻人的价值观，重视他们对工作与生活平衡的诉求，并按工作质量而非时长来评估生产力。最后强调年轻员工希望从事有意义的项目，并愿意留在价值观契合的公司。",
+  "difficulty": "本篇对话中说话人多次先提出常见说法再转折澄清，容易把流言与建议混在一起。需要抓住 but、instead、however 等转折，尤其区分否定和肯定，例如 poor work ethic 被否定，quality of work 被肯定。同时像 work-life balance、values align with 等抽象短语的同义改写也需听清。",
+  "id": "cet6y202512-t2s1-q5-8",
+  "groupId": "cet6y202512-t2-p1-q1-8",
+  "section": "t2s1",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/2025-12-2.json",
+  "title": "Conversation 2 · Questions 5–8",
+  "audio": "cet6y202512/audio/cet6y202512-t2-p1.mp3",
+  "passageAudio": {
+    "start": 197.29,
+    "end": 398.65
+  },
+  "structure": [
+    {
+      "label": "话题与常见误解",
+      "detail": "引入主题并反驳年轻人工作态度差的刻板印象",
+      "start": 39,
+      "end": 43
+    },
+    {
+      "label": "改善相处的建议",
+      "detail": "主动沟通并理解工作与生活的平衡诉求",
+      "start": 44,
+      "end": 52
+    },
+    {
+      "label": "如何衡量生产力",
+      "detail": "否定计时衡量，主张按工作质量评价",
+      "start": 53,
+      "end": 55
+    },
+    {
+      "label": "工作的意义与价值观",
+      "detail": "让工作有意义并留在价值观一致的公司",
+      "start": 56,
+      "end": 61
+    }
+  ],
+  "sentences": [
+    {
+      "index": 39,
+      "start": 198.75,
+      "end": 205.15,
+      "text": "Hi, Tony, today we're talking about how managers can get along better with young people at work.",
+      "zh": "嗨，托尼，今天我们要谈一谈管理者如何能在工作中与年轻人相处得更好。",
+      "phrase": "get along better with",
+      "meaning": "与……相处得更好",
+      "grammar": "开头招呼后，today 点明对话主题，how 引导宾语从句，managers 是从句主语。",
+      "listening": "听到 get along better 时，注意前面是 managers，后面是 young people，确认讨论的是两者关系。"
+    },
+    {
+      "index": 40,
+      "start": 206.31,
+      "end": 209.87,
+      "text": "We often hear young people today have a poor work ethic.",
+      "zh": "我们经常听到有人说，如今的年轻人工作态度很差。",
+      "phrase": "work ethic",
+      "meaning": "职业道德；工作态度",
+      "grammar": "We often hear 后接省略 that 的宾语从句，young people today 是主语，have 的宾语是 a poor work ethic。",
+      "listening": "听清 poor work ethic，注意形容词 poor，后面会有反驳。"
+    },
+    {
+      "index": 41,
+      "start": 210.13,
+      "end": 212.69,
+      "text": "That's not really justified though, is it?",
+      "zh": "不过这种说法其实并没有充分依据，对吗？",
+      "phrase": "not really justified",
+      "meaning": "并不十分有根据",
+      "grammar": "That 指上一句的常见看法，not really 减弱否定，though 表示转折，isn't it 为附加疑问。",
+      "listening": "听到 not really justified，确认说话人在提出质疑，而不是同意。"
+    },
+    {
+      "index": 42,
+      "start": 213.23,
+      "end": 213.65,
+      "text": "Not really.",
+      "zh": "确实没有。",
+      "phrase": "Not really",
+      "meaning": "不完全是；并非如此",
+      "grammar": "简略回答，表示对上一句质疑的认同。",
+      "listening": "注意简短否定，表示对上一句的回应是认同质疑。"
+    },
+    {
+      "index": 43,
+      "start": 214.31,
+      "end": 220.03,
+      "text": "In reality, young people of this age group are as varied and multifaceted as any other generation.",
+      "zh": "实际上，这个年龄段的年轻人和其他任何一代人一样多元、立体。",
+      "phrase": "as varied and multifaceted as",
+      "meaning": "与……一样多样复杂",
+      "grammar": "In reality 引出与上一句流言相反的事实；as…as 结构表示与其他世代同等程度。",
+      "listening": "听清 as varied and multifaceted as any other generation，确认说话人强调年轻人并不单一。"
+    },
+    {
+      "index": 44,
+      "start": 221.93,
+      "end": 226.01,
+      "text": "Yeah, but if you are struggling to work with young people in your workspace, what can you do?",
+      "zh": "是的，但如果你正在努力应对与工作场所中的年轻人共事，你能做些什么呢？",
+      "phrase": "struggling to work with",
+      "meaning": "费力地与……共事",
+      "grammar": "Yeah, but 转折后提出假设条件，if 从句的主语是 you，指管理者；what 提问引出后文建议。",
+      "listening": "听清 struggling to work with young people，注意这里说的是管理者的困难，不是年轻人的困难。"
+    },
+    {
+      "index": 45,
+      "start": 226.59,
+      "end": 230.05,
+      "text": "Well, it's essential to connect with them to learn about their values.",
+      "zh": "嗯，关键是要和他们建立联系，了解他们的价值观。",
+      "phrase": "connect with them",
+      "meaning": "与他们建立联系",
+      "grammar": "it's essential to 引出第一个建议，to connect 与 to learn 都表示目的。",
+      "listening": "听清 connect with them 和 learn about their values，确认主动方是管理者。"
+    },
+    {
+      "index": 46,
+      "start": 230.57,
+      "end": 236.97,
+      "text": "It's also really important to recognize the way young people want to balance their work life with their personal life.",
+      "zh": "同样非常重要的是，要认识到年轻人希望如何在工作与个人生活之间取得平衡。",
+      "phrase": "balance their work life with their personal life",
+      "meaning": "在工作生活与个人生活之间取得平衡",
+      "grammar": "It's important to recognize 是第二点建议，the way 后接定语从句，balance…with… 说明平衡对象。",
+      "listening": "听清 recognize 后的 the way，再到 balance work life with personal life，确认这是关于工作和生活平衡。"
+    },
+    {
+      "index": 47,
+      "start": 237.61,
+      "end": 242.93,
+      "text": "So they generally don't want to defer happiness in return for career advancement?",
+      "zh": "所以他们通常不愿意为了职业晋升而推迟幸福，对吗？",
+      "phrase": "defer happiness",
+      "meaning": "推迟幸福",
+      "grammar": "So 引出推论，defer 后接宾语 happiness；in return for 表示换取。",
+      "listening": "听清 don't want to defer happiness，后面 in return for career advancement 说明牺牲的是什么。"
+    },
+    {
+      "index": 48,
+      "start": 243.57,
+      "end": 244.03,
+      "text": "Absolutely.",
+      "zh": "完全正确。",
+      "phrase": "Absolutely",
+      "meaning": "完全地；绝对地",
+      "grammar": "副词表示坚决同意前面说话人的推断。",
+      "listening": "注意简短的肯定回应，表示完全同意。"
+    },
+    {
+      "index": 49,
+      "start": 244.61,
+      "end": 249.01,
+      "text": "They are not willing to sacrifice their personal lives for their work lives and this leads people to equate that with an unwillingness to work hard.",
+      "zh": "他们不愿为了工作生活牺牲个人生活，这导致人们把这一点等同于不愿努力工作。",
+      "phrase": "equate that with",
+      "meaning": "把……等同于……",
+      "grammar": "They 指年轻人；not willing to sacrifice 说明态度；and 后 this 指代前面的事，leads people to equate 表示由此产生的误解。",
+      "listening": "听清 not willing to sacrifice，后面 equate that with an unwillingness to work hard 中 that 指代牺牲个人生活。"
+    },
+    {
+      "index": 50,
+      "start": 252.41,
+      "end": 253.01,
+      "text": "Right.",
+      "zh": "对。",
+      "phrase": "Right",
+      "meaning": "对的；同意",
+      "grammar": "简答表示认同上一句的解释。",
+      "listening": "注意简短回应，确认双方看法一致。"
+    },
+    {
+      "index": 51,
+      "start": 253.27,
+      "end": 256.09,
+      "text": "But that couldn't be further from the truth, could it?",
+      "zh": "但这与事实相去甚远，对吗？",
+      "phrase": "couldn't be further from the truth",
+      "meaning": "与事实相差甚远；完全错误",
+      "grammar": "But 转折，couldn't be further 表示否定程度极高，could it 附加疑问。",
+      "listening": "听清 couldn't be further from the truth，确认说话人否定之前把不牺牲当作不愿努力的观点。"
+    },
+    {
+      "index": 52,
+      "start": 256.51,
+      "end": 265.03,
+      "text": "Young people will work extremely hard during their defined work hours, but they expect to have their time off, like weekends and nights free from work.",
+      "zh": "年轻人会在规定的工作时间内极其努力地工作，但他们希望下班时间，比如周末和晚上，能完全脱离工作。",
+      "phrase": "defined work hours",
+      "meaning": "规定的工作时间",
+      "grammar": "主句说明他们工作努力，but 后引出期望；like 举例说明时间 off；free from work 表示不受工作打扰。",
+      "listening": "听清 work extremely hard during defined work hours，然后用 but 后的 expect time off 转折，注意 like weekends and nights 是例子。"
+    },
+    {
+      "index": 53,
+      "start": 265.69,
+      "end": 269.63,
+      "text": "So how should managers go about assessing young people's productivity?",
+      "zh": "那么管理者应该如何评估年轻人的生产力呢？",
+      "phrase": "go about assessing",
+      "meaning": "着手评估",
+      "grammar": "So 引出下一个话题，how 提问，go about 后接动名词 assessing，询问评估方法。",
+      "listening": "听清 how should managers go about assessing，明确话题转向 productivity 评估。"
+    },
+    {
+      "index": 54,
+      "start": 270.63,
+      "end": 281.21,
+      "text": "Generally, young people believe their productivity should not be measured by the number of hours they work, since someone can work for eight hours and accomplish next to nothing of significance for the company.",
+      "zh": "一般来说，年轻人认为他们的生产力不应该按工作时长来衡量，因为一个人可能工作八小时，却几乎没为公司做出任何重要成果。",
+      "phrase": "next to nothing",
+      "meaning": "几乎没有；微乎其微",
+      "grammar": "believe 后接宾语从句，should not be measured by 说明反对的方式；since 引导原因，用八小时例子说明时长不能代表成果。",
+      "listening": "听清 should not be measured by the number of hours，再到 since 后的八小时例子，注意 next to nothing 表否定。"
+    },
+    {
+      "index": 55,
+      "start": 281.87,
+      "end": 286.99,
+      "text": "Instead, young people measure their productivity levels by the quality of the work they perform.",
+      "zh": "相反，年轻人用他们所做工作的质量来衡量自己的生产力水平。",
+      "phrase": "measure their productivity levels by",
+      "meaning": "通过……衡量生产力水平",
+      "grammar": "Instead 表示与前一句相反，主句说明正确的衡量方式，by 后接 quality of the work，they perform 是定语从句。",
+      "listening": "听到 Instead 就注意后面的实际标准，抓住 measure their productivity levels by the quality of the work。"
+    },
+    {
+      "index": 56,
+      "start": 287.59,
+      "end": 292.95,
+      "text": "But we often hear that young people want to feel more than just being a part of a big machine.",
+      "zh": "但我们经常听说，年轻人想要的不仅仅是成为一台大机器上的一个零件。",
+      "phrase": "more than just being",
+      "meaning": "不仅仅是",
+      "grammar": "But 引出另一个常听到的看法，that 引导宾语从句，more than just being 表示超越单纯的角色。",
+      "listening": "听清 more than just being a part of a big machine，理解比喻。"
+    },
+    {
+      "index": 57,
+      "start": 293.71,
+      "end": 296.93,
+      "text": "Such a perspective can be hard to discredit, can't it?",
+      "zh": "这种观点很难被否定，对吗？",
+      "phrase": "hard to discredit",
+      "meaning": "难以质疑",
+      "grammar": "Such 指代上句年轻人想超越机器角色的想法，can be hard to discredit 表示难以反驳，附加疑问求认同。",
+      "listening": "听清 hard to discredit，确认说话人认为这种看法有道理。"
+    },
+    {
+      "index": 58,
+      "start": 297.49,
+      "end": 299.89,
+      "text": "It's important to legitimize their work.",
+      "zh": "重要的是让他们的工作得到认可、具有意义。",
+      "phrase": "legitimize their work",
+      "meaning": "使工作具有正当性",
+      "grammar": "it's important to 引出建议，legitimize their work 表示让工作显得有价值。",
+      "listening": "抓住 legitimize their work，确认要给予工作正当性。"
+    },
+    {
+      "index": 59,
+      "start": 300.47,
+      "end": 305.91,
+      "text": "Young workers want to work on projects that matter to themselves, the company or the world at large.",
+      "zh": "年轻员工希望从事对自己、公司乃至整个世界有意义的项目。",
+      "phrase": "at large",
+      "meaning": "整个；普遍地",
+      "grammar": "want to work on projects 是主句，that 从句修饰 projects，matter to 后接三个并列对象，at large 扩大范围。",
+      "listening": "听清 projects that matter to themselves, the company or the world，确认项目对谁有意义。"
+    },
+    {
+      "index": 60,
+      "start": 306.37,
+      "end": 311.17,
+      "text": "They must feel the need to stay working at a company whose values align with their own.",
+      "zh": "他们必须感受到留在价值观与自己一致的公司工作的必要性。",
+      "phrase": "align with",
+      "meaning": "与……一致",
+      "grammar": "must feel the need 表示强烈需求；whose 引导定语从句修饰 company，align with their own 指价值观一致。",
+      "listening": "听清 stay working at a company，再到 whose values align with their own，确认公司选择的依据。"
+    },
+    {
+      "index": 61,
+      "start": 311.93,
+      "end": 312.91,
+      "text": "Thanks for your advice.",
+      "zh": "谢谢你的建议。",
+      "phrase": "Thanks for",
+      "meaning": "因某事表示感谢",
+      "grammar": "简短的感谢结束对话，接听者身份。",
+      "listening": "听清 thanks for your advice，确认对话结束。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 5,
+      "prompt": "According to the woman, what view about today's young people is not really justified?",
+      "answer": "A",
+      "listen": "先记哪一种描述只是常听到的议论，再听说话人怎么评价这句议论。",
+      "evidence": [
+        41
+      ],
+      "clip": [
+        200.74,
+        212.71
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "They have a poor work ethic.",
+          "zh": "工作态度差",
+          "tag": "原文概括",
+          "reason": "原文先提到 a poor work ethic，紧接着用 not really justified 表示质疑；A 完整复现该观点和否定评价。",
+          "refs": [
+            40,
+            41
+          ]
+        },
+        {
+          "key": "B",
+          "text": "They don't get along with managers.",
+          "zh": "和经理处不好",
+          "tag": "无中生有",
+          "reason": "原文只谈到管理者如何与年轻人相处，没有说年轻人普遍与经理不和。",
+          "refs": []
+        },
+        {
+          "key": "C",
+          "text": "They are struggling in the workplace.",
+          "zh": "在职场挣扎",
+          "tag": "主体偷换",
+          "reason": "原文 struggling 的主语是管理者，而不是年轻员工。",
+          "refs": [
+            44
+          ]
+        },
+        {
+          "key": "D",
+          "text": "They aren't as varied as their predecessors.",
+          "zh": "多样性不如上一代",
+          "tag": "原文相反",
+          "reason": "原文说年轻人 as varied and multifaceted as any other generation，与 D 的 less varied 相反。",
+          "refs": [
+            43
+          ]
+        }
+      ],
+      "promptZh": "根据女士的看法，关于如今的年轻人的哪种观点其实没有充分依据？",
+      "marks": [
+        {
+          "index": 40,
+          "role": "support",
+          "option": "A",
+          "quote": "a poor work ethic",
+          "reason": "被质疑的常见观点。"
+        },
+        {
+          "index": 41,
+          "role": "answer",
+          "option": "A",
+          "quote": "not really justified",
+          "reason": "直接表明该观点缺乏根据。"
+        },
+        {
+          "index": 44,
+          "role": "trap",
+          "option": "C",
+          "quote": "struggling to work with young people",
+          "reason": "这里说的是管理者 struggle，而非年轻人挣扎。"
+        },
+        {
+          "index": 43,
+          "role": "trap",
+          "option": "D",
+          "quote": "as varied and multifaceted as any other generation",
+          "reason": "原文说多样，D 说不如。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问女士认为关于年轻人的哪种看法不成立。开头先听到 a poor work ethic，这是常被提及的印象。紧接着听到 not really justified 和反意问句，说明这句话在质疑这种印象。女士随后说 Not really 也确认了这一点。所以答案选 A。注意不要听到 poor work ethic 就直接选，而是要等后面的否定评价。",
+          "refs": [
+            40,
+            41,
+            42,
+            43
+          ]
+        }
+      ],
+      "strategy": "先定位 a poor work ethic，再看后续对其的评价。not really justified 表示否定，即可对应 A。",
+      "pairs": [
+        {
+          "index": 40,
+          "phrase": "poor work ethic",
+          "equivalent": "a poor work ethic",
+          "note": "原词复现，只是冠词与名词短语形式略有变化。"
+        },
+        {
+          "index": 41,
+          "phrase": "not really justified",
+          "equivalent": "not really justified",
+          "note": "题干原词复现。"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "prompt": "What does the man say is important for managers to get along better with young workers?",
+      "answer": "B",
+      "listen": "听建议句的动词和宾语，认清经理要主动做什么、需要理解年轻人怎样做什么。",
+      "evidence": [
+        46
+      ],
+      "clip": [
+        221.11,
+        236.99
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Learning about the way they adhere to their own values.",
+          "zh": "理解他们坚持价值观的方式",
+          "tag": "细节曲解",
+          "reason": "第一个建议是 connect with them to learn about their values，A 多了 the way they adhere to，偏离原意。",
+          "refs": [
+            45
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Recognizing how they try to strike a work-life balance.",
+          "zh": "了解他们怎么平衡工作和生活",
+          "tag": "同义改写",
+          "reason": "原文 also really important to recognize the way young people want to balance their work life with their personal life，B 用 strike a work-life balance 改写。",
+          "refs": [
+            46
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Knowing how they struggle to connect with managers.",
+          "zh": "了解他们怎样努力接近经理",
+          "tag": "主体偷换",
+          "reason": "原文说管理者 struggling to work with young people，不是年轻人挣扎接近经理。",
+          "refs": [
+            44
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Understanding the way they seek career advancement.",
+          "zh": "了解他们怎样追求晋升",
+          "tag": "曲解原文",
+          "reason": "原文提到 career advancement 时说的是年轻人不愿意为晋升推迟幸福，不是寻求晋升。",
+          "refs": [
+            47
+          ]
+        }
+      ],
+      "promptZh": "男士认为，管理者要与年轻员工更好相处，什么很重要？",
+      "marks": [
+        {
+          "index": 46,
+          "role": "answer",
+          "option": "B",
+          "quote": "balance their work life with their personal life",
+          "reason": "对应 B 的 work-life balance。"
+        },
+        {
+          "index": 45,
+          "role": "trap",
+          "option": "A",
+          "quote": "learn about their values",
+          "reason": "这是第一点建议，但 A 错误改写为 adhere to their own values。"
+        },
+        {
+          "index": 44,
+          "role": "trap",
+          "option": "C",
+          "quote": "struggling to work with young people",
+          "reason": "主语是 managers，不是 young workers。"
+        },
+        {
+          "index": 47,
+          "role": "trap",
+          "option": "D",
+          "quote": "career advancement",
+          "reason": "原文是否定为了晋升推迟幸福。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问男士认为管理者要相处好什么重要。先听到 essential to connect with them to learn about their values，这是第一点。随后听到 also really important to recognize 引出第二点，后面提到 balance their work life with their personal life，这正好对应 B 选项的 strike a work-life balance。注意 A 虽然提到 values，但加了 adhere to their own way，不是原意。",
+          "refs": [
+            45,
+            46
+          ]
+        }
+      ],
+      "strategy": "关注两个建议标记 essential 和 also really important。第二个建议的动词 recognize 和 balance 与 B 直接对应。",
+      "pairs": [
+        {
+          "index": 46,
+          "phrase": "recognize the way",
+          "equivalent": "Recognizing how",
+          "note": "同义改写，词性变化。"
+        },
+        {
+          "index": 46,
+          "phrase": "balance their work life with their personal life",
+          "equivalent": "strike a work-life balance",
+          "note": "用 strike a work-life balance 概括。"
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "prompt": "How do young people measure their productivity levels according to the man?",
+      "answer": "D",
+      "listen": "关注 measure by 后两个衡量标准，也注意八小时是例子还是正式标准。",
+      "evidence": [
+        55
+      ],
+      "clip": [
+        265.62,
+        287.01
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "In terms of the number of hours spent.",
+          "zh": "按投入时数",
+          "tag": "明确否定",
+          "reason": "原文说 should not be measured by the number of hours，A 正是被否定的标准。",
+          "refs": [
+            54
+          ]
+        },
+        {
+          "key": "B",
+          "text": "By the amount of work they perform.",
+          "zh": "按完成数量",
+          "tag": "偷换概念",
+          "reason": "原文说的是 quality of the work，不是 amount。",
+          "refs": [
+            55
+          ]
+        },
+        {
+          "key": "C",
+          "text": "In terms of the work done in 8 hours.",
+          "zh": "按八小时成果",
+          "tag": "干扰项",
+          "reason": "原文提到八小时只是为了说明时长不一定有成果，并不是衡量标准。",
+          "refs": [
+            54
+          ]
+        },
+        {
+          "key": "D",
+          "text": "By the quality of the work they do.",
+          "zh": "按工作质量",
+          "tag": "同义改写",
+          "reason": "原文 Instead 后说 measure their productivity levels by the quality of the work they perform，D 用 do 替换 perform。",
+          "refs": [
+            55
+          ]
+        }
+      ],
+      "promptZh": "根据男士的说法，年轻人如何衡量自己的生产力水平？",
+      "marks": [
+        {
+          "index": 55,
+          "role": "answer",
+          "option": "D",
+          "quote": "quality of the work they perform",
+          "reason": "衡量的正确标准。"
+        },
+        {
+          "index": 54,
+          "role": "trap",
+          "option": "A",
+          "quote": "number of hours",
+          "reason": "被否定的计时标准。"
+        },
+        {
+          "index": 54,
+          "role": "trap",
+          "option": "C",
+          "quote": "eight hours",
+          "reason": "只是举例说明时间不代表成果。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问年轻人如何衡量生产力。先听到 should not be measured by the number of hours，注意是否定；后面还举例说工作八小时可能一事无成，说明时长不可靠。听到 instead 后，主语转到年轻人，谓语是 measure their productivity levels by the quality of the work they perform，直接对应 D。",
+          "refs": [
+            54,
+            55
+          ]
+        }
+      ],
+      "strategy": "先听否定表达 should not be measured by，再抓 instead 后的肯定标准 quality。",
+      "pairs": [
+        {
+          "index": 55,
+          "phrase": "quality of the work they perform",
+          "equivalent": "quality of the work they do",
+          "note": "用 do 替换 perform，意思相同。"
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "prompt": "What companies does the man think would appeal to young workers?",
+      "answer": "C",
+      "listen": "留意什么时候在讲项目本身，什么时候转到年轻人愿意留在哪种公司。",
+      "evidence": [
+        60
+      ],
+      "clip": [
+        297.42,
+        311.19
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Those whose culture facilitates their advancement.",
+          "zh": "文化有助升职",
+          "tag": "过度推断",
+          "reason": "原文只提到年轻人不愿为晋升推迟幸福，没有说公司文化应促进晋升。",
+          "refs": [
+            47
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Those allowing them to do projects of their choice.",
+          "zh": "自由选项目",
+          "tag": "曲解原文",
+          "reason": "原文说想从事有意义的项目，不是说可以自由选择项目。",
+          "refs": [
+            59
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Those whose values align with their own.",
+          "zh": "价值观契合",
+          "tag": "原词复现",
+          "reason": "原文说 young people must feel the need to stay working at a company whose values align with their own，C 直接提取。",
+          "refs": [
+            60
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Those refraining from discrediting their perspectives.",
+          "zh": "不否定他们的观点",
+          "tag": "无关干扰",
+          "reason": "discredit 出现在前面，讲的是某种观点难以被否定，不是公司的吸引力。",
+          "refs": [
+            57
+          ]
+        }
+      ],
+      "promptZh": "男士认为什么样的公司会吸引年轻员工？",
+      "marks": [
+        {
+          "index": 60,
+          "role": "answer",
+          "option": "C",
+          "quote": "values align with their own",
+          "reason": "公司吸引年轻人的关键。"
+        },
+        {
+          "index": 59,
+          "role": "trap",
+          "option": "B",
+          "quote": "projects that matter to themselves",
+          "reason": "这是项目的特点，不是公司条件。"
+        },
+        {
+          "index": 47,
+          "role": "trap",
+          "option": "A",
+          "quote": "career advancement",
+          "reason": "原文对这种晋升追求持保留态度。"
+        },
+        {
+          "index": 57,
+          "role": "trap",
+          "option": "D",
+          "quote": "hard to discredit",
+          "reason": "这是说观点难以反驳，与公司是否吸引无关。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问能吸引年轻人的公司。先听到 young workers want to work on projects that matter... 这是项目层面。接着听到 they must feel the need to stay working at a company whose values align with their own，这句话锁定 C：价值观契合。注意 B 的 projects 是干扰，D 的 discredit 是前面关于年轻人想法的表述。",
+          "refs": [
+            59,
+            60
+          ]
+        }
+      ],
+      "strategy": "先区分项目和公司，后抓 must feel the need 和 whose values align 决定答案。",
+      "pairs": [
+        {
+          "index": 60,
+          "phrase": "values align with their own",
+          "equivalent": "values align with their own",
+          "note": "原词复现。"
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "对话先反驳了一个常见说法：年轻人工作态度差。说话人指出这一代人和其他世代一样多元，并不应被贴上这种标签。接下来给管理者两条建议：一是主动和他们沟通，了解他们的价值观；二是认识到他们想平衡工作和个人生活，不愿为了晋升推迟幸福。这里容易误解成年轻人不肯努力，但后文澄清他们在规定时间内会拼命工作，只是希望休息时间不被占用。后半段谈如何评估生产力，年轻人反对看工作时长，主张看工作质量。最后说要赋予工作意义，年轻员工希望做有意义的事，并愿意留在与自己价值观一致的公司。",
+      "refs": [
+        40,
+        41,
+        43,
+        45,
+        46,
+        49,
+        52,
+        54,
+        55,
+        58,
+        59,
+        60
+      ]
+    }
+  ]
+}

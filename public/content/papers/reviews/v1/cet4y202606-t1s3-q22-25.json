@@ -1,0 +1,594 @@
+{
+  "edition": "2026 年 6 月四级 · 第 1 套",
+  "sectionName": "Section C · Passage 3",
+  "titleEn": "Pets and Healthy Aging",
+  "titleZh": "宠物与健康老龄化",
+  "summary": "一项针对 50 至 80 岁美国成年人的调查显示，超过一半的人养宠物，狗最常见，猫次之。绝大多数宠物主人表示宠物提升了身心健康，但养宠物也带来出行困难、财务压力等不便。研究普遍表明宠物能减轻压力、缓解抑郁焦虑并鼓励运动，对老年人尤其有益，与人类社交支持的许多益处相似。",
+  "structure": [
+    {
+      "label": "调查背景",
+      "detail": "密歇根大学健康老龄化民意调查",
+      "start": 32,
+      "end": 32
+    },
+    {
+      "label": "养宠比例与种类",
+      "detail": "过半受访者养宠物，狗最常见",
+      "start": 33,
+      "end": 34
+    },
+    {
+      "label": "宠物带来的益处",
+      "detail": "绝大多数主人认为宠物促进健康",
+      "start": 35,
+      "end": 36
+    },
+    {
+      "label": "宠物带来的不便",
+      "detail": "旅行困难、经济压力和受伤风险",
+      "start": 37,
+      "end": 38
+    },
+    {
+      "label": "研究的补充结论",
+      "detail": "宠物与人际支持有相似益处，对老年人尤其有利",
+      "start": 39,
+      "end": 41
+    }
+  ],
+  "difficulty": "数字与比例密集，需区分 55%、90%、80%、近四分之三和 6% 各自对应的内容。转折词 But、However、Still 频繁切换利弊，最后一句的 same 回指前半句人际支持，需抓住比较对象。",
+  "id": "cet4y202606-t1s3-q22-25",
+  "groupId": "cet4y202606-t1-p3-q16-25",
+  "section": "t1s3",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/cet4-2026-06-1.json",
+  "title": "Passage 3 · Questions 22–25",
+  "audio": "cet4y202606/audio/cet4y202606-t1-p3.mp3",
+  "passageAudio": {
+    "start": 355.84,
+    "end": 556.41
+  },
+  "sentences": [
+    {
+      "index": 32,
+      "start": 358.18,
+      "end": 368.02,
+      "text": "People looking to stay well as they age may want to adopt a pet animal, according to new data from the University of Michigan National Poll on Healthy Aging.",
+      "zh": "根据密歇根大学健康老龄化全国民意调查的新数据，希望在年老时保持健康的人或许可以考虑养一只宠物。",
+      "phrase": "look to",
+      "meaning": "希望，打算",
+      "grammar": "句子主语是 People looking to stay well as they age，现在分词短语作后置定语；may want to adopt 表示建议。",
+      "listening": "听到 according to new data 时，注意前面是给谁的建议，听清 looking to stay well 和 adopt a pet animal。"
+    },
+    {
+      "index": 33,
+      "start": 369.42,
+      "end": 380.32,
+      "text": "For the survey, researchers polled about 2,000 U.S. adults from ages 50 to 80. 55% said they owned at least one pet.",
+      "zh": "在这项调查中，研究人员访问了约 2000 名年龄在 50 至 80 岁之间的美国成年人；55% 的人表示他们至少养有一只宠物。",
+      "phrase": "at least",
+      "meaning": "至少",
+      "grammar": "并列句，55% said 后面省略 that，they owned... 为宾语从句。",
+      "listening": "重点听 55% 后面的 owned 和 at least，确认是养宠物而非计划养。"
+    },
+    {
+      "index": 34,
+      "start": 381.48,
+      "end": 383.06,
+      "text": "Dogs were the most common pet, followed by cats.",
+      "zh": "狗是最常见的宠物，其次是猫。",
+      "phrase": "followed by",
+      "meaning": "紧随其后的是",
+      "grammar": "简单句，过去时态描述调查结果。",
+      "listening": "听到 dogs most common，再听 followed by cats，确认排名。"
+    },
+    {
+      "index": 35,
+      "start": 385.22,
+      "end": 392.18,
+      "text": "But whatever the type of animal, the vast majority of owners said their pets boosted their mental and physical health.",
+      "zh": "但无论养哪种动物，绝大多数宠物主人都表示他们的宠物提升了身心健康。",
+      "phrase": "boosted",
+      "meaning": "提升，促进",
+      "grammar": "whatever 引导让步状语从句，表示无论什么类型；主句 said 后接宾语从句。",
+      "listening": "先听 whatever the type，抓住 boosted mental and physical health，别漏了 boosted。"
+    },
+    {
+      "index": 36,
+      "start": 393.06,
+      "end": 408.34,
+      "text": "Nearly 90% of older pet owners said their animals helped them enjoy life and feel loved; roughly 80% said their pets reduced stress; and almost three-quarters said their pets provided a sense of purpose.",
+      "zh": "近 90% 的老年宠物主人表示他们的动物帮助他们享受生活并感受到爱；约 80% 的人表示宠物减轻了压力；近四分之三的人表示宠物让他们有了目标感。",
+      "phrase": "a sense of purpose",
+      "meaning": "目标感",
+      "grammar": "三个分句并列，分别用百分比说明益处；注意三个句子的主语都是部分老年宠物主人。",
+      "listening": "听到三个具体比例对应的益处，尤其注意 provided a sense of purpose。"
+    },
+    {
+      "index": 37,
+      "start": 409.28,
+      "end": 413.58,
+      "text": "However, people did report a few disadvantages to pet ownership.",
+      "zh": "然而，受访者也确实报告了养宠物的一些不利之处。",
+      "phrase": "did report",
+      "meaning": "确实报告（did 表强调）",
+      "grammar": "did report 中 did 表强调，转折连词 however 引出缺点。",
+      "listening": "听到 however，准备听后面的 disadvantages，注意 did report 表强调实际报告了。"
+    },
+    {
+      "index": 38,
+      "start": 415.22,
+      "end": 424.68,
+      "text": "This included difficulty traveling and financial strains. 6% of pet owners said they'd fallen or injured themselves as a result of having a pet.",
+      "zh": "这包括出行困难和财务压力。6% 的宠物主人表示他们曾因养宠物而摔倒或受伤。",
+      "phrase": "financial strains",
+      "meaning": "财务压力",
+      "grammar": "This 指代上文 disadvantages；第二句是百分比例子。",
+      "listening": "听到 This included 时，注意后面两个并列的困难；再听 6% 的具体情况。"
+    },
+    {
+      "index": 39,
+      "start": 425.68,
+      "end": 438.24,
+      "text": "Still, plenty of research has shown that just about anyone can benefit from their pet, since animals can lower stress, reduce symptoms of depression and anxiety and encourage physical activity.",
+      "zh": "不过，大量研究表明，几乎任何人都能从宠物中受益，因为动物可以降低压力、减轻抑郁和焦虑症状并鼓励身体活动。",
+      "phrase": "benefit from",
+      "meaning": "从……中受益",
+      "grammar": "that 引导宾语从句，since 引导原因状语从句，三个并列动词 lower, reduce, encourage。",
+      "listening": "听到 still 转折表示回到好处，抓住 since 后面三个动词并列的对象。"
+    },
+    {
+      "index": 40,
+      "start": 438.24,
+      "end": 450.62,
+      "text": "The new poll suggests that pet ownership may be especially beneficial for older adults, given how common loneliness and social isolation are within this age group.",
+      "zh": "这项新调查表明，鉴于孤独和社交孤立在这一年龄群体中非常普遍，养宠物对老年人可能尤其有益。",
+      "phrase": "especially beneficial",
+      "meaning": "尤其有益",
+      "grammar": "suggests 后接 that 从句，given how common... 作原因状语。",
+      "listening": "听到 beneficial for older adults，注意后面的 given how common 指出原因。"
+    },
+    {
+      "index": 41,
+      "start": 452.0,
+      "end": 465.82,
+      "text": "Human social support comes with a host of health benefits—less stress, lower rates of long-term disease and more—and research shows that interacting with pets can bring many of the same benefits.",
+      "zh": "人类的社会支持带来许多健康益处——压力更小、长期疾病发生率更低等等——而研究表明，与宠物互动也能带来许多同样的益处。",
+      "phrase": "a host of",
+      "meaning": "许多，大量",
+      "grammar": "破折号补充列举益处；and 连接并列分句，后一分句 shows that 宾语从句，same 指代前面人际支持带来的益处。",
+      "listening": "听到 same benefits 时，回想前面哪些益处属于 human social support。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 22,
+      "prompt": "What did over half of the respondents say in the survey?",
+      "answer": "C",
+      "listen": "调查连续报出好几个比例，先把“超过一半”锁定到对应的人群和动作。",
+      "evidence": [
+        33
+      ],
+      "clip": [
+        358.11,
+        380.42
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "They planned to adopt a pet animal.",
+          "zh": "他们计划养一只宠物。",
+          "reason": "开头是给想健康变老者的领养建议；55% 回答的是自己当前养宠物的情况。",
+          "tag": "偷换动作",
+          "refs": [
+            32
+          ]
+        },
+        {
+          "key": "B",
+          "text": "They kept not only a dog but a cat.",
+          "zh": "他们养的不仅有狗，还有猫。",
+          "reason": "狗和猫是最常见和次常见的宠物。这个排名没有说明过半受访者同时养两种。",
+          "tag": "过度推断",
+          "refs": [
+            34
+          ]
+        },
+        {
+          "key": "C",
+          "text": "They had at least one pet.",
+          "zh": "他们至少养有一只宠物。",
+          "reason": "55% 的受访者说自己至少有一只宠物。听清 owned 表示已经养，at least 表示一只或更多。",
+          "tag": "同义改写",
+          "refs": [
+            33
+          ]
+        },
+        {
+          "key": "D",
+          "text": "They liked cats more than dogs.",
+          "zh": "他们比起狗更喜欢猫。",
+          "reason": "养狗的人比养猫的人多是种类统计，题目没有询问大家更喜欢哪一种。",
+          "tag": "原文未提",
+          "refs": []
+        }
+      ],
+      "promptZh": "调查中超过一半的受访者表示什么？",
+      "marks": [
+        {
+          "index": 33,
+          "role": "answer",
+          "option": "C",
+          "quote": "55%",
+          "reason": "超过一半的受访者，对应该题 over half。"
+        },
+        {
+          "index": 33,
+          "role": "answer",
+          "option": "C",
+          "quote": "they owned at least one pet",
+          "reason": "对应选项 C 的 had at least one pet，owned 与 had 同义。"
+        },
+        {
+          "index": 32,
+          "role": "trap",
+          "option": "A",
+          "quote": "may want to adopt a pet animal",
+          "reason": "这是给想健康变老者的建议，不是受访者自己的计划。"
+        },
+        {
+          "index": 34,
+          "role": "trap",
+          "option": "B",
+          "quote": "followed by cats",
+          "reason": "只说明猫是第二常见，不代表同时养两种。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问超过一半的受访者说了什么。音频先介绍密歇根大学健康老龄化调查，可以听到针对 50 到 80 岁成年人的样本。紧接着出现 55%，这就是超过一半。重点听 55% 后面的 said they owned at least one pet，表示已经养了至少一只宠物，对应 C。开头提到的 adopt a pet animal 只是给想要健康变老者的建议，不是受访者的回答；后面 dogs 和 cats 只是宠物种类排名，都不是本题依据。",
+          "refs": [
+            32,
+            33
+          ]
+        }
+      ],
+      "strategy": "题干关键词 over half 对应 55%。听到 55% 后抓住 said they owned at least one pet，其中 owned 表示已经养了，at least one 对应一只或更多。干扰项 plan 来自开头建议，dogs/cats 只是种类排名。",
+      "pairs": [
+        {
+          "phrase": "55%",
+          "equivalent": "over half",
+          "note": "55% 即超过一半。",
+          "index": 33
+        },
+        {
+          "phrase": "they owned at least one pet",
+          "equivalent": "They had at least one pet.",
+          "note": "owned 对应 had，同义改写。",
+          "index": 33
+        },
+        {
+          "phrase": "at least one pet",
+          "equivalent": "at least one pet",
+          "note": "原词复现。",
+          "index": 33
+        }
+      ]
+    },
+    {
+      "number": 23,
+      "prompt": "What did most older pet owners in the survey say their pets provided?",
+      "answer": "C",
+      "listen": "几个选项都以“某种感觉”结尾，听清 provided 后面具体是哪一种。",
+      "evidence": [
+        36
+      ],
+      "clip": [
+        385.15,
+        408.44
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "A sense of pride.",
+          "zh": "自豪感。",
+          "reason": "享受生活、感觉被爱是另外列出的好处，文中没有把宠物带来的感受说成自豪。",
+          "tag": "原文未提",
+          "refs": []
+        },
+        {
+          "key": "B",
+          "text": "A sense of duty.",
+          "zh": "责任感。",
+          "reason": "养宠物容易让人联想到责任，受访者回答的是生活有了目标。",
+          "tag": "原文未提",
+          "refs": []
+        },
+        {
+          "key": "C",
+          "text": "A sense of purpose.",
+          "zh": "目标感。",
+          "reason": "近四分之三的老年宠物主人说宠物给自己带来 purpose，也就是生活有了目标、有事值得去做。",
+          "tag": "原词复现",
+          "refs": [
+            36
+          ]
+        },
+        {
+          "key": "D",
+          "text": "A sense of security.",
+          "zh": "安全感。",
+          "reason": "觉得被爱和压力减少都在文中出现，但受访者并未把这里的感受称为安全感。",
+          "tag": "原文未提",
+          "refs": []
+        }
+      ],
+      "promptZh": "调查中大多数老年宠物主人说宠物提供了什么？",
+      "marks": [
+        {
+          "index": 36,
+          "role": "answer",
+          "option": "C",
+          "quote": "almost three-quarters",
+          "reason": "近四分之三对应题干中的 most。"
+        },
+        {
+          "index": 36,
+          "role": "answer",
+          "option": "C",
+          "quote": "a sense of purpose",
+          "reason": "直接对应正确选项 C。"
+        },
+        {
+          "index": 36,
+          "role": "trap",
+          "option": "D",
+          "quote": "feel loved",
+          "reason": "被爱不等于安全感，不能推导出 security。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问大多数老年宠物主人说宠物提供了什么。音频在转折 But 后先听到 vast majority 说宠物提升身心健康，接着连续给出三组数据：近 90% 说帮助享受生活和感到被爱，约 80% 说减轻压力，近四分之三说提供了目标感。题目中的 most 对应 almost three-quarters，所以当听到 provided a sense of purpose 时选 C。pride、duty、security 在原文都没有直接出现。",
+          "refs": [
+            35,
+            36
+          ]
+        }
+      ],
+      "strategy": "题干中的 most 在原文对应 almost three-quarters，是三个好处中比例第三但仍属于大多数。定位到句 36 后，注意 provided a sense of purpose 直接对应 C。其他感觉未被提及。",
+      "pairs": [
+        {
+          "phrase": "almost three-quarters",
+          "equivalent": "most",
+          "note": "近四分之三对应大多数。",
+          "index": 36
+        },
+        {
+          "phrase": "a sense of purpose",
+          "equivalent": "A sense of purpose",
+          "note": "原词复现。",
+          "index": 36
+        },
+        {
+          "phrase": "their pets provided",
+          "equivalent": "their pets provided",
+          "note": "题干原词复现。",
+          "index": 36
+        }
+      ]
+    },
+    {
+      "number": 24,
+      "prompt": "What does the passage say people did report in the survey?",
+      "answer": "B",
+      "listen": "留意转折后受访者报告了哪一类经历，再看后面的例子支持什么。",
+      "evidence": [
+        37
+      ],
+      "clip": [
+        392.99,
+        413.68
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "A few problems with keeping big animals.",
+          "zh": "饲养大型动物时遇到的一些问题。",
+          "reason": "出行不便、经济负担是养宠物的一般问题，报道没有把这些问题限定在大型动物身上。",
+          "tag": "范围偷换",
+          "refs": []
+        },
+        {
+          "key": "B",
+          "text": "Some disadvantages related to pet ownership.",
+          "zh": "与养宠物有关的一些不利之处。",
+          "reason": "转折后说受访者确实也报告了一些养宠物的缺点，随后列出去旅行有困难、花钱有压力等例子。",
+          "tag": "原词复现",
+          "refs": [
+            37
+          ]
+        },
+        {
+          "key": "C",
+          "text": "A few cases of getting attacked by pet animals.",
+          "zh": "少数遭到宠物攻击的案例。",
+          "reason": "有的人因养宠物摔倒或受伤，文中没把受伤的原因说成遭到宠物攻击。",
+          "tag": "原因混淆",
+          "refs": [
+            38
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Some conflicts with neighbors due to pet keeping.",
+          "zh": "因养宠物而与邻居发生的一些冲突。",
+          "reason": "调查提到了出行和开销，列举的问题里没有邻里冲突。",
+          "tag": "原文未提",
+          "refs": []
+        }
+      ],
+      "promptZh": "文章说受访者在调查中确实报告了什么？",
+      "marks": [
+        {
+          "index": 37,
+          "role": "turn",
+          "option": "B",
+          "quote": "However",
+          "reason": "从好处转折到缺点。"
+        },
+        {
+          "index": 37,
+          "role": "answer",
+          "option": "B",
+          "quote": "did report",
+          "reason": "强调确实报告了。"
+        },
+        {
+          "index": 37,
+          "role": "answer",
+          "option": "B",
+          "quote": "a few disadvantages to pet ownership",
+          "reason": "直接对应选项 B 的 disadvantages 和 pet ownership。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问受访者确实报告了什么。前文一直在讲养宠物的好处，听到 However 后要留意转折。did report 是对“确实报告”的强调，后面直接说 a few disadvantages to pet ownership。紧接着举例：旅行困难、财务压力，还有 6% 的人因宠物摔倒或受伤。这些都在说明养宠物的不利之处，选 B。A 的 big animals 原文没有限定；C 的 attacked 和受伤不同；D 的邻居冲突未提及。",
+          "refs": [
+            37,
+            38
+          ]
+        }
+      ],
+      "strategy": "题干问人们确实报告了什么，重点在转折词 However 后的 did report。后面 a few disadvantages to pet ownership 是直接答案，举例的 traveling 和 financial strains 进一步印证。干扰项中的大动物、被攻击、邻里冲突均未出现或改变原因。",
+      "pairs": [
+        {
+          "phrase": "a few disadvantages to pet ownership",
+          "equivalent": "Some disadvantages related to pet ownership",
+          "note": "a few 对应 some，to 对应 related to。",
+          "index": 37
+        },
+        {
+          "phrase": "people did report",
+          "equivalent": "people did report",
+          "note": "题干原词复现。",
+          "index": 37
+        }
+      ]
+    },
+    {
+      "number": 25,
+      "prompt": "What does research show interacting with pets can do?",
+      "answer": "D",
+      "listen": "听末句的 same 时，回到前半句找用来比较的对象。",
+      "evidence": [
+        41
+      ],
+      "clip": [
+        438.17,
+        465.92
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Reduce as many symptoms of depression as medical help.",
+          "zh": "像医疗帮助一样减轻同样多的抑郁症状。",
+          "reason": "宠物可能减轻抑郁症状是前文的一项好处，研究没有把效果与医疗干预作等效比较。",
+          "tag": "无依据比较",
+          "refs": []
+        },
+        {
+          "key": "B",
+          "text": "Improve people's health as much as physical activities.",
+          "zh": "像体育活动一样改善人们的健康。",
+          "reason": "宠物会鼓励人活动，活动在这里是益处之一；末句的比较对象另有其人。",
+          "tag": "无依据比较",
+          "refs": [
+            39
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Lower older people's stress as effectively as exercising.",
+          "zh": "像锻炼一样有效地减轻老年人的压力。",
+          "reason": "压力减少确实被提到，但研究并没有比较运动和养宠物对老人的减压效果。",
+          "tag": "无依据比较",
+          "refs": [
+            39
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Bring many of the same benefits as human social support.",
+          "zh": "带来许多与人的社会支持相同的益处。",
+          "reason": "前半句列举人与人之间的社会支持带来的益处，后半句说和宠物互动也可带来其中许多益处。same 回指前半句。",
+          "tag": "原词复现",
+          "refs": [
+            41
+          ]
+        }
+      ],
+      "promptZh": "研究表明与宠物互动能带来什么？",
+      "marks": [
+        {
+          "index": 41,
+          "role": "answer",
+          "option": "D",
+          "quote": "interacting with pets can bring many of the same benefits",
+          "reason": "直接对应选项 D：带来许多相同益处。"
+        },
+        {
+          "index": 41,
+          "role": "support",
+          "option": "D",
+          "quote": "Human social support",
+          "reason": "same 指代的对象，即人际支持。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问研究显示与宠物互动能带来什么。末句先听到 human social support 带来许多健康益处，破折号列举 less stress、lower rates of long-term disease 等。接着听到 research shows that interacting with pets can bring many of the same benefits，这里的 same 指向前半句人际支持的那些益处。所以选 D。其他选项里的医疗帮助、体育活动、锻炼比较都没有在原文出现。",
+          "refs": [
+            41
+          ]
+        }
+      ],
+      "strategy": "末句先列举 human social support 的多种健康益处，再用 research shows 引出 interacting with pets can bring many of the same benefits。same 指向前文那些益处，因此选 D。其他选项的比较对象或程度在原文没有依据。",
+      "pairs": [
+        {
+          "phrase": "interacting with pets",
+          "equivalent": "interacting with pets",
+          "note": "题干原词复现。",
+          "index": 41
+        },
+        {
+          "phrase": "many of the same benefits",
+          "equivalent": "many of the same benefits",
+          "note": "原词复现。",
+          "index": 41
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "这条短文介绍关于宠物与健康老龄化的调查。开头给出建议：想健康变老不妨养宠物。调查对象是约两千名 50 至 80 岁成人，55% 养宠物，狗最常见猫次之。接着用 But 转折到养宠物的好处：绝大多数主人说宠物提升身心健康，具体数据有近 90% 享受生活、被爱，约 80% 减压，近四分之三获得目标感。之后 However 引出缺点：旅行困难、财务压力，6% 的人还因此受伤。最后 Still 拉回正面研究，指出宠物互动可带来与人类社交支持相似的许多益处，对孤独普遍的老年人尤其有益。抓住这些转折词就理清了利弊。",
+      "refs": [
+        32,
+        33,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41
+      ]
+    }
+  ]
+}

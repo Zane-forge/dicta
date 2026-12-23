@@ -1,0 +1,643 @@
+{
+  "edition": "2025 年 6 月六级 · 第 2 套",
+  "sectionName": "Section C · Recording 1",
+  "titleEn": "Hip Fracture, Depression and Healthy Aging",
+  "titleZh": "髋部骨折、抑郁与健康老龄化",
+  "summary": "讲者研究压力对免疫系统的影响，当前关注老年人健康，特别是髋部骨折后抑郁如何加速衰弱。研究既服务伯明翰本地老人，也面向全球老龄化问题。她最兴奋的是研究真实相关，并在方法上从单一心理学视角转向多种技术和视角的结合。",
+  "structure": [
+    {
+      "label": "研究概览",
+      "detail": "当前研究与重点转向老年人",
+      "start": 0,
+      "end": 1
+    },
+    {
+      "label": "具体项目与病程",
+      "detail": "髋部骨折、抑郁与衰弱、感染的进展",
+      "start": 2,
+      "end": 7
+    },
+    {
+      "label": "影响范围",
+      "detail": "从伯明翰到全球老龄化",
+      "start": 8,
+      "end": 13
+    },
+    {
+      "label": "研究吸引力",
+      "detail": "真实相关、人人都会衰老",
+      "start": 14,
+      "end": 18
+    },
+    {
+      "label": "方法转向",
+      "detail": "从单一心理学视角到多视角整合",
+      "start": 19,
+      "end": 19
+    }
+  ],
+  "difficulty": "医学病程信息集中，depression、feebleness、infections 先后出现，容易混淆。需要听清 common 直接修饰哪个事件；研究兴奋点要抓住 feels real and relevant 前面的人称；结尾的方法题要用 rather than 区分单一视角和多视角。",
+  "id": "cet6y202506-t2s3-q16-18",
+  "groupId": "cet6y202506-t2-p3-q16-25",
+  "section": "t2s3",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/2025-06-2.json",
+  "title": "Recording 1 · Questions 16–18",
+  "audio": "cet6y202506/audio/cet6y202506-t2-p3.mp3",
+  "passageAudio": {
+    "start": 0,
+    "end": 212.28
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "start": 2.19,
+      "end": 8.05,
+      "text": "My current research is mainly looking at factors like stress and how it affects our immune system.",
+      "zh": "我目前的研究主要关注压力等因素以及它如何影响我们的免疫系统。",
+      "phrase": "immune system",
+      "meaning": "免疫系统",
+      "grammar": "is looking at 表示当前的研究方向。how it affects 中的 it 指前面的 stress。",
+      "listening": "听 factors 时先记住 stress 与 immune system 这一对关系。"
+    },
+    {
+      "index": 1,
+      "start": 8.91,
+      "end": 15.39,
+      "text": "So the current projects that I'm quite excited about are looking at older people and factors that are important to them.",
+      "zh": "所以我目前很期待的项目，是研究老年人以及对他们重要的因素。",
+      "phrase": "be excited about",
+      "meaning": "对……感到兴奋、期待",
+      "grammar": "the current projects 后面 that I'm quite excited about 是定语从句。looking at 表示研究关注。",
+      "listening": "听 So the current projects 时留意后面谈的是 older people 和什么因素。"
+    },
+    {
+      "index": 2,
+      "start": 16.1,
+      "end": 24.7,
+      "text": "In one project we are looking at hip fracture in older people, which is a common event and we're trying to understand the impact of depression.",
+      "zh": "在一个项目中，我们研究老年人髋部骨折——这是一类常见事件——并试图了解抑郁带来的影响。",
+      "phrase": "hip fracture",
+      "meaning": "髋部骨折",
+      "grammar": "which 指前面的 hip fracture，先行词是单数事件。and 并列两个正在进行的动作。",
+      "listening": "听到 In one project 后等 hip fracture，再抓 common event 和 impact of depression。"
+    },
+    {
+      "index": 3,
+      "start": 25.69,
+      "end": 34.97,
+      "text": "Often people in hospital with a hip fracture develop depression, and these are the people that then go on to become feeble a lot more quickly than others.",
+      "zh": "髋部骨折住院的人往往会出现抑郁，而这些人之后变得虚弱的速度要比其他人快得多。",
+      "phrase": "develop depression",
+      "meaning": "出现抑郁",
+      "grammar": "and 后面的 these are the people that then... 用系动词强调这一类人。a lot more quickly than others 是比较结构。",
+      "listening": "抓 develop depression，然后跟住 become feeble，理清时序。"
+    },
+    {
+      "index": 4,
+      "start": 35.77,
+      "end": 36.75,
+      "text": "They get infections.",
+      "zh": "他们会发生感染。",
+      "phrase": "get infections",
+      "meaning": "发生感染",
+      "grammar": "They 指上一句中的抑郁患者。get 表示患病。",
+      "listening": "听到 They get 时，注意 infections 是继 depression 和 feeble 之后出现的下一步。"
+    },
+    {
+      "index": 5,
+      "start": 37.65,
+      "end": 39.65,
+      "text": "Often these infections lead to death.",
+      "zh": "这些感染常常导致死亡。",
+      "phrase": "lead to",
+      "meaning": "导致",
+      "grammar": "Often 说明不是每次。these infections 回指上一句的感染。",
+      "listening": "注意 often 不是 always；跟住 lead to death。"
+    },
+    {
+      "index": 6,
+      "start": 40.35,
+      "end": 43.45,
+      "text": "So we're trying to slow down that progression to feebleness.",
+      "zh": "所以我们正设法减缓这种走向衰弱的过程。",
+      "phrase": "slow down",
+      "meaning": "减缓",
+      "grammar": "that progression 回指从抑郁、感染到衰弱的恶化过程。to feebleness 说明方向。",
+      "listening": "听到 trying to slow down 时，确认对象是 progression，不是单个症状。"
+    },
+    {
+      "index": 7,
+      "start": 44.57,
+      "end": 50.99,
+      "text": "So if we can better understand how these factors interact, then we can actually start doing something about it.",
+      "zh": "所以如果我们能更好地理解这些因素如何相互作用，就真的可以开始采取一些措施。",
+      "phrase": "interact",
+      "meaning": "相互作用",
+      "grammar": "if 引导条件句。how these factors interact 作 understand 的宾语。",
+      "listening": "听 understand 后接 how，比较条件与 then 后面实际可以做 what。"
+    },
+    {
+      "index": 8,
+      "start": 52.09,
+      "end": 67.21,
+      "text": "The impact that my research will have in Birmingham, first of all, is obviously for older people because these are the people that are having hip fractures and developing depression, and we're trying to improve their health and their quality of life.",
+      "zh": "我的研究对伯明翰的影响，首先显然会落在老年人身上，因为他们正是发生髋部骨折、出现抑郁的人群，我们正在努力改善他们的健康和生活质量。",
+      "phrase": "quality of life",
+      "meaning": "生活质量",
+      "grammar": "for older people 后面的 because 解释为什么研究首先惠及老年人。who are having... and developing... 的进行时表示持续发生。",
+      "listening": "注意 first of all 后面是 older people，接着 because 补充 hip fractures 和 depression。"
+    },
+    {
+      "index": 9,
+      "start": 68.19,
+      "end": 72.21,
+      "text": "But this isn't just a problem in Birmingham or even in the UK.",
+      "zh": "但这不仅仅是伯明翰甚至英国的问题。",
+      "phrase": "not just",
+      "meaning": "不仅仅是",
+      "grammar": "not just... or even... 递进排除，预示后文会扩大范围。",
+      "listening": "听到 But 和 isn't just 时，准备接收更广的范围。"
+    },
+    {
+      "index": 10,
+      "start": 72.97,
+      "end": 74.49,
+      "text": "This is a problem globally.",
+      "zh": "这是一个全球性问题。",
+      "phrase": "globally",
+      "meaning": "全球地",
+      "grammar": "This 指前面说的老年人健康问题。系表结构直接点明范围。",
+      "listening": "抓 problem globally，回指上文的髋部骨折与抑郁。"
+    },
+    {
+      "index": 11,
+      "start": 75.59,
+      "end": 76.15,
+      "text": "People are aging.",
+      "zh": "人们正在变老。",
+      "phrase": "age",
+      "meaning": "变老",
+      "grammar": "现在进行时表示当前趋势。",
+      "listening": "简短的 People are aging 是解释全球性的理由。"
+    },
+    {
+      "index": 12,
+      "start": 76.65,
+      "end": 85.23,
+      "text": "There's a lot more people in the older generation who are living for longer but not necessarily staying healthy for a large part of their lives.",
+      "zh": "老年一代的人数多得多，他们活得更久，但未必在生命的大部分时间里保持健康。",
+      "phrase": "older generation",
+      "meaning": "老年一代",
+      "grammar": "who are living for longer but not necessarily staying healthy 是双重对比，longer 后面还跟了限定 not necessarily。",
+      "listening": "先听到 a lot more people，再跟 living for longer 后的 but not necessarily staying healthy。"
+    },
+    {
+      "index": 13,
+      "start": 85.77,
+      "end": 95.51,
+      "text": "So the last part of their life can often be full of ill health, and we're trying to understand factors that can contribute to the quality of life later on.",
+      "zh": "因此他们生命的最后阶段可能常常充满疾病，我们正努力理解哪些因素有助于晚年的生活质量。",
+      "phrase": "contribute to",
+      "meaning": "有助于、促成",
+      "grammar": "full of ill health 描述晚年状态。that can contribute to... 修饰 factors。",
+      "listening": "抓 full of ill health，再听 factors 和 quality of life later on。"
+    },
+    {
+      "index": 14,
+      "start": 96.39,
+      "end": 102.27,
+      "text": "I think the thing that excites me most about my research is that it feels real and relevant.",
+      "zh": "我想我的研究最让我兴奋的一点，就是它让人感觉真实而且与生活密切相关。",
+      "phrase": "relevant",
+      "meaning": "相关、有意义",
+      "grammar": "the thing that excites me most 是主语从句。it feels real and relevant 中的 it 指 my research。",
+      "listening": "抓住 excites me most 之后等 feels real and relevant。"
+    },
+    {
+      "index": 15,
+      "start": 102.17,
+      "end": 110.09,
+      "text": "Lots of academics are probably very excited about their research, but it might not be that relevant to those around them.",
+      "zh": "很多学者或许也对自己的研究很兴奋，但这些研究未必与身边人那么相关。",
+      "phrase": "those around them",
+      "meaning": "他们身边的人",
+      "grammar": "but 前的 excited about their research 和 but 后的 might not be that relevant 形成对比。",
+      "listening": "听 Lots of academics 之后，but 后要分辨这些研究与谁有关。"
+    },
+    {
+      "index": 16,
+      "start": 110.63,
+      "end": 115.49,
+      "text": "Whereas I feel that the work I do is relevant to everyone because everyone is aging.",
+      "zh": "而我觉得我做的研究对每个人都相关，因为每个人都在变老。",
+      "phrase": "Whereas",
+      "meaning": "然而、而",
+      "grammar": "Whereas 引出与上句的对比。because everyone is aging 解释 relevant to everyone。",
+      "listening": "注意 Whereas 后面是说话人自己的态度，与上一句学者们形成对比。"
+    },
+    {
+      "index": 17,
+      "start": 116.61,
+      "end": 127.19,
+      "text": "Health is an issue for everyone, regardless of their age, and what I'm trying to do is understand the factors that affect health and how we can improve the quality of life in people.",
+      "zh": "无论年龄多大，健康对每个人都是问题；我正努力弄清影响健康的因素，以及如何提高人们的生活质量。",
+      "phrase": "regardless of",
+      "meaning": "无论、不管",
+      "grammar": "regardless of their age 是插入的让步状语。and 后是 what I'm trying to do 引导的表语从句。",
+      "listening": "听 regardless of their age 确认范围是所有人，再抓 factors that affect health。"
+    },
+    {
+      "index": 18,
+      "start": 127.85,
+      "end": 131.75,
+      "text": "So that's one of the things that really excites me about it.",
+      "zh": "所以这是真正让我兴奋的事情之一。",
+      "phrase": "one of the things",
+      "meaning": "其中一点",
+      "grammar": "So that's one of the things... 回指前文 real and relevant。",
+      "listening": "听到 So that's one of the things 时，知道后面还会讲另一点。"
+    },
+    {
+      "index": 19,
+      "start": 132.51,
+      "end": 151.37,
+      "text": "One of the other things is, rather than just taking one perspective, so rather than looking at aging and health just from the perspective of the psychologist, we are now bringing together a lot of different techniques and a lot of different viewpoints to actually look at the sort of different factors affecting health.",
+      "zh": "另一点是，我们不只从单一视角出发——不只从心理学家的视角看待衰老和健康——而是现在综合许多不同的技术和不同的观点，来考察影响健康的种种不同因素。",
+      "phrase": "bring together",
+      "meaning": "汇集、综合",
+      "grammar": "rather than... 带出两个否定的单一视角。主句是 we are now bringing together... to look at...。",
+      "listening": "先听 rather than just taking one perspective，再抓 bringing together 后的 techniques 和 viewpoints。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 16,
+      "prompt": "What does the speaker say is quite common among older people?",
+      "answer": "C",
+      "listen": "四项都可能在同一段病程中出现。听哪一件事直接被称为 common，后续病情按发生顺序记。",
+      "evidence": [
+        2
+      ],
+      "clip": [
+        8.75,
+        39.65
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Chronic depression.",
+          "zh": "慢性抑郁",
+          "reason": "抑郁是研究关注的骨折后问题，但原句只说 develop depression，没有出现 chronic 这个限定。",
+          "tag": "过度推断",
+          "refs": [
+            3
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Growing feebleness.",
+          "zh": "身体愈发虚弱",
+          "reason": "become feeble 是抑郁后出现的后续变化，不是原文直接称作 common event 的那件事。",
+          "tag": "时序混淆",
+          "refs": [
+            3,
+            6
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Hip fracture.",
+          "zh": "髋部骨折",
+          "reason": "研究者明确称老年人髋部骨折是 common event，与题干 quite common 对应。",
+          "tag": "同义复现",
+          "refs": [
+            2
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Fatal infections.",
+          "zh": "致命感染",
+          "reason": "感染有时会致死，但原文用 Often 修饰，且没有说这是老年人中直接称为 common 的事件。",
+          "tag": "程度混淆",
+          "refs": [
+            5
+          ]
+        }
+      ],
+      "promptZh": "说话者说老年人中什么事情相当常见？",
+      "marks": [
+        {
+          "index": 2,
+          "role": "answer",
+          "option": "C",
+          "quote": "hip fracture in older people",
+          "reason": "直接对应选项 C。"
+        },
+        {
+          "index": 2,
+          "role": "answer",
+          "option": "C",
+          "quote": "common event",
+          "reason": "与题干 quite common 对应。"
+        },
+        {
+          "index": 3,
+          "role": "trap",
+          "option": "A",
+          "quote": "develop depression",
+          "reason": "抑郁是骨折后出现的状况，原句未说是慢性抑郁。"
+        },
+        {
+          "index": 3,
+          "role": "trap",
+          "option": "B",
+          "quote": "become feeble a lot more quickly than others",
+          "reason": "这是之后的衰弱趋势，不是 common event。"
+        },
+        {
+          "index": 5,
+          "role": "trap",
+          "option": "D",
+          "quote": "infections lead to death",
+          "reason": "感染有时致死，但并非老年人中直接被称为 common 的事件。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问直接称作 common 的是哪项。听到 In one project 以后，紧跟 hip fracture。原句说老年人髋部骨折 is a common event，这就是 C。后面的 develop depression、become feeble、infections 只是同一段病程中的后续变化，容易干扰。尤其 infections lead to death 用了 Often，不是 quite common 的直接对象。听清 common event 前面修饰的是 hip fracture，别被后面连续出现的病情带走。",
+          "refs": [
+            2,
+            3,
+            4,
+            5
+          ]
+        }
+      ],
+      "strategy": "题干问老年人中相当常见的事情。hospital with a hip fracture、develop depression、become feeble、infections 按顺序出现，其中只有 hip fracture 被直接称为 common event。后面的是抑郁后相继出现的病程变化。",
+      "pairs": [
+        {
+          "index": 2,
+          "phrase": "hip fracture in older people",
+          "equivalent": "Hip fracture",
+          "note": "题干询问常见事件，选项保留同一疾病名称。"
+        },
+        {
+          "index": 2,
+          "phrase": "common event",
+          "equivalent": "quite common",
+          "note": "common event 与 quite common 同义，说明被修饰的是髋部骨折。"
+        }
+      ]
+    },
+    {
+      "number": 17,
+      "prompt": "What does the speaker think excites her most about her research?",
+      "answer": "A",
+      "listen": "听她谈研究让自己兴奋的地方时，留意说话人用的是切身感受、学术贡献、学者比较还是社会评价。",
+      "evidence": [
+        14
+      ],
+      "clip": [
+        85.63,
+        102.29
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "It feels real and relevant.",
+          "zh": "真实而且与生活有关",
+          "reason": "她明确说研究真实且贴近生活，后面解释人人都会老去。",
+          "tag": "原词复现",
+          "refs": [
+            14,
+            16
+          ]
+        },
+        {
+          "key": "B",
+          "text": "It contributes to psychology.",
+          "zh": "为心理学作贡献",
+          "reason": "心理学视角在介绍研究方法时才出现，且是说话者要跳出的单一视角。",
+          "tag": "视角混淆",
+          "refs": [
+            19
+          ]
+        },
+        {
+          "key": "C",
+          "text": "It outcompetes lots of academics' research.",
+          "zh": "胜过很多学者的研究",
+          "reason": "原文只说有些学者或许也对自己的研究兴奋，但研究未必与身边人有关，没有比较谁胜过谁。",
+          "tag": "过度推断",
+          "refs": [
+            15
+          ]
+        },
+        {
+          "key": "D",
+          "text": "It wins recognition outside of Birmingham.",
+          "zh": "在伯明翰之外获认可",
+          "reason": "研究针对全球共有的问题，但录音没有说她在外地获得认可。",
+          "tag": "无中生有",
+          "refs": [
+            8,
+            9
+          ]
+        }
+      ],
+      "promptZh": "说话者认为她的研究最让她兴奋的是什么？",
+      "marks": [
+        {
+          "index": 14,
+          "role": "answer",
+          "option": "A",
+          "quote": "it feels real and relevant",
+          "reason": "直接给出答案。"
+        },
+        {
+          "index": 16,
+          "role": "support",
+          "option": "A",
+          "quote": "relevant to everyone",
+          "reason": "进一步说明研究与每个人相关。"
+        },
+        {
+          "index": 15,
+          "role": "trap",
+          "option": "C",
+          "quote": "Lots of academics are probably very excited about their research",
+          "reason": "原文只是说学者们可能也兴奋，没有比较谁胜过谁。"
+        },
+        {
+          "index": 19,
+          "role": "trap",
+          "option": "B",
+          "quote": "the perspective of the psychologist",
+          "reason": "心理学只是她要跳出的单一视角，不是最兴奋的原因。"
+        },
+        {
+          "index": 8,
+          "role": "trap",
+          "option": "D",
+          "quote": "Birmingham",
+          "reason": "研究影响先谈伯明翰，但后半段才扩大范围，录音没有说获得外地认可。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问研究的哪一点最让她兴奋。开头听到 the thing that excites me most 后，马上出现 it feels real and relevant，这就是 A。别急着选 C：后面提到很多学者可能也兴奋，但 their research might not be that relevant to those around them，原文并没有说说话人的研究胜过他们。也不要被 psychologist 带偏，那是后文研究方法中要跳出的单一视角。抓住 most 后面的 real and relevant，就能锁定答案。",
+          "refs": [
+            14,
+            15,
+            16,
+            19
+          ]
+        }
+      ],
+      "strategy": "题干问最让她兴奋的一点。听到 the thing that excites me most 时，后文直接给出 it feels real and relevant。之后对比其他学者，并在下一句解释研究为什么与人人有关。",
+      "pairs": [
+        {
+          "index": 14,
+          "phrase": "excites me most",
+          "equivalent": "excites her most",
+          "note": "问句中的 her 指说话者，原文是 me。"
+        },
+        {
+          "index": 14,
+          "phrase": "real and relevant",
+          "equivalent": "real and relevant",
+          "note": "答案原词复现。"
+        }
+      ]
+    },
+    {
+      "number": 18,
+      "prompt": "How does the speaker approach her research project?",
+      "answer": "D",
+      "listen": "在结尾听 rather than 和 bringing together，把她要跳出的单一做法与实际采用的做法分开。",
+      "evidence": [
+        19
+      ],
+      "clip": [
+        127.78,
+        151.49
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "By bringing together experts old and young.",
+          "zh": "把老中青专家组织起来",
+          "reason": "研究涉及年龄问题，但谈合作方法时没有说按专家年龄来组织。",
+          "tag": "对象偷换",
+          "refs": []
+        },
+        {
+          "key": "B",
+          "text": "By counting on advanced modern technology.",
+          "zh": "借助先进现代技术",
+          "reason": "她说采用多种 techniques，重心是做法和视角多样，没强调技术先进。",
+          "tag": "原词干扰",
+          "refs": [
+            19
+          ]
+        },
+        {
+          "key": "C",
+          "text": "By making full use of her expertise.",
+          "zh": "充分依靠自身专长",
+          "reason": "单靠心理学专长恰好是她想跳出的限制。",
+          "tag": "方向相反",
+          "refs": [
+            19
+          ]
+        },
+        {
+          "key": "D",
+          "text": "By combining multiple perspectives.",
+          "zh": "结合多种视角",
+          "reason": "用不同的研究手段和观点，一起解释影响健康的因素。",
+          "tag": "同义概括",
+          "refs": [
+            19
+          ]
+        }
+      ],
+      "promptZh": "说话者如何开展她的研究项目？",
+      "marks": [
+        {
+          "index": 19,
+          "role": "answer",
+          "option": "D",
+          "quote": "a lot of different viewpoints",
+          "reason": "对应 combining multiple perspectives。"
+        },
+        {
+          "index": 19,
+          "role": "trap",
+          "option": "A",
+          "quote": "bringing together",
+          "reason": "她汇集的不是老中青专家，而是 techniques 和 viewpoints。"
+        },
+        {
+          "index": 19,
+          "role": "trap",
+          "option": "B",
+          "quote": "a lot of different techniques",
+          "reason": "techniques 是研究手段，不等于 modern technology。"
+        },
+        {
+          "index": 19,
+          "role": "trap",
+          "option": "C",
+          "quote": "just from the perspective of the psychologist",
+          "reason": "她明确要跳出单一心理学视角。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问她的研究方法。结尾先出现 rather than just taking one perspective，提醒听者注意后面的否定。接着又说 rather than looking ... just from the perspective of the psychologist，说明她要跳出的正是单一心理学视角。然后才到主句 bringing together a lot of different techniques and a lot of different viewpoints，这就是 D 的 combining multiple perspectives。A 把 bringing together 的对象换成了专家，B 把 techniques 误解成现代技术，都不要跟过去。",
+          "refs": [
+            19
+          ]
+        }
+      ],
+      "strategy": "题干问研究方法。要区分 rather than 后面的消极做法和主句积极做法。她不是只从 psychologist 视角看，而是 bringing together multiple techniques and viewpoints。",
+      "pairs": [
+        {
+          "index": 19,
+          "phrase": "bringing together",
+          "equivalent": "combining",
+          "note": "combining 是 bringing together 的同义转述。"
+        },
+        {
+          "index": 19,
+          "phrase": "a lot of different viewpoints",
+          "equivalent": "multiple perspectives",
+          "note": "viewpoints 与 perspectives 对应。"
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "这段录音是一名研究者介绍自己的研究方向和动力。她先说明当前关注压力与免疫系统，随后把话题转到老年人健康，重点讲髋部骨折患者容易抑郁，抑郁又会加速衰弱、感染甚至死亡。研究不止服务伯明翰，而是全球性问题，因为人口在老化。最让她兴奋的是研究真实且与每个人相关，而且方法上不只从心理学单一视角出发，而是综合多种技术、多种视角来理解影响健康的因素。",
+      "refs": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        8,
+        10,
+        14,
+        16,
+        19
+      ]
+    }
+  ]
+}

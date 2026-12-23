@@ -1,0 +1,851 @@
+{
+  "edition": "2025 年 6 月六级 · 第 1 套",
+  "sectionName": "Section C · Recording 3",
+  "titleEn": "Why Boston Seems Rude",
+  "titleZh": "波士顿为何显得粗鲁",
+  "summary": "这篇讲座探讨波士顿给游客留下的粗鲁印象，列举街头不文明现象，并分析清教徒传统、移民排外历史和上层阶级用礼仪划分阶层等原因。最后提到巴黎和纽约正在努力改善形象，讲者建议波士顿也付出同样努力。",
+  "structure": [
+    {
+      "label": "开篇提问与城市观感",
+      "detail": "以问题引入，讨论不同城市给游客的感受",
+      "start": 47,
+      "end": 50
+    },
+    {
+      "label": "波士顿的粗鲁名声与研究",
+      "detail": "游客评价、研究比较帮陌生人的意愿",
+      "start": 51,
+      "end": 53
+    },
+    {
+      "label": "街头不文明行为举例",
+      "detail": "地铁吸烟、行人闯灯、司机乱停车等",
+      "start": 54,
+      "end": 56
+    },
+    {
+      "label": "原因一：清教徒传统",
+      "detail": "先辈缺乏耐心，文化延续至今",
+      "start": 57,
+      "end": 59
+    },
+    {
+      "label": "原因二：移民历史与排外",
+      "detail": "移民受排斥带来宗派意识和矜持",
+      "start": 60,
+      "end": 63
+    },
+    {
+      "label": "原因三：上层阶级与礼仪",
+      "detail": "用礼仪划分阶层，反而让人反感客套",
+      "start": 64,
+      "end": 65
+    },
+    {
+      "label": "改变的希望与建议",
+      "detail": "其他城市努力改善形象，波士顿也应效仿",
+      "start": 66,
+      "end": 71
+    }
+  ],
+  "difficulty": "本段涉及多个人名和解释观点，容易将阿特金斯、奥康纳和怀特黑德三人的原因混淆。听时按人名校对，抓住 each new group of immigrants、upper class 等标志词；结尾注意 still 转折后讲者自己的建议。",
+  "id": "cet6y202506-t1s3-q22-25",
+  "groupId": "cet6y202506-t1-p3-q16-25",
+  "section": "t1s3",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/2025-06-1.json",
+  "title": "Recording 3 · Questions 22–25",
+  "audio": "cet6y202506/audio/cet6y202506-t1-p3.mp3",
+  "passageAudio": {
+    "start": 462.61,
+    "end": 708.38
+  },
+  "sentences": [
+    {
+      "index": 47,
+      "start": 464.52,
+      "end": 467.52,
+      "text": "Do you think Bostonians put out the welcome mat?",
+      "zh": "你认为波士顿人会热情欢迎来客吗？",
+      "phrase": "put out the welcome mat",
+      "meaning": "热情欢迎，表示友好",
+      "grammar": "疑问句，put out the welcome mat 是习语，比喻是否友好接待。",
+      "listening": "听清 welcome mat，是问是否欢迎客人。"
+    },
+    {
+      "index": 48,
+      "start": 468.26,
+      "end": 470.82,
+      "text": "Do you find other cities to be more or less polite?",
+      "zh": "你是否觉得其他城市更有礼貌，还是更没礼貌？",
+      "phrase": "more or less polite",
+      "meaning": "更有礼貌或更没礼貌",
+      "grammar": "find + 宾语 + 宾语补足语，询问对其他城市的感受。",
+      "listening": "注意 more or less polite，比较其他城市。"
+    },
+    {
+      "index": 49,
+      "start": 471.87,
+      "end": 474.74,
+      "text": "Different cities have different feels for visitors.",
+      "zh": "不同的城市给游客的感受各不相同。",
+      "phrase": "have different feels",
+      "meaning": "给人的感受不同",
+      "grammar": "主语 Different cities，谓语 have，定语 for visitors。",
+      "listening": "抓住 different feels 和 visitors。"
+    },
+    {
+      "index": 50,
+      "start": 475.56,
+      "end": 479.36,
+      "text": "Some are friendly and open; some are formal and distant.",
+      "zh": "有的城市友好开放，有的则正式而有距离感。",
+      "phrase": "friendly and open",
+      "meaning": "友好且开放",
+      "grammar": "分号并列两种城市特点。",
+      "listening": "听清两个对比形容词。"
+    },
+    {
+      "index": 51,
+      "start": 480.78,
+      "end": 484.02,
+      "text": "Boston tends to seem hurried and sometimes a little rude.",
+      "zh": "波士顿往往显得匆忙，有时还有一点粗鲁。",
+      "phrase": "tends to seem",
+      "meaning": "往往显得",
+      "grammar": "tends to 表示倾向，seem 后接形容词。",
+      "listening": "注意 hurried 和 rude 两个特征。"
+    },
+    {
+      "index": 52,
+      "start": 484.64,
+      "end": 486.56,
+      "text": "That's what some tourists have said.",
+      "zh": "一些游客就是这么说的。",
+      "phrase": "some tourists",
+      "meaning": "一些游客",
+      "grammar": "That 指前面 Boston 给人的印象。",
+      "listening": "确认信息来源是游客。"
+    },
+    {
+      "index": 53,
+      "start": 487.38,
+      "end": 495.26,
+      "text": "One study found that people here are less willing to volunteer to help strangers than those residents of other U.S. cities.",
+      "zh": "一项研究发现，这里的人比其他美国城市的居民更不愿意主动帮助陌生人。",
+      "phrase": "less willing to volunteer to help strangers",
+      "meaning": "更不愿主动帮助陌生人",
+      "grammar": "宾语从句中比较结构 less willing than residents of other U.S. cities。",
+      "listening": "抓住比较结构 less willing ... than ... other U.S. cities。"
+    },
+    {
+      "index": 54,
+      "start": 496.32,
+      "end": 519.78,
+      "text": "Take a close look next time you're in Boston, and here are some of the things you'll probably see: people smoking in the subway stations despite the frequent reminders not to do so; pedestrians walking when the crosswalk lights say not to do so, ignoring the cars; car drivers speeding, making a loud noise with the horn and occasionally cursing at each other.",
+      "zh": "下次到波士顿时仔细观察，你可能会看到这些：有人在地铁站吸烟，尽管屡屡提醒禁止；行人在人行横道灯不让通行时仍过马路，无视车辆；司机超速、按喇叭制造噪音，还偶尔互相咒骂。",
+      "phrase": "despite the frequent reminders",
+      "meaning": "尽管频繁提醒",
+      "grammar": "祈使句引出举例，冒号后列举多个行为，现在分词描述伴随动作。",
+      "listening": "注意列举的几种不文明行为。"
+    },
+    {
+      "index": 55,
+      "start": 521.06,
+      "end": 527.78,
+      "text": "Drivers who can't be bothered to find a place to park, but instead simply turn on their blinker and stop in the middle of the street.",
+      "zh": "还有司机懒得找停车位，干脆打开转向灯，把车停在马路中间。",
+      "phrase": "can't be bothered to",
+      "meaning": "不愿费心去做",
+      "grammar": "定语从句修饰 drivers，转折 but instead 说明实际做法。",
+      "listening": "听清 instead 后的 stop in the middle。"
+    },
+    {
+      "index": 56,
+      "start": 529.44,
+      "end": 533.02,
+      "text": "Sometimes Bostonians seem like they're just too busy to be polite.",
+      "zh": "有时候，波士顿人似乎只是太忙了，顾不上礼貌。",
+      "phrase": "too busy to be polite",
+      "meaning": "太忙而无法礼貌",
+      "grammar": "seem like 后接从句，too...to 结构。",
+      "listening": "抓住 too busy，解释不礼貌的原因。"
+    },
+    {
+      "index": 57,
+      "start": 533.78,
+      "end": 535.22,
+      "text": "Why is their city like that?",
+      "zh": "他们的城市为什么会这样？",
+      "phrase": "like that",
+      "meaning": "那样，如此",
+      "grammar": "疑问句询问原因。",
+      "listening": "听出提问引出下文解释。"
+    },
+    {
+      "index": 58,
+      "start": 536.46,
+      "end": 545.9,
+      "text": "Former U.S. representative Chester Atkins says it's because the Puritan founding fathers were themselves impatient and bad-tempered, and had little time for courtesy.",
+      "zh": "前美国众议员切斯特·阿特金斯说，这是因为清教徒开国先辈们本身就缺乏耐心、脾气暴躁，几乎没有时间讲究礼节。",
+      "phrase": "Puritan founding fathers",
+      "meaning": "清教徒开国先辈",
+      "grammar": "says 后接原因从句，themselves 强调先辈本人，and 并列两个特征。",
+      "listening": "注意人物身份和原因。"
+    },
+    {
+      "index": 59,
+      "start": 546.96,
+      "end": 549.74,
+      "text": "That culture has carried down to the present day, he believes.",
+      "zh": "他认为，这种文化一直延续至今。",
+      "phrase": "carried down",
+      "meaning": "传承下来",
+      "grammar": "has carried down 现在完成时，表示延续至今。",
+      "listening": "抓住 has carried down 和 present day。"
+    },
+    {
+      "index": 60,
+      "start": 551.02,
+      "end": 562.24,
+      "text": "Boston College professor Thomas O'Connor thinks a contributing factor is Boston's history as a city where each new group of immigrants was treated with suspicion and exclusion.",
+      "zh": "波士顿学院教授托马斯·奥康纳认为，一个促成因素是波士顿的历史：每批新移民都曾遭受怀疑与排斥。",
+      "phrase": "contributing factor",
+      "meaning": "促成因素",
+      "grammar": "thinks 后接宾语从句，as a city 后 where 定语从句。",
+      "listening": "注意 contributing factor 和移民历史。"
+    },
+    {
+      "index": 61,
+      "start": 563.56,
+      "end": 567.56,
+      "text": "That's given Boston a sense of clannishness and reserve, he thinks.",
+      "zh": "他认为，这给波士顿带来了宗派意识和矜持感。",
+      "phrase": "a sense of clannishness and reserve",
+      "meaning": "宗派意识和矜持感",
+      "grammar": "That 指前文历史，give 后接双宾语。",
+      "listening": "听清 clannishness 和 reserve。"
+    },
+    {
+      "index": 62,
+      "start": 568.3,
+      "end": 573.94,
+      "text": "The idea of a stranger greeting another stranger is simply not part of the local culture, he says.",
+      "zh": "他说，陌生人之间相互问候这件事根本不是当地文化的一部分。",
+      "phrase": "stranger greeting another stranger",
+      "meaning": "陌生人之间相互问候",
+      "grammar": "主语是 The idea，is not part of 否定判断。",
+      "listening": "抓住 not part of local culture。"
+    },
+    {
+      "index": 63,
+      "start": 574.74,
+      "end": 578.7,
+      "text": "People will begin a conversation with someone they know, but not with a stranger.",
+      "zh": "人们会与认识的人开始交谈，但不会与陌生人交谈。",
+      "phrase": "begin a conversation with",
+      "meaning": "与某人开始交谈",
+      "grammar": "转折 but not 表明对比。",
+      "listening": "注意 but not with a stranger。"
+    },
+    {
+      "index": 64,
+      "start": 580.14,
+      "end": 590.42,
+      "text": "Ralph Whitehead, a professor of journalism at the University of Massachusetts at Amherst, thinks it's because Boston's upper class used manners to make class distinctions.",
+      "zh": "马萨诸塞大学阿默斯特分校新闻学教授拉尔夫·怀特黑德认为，这是因为波士顿上层阶级曾利用礼仪来划分阶级。",
+      "phrase": "upper class",
+      "meaning": "上层阶级",
+      "grammar": "同位语说明教授身份，used manners to make class distinctions 目的关系。",
+      "listening": "注意人名和 upper class used manners。"
+    },
+    {
+      "index": 65,
+      "start": 591.52,
+      "end": 597.74,
+      "text": "By being snobbish about manners, Proper Bostonians made other people scornful of courtesy, he says.",
+      "zh": "他说，波士顿讲究礼仪的人对礼节势利至极，反而让其他人对礼貌嗤之以鼻。",
+      "phrase": "snobbish about manners",
+      "meaning": "对礼仪势利",
+      "grammar": "By doing 表示方式，made 后接宾语补足语。",
+      "listening": "抓住 snobbish 和 scornful。"
+    },
+    {
+      "index": 66,
+      "start": 598.76,
+      "end": 603.14,
+      "text": "Some say that's just the way Boston is and that the city will never change.",
+      "zh": "有人说波士顿本来就是这样，永远不会改变。",
+      "phrase": "just the way Boston is",
+      "meaning": "波士顿的本性如此",
+      "grammar": "Some say 后接两个宾语从句，and 并列。",
+      "listening": "注意 never change。"
+    },
+    {
+      "index": 67,
+      "start": 603.94,
+      "end": 609.22,
+      "text": "Still, other cities with reputations for worse rudeness are trying hard to change their images.",
+      "zh": "不过，其他以更粗鲁著称的城市正在努力改变形象。",
+      "phrase": "reputations for worse rudeness",
+      "meaning": "以更粗鲁闻名的名声",
+      "grammar": "Still 转折，with 短语修饰 cities。",
+      "listening": "抓住 other cities 和 trying hard to change。"
+    },
+    {
+      "index": 68,
+      "start": 610.26,
+      "end": 613.48,
+      "text": "Paris is one example where people are trying to be friendly.",
+      "zh": "巴黎就是一个例子，那里的人们正努力变得友好。",
+      "phrase": "one example",
+      "meaning": "一个例子",
+      "grammar": "where 引导定语从句修饰 example。",
+      "listening": "听清 Paris 和 friendly。"
+    },
+    {
+      "index": 69,
+      "start": 614.0,
+      "end": 615.64,
+      "text": "New York City is another.",
+      "zh": "纽约是另一个例子。",
+      "phrase": "another",
+      "meaning": "另一个（例子）",
+      "grammar": "省略 example，指代前文。",
+      "listening": "注意 another 指代城市例子。"
+    },
+    {
+      "index": 70,
+      "start": 616.16,
+      "end": 620.82,
+      "text": "There, the city is trying to persuade subway riders to be more considerate.",
+      "zh": "在那里，纽约正努力说服地铁乘客更加体谅他人。",
+      "phrase": "persuade ... to be more considerate",
+      "meaning": "说服……更体谅他人",
+      "grammar": "try to persuade sb to do 结构。",
+      "listening": "抓住 subway riders 和 considerate。"
+    },
+    {
+      "index": 71,
+      "start": 621.34,
+      "end": 625.1,
+      "text": "If those cities can make the effort, maybe Boston should as well.",
+      "zh": "如果那些城市都能做出努力，也许波士顿也应该这样做。",
+      "phrase": "make the effort",
+      "meaning": "付出努力",
+      "grammar": "条件状语从句，as well 表示也。",
+      "listening": "抓住 maybe Boston should as well。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 22,
+      "prompt": "What do visitors find about the cities they've been to?",
+      "answer": "D",
+      "listen": "几项都说城市有差异。听开头从谁的视角说，以及后面举的是习俗、生活方式还是主观感受。",
+      "evidence": [
+        49
+      ],
+      "clip": [
+        468.19,
+        474.76
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Their lifestyles vary.",
+          "zh": "城市生活方式不同",
+          "reason": "讲者提到的是给游客的感受，而不是生活方式。",
+          "tag": "偷换概念",
+          "refs": [
+            49,
+            50
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Their traits vary.",
+          "zh": "城市特征不同",
+          "reason": "录音说的是不同城市给游客的感受不同，traits 过于笼统，不是直接对应。",
+          "tag": "概念泛化",
+          "refs": [
+            49
+          ]
+        },
+        {
+          "key": "C",
+          "text": "They have different customs.",
+          "zh": "城市习俗不同",
+          "reason": "原文比较的是待人氛围，没有提到 customs 习俗。",
+          "tag": "无中生有",
+          "refs": [
+            49,
+            50
+          ]
+        },
+        {
+          "key": "D",
+          "text": "They have different feels.",
+          "zh": "城市给游客的感受不同",
+          "reason": "原文直接说 Different cities have different feels for visitors，并用 friendly 和 formal 举例。",
+          "tag": "原词复现",
+          "refs": [
+            49,
+            50
+          ]
+        }
+      ],
+      "promptZh": "游客对他们去过的城市有什么发现？",
+      "marks": [
+        {
+          "index": 49,
+          "role": "answer",
+          "option": "D",
+          "quote": "Different cities have different feels",
+          "reason": "直接对应选项 They have different feels。"
+        },
+        {
+          "index": 50,
+          "role": "support",
+          "option": "D",
+          "quote": "Some are friendly and open; some are formal and distant.",
+          "reason": "举例说明不同的感受。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题目问游客对不同城市的发现。开头听到 Do you think 和 Do you find 引入问题，接着 Different cities have different feels for visitors。此时要抓住 different feels，听到 friendly and open 和 formal and distant 两个例子，确认是在讲给游客的感受，而不是生活方式或习俗。由此选择 D。",
+          "refs": [
+            49,
+            50
+          ]
+        }
+      ],
+      "strategy": "题干问游客对各城市的感受，定位句是开头对不同城市观感的概括。听到 different feels for visitors 后，注意后面 friendly/open 和 formal/distant 例子，都属于待人的主观感受，不涉及生活方式或习俗。",
+      "pairs": [
+        {
+          "phrase": "Different cities",
+          "equivalent": "They",
+          "note": "代词指代前文的 cities。",
+          "index": 49
+        },
+        {
+          "phrase": "have different feels",
+          "equivalent": "have different feels",
+          "note": "选项原词复现。",
+          "index": 49
+        }
+      ]
+    },
+    {
+      "number": 23,
+      "prompt": "What did one study find about Bostonians compared with residents of other U.S. cities?",
+      "answer": "A",
+      "listen": "这些都像在说城市不友善。听到 one study 时，把研究里的城市间对照和后面的街头见闻分开记。",
+      "evidence": [
+        53
+      ],
+      "clip": [
+        484.57,
+        495.28
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "They are not as willing to help strangers.",
+          "zh": "较不愿帮陌生人",
+          "reason": "研究发现的差别是 less willing to volunteer to help strangers。",
+          "tag": "同义改写",
+          "refs": [
+            53
+          ]
+        },
+        {
+          "key": "B",
+          "text": "They are not as patient with one another.",
+          "zh": "彼此更没耐心",
+          "reason": "研究比较的是帮陌生人的意愿，patient 没有出现。",
+          "tag": "偷换概念",
+          "refs": [
+            53
+          ]
+        },
+        {
+          "key": "C",
+          "text": "They violate traffic rules more frequently.",
+          "zh": "更常违反交通规则",
+          "reason": "后面确实举了闯灯和超速的例子，那里没有跨城市比较违规频率。",
+          "tag": "过度推断",
+          "refs": [
+            54,
+            55
+          ]
+        },
+        {
+          "key": "D",
+          "text": "They become more easily irritated in public.",
+          "zh": "在公共场所更容易恼火",
+          "reason": "司机偶尔相互叫骂的描述只是街头举例，研究没有比较公共场所的火气。",
+          "tag": "过度推断",
+          "refs": [
+            54
+          ]
+        }
+      ],
+      "promptZh": "一项研究比较波士顿人与美国其他城市居民，发现了什么？",
+      "marks": [
+        {
+          "index": 53,
+          "role": "answer",
+          "option": "A",
+          "quote": "less willing to volunteer to help strangers",
+          "reason": "对应选项 not as willing to help strangers。"
+        },
+        {
+          "index": 51,
+          "role": "trap",
+          "option": "B",
+          "quote": "hurried",
+          "reason": "hurried 不等于 not patient，且不是研究内容。"
+        },
+        {
+          "index": 54,
+          "role": "trap",
+          "option": "C",
+          "quote": "pedestrians walking when the crosswalk lights say not to do so",
+          "reason": "这只是波士顿街头现象，并非研究中的跨城市比较。"
+        },
+        {
+          "index": 54,
+          "role": "trap",
+          "option": "D",
+          "quote": "occasionally cursing at each other",
+          "reason": "这只是偶发争吵，不能推出更易在公共场所恼火。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问研究比较的结果。听到 one study 后抓住 people here，再跟住 less willing to volunteer to help strangers，并听清 than those residents of other U.S. cities，确认是与美国其他城市居民比较。正确选项 A 把 less willing 换成 not as willing，把 volunteer to help 简化为 help，主体和动作一致。听到后面闯红灯和司机按喇叭时不要选 C 或 D，那些只是波士顿街头例子，没有跨城市比较。",
+          "refs": [
+            53,
+            54,
+            55
+          ]
+        }
+      ],
+      "strategy": "用 one study 定位比较句，重点抓 less willing to...than ...其他美国城市。该题与研究结果直接对应，后面的交通违规等属于现象列举，不是研究口径。",
+      "pairs": [
+        {
+          "phrase": "people here",
+          "equivalent": "They",
+          "note": "They 指波士顿人。",
+          "index": 53
+        },
+        {
+          "phrase": "less willing",
+          "equivalent": "not as willing",
+          "note": "比较程度词同义改写。",
+          "index": 53
+        },
+        {
+          "phrase": "volunteer to help strangers",
+          "equivalent": "willing to help strangers",
+          "note": "选项省略 volunteer，保留帮助陌生人。",
+          "index": 53
+        }
+      ]
+    },
+    {
+      "number": 24,
+      "prompt": "What does Thomas O'Connor say about the idea of strangers greeting one another?",
+      "answer": "D",
+      "listen": "三位受访者对波士顿礼貌有不同解释。先按人名记，再听谁谈到了陌生人之间打招呼。",
+      "evidence": [
+        62
+      ],
+      "clip": [
+        563.49,
+        573.96
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "It was practiced by Boston's founding fathers.",
+          "zh": "建城先辈有打招呼的习惯",
+          "reason": "建城先辈出现在 Atkins 的解释里，他说先辈不太讲客套。",
+          "tag": "张冠李戴",
+          "refs": [
+            58
+          ]
+        },
+        {
+          "key": "B",
+          "text": "It is not deemed exotic by Proper Bostonians.",
+          "zh": "波士顿讲礼仪的人认为不稀奇",
+          "reason": "Proper Bostonians 出现在 Whitehead 的说法里，谈的是他们借礼仪区别阶层。",
+          "tag": "张冠李戴",
+          "refs": [
+            65
+          ]
+        },
+        {
+          "key": "C",
+          "text": "It was adopted by Boston's upper class.",
+          "zh": "上层阶级采用这种做法",
+          "reason": "上层阶级在 Whitehead 的解释中用礼仪划分阶层，没说他们带头问候陌生人。",
+          "tag": "偷换概念",
+          "refs": [
+            64,
+            65
+          ]
+        },
+        {
+          "key": "D",
+          "text": "It is not part of Boston's local culture.",
+          "zh": "陌生人互相问候并非当地习惯",
+          "reason": "O’Connor 说当地人会向认识的人开口，陌生人之间相互问候并不常见。",
+          "tag": "原词复现",
+          "refs": [
+            62,
+            63
+          ]
+        }
+      ],
+      "promptZh": "托马斯·奥康纳对陌生人互相问候这件事有什么看法？",
+      "marks": [
+        {
+          "index": 62,
+          "role": "answer",
+          "option": "D",
+          "quote": "not part of the local culture",
+          "reason": "对应选项 It is not part of Boston's local culture。"
+        },
+        {
+          "index": 63,
+          "role": "support",
+          "option": "D",
+          "quote": "People will begin a conversation with someone they know, but not with a stranger.",
+          "reason": "补充说明陌生人之间不交流会话。"
+        },
+        {
+          "index": 58,
+          "role": "trap",
+          "option": "A",
+          "quote": "had little time for courtesy",
+          "reason": "说的是先辈不礼貌，而非他们实践问候陌生人。"
+        },
+        {
+          "index": 65,
+          "role": "trap",
+          "option": "B",
+          "quote": "By being snobbish about manners",
+          "reason": "与 Proper Bostonians 有关，但选项说觉得不稀奇，原文未提。"
+        },
+        {
+          "index": 64,
+          "role": "trap",
+          "option": "C",
+          "quote": "upper class used manners to make class distinctions",
+          "reason": "上层阶级用礼仪区分阶层，不是采用陌生人问候。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题目问奥康纳对陌生人互相问候的看法。听到 Thomas O'Connor 后，先记下他的解释来自移民受排斥的历史，接着听到 The idea of a stranger greeting another stranger is simply not part of the local culture。这里的 not part of the local culture 直接对应 D 的 not part of Boston's local culture。后面又听到 People will begin a conversation with someone they know, but not with a stranger，进一步说明陌生人之间不交谈。注意不要选 A 或 C，那些是 Atkins 和 Whitehead 的解释。",
+          "refs": [
+            60,
+            62,
+            63
+          ]
+        }
+      ],
+      "strategy": "用 Thomas O'Connor 定位。他的核心判断是陌生人互相问候并非当地文化，句子用 not part of the local culture 表达，随后用与熟人交谈对比。要区分三位发言人的观点，避免把 Atkins 或 Whitehead 的内容安到 O'Connor 头上。",
+      "pairs": [
+        {
+          "phrase": "The idea of a stranger greeting another stranger",
+          "equivalent": "It",
+          "note": "It 指代这个概念。",
+          "index": 62
+        },
+        {
+          "phrase": "is simply not part of the local culture",
+          "equivalent": "is not part of Boston's local culture",
+          "note": "local culture 前加 Boston's，主旨一致。",
+          "index": 62
+        }
+      ]
+    },
+    {
+      "number": 25,
+      "prompt": "What does the speaker think Boston should do?",
+      "answer": "B",
+      "listen": "听收尾时区分讲者自己的建议与其他人认为波士顿不会改变的说法。",
+      "evidence": [
+        71
+      ],
+      "clip": [
+        603.87,
+        625.12
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Stick to its own way of showing courtesy to strangers.",
+          "zh": "坚持本地待客方式",
+          "reason": "有人说波士顿不会变，讲者随后建议尝试改变。",
+          "tag": "张冠李戴",
+          "refs": [
+            66,
+            71
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Follow the examples set by Paris and New York City.",
+          "zh": "效仿巴黎和纽约",
+          "reason": "巴黎在努力变得友好，纽约倡导乘客体谅他人。讲者建议波士顿也付出这种努力。",
+          "tag": "原文概括",
+          "refs": [
+            67,
+            68,
+            69,
+            70,
+            71
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Learn from the world's major cities in promoting tourism.",
+          "zh": "向大城市学习推广旅游",
+          "reason": "两座城市的例子落在待人方式上，没有讨论旅游推广。",
+          "tag": "无中生有",
+          "refs": [
+            68,
+            69
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Take pride in its history and adhere to its cultural tradition.",
+          "zh": "为历史自豪并坚持传统",
+          "reason": "历史和传统是前面对不礼貌的解释，结尾建议借鉴别处的改善行动。",
+          "tag": "过度推断",
+          "refs": [
+            66,
+            71
+          ]
+        }
+      ],
+      "promptZh": "讲者认为波士顿应该怎么做？",
+      "marks": [
+        {
+          "index": 71,
+          "role": "answer",
+          "option": "B",
+          "quote": "maybe Boston should as well",
+          "reason": "建议波士顿效仿巴黎和纽约的努力。"
+        },
+        {
+          "index": 67,
+          "role": "support",
+          "option": "B",
+          "quote": "other cities with reputations for worse rudeness are trying hard to change their images",
+          "reason": "提到其他城市努力改变形象，为后文举例铺垫。"
+        },
+        {
+          "index": 68,
+          "role": "support",
+          "option": "B",
+          "quote": "Paris is one example where people are trying to be friendly",
+          "reason": "巴黎是友好改善的例子。"
+        },
+        {
+          "index": 69,
+          "role": "support",
+          "option": "B",
+          "quote": "New York City is another.",
+          "reason": "纽约是第二个例子。"
+        },
+        {
+          "index": 70,
+          "role": "support",
+          "option": "B",
+          "quote": "the city is trying to persuade subway riders to be more considerate",
+          "reason": "说明纽约的具体努力。"
+        },
+        {
+          "index": 66,
+          "role": "trap",
+          "option": "A",
+          "quote": "the city will never change",
+          "reason": "这是 Some say 的观点，不是讲者建议，讲者希望改变。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问讲者认为波士顿应该做什么。结尾先听到 Some say that's just the way Boston is and that the city will never change，这是别人的看法。接着听到 Still 转折，提到 other cities ... trying hard to change their images，随后举例 Paris is one example ... New York City is another，并具体说纽约在说服地铁乘客更体谅。最后条件句 If those cities can make the effort, maybe Boston should as well。这里 as well 表示波士顿也应效仿，因此选 B。注意 C 说的是旅游推广，原文只谈礼貌和体谅。",
+          "refs": [
+            66,
+            67,
+            68,
+            69,
+            70,
+            71
+          ]
+        }
+      ],
+      "strategy": "结尾用 Still 从别人观点转向语者建议。先抓住 other cities 的努力，再听 Paris 和 New York 两个例子，最后条件句 maybe Boston should as well 直接表达建议。不要选 A 或 D，那些与固守不变有关，是 Some say 而不是讲者观点。",
+      "pairs": [
+        {
+          "phrase": "other cities with reputations for worse rudeness",
+          "equivalent": "Paris and New York City",
+          "note": "those cities 指巴黎和纽约。",
+          "index": 67
+        },
+        {
+          "phrase": "Paris is one example",
+          "equivalent": "Paris",
+          "note": "巴黎是第一个例子。",
+          "index": 68
+        },
+        {
+          "phrase": "New York City is another.",
+          "equivalent": "New York City",
+          "note": "纽约是另一例。",
+          "index": 69
+        },
+        {
+          "phrase": "maybe Boston should as well",
+          "equivalent": "Follow the examples",
+          "note": "建议波士顿也效仿。",
+          "index": 71
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "这篇讲座一开始先提出城市观感差异，并指出波士顿常给人匆忙、粗鲁的印象。一项研究发现波士顿人比美国其他城市的居民更不愿帮助陌生人。接着列举地铁站吸烟、行人闯红灯、司机乱停车等不文明行为。后面用三位专家解释原因：清教徒先辈缺乏耐心、移民遭排斥形成排外文化、上层阶级用礼仪划分阶层使人们反感客套。最后有人说波士顿不会改变，但讲者用 Paris 和 New York City 改善形象为例，建议波士顿也付出努力。",
+      "refs": [
+        49,
+        51,
+        53,
+        54,
+        55,
+        58,
+        60,
+        64,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71
+      ]
+    }
+  ]
+}

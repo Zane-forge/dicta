@@ -1,0 +1,781 @@
+{
+  "edition": "2026 年 6 月四级 · 第 1 套",
+  "sectionName": "Section B · Conversation 2",
+  "titleEn": "Advice on Succeeding at a New Job",
+  "titleZh": "新工作成功的建议",
+  "summary": "男士即将入职，向女士请教如何在新工作中取得成功。女士先提醒他重视头几天并留下好印象，又建议从多角度理解角色、了解业务全局。面对男士对见老板的不安，她建议结识有决策权的人，以了解公司如何运营和决策。",
+  "structure": [
+    {
+      "label": "开场求助",
+      "detail": "男士求教新工作成功的建议，下周入职",
+      "start": 32,
+      "end": 33
+    },
+    {
+      "label": "核心建议",
+      "detail": "女士提醒重视头几天并建议从多角度理解角色",
+      "start": 34,
+      "end": 39
+    },
+    {
+      "label": "角色不限于岗位说明",
+      "detail": "用跨部门使用报告说明工作关联",
+      "start": 40,
+      "end": 45
+    },
+    {
+      "label": "了解业务全局",
+      "detail": "从公司历史到产品与服务的细节",
+      "start": 46,
+      "end": 50
+    },
+    {
+      "label": "见老板与认识决策者",
+      "detail": "男士对见老板不安，女士建议结识有决策权的人",
+      "start": 51,
+      "end": 55
+    }
+  ],
+  "difficulty": "建议类对话信息密度高，题干频繁同义改写：multiple perspectives 变 various perspectives，decision-making authority 概括为 decision-makers，uneasy 对应“担心”。听时需紧跟提问对象，区分男士的疑问和女士的建议，尤其注意最高级 most important 与 at first 一起出现时就是排序信号。",
+  "id": "cet4y202606-t1s2-q12-15",
+  "groupId": "cet4y202606-t1-p2-q8-15",
+  "section": "t1s2",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/cet4-2026-06-1.json",
+  "title": "Conversation 2 · Questions 12–15",
+  "audio": "cet4y202606/audio/cet4y202606-t1-p2.mp3",
+  "passageAudio": {
+    "start": 184.76,
+    "end": 375.97
+  },
+  "sentences": [
+    {
+      "index": 32,
+      "start": 186.79,
+      "end": 190.49,
+      "text": "Can you give me advice about being successful at a new job?",
+      "zh": "你能给我一些关于在新工作中取得成功的建议吗？",
+      "phrase": "being successful at a new job",
+      "meaning": "在新工作中取得成功",
+      "grammar": "Can you give me advice about...? 是请求建议的固定表达，about 后接主题。",
+      "listening": "先抓 advice 后的 about，确认男士想问哪方面。"
+    },
+    {
+      "index": 33,
+      "start": 190.89,
+      "end": 192.17,
+      "text": "I start mine next week.",
+      "zh": "我下周就开始上班。",
+      "phrase": "start mine",
+      "meaning": "开始我的（新工作）",
+      "grammar": "mine 是名词性物主代词，指代上一句中的 new job。",
+      "listening": "听到 mine 要联系上一句的 new job，确认时间 next week。"
+    },
+    {
+      "index": 34,
+      "start": 192.17,
+      "end": 192.95,
+      "text": "Sure.",
+      "zh": "当然可以。",
+      "phrase": "Sure",
+      "meaning": "当然",
+      "grammar": "不完整的回答句，表示愿意提供建议。",
+      "listening": "抓住 Sure，表示对方愿意回答。"
+    },
+    {
+      "index": 35,
+      "start": 193.45,
+      "end": 202.29,
+      "text": "It's important not to undermine the significance of the first few days of your job, since this is the best time to create a solid first impression.",
+      "zh": "不要低估入职最初几天的意义很重要，因为这是树立良好第一印象的最佳时机。",
+      "phrase": "undermine the significance",
+      "meaning": "低估……的重要性",
+      "grammar": "It's important not to undermine... since...表示原因；not to undermine 是否定不定式。",
+      "listening": "听到 not to undermine 后，注意 first few days 和 first impression 两个短语。"
+    },
+    {
+      "index": 36,
+      "start": 202.93,
+      "end": 203.71,
+      "text": "That's a good point.",
+      "zh": "这个观点很有道理。",
+      "phrase": "a good point",
+      "meaning": "有道理的一点",
+      "grammar": "That's a good point 是口语中赞同别人说法的表达。",
+      "listening": "听到 point 表示赞同，可后移注意力。"
+    },
+    {
+      "index": 37,
+      "start": 204.23,
+      "end": 211.09,
+      "text": "I'll need to collaborate with my coworkers and I'm very aware of just how important others are for my success at work.",
+      "zh": "我需要和同事们合作，而且我非常清楚别人对我工作上的成功有多重要。",
+      "phrase": "collaborate with",
+      "meaning": "与……合作",
+      "grammar": "and 连接两个并列结构；be aware of just how... 强调后面从句。",
+      "listening": "听到 collaborate with 后，注意 my success at work，理解同事的重要性。"
+    },
+    {
+      "index": 38,
+      "start": 211.59,
+      "end": 217.43,
+      "text": "It's also important to understand your role thoroughly to gain a comprehensive picture of your job.",
+      "zh": "同样重要的是，要透彻理解自己的角色，从而全面了解你的工作。",
+      "phrase": "gain a comprehensive picture",
+      "meaning": "获得全面的了解",
+      "grammar": "It's also important to understand... to gain...；第二个 to 表目的。",
+      "listening": "听到 also important 和 understand your role 后，听清 to gain 的目的。"
+    },
+    {
+      "index": 39,
+      "start": 217.43,
+      "end": 223.99,
+      "text": "The most important thing for you to do at first is to understand your role from multiple perspectives.",
+      "zh": "你一开始最重要的事，就是从多个角度理解自己的角色。",
+      "phrase": "from multiple perspectives",
+      "meaning": "从多个角度",
+      "grammar": "The most important thing for you to do at first is to...；不定式表语说明最重要的事。",
+      "listening": "先抓 The most important thing，接着听 at first 和 is 后面的动作。"
+    },
+    {
+      "index": 40,
+      "start": 224.77,
+      "end": 225.15,
+      "text": "Why is that?",
+      "zh": "为什么这么说？",
+      "phrase": "Why is that",
+      "meaning": "为什么？",
+      "grammar": "That 指代上一句的建议，是典型的追问表达。",
+      "listening": "听到 Why is that，知道接下来会出现解释。"
+    },
+    {
+      "index": 41,
+      "start": 225.67,
+      "end": 229.57,
+      "text": "Well, what you do at work is not just limited to your job description.",
+      "zh": "你在工作中做的事情并不仅限于岗位说明。",
+      "phrase": "not just limited to",
+      "meaning": "并不仅仅限于",
+      "grammar": "what you do at work 是主语从句，is not just limited to... 说明范围更宽。",
+      "listening": "听到 not just limited to 后，注意后面的 job description 被否定。"
+    },
+    {
+      "index": 42,
+      "start": 230.31,
+      "end": 234.25,
+      "text": "You need to consider how your work relates to other people within the organization.",
+      "zh": "你需要考虑你的工作如何与组织内的其他人产生联系。",
+      "phrase": "relate to",
+      "meaning": "与……相关",
+      "grammar": "how your work relates to other people... 是 consider 的宾语从句；within the organization 是介词短语。",
+      "listening": "听到 consider how 后，注意 relate to 的双方：your work 和 other people。"
+    },
+    {
+      "index": 43,
+      "start": 235.15,
+      "end": 235.65,
+      "text": "Oh, right.",
+      "zh": "哦，对。",
+      "phrase": "Oh, right",
+      "meaning": "哦，对",
+      "grammar": "口语短答，表示理解或认可。",
+      "listening": "抓住 right，确认男士跟上了思路。"
+    },
+    {
+      "index": 44,
+      "start": 236.25,
+      "end": 243.29,
+      "text": "So, for example, certain reports that I create at the end of the month may be used by a team in another department.",
+      "zh": "比如，我月底做的某些报告可能会被另一个部门的团队使用。",
+      "phrase": "at the end of the month",
+      "meaning": "在月底",
+      "grammar": "that I create at the end of the month 是定语从句修饰 reports；may be used 是情态动词被动语态。",
+      "listening": "听到 for example 后，注意 reports 和 used，理解跨部门关系。"
+    },
+    {
+      "index": 45,
+      "start": 243.29,
+      "end": 244.39,
+      "text": "That's right.",
+      "zh": "没错。",
+      "phrase": "That's right",
+      "meaning": "没错",
+      "grammar": "口语确认表达。",
+      "listening": "听到 That's right，可继续关注下一条建议。"
+    },
+    {
+      "index": 46,
+      "start": 244.51,
+      "end": 249.97,
+      "text": "And in that respect, it's also important to learn about the business to see the big picture.",
+      "zh": "从这一点来说，了解业务全局以看清大局面也很重要。",
+      "phrase": "see the big picture",
+      "meaning": "把握全局",
+      "grammar": "in that respect 承接上文，it's also important to learn... to see... 表示目的。",
+      "listening": "听到 in that respect 和 learn about the business，注意 to see the big picture。"
+    },
+    {
+      "index": 47,
+      "start": 250.77,
+      "end": 253.37,
+      "text": "You mean like knowing about the history of the company.",
+      "zh": "你是说比如了解公司的历史吗？",
+      "phrase": "like knowing about the history",
+      "meaning": "比如了解历史",
+      "grammar": "You mean like...? 是确认对方意思的反问，like 引出举例。",
+      "listening": "听到 You mean like 后，抓 knowing about the history of the company。"
+    },
+    {
+      "index": 48,
+      "start": 254.07,
+      "end": 260.37,
+      "text": "Kind of, but more like knowing the details of the products and services that the company exists to deliver.",
+      "zh": "有点像，但更像是了解公司赖以存在的产品和服务的细节。",
+      "phrase": "the details of the products and services",
+      "meaning": "产品和服务的细节",
+      "grammar": "Kind of 表示部分同意；that the company exists to deliver 是定语从句修饰 products and services。",
+      "listening": "听到 Kind of, but more like 后，注意 knowing the details of 的宾语。"
+    },
+    {
+      "index": 49,
+      "start": 261.35,
+      "end": 266.67,
+      "text": "Learning about the business will give you a chance to understand how your role fits into the bigger picture.",
+      "zh": "了解业务全局会给你机会，理解你的角色如何融入更大的整体。",
+      "phrase": "fit into the bigger picture",
+      "meaning": "融入更大的全局",
+      "grammar": "Learning about the business 是动名词做主语，how your role fits... 是 understand 的宾语从句。",
+      "listening": "听到 give you a chance 后，听清 how your role fits into the bigger picture。"
+    },
+    {
+      "index": 50,
+      "start": 267.37,
+      "end": 267.75,
+      "text": "Okay.",
+      "zh": "好的。",
+      "phrase": "Okay",
+      "meaning": "好的",
+      "grammar": "简短应答，表示接受信息。",
+      "listening": "听到 Okay 可略过，后续话题转换。"
+    },
+    {
+      "index": 51,
+      "start": 268.31,
+      "end": 271.59,
+      "text": "I'm feeling a bit uneasy about meeting my boss as well.",
+      "zh": "我对要见老板这件事也感到有点不安。",
+      "phrase": "a bit uneasy",
+      "meaning": "有点不安",
+      "grammar": "I'm feeling 现在进行时表示当下感受；about meeting my boss 是介词加动名词短语。",
+      "listening": "听到 uneasy 后紧跟 about meeting my boss，不要停在 uneasy 上。"
+    },
+    {
+      "index": 52,
+      "start": 272.3,
+      "end": 273.29,
+      "text": "That's to be expected.",
+      "zh": "这是可以预料到的。",
+      "phrase": "to be expected",
+      "meaning": "在意料之中",
+      "grammar": "That's to be expected 是不定式被动形式，常用来说明某事正常。",
+      "listening": "抓住 to be expected，表示对方理解这种紧张。"
+    },
+    {
+      "index": 53,
+      "start": 273.29,
+      "end": 282.79,
+      "text": "However, it's crucial that you get to know the people who have decision-making authority to gain insight regarding how the business is run and decisions are made.",
+      "zh": "然而，重要的是你要结识拥有决策权的人，以便了解公司如何运营以及如何做决策。",
+      "phrase": "decision-making authority",
+      "meaning": "决策权",
+      "grammar": "it's crucial that... 是主语从句；to gain insight 是目的；regarding 后是并列的 how 从句。",
+      "listening": "先抓 it's crucial that，再听 get to know the people 和后面的 decision-making authority。"
+    },
+    {
+      "index": 54,
+      "start": 283.59,
+      "end": 284.05,
+      "text": "Great advice.",
+      "zh": "这个建议很好。",
+      "phrase": "Great advice",
+      "meaning": "很好的建议",
+      "grammar": "名词短语表达赞赏，相当于 That's great advice。",
+      "listening": "听到 great advice 表示女士的建议被接受。"
+    },
+    {
+      "index": 55,
+      "start": 284.55,
+      "end": 284.85,
+      "text": "Thanks.",
+      "zh": "谢谢。",
+      "phrase": "Thanks",
+      "meaning": "谢谢",
+      "grammar": "简短的感谢表达。",
+      "listening": "听到 thanks 表示对话即将结束。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 12,
+      "prompt": "What advice does the man want to get from the woman?",
+      "answer": "D",
+      "listen": "听清男士开场求助的总目标，后面的具体建议各自只覆盖一部分。",
+      "evidence": [
+        33
+      ],
+      "clip": [
+        186.72,
+        192.27
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "How to fit into the bigger picture.",
+          "zh": "如何融入更大的整体。",
+          "reason": "了解个人角色如何融入全局是女士后来谈了解业务时提到的目标，不是男士最初求助的完整范围。",
+          "tag": "以偏概全",
+          "refs": [
+            46,
+            49
+          ]
+        },
+        {
+          "key": "B",
+          "text": "How to get on with colleagues.",
+          "zh": "如何与同事相处。",
+          "reason": "男士提到需要与同事合作，但并未展开问如何相处，且题目问的是他开口求助的总目标。",
+          "tag": "以偏概全",
+          "refs": [
+            37
+          ]
+        },
+        {
+          "key": "C",
+          "text": "How to create a solid first impression.",
+          "zh": "如何树立良好的第一印象。",
+          "reason": "这是女士第一条具体建议，男士在此之前问的是更宽泛的新工作成功。",
+          "tag": "以偏概全",
+          "refs": [
+            35
+          ]
+        },
+        {
+          "key": "D",
+          "text": "How to succeed in a new job.",
+          "zh": "如何在新工作中取得成功。",
+          "reason": "开头 Can you give me advice about being successful at a new job，紧接着 I start mine next week 点明新工作。D 用 succeed 同义替换。",
+          "tag": "同义替换",
+          "refs": [
+            32,
+            33
+          ]
+        }
+      ],
+      "promptZh": "男士想从女士那里得到哪方面的建议？",
+      "marks": [
+        {
+          "index": 32,
+          "role": "support",
+          "option": "D",
+          "quote": "being successful at a new job",
+          "reason": "男士开场的求助对象，对应答案中的 succeed in a new job。"
+        },
+        {
+          "index": 33,
+          "role": "answer",
+          "option": "D",
+          "quote": "I start mine next week",
+          "reason": "mine 指代前句的 new job，说明他针对的是新工作。"
+        },
+        {
+          "index": 35,
+          "role": "trap",
+          "option": "C",
+          "quote": "create a solid first impression",
+          "reason": "这是女士后面的具体建议，不是男士最开始求助的总目标。"
+        },
+        {
+          "index": 37,
+          "role": "trap",
+          "option": "B",
+          "quote": "collaborate with my coworkers",
+          "reason": "男士谈到同事合作，但题目问的是求助总目标。"
+        },
+        {
+          "index": 46,
+          "role": "trap",
+          "option": "A",
+          "quote": "see the big picture",
+          "reason": "这是女士后续建议了解业务时提到的目的，不是开场问题。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问男士想从女士那里得到哪方面的建议，要把开场的前两轮连起来听。第一句先出现 advice about being successful at a new job，这是总目标；紧接着 I start mine next week，说明他下周开始做这份新工作。后面的 solid first impression、collaborate with coworkers、role 等都是一条条具体建议或展开，不能覆盖最初的问题。因此听到开头的 being successful at a new job 和 next week，选 D。",
+          "refs": [
+            32,
+            33
+          ]
+        }
+      ],
+      "strategy": "开局两轮提供男士的求助目标：先问 advice about being successful at a new job，再说自己下周开始。遇到这种主题题，听到开头总问题就要把范围锁定为“新工作成功”，后面听到的具体建议都不选作开场目标。",
+      "pairs": [
+        {
+          "index": 32,
+          "phrase": "being successful at a new job",
+          "equivalent": "succeed in a new job",
+          "note": "同义改写：being successful 对应 succeed。"
+        },
+        {
+          "index": 33,
+          "phrase": "I start mine",
+          "equivalent": "a new job",
+          "note": "mine 回指上一句的 a new job，确认新工作背景。"
+        }
+      ]
+    },
+    {
+      "number": 13,
+      "prompt": "What does the woman say is the most important thing for the man to do at first?",
+      "answer": "D",
+      "listen": "女士明确排列了优先级，留意“最重要”和“刚开始”共同指向的动作。",
+      "evidence": [
+        39
+      ],
+      "clip": [
+        211.52,
+        224.09
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Get familiar with all the details of his job description.",
+          "zh": "熟悉工作说明中的所有细节。",
+          "reason": "女士说工作内容不限于岗位说明，仅熟悉说明书不能抓住角色核心。",
+          "tag": "以偏概全",
+          "refs": [
+            41
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Learn about the relations within the organization.",
+          "zh": "了解组织内部的关系。",
+          "reason": "原文是考虑自己的工作如何与他人相关，不是去了解组织内部人际关系网。",
+          "tag": "对象扩大",
+          "refs": [
+            42
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Recognize his own limitations and weaknesses.",
+          "zh": "认识到自己的局限和弱点。",
+          "reason": "对话没有提到让男士盘点个人不足。",
+          "tag": "原文未提",
+          "refs": []
+        },
+        {
+          "key": "D",
+          "text": "Understand his role from various perspectives.",
+          "zh": "从不同角度理解自己的角色。",
+          "reason": "女士在 most important thing ... at first 后明确说出 from multiple perspectives；D 用 various perspectives 同义替换。",
+          "tag": "同义替换",
+          "refs": [
+            39
+          ]
+        }
+      ],
+      "promptZh": "女士说男士一开始最应该做的是哪件事？",
+      "marks": [
+        {
+          "index": 39,
+          "role": "answer",
+          "option": "D",
+          "quote": "understand your role from multiple perspectives",
+          "reason": "多个角度对照选项 various perspectives。"
+        },
+        {
+          "index": 38,
+          "role": "trap",
+          "option": "A",
+          "quote": "understand your role thoroughly",
+          "reason": "这里有 understand role，但只是 also important，且 thorough 不等于 job description details。"
+        },
+        {
+          "index": 41,
+          "role": "trap",
+          "option": "A",
+          "quote": "not just limited to your job description",
+          "reason": "说明只看岗位说明不够，A 的细节类答案不完整。"
+        },
+        {
+          "index": 42,
+          "role": "trap",
+          "option": "B",
+          "quote": "how your work relates to other people within the organization",
+          "reason": "原文是考虑工作如何与他人相关，不是了解组织内部关系网。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "女士先说的 understand your role thoroughly 只是 also important，不要急着选 A。接下来听到 The most important thing for you to do at first，这是最高级和 at first 的定级信号，真正要等的动作在后面。跟住 is to understand your role from multiple perspectives，这里的 multiple perspectives 对应 D 的 various perspectives，所以选 D。",
+          "refs": [
+            38,
+            39
+          ]
+        }
+      ],
+      "strategy": "女士连续给建议时，听到 The most important thing ... at first 就是排序信号，答案集中在 is 后面的不定式短语。先排除 also important 的次要内容，再听清 understand 的宾语。",
+      "pairs": [
+        {
+          "index": 39,
+          "phrase": "The most important thing for you to do at first",
+          "equivalent": "the most important thing for the man to do at first",
+          "note": "题干把 you 改为 man，其余原词复现。"
+        },
+        {
+          "index": 39,
+          "phrase": "understand your role from multiple perspectives",
+          "equivalent": "Understand his role from various perspectives",
+          "note": "his/your 换指，multiple 对应 various。"
+        }
+      ]
+    },
+    {
+      "number": 14,
+      "prompt": "What does the man say he is feeling a bit uneasy about?",
+      "answer": "B",
+      "listen": "题目问男士担心什么，留心他表达 uneasy 时紧接着提到哪件事。",
+      "evidence": [
+        51
+      ],
+      "clip": [
+        267.3,
+        271.69
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Learning history.",
+          "zh": "学习历史。",
+          "reason": "公司历史是男士猜测了解业务时举的例子，不是他说自己担心的事。",
+          "tag": "张冠李戴",
+          "refs": [
+            47
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Meeting his boss.",
+          "zh": "与老板见面。",
+          "reason": "男士明确说 about meeting my boss，about 后就是 uneasy 的对象。",
+          "tag": "原词复现",
+          "refs": [
+            51
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Creating reports for other departments to use.",
+          "zh": "为其他部门使用而制作报告。",
+          "reason": "报告被使用是他说明跨部门联系的例子，并未表达焦虑。",
+          "tag": "张冠李戴",
+          "refs": [
+            44
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Leaving his coworkers in the present company.",
+          "zh": "离开现在公司的同事。",
+          "reason": "男士只谈到需要与同事合作，并没有说舍不得或离开原来同事。",
+          "tag": "原文未提",
+          "refs": [
+            37
+          ]
+        }
+      ],
+      "promptZh": "男士说他对哪件事感到有点不安？",
+      "marks": [
+        {
+          "index": 51,
+          "role": "answer",
+          "option": "B",
+          "quote": "meeting my boss",
+          "reason": "about 后直接给出 uneasy 的对象。"
+        },
+        {
+          "index": 47,
+          "role": "trap",
+          "option": "A",
+          "quote": "knowing about the history of the company",
+          "reason": "公司历史是男士对了解业务做出的猜测，不是他说担心的事。"
+        },
+        {
+          "index": 44,
+          "role": "trap",
+          "option": "C",
+          "quote": "reports that I create at the end of the month",
+          "reason": "这是工作关联的实例，不是不安对象。"
+        },
+        {
+          "index": 37,
+          "role": "trap",
+          "option": "D",
+          "quote": "collaborate with my coworkers",
+          "reason": "男士只提到需要合作，没有说离开同事。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题目问男士对什么事感到 uneasy。听到 I'm feeling a bit uneasy about 后，直接把耳朵放在 about 后面的 meeting my boss，就能确定 B。history 和 reports 都只是前文在讨论了解业务和工作关联时举的例子，不是在说不安的对象；coworkers 也只出现于合作话题，没有“离开同事”的意思。",
+          "refs": [
+            37,
+            44,
+            47,
+            51
+          ]
+        }
+      ],
+      "strategy": "题干问 uneasy 的对象，定位 I'm feeling a bit uneasy about 后紧跟的动名词短语。听到 meeting my boss 即可锁定。前文的历史、报告都是其他内容，不能当作 anxiety。",
+      "pairs": [
+        {
+          "index": 51,
+          "phrase": "meeting my boss",
+          "equivalent": "Meeting his boss",
+          "note": "my 改为 his，人称指代一致。"
+        },
+        {
+          "index": 51,
+          "phrase": "feeling a bit uneasy",
+          "equivalent": "feeling a bit uneasy",
+          "note": "题干原词复现，直接定位。"
+        }
+      ]
+    },
+    {
+      "number": 15,
+      "prompt": "What does the woman suggest the man do to gain insight about the running of the business?",
+      "answer": "A",
+      "listen": "听清“认识谁”和“自己取得什么权力”的区别，注意动作的宾语。",
+      "evidence": [
+        53
+      ],
+      "clip": [
+        272.23,
+        282.89
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Get to know the decision-makers.",
+          "zh": "认识决策者。",
+          "reason": "女士建议 get to know the people who have decision-making authority；decision-makers 是对该短语的概括。",
+          "tag": "同义替换",
+          "refs": [
+            53
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Acquire decision-making authority.",
+          "zh": "获得决策权。",
+          "reason": "decision-making authority 属于他要认识的人，女士没有让他自己取得这一权力。",
+          "tag": "主体偷换",
+          "refs": [
+            53
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Promote its products and services.",
+          "zh": "推广其产品和服务。",
+          "reason": "原文是了解产品和服务的细节，没有提到推广，且这属于另一条关于了解业务的建议。",
+          "tag": "动作偷换",
+          "refs": [
+            48
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Observe its overall management.",
+          "zh": "观察其整体管理情况。",
+          "reason": "原文的具体做法是认识决策者，而不是泛泛观察整体管理；了解运营只是目的。",
+          "tag": "过度概括",
+          "refs": [
+            53
+          ]
+        }
+      ],
+      "promptZh": "女士建议男士怎样做来了解公司的运营方式？",
+      "marks": [
+        {
+          "index": 53,
+          "role": "answer",
+          "option": "A",
+          "quote": "get to know the people who have decision-making authority",
+          "reason": "认识的对象是有决策权的人，对应 A 的 decision-makers。"
+        },
+        {
+          "index": 53,
+          "role": "trap",
+          "option": "D",
+          "quote": "gain insight regarding how the business is run and decisions are made",
+          "reason": "这是目的，D 却把焦点换成泛泛观察整体管理。"
+        },
+        {
+          "index": 48,
+          "role": "trap",
+          "option": "C",
+          "quote": "knowing the details of the products and services",
+          "reason": "原文是了解产品和服务，不是推广。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "听到 it's crucial that you 时，注意女士给的是具体行动。真正要听的是 get to know the people who have decision-making authority，因为题目问的是 to gain insight about the running of the business 前面的做法。这里的 people who have decision-making authority 可以概括为 decision-makers，所以选 A。B 把 authority 挪到了男士身上，与原文不符。",
+          "refs": [
+            53
+          ]
+        }
+      ],
+      "strategy": "题干的 to gain insight about the running of the business 会在结尾句中复现，但问的是女士建议他做什么。关键要听 to gain insight 前面的 get to know the people who have decision-making authority，再对应到 decision-makers。注意不要只抓 authority。",
+      "pairs": [
+        {
+          "index": 53,
+          "phrase": "get to know the people who have decision-making authority",
+          "equivalent": "Get to know the decision-makers",
+          "note": "decision-makers 是对 people who have decision-making authority 的概括。"
+        },
+        {
+          "index": 53,
+          "phrase": "gain insight regarding how the business is run",
+          "equivalent": "gain insight about the running of the business",
+          "note": "regarding 换成 about，how the business is run 改写为 the running of the business。"
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "这段对话是男士入职前向女士请教如何在新工作中取得成功。女士先提醒他不要低估头几天，要留下良好的第一印象；接着给出最重要的一条建议：从多个角度理解自己的角色，因为工作不只看岗位说明，还会影响组织里的其他人。她随后解释要了解企业产品、服务及全局，弄清楚自己的角色如何融入其中。最后男士说对见老板感到不安，女士建议他去结识有决策权的人，才能理解公司如何运营、如何决策。",
+      "refs": [
+        32,
+        33,
+        35,
+        39,
+        41,
+        42,
+        48,
+        49,
+        51,
+        53
+      ]
+    }
+  ]
+}

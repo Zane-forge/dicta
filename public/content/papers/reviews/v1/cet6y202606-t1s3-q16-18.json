@@ -1,0 +1,554 @@
+{
+  "edition": "2026 年 6 月六级 · 第 1 套",
+  "sectionName": "Section C · Recording 1",
+  "titleEn": "Updated Seafood Advice for Pregnant Women",
+  "titleZh": "孕妇海鲜建议更新",
+  "summary": "这篇讲座讨论美国食药监局对孕妇及哺乳期女性海鲜摄入建议的更新。旧指南被批评含糊，导致许多孕妇干脆不吃鱼。新指南用图表把六十多种鱼分为三类，并给出具体份量，但批评者认为其与自身科学发现不一致。",
+  "structure": [
+    {
+      "label": "背景与旧指南问题",
+      "detail": "孕妇的焦虑和旧建议被批评含糊",
+      "start": 0,
+      "end": 3
+    },
+    {
+      "label": "数据证明问题",
+      "detail": "FDA 的数据显示孕妇吃鱼严重不足",
+      "start": 4,
+      "end": 7
+    },
+    {
+      "label": "新建议内容",
+      "detail": "本周更新分类表、份量建议和新增应避免鱼类",
+      "start": 8,
+      "end": 11
+    },
+    {
+      "label": "批评与新争议",
+      "detail": "批评者质疑建议依据，官方辩护，争议仍在",
+      "start": 12,
+      "end": 18
+    }
+  ],
+  "difficulty": "数字和百分比密集出现，如 21%、50%、75%、2 盎司、4 盎司，容易记混；同时需要区分 FDA 官方观点和批评者观点，并听清三类鱼的名称和不同主体。",
+  "id": "cet6y202606-t1s3-q16-18",
+  "groupId": "cet6y202606-t1-p3-q16-25",
+  "section": "t1s3",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/2026-06-1.json",
+  "title": "Recording 1 · Questions 16–18",
+  "audio": "cet6y202606/audio/cet6y202606-t1-p3.mp3",
+  "passageAudio": {
+    "start": 0,
+    "end": 242.71
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "start": 1.73,
+      "end": 12.11,
+      "text": "For many pregnant women, understanding what seafood is safe and healthy and what should be avoided because of mercury concerns comes with a lot of worrying.",
+      "zh": "对许多孕妇来说，要弄清哪些海鲜安全健康、哪些因汞担忧而应避免，常常伴随着大量焦虑。",
+      "phrase": "comes with",
+      "meaning": "意味着，伴随着",
+      "grammar": "主语是前面的 understanding what seafood is safe and healthy and what should be avoided because of mercury concerns，comes with 是谓语，a lot of worrying 是宾语。",
+      "listening": "先抓住 worrying，再回头确认让孕妇担忧的是分辨哪些海鲜安全、哪些应避免。"
+    },
+    {
+      "index": 1,
+      "start": 12.97,
+      "end": 21.65,
+      "text": "In part, that's because the federal government's advice on the matter, first issued in 2004, has long been criticized as vague.",
+      "zh": "部分原因在于，联邦政府关于此事的建议最早于 2004 年发布，长期以来一直被批评为含糊不清。",
+      "phrase": "criticized as",
+      "meaning": "被批评为",
+      "grammar": "that's because 引出原因；主语 advice 被插入成分 first issued in 2004 修饰；谓语 has long been criticized，as vague 是主语补足语。",
+      "listening": "听到 because 后，留意 advice 和 criticized as 后的 vague。"
+    },
+    {
+      "index": 2,
+      "start": 22.47,
+      "end": 33.21,
+      "text": "That guidance has included advice on how much seafood to eat, and which species pregnant and breastfeeding women should avoid over concerns about mercury contamination.",
+      "zh": "该指南包含了吃多少海鲜、以及孕妇和哺乳期女性因汞污染担忧而应避免哪些鱼类等建议。",
+      "phrase": "over concerns about",
+      "meaning": "出于对……的担忧",
+      "grammar": "guidance has included advice on 后接两个并列宾语：how much seafood to eat 和 which species pregnant and breastfeeding women should avoid；over concerns about mercury contamination 表示原因。",
+      "listening": "听 advice on 后的两部分：先 how much，再 which species；注意 which species 后跟 should avoid。"
+    },
+    {
+      "index": 3,
+      "start": 34.31,
+      "end": 43.65,
+      "text": "But critics say the government advisory has done more harm than good, scaring many pregnant and breastfeeding women away from eating seafood altogether.",
+      "zh": "但批评者表示，政府的这份建议弊大于利，吓得许多孕妇和哺乳期女性干脆完全不吃海鲜了。",
+      "phrase": "more harm than good",
+      "meaning": "弊大于利",
+      "grammar": "But 引出转折；critics say 后接宾语从句；scaring many pregnant and breastfeeding women away from eating seafood altogether 是现在分词作结果状语，说明造成的影响。",
+      "listening": "听到 But critics say 后，紧跟 more harm than good 和 scaring ... away from。"
+    },
+    {
+      "index": 4,
+      "start": 44.75,
+      "end": 45.83,
+      "text": "The problem is real.",
+      "zh": "这个问题确实存在。",
+      "phrase": "real",
+      "meaning": "真实的，确实存在的",
+      "grammar": "简单句，表语 real 说明问题不是虚构的。",
+      "listening": "听到 real 后准备听下文的数据论证。"
+    },
+    {
+      "index": 5,
+      "start": 46.51,
+      "end": 63.81,
+      "text": "According to a spokesman for the Food and Drug Administration, or FDA for short, the agency analyzed fish consumption data from more than 1,000 pregnant women in the US and found that 21 per cent of them ate no fish whatsoever in the previous month.",
+      "zh": "据美国食品药品监督管理局（简称 FDA）的一位发言人说，该机构分析了美国一千多名孕妇的吃鱼数据，发现在过去一个月里有 21% 的人完全没有吃鱼。",
+      "phrase": "no fish whatsoever",
+      "meaning": "一点鱼都没吃",
+      "grammar": "According to 引出信息来源；or FDA for short 是缩写说明；主句 the agency analyzed fish consumption data and found that...；more than 1,000 修饰 pregnant women；that 从句说明发现内容。",
+      "listening": "先抓数字 more than 1,000 和 21 per cent，注意 no fish whatsoever 的强调。"
+    },
+    {
+      "index": 6,
+      "start": 64.65,
+      "end": 70.03,
+      "text": "And those who did eat fish consumed far less than recommended by the dietary guidelines.",
+      "zh": "而那些确实吃鱼的人，其摄入量也远低于膳食指南的推荐量。",
+      "phrase": "far less than",
+      "meaning": "远低于",
+      "grammar": "those who did eat fish 是主语，did 起强调作用；consumed 与 less than recommended 比较；recommended by the dietary guidelines 作后置定语。",
+      "listening": "先听 those who did eat fish，确认是吃了鱼的人；再听 far less than 后面的 recommended。"
+    },
+    {
+      "index": 7,
+      "start": 70.91,
+      "end": 77.69,
+      "text": "Some 50 per cent ate less than two ounces a week and 75 per cent ate less than four ounces.",
+      "zh": "约 50% 的人每周吃不到 2 盎司，75% 的人每周吃不到 4 盎司。",
+      "phrase": "less than",
+      "meaning": "少于，不到",
+      "grammar": "并列句，两个百分比分别对应两个摄入量，都在说明远低于推荐；ounces 是单位，a week 是频率。",
+      "listening": "听清两个百分比与各自对应的盎司数，别把 50% 和 75% 弄混。"
+    },
+    {
+      "index": 8,
+      "start": 79.11,
+      "end": 92.11,
+      "text": "This week the FDA issued an update to the advice, listing more than sixty species in a chart that ranks fish as A Best Choice, Good Choice and Choices to Avoid.",
+      "zh": "本周 FDA 发布了建议更新，将六十多种鱼类列入一张图表，并划分为“最佳选择”“良好选择”和“应避免的选择”等级别。",
+      "phrase": "issued an update to",
+      "meaning": "对……发布更新",
+      "grammar": "This week 作时间状语，主语 FDA，谓语 issued；listing more than sixty species in a chart 是现在分词作伴随状语；that 引导定语从句修饰 chart；ranks fish as 后接三个类别，注意第一个类别前有 A。",
+      "listening": "听到 issued an update，接着记 more than sixty 和三个分类名称，注意第一个有 A。"
+    },
+    {
+      "index": 9,
+      "start": 93.31,
+      "end": 100.47,
+      "text": "The goal is to make it easier for mothers-to-be to feel confident about the type of seafood they include in their diets.",
+      "zh": "其目标是让准妈妈们更容易对自己饮食中所包含的海鲜种类感到有信心。",
+      "phrase": "mothers-to-be",
+      "meaning": "准妈妈",
+      "grammar": "主语 The goal，is to make... 不定式作表语；make it easier for sb to do sth 结构中，it 是形式宾语，真正宾语是 to feel confident；they include in their diets 是定语从句修饰 seafood。",
+      "listening": "抓住 goal 和 make it easier，确认目的是让准妈妈有信心。"
+    },
+    {
+      "index": 10,
+      "start": 101.55,
+      "end": 117.71,
+      "text": "The new advice recommends consumers choose a variety of fish to eat, and it comes with an easy-to-understand illustration of what an appropriate portion size should be—four ounces for an adult and two ounces for children aged four to seven.",
+      "zh": "新建议推荐消费者选择多种鱼类食用，并配有一幅易懂的图示，说明适当的份量应该是多少——成年人 4 盎司，4 至 7 岁的儿童 2 盎司。",
+      "phrase": "portion size",
+      "meaning": "份量大小",
+      "grammar": "recommend 后接省略 that 的宾语从句，谓语用 choose；and 连接另一句，comes with 表示附带；破折号后说明成人 4 盎司，4 至 7 岁儿童 2 盎司。",
+      "listening": "先听 recommends 后的 choose a variety of fish，再抓 4 盎司和 2 盎司分别对应谁。"
+    },
+    {
+      "index": 11,
+      "start": 118.95,
+      "end": 131.57,
+      "text": "And while expectant mothers have long been warned to stay away from shark and four other particular types of fish from the Gulf of Mexico, now there are three new species on the list of what to avoid.",
+      "zh": "而且，虽然准妈妈们长期以来一直被警告要远离鲨鱼和来自墨西哥湾的其他四种特定鱼类，但现在“应避免”清单上又增加了三种新的鱼类。",
+      "phrase": "stay away from",
+      "meaning": "远离，避开",
+      "grammar": "while 引导让步状语从句，have long been warned 是现在完成时被动，说明长期警告；主句 there are three new species；注意 shark and four other particular types of fish 表示原有五种。",
+      "listening": "先听 expectant mothers 和 stay away from，记住鲨鱼和四种墨西哥湾鱼；再听 now 后的 three new species，注意是新增。"
+    },
+    {
+      "index": 12,
+      "start": 132.67,
+      "end": 135.41,
+      "text": "But not everyone is thrilled with the new advice.",
+      "zh": "但并非所有人都对这项新建议感到兴奋/满意。",
+      "phrase": "thrilled with",
+      "meaning": "对……感到非常满意",
+      "grammar": "But 转折，not everyone 是部分否定；thrilled 作表语。",
+      "listening": "听到 But not everyone，准备听后面的态度词 thrilled。"
+    },
+    {
+      "index": 13,
+      "start": 135.41,
+      "end": 142.05,
+      "text": "Critics say the new advice doesn't always agree with the agency's own scientific findings.",
+      "zh": "批评者说，新建议并不总是与该机构自己的科学发现一致。",
+      "phrase": "agree with",
+      "meaning": "与……一致",
+      "grammar": "Critics say 后接宾语从句，从句主语 the new advice，否定 doesn't always agree with；the agency's own scientific findings 强调对比。",
+      "listening": "抓住 Critics say 和 doesn't always agree with，留意 the agency's own scientific findings。"
+    },
+    {
+      "index": 14,
+      "start": 143.19,
+      "end": 151.73,
+      "text": "While mercury is of great concern when people are talking about pregnant women and seafood, it's not the only factor contributing to anxiety.",
+      "zh": "虽然在人们谈论孕妇和海鲜时，汞是一个重大担忧，但它并不是导致焦虑的唯一因素。",
+      "phrase": "is of great concern",
+      "meaning": "引起极大担忧",
+      "grammar": "While 引导让步状语从句，mercury is of great concern；主句 it's not the only factor，contributing to anxiety 现在分词作后置定语修饰 factor。",
+      "listening": "先听 mercury is of great concern，再听 not the only factor。"
+    },
+    {
+      "index": 15,
+      "start": 152.97,
+      "end": 159.43,
+      "text": "The FDA maintains that its final consumption recommendations were based on thorough scientific analysis.",
+      "zh": "FDA 坚称，其最终的消费建议是基于全面的科学分析。",
+      "phrase": "maintains that",
+      "meaning": "坚称",
+      "grammar": "maintains 后接 that 从句；were based on 是被动结构；thorough scientific analysis 作介词宾语。",
+      "listening": "听到 maintains 后，留意 based on thorough scientific analysis。"
+    },
+    {
+      "index": 16,
+      "start": 159.43,
+      "end": 168.67,
+      "text": "Agency spokesman Cassell says the FDA believes their recommendations will increase confidence, not uncertainty.",
+      "zh": "机构发言人卡塞尔说，FDA 相信他们的建议会增加信心，而不是不确定性。",
+      "phrase": "increase confidence",
+      "meaning": "增加信心",
+      "grammar": "says 后接宾语从句，从句中 FDA believes 后接 another 从句；not uncertainty 与 confidence 形成对比。",
+      "listening": "抓住 will increase confidence，然后听 not 后面的 uncertainty。"
+    },
+    {
+      "index": 17,
+      "start": 168.67,
+      "end": 170.89,
+      "text": "But critics disagree.",
+      "zh": "但批评者不同意。",
+      "phrase": "disagree",
+      "meaning": "不同意",
+      "grammar": "简单句，But 表转折。",
+      "listening": "听到 But critics 后听 disagree，意味着后面会给出批评者的理由。"
+    },
+    {
+      "index": 18,
+      "start": 170.89,
+      "end": 179.33,
+      "text": "They think the FDA's advice is not based on the evidence in its own detailed report, and so it confuses everyone.",
+      "zh": "他们认为 FDA 的建议并未以其自己详尽报告中的证据为依据，因此让所有人都感到困惑。",
+      "phrase": "is not based on",
+      "meaning": "不是以……为依据",
+      "grammar": "think 后接宾语从句，and so 连接结果；its own detailed report 强调 FDA 的报告。",
+      "listening": "先听 not based on 后面的 evidence，再听 and so 后的 confuses everyone。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 16,
+      "prompt": "What does the speaker say about the federal government's advice on seafood safety?",
+      "answer": "A",
+      "listen": "四项都在评海鲜建议。听到批评时，同时记建议的版本、具体评价和实际后果。",
+      "evidence": [
+        1,
+        3
+      ],
+      "clip": [
+        1.66,
+        43.65
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "It has long been criticized as unclear.",
+          "zh": "建议被批评含糊",
+          "tag": "同义改写",
+          "reason": "vague 与 unclear 同义，原文 has long been criticized as vague 直接对应 A。",
+          "refs": [
+            1,
+            3
+          ]
+        },
+        {
+          "key": "B",
+          "text": "It has long been ignored by the public.",
+          "zh": "建议被公众忽视",
+          "tag": "无中生有",
+          "reason": "原文只提到建议受到批评，并未说公众长期忽视建议。",
+          "refs": []
+        },
+        {
+          "key": "C",
+          "text": "It has caused much panic among women.",
+          "zh": "引发女性恐慌",
+          "tag": "程度偏差",
+          "reason": "批评者说建议吓得孕妇不再吃海鲜，但并未说引起大范围恐慌，C 程度过强。",
+          "refs": [
+            3
+          ]
+        },
+        {
+          "key": "D",
+          "text": "It has resulted in different understandings.",
+          "zh": "造成不同理解",
+          "tag": "移花接木",
+          "reason": "confuses everyone 是批评者对新建议的评价，不是对联邦政府旧建议造成多种理解。",
+          "refs": [
+            18
+          ]
+        }
+      ],
+      "promptZh": "说话人对联邦政府关于海鲜安全的建议说了什么？",
+      "marks": [
+        {
+          "index": 1,
+          "role": "answer",
+          "option": "A",
+          "quote": "has long been criticized as vague",
+          "reason": "直接对应选项中的 criticized as unclear。"
+        },
+        {
+          "index": 3,
+          "role": "trap",
+          "option": "C",
+          "quote": "scaring many pregnant and breastfeeding women away from eating seafood altogether",
+          "reason": "批评者说吓跑孕妇，与选项 panic 的程度有差异。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问说话人如何评价联邦政府的海鲜安全建议。听到 In part 和 because 后，注意 has long been criticized as vague，vague 对应 A 的 unclear。接下来句 3 批评者进一步说建议弊大于利，吓得孕妇完全不吃海鲜，这是在说明 vague 的后果。不要因为 scared 就选 C，原文没有 panic。答案选 A。",
+          "refs": [
+            1,
+            3
+          ]
+        }
+      ],
+      "strategy": "题干问对联邦建议的评价。先听句 1 的 criticized as vague，再结合句 3 批评者对其后果的说明。A 是 vague 的同义改写，其余选项要么无依据，要么程度或主体不对。",
+      "pairs": [
+        {
+          "index": 1,
+          "phrase": "has long been criticized as vague",
+          "equivalent": "has long been criticized as unclear",
+          "note": "vague 与 unclear 同义改写，注意 criticized 的长期性。"
+        }
+      ]
+    },
+    {
+      "number": 17,
+      "prompt": "What did the Food and Drug Administration do this week?",
+      "answer": "C",
+      "listen": "先区分过去的警告、这周发布的动作和表格的分类。听到数字后把三个类别听完。",
+      "evidence": [
+        8
+      ],
+      "clip": [
+        70.84,
+        92.13
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "It warned consumers not to eat fish from the Gulf of Mexico.",
+          "zh": "警告别吃墨西哥湾的鱼",
+          "tag": "范围扩大",
+          "reason": "原文只提到准妈妈长期被警告避开鲨鱼和四种特定鱼，A 将对象扩成所有消费者，范围也变成整片海域的所有鱼。",
+          "refs": [
+            11
+          ]
+        },
+        {
+          "key": "B",
+          "text": "It called on expectant mothers to pay attention to food safety.",
+          "zh": "呼吁准妈妈注意食品安全",
+          "tag": "目的与动作混淆",
+          "reason": "帮助准妈妈更有把握地选海鲜是更新目的，FDA 这周的具体动作是发布更新。",
+          "refs": [
+            9
+          ]
+        },
+        {
+          "key": "C",
+          "text": "It issued an update to the advice on seafood consumption.",
+          "zh": "发布海鲜建议更新",
+          "tag": "原词复现",
+          "reason": "issued an update to the advice 与 C 的核心动作一致，是本周 FDA 的具体行动。",
+          "refs": [
+            8
+          ]
+        },
+        {
+          "key": "D",
+          "text": "It listed more than sixty species of fish as \"choices to avoid\".",
+          "zh": "把六十多种鱼列为应避免",
+          "tag": "以偏概全",
+          "reason": "六十多种是整张分类表的数量，只有其中一类属于 Choices to Avoid。",
+          "refs": [
+            8
+          ]
+        }
+      ],
+      "promptZh": "食药监局本周做了什么？",
+      "marks": [
+        {
+          "index": 8,
+          "role": "answer",
+          "option": "C",
+          "quote": "issued an update to the advice",
+          "reason": "本周 FDA 的核心动作，原词复现。"
+        },
+        {
+          "index": 8,
+          "role": "trap",
+          "option": "D",
+          "quote": "listing more than sixty species",
+          "reason": "六十多种是整张图表数量，并非都列为应避免。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问 FDA 这周做了什么。听到 This week 和 the FDA 后，紧跟 issued an update to the advice，直接对应 C。后面 listing 六十多种是更新中的图表分类，不是全部列进应避免清单；A 是长期警告，不是这周动作；B 是目的不是动作。答案选 C。",
+          "refs": [
+            8,
+            11
+          ]
+        }
+      ],
+      "strategy": "题干锁定时间状语 this week 和主体 FDA。听时先定位句 8 的 issued an update to the advice，再结合后文分类表理解更新内容。A 的时间不对，B 是目的，D 以偏概全。",
+      "pairs": [
+        {
+          "index": 8,
+          "phrase": "issued an update to the advice",
+          "equivalent": "issued an update to the advice",
+          "note": "原词复现，注意题干问 FDA 本周的动作。"
+        }
+      ]
+    },
+    {
+      "number": 18,
+      "prompt": "According to the speaker, what are people concerned about regarding pregnant women and seafood?",
+      "answer": "B",
+      "listen": "听哪些东西真正让人担心。看到汞要留意说话人是否把范围扩大。",
+      "evidence": [
+        14
+      ],
+      "clip": [
+        135.34,
+        151.75
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "The impact of the FDA's analysis.",
+          "zh": "FDA 分析的影响",
+          "tag": "对象偷换",
+          "reason": "FDA 确实分析了摄入数据，但录音并未把分析的影响列为公众担忧对象。",
+          "refs": [
+            5
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Multiple factors including mercury.",
+          "zh": "包括汞在内的多种因素",
+          "tag": "原文概括",
+          "reason": "not the only factor 对应 multiple factors，且前半句点出 mercury 是担忧因素之一。",
+          "refs": [
+            14
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Critics' conclusions.",
+          "zh": "批评者的结论",
+          "tag": "张冠李戴",
+          "reason": "批评者在质疑政策依据，他们的结论并未被列为大家担忧的对象。",
+          "refs": [
+            13,
+            18
+          ]
+        },
+        {
+          "key": "D",
+          "text": "The prices of seafood.",
+          "zh": "海鲜价格",
+          "tag": "无中生有",
+          "reason": "这段讨论的是摄入和健康风险，没有提到海鲜价格。",
+          "refs": []
+        }
+      ],
+      "promptZh": "根据说话人，关于孕妇和海鲜，人们担心的是什么？",
+      "marks": [
+        {
+          "index": 14,
+          "role": "answer",
+          "option": "B",
+          "quote": "not the only factor",
+          "reason": "暗示除汞外还有其他因素。"
+        },
+        {
+          "index": 14,
+          "role": "answer",
+          "option": "B",
+          "quote": "mercury is of great concern",
+          "reason": "明确汞是担忧因素之一。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问孕妇和海鲜方面人们担心什么。听到 While mercury is of great concern，先确认汞是担忧点；紧接着听到 it's not the only factor contributing to anxiety，说明还有别的因素。B 的 multiple factors including mercury 正好概括。答案选 B。",
+          "refs": [
+            14
+          ]
+        }
+      ],
+      "strategy": "题干问担忧因素。先听句 14 的前半句确认汞是担忧之一，重点在后半句 not the only factor，说明因素不止一个。B 准确对应这一逻辑。",
+      "pairs": [
+        {
+          "index": 14,
+          "phrase": "not the only factor",
+          "equivalent": "Multiple factors",
+          "note": "not the only factor 意味着还有别的因素，对应 multiple factors。"
+        },
+        {
+          "index": 14,
+          "phrase": "mercury is of great concern",
+          "equivalent": "including mercury",
+          "note": "汞是明确提到的担忧因素之一。"
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "这篇讲座围绕 FDA 更新孕妇海鲜建议展开。开头指出孕妇在选海鲜时很焦虑，旧指南因含糊长期被批评。FDA 的数据显示 21% 孕妇一个月内完全没吃鱼，吃的人摄入也远低于推荐。本周 FDA 发布更新，用图表把六十多种鱼分成三类，给出份量建议，并新增三种应避免鱼类。但批评者认为新建议与自身科学发现不一致，而且汞不是唯一担忧因素；FDA 则坚称建议基于全面科学分析，能增加信心而非不确定性。",
+      "refs": [
+        0,
+        1,
+        3,
+        5,
+        8,
+        10,
+        11,
+        13,
+        14,
+        15,
+        16,
+        18
+      ]
+    }
+  ]
+}

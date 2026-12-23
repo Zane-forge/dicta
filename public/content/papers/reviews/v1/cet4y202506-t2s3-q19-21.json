@@ -1,0 +1,523 @@
+{
+  "edition": "2025 年 6 月四级 · 第 2 套",
+  "sectionName": "Section C · Passage 2",
+  "titleEn": "Making Volunteering Part of the Job",
+  "titleZh": "让志愿服务成为工作的一部分",
+  "summary": "新年过后，志愿服务的热情下降，但调查显示多数美国人仍认可其价值。文章指出时间和工作安排冲突是主要障碍，建议公司将员工志愿服务纳入工作，并说明这对健康、生产力以及员工福祉的积极影响。",
+  "structure": [
+    {
+      "label": "建议开头",
+      "detail": "新年决心与立即开始的建议",
+      "start": 12,
+      "end": 13
+    },
+    {
+      "label": "意愿与现状脱节",
+      "detail": "假期后志愿下降与调查数据",
+      "start": 14,
+      "end": 15
+    },
+    {
+      "label": "障碍与公司方案",
+      "detail": "列出障碍并提出纳入工作",
+      "start": 16,
+      "end": 17
+    },
+    {
+      "label": "志愿服务的好处",
+      "detail": "健康与生产力证据",
+      "start": 18,
+      "end": 19
+    },
+    {
+      "label": "实施条件与员工反馈",
+      "detail": "组织参与、工作时间安排和调查结果",
+      "start": 20,
+      "end": 23
+    }
+  ],
+  "difficulty": "数字密集且对比强烈，26%与89%、75%分别对应不同调查维度，容易混淆；and与but转换是听题关键，需要在转折后迅速抓住公司方案和百分数后的具体内容。",
+  "id": "cet4y202506-t2s3-q19-21",
+  "groupId": "cet4y202506-t2-p3-q16-25",
+  "section": "t2s3",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/cet4-2025-06-2.json",
+  "title": "Passage 2 · Questions 19–21",
+  "audio": "cet4y202506/audio/cet4y202506-t2-p3.mp3",
+  "passageAudio": {
+    "start": 170.3,
+    "end": 350.93
+  },
+  "sentences": [
+    {
+      "index": 12,
+      "start": 171.19,
+      "end": 179.93,
+      "text": "The New Year has come and gone, and many may have already forgotten what they had resolved to do on January 1st.",
+      "zh": "新年已经来了又过去了，许多人可能已经忘了自己在1月1日决心要做的事。",
+      "phrase": "come and gone",
+      "meaning": "来了又走了，指时间很快过去",
+      "grammar": "what they had resolved to do 是宾语从句，resolved to do 表示决心做某事。",
+      "listening": "听到 come and gone 后，留意 what they had resolved to do，确认新年计划已经被遗忘。"
+    },
+    {
+      "index": 13,
+      "start": 179.93,
+      "end": 185.27,
+      "text": "But if that resolution was to volunteer more, now is the best time to start.",
+      "zh": "但如果那个决心是多做志愿服务，现在就是开始的最佳时机。",
+      "phrase": "volunteer more",
+      "meaning": "更多地参与志愿服务",
+      "grammar": "if 条件句，was 指过去的新年决心，now is the best time 表示现在的建议。",
+      "listening": "听到 But if 后，注意条件是什么。听到 volunteer more，后面 now is the best time 提示建议。"
+    },
+    {
+      "index": 14,
+      "start": 186.77,
+      "end": 196.57,
+      "text": "Volunteering can drop after the holiday season, and by February, some organizations lack the volunteers they had in surplus just a month ago.",
+      "zh": "假日季节过后，志愿服务人数会下降，到了二月，一些组织会缺少一个月前还过剩的志愿者。",
+      "phrase": "in surplus",
+      "meaning": "过剩，充足有余",
+      "grammar": "they had in surplus just a month ago 是定语从句修饰 volunteers，比较时间变化。",
+      "listening": "先听 drop after the holiday season，再听 by February 和 lack，确认时间线和短缺问题。"
+    },
+    {
+      "index": 15,
+      "start": 197.37,
+      "end": 206.63,
+      "text": "According to one survey, only 26% of Americans volunteered, despite reports that many Americans view volunteering as worthwhile.",
+      "zh": "一项调查显示，只有26%的美国人参加过志愿服务，尽管有报道称许多美国人认为志愿服务是值得的。",
+      "phrase": "view ... as",
+      "meaning": "把……看作",
+      "grammar": "despite 引导让步，前面 low percentage 与后面 positive view 形成反差。",
+      "listening": "听到 26% 时注意 only，接着听 despite 后的 view...as worthwhile，区分行为与态度。"
+    },
+    {
+      "index": 16,
+      "start": 206.63,
+      "end": 208.91,
+      "text": "Why such a disconnect?",
+      "zh": "为什么会有这样的脱节呢？",
+      "phrase": "disconnect",
+      "meaning": "脱节，不一致",
+      "grammar": "省略疑问句，完整是 Why is there such a disconnect? 用来引出下文原因。",
+      "listening": "听到 Why 和 disconnect，知道下面会解释原因。"
+    },
+    {
+      "index": 17,
+      "start": 209.83,
+      "end": 221.87,
+      "text": "Most people cite time and conflicting work schedules as major barriers, but employees and employers would actually benefit if companies made employee volunteering part of the job.",
+      "zh": "大多数人把时间和相互冲突的工作安排列为主要障碍，但如果公司把员工志愿服务作为工作的一部分，员工和雇主实际上都能受益。",
+      "phrase": "cite ... as",
+      "meaning": "把……引为，列举为",
+      "grammar": "but 表转折，前半讲障碍，后半提解决方案，if 条件句表示假设。",
+      "listening": "先听 Most people cite 后面的障碍内容，再听 but 后的转折。跟住 if 后面的 made employee volunteering part of the job。"
+    },
+    {
+      "index": 18,
+      "start": 222.67,
+      "end": 231.77,
+      "text": "Researchers have found donating our time and talent to others can lower blood pressure, boost happiness and improve mental and physical health.",
+      "zh": "研究人员发现，把时间和才能奉献给他人可以降低血压、提升幸福感，并改善身心健康。",
+      "phrase": "donate ... to",
+      "meaning": "把……捐献给",
+      "grammar": "主句 Researchers have found，宾语从句省略 that，donating 动名词短语作主语，三个并列的动词短语作谓语。",
+      "listening": "听到 Researchers have found 后，留意 donating our time and talent 到三个好处：lower, boost, improve。"
+    },
+    {
+      "index": 19,
+      "start": 231.77,
+      "end": 237.95,
+      "text": "Studies have also linked employee volunteer programs with more productive employees.",
+      "zh": "研究还将员工志愿服务项目与更高产的员工联系起来。",
+      "phrase": "link ... with",
+      "meaning": "将……与……联系起来",
+      "grammar": "have linked 现在完成时，主语 Studies，宾语 employee volunteer programs。",
+      "listening": "听到 Studies have also linked，注意对象 employee volunteer programs 和 more productive employees。"
+    },
+    {
+      "index": 20,
+      "start": 238.91,
+      "end": 247.47,
+      "text": "With so much emphasis on employee wellness these days, company volunteer programs could be the perfect 2025 resolution.",
+      "zh": "如今人们对员工健康如此重视，公司志愿服务项目可能成为完美的2025年新年决心。",
+      "phrase": "emphasis on",
+      "meaning": "对……的重视",
+      "grammar": "With 短语作状语，could be 表示可能性，resolution 指新年决心。",
+      "listening": "听到 With so much emphasis，理解背景。后面 could be the perfect 2025 resolution 是建议。"
+    },
+    {
+      "index": 21,
+      "start": 248.59,
+      "end": 255.67,
+      "text": "But for volunteering to benefit employees and the workplace, the entire organization needs to be involved.",
+      "zh": "但要让志愿服务惠及员工和工作场所，整个组织都需要参与进来。",
+      "phrase": "for ... to benefit",
+      "meaning": "为了让……受益",
+      "grammar": "for 引导目的状语，主句 the entire organization needs to be involved 提出条件。",
+      "listening": "听到 But for 后，注意目的。听完 needs to be involved，确认参与范围是整个组织。"
+    },
+    {
+      "index": 22,
+      "start": 255.67,
+      "end": 266.49,
+      "text": "By allowing employees to donate their time during work hours, the workplace becomes an outlet for personal fulfillment without affecting personal time.",
+      "zh": "通过允许员工在工作时间奉献时间，工作场所成为个人实现的出口，同时不影响个人时间。",
+      "phrase": "an outlet for",
+      "meaning": "……的出口，宣泄途径",
+      "grammar": "By 引导方式状语，主句 the workplace becomes...，without 短语表示伴随情况。",
+      "listening": "先听 By allowing... during work hours，再听主句 an outlet for personal fulfillment，最后听 without affecting personal time。"
+    },
+    {
+      "index": 23,
+      "start": 267.23,
+      "end": 281.61,
+      "text": "In one survey, 89% of employees perceived companies that sponsored volunteer activities as creating a better working environment, and 75% said volunteering was critical to their well-being.",
+      "zh": "一项调查中，89%的员工认为赞助志愿活动的公司创造了更好的工作环境，75%的人说志愿服务对他们的幸福感至关重要。",
+      "phrase": "perceive ... as",
+      "meaning": "把……视为",
+      "grammar": "并列两个百分比数据，89% 与 better working environment 对应，75% 与 well-being 对应。",
+      "listening": "听两个百分数 89% 和 75%，分别对应 perceived...better working environment 和 said...critical to their well-being。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 19,
+      "prompt": "What do many Americans think of volunteering?",
+      "answer": "C",
+      "listen": "把实际参加志愿活动的比例和受访者对活动价值的评价分开。",
+      "evidence": [
+        15
+      ],
+      "clip": [
+        186.7,
+        206.73
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Stressful.",
+          "zh": "有压力的。",
+          "reason": "工作安排造成困难，和人们认为活动本身有压力是两件事。",
+          "tag": "偷换概念",
+          "refs": [
+            17
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Burdensome.",
+          "zh": "繁重的。",
+          "reason": "时间不足是参与障碍，未被作为对活动价值的评价。",
+          "tag": "偷换概念",
+          "refs": [
+            17
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Worthwhile.",
+          "zh": "值得的。",
+          "reason": "参加的人只有约四分之一，但许多人仍认为做志愿服务值得，题目问的是这种看法。",
+          "tag": "原文概括",
+          "refs": [
+            15
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Energy-boosting.",
+          "zh": "提升精力的。",
+          "reason": "他们说的是志愿服务有价值，没有将其形容为提神。",
+          "tag": "过度推断",
+          "refs": [
+            18
+          ]
+        }
+      ],
+      "promptZh": "许多美国人对志愿服务有什么看法？",
+      "marks": [
+        {
+          "index": 15,
+          "role": "answer",
+          "option": "C",
+          "quote": "many Americans view volunteering as worthwhile",
+          "reason": "直接说明许多美国人对志愿服务的看法是值得的。"
+        },
+        {
+          "index": 17,
+          "role": "trap",
+          "option": "A",
+          "quote": "conflicting work schedules",
+          "reason": "工作安排冲突可能被误认为是压力，但原文只说它是障碍。"
+        },
+        {
+          "index": 17,
+          "role": "trap",
+          "option": "B",
+          "quote": "time",
+          "reason": "时间不足可能被误解为负担，但原文只是列举障碍。"
+        },
+        {
+          "index": 18,
+          "role": "trap",
+          "option": "D",
+          "quote": "boost happiness",
+          "reason": "提升幸福感不等于提升精力，不能对应 Energy-boosting。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问许多美国人对志愿服务的看法。先听到 only 26% of Americans volunteered，这是实际参与人数，不是态度；接着 despite reports that many Americans view volunteering as worthwhile，view...as worthwhile 就是态度，对应 C 的 Worthwhile。A、B 把时间冲突等障碍误当评价，D 的 Energy-boosting 是把后面 boost happiness 张冠李戴。",
+          "refs": [
+            15,
+            17,
+            18
+          ]
+        }
+      ],
+      "strategy": "定位 survey 和 despite 前后对比。先抓 only 26% 的实际行为，再听 view volunteering as worthwhile 的态度评价。注意 despite 是转折，后面才是题目问的看法。",
+      "pairs": [
+        {
+          "phrase": "view volunteering as worthwhile",
+          "equivalent": "Worthwhile",
+          "note": "原文的 view...as worthwhile 直接对应选项中的 Worthwhile，并回应题干中的 think of。",
+          "index": 15
+        }
+      ]
+    },
+    {
+      "number": 20,
+      "prompt": "How could companies ensure both employees and employers benefit from volunteering?",
+      "answer": "D",
+      "listen": "工作时间冲突是背景，留心转折后公司可以怎样安排志愿活动。",
+      "evidence": [
+        17
+      ],
+      "clip": [
+        206.56,
+        221.97
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "By linking it with employees' salary.",
+          "zh": "将其与员工的薪水挂钩。",
+          "reason": "公司方案涉及岗位安排，没有把志愿活动和薪资挂钩。",
+          "tag": "原文未提",
+          "refs": []
+        },
+        {
+          "key": "B",
+          "text": "By taking it as the New Year resolution.",
+          "zh": "将其作为新年决心。",
+          "reason": "新年计划与题目所问的公司措施无关。",
+          "tag": "答非所问",
+          "refs": [
+            20
+          ]
+        },
+        {
+          "key": "C",
+          "text": "By improving work schedules.",
+          "zh": "改善工作日程安排。",
+          "reason": "时间冲突是参与障碍，选项没有给出文中那项具体解决办法。",
+          "tag": "未及要点",
+          "refs": [
+            17
+          ]
+        },
+        {
+          "key": "D",
+          "text": "By making it part of the job.",
+          "zh": "使其成为工作的一部分。",
+          "reason": "说话人建议把员工志愿服务纳入工作本身，并说明这样员工和雇主都能获益。",
+          "tag": "原词复现",
+          "refs": [
+            17
+          ]
+        }
+      ],
+      "promptZh": "公司怎样才能确保员工和雇主都能从志愿服务中受益？",
+      "marks": [
+        {
+          "index": 17,
+          "role": "answer",
+          "option": "D",
+          "quote": "made employee volunteering part of the job",
+          "reason": "公司把志愿服务作为工作的一部分，直接对应答案。"
+        },
+        {
+          "index": 17,
+          "role": "trap",
+          "option": "C",
+          "quote": "conflicting work schedules",
+          "reason": "改善日程安排只是针对障碍，不是文中的具体方案。"
+        },
+        {
+          "index": 20,
+          "role": "trap",
+          "option": "B",
+          "quote": "company volunteer programs could be the perfect 2025 resolution",
+          "reason": "新年决心是另一处建议，与题目所问的公司措施无关。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问公司如何让双方都受益。开头 Most people cite... 说的是障碍，听到 but 后要集中注意力：employees and employers would actually benefit if companies made employee volunteering part of the job。if 后的做法就是答案 D。A 的薪资原文没提，B 的 New Year resolution 是另一处建议，C 的改善工作日程只是针对障碍。",
+          "refs": [
+            17,
+            20
+          ]
+        }
+      ],
+      "strategy": "定位 but 后的 if 条件句。先听前半部分的障碍，不要停在 improving schedules 上；转折后 companies made employee volunteering part of the job 才是实现双方受益的具体手段。",
+      "pairs": [
+        {
+          "phrase": "employees and employers would actually benefit",
+          "equivalent": "both employees and employers benefit",
+          "note": "题干中的 both...benefit 是原文主语的改写。",
+          "index": 17
+        },
+        {
+          "phrase": "made employee volunteering part of the job",
+          "equivalent": "making it part of the job",
+          "note": "选项用 making 和 it 代替了 made employee volunteering，但结构相同。",
+          "index": 17
+        }
+      ]
+    },
+    {
+      "number": 21,
+      "prompt": "What did 75% of employees say about volunteering in a survey?",
+      "answer": "A",
+      "listen": "连续两个百分数要分别记下，听清75%后面紧跟的是哪种收益。",
+      "evidence": [
+        23
+      ],
+      "clip": [
+        255.6,
+        281.71
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "It was very important to their well-being.",
+          "zh": "它对他们的幸福感非常重要。",
+          "reason": "75%的员工认为志愿活动对自身福祉至关重要，选项把这种重要性转述出来。",
+          "tag": "同义转述",
+          "refs": [
+            23
+          ]
+        },
+        {
+          "key": "B",
+          "text": "It had taken little of their spare time.",
+          "zh": "它几乎没有占用他们的业余时间。",
+          "reason": "时间是参与障碍，这个百分比没有在统计空闲时间。",
+          "tag": "原文未提",
+          "refs": [
+            22
+          ]
+        },
+        {
+          "key": "C",
+          "text": "It was an outlet for their personal fulfillment.",
+          "zh": "它是他们实现个人价值的途径。",
+          "reason": "这里说的是整体福祉，选项另添了实现个人价值的特定途径。",
+          "tag": "偷换概念",
+          "refs": [
+            22
+          ]
+        },
+        {
+          "key": "D",
+          "text": "It helped improve their working environment.",
+          "zh": "它有助于改善他们的工作环境。",
+          "reason": "更好的工作环境对应前面的89%。",
+          "tag": "张冠李戴",
+          "refs": [
+            23
+          ]
+        }
+      ],
+      "promptZh": "在一项调查中，75%的员工对志愿服务说了什么？",
+      "marks": [
+        {
+          "index": 23,
+          "role": "answer",
+          "option": "A",
+          "quote": "75% said volunteering was critical to their well-being",
+          "reason": "75% 的员工认为志愿服务对福祉至关重要，对应选项 A。"
+        },
+        {
+          "index": 23,
+          "role": "trap",
+          "option": "D",
+          "quote": "89% of employees perceived companies that sponsored volunteer activities as creating a better working environment",
+          "reason": "这是 89% 的员工对工作环境的看法，不是 75% 的内容。"
+        },
+        {
+          "index": 22,
+          "role": "trap",
+          "option": "B",
+          "quote": "without affecting personal time",
+          "reason": "不占个人时间不等于占很少空闲时间，且不是 75% 员工的评价。"
+        },
+        {
+          "index": 22,
+          "role": "trap",
+          "option": "C",
+          "quote": "an outlet for personal fulfillment",
+          "reason": "这是工作场所的定位，不是员工对志愿服务的表述。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干锁定 75% 这个百分比。结尾句先出现 89%... better working environment，这是 D 的干扰来源；随后 75% said volunteering was critical to their well-being，critical 对应 very important，well-being 对应选项 A 的 well-being。B 的 spare time 来自 without affecting personal time，C 的 outlet 是工作场所的角色，都不属于 75% 员工的话。",
+          "refs": [
+            22,
+            23
+          ]
+        }
+      ],
+      "strategy": "锁定结尾句两个百分数：89% 对应 working environment，75% 对应 well-being。注意百分比后紧跟的动词和名词，不要混淆。",
+      "pairs": [
+        {
+          "phrase": "75% said volunteering was critical to their well-being",
+          "equivalent": "75% of employees say about volunteering",
+          "note": "题干中的 75% of employees 对应原文 75%，say about volunteering 对应 said。",
+          "index": 23
+        },
+        {
+          "phrase": "critical to their well-being",
+          "equivalent": "very important to their well-being",
+          "note": "critical 与 very important 同义，well-being 原词复现。",
+          "index": 23
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "这篇短文讨论如何把志愿服务从新年决心转化为可持续行动。开头先说很多人已经忘了新年计划，如果计划是多做志愿，现在正是开始的时候。接着指出假期后志愿服务人数下降，但调查显示多数美国人仍认为志愿服务值得，说明意愿和行动存在脱节。人们以时间和工作冲突为障碍，作者建议公司将员工志愿服务纳入工作，这样双方都受益。研究还显示志愿服务对健康和生产力的好处。最后强调需要整个组织参与，并引用调查说明员工对这类项目态度积极。",
+      "refs": [
+        12,
+        13,
+        14,
+        15,
+        17,
+        18,
+        20,
+        21,
+        22,
+        23
+      ]
+    }
+  ]
+}

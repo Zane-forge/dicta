@@ -1,0 +1,525 @@
+{
+  "edition": "2026 年 6 月四级 · 第 2 套",
+  "sectionName": "Section C · Passage 1",
+  "titleEn": "The Narrowing Wage Gap for Job Switchers",
+  "titleZh": "跳槽者与留任者的工资差距正在收窄",
+  "summary": "这篇短文讲的是美国劳动力市场上跳槽者与留任者之间工资涨幅差距的变化。开头指出差距正在收窄，随后用亚特兰大联储的数据说明去年七月差距曾达到峰值，此后逐步下降。中间对比了过去通常只差一个百分点，而七月扩大到 2.6 个百分点。现在所有人的工资增长都在放缓，当前跳槽者平均涨 7.3%，留任者涨 5.4%。最后推断劳动力市场很可能正在降温。",
+  "structure": [
+    {
+      "label": "现状与判断",
+      "detail": "总述跳槽加薪差距收窄",
+      "start": 0,
+      "end": 2
+    },
+    {
+      "label": "数据回溯",
+      "detail": "亚特兰大联储数据显示跳槽者加薪曾达高点后回落",
+      "start": 3,
+      "end": 5
+    },
+    {
+      "label": "历史与当前对比",
+      "detail": "过去差距小，七月扩大，现在普遍放缓",
+      "start": 6,
+      "end": 10
+    },
+    {
+      "label": "市场解读",
+      "detail": "用工需求见顶，劳动力市场可能降温，收入占比下降",
+      "start": 11,
+      "end": 13
+    }
+  ],
+  "difficulty": "数字和百分比多，容易把增幅与差距混淆；需要区分过去与现在的时态信号（but now, since then），并抓住 likely 表示的推测语气。",
+  "id": "cet4y202606-t2s3-q16-18",
+  "groupId": "cet4y202606-t2-p3-q16-25",
+  "section": "t2s3",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/cet4-2026-06-2.json",
+  "title": "Passage 1 · Questions 16–18",
+  "audio": "cet4y202606/audio/cet4y202606-t2-p3.mp3",
+  "passageAudio": {
+    "start": 0,
+    "end": 188.02
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "start": 2.41,
+      "end": 6.44,
+      "text": "If U.S. workers want to switch jobs, they'd better do it now.",
+      "zh": "如果美国工人想换工作，最好现在就行动。",
+      "phrase": "switch jobs",
+      "meaning": "换工作",
+      "grammar": "If 引导条件句，they'd better 是 had better 的缩写，表示建议。do it 指代 switch jobs。",
+      "listening": "听到 if 开头，留意 they'd better，强调换工作的时机是现在。"
+    },
+    {
+      "index": 1,
+      "start": 6.44,
+      "end": 13.28,
+      "text": "Last year, job switchers earned far higher wage increases than those staying in their jobs.",
+      "zh": "去年，跳槽者获得的加薪幅度远高于留在原岗位的人。",
+      "phrase": "job switchers",
+      "meaning": "跳槽者",
+      "grammar": "far higher ... than 表示比较。those staying 是 those who stayed 的省略，指留任者。",
+      "listening": "抓住 far higher 和 than，对比跳槽者与留任者。"
+    },
+    {
+      "index": 2,
+      "start": 13.42,
+      "end": 15.46,
+      "text": "But the gap is now closing.",
+      "zh": "但这一差距正在收窄。",
+      "phrase": "closing",
+      "meaning": "收窄，缩小",
+      "grammar": "句子简短。But 表示转折，now 强调当前，closing 表示正在进行的变化。",
+      "listening": "听到 But 后，跟住 the gap 和 closing，确认差距在缩小。"
+    },
+    {
+      "index": 3,
+      "start": 16.54,
+      "end": 32.26,
+      "text": "A three-month moving average of annual wage increases from the Atlanta Federal Reserve Bank's Wage Tracker shows that U.S. job switchers got the highest wage increase last July, when the measure touched 8.5%.",
+      "zh": "亚特兰大联邦储备银行工资追踪器的三个月移动平均年度工资增幅数据显示，美国跳槽者在去年七月获得了最高的加薪幅度，当时该指标达到 8.5%。",
+      "phrase": "moving average",
+      "meaning": "移动平均",
+      "grammar": "主语很长，中心词是 moving average。shows 后接 that 从句，when 引导时间定语从句修饰 last July。",
+      "listening": "先抓 the highest wage increase 和 last July，再听数字 8.5% 对应的是最高点。"
+    },
+    {
+      "index": 4,
+      "start": 33.46,
+      "end": 40.08,
+      "text": "Since then, it has gone up and down, and has been going steadily down since November.",
+      "zh": "自那以后，该指标时升时降，并且自十一月以来持续稳步下降。",
+      "phrase": "steadily down",
+      "meaning": "稳步下降",
+      "grammar": "since then 指从七月以后。has gone 和 has been going 都是现在完成时，表示从过去持续到现在。and 连接两个并列谓语。",
+      "listening": "注意 since November 和 steadily down，表明近期趋势是下降。"
+    },
+    {
+      "index": 5,
+      "start": 41.22,
+      "end": 47.52,
+      "text": "The gap in wage gains between people who switched jobs and those who stayed in their jobs is now closing.",
+      "zh": "跳槽者和留任者之间工资涨幅的差距目前正在收窄。",
+      "phrase": "wage gains",
+      "meaning": "工资涨幅",
+      "grammar": "主语核心是 the gap，in wage gains 说明差距类型。between ... and ... 限定比较的两组人。is closing 是现在进行时表变化。",
+      "listening": "再次听到 gap 和 closing，和前面一句呼应，强化当前收窄趋势。"
+    },
+    {
+      "index": 6,
+      "start": 48.64,
+      "end": 55.58,
+      "text": "On average, people who changed jobs have almost always gotten better pay raises than those who stayed.",
+      "zh": "平均来看，换工作的人几乎总是比留任者获得更高的加薪。",
+      "phrase": "on average",
+      "meaning": "平均来看",
+      "grammar": "On average 开头，主句 people who changed jobs have almost always gotten better pay raises than those who stayed。have gotten 现在完成时表示历史规律。",
+      "listening": "听到 almost always，表示这是一个长期现象。"
+    },
+    {
+      "index": 7,
+      "start": 56.68,
+      "end": 61.02,
+      "text": "But in the past, the difference was usually around one percentage point.",
+      "zh": "但过去，这一差距通常在一个百分点左右。",
+      "phrase": "percentage point",
+      "meaning": "百分点",
+      "grammar": "But 转折，in the past 过去。was 表示过去的状态。around 表示大约。",
+      "listening": "抓住 one percentage point，表示过去差距不大。"
+    },
+    {
+      "index": 8,
+      "start": 62.66,
+      "end": 66.76,
+      "text": "In July though, the gap widened to 2.6 percentage points.",
+      "zh": "不过，到了七月，差距扩大到 2.6 个百分点。",
+      "phrase": "widened",
+      "meaning": "扩大",
+      "grammar": "In July though 作插入语，though 表示然而。主语 the gap，谓语 widened to 表示扩大后的数值。",
+      "listening": "听到 widened to 和 2.6 percentage points，注意这是七月的峰值，不是当前。"
+    },
+    {
+      "index": 9,
+      "start": 68.02,
+      "end": 75.76,
+      "text": "But now wage growth is slowing down for everyone, and job switchers are getting smaller wage bumps in their new jobs.",
+      "zh": "但现在所有人的工资增长都在放缓，跳槽者在新工作中得到的加薪幅度也更小。",
+      "phrase": "slowing down",
+      "meaning": "放缓",
+      "grammar": "now 点明当前。wage growth is slowing down 是进行时。for everyone 表示范围。并列句补充说明跳槽者的新工资涨幅变小。",
+      "listening": "听到 now 和 slowing down，并注意 for everyone，说明是普遍现象。"
+    },
+    {
+      "index": 10,
+      "start": 76.72,
+      "end": 87.34,
+      "text": "At the moment, those who change jobs get an average 7.3% raise every year, while those who stay get a 5.4% raise.",
+      "zh": "目前，换工作的人平均每年加薪 7.3%，而留任者加薪 5.4%。",
+      "phrase": "at the moment",
+      "meaning": "目前，此刻",
+      "grammar": "while 表示对比，连接两个并列分句。get 表示获得，两个百分比分别对应两组人。",
+      "listening": "区分两个百分比：7.3% 属于跳槽者，5.4% 属于留任者。"
+    },
+    {
+      "index": 11,
+      "start": 87.34,
+      "end": 93.94,
+      "text": "That suggests the demand for workers has reached, or is at least nearing, its peak.",
+      "zh": "这表明对劳动力的需求已达到或至少接近峰值。",
+      "phrase": "nearing its peak",
+      "meaning": "接近峰值",
+      "grammar": "That 指代上一句的工资差距数据。suggests 后接宾语从句，has reached 和 is nearing 用 or 连接。",
+      "listening": "听到 suggests 和 demand for workers，再听 reached 或 nearing its peak，判断需求水平。"
+    },
+    {
+      "index": 12,
+      "start": 95.44,
+      "end": 106.16,
+      "text": "The labor market is likely cooling, because even a shortage of workers isn't overcoming the historic imbalance between employers and employees in the U.S.",
+      "zh": "劳动力市场很可能正在降温，因为即使工人短缺也未能克服美国雇主和雇员之间历史性的不平衡。",
+      "phrase": "likely cooling",
+      "meaning": "可能正在降温",
+      "grammar": "主句 The labor market is likely cooling。likely 表示推测。because 引导原因状语从句，even a shortage ... isn't overcoming 表示即使短缺也不足以克服。",
+      "listening": "抓住 likely cooling，这是判断劳动力市场的关键词。原因部分可辅助理解。"
+    },
+    {
+      "index": 13,
+      "start": 106.64,
+      "end": 114.5,
+      "text": "The volume of income that workers take home as a proportion of what the U.S. economy produces is still falling.",
+      "zh": "工人拿回家的收入占美国经济产出的比例仍在下降。",
+      "phrase": "take home",
+      "meaning": "拿回家，实际获得",
+      "grammar": "主语核心 the volume of income，that 从句修饰 income。as a proportion of 表示占比。is still falling 表示持续下降。",
+      "listening": "听到 take home 和 proportion，注意仍在下降的是收入占比，不是绝对工资。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 16,
+      "prompt": "What does the passage say about the gap in wage gains between job switchers and those who stay in their jobs?",
+      "answer": "A",
+      "listen": "对比过去和现在，始终跟住 gap 这个主语，别把原文中的工资数字当成差距走势。",
+      "evidence": [
+        2
+      ],
+      "clip": [
+        6.37,
+        15.56
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "It is now narrowing.",
+          "zh": "如今正在缩小。",
+          "reason": "文中用 closing 表示跳槽与留任两组人的加薪差距正在收窄。narrowing 是同一趋势。",
+          "tag": "同义替换",
+          "refs": [
+            2,
+            5
+          ]
+        },
+        {
+          "key": "B",
+          "text": "It keeps increasing.",
+          "zh": "一直在扩大。",
+          "reason": "差距扩大到 2.6 个百分点发生在此前的七月，文中说现在走势已变。",
+          "tag": "时态混淆",
+          "refs": [
+            8
+          ]
+        },
+        {
+          "key": "C",
+          "text": "It has remained huge.",
+          "zh": "一直非常悬殊。",
+          "reason": "文中说过去通常相差约一个百分点，曾扩大到 2.6 个百分点，现在又收窄。",
+          "tag": "与原文相反",
+          "refs": [
+            7,
+            8
+          ]
+        },
+        {
+          "key": "D",
+          "text": "It will soon disappear.",
+          "zh": "很快就会消失。",
+          "reason": "收窄是当前趋势，原文没有预测差距很快会降到零。",
+          "tag": "过度推断",
+          "refs": []
+        }
+      ],
+      "promptZh": "这篇文章关于跳槽者和留任者之间工资涨幅的差距说了什么？",
+      "marks": [
+        {
+          "index": 2,
+          "role": "answer",
+          "option": "A",
+          "quote": "is now closing",
+          "reason": "直接说明差距正在缩小，与 narrowing 同义。"
+        },
+        {
+          "index": 8,
+          "role": "trap",
+          "option": "B",
+          "quote": "the gap widened to 2.6 percentage points",
+          "reason": "这是七月高点，不是持续增长。"
+        },
+        {
+          "index": 7,
+          "role": "trap",
+          "option": "C",
+          "quote": "usually around one percentage point",
+          "reason": "过去差距通常不大，说明并非一直非常悬殊。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问差距的现状。开头先听到 Last year 和 far higher，是过去的情况。接着 But 后紧跟 the gap is closing，这就是关键：现在差距在缩小，所以选 A。B 说一直在扩大，但后来听到 July 时 widened to 2.6 是过去峰值，不是持续。C 说一直很大，但过去通常只有 1 个百分点，现在也在收窄。D 说消失，原文未提。",
+          "refs": [
+            1,
+            2,
+            7,
+            8
+          ]
+        }
+      ],
+      "strategy": "题干锁定 gap。文章多次出现 gap，先听到 But 后的 closing，这是直接答案。再听后续的过去对比（one percentage point, widened to 2.6）可以排除扩大选项。",
+      "pairs": [
+        {
+          "index": 2,
+          "phrase": "the gap",
+          "equivalent": "the gap in wage gains between job switchers and those who stay in their jobs",
+          "note": "句子中的 gap 就是题干所指的差距。"
+        },
+        {
+          "index": 2,
+          "phrase": "closing",
+          "equivalent": "narrowing",
+          "note": "closing 和 narrowing 都表示差距缩小。"
+        }
+      ]
+    },
+    {
+      "number": 17,
+      "prompt": "What do we learn about wage growth now?",
+      "answer": "B",
+      "listen": "题目问工资涨幅现在的趋势，听清变化方向及涵盖哪类人。",
+      "evidence": [
+        9
+      ],
+      "clip": [
+        62.59,
+        75.86
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "It is fluctuating between 5-7%.",
+          "zh": "在5%至7%之间波动。",
+          "reason": "5.4% 和 7.3% 分属留任者与跳槽者当前的平均涨幅，是不同人群的数字。",
+          "tag": "偷换概念",
+          "refs": [
+            10
+          ]
+        },
+        {
+          "key": "B",
+          "text": "It is slowing down for everyone.",
+          "zh": "对所有人来说都在放缓。",
+          "reason": "now 引出工资增长放慢，everyone 表示两组人都受到影响。这里谈涨幅放缓，工资仍可能在上升。",
+          "tag": "原词复现",
+          "refs": [
+            9
+          ]
+        },
+        {
+          "key": "C",
+          "text": "It is faster for those who stay in their jobs.",
+          "zh": "留在原岗位的人工资增长更快。",
+          "reason": "留任者平均涨 5.4%，跳槽者平均涨 7.3%；留任者涨得较慢。",
+          "tag": "主体偷换",
+          "refs": [
+            10
+          ]
+        },
+        {
+          "key": "D",
+          "text": "It is inadequate for dealing with inflation.",
+          "zh": "不足以应对通货膨胀。",
+          "reason": "谈的是两组人的工资增长，文中没有拿它和通胀率作比较。",
+          "tag": "无中生有",
+          "refs": []
+        }
+      ],
+      "promptZh": "关于当前的工资增长，我们了解到什么？",
+      "marks": [
+        {
+          "index": 9,
+          "role": "answer",
+          "option": "B",
+          "quote": "wage growth is slowing down for everyone",
+          "reason": "直接说明所有人的工资增长都在放缓。"
+        },
+        {
+          "index": 10,
+          "role": "trap",
+          "option": "A",
+          "quote": "7.3% raise",
+          "reason": "这是跳槽者的数字，不是波动区间。"
+        },
+        {
+          "index": 10,
+          "role": "trap",
+          "option": "C",
+          "quote": "5.4% raise",
+          "reason": "这是留任者的数字，低于跳槽者。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问现在工资增长怎样。听到 But now 后，重点是 wage growth is slowing down for everyone，直接对应 B。后面 7.3% 和 5.4% 是两个群体的具体数字，不是波动区间；且跳槽者涨幅仍高于留任者，所以 C 错误。A 的 5-7% 区间不存在。D 的通胀未提及。",
+          "refs": [
+            9,
+            10
+          ]
+        }
+      ],
+      "strategy": "题干问当前工资增长。定位 now 之后，先听 wage growth is slowing down for everyone，此为答案。再听后面两个百分比 7.3% 和 5.4%，分别对应跳槽者和留任者，可排除 C。",
+      "pairs": [
+        {
+          "index": 9,
+          "phrase": "slowing down for everyone",
+          "equivalent": "slowing down for everyone",
+          "note": "原词复现。"
+        },
+        {
+          "index": 9,
+          "phrase": "wage growth",
+          "equivalent": "It",
+          "note": "It 指代 wage growth。"
+        }
+      ]
+    },
+    {
+      "number": 18,
+      "prompt": "What is the labor market likely doing according to the passage?",
+      "answer": "D",
+      "listen": "听“可能”后面的判断，分清劳动力市场的走势和用工需求所处的位置。",
+      "evidence": [
+        12
+      ],
+      "clip": [
+        87.27,
+        106.26
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Booming.",
+          "zh": "蓬勃发展。",
+          "reason": "此前跳槽能获得更大的涨薪；听到现在的趋势时，报道说工资增长趋缓。",
+          "tag": "时态混淆",
+          "refs": [
+            3
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Stabilizing.",
+          "zh": "趋于稳定。",
+          "reason": "用工需求已到或接近峰值，原文接着给出的是降温判断。",
+          "tag": "过度推断",
+          "refs": [
+            11
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Struggling.",
+          "zh": "举步维艰。",
+          "reason": "劳资不平衡是原文解释市场走势时提到的背景，选项的 struggling 换掉了这一走势。",
+          "tag": "偷换概念",
+          "refs": [
+            12
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Cooling.",
+          "zh": "降温。",
+          "reason": "likely 后跟 cooling，说的是劳动力市场可能在降温，也就是用工需求和工资上涨势头趋弱。",
+          "tag": "原文复现",
+          "refs": [
+            12
+          ]
+        }
+      ],
+      "promptZh": "根据这篇文章，劳动力市场很可能正在做什么？",
+      "marks": [
+        {
+          "index": 12,
+          "role": "answer",
+          "option": "D",
+          "quote": "likely cooling",
+          "reason": "直接表示劳动力市场可能正在降温。"
+        },
+        {
+          "index": 11,
+          "role": "trap",
+          "option": "B",
+          "quote": "has reached, or is at least nearing, its peak",
+          "reason": "达到峰值不等于稳定，而且后文判断是降温。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问劳动力市场可能怎样。听到前面的 7.3% 和 5.4% 后，第 11 句说需求 reached or nearing peak，但这只是铺垫。关键在后一句：The labor market is likely cooling，直接给出了降温的判断，选 D。A 的 booming 与过去情况混淆；B 的 stabilizing 把见顶当成了稳定；C 的 struggling 过度。",
+          "refs": [
+            11,
+            12
+          ]
+        }
+      ],
+      "strategy": "题干问劳动力市场 likely 的走势。定位 likely 后的 cooling 即为答案。前面第 11 句提到需求见顶，可以帮助理解，但答案落在第 12 句。",
+      "pairs": [
+        {
+          "index": 12,
+          "phrase": "likely cooling",
+          "equivalent": "Cooling",
+          "note": "likely cooling 保留 likely 的推测语气，选项为动词现在分词。"
+        },
+        {
+          "index": 12,
+          "phrase": "The labor market",
+          "equivalent": "the labor market",
+          "note": "主语一致。"
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "这篇短文讲的是美国劳动力市场上跳槽者与留任者之间工资涨幅差距的变化。开头指出差距正在收窄，随后用亚特兰大联储的数据说明去年七月差距曾达到峰值 8.5%，此后逐步下降。中间对比了过去通常只差一个百分点，而七月扩大到 2.6 个百分点。现在所有人的工资增长都在放缓，当前跳槽者平均涨 7.3%，留任者涨 5.4%。最后推断劳动力市场很可能正在降温。",
+      "refs": [
+        0,
+        2,
+        3,
+        5,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ]
+    }
+  ]
+}

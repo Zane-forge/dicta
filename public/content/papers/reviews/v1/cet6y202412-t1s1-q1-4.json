@@ -1,0 +1,965 @@
+{
+  "edition": "2024 年 12 月六级 · 第 1 套",
+  "sectionName": "Section A · Conversation 1",
+  "titleEn": "An Annual Performance Review",
+  "titleZh": "年度绩效面谈",
+  "summary": "主管与女员工围绕年度绩效报告展开面谈。主管先肯定她工作努力、守时、分析能力强，员工对此表示感谢。随后主管指出投诉集中在她的沟通方式上，女方解释自己不喜欢写长邮件，认为那是浪费时间。",
+  "structure": [
+    {
+      "label": "开场与流程",
+      "detail": "年度评估报告及讨论安排",
+      "start": 0,
+      "end": 7
+    },
+    {
+      "label": "确认开始",
+      "detail": "员工无问题，主管切入正题",
+      "start": 8,
+      "end": 9
+    },
+    {
+      "label": "肯定优点",
+      "detail": "主管列举工作表现并认可",
+      "start": 10,
+      "end": 15
+    },
+    {
+      "label": "认可描述",
+      "detail": "员工同意报告并婉拒补充",
+      "start": 16,
+      "end": 25
+    },
+    {
+      "label": "指出不足",
+      "detail": "沟通风格遭投诉",
+      "start": 26,
+      "end": 32
+    },
+    {
+      "label": "员工辩解",
+      "detail": "解释不写长邮件的原因并回应投诉",
+      "start": 33,
+      "end": 37
+    }
+  ],
+  "difficulty": "谈话前半段是正面评价，后半段转向投诉，需要在听的过程中切换焦点；communication style、complaints、recognition 等抽象名词是定位关键。长邮件部分要分清 because 前后的因果关系，不要被 frankly 带偏。",
+  "id": "cet6y202412-t1s1-q1-4",
+  "groupId": "cet6y202412-t1-p1-q1-8",
+  "section": "t1s1",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/2024-12-1.json",
+  "title": "Conversation 1 · Questions 1–4",
+  "audio": "cet6y202412/audio/cet6y202412-t1-p1.mp3",
+  "passageAudio": {
+    "start": 0,
+    "end": 212.96
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "start": 1.85,
+      "end": 6.53,
+      "text": "OK then, this here is your yearly performance review.",
+      "zh": "好的，那么这就是你的年度绩效评估。",
+      "phrase": "yearly performance review",
+      "meaning": "年度绩效评估",
+      "grammar": "this here is 是口语化表达，用于介绍眼前的报告。",
+      "listening": "听到 review 时，抓住前面的 yearly performance，确认这是年度考核。"
+    },
+    {
+      "index": 1,
+      "start": 6.91,
+      "end": 12.03,
+      "text": "You've been with the company for 3 years and under my direct supervision for the past 12 months.",
+      "zh": "你已经在公司工作三年，过去 12 个月直接由我管理。",
+      "phrase": "under my direct supervision",
+      "meaning": "在我的直接管理下",
+      "grammar": "You've been 后面接 with the company 和 under my direct supervision，分别说明入职时间和汇报关系。",
+      "listening": "先听到 3 years，再听 under my direct supervision，理清工作年限和汇报关系。"
+    },
+    {
+      "index": 2,
+      "start": 12.75,
+      "end": 14.59,
+      "text": "Your report is mostly good.",
+      "zh": "你的报告总体不错。",
+      "phrase": "mostly good",
+      "meaning": "大部分内容不错",
+      "grammar": "mostly 限定 good，说明不是完全肯定，为后文转折埋伏笔。",
+      "listening": "听到 mostly 时，留意后面可能出现的 but。"
+    },
+    {
+      "index": 3,
+      "start": 14.59,
+      "end": 17.41,
+      "text": "But there are a couple of issues we must discuss.",
+      "zh": "但有几个问题我们必须讨论。",
+      "phrase": "a couple of",
+      "meaning": "几个，两三个",
+      "grammar": "But 引出与 mostly good 相对的不足。we must discuss 表明主管要与员工一起讨论。",
+      "listening": "听到 but 后，抓住 issues 和 discuss，知道接下来要谈问题。"
+    },
+    {
+      "index": 4,
+      "start": 18.15,
+      "end": 20.35,
+      "text": "The report is yours to take with you.",
+      "zh": "这份报告你可以带走。",
+      "phrase": "is yours to take",
+      "meaning": "归你带走",
+      "grammar": "不定式 to take with you 说明报告的处置方式。",
+      "listening": "听到 yours 和 take with you，确认员工会拿到报告。"
+    },
+    {
+      "index": 5,
+      "start": 20.65,
+      "end": 23.39,
+      "text": "We'll go through the main points together now.",
+      "zh": "我们现在一起过一遍要点。",
+      "phrase": "go through",
+      "meaning": "逐项浏览、检查",
+      "grammar": "We'll 表示接下来一起做。now 强调当前动作，是第 1 题的关键定位。",
+      "listening": "听到 go through 时，注意是 now 一起来过，不是之后写报告。"
+    },
+    {
+      "index": 6,
+      "start": 23.39,
+      "end": 25.57,
+      "text": "And you can come through it in greater detail later.",
+      "zh": "稍后你可以更仔细地看它。",
+      "phrase": "in greater detail",
+      "meaning": "更详细地",
+      "grammar": "can 表示允许或选择，later 与前面的 now 形成时间对比。",
+      "listening": "听到 later 时，对照前面的 now，区分当前讨论和之后细看。"
+    },
+    {
+      "index": 7,
+      "start": 28.05,
+      "end": 29.41,
+      "text": "Do you have any questions before we start?",
+      "zh": "开始之前你有什么问题吗？",
+      "phrase": "before we start",
+      "meaning": "在我们开始之前",
+      "grammar": "一般疑问句，before 引导时间状语，限定提问时机。",
+      "listening": "听到 before we start 时，判断主管是在正式讨论前询问。"
+    },
+    {
+      "index": 8,
+      "start": 30.05,
+      "end": 30.33,
+      "text": "No, sir.",
+      "zh": "没有，先生。",
+      "phrase": "No, sir",
+      "meaning": "不，先生",
+      "grammar": "简短否定回答，sir 表明员工的敬语，暗示主管为男性。",
+      "listening": "听到 No, sir 时，确认员工没有先提问。"
+    },
+    {
+      "index": 9,
+      "start": 31.13,
+      "end": 32.35,
+      "text": "I'll get straight to it then.",
+      "zh": "那我就直接切入正题了。",
+      "phrase": "get straight to",
+      "meaning": "直接进入、直奔",
+      "grammar": "then 与前文 No 相呼应，表明既然没问题就开始。",
+      "listening": "听到 get straight to 时，留意主管开始进入内容。"
+    },
+    {
+      "index": 10,
+      "start": 33.01,
+      "end": 35.93,
+      "text": "It is evident that you are a hard worker.",
+      "zh": "很明显，你工作很努力。",
+      "phrase": "It is evident that",
+      "meaning": "显而易见，很明显",
+      "grammar": "It 作形式主语，真正主语是 that 从句。hard worker 指工作努力的人。",
+      "listening": "听到 hard worker 时，记下这是主管对员工的正面评价。"
+    },
+    {
+      "index": 11,
+      "start": 36.83,
+      "end": 38.97,
+      "text": "You are punctual and industrious.",
+      "zh": "你守时又勤奋。",
+      "phrase": "punctual and industrious",
+      "meaning": "守时且勤奋",
+      "grammar": "and 连接两个并列形容词，继续列举优点。",
+      "listening": "听到 punctual 和 industrious 时，跟上并列的正面评价。"
+    },
+    {
+      "index": 12,
+      "start": 39.89,
+      "end": 43.95,
+      "text": "Furthermore, you have strong analytical skills and attention to detail.",
+      "zh": "此外，你有很强的分析能力和对细节的关注。",
+      "phrase": "analytical skills",
+      "meaning": "分析能力",
+      "grammar": "Furthermore 表示递进，and 连接两个并列表语：skills 和 attention。",
+      "listening": "听到 Furthermore 时，知道主管还要补充更多优点。"
+    },
+    {
+      "index": 13,
+      "start": 44.55,
+      "end": 49.79,
+      "text": "The company, myself included, is happy with your productivity and overall performance.",
+      "zh": "包括我在内，公司对你的生产力和整体表现都很满意。",
+      "phrase": "myself included",
+      "meaning": "包括我自己",
+      "grammar": "myself included 是独立主格结构，补充主语范围。is happy with 表满意。",
+      "listening": "听到 myself included 时，确认主管个人也很满意。"
+    },
+    {
+      "index": 14,
+      "start": 50.51,
+      "end": 51.19,
+      "text": "Thank you.",
+      "zh": "谢谢。",
+      "phrase": "Thank you",
+      "meaning": "谢谢",
+      "grammar": "简单致谢，是员工对评价的即时回应。",
+      "listening": "听到 Thank you 时，确认前面是正面评价。"
+    },
+    {
+      "index": 15,
+      "start": 51.23,
+      "end": 52.69,
+      "text": "I appreciate the recognition.",
+      "zh": "我很感谢这份认可。",
+      "phrase": "appreciate the recognition",
+      "meaning": "感激认可",
+      "grammar": "appreciate 后接名词 recognition，指前面得到的正面评价。",
+      "listening": "听到 recognition 时，确认员工感谢的是对优点的认可。"
+    },
+    {
+      "index": 16,
+      "start": 53.35,
+      "end": 56.73,
+      "text": "Do you agree, then, with this depiction so far?",
+      "zh": "那么，你同意到目前为止的这些描述吗？",
+      "phrase": "depiction",
+      "meaning": "描述，刻画",
+      "grammar": "then 承接前面评价，so far 限定范围。Do you agree 询问员工是否认同。",
+      "listening": "听到 Do you agree 时，注意主管是在核实员工对评价的看法。"
+    },
+    {
+      "index": 17,
+      "start": 58.05,
+      "end": 60.11,
+      "text": "Yeah, it's a little simplistic perhaps.",
+      "zh": "是的，只不过可能有点过于简单。",
+      "phrase": "simplistic",
+      "meaning": "过于简单化的",
+      "grammar": "Yeah 表示同意，但要听出对 simplistic 的一点点保留。",
+      "listening": "听到 simplistic 时，注意员工对报告评价有所保留。"
+    },
+    {
+      "index": 18,
+      "start": 60.77,
+      "end": 63.31,
+      "text": "But that's to be expected from this kind of evaluation.",
+      "zh": "但这种评估本来就会这样。",
+      "phrase": "to be expected",
+      "meaning": "在意料之中",
+      "grammar": "But 承前转折，that 指评价过于简单这一点。to be expected 表正常。",
+      "listening": "听到 expected 时，理解员工接受这种简化。"
+    },
+    {
+      "index": 19,
+      "start": 63.89,
+      "end": 64.45,
+      "text": "Sure.",
+      "zh": "当然。",
+      "phrase": "Sure",
+      "meaning": "当然，行",
+      "grammar": "简短的同意回应。",
+      "listening": "听到 Sure 时，确认员工同意没有更多异议。"
+    },
+    {
+      "index": 20,
+      "start": 65.47,
+      "end": 66.93,
+      "text": "Would you want to add anything?",
+      "zh": "你想补充些什么吗？",
+      "phrase": "add anything",
+      "meaning": "补充任何内容",
+      "grammar": "Would you want 是征求意见的礼貌问法。",
+      "listening": "听到 add anything 时，判断主管询问员工是否有补充。"
+    },
+    {
+      "index": 21,
+      "start": 67.75,
+      "end": 71.31,
+      "text": "Your comments can be added to the report if you wish.",
+      "zh": "如果你愿意，你的意见可以加到报告里。",
+      "phrase": "if you wish",
+      "meaning": "如果你愿意",
+      "grammar": "can be added 表示可能性。if 从句表示条件。",
+      "listening": "听到 if you wish 时，理解这是可选项。"
+    },
+    {
+      "index": 22,
+      "start": 71.95,
+      "end": 72.97,
+      "text": "Oh, there's no need.",
+      "zh": "哦，没必要。",
+      "phrase": "there's no need",
+      "meaning": "没有必要",
+      "grammar": "there be 结构，表示不需要做某事。",
+      "listening": "听到 no need 时，确认员工婉拒。"
+    },
+    {
+      "index": 23,
+      "start": 73.29,
+      "end": 74.99,
+      "text": "It's a flattering portrayal really.",
+      "zh": "这其实已经是相当讨喜的描述了。",
+      "phrase": "flattering portrayal",
+      "meaning": "讨喜的描述",
+      "grammar": "It 指前面评价。really 加强语气。",
+      "listening": "听到 flattering 时，理解员工认为报告对自己已经很正面。"
+    },
+    {
+      "index": 24,
+      "start": 75.45,
+      "end": 75.99,
+      "text": "Thank you, though.",
+      "zh": "不过还是谢谢你。",
+      "phrase": "Thank you, though",
+      "meaning": "不过还是谢谢你",
+      "grammar": "though 放在句尾，表示尽管不需要补充但仍致谢。",
+      "listening": "听到 though 时，注意语气转折。"
+    },
+    {
+      "index": 25,
+      "start": 77.06,
+      "end": 77.44,
+      "text": "OK.",
+      "zh": "好的。",
+      "phrase": "OK",
+      "meaning": "好的",
+      "grammar": "简短回应，结束关于补充的对话。",
+      "listening": "听到 OK 时，知道主管准备进入下一话题。"
+    },
+    {
+      "index": 26,
+      "start": 78.47,
+      "end": 81.47,
+      "text": "This leads me to the not-so-good part.",
+      "zh": "这就要谈到不太好的部分了。",
+      "phrase": "not-so-good",
+      "meaning": "不太好的",
+      "grammar": "leads me to 表示引出下一话题。not-so-good 是委婉说法。",
+      "listening": "听到 not-so-good part 时，知道要转向负面评价。"
+    },
+    {
+      "index": 27,
+      "start": 82.45,
+      "end": 89.09,
+      "text": "This mostly centers around one behavioral aspect—your ability to work with others.",
+      "zh": "这主要集中在一个行为方面：你与他人共事的能力。",
+      "phrase": "centers around",
+      "meaning": "围绕，集中于",
+      "grammar": "This 指前面的不足。破折号后解释具体是哪个方面。",
+      "listening": "听到 centers around 后，抓住 your ability to work with others，确定问题核心。"
+    },
+    {
+      "index": 28,
+      "start": 89.59,
+      "end": 89.91,
+      "text": "I see.",
+      "zh": "我明白了。",
+      "phrase": "I see",
+      "meaning": "我明白",
+      "grammar": "表示员工听懂主管所指的问题。",
+      "listening": "听到 I see 时，知道员工已经领会。"
+    },
+    {
+      "index": 29,
+      "start": 91.09,
+      "end": 91.25,
+      "text": "Yes.",
+      "zh": "是的。",
+      "phrase": "Yes",
+      "meaning": "是的",
+      "grammar": "对主管说明的确认。",
+      "listening": "听到 Yes 时，继续等待具体内容。"
+    },
+    {
+      "index": 30,
+      "start": 91.97,
+      "end": 99.31,
+      "text": "As you already know, over the last several months, there have been some complaints raised about your communication style.",
+      "zh": "正如你已经知道的，过去几个月里，有一些关于你沟通风格的投诉。",
+      "phrase": "complaints raised about",
+      "meaning": "针对……提出的投诉",
+      "grammar": "As you already know 是状语，over the last several months 表时间。there have been 现在完成时表示已发生。",
+      "listening": "听到 complaints 时，抓住 about 后面的 communication style，确定投诉内容。"
+    },
+    {
+      "index": 31,
+      "start": 99.99,
+      "end": 103.35,
+      "text": "Of course, we already had like three meetings about this.",
+      "zh": "当然，我们为此已经开过三次会了。",
+      "phrase": "three meetings about this",
+      "meaning": "关于这件事的三次会议",
+      "grammar": "like 这里是口语中的大约、大约。already 强调已发生。",
+      "listening": "听到 three meetings 时，注意 about this 指投诉的事。"
+    },
+    {
+      "index": 32,
+      "start": 103.89,
+      "end": 108.59,
+      "text": "Look, all I'm going to say is that it was never my intention to offend anyone.",
+      "zh": "听着，我只想说，我从来没打算冒犯任何人。",
+      "phrase": "never my intention",
+      "meaning": "绝非我的本意",
+      "grammar": "all I'm going to say is that... 强调下面要说的话。it was never 表过去。",
+      "listening": "听到 never my intention 时，注意员工为自己辩护。"
+    },
+    {
+      "index": 33,
+      "start": 113.55,
+      "end": 115.07,
+      "text": "Simply put, I don't like to write long emails, because, frankly, I think they're a waste of time.",
+      "zh": "简单说，我不喜欢写长邮件，因为坦率讲，我觉得那是在浪费时间。",
+      "phrase": "a waste of time",
+      "meaning": "浪费时间",
+      "grammar": "Simply put 引出简洁解释。because 引导原因状语从句。frankly 是插入语，表坦率。",
+      "listening": "听到 because 后抓 waste of time，这是不写长邮件的原因。"
+    },
+    {
+      "index": 34,
+      "start": 115.99,
+      "end": 117.62,
+      "text": "Conciseness is efficiency.",
+      "zh": "简洁就是效率。",
+      "phrase": "Conciseness",
+      "meaning": "简洁，简明",
+      "grammar": "主系表结构，将简洁等同于效率，支撑前面观点。",
+      "listening": "听到 Conciseness 时，跟上 is efficiency，理解其价值观。"
+    },
+    {
+      "index": 35,
+      "start": 118.47,
+      "end": 124.15,
+      "text": "I feel that writing long emails hurts that same productivity you praised me for just a minute ago.",
+      "zh": "我觉得写长邮件会损害你刚才赞扬我的那种生产力。",
+      "phrase": "hurts that same productivity",
+      "meaning": "损害同样的生产力",
+      "grammar": "that same productivity 指前面主管表扬的 productivity。just a minute ago 指刚才。",
+      "listening": "听到 hurts 时，注意是长邮件对 productivity 的负面影响。"
+    },
+    {
+      "index": 36,
+      "start": 124.91,
+      "end": 127.65,
+      "text": "And I already apologized if anyone was offended.",
+      "zh": "而且如果有人感到被冒犯，我已经道过歉了。",
+      "phrase": "already apologized",
+      "meaning": "已经道歉",
+      "grammar": "if 引导条件状语，表示歉意已表达过。",
+      "listening": "听到 apologized 时，注意时态是已经发生。"
+    },
+    {
+      "index": 37,
+      "start": 128.45,
+      "end": 133.89,
+      "text": "But to be perfectly honest, I think anyone who was offended was being a little too sensitive.",
+      "zh": "但说句实在话，我觉得那些感到被冒犯的人有点过于敏感了。",
+      "phrase": "too sensitive",
+      "meaning": "过于敏感",
+      "grammar": "to be perfectly honest 是插入语。anyone who was offended 是定语从句修饰 anyone。was being 过去进行时表当时的表现。",
+      "listening": "听到 too sensitive 时，理解员工对投诉的态度。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 1,
+      "prompt": "What are the speakers most probably doing?",
+      "answer": "D",
+      "listen": "辨认两人的身份和正在做的事，尤其留意报告是现写的，还是拿来一起过一遍。",
+      "evidence": [
+        5
+      ],
+      "clip": [
+        1.84,
+        23.39
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Preparing for a job interview.",
+          "zh": "准备面试",
+          "reason": "女方已经在公司做了三年，此时是正式考核，而不是面试。",
+          "tag": "与原文相反",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Writing a work report together.",
+          "zh": "一起写工作报告",
+          "reason": "报告已经完成并交给员工带走，主管是在带她过要点，不是共同撰写。",
+          "tag": "事实偏差",
+          "refs": [
+            4,
+            5
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Going through a couple of issues the company faces.",
+          "zh": "讨论公司难题",
+          "reason": "要讨论的问题属于女员工个人的沟通表现，不是公司面临的困难。",
+          "tag": "主体偷换",
+          "refs": [
+            3,
+            27
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Discussing the woman's annual performance review.",
+          "zh": "谈女方年度考核",
+          "reason": "开头的 yearly performance review 和一起 go through the main points 都指向双方在讨论年度考核。",
+          "tag": "原词复现",
+          "refs": [
+            0,
+            5
+          ]
+        }
+      ],
+      "promptZh": "说话人最有可能在做什么？",
+      "marks": [
+        {
+          "index": 5,
+          "role": "answer",
+          "option": "D",
+          "quote": "go through the main points together",
+          "reason": "主管说现在一起过要点，说明双方是在讨论已有报告。"
+        },
+        {
+          "index": 0,
+          "role": "support",
+          "option": "D",
+          "quote": "yearly performance review",
+          "reason": "年度考核直接点明谈话主题。"
+        },
+        {
+          "index": 1,
+          "role": "trap",
+          "option": "A",
+          "quote": "with the company for 3 years",
+          "reason": "已工作三年，排除面试场景。"
+        },
+        {
+          "index": 4,
+          "role": "trap",
+          "option": "B",
+          "quote": "The report is yours to take",
+          "reason": "报告已完成可带走，不是共同撰写。"
+        },
+        {
+          "index": 3,
+          "role": "trap",
+          "option": "C",
+          "quote": "a couple of issues we must discuss",
+          "reason": "问题属于员工个人表现，不是公司难题。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "听到开头的 yearly performance review 就能确认主题。主管接着说要一起 go through the main points，说明双方是在讨论已经完成的年度报告，而不是在写报告或准备面试。抓住 review 和 go through，就能选 D。",
+          "refs": [
+            0,
+            5
+          ]
+        }
+      ],
+      "strategy": "题干问正在进行的活动。先用 yearly performance review 定位谈话主题，再通过 go through the main points together 确认是讨论已有报告，排除准备面试和共同撰写。",
+      "pairs": [
+        {
+          "index": 5,
+          "phrase": "go through the main points together",
+          "equivalent": "Discussing",
+          "note": "一起过要点就是讨论内容。"
+        },
+        {
+          "index": 0,
+          "phrase": "your yearly performance review",
+          "equivalent": "annual performance review",
+          "note": "yearly 与 annual 同义，主题一致。"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "prompt": "What does the woman say she appreciates?",
+      "answer": "D",
+      "listen": "听主管列了哪些优点，再听女方道谢时自己说感谢什么。",
+      "evidence": [
+        15
+      ],
+      "clip": [
+        44.48,
+        52.71
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "The overall culture of the company.",
+          "zh": "公司文化",
+          "reason": "原文提到公司对员工表现满意，但没有谈论公司文化。",
+          "tag": "无中生有",
+          "refs": [
+            13
+          ]
+        },
+        {
+          "key": "B",
+          "text": "The instruction from her supervisor.",
+          "zh": "主管指导",
+          "reason": "主管刚才在表扬员工，并未提供指导。",
+          "tag": "无中生有",
+          "refs": []
+        },
+        {
+          "key": "C",
+          "text": "The honesty of the manager.",
+          "zh": "经理坦诚",
+          "reason": "女方后面说 frankly 是在坦白自己的看法，不是说经理坦诚。",
+          "tag": "词汇干扰",
+          "refs": [
+            33
+          ]
+        },
+        {
+          "key": "D",
+          "text": "The recognition of her merits.",
+          "zh": "个人优点得到认可",
+          "reason": "recognition 直接对应选项中的认可，而前面主管列举的优点就是 merits。",
+          "tag": "同义转述",
+          "refs": [
+            13,
+            15
+          ]
+        }
+      ],
+      "promptZh": "女方说她感激什么？",
+      "marks": [
+        {
+          "index": 15,
+          "role": "answer",
+          "option": "D",
+          "quote": "I appreciate the recognition",
+          "reason": "员工感谢的是对个人优点的认可。"
+        },
+        {
+          "index": 13,
+          "role": "trap",
+          "option": "A",
+          "quote": "The company",
+          "reason": "原文说公司满意员工表现，不是公司文化。"
+        },
+        {
+          "index": 11,
+          "role": "trap",
+          "option": "B",
+          "quote": "You are punctual and industrious",
+          "reason": "这是主管表扬优点，不是指导。"
+        },
+        {
+          "index": 33,
+          "role": "trap",
+          "option": "C",
+          "quote": "frankly",
+          "reason": "这是女方说自己坦率，不是说经理坦诚。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问女方说自己感谢什么。听到 Thank you 后，紧跟着 I appreciate the recognition。recognition 指前面主管列出的 hard worker、punctual、productivity 等认可，对应选项 D。不要把后面她 frank 的说法当成感谢经理坦诚。",
+          "refs": [
+            13,
+            15
+          ]
+        }
+      ],
+      "strategy": "先定位女方道谢后的 appreciation 表达，再结合前文主管列举的优点理解 recognition 的含义，排除公司文化和主管坦诚等干扰。",
+      "pairs": [
+        {
+          "index": 15,
+          "phrase": "I appreciate the recognition",
+          "equivalent": "The recognition",
+          "note": "员工感谢的就是认可。"
+        },
+        {
+          "index": 13,
+          "phrase": "productivity and overall performance",
+          "equivalent": "her merits",
+          "note": "表现好就是优点。"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "prompt": "What has given rise to some complaints about the woman?",
+      "answer": "B",
+      "listen": "听到 complaints 就往前后找对象，再分清「因为何事被投诉」和「为此开过会」。",
+      "evidence": [
+        30
+      ],
+      "clip": [
+        77.2,
+        99.31
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Her inadequate language proficiency.",
+          "zh": "语言能力不足",
+          "reason": "原文说的是沟通方式，不是语言水平不够。",
+          "tag": "概念混淆",
+          "refs": [
+            33
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Her inability to interact with colleagues properly.",
+          "zh": "同事沟通不当",
+          "reason": "投诉集中在 communication style，也就是与他人相处、沟通的方式。",
+          "tag": "同义转述",
+          "refs": [
+            27,
+            30
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Her inappropriate behavior at company meetings.",
+          "zh": "开会行为不当",
+          "reason": "三次会议是为讨论投诉而开的，并不是投诉她开会行为不当。",
+          "tag": "细节错位",
+          "refs": [
+            31
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Her simplistic approach to dealing with others.",
+          "zh": "处理人际关系太简单",
+          "reason": "simplistic 形容的是评估报告写得简单，与人际关系处理无关。",
+          "tag": "词汇干扰",
+          "refs": [
+            17
+          ]
+        }
+      ],
+      "promptZh": "是什么导致了对女方的投诉？",
+      "marks": [
+        {
+          "index": 30,
+          "role": "answer",
+          "option": "B",
+          "quote": "complaints raised about your communication style",
+          "reason": "投诉内容就是沟通方式。"
+        },
+        {
+          "index": 27,
+          "role": "support",
+          "option": "B",
+          "quote": "your ability to work with others",
+          "reason": "与同事协作能力是问题核心。"
+        },
+        {
+          "index": 33,
+          "role": "trap",
+          "option": "A",
+          "quote": "write long emails",
+          "reason": "长邮件只是沟通风格的具体例子，不是语言能力。"
+        },
+        {
+          "index": 31,
+          "role": "trap",
+          "option": "C",
+          "quote": "three meetings about this",
+          "reason": "会议是讨论投诉的场合，不是投诉原因。"
+        },
+        {
+          "index": 17,
+          "role": "trap",
+          "option": "D",
+          "quote": "it's a little simplistic",
+          "reason": "simplistic 形容报告，不涉及人际关系处理。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问投诉因何而起。听到 not-so-good part 之后，重点抓 complaints raised about your communication style。communication style 指的是与同事的沟通方式，对应 B。注意不要被三次会议带偏，会议只是讨论投诉的后续。",
+          "refs": [
+            26,
+            27,
+            30,
+            31
+          ]
+        }
+      ],
+      "strategy": "先抓 complaints 后面的 about 短语，确定投诉对象是 communication style。再结合前文 your ability to work with others 理解其含义，排除会议和报告描述等干扰。",
+      "pairs": [
+        {
+          "index": 30,
+          "phrase": "communication style",
+          "equivalent": "interact with colleagues properly",
+          "note": "沟通方式即与同事互动方式。"
+        },
+        {
+          "index": 27,
+          "phrase": "ability to work with others",
+          "equivalent": "interact with colleagues properly",
+          "note": "与他人共事能力即与同事恰当互动。"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "prompt": "Why doesn't the woman like to write long emails?",
+      "answer": "C",
+      "listen": "听到 long emails 后抓 because 后面的因果，并留意 frankly 在句子里起什么作用。",
+      "evidence": [
+        33
+      ],
+      "clip": [
+        103.82,
+        117.62
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "To avoid offending the recipients.",
+          "zh": "避免得罪人",
+          "reason": "她道歉是出于别人可能受到冒犯，和不写长邮件的动机分开。",
+          "tag": "因果混淆",
+          "refs": [
+            32,
+            36
+          ]
+        },
+        {
+          "key": "B",
+          "text": "To show her unique writing style.",
+          "zh": "展示个人风格",
+          "reason": "她强调长邮件费时，没有说想展示风格。",
+          "tag": "无中生有",
+          "refs": []
+        },
+        {
+          "key": "C",
+          "text": "To save time.",
+          "zh": "省时间",
+          "reason": "a waste of time 和后面的 Conciseness is efficiency 都指向节省时间。",
+          "tag": "同义转述",
+          "refs": [
+            33,
+            34
+          ]
+        },
+        {
+          "key": "D",
+          "text": "To be frank.",
+          "zh": "为了坦率",
+          "reason": "frankly 是「坦白说」，用来引出她的看法，不是写邮件的目的。",
+          "tag": "词汇干扰",
+          "refs": [
+            33
+          ]
+        }
+      ],
+      "promptZh": "女方为什么不喜欢写长邮件？",
+      "marks": [
+        {
+          "index": 33,
+          "role": "answer",
+          "option": "C",
+          "quote": "they're a waste of time",
+          "reason": "直接说明不写长邮件的原因：浪费时间。"
+        },
+        {
+          "index": 34,
+          "role": "support",
+          "option": "C",
+          "quote": "Conciseness is efficiency",
+          "reason": "简洁就是效率，支持省时观点。"
+        },
+        {
+          "index": 33,
+          "role": "trap",
+          "option": "D",
+          "quote": "frankly",
+          "reason": "frankly 是插入语，表示坦白说，不是目的。"
+        },
+        {
+          "index": 36,
+          "role": "trap",
+          "option": "A",
+          "quote": "I already apologized if anyone was offended",
+          "reason": "道歉是事后补救，不是写邮件的动机。"
+        },
+        {
+          "index": 35,
+          "role": "trap",
+          "option": "B",
+          "quote": "writing long emails hurts that same productivity",
+          "reason": "她强调效率受损，不是风格。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问女方为什么不喜欢写长邮件。听到 long emails 后，because 后面给出理由 they're a waste of time，接着又听到 Conciseness is efficiency，都说明她是为了节省时间、提高效率，选 C。frankly 在句中是坦白说的意思，不是原因。",
+          "refs": [
+            33,
+            34
+          ]
+        }
+      ],
+      "strategy": "定位 because 后面的 waste of time，再结合紧接着的 Conciseness is efficiency 确认核心是节省时间，排除道歉、坦率等干扰。",
+      "pairs": [
+        {
+          "index": 33,
+          "phrase": "a waste of time",
+          "equivalent": "To save time",
+          "note": "浪费时间反过来说就是节省时间。"
+        },
+        {
+          "index": 34,
+          "phrase": "Conciseness is efficiency",
+          "equivalent": "To save time",
+          "note": "简洁高效意味着省时。"
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "这是一段主管与女员工之间的年度绩效面谈。开头确认这是一次 yearly performance review，双方约定先一起过要点。主管先表扬她工作努力、守时、分析能力强，员工感谢认可。随后主管转向不足，说明投诉集中在她与同事的沟通方式上。女方解释自己不喜欢写长邮件，认为那是浪费时间，并觉得投诉者过于敏感。",
+      "refs": [
+        0,
+        5,
+        10,
+        13,
+        15,
+        26,
+        30,
+        33,
+        37
+      ]
+    }
+  ]
+}

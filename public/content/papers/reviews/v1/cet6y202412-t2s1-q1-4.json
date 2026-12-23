@@ -1,0 +1,745 @@
+{
+  "edition": "2024 年 12 月六级 · 第 2 套",
+  "sectionName": "Section A · Conversation 1",
+  "titleEn": "Rethinking an Art History Major",
+  "titleZh": "重新考虑艺术史专业",
+  "summary": "男生艾伦告诉女士，因家庭经济状况和毕业将近，他不再想继续读艺术史，担心它难以谋生。女士提醒他过去对专业的热爱，建议他主动社交、建立行业人脉。男生抱怨课业和论文已占满时间，最后表示会考虑对方的建议。",
+  "structure": [
+    {
+      "label": "开场与提出话题",
+      "detail": "男生表示想谈自己对专业的动摇",
+      "start": 0,
+      "end": 4
+    },
+    {
+      "label": "女士回顾他的热情",
+      "detail": "过去三年他对艺术史的热爱与喜欢",
+      "start": 5,
+      "end": 7
+    },
+    {
+      "label": "男生说明动摇原因",
+      "detail": "家庭经济状况与谋生考量",
+      "start": 8,
+      "end": 9
+    },
+    {
+      "label": "女士提出求职建议",
+      "detail": "主动社交、建立艺术行业人脉",
+      "start": 10,
+      "end": 14
+    },
+    {
+      "label": "男生诉说时间压力",
+      "detail": "社交、学业和论文让求职难以兼顾",
+      "start": 15,
+      "end": 18
+    },
+    {
+      "label": "女士再次鼓励",
+      "detail": "现在行动决定未来，应全力以赴",
+      "start": 19,
+      "end": 20
+    },
+    {
+      "label": "男生礼貌收尾",
+      "detail": "表示会考虑并感谢建议",
+      "start": 21,
+      "end": 22
+    }
+  ],
+  "difficulty": "对话信息密度较高，男生和女士的立场容易混淆。前半部分需要听清男生动摇的对象是专业而不是家庭状况本身；中后段出现 put food on my plate、Time is a very precious commodity 等比喻，需结合语境判断实际含义。",
+  "id": "cet6y202412-t2s1-q1-4",
+  "groupId": "cet6y202412-t2-p1-q1-8",
+  "section": "t2s1",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/2024-12-2.json",
+  "title": "Conversation 1 · Questions 1–4",
+  "audio": "cet6y202412/audio/cet6y202412-t2-p1.mp3",
+  "passageAudio": {
+    "start": 0,
+    "end": 195.09
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "start": 2.18,
+      "end": 3.08,
+      "text": "Hi, Alan.",
+      "zh": "你好，艾伦。",
+      "phrase": "Hi",
+      "meaning": "你好",
+      "grammar": "简单问候，用于开启对话。",
+      "listening": "先确认开场是两人打招呼，记住男声出现的位置，后续对话围绕他展开。"
+    },
+    {
+      "index": 1,
+      "start": 3.62,
+      "end": 5.26,
+      "text": "Sorry for not calling you back sooner.",
+      "zh": "抱歉没有更早回你电话。",
+      "phrase": "call back",
+      "meaning": "回电话",
+      "grammar": "not calling 是动名词，作 for 的宾语；sooner 表示更早。",
+      "listening": "留意 call back，确认对方之前在等回电。"
+    },
+    {
+      "index": 2,
+      "start": 5.92,
+      "end": 8.9,
+      "text": "You said on the phone you had something you needed to discuss with me?",
+      "zh": "你在电话里说，有事情需要和我谈？",
+      "phrase": "discuss with",
+      "meaning": "与……讨论",
+      "grammar": "You said 后接省略 that 的宾语从句，something 后接定语从句 you needed to discuss with me。",
+      "listening": "听到 You said on the phone，先注意这句话是在确认对方来电时提到的事。跟住 something 和 discuss，确定今天要谈的是什么事情。"
+    },
+    {
+      "index": 3,
+      "start": 9.64,
+      "end": 14.46,
+      "text": "Well, to get right down to it, I'm having second thoughts about my major.",
+      "zh": "好吧，直说吧，我在重新考虑自己的专业。",
+      "phrase": "have second thoughts about",
+      "meaning": "对……产生疑虑，重新考虑",
+      "grammar": "to get right down to it 是开场白，后面主句用现在进行时表达当前想法变化。",
+      "listening": "听到 to get right down to it，知道男生要切入正题。跟住 second thoughts about my major，记下他动摇的对象是专业。"
+    },
+    {
+      "index": 4,
+      "start": 15.04,
+      "end": 25.28,
+      "text": "With my family situation getting more complicated and the end of my university education nearing, persisting with Art History just doesn't seem the right choice.",
+      "zh": "家里情况越来越复杂，大学生涯也快结束了，继续读艺术史似乎不是正确的选择。",
+      "phrase": "persist with",
+      "meaning": "坚持做某事",
+      "grammar": "with 后接两个独立结构说明背景原因，主干是 persisting with Art History just doesn't seem the right choice。",
+      "listening": "先听到 with my family situation 和 the end ... nearing，两个背景都指向要改变。最后听 doesn't seem the right choice，确认他不想继续艺术史专业。"
+    },
+    {
+      "index": 5,
+      "start": 28.24,
+      "end": 32.1,
+      "text": "Alan, in the last 3 years, I have heard nothing but how passionate you are about the Art History programme.",
+      "zh": "艾伦，过去三年里，我听到的全是你对艺术史专业有多热爱。",
+      "phrase": "nothing but",
+      "meaning": "只有，完全是",
+      "grammar": "heard nothing but 后接 how 从句，强调这些年来反复听到的都是热情。",
+      "listening": "抓住 nothing but，后面是 how passionate you are，确认女士在强调他对艺术史的热情。"
+    },
+    {
+      "index": 6,
+      "start": 33.64,
+      "end": 39.4,
+      "text": "You often told fellow classmates how fabulous the instructors were and that you finally felt accepted.",
+      "zh": "你经常跟同学说老师们有多出色，还说终于有了被接纳的感觉。",
+      "phrase": "fellow classmates",
+      "meaning": "同学",
+      "grammar": "told fellow classmates 后接两个宾语从句：how fabulous the instructors were 和 that you finally felt accepted。",
+      "listening": "注意 told fellow classmates 后面接了两组内容：老师很出色、自己被接纳，都是过去的评价。"
+    },
+    {
+      "index": 7,
+      "start": 40.08,
+      "end": 42.1,
+      "text": "What would cause you to abandon it?",
+      "zh": "是什么让你想放弃它呢？",
+      "phrase": "cause you to",
+      "meaning": "导致你做某事",
+      "grammar": "would 表示疑问中的委婉假设；it 指上文的 Art History programme。",
+      "listening": "听到 What would cause you，重点是问原因。abandon it 的 it 指艺术史专业，确认女士在追问放弃的理由。"
+    },
+    {
+      "index": 8,
+      "start": 42.78,
+      "end": 52.58,
+      "text": "My father's current financial situation has helped me realize that a more financially viable employment opportunity is not necessarily a bad thing.",
+      "zh": "我父亲目前的经济状况让我意识到，一份经济上更可行的就业机会未必是坏事。",
+      "phrase": "financially viable",
+      "meaning": "经济上可行的，能赚钱的",
+      "grammar": "主语是 father's current financial situation，谓语是 has helped me realize，后接 that 宾语从句。",
+      "listening": "先抓住主语 my father's current financial situation，再听 helped me realize 后面的想法：更赚钱的工作机会并不坏。"
+    },
+    {
+      "index": 9,
+      "start": 52.52,
+      "end": 59.82,
+      "text": "Art History nourishes my soul, but does nothing to put food on my plate.",
+      "zh": "艺术史滋养我的心灵，却没法让我填饱肚子。",
+      "phrase": "put food on my plate",
+      "meaning": "赚钱养家，维持生计",
+      "grammar": "前半句说精神滋养，后半句用 but 转折，否定其实际谋生作用。",
+      "listening": "先听 nourishes my soul，再听 but does nothing to put food on my plate，对比它对精神和物质的作用。"
+    },
+    {
+      "index": 10,
+      "start": 60.74,
+      "end": 64.06,
+      "text": "What about all the work opportunities I discussed with you last month?",
+      "zh": "上个月我和你讨论过的那些工作机会呢？",
+      "phrase": "work opportunities",
+      "meaning": "工作机会",
+      "grammar": "What about ...? 用来提起之前谈过的事情；定语从句 I discussed with you last month 修饰 opportunities。",
+      "listening": "注意 What about 后面承接的是 work opportunities，last month 说明这些是之前讨论过的。"
+    },
+    {
+      "index": 11,
+      "start": 64.84,
+      "end": 71.7,
+      "text": "Have you gone to those places of business to investigate whether any legitimate positions might be available for someone with your background?",
+      "zh": "你有没有去那些公司实地了解一下，看看有没有适合你背景的正式职位？",
+      "phrase": "legitimate positions",
+      "meaning": "正规职位",
+      "grammar": "现在完成时 Have you gone ...? 后接 to investigate 表示目的，whether 引出需要查明的可能性。",
+      "listening": "先听 Have you gone to those places of business，再跟住 investigate 和 whether，确认女士在问他有没有实地调查职位。"
+    },
+    {
+      "index": 12,
+      "start": 73.7,
+      "end": 74.26,
+      "text": "Ah, well…",
+      "zh": "啊，这个嘛……",
+      "phrase": "well",
+      "meaning": "表示犹豫、不知如何回答",
+      "grammar": "感叹词，不构成完整句子。",
+      "listening": "听到这声犹豫，可以判断男生对女士前面的提问没有直接回答。"
+    },
+    {
+      "index": 13,
+      "start": 74.26,
+      "end": 81.28,
+      "text": "Look, Alan, if your heart is set on working in the art industry, you need to be more assertive and start talking with people.",
+      "zh": "听着，艾伦，如果你决心在艺术行业工作，你需要更主动一些，开始和人交流。",
+      "phrase": "set on",
+      "meaning": "下定决心，一心想要",
+      "grammar": "if 条件句引出前提，主句 you need to be more assertive and start talking with people。",
+      "listening": "先听 if your heart is set on working in the art industry，条件成立后，重点抓 need to be more assertive 和 start talking with people。"
+    },
+    {
+      "index": 14,
+      "start": 82.52,
+      "end": 87.54,
+      "text": "Networking is key if you want to become a celebrity in the world of museums and galleries.",
+      "zh": "如果你想成为博物馆和画廊圈的名人，建立人脉是关键。",
+      "phrase": "Networking is key",
+      "meaning": "建立人脉是重中之重",
+      "grammar": "主句是 Networking is key，if 从句说明成为名人这一目标。",
+      "listening": "听到 Networking is key，先记下核心建议。后面 if you want to become a celebrity 是补充目标，不要把它当成主要做法。"
+    },
+    {
+      "index": 15,
+      "start": 88.74,
+      "end": 91.38,
+      "text": "Time is a very precious commodity right now.",
+      "zh": "现在时间是非常宝贵的资源。",
+      "phrase": "precious commodity",
+      "meaning": "宝贵资源",
+      "grammar": "主系表结构，right now 限定当前。",
+      "listening": "抓住主语 Time 和表语 precious commodity，确认男生在强调现在缺的是时间。"
+    },
+    {
+      "index": 16,
+      "start": 91.7,
+      "end": 93.92,
+      "text": "My social life does not exist.",
+      "zh": "我完全没有社交生活。",
+      "phrase": "does not exist",
+      "meaning": "完全没有",
+      "grammar": "否定句，does not exist 强调社交生活为零。",
+      "listening": "先听到 My social life，再用 does not exist 确认他没有任何社交时间。"
+    },
+    {
+      "index": 17,
+      "start": 94.1,
+      "end": 99.34,
+      "text": "I can barely keep up with my studies and thesis is due by the end of this year.",
+      "zh": "我几乎跟不上学业，论文年底就要交。",
+      "phrase": "keep up with",
+      "meaning": "跟得上",
+      "grammar": "前半句 can barely keep up with studies，后半句 thesis is due 是另一件紧急任务。",
+      "listening": "听到 barely 和 keep up with，知道他学业很吃力；再听 thesis is due，说明论文也有截止日期。"
+    },
+    {
+      "index": 18,
+      "start": 100.36,
+      "end": 105.66,
+      "text": "When can I find time to research jobs when I have so much to do as it is?",
+      "zh": "我现在已经有这么多事要做，哪里还有时间去了解工作机会？",
+      "phrase": "find time",
+      "meaning": "抽出时间",
+      "grammar": "反问句表达没有时间。第一个 when 提问，第二个 when 引导原因从句。",
+      "listening": "听清 find time to research jobs 和后面 so much to do as it is，确认他因手头事太多而没空找工作。"
+    },
+    {
+      "index": 19,
+      "start": 106.1,
+      "end": 109.22,
+      "text": "What you do now will determine your future options.",
+      "zh": "你现在所做的将决定未来的选择。",
+      "phrase": "determine your future options",
+      "meaning": "决定你将来的选择",
+      "grammar": "主语是 What you do now，谓语 will determine，宾语是 future options。",
+      "listening": "注意句子主语是 What you do now，强调当前行动。跟住 will determine your future options，女士在劝他把握现在。"
+    },
+    {
+      "index": 20,
+      "start": 109.22,
+      "end": 113.22,
+      "text": "Now is the optimum time to put forth your best effort.",
+      "zh": "现在是全力以赴的最佳时机。",
+      "phrase": "put forth your best effort",
+      "meaning": "尽最大努力",
+      "grammar": "主系表，to put forth your best effort 作后置修饰；now 是主语。",
+      "listening": "听到 Now is the optimum time，后面接 to put forth your best effort，女士再次强调要立刻全力以赴。"
+    },
+    {
+      "index": 21,
+      "start": 114.58,
+      "end": 117.2,
+      "text": "I will take what you said into consideration.",
+      "zh": "我会考虑你的建议。",
+      "phrase": "take ... into consideration",
+      "meaning": "把……纳入考虑",
+      "grammar": "一般将来时，what you said 作 take 的宾语。",
+      "listening": "抓住 take what you said into consideration，确认男生说会考虑建议。"
+    },
+    {
+      "index": 22,
+      "start": 117.86,
+      "end": 119.74,
+      "text": "The advice is much appreciated.",
+      "zh": "非常感谢你的建议。",
+      "phrase": "much appreciated",
+      "meaning": "非常感激",
+      "grammar": "被动语态，省略了 by me。",
+      "listening": "听到 much appreciated，确认男生对建议表示感激，对话友好收尾。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 1,
+      "prompt": "What did the man want to discuss with the woman?",
+      "answer": "A",
+      "listen": "开场问男生想谈什么，听他自己第一次把话说到重点上，以后的解释先放一边。",
+      "evidence": [
+        4
+      ],
+      "clip": [
+        5.85,
+        25.28
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Changing his major.",
+          "zh": "换专业",
+          "reason": "他专门来谈自己对专业选择的动摇。",
+          "tag": "原文概括",
+          "refs": [
+            3,
+            4
+          ]
+        },
+        {
+          "key": "B",
+          "text": "His family situation.",
+          "zh": "谈家庭状况",
+          "reason": "家庭情况是他解释动摇的背景。",
+          "tag": "背景混淆",
+          "refs": [
+            4
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Revising his graduation thesis.",
+          "zh": "修改毕业论文",
+          "reason": "论文截止日期出现在后面，用来解释没空求职。",
+          "tag": "作用混淆",
+          "refs": [
+            17
+          ]
+        },
+        {
+          "key": "D",
+          "text": "His passion for Art History.",
+          "zh": "谈对艺术史的热爱",
+          "reason": "热爱艺术史是女士对他过去表现的回顾。",
+          "tag": "主体混淆",
+          "refs": [
+            5,
+            6
+          ]
+        }
+      ],
+      "promptZh": "这位男士想和女士谈什么？",
+      "marks": [
+        {
+          "index": 4,
+          "role": "answer",
+          "option": "A",
+          "quote": "persisting with Art History just doesn't seem the right choice",
+          "reason": "男生说继续读艺术史似乎不对，说明想更换专业。"
+        },
+        {
+          "index": 4,
+          "role": "trap",
+          "option": "B",
+          "quote": "family situation getting more complicated",
+          "reason": "家庭状况只是背景，不是主要讨论对象。"
+        },
+        {
+          "index": 17,
+          "role": "trap",
+          "option": "C",
+          "quote": "thesis is due by the end of this year",
+          "reason": "论文是解释没时间求职的细节，不是想讨论的主题。"
+        },
+        {
+          "index": 5,
+          "role": "trap",
+          "option": "D",
+          "quote": "how passionate you are about the Art History programme",
+          "reason": "这是女士的回忆，不是男生今天的诉求。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问男生想谈什么。开头寒暄后，他说 to get right down to it，紧接着听到 second thoughts about my major，这是核心信号。随后听到家庭情况和大学快结束，最后说 persisting with Art History just doesn't seem the right choice，确认他今天谈的是专业选择，而不是家庭状况或论文本身，选 A。",
+          "refs": [
+            3,
+            4
+          ]
+        }
+      ],
+      "strategy": "题干问男生想谈什么。寒暄过后男生说 to get right down to it，重点抓他关于专业的态度变化。用 persisting with Art History just doesn't seem the right choice 判断不是单纯谈家庭。",
+      "pairs": [
+        {
+          "phrase": "persisting with Art History just doesn't seem the right choice",
+          "equivalent": "Changing his major.",
+          "note": "不再坚持当前专业，表达换专业意愿。",
+          "index": 4
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "prompt": "Why does the man want to give up Art History?",
+      "answer": "C",
+      "listen": "留意父亲的情况带给他什么想法，尤其听懂谈到艺术史时 but 前后的比喻。",
+      "evidence": [
+        9
+      ],
+      "clip": [
+        42.71,
+        59.84
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "He doesn't think it legitimate to depend on his father.",
+          "zh": "认为靠父亲生活不妥",
+          "reason": "男生提父亲的经历，没有批评依赖父亲这件事。",
+          "tag": "过度推断",
+          "refs": [
+            8
+          ]
+        },
+        {
+          "key": "B",
+          "text": "He thinks his financial situation has now changed.",
+          "zh": "自己的经济情况变了",
+          "reason": "经济状况发生变化的是父亲；男生担心的是自己的就业。",
+          "tag": "主体偷换",
+          "refs": [
+            8
+          ]
+        },
+        {
+          "key": "C",
+          "text": "He doesn't think it will provide him with a living.",
+          "zh": "学艺术史难以谋生",
+          "reason": "put food on my plate 在这里就是靠它养活自己。",
+          "tag": "同义改写",
+          "refs": [
+            9
+          ]
+        },
+        {
+          "key": "D",
+          "text": "He thinks it nourishes the financially secure only.",
+          "zh": "只有有钱人能得到精神滋养",
+          "reason": "他说艺术史滋养他自己的心灵，没有划分谁有资格享受。",
+          "tag": "过度推断",
+          "refs": [
+            9
+          ]
+        }
+      ],
+      "promptZh": "为什么这位男士想放弃艺术史？",
+      "marks": [
+        {
+          "index": 8,
+          "role": "trap",
+          "option": "B",
+          "quote": "My father's current financial situation",
+          "reason": "经济状况是父亲的，不是男生自己的，B 把它安到男生身上。"
+        },
+        {
+          "index": 9,
+          "role": "answer",
+          "option": "C",
+          "quote": "does nothing to put food on my plate",
+          "reason": "这是“不能谋生”的比喻，对应 C 的 provide him with a living。"
+        },
+        {
+          "index": 9,
+          "role": "trap",
+          "option": "D",
+          "quote": "Art History nourishes my soul",
+          "reason": "主语是 Art History，受益者是男生自己，D 加出 financially secure only。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问男生为什么想放弃艺术史。先听到 father's current financial situation，这只是促使他意识到要选更赚钱的工作。真正回答原因的是 Art History nourishes my soul, but does nothing to put food on my plate：艺术史精神上有滋养，却不能养家糊口，对应 C。A、B 都把父亲的经济状况说成男生的问题，D 又夸大了 nourishes 的范围。",
+          "refs": [
+            8,
+            9
+          ]
+        }
+      ],
+      "strategy": "先定位男生谈到父亲经济状况，再听他如何评价艺术史的作用。but 后面的 does nothing to put food on my plate 是回答原因的关键，说明他看重现实谋生。",
+      "pairs": [
+        {
+          "phrase": "does nothing to put food on my plate",
+          "equivalent": "provide him with a living",
+          "note": "前者是口语化的谋生比喻，后者是选项的同义改写。",
+          "index": 9
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "prompt": "What does the woman advise the man to do?",
+      "answer": "A",
+      "listen": "把男女两人的想法分开。女士开口给建议时，听她让男生现在去做的动作。",
+      "evidence": [
+        14
+      ],
+      "clip": [
+        64.78,
+        87.56
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Try his best to socialize and build a network in the art industry.",
+          "zh": "主动结交艺术界人士",
+          "reason": "主动交流、建立人脉，两步都由女士明确建议。",
+          "tag": "原文概括",
+          "refs": [
+            13,
+            14
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Seek financially viable employment opportunities after graduation.",
+          "zh": "毕业后寻找收入合适的工作",
+          "reason": "更稳定的就业是男生担心的事；女士劝他现在就行动。",
+          "tag": "主体混淆",
+          "refs": [
+            8
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Investigate all possible ways to become a celebrity in the art world.",
+          "zh": "研究所有成名途径",
+          "reason": "成为名人是假设的目标，这里开的具体办法是拓展人脉。",
+          "tag": "目的混淆",
+          "refs": [
+            14
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Strike a balance between intellectual pursuits and financial security.",
+          "zh": "平衡精神追求与经济保障",
+          "reason": "这能概括男生的纠结。女士给的具体做法是接触艺术界的人。",
+          "tag": "过度推断",
+          "refs": [
+            8,
+            9
+          ]
+        }
+      ],
+      "promptZh": "女士建议这位男士怎么做？",
+      "marks": [
+        {
+          "index": 13,
+          "role": "support",
+          "option": "A",
+          "quote": "start talking with people",
+          "reason": "与人交流就是主动社交，对应 A 中的 socialize。"
+        },
+        {
+          "index": 14,
+          "role": "answer",
+          "option": "A",
+          "quote": "Networking is key",
+          "reason": "直接对应 A 的 build a network。"
+        },
+        {
+          "index": 14,
+          "role": "trap",
+          "option": "C",
+          "quote": "if you want to become a celebrity in the world of museums and galleries",
+          "reason": "这是假设的目标，而不是建议的调查方法，C 把它变成了研究对象。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问女士建议男生做什么。听到 Look, Alan, if your heart is set on working in the art industry，就知道她要给具体建议。她先说 need to be more assertive and start talking with people，然后又补 Networking is key。这两点合起来对应 A 中的主动社交和建立人脉。C 把成为名人当成要研究的事，但女士说的是建立人脉是成为名人的关键。",
+          "refs": [
+            13,
+            14
+          ]
+        }
+      ],
+      "strategy": "女士的建议集中在 Look, Alan 之后。先听到条件句 heart is set on working in the art industry，再抓 need to be more assertive and start talking with people；Networking is key 进一步点明核心。",
+      "pairs": [
+        {
+          "phrase": "start talking with people",
+          "equivalent": "socialize",
+          "note": "与人交流就是主动社交。",
+          "index": 13
+        },
+        {
+          "phrase": "Networking is key",
+          "equivalent": "build a network",
+          "note": "核心建议转写。",
+          "index": 14
+        },
+        {
+          "phrase": "in the world of museums and galleries",
+          "equivalent": "in the art industry",
+          "note": "行业范围同义替换。",
+          "index": 14
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "prompt": "What does the man say he really lacks right now?",
+      "answer": "B",
+      "listen": "家庭财务在开头出现过，留意男生后来怎样描述自己眼下被什么占满。",
+      "evidence": [
+        18
+      ],
+      "clip": [
+        82.51,
+        105.68
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Money.",
+          "zh": "钱",
+          "reason": "钱是父亲的处境和未来就业的顾虑。",
+          "tag": "主体偷换",
+          "refs": [
+            8
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Time.",
+          "zh": "时间",
+          "reason": "学业和论文让他抽不出时间求职。",
+          "tag": "原文概括",
+          "refs": [
+            15,
+            18
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Determination.",
+          "zh": "决心",
+          "reason": "他说没空去做，没有说缺决心。",
+          "tag": "无中生有",
+          "refs": []
+        },
+        {
+          "key": "D",
+          "text": "Optimism.",
+          "zh": "乐观态度",
+          "reason": "态度是否乐观没有成为他举出的困难。",
+          "tag": "无中生有",
+          "refs": []
+        }
+      ],
+      "promptZh": "这位男士说他现在真正缺什么？",
+      "marks": [
+        {
+          "index": 15,
+          "role": "support",
+          "option": "B",
+          "quote": "Time is a very precious commodity right now",
+          "reason": "直接强调时间宝贵，进一步说明缺时间。"
+        },
+        {
+          "index": 18,
+          "role": "answer",
+          "option": "B",
+          "quote": "When can I find time",
+          "reason": "反问句表明他现在抽不出时间，缺乏的是时间。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问男生现在真正缺什么。女士在鼓励他采取行动后，男生先说 Time is a very precious commodity right now，然后解释社交生活不存在、课业和论文已经很紧。接着一个反问 When can I find time to research jobs when I have so much to do as it is? 清楚说出他缺的是时间，而不是钱或决心，选 B。",
+          "refs": [
+            15,
+            16,
+            17,
+            18
+          ]
+        }
+      ],
+      "strategy": "题干问男生说自己缺什么。男生在女士建议后没有直接否定建议，而是指出 Time is a very precious commodity，随后用课业、论文和反问句说明时间已被占满。抓住 find time 与 so much to do 的对比，可选出 B。",
+      "pairs": [
+        {
+          "phrase": "find time",
+          "equivalent": "Time.",
+          "note": "反问“哪里有时间”直接对应缺乏时间。",
+          "index": 18
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "这段对话中，男生艾伦来谈自己的专业动摇：因家庭情况和毕业临近，他觉得继续读艺术史不切实际，认为艺术史虽滋养心灵却不能谋生。女士先提醒他过去对专业的热爱，接着指出如果他真想进入艺术行业，就必须主动与人交流、建立人脉。男生则抱怨眼下课业和论文让自己没有时间。最后女士劝他把握现在，男生表示会认真考虑。",
+      "refs": [
+        3,
+        4,
+        5,
+        8,
+        9,
+        13,
+        14,
+        15,
+        17,
+        19,
+        21
+      ]
+    }
+  ]
+}

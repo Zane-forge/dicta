@@ -1,0 +1,476 @@
+{
+  "edition": "2025 年 6 月四级 · 第 2 套",
+  "sectionName": "Section A · News Report 1",
+  "titleEn": "Winners of the 7 Mile Bridge Run",
+  "titleZh": "七英里桥梁跑冠军揭晓",
+  "summary": "来自佛罗里达的 15 岁少年瓦茨拉夫·布尔萨以 41 分 1 秒夺得男子组冠军；亚特兰大女子乔安娜·斯蒂芬斯以 41 分 12 秒赢得女子组冠军、总排名第二。比赛吸引 41 个州及多国选手，赛事热门到网上报名很快满额。",
+  "structure": [
+    {
+      "label": "男女冠军",
+      "detail": "男、女选手成绩与背景",
+      "start": 0,
+      "end": 6
+    },
+    {
+      "label": "参赛者来源",
+      "detail": "来自美国各州和其他国家",
+      "start": 7,
+      "end": 8
+    },
+    {
+      "label": "赛事影响与热度",
+      "detail": "封路、赛事地位和报名情况",
+      "start": 9,
+      "end": 11
+    }
+  ],
+  "difficulty": "数字信息密集：41 分 1 秒与 41 分 12 秒、41 个州与 40 多个国家、总排名与组别名次容易混淆。听时要分清每个数字所修饰的名词，尤其是男、女选手的成绩和名次。",
+  "id": "cet4y202506-t2s1-q1-2",
+  "groupId": "cet4y202506-t2-p1-q1-7",
+  "section": "t2s1",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/cet4-2025-06-2.json",
+  "title": "News Report 1 · Questions 1–2",
+  "audio": "cet4y202506/audio/cet4y202506-t2-p1.mp3",
+  "passageAudio": {
+    "start": 0,
+    "end": 126.55
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "start": 2.38,
+      "end": 12.08,
+      "text": "A Florida teenager and an Atlanta woman won the overall men's and women's divisions Saturday at the annual 7 Mile Bridge Run.",
+      "zh": "周六，在一年一度的七英里桥梁跑比赛中，一名佛罗里达少年和一名亚特兰大女子分别赢得了男子组和女子组总冠军。",
+      "phrase": "overall men's and women's divisions",
+      "meaning": "男子组和女子组总冠军",
+      "grammar": "并列主语 A Florida teenager and an Atlanta woman，谓语 won，宾语含两个组别，时间状语 Saturday，地点状语 at the annual 7 Mile Bridge Run。",
+      "listening": "先抓 won 和两个组别，再听 Saturday 和赛事名称，确认是一场比赛的组别冠军。"
+    },
+    {
+      "index": 1,
+      "start": 12.08,
+      "end": 19.24,
+      "text": "Vaclav Bursa, 15, of Big Pine Key, Florida, finished first overall.",
+      "zh": "来自佛罗里达州大松礁岛的 15 岁选手瓦茨拉夫·布尔萨第一个冲过终点。",
+      "phrase": "finished first overall",
+      "meaning": "总成绩第一",
+      "grammar": "主语 Vaclav Bursa 后接两个同位语 15 和 of Big Pine Key, Florida，谓语 finished，补语 first overall 说明总名次。",
+      "listening": "听到 finished first overall 时，确认他是总冠军，不要只记名字。"
+    },
+    {
+      "index": 2,
+      "start": 20.04,
+      "end": 26.9,
+      "text": "He completed the race in 41 minutes and 1 second and claimed the top spot in the men's division.",
+      "zh": "他以 41 分 1 秒完成比赛，夺得男子组第一名。",
+      "phrase": "claimed the top spot",
+      "meaning": "夺得第一名",
+      "grammar": "主句 He completed... and claimed... 两个并列谓语，in 41 minutes and 1 second 是时间状语，the top spot in the men's division 说明男子组榜首。",
+      "listening": "听清 41 minutes and 1 second，尤其区分 1 second 与后面女选手的 12 seconds。"
+    },
+    {
+      "index": 3,
+      "start": 27.72,
+      "end": 31.26,
+      "text": "Bursa won third place in the 2022 race.",
+      "zh": "布尔萨曾在 2022 年比赛中获得第三名。",
+      "phrase": "won third place",
+      "meaning": "获得第三名",
+      "grammar": "主语 Bursa，谓语 won，宾语 third place，时间状语 in the 2022 race。",
+      "listening": "听到 2022 就注意是往年成绩，不是今年。"
+    },
+    {
+      "index": 4,
+      "start": 32.0,
+      "end": 34.24,
+      "text": "He is a student at Marathon High School.",
+      "zh": "他是马拉松高中的一名学生。",
+      "phrase": "a student at",
+      "meaning": "某校的一名学生",
+      "grammar": "主系表结构，He 指代布尔萨，表语 a student at Marathon High School 说明身份。",
+      "listening": "听到 school 名称，确认只有男选手是这所学校的学生。"
+    },
+    {
+      "index": 5,
+      "start": 34.24,
+      "end": 42.28,
+      "text": "Joanna Stephens, 28, of Atlanta, completed the course in 41 minutes and 12 seconds.",
+      "zh": "来自亚特兰大的 28 岁选手乔安娜·斯蒂芬斯以 41 分 12 秒完赛。",
+      "phrase": "completed the course",
+      "meaning": "完成赛程",
+      "grammar": "主语 Joanna Stephens 接同位语 28 和 of Atlanta，谓语 completed，宾语 the course，时间状语 in 41 minutes and 12 seconds。",
+      "listening": "听清 12 seconds，与男选手的 1 second 区分。"
+    },
+    {
+      "index": 6,
+      "start": 43.08,
+      "end": 47.22,
+      "text": "She won the women's division title and placed second overall.",
+      "zh": "她赢得女子组冠军，总排名第二。",
+      "phrase": "placed second overall",
+      "meaning": "总排名第二",
+      "grammar": "并列谓语 won the women's division title 和 placed second overall，主语 She 指代乔安娜。",
+      "listening": "先听 women's division title，再听 placed second overall，注意她不是总冠军。"
+    },
+    {
+      "index": 7,
+      "start": 47.98,
+      "end": 51.8,
+      "text": "The race drew competitors from 41 US states.",
+      "zh": "比赛吸引了来自美国 41 个州的参赛者。",
+      "phrase": "drew competitors",
+      "meaning": "吸引参赛者",
+      "grammar": "主语 The race，谓语 drew，宾语 competitors，介词短语 from 41 US states 说明来源。",
+      "listening": "听清 41 后接的是 states，不是 countries。"
+    },
+    {
+      "index": 8,
+      "start": 52.5,
+      "end": 58.54,
+      "text": "There were also runners from other countries, including Canada, the UK and Switzerland.",
+      "zh": "还有来自其他国家的跑者，包括加拿大、英国和瑞士。",
+      "phrase": "other countries",
+      "meaning": "其他国家",
+      "grammar": "There be 句型，runners 后接 from other countries 作定语，including 引出部分国家名。",
+      "listening": "听到 also 和 other countries，注意只列举了几个国家，不要误以为有 40 多个。"
+    },
+    {
+      "index": 9,
+      "start": 58.54,
+      "end": 66.16,
+      "text": "The run closed the span between the Middle and Lower Keys to traffic for 3 hours Saturday.",
+      "zh": "周六，比赛将中礁岛和下礁岛之间的大桥封闭了三小时，禁止车辆通行。",
+      "phrase": "closed the span",
+      "meaning": "封闭了那段桥",
+      "grammar": "主语 The run，谓语 closed，宾语 the span，后接 between... 作定语，to traffic 表示对交通封闭，时间状语 for 3 hours。",
+      "listening": "抓住 closed 和 to traffic，听清封闭的是 span 而不是整座城市。"
+    },
+    {
+      "index": 10,
+      "start": 67.08,
+      "end": 73.0,
+      "text": "The April contest is one of the most popular running events in the southeastern United States.",
+      "zh": "四月的这场比赛是美国东南部最受欢迎的跑步赛事之一。",
+      "phrase": "one of the most popular",
+      "meaning": "最受欢迎的之一",
+      "grammar": "主语 The April contest，谓语 is，表语 one of the most popular running events，in... 限定地域。",
+      "listening": "听到 one of the most popular 后，确认这是关键评价。"
+    },
+    {
+      "index": 11,
+      "start": 73.58,
+      "end": 79.18,
+      "text": "The race field filled within minutes after online registration opened in January.",
+      "zh": "一月份网上报名开放后，参赛名额几分钟内就报满了。",
+      "phrase": "filled within minutes",
+      "meaning": "几分钟内满额",
+      "grammar": "主句 The race field filled，时间状语 within minutes，after 引导时间状语从句 online registration opened in January。",
+      "listening": "先听 filled within minutes，再回想 January，说明报名火爆。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 1,
+      "prompt": "What does the news report say about Vaclav Bursa and Joanna Stephens?",
+      "answer": "B",
+      "listen": "先把两名跑者的组别和成绩分别记下，再找两人的共同点。",
+      "evidence": [
+        0,
+        1,
+        2,
+        6
+      ],
+      "clip": [
+        2.31,
+        47.32
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "They are young teenagers from Atlanta.",
+          "zh": "他们是来自亚特兰大的青少年。",
+          "reason": "15 岁的男选手来自佛罗里达，来自亚特兰大的是 28 岁的女选手。选项把年龄和地点混在一起。",
+          "tag": "细节混淆",
+          "refs": [
+            1,
+            5
+          ]
+        },
+        {
+          "key": "B",
+          "text": "They won this year's 7 Mile Bridge Run.",
+          "zh": "他们赢得了今年的七英里桥梁跑比赛。",
+          "reason": "男选手赢得男子组冠军，女选手赢得女子组冠军，两人都拿下了各自组别的胜利。",
+          "tag": "原文概括",
+          "refs": [
+            0,
+            1,
+            2,
+            6
+          ]
+        },
+        {
+          "key": "C",
+          "text": "They completed the race in less than 40 minutes.",
+          "zh": "他们在不到 40 分钟内完成了比赛。",
+          "reason": "男选手用时 41 分 1 秒，女选手用时 41 分 12 秒，两人都超过 40 分钟。",
+          "tag": "数字错误",
+          "refs": [
+            2,
+            5
+          ]
+        },
+        {
+          "key": "D",
+          "text": "They are both students at Marathon High School.",
+          "zh": "他们都是马拉松高中的学生。",
+          "reason": "报道只提到男选手是马拉松高中的学生，女选手的背景未提及该校。",
+          "tag": "以偏概全",
+          "refs": [
+            4
+          ]
+        }
+      ],
+      "promptZh": "关于瓦茨拉夫·布尔萨和乔安娜·斯蒂芬斯，新闻报道说了什么？",
+      "marks": [
+        {
+          "index": 0,
+          "role": "answer",
+          "option": "B",
+          "quote": "won the overall men's and women's divisions",
+          "reason": "总述两人赢得男女组别冠军，对应选项 B。"
+        },
+        {
+          "index": 1,
+          "role": "answer",
+          "option": "B",
+          "quote": "finished first overall",
+          "reason": "男选手总成绩第一，确认冠军身份。"
+        },
+        {
+          "index": 2,
+          "role": "answer",
+          "option": "B",
+          "quote": "claimed the top spot in the men's division",
+          "reason": "男选手夺得男子组第一，支撑选项 B。"
+        },
+        {
+          "index": 6,
+          "role": "answer",
+          "option": "B",
+          "quote": "won the women's division title",
+          "reason": "女选手赢得女子组冠军，两人均获胜。"
+        },
+        {
+          "index": 1,
+          "role": "trap",
+          "option": "A",
+          "quote": "15, of Big Pine Key, Florida",
+          "reason": "男选手 15 岁且来自佛罗里达，不是亚特兰大。"
+        },
+        {
+          "index": 5,
+          "role": "trap",
+          "option": "A",
+          "quote": "28, of Atlanta",
+          "reason": "来自亚特兰大的是 28 岁的女选手，不是青少年。"
+        },
+        {
+          "index": 2,
+          "role": "trap",
+          "option": "C",
+          "quote": "41 minutes and 1 second",
+          "reason": "男选手成绩超过 40 分钟。"
+        },
+        {
+          "index": 5,
+          "role": "trap",
+          "option": "C",
+          "quote": "41 minutes and 12 seconds",
+          "reason": "女选手成绩也超过 40 分钟。"
+        },
+        {
+          "index": 4,
+          "role": "trap",
+          "option": "D",
+          "quote": "He is a student at Marathon High School",
+          "reason": "只有男选手是马拉松高中的学生，选项说 both 是错的。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问两名选手的情况。开头先听到 a Florida teenager 和 an Atlanta woman，这是男女冠军；接着跟住 Vaclav Bursa 的名字，听到 finished first overall，男选手是总第一。后面听到 Joanna Stephens 的成绩和 won the women's division title，说明女选手赢得女子组冠军。两个人各下一城，所以选 B。A 把两人的地点和年龄混在一起，C 的两个成绩都超过 40 分钟，D 只有男选手是马拉松高中的学生。",
+          "refs": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6
+          ]
+        }
+      ],
+      "strategy": "题干问两名选手的共同信息。定位开头总述和两人的成绩句，男选手总排名第一并拿下男子组，女选手赢得女子组；两人的成绩都超 40 分钟，排除 C。A 混淆年龄与地点，D 只涉及一人。",
+      "pairs": [
+        {
+          "index": 0,
+          "phrase": "won the overall men's and women's divisions",
+          "equivalent": "They won this year's 7 Mile Bridge Run",
+          "note": "总述两人赢得各自组别，正确选项据此概括为“他们赢得了比赛”。"
+        },
+        {
+          "index": 6,
+          "phrase": "won the women's division title",
+          "equivalent": "They won",
+          "note": "女选手夺冠，进一步支撑选项中的 They won。"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "prompt": "What do we learn about the April contest?",
+      "answer": "D",
+      "listen": "国家、州、封路和报名都是细节，听清新闻对四月这场赛事的整体评价。",
+      "evidence": [
+        10
+      ],
+      "clip": [
+        58.47,
+        73.1
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "It drew competitors from more than 40 countries.",
+          "zh": "它吸引了来自 40 多个国家的参赛者。",
+          "reason": "41 指美国的州数，另有若干国外选手参赛，未提及 40 多个国家。",
+          "tag": "数字混淆",
+          "refs": [
+            7,
+            8
+          ]
+        },
+        {
+          "key": "B",
+          "text": "It is watched live online by fans all over the world.",
+          "zh": "它被全世界的粉丝在线观看直播。",
+          "reason": "网上进行的是报名注册，没有提到全球直播。",
+          "tag": "无中生有",
+          "refs": [
+            11
+          ]
+        },
+        {
+          "key": "C",
+          "text": "It closed the city of Big Pine Key to traffic for three hours.",
+          "zh": "它使大松礁岛市封闭交通三小时。",
+          "reason": "封闭三小时的是中礁岛和下礁岛之间的一段桥梁，不是整座城市。",
+          "tag": "范围扩大",
+          "refs": [
+            9
+          ]
+        },
+        {
+          "key": "D",
+          "text": "It is one of the most popular running events in the southeastern U.S.",
+          "zh": "它是美国东南部最受欢迎的跑步赛事之一。",
+          "reason": "原文直接说它是美国东南部最受欢迎的跑步赛事之一，报名很快满额也呼应了这一点。",
+          "tag": "原词复现",
+          "refs": [
+            10,
+            11
+          ]
+        }
+      ],
+      "promptZh": "关于四月的这场比赛，我们了解到什么？",
+      "marks": [
+        {
+          "index": 7,
+          "role": "trap",
+          "option": "A",
+          "quote": "41 US states",
+          "reason": "41 是美国州数，不是国家数。"
+        },
+        {
+          "index": 8,
+          "role": "trap",
+          "option": "A",
+          "quote": "other countries",
+          "reason": "只提到几个国家，未说明超过 40 个。"
+        },
+        {
+          "index": 11,
+          "role": "trap",
+          "option": "B",
+          "quote": "online registration opened in January",
+          "reason": "线上开放的是报名，不是直播。"
+        },
+        {
+          "index": 9,
+          "role": "trap",
+          "option": "C",
+          "quote": "the span between the Middle and Lower Keys",
+          "reason": "封闭的是这段桥，不是 Big Pine Key 市。"
+        },
+        {
+          "index": 10,
+          "role": "answer",
+          "option": "D",
+          "quote": "one of the most popular running events in the southeastern United States",
+          "reason": "选项原词复现，直接给出赛事地位。"
+        },
+        {
+          "index": 11,
+          "role": "support",
+          "option": "D",
+          "quote": "filled within minutes",
+          "reason": "报名几分钟满额，呼应赛事热门。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问 April contest 的整体情况。听到 The April contest 时，跟住 one of the most popular running events，就能确定 D。A 里听到 41，但后面是 US states，不是国家；B 的 online 是报名，不是直播；C 的 closed 后面是 span，不是整座城市，所以都排除。",
+          "refs": [
+            7,
+            8,
+            9,
+            10,
+            11
+          ]
+        }
+      ],
+      "strategy": "题干问 April contest 的整体信息。定位 The April contest is one of... 直接对应 D。A 混淆 41 州和 40 国家，B 把报名上线说成直播，C 把封闭桥梁说成整个城市。",
+      "pairs": [
+        {
+          "index": 10,
+          "phrase": "one of the most popular running events in the southeastern United States",
+          "equivalent": "one of the most popular running events in the southeastern U.S.",
+          "note": "选项将 United States 缩写为 U.S.，核心信息一致。"
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "这篇新闻介绍七英里桥梁跑的比赛结果。开头点出男女冠军：15 岁的瓦茨拉夫·布尔萨以 41 分 1 秒夺得男子组冠军，乔安娜·斯蒂芬斯以 41 分 12 秒赢得女子组冠军、总排名第二。新闻还说布尔萨曾获 2022 年第三名，现在是马拉松高中的学生。参赛者来自 41 个州和多个国家，比赛封路三小时，并强调这是美国东南部最热门的跑步赛事之一，网上报名很快满额。",
+      "refs": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    }
+  ]
+}

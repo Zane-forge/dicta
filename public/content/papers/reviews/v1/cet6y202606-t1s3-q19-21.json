@@ -1,0 +1,656 @@
+{
+  "edition": "2026 年 6 月六级 · 第 1 套",
+  "sectionName": "Section C · Recording 2",
+  "titleEn": "Spread Out Your Vacations",
+  "titleZh": "把假期分散开",
+  "summary": "讲座先提出“休一次长假还是多次短假”的问题，并强调必须尽快休假。长期拖延甚至完全不休假会带来健康风险。讲话人建议把假期分散成多次，每次约七到十一天，并结合周末安排；频繁休假能让人总有期待，计划和期待会带来更多快乐。",
+  "structure": [
+    {
+      "label": "话题引入",
+      "detail": "提出休假选择，并强调尽快休息",
+      "start": 19,
+      "end": 20
+    },
+    {
+      "label": "休假拖延的风险",
+      "detail": "建议尽快休假，研究显示长期不休假有害健康",
+      "start": 21,
+      "end": 26
+    },
+    {
+      "label": "个体因素与总体原则",
+      "detail": "休假安排因人而异，但可争取理想时长并均匀分散",
+      "start": 27,
+      "end": 31
+    },
+    {
+      "label": "具体天数安排",
+      "detail": "用十天和十四天假期举例，说明如何搭配周末",
+      "start": 32,
+      "end": 35
+    },
+    {
+      "label": "频率带来的期待",
+      "detail": "多次休假让人有期待并更快乐，一次长假可能绝望",
+      "start": 36,
+      "end": 38
+    }
+  ],
+  "difficulty": "数字和 vacation 相关表达密集，容易把 8 天、10 天、14 天、三次等例子听成硬性要求。关键是把研究建议中的 space out evenly 与后面的举例分开；后半部分要抓 because 引出的原因和 anticipation 的情绪结论。",
+  "id": "cet6y202606-t1s3-q19-21",
+  "groupId": "cet6y202606-t1-p3-q16-25",
+  "section": "t1s3",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/2026-06-1.json",
+  "title": "Recording 2 · Questions 19–21",
+  "audio": "cet6y202606/audio/cet6y202606-t1-p3.mp3",
+  "passageAudio": {
+    "start": 242.71,
+    "end": 458.3
+  },
+  "sentences": [
+    {
+      "index": 19,
+      "start": 244.79,
+      "end": 250.17,
+      "text": "I know you're busy with work, but you also need to take some time off to recharge those batteries.",
+      "zh": "我知道你工作很忙，但你也需要抽出时间休息，给自己充充电。",
+      "phrase": "recharge those batteries",
+      "meaning": "恢复精力，重新充电",
+      "grammar": "I know 后接 you're busy with work；but 转折后 also need to take some time off，说明再忙也要休息。to recharge those batteries 表示目的。",
+      "listening": "先听 but 后的 need，再听 take some time off，后面 to recharge 说明目的是恢复精力。"
+    },
+    {
+      "index": 20,
+      "start": 250.17,
+      "end": 257.95,
+      "text": "So, should you plan one big vacation for the year, or should you take multiple short vacations throughout?",
+      "zh": "那么，你应该一年安排一次长假，还是应该多次休短假？",
+      "phrase": "multiple short vacations",
+      "meaning": "多次短期度假",
+      "grammar": "用 should you...or should you...提出两个对立选择。throughout 在这里表示全年的各个时间段。",
+      "listening": "注意选择问句中的 one big vacation 和 multiple short vacations，抓住两个计划之间的分叉。"
+    },
+    {
+      "index": 21,
+      "start": 259.13,
+      "end": 260.87,
+      "text": "Quantity can sometimes beat quality.",
+      "zh": "数量有时能胜过质量。",
+      "phrase": "beat",
+      "meaning": "胜过",
+      "grammar": "句子短，主语 quantity 与宾语 quality 形成对照，sometimes 限定不完全绝对。",
+      "listening": "听清 beat 表示比较结果。这里数量对应短期多次，质量对应一次长假。"
+    },
+    {
+      "index": 22,
+      "start": 261.77,
+      "end": 268.27,
+      "text": "First and foremost, regardless of how you use your vacation days, you need to be using them, and soon.",
+      "zh": "首先，无论你怎样使用你的休假日，你都需要用掉它们，而且很快就要行动。",
+      "phrase": "first and foremost",
+      "meaning": "首先，最重要的是",
+      "grammar": "regardless of how... 引导让步，先不管使用方式。主句 you need to be using them，加上 and soon 强调紧迫。",
+      "listening": "听到 first and foremost，知道后面是首要建议。regardless of how 后先别急着记，用假如何不重要，真正要听的是 need to be using them。"
+    },
+    {
+      "index": 23,
+      "start": 268.89,
+      "end": 273.21,
+      "text": "The longer you put off your time off, the worse you're making things for yourself.",
+      "zh": "你越推迟休息，就越会让自己陷入更糟的处境。",
+      "phrase": "put off",
+      "meaning": "推迟",
+      "grammar": "the + 比较级，the + 比较级 结构，表示越……越……。put off 的宾语是 your time off。",
+      "listening": "抓住 the longer...the worse...句型，比较变化。第二句里的 yourself 说明是针对自己。"
+    },
+    {
+      "index": 24,
+      "start": 273.99,
+      "end": 284.99,
+      "text": "One 9-year-long study published in Psychosomatic Medicine suggests not taking at least one vacation a year may increase your risk of mortality due to heart disease.",
+      "zh": "一项发表在《心身医学》期刊、持续九年的研究提示，一年连一次假都不休，可能会增加死于心脏病的风险。",
+      "phrase": "at least",
+      "meaning": "至少",
+      "grammar": "study 后 published... 作定语。suggests 后接宾语从句，not taking at least one vacation a year 是动名词短语作主语，may increase 表示可能风险。",
+      "listening": "听到 9-year-long study 后留意 suggests 后的结论：not taking...vacation 和 may increase your risk of mortality。"
+    },
+    {
+      "index": 25,
+      "start": 285.63,
+      "end": 289.83,
+      "text": "So, not only are you killing your joy, you're possibly killing yourself.",
+      "zh": "所以，你不仅正在扼杀自己的快乐，还可能在伤害自己的生命。",
+      "phrase": "killing your joy",
+      "meaning": "扼杀快乐",
+      "grammar": "so 引出结论。not only 放在句首，后面用 are you 倒装，后半句 possibly 表示可能。",
+      "listening": "听到 not only 后注意倒装结构；后半句 possibly 说明生命风险不是绝对会发生。"
+    },
+    {
+      "index": 26,
+      "start": 290.41,
+      "end": 291.57,
+      "text": "Give yourself a break, folks.",
+      "zh": "各位，让自己喘口气吧。",
+      "phrase": "give yourself a break",
+      "meaning": "让自己休息一下",
+      "grammar": "祈使句。you 的反身代词 yourself 与谓语 give 的间接宾语。folks 用于称呼听众。",
+      "listening": "听到 give...a break，确认这是直接呼吁，不是在陈述研究。"
+    },
+    {
+      "index": 27,
+      "start": 292.75,
+      "end": 306.23,
+      "text": "When you should take those breaks, however, depends on a few factors: how many days you have available to use, what activities bring you joy, whether you have a family or not, and other variables come into play.",
+      "zh": "然而，你应该什么时候休这些假，取决于几个因素：你有多少天可用，什么活动让你开心，你是否有家人，以及其他变量也在起作用。",
+      "phrase": "come into play",
+      "meaning": "开始起作用",
+      "grammar": "主语是 When you should take those breaks，整个名词性从句作主语，depends on 后接多个并列因素。whether...or not 是是否。",
+      "listening": "听清 however 后主语 when；在列举多项因素时，记住 how many days、what activities、whether family 和 other variables。"
+    },
+    {
+      "index": 28,
+      "start": 306.23,
+      "end": 314.85,
+      "text": "Because of that, there's no perfect formula that works for everyone, but there are still a few things everyone can try to shoot for.",
+      "zh": "正因为这样，没有适合所有人的完美公式，但仍有一些大家可以尝试争取的目标。",
+      "phrase": "shoot for",
+      "meaning": "争取，努力实现",
+      "grammar": "Because of that 承接上文。there's no perfect formula that works for everyone 表否定；but 转折后 there are still... 表仍然有可尝试的方向。",
+      "listening": "听到 no perfect formula 后等 but，把注意力放在后面 still a few things 和 shoot for。"
+    },
+    {
+      "index": 29,
+      "start": 315.61,
+      "end": 323.47,
+      "text": "We know that in terms of maximizing relaxation, you should aim for vacations that range somewhere between 7 and 11 days long.",
+      "zh": "我们知道，就最大化放松而言，你应该争取休假长度大约在 7 到 11 天之间。",
+      "phrase": "in terms of",
+      "meaning": "就……而言",
+      "grammar": "that 引导宾语从句。in terms of maximizing relaxation 是范围状语。range somewhere between 7 and 11 days long 修饰 vacations。",
+      "listening": "听到 in terms of 后，抓住 maximizing relaxation；真正数字范围是 7 to 11 days，不是随意数字。"
+    },
+    {
+      "index": 30,
+      "start": 324.05,
+      "end": 330.13,
+      "text": "That gives you enough time to let go of your stress at work, completely loosen up, and achieve full-on calm.",
+      "zh": "那样你才有足够时间放下工作压力，彻底放松，并达到完全平静。",
+      "phrase": "let go of",
+      "meaning": "放下，释放",
+      "grammar": "That 指上一句的 7 到 11 天假期。to let go...，completely loosen up，and achieve... 三个不定式并列作目的。",
+      "listening": "听到 That gives you enough time 后，连续三项 to do；这些是长假期带来的效果。"
+    },
+    {
+      "index": 31,
+      "start": 330.81,
+      "end": 338.69,
+      "text": "That above-mentioned study also recommends you space out your vacations evenly instead of using up all of your days at once.",
+      "zh": "上面提到的研究还建议你把假期均匀地分散开，而不是一次性用完所有天数。",
+      "phrase": "space out",
+      "meaning": "把……间隔开，分散",
+      "grammar": "recommends 后接宾语从句 you space out...；instead of 引出被否定的做法，强调对比。",
+      "listening": "重点听 recommends 后的 space out...evenly，这是建议的核心动作；instead of 后面是一次性用完。"
+    },
+    {
+      "index": 32,
+      "start": 339.45,
+      "end": 344.03,
+      "text": "Eight days might sound like a lot for someone who only gets 10 days of vacation a year.",
+      "zh": "对于一个每年只有十天假期的人来说，八天可能听起来很长。",
+      "phrase": "sound like",
+      "meaning": "听起来像",
+      "grammar": "might sound like 表示不确定的推测；who only gets 10 days... 定语从句修饰 someone。",
+      "listening": "听到 Eight days 和 10 days，注意不是在说同一个人；八天是对十天假期的占用。"
+    },
+    {
+      "index": 33,
+      "start": 344.51,
+      "end": 350.87,
+      "text": "But if you frame them with weekends, you can manage two evenly spaced 8-day vacations a year.",
+      "zh": "但如果你把假期与周末连在一起安排，你一年就能安排出两次间隔均匀的八天假期。",
+      "phrase": "frame them with weekends",
+      "meaning": "把假期和周末搭配起来计算",
+      "grammar": "if 引导条件句。them 指前面的 vacation days。manage 后接 two evenly spaced 8-day vacations。",
+      "listening": "听到 but if 后，抓住 frame them with weekends 这个条件；结果是 two evenly spaced 8-day vacations。"
+    },
+    {
+      "index": 34,
+      "start": 351.63,
+      "end": 359.51,
+      "text": "If you have 14 days of paid leave, that's almost three separate 8-day vacations you can use to split your year into thirds.",
+      "zh": "如果你有十四天带薪假，那差不多可以安排三次独立的八天假期，把一年分成三段。",
+      "phrase": "paid leave",
+      "meaning": "带薪假",
+      "grammar": "if 引导条件，主句 that's almost three separate 8-day vacations。you can use... 是定语从句，说明用途。",
+      "listening": "听到 14 days 不要当作固定要求，后面 almost three separate 8-day vacations 是条件下的推算。"
+    },
+    {
+      "index": 35,
+      "start": 360.25,
+      "end": 371.51,
+      "text": "As tempting as it might be to use all your days to take one long summer break, your overall goal should be to achieve the perfect balance between length plus joy and frequency.",
+      "zh": "尽管把所有天数用来休一个漫长的暑假很诱人，但你的总目标应该是在时长加快乐与频率之间取得完美平衡。",
+      "phrase": "as tempting as it might be",
+      "meaning": "尽管这很诱人",
+      "grammar": "as tempting as... 引导让步，先承认一次性休长假很诱人。主句 overall goal should be... 说明真正的目标。",
+      "listening": "听到 as tempting as 后，心里留一个让步；重点听后半句 achieve the perfect balance between length plus joy and frequency。"
+    },
+    {
+      "index": 36,
+      "start": 372.37,
+      "end": 379.29,
+      "text": "Vacation frequency is important because planning multiple breaks throughout the year means you always have something to look forward to.",
+      "zh": "休假频率很重要，因为全年安排多次休息意味着你总有值得期待的事。",
+      "phrase": "look forward to",
+      "meaning": "期待",
+      "grammar": "because 引出原因。planning multiple breaks 作主语，means 后接宾语从句。something to look forward to 是期待的事。",
+      "listening": "听到 because 后，抓住 planning multiple breaks 和 you always have something to look forward to。"
+    },
+    {
+      "index": 37,
+      "start": 379.79,
+      "end": 384.41,
+      "text": "Planning things and the anticipation that comes with it tend to make us happier.",
+      "zh": "做计划以及随之而来的期待往往会让我们更快乐。",
+      "phrase": "tend to",
+      "meaning": "往往会",
+      "grammar": "Planning things 和 the anticipation... 并列主语，谓语 tend to make us happier；that comes with it 修饰 anticipation。",
+      "listening": "抓住并列主语 planning things 和 anticipation；tend to make us happier 是结论。"
+    },
+    {
+      "index": 38,
+      "start": 384.95,
+      "end": 397.55,
+      "text": "If you only take one long vacation every year, the excitement builds much more slowly and seems so far off that it can actually lead to feelings of despair.",
+      "zh": "如果你每年只休一次长假，兴奋感会积累得慢得多，而且似乎遥遥无期，甚至可能真的带来绝望感。",
+      "phrase": "lead to",
+      "meaning": "导致",
+      "grammar": "if 条件句。主句有两个并列谓语：builds 和 seems so far off that...，so...that 引出结果，it 指 the excitement。",
+      "listening": "听到 if you only take one long vacation 后，对照前文；听清 builds much more slowly 和 lead to feelings of despair。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 19,
+      "prompt": "What does the speaker say about people not taking any vacation?",
+      "answer": "B",
+      "listen": "把一直不休假的后果听完整，留意说话人先说研究风险，还是马上给了个人建议。",
+      "evidence": [
+        25
+      ],
+      "clip": [
+        268.82,
+        289.85
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "They will suffer a breakdown soon.",
+          "zh": "很快崩溃",
+          "reason": "研究说的是死亡风险上升，没有说人很快会崩溃。",
+          "tag": "过度推断",
+          "refs": [
+            24
+          ]
+        },
+        {
+          "key": "B",
+          "text": "They will be losing both joy and life.",
+          "zh": "失去快乐并危及生命",
+          "reason": "not only...killing your joy 对应失去快乐；you're possibly killing yourself 对应危及生命。B 把可能风险概括为失去快乐和生命。",
+          "tag": "同义概括",
+          "refs": [
+            24,
+            25
+          ]
+        },
+        {
+          "key": "C",
+          "text": "They will be putting themselves and family at risk.",
+          "zh": "危及自己和家人",
+          "reason": "风险指向自己的健康，家人只是后面判断休假安排的因素之一，没有被说成风险对象。",
+          "tag": "主体偷换",
+          "refs": [
+            24,
+            27
+          ]
+        },
+        {
+          "key": "D",
+          "text": "They will make things worse for people around them.",
+          "zh": "让周围人境况变差",
+          "reason": "worse 指自己拖延休假的后果，没有转到周围人。",
+          "tag": "主体偷换",
+          "refs": [
+            23
+          ]
+        }
+      ],
+      "promptZh": "讲话者如何描述完全不休假的人？",
+      "marks": [
+        {
+          "index": 25,
+          "role": "answer",
+          "option": "B",
+          "quote": "not only are you killing your joy, you're possibly killing yourself",
+          "reason": "直接概括出失去快乐和危及生命的后果。"
+        },
+        {
+          "index": 24,
+          "role": "support",
+          "option": "B",
+          "quote": "may increase your risk of mortality due to heart disease",
+          "reason": "研究风险支撑生命受损。"
+        },
+        {
+          "index": 23,
+          "role": "trap",
+          "option": "D",
+          "quote": "the worse you're making things for yourself",
+          "reason": "worse 是让自己处境变糟，不是让周围人变差。"
+        },
+        {
+          "index": 27,
+          "role": "trap",
+          "option": "C",
+          "quote": "whether you have a family or not",
+          "reason": "家人只是判断休假安排的因素，并未被说成风险对象。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问完全不休假会怎样。听到 study suggests not taking at least one vacation a year may increase... mortality，先听清研究的风险是死亡上升。接着 so 后听到 not only... killing your joy, you're possibly killing yourself，对应 B 的失去快乐和可能危及生命。C 好像也提到风险，但 family 只是后面决定休假安排的因素之一，不是被危及的对象。D 说让周围人变糟，原文 worse 是针对 yourself。A 的 breakdown 更是没有出现。",
+          "refs": [
+            23,
+            24,
+            25,
+            27
+          ]
+        }
+      ],
+      "strategy": "先定位完全不休假。听到研究结论里的 may increase... mortality 后，注意 so 后把后果归到快乐和生命两个层面。后面 family、worse 虽然都有出现，但作用不同，不要混入答案。",
+      "pairs": [
+        {
+          "phrase": "not taking at least one vacation a year",
+          "equivalent": "not taking any vacation",
+          "note": "题干概括为完全不休假。",
+          "index": 24
+        },
+        {
+          "phrase": "killing your joy",
+          "equivalent": "losing both joy",
+          "note": "失去快乐。",
+          "index": 25
+        },
+        {
+          "phrase": "possibly killing yourself",
+          "equivalent": "life",
+          "note": "将可能风险概括为失去生命。",
+          "index": 25
+        }
+      ]
+    },
+    {
+      "number": 20,
+      "prompt": "What does the 9-year study recommend people do when planning vacations?",
+      "answer": "C",
+      "listen": "注意 recommends 后的总原则，以及 10 天、14 天这类数字是不是只为举例。",
+      "evidence": [
+        31
+      ],
+      "clip": [
+        323.98,
+        338.71
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Spend 14 days for vacation every year.",
+          "zh": "每年休 14 天",
+          "reason": "14 天是假设本来拥有的带薪假，不是每个人应休的天数。",
+          "tag": "条件偷换",
+          "refs": [
+            34
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Aim for three separate vacations yearly.",
+          "zh": "争取每年三次",
+          "reason": "接近三次来自一个配合周末的计算例子。",
+          "tag": "过度概括",
+          "refs": [
+            34
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Space out their vacations evenly instead of taking one long vacation.",
+          "zh": "把假期均匀分散",
+          "reason": "研究明确建议均匀分开休，不要一次用完。",
+          "tag": "同义概括",
+          "refs": [
+            31
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Use all their days off for a long summer break to achieve full-on calm.",
+          "zh": "把假全用在一次暑假",
+          "reason": "录音承认暑假一次休完很诱人，给出的建议仍是兼顾频次和时长。",
+          "tag": "与建议相反",
+          "refs": [
+            30,
+            35
+          ]
+        }
+      ],
+      "promptZh": "这项为期九年的研究建议人们在规划假期时怎么做？",
+      "marks": [
+        {
+          "index": 31,
+          "role": "answer",
+          "option": "C",
+          "quote": "space out your vacations evenly instead of using up all of your days at once",
+          "reason": "研究建议均匀分散假期，不要一次性用光。"
+        },
+        {
+          "index": 34,
+          "role": "trap",
+          "option": "A",
+          "quote": "14 days of paid leave",
+          "reason": "这是假设的带薪假条件，不是应休天数。"
+        },
+        {
+          "index": 34,
+          "role": "trap",
+          "option": "B",
+          "quote": "almost three separate 8-day vacations",
+          "reason": "三次是 14 天假期的推算，不是研究对所有人的建议。"
+        },
+        {
+          "index": 35,
+          "role": "trap",
+          "option": "D",
+          "quote": "use all your days to take one long summer break",
+          "reason": "原文承认这种想法诱人，但并未推荐。"
+        },
+        {
+          "index": 30,
+          "role": "trap",
+          "option": "D",
+          "quote": "full-on calm",
+          "reason": "长假期可以带来平静，但这不是建议休完一次暑假的依据。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问这项九年研究建议人们如何规划假期。听到 above-mentioned study also recommends 后，重点不是数字，而是后面的 space out your vacations evenly。instead of using up all of your days at once 明确否定了把假一次用完。之前虽然提到 7 到 11 天，但那是为了充分放松；后面 14 天、三次、暑假都只是举例或反例。A 的 14 天是假设自己拥有的带薪假，B 的三次来自 14 天假期的例子，D 的一次长假则是原文让步提到的诱人想法，都不是研究的统一建议。",
+          "refs": [
+            29,
+            31,
+            34,
+            35
+          ]
+        }
+      ],
+      "strategy": "题干关键词是 study recommend。听到 space out evenly 后，确认这是建议的核心；instead of 后是被排除的集中休假。数字例子本身不是统一建议。",
+      "pairs": [
+        {
+          "phrase": "space out your vacations evenly",
+          "equivalent": "Space out their vacations evenly",
+          "note": "建议动作同义，只更换代词。",
+          "index": 31
+        },
+        {
+          "phrase": "instead of using up all of your days at once",
+          "equivalent": "instead of taking one long vacation",
+          "note": "否定一次性用完，改写为否定一次长假。",
+          "index": 31
+        }
+      ]
+    },
+    {
+      "number": 21,
+      "prompt": "Why is vacation frequency important according to the speaker?",
+      "answer": "D",
+      "listen": "段尾解释分几次休为什么有好处。听到 look forward to 后，继续等说话人点明情绪结果。",
+      "evidence": [
+        37
+      ],
+      "clip": [
+        360.18,
+        384.43
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Expecting to have more vacations in a year will boost one's work efficiency.",
+          "zh": "工作效率提高",
+          "reason": "原声说期待带来快乐，没有谈效率。",
+          "tag": "无中生有",
+          "refs": [
+            37
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Anticipating more vacations would reduce one's feelings of despair at work.",
+          "zh": "工作时少些绝望",
+          "reason": "绝望感出现在一年只休一次、下一次假期太远的对照里，没限定发生在工作时。",
+          "tag": "范围偷换",
+          "refs": [
+            38
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Taking more than three vacations yearly would prolong one's excitement.",
+          "zh": "休超三次延长兴奋",
+          "reason": "原声没有设定三次门槛，也没有说延长兴奋。",
+          "tag": "无中生有",
+          "refs": [
+            34
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Planning multiple breaks throughout the year will add to one's happiness.",
+          "zh": "多次休息增加幸福感",
+          "reason": "多次安排休息带来持续的期待，原声说这种期待让人更开心。",
+          "tag": "同义概括",
+          "refs": [
+            36,
+            37
+          ]
+        }
+      ],
+      "promptZh": "根据讲话者，为什么休假频率很重要？",
+      "marks": [
+        {
+          "index": 37,
+          "role": "answer",
+          "option": "D",
+          "quote": "Planning things and the anticipation that comes with it tend to make us happier",
+          "reason": "计划和期待带来快乐，对应 D 的 add to happiness。"
+        },
+        {
+          "index": 36,
+          "role": "support",
+          "option": "D",
+          "quote": "planning multiple breaks throughout the year means you always have something to look forward to",
+          "reason": "多次安排假期带来持续期待，是快乐的原因。"
+        },
+        {
+          "index": 38,
+          "role": "trap",
+          "option": "B",
+          "quote": "lead to feelings of despair",
+          "reason": "绝望属于一年一次长假的后果，不是工作时的状态。"
+        },
+        {
+          "index": 34,
+          "role": "trap",
+          "option": "C",
+          "quote": "almost three separate 8-day vacations",
+          "reason": "三次只是 14 天假期的例子，不是提高兴奋的阈值。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问休假频率重要的原因。听到 Vacation frequency is important because 时，后文给出第一条原因：planning multiple breaks throughout the year means you always have something to look forward to。继续听到 Planning things and the anticipation... tend to make us happier，说明计划和期待会让人更快乐。D 把这两句概括为增加幸福感。B 的 despair 来自后文一年只休一次长假的对比，而不是多次休假的频率；A 的效率原文没有出现；C 的三次只是 14 天假期的例子。",
+          "refs": [
+            34,
+            36,
+            37,
+            38
+          ]
+        }
+      ],
+      "strategy": "题干问 frequency important 的原因。听到 because 后进入原因解释，先出现 planning multiple breaks，再出现 anticipation 和 happier。对比句 one long vacation 的 despair 是干扰来源，要保持与题干主语一致。",
+      "pairs": [
+        {
+          "phrase": "planning multiple breaks throughout the year",
+          "equivalent": "Planning multiple breaks throughout the year",
+          "note": "原文与正确选项几乎原词对应。",
+          "index": 36
+        },
+        {
+          "phrase": "tend to make us happier",
+          "equivalent": "add to one's happiness",
+          "note": "更开心改写为增加幸福感。",
+          "index": 37
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "这段讲座讨论如何安排休假。开头从“数量有时胜过质量”破题，提出休一次长假还是多次短假的问题，并强调最重要的是尽快休假。拖延会让自己状态更糟，长期不休假甚至增加死亡风险。因人而异，没有统一公式，但可争取每次休7到11天，研究也建议把假期均匀分散，不要一次用完。后面用10天和14天假期举例，说明借助周末可安排多次八天假期。最后解释频率重要：多次休假让人总有期待，计划和期待更快乐；一年只休一次长假反而可能带来绝望。",
+      "refs": [
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        27,
+        28,
+        29,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38
+      ]
+    }
+  ]
+}

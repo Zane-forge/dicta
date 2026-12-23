@@ -1,0 +1,863 @@
+{
+  "edition": "2025 年 6 月六级 · 第 1 套",
+  "sectionName": "Section A · Conversation 2",
+  "titleEn": "Talking About a Career in Law",
+  "titleZh": "谈论法律职业",
+  "summary": "女士询问男士是否进一步考虑学法律。男士认为法律职业很美好，并介绍自己是房地产事务律师，主要调解土地纠纷、促成庭外和解。他强调法律从业者需要良好的人际交往和表达能力。最后两人比较了财产法和刑法。",
+  "structure": [
+    {
+      "label": "引入话题",
+      "detail": "女士询问是否考虑学法律",
+      "start": 32,
+      "end": 35
+    },
+    {
+      "label": "法律职业总评",
+      "detail": "男士认为法律职业美好，大众却觉得枯燥",
+      "start": 36,
+      "end": 38
+    },
+    {
+      "label": "男士的实务领域",
+      "detail": "房地产事务律师、调解土地纠纷与仲裁",
+      "start": 39,
+      "end": 50
+    },
+    {
+      "label": "庭外解决与职业素养",
+      "detail": "避免诉讼及法律从业者所需能力",
+      "start": 51,
+      "end": 57
+    },
+    {
+      "label": "刑法与财产法比较",
+      "detail": "女士对刑法感兴趣，男士比较两领域",
+      "start": 58,
+      "end": 62
+    }
+  ],
+  "difficulty": "对话中的法律术语较多，如 solicitor、real estate、mediate land disputes、arbitrate、eloquent、articulate；同时观点由不同说话人提出，容易张冠李戴。要把“许多人认为无聊”和“说话人自己认为美好”分开，并注意女士的总结与男士的补充。",
+  "id": "cet6y202506-t1s1-q5-8",
+  "groupId": "cet6y202506-t1-p1-q1-8",
+  "section": "t1s1",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/2025-06-1.json",
+  "title": "Conversation 2 · Questions 5–8",
+  "audio": "cet6y202506/audio/cet6y202506-t1-p1.mp3",
+  "passageAudio": {
+    "start": 184.51,
+    "end": 381.65
+  },
+  "sentences": [
+    {
+      "index": 32,
+      "start": 186.53,
+      "end": 188.85,
+      "text": "Have you given more thought to studying law?",
+      "zh": "你进一步考虑过学法律吗？",
+      "phrase": "give more thought to",
+      "meaning": "进一步考虑",
+      "grammar": "现在完成时疑问句，询问对方是否已经做了更多考虑。",
+      "listening": "听到 Have you given more thought 后，抓 studying law。"
+    },
+    {
+      "index": 33,
+      "start": 189.51,
+      "end": 191.59,
+      "text": "I've been thinking about it a lot, yes.",
+      "zh": "我一直在想这件事，想得很多。",
+      "phrase": "think about",
+      "meaning": "考虑",
+      "grammar": "现在完成进行时表示从过去持续到现在的思考。",
+      "listening": "注意 I've been thinking，确认男士在认真考虑。"
+    },
+    {
+      "index": 34,
+      "start": 192.15,
+      "end": 194.65,
+      "text": "In fact, this is why I wished to speak to you.",
+      "zh": "事实上，这正是我想和你谈谈的原因。",
+      "phrase": "in fact",
+      "meaning": "实际上",
+      "grammar": "In fact 加强语气，why 引导表语从句说明原因。",
+      "listening": "听到 In fact 后，注意后面解释找对方谈话的原因。"
+    },
+    {
+      "index": 35,
+      "start": 195.31,
+      "end": 197.57,
+      "text": "I wanted to hear more about what it's like.",
+      "zh": "我想更多地了解它到底是什么样的。",
+      "phrase": "hear more about",
+      "meaning": "了解更多",
+      "grammar": "what it's like 作 about 的宾语从句，表示实际情况。",
+      "listening": "抓住 hear more about 后 what it's like。"
+    },
+    {
+      "index": 36,
+      "start": 197.69,
+      "end": 200.65,
+      "text": "A career in law is a beautiful thing in my opinion.",
+      "zh": "在我看来，法律职业是一件美好的事。",
+      "phrase": "in my opinion",
+      "meaning": "在我看来",
+      "grammar": "主系表结构，句末 in my opinion 明确是个人观点。",
+      "listening": "留意 in my opinion，说明这是说话人自己的评价。"
+    },
+    {
+      "index": 37,
+      "start": 201.07,
+      "end": 204.43,
+      "text": "Many people will say it's a boring field, but I disagree.",
+      "zh": "很多人会说这个领域很枯燥，但我不同意。",
+      "phrase": "disagree",
+      "meaning": "不同意",
+      "grammar": "Many people will say... but I disagree 转折对比大众看法和个人看法。",
+      "listening": "先抓 many people 的评价，再听 but 后的不同看法。"
+    },
+    {
+      "index": 38,
+      "start": 204.99,
+      "end": 209.03,
+      "text": "The thing is there are many different branches of law and many different jobs.",
+      "zh": "问题是法律有很多不同分支，也有许多不同的工作。",
+      "phrase": "branches of law",
+      "meaning": "法律分支",
+      "grammar": "The thing is 引出解释，there are 并列两个名词短语。",
+      "listening": "听到 branches 后继续等 jobs，把握列举。"
+    },
+    {
+      "index": 39,
+      "start": 209.73,
+      "end": 212.93,
+      "text": "You are involved with buildings and construction, right?",
+      "zh": "你从事的是建筑和施工领域，对吗？",
+      "phrase": "be involved with",
+      "meaning": "从事、参与",
+      "grammar": "一般现在时问句，right 表求证。",
+      "listening": "听到 involved with 后抓 buildings and construction。"
+    },
+    {
+      "index": 40,
+      "start": 213.27,
+      "end": 213.65,
+      "text": "Correct.",
+      "zh": "没错。",
+      "phrase": "Correct.",
+      "meaning": "对",
+      "grammar": "省略句，表示确认。",
+      "listening": "听到简短确认后，注意接下来补充的信息。"
+    },
+    {
+      "index": 41,
+      "start": 214.32,
+      "end": 216.94,
+      "text": "I'm a solicitor, specializing in real estate.",
+      "zh": "我是一名事务律师，专门从事房地产方面的工作。",
+      "phrase": "solicitor",
+      "meaning": "事务律师",
+      "grammar": "现在分词 specializing 作伴随，说明具体领域。",
+      "listening": "先听 solicitor，再听 specializing in real estate。"
+    },
+    {
+      "index": 42,
+      "start": 217.28,
+      "end": 220.01,
+      "text": "Most of my work involves mediating land disputes.",
+      "zh": "我的大部分工作涉及调解土地纠纷。",
+      "phrase": "mediate disputes",
+      "meaning": "调解纠纷",
+      "grammar": "Most of my work 作主语，involves doing 说明工作内容。",
+      "listening": "抓住 Most of my work involves 后 mediating land disputes。"
+    },
+    {
+      "index": 43,
+      "start": 220.43,
+      "end": 222.11,
+      "text": "Do you mind giving me an example?",
+      "zh": "你介意给我举个例子吗？",
+      "phrase": "Do you mind",
+      "meaning": "你介意吗",
+      "grammar": "Do you mind doing 是委婉请求。",
+      "listening": "听到 giving me an example，确认对方请求举例。"
+    },
+    {
+      "index": 44,
+      "start": 222.11,
+      "end": 222.95,
+      "text": "Sure.",
+      "zh": "当然可以。",
+      "phrase": "Sure.",
+      "meaning": "当然",
+      "grammar": "省略句，表示同意。",
+      "listening": "注意后面将开始举例。"
+    },
+    {
+      "index": 45,
+      "start": 224.29,
+      "end": 228.83,
+      "text": "So in many cases I am employed to arbitrate between two clashing parties.",
+      "zh": "所以在很多情况下，我受雇在冲突双方之间进行仲裁。",
+      "phrase": "arbitrate between",
+      "meaning": "在……之间仲裁",
+      "grammar": "employ sb to do 表示受雇做某事，between 引出双方。",
+      "listening": "听到 arbitrate 和 between 后抓 clashing parties。"
+    },
+    {
+      "index": 46,
+      "start": 229.35,
+      "end": 236.89,
+      "text": "Let's say for example, there are two landowners who are in a thorny disagreement about something like the borders of their adjacent plots.",
+      "zh": "比如说，有两位土地所有者，对相邻地块的边界问题争执不下。",
+      "phrase": "thorny disagreement",
+      "meaning": "棘手的争执",
+      "grammar": "Let's say for example 引出例子，who 从句修饰 landowners。",
+      "listening": "先听 two landowners，再抓 disagreement about borders of adjacent plots。"
+    },
+    {
+      "index": 47,
+      "start": 237.71,
+      "end": 241.29,
+      "text": "Someone may employ me to break the deadlock and resolve the dispute.",
+      "zh": "有人可能会雇我来打破僵局、解决纠纷。",
+      "phrase": "break the deadlock",
+      "meaning": "打破僵局",
+      "grammar": "employ sb to do 后接两个并列动词 break 和 resolve。",
+      "listening": "抓 break the deadlock 和 resolve the dispute 两个动作。"
+    },
+    {
+      "index": 48,
+      "start": 241.97,
+      "end": 245.65,
+      "text": "Often my work involves negotiating agreements, plain and simple.",
+      "zh": "我的工作常常涉及谈判协议，简单明了。",
+      "phrase": "negotiate agreements",
+      "meaning": "谈判协议",
+      "grammar": "involves doing 说明工作内容，plain and simple 作补充评价。",
+      "listening": "听到 negotiating agreements 后注意 plain and simple。"
+    },
+    {
+      "index": 49,
+      "start": 246.27,
+      "end": 256.71,
+      "text": "So you are saying that a lot of what you do is fix people's legal issues, like you try to find a solution that benefits everyone and that prevents a problem from escalating.",
+      "zh": "所以你是说，你做的很多工作是解决人们的法律问题，比如设法找到让所有人受益并防止问题升级的办法。",
+      "phrase": "find a solution",
+      "meaning": "找到解决方案",
+      "grammar": "So you are saying that... 总结对方的话；like 后两个 that 从句修饰 solution。",
+      "listening": "听清 fix legal issues 以及 prevents a problem from escalating。"
+    },
+    {
+      "index": 50,
+      "start": 257.73,
+      "end": 258.81,
+      "text": "Exactly, well put.",
+      "zh": "完全正确，说得好。",
+      "phrase": "well put",
+      "meaning": "说得好",
+      "grammar": "口语肯定对方总结。",
+      "listening": "确认对方总结得到认可。"
+    },
+    {
+      "index": 51,
+      "start": 259.41,
+      "end": 265.99,
+      "text": "You need to remember that courts, like all bureaucracies really, can be very messy, frustrating, and expensive.",
+      "zh": "你要记住，法院就像所有官僚机构一样，可能非常混乱、令人沮丧且费用高昂。",
+      "phrase": "bureaucracies",
+      "meaning": "官僚机构",
+      "grammar": "like all bureaucracies really 插入类比，三个形容词并列。",
+      "listening": "抓 messy、frustrating、expensive 三个评价。"
+    },
+    {
+      "index": 52,
+      "start": 266.29,
+      "end": 271.47,
+      "text": "For this reason, it's usually better to resolve problems outside of court whenever possible.",
+      "zh": "因此，只要有可能，最好还是在庭外解决问题。",
+      "phrase": "outside of court",
+      "meaning": "庭外",
+      "grammar": "For this reason 承接上文原因，it's better to resolve... 给出建议。",
+      "listening": "先抓 For this reason，再听 outside of court。"
+    },
+    {
+      "index": 53,
+      "start": 271.93,
+      "end": 272.31,
+      "text": "I see.",
+      "zh": "我明白了。",
+      "phrase": "I see",
+      "meaning": "我明白",
+      "grammar": "口语表示理解。",
+      "listening": "表明对方已经理解。"
+    },
+    {
+      "index": 54,
+      "start": 272.81,
+      "end": 277.17,
+      "text": "So besides knowing the law inside out, you need good people skills, right?",
+      "zh": "那么除了精通法律，你还需要良好的人际交往能力，对吗？",
+      "phrase": "know the law inside out",
+      "meaning": "对法律了如指掌",
+      "grammar": "besides doing 表示此外，you need... right 求证。",
+      "listening": "抓 besides 后 knowing the law inside out，再听 people skills。"
+    },
+    {
+      "index": 55,
+      "start": 277.57,
+      "end": 277.93,
+      "text": "Of course.",
+      "zh": "当然。",
+      "phrase": "Of course.",
+      "meaning": "当然",
+      "grammar": "省略句，表示肯定。",
+      "listening": "肯定后听后续解释。"
+    },
+    {
+      "index": 56,
+      "start": 278.57,
+      "end": 287.07,
+      "text": "Any job that involves people requires good interpersonal skills, and any law professional needs to be very eloquent at articulating that argument.",
+      "zh": "任何与人打交道的工作都需要良好的人际交往能力，任何法律专业人士也都需要非常善于阐释论点。",
+      "phrase": "eloquent at articulating",
+      "meaning": "善于表达",
+      "grammar": "Any job that... and any law professional... 两个并列主句。",
+      "listening": "抓 any law professional needs 后的 very eloquent at articulating that argument。"
+    },
+    {
+      "index": 57,
+      "start": 287.65,
+      "end": 287.91,
+      "text": "Right.",
+      "zh": "对。",
+      "phrase": "Right.",
+      "meaning": "对",
+      "grammar": "简短认同。",
+      "listening": "确认对方回应。"
+    },
+    {
+      "index": 58,
+      "start": 288.41,
+      "end": 291.09,
+      "text": "So I've been thinking about studying criminal law.",
+      "zh": "所以我一直在考虑学习刑法。",
+      "phrase": "criminal law",
+      "meaning": "刑法",
+      "grammar": "现在完成进行时，表示持续考虑。",
+      "listening": "注意说话人转向 criminal law。"
+    },
+    {
+      "index": 59,
+      "start": 291.37,
+      "end": 292.89,
+      "text": "I think it sounds very interesting.",
+      "zh": "我觉得它听起来很有趣。",
+      "phrase": "sounds interesting",
+      "meaning": "听起来有趣",
+      "grammar": "it 指 criminal law，表示看法。",
+      "listening": "抓 interesting，判断女士感受。"
+    },
+    {
+      "index": 60,
+      "start": 293.61,
+      "end": 294.39,
+      "text": "Mm-hmm, yes.",
+      "zh": "嗯，是的。",
+      "phrase": "Mm-hmm",
+      "meaning": "表示同意",
+      "grammar": "语气词，表示肯定。",
+      "listening": "确定男士回应。"
+    },
+    {
+      "index": 61,
+      "start": 295.15,
+      "end": 299.47,
+      "text": "I'd say there's more money in property law, but the stakes are higher in criminal law.",
+      "zh": "我想说财产法更赚钱，但刑法风险更高。",
+      "phrase": "more money in",
+      "meaning": "更赚钱",
+      "grammar": "I'd say 引出比较，but 转折。",
+      "listening": "先听 property law 和 more money，再听 but 后 stakes are higher。"
+    },
+    {
+      "index": 62,
+      "start": 299.85,
+      "end": 301.89,
+      "text": "I can see how you would find it more interesting.",
+      "zh": "我理解你为什么觉得它更有趣。",
+      "phrase": "can see how",
+      "meaning": "理解为什么",
+      "grammar": "how 从句表示原因或方式。",
+      "listening": "听到 I can see how 后注意 find it more interesting。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 5,
+      "prompt": "What will many people say about a career in law?",
+      "answer": "A",
+      "listen": "四项都在评价法律职业。注意区分说话人自己的评价和大众评价，重点是 many people 后面的词。",
+      "evidence": [
+        36,
+        37
+      ],
+      "clip": [
+        195.24,
+        204.45
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "It's boring.",
+          "zh": "法律工作枯燥",
+          "reason": "男士明确说很多人会觉得法律领域无聊。",
+          "tag": "原文概括",
+          "refs": [
+            36,
+            37
+          ]
+        },
+        {
+          "key": "B",
+          "text": "It's challenging.",
+          "zh": "法律工作有挑战",
+          "reason": "后文讲到棘手的纠纷，但录音没有把 challenging 当作大众对职业的评价。",
+          "tag": "无关干扰",
+          "refs": [
+            46
+          ]
+        },
+        {
+          "key": "C",
+          "text": "It's a beautiful thing.",
+          "zh": "从事法律是件美好的事",
+          "reason": "beautiful 是男士自己的评价，不是 many people 的看法。",
+          "tag": "主体混淆",
+          "refs": [
+            36
+          ]
+        },
+        {
+          "key": "D",
+          "text": "It's unlike most jobs.",
+          "zh": "和大多数职业不同",
+          "reason": "男士强调法律内部有很多分支和工作，没有把法律和多数其他职业作比较。",
+          "tag": "过度推断",
+          "refs": [
+            38
+          ]
+        }
+      ],
+      "promptZh": "很多人会怎样评价法律职业？",
+      "marks": [
+        {
+          "index": 36,
+          "role": "trap",
+          "option": "C",
+          "quote": "A career in law is a beautiful thing",
+          "reason": "这是男士自己的观点，不是许多人的评价。"
+        },
+        {
+          "index": 37,
+          "role": "answer",
+          "option": "A",
+          "quote": "it's a boring field",
+          "reason": "明确对应 A 中的 boring。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "听到问 many people 就锁定大众看法。前一句 A career in law is a beautiful thing 里虽然有 beautiful，但它跟的是 in my opinion，是男士自己的评价。下一句 Many people will say it's a boring field 才是题干要找的内容，boring 对应 A。C 的 beautiful 是干扰项，正好把说话人观点和大众观点混在一起。",
+          "refs": [
+            36,
+            37
+          ]
+        }
+      ],
+      "strategy": "题干问许多人的看法。首先听到 A career in law is a beautiful thing，但后面有 in my opinion，说明这是男士自己的观点。接着 Many people will say it's a boring field。许多人的看法对应 boring，即 A。",
+      "pairs": [
+        {
+          "phrase": "it's a boring field",
+          "equivalent": "It's boring.",
+          "note": "许多人说法律领域枯燥，与选项同义。",
+          "index": 37
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "prompt": "What does the man say most of his work involves?",
+      "answer": "D",
+      "listen": "留意男士怎样概括自己的日常工作。区分领域、事务和目的，重点抓 Most of my work involves 后面的内容。",
+      "evidence": [
+        42
+      ],
+      "clip": [
+        213.2,
+        220.03
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Arbitrating between disagreeing solicitors.",
+          "zh": "给意见不合的律师仲裁",
+          "reason": "仲裁的双方是起争议的当事人，举例中是两位土地所有者，不是律师。",
+          "tag": "主体偷换",
+          "refs": [
+            45
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Preventing disputes from escalating.",
+          "zh": "防止纠纷升级",
+          "reason": "防止升级是女士对调解作用的总结，男士概括工作内容时说的是土地纠纷。",
+          "tag": "张冠李戴",
+          "refs": [
+            49
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Buying and selling property.",
+          "zh": "买卖房产",
+          "reason": "他是房地产法律事务律师，但录音说的是调解和谈判，没有说买卖房产。",
+          "tag": "原文未提",
+          "refs": [
+            41
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Mediating land disputes.",
+          "zh": "调解土地纠纷",
+          "reason": "男士直接说自己的大部分工作涉及调解土地纠纷。",
+          "tag": "原词复现",
+          "refs": [
+            42
+          ]
+        }
+      ],
+      "promptZh": "男士说他的大部分工作涉及什么？",
+      "marks": [
+        {
+          "index": 41,
+          "role": "trap",
+          "option": "C",
+          "quote": "specializing in real estate",
+          "reason": "这是他的执业领域，不等于买卖房产。"
+        },
+        {
+          "index": 42,
+          "role": "answer",
+          "option": "D",
+          "quote": "mediating land disputes",
+          "reason": "直接说明大部分工作内容。"
+        },
+        {
+          "index": 45,
+          "role": "trap",
+          "option": "A",
+          "quote": "arbitrate between two clashing parties",
+          "reason": "仲裁的对象是冲突双方，不是意见不合的律师。"
+        },
+        {
+          "index": 49,
+          "role": "trap",
+          "option": "B",
+          "quote": "prevents a problem from escalating",
+          "reason": "这是女士对调解作用的总结，不是男士概括的工作内容。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问男士大部分工作是什么。女士先是确认他从事建筑和施工，男士回答说自己是一名房地产事务律师，但紧接着用 Most of my work involves 引出核心：调解土地纠纷，对应 D。A 听到 arbitrate 容易被带偏，但原句说的是在冲突双方之间仲裁，不是调解律师之间的矛盾。B 的防止升级是女士后来的总结，不是男士对自己工作的概括。",
+          "refs": [
+            41,
+            42,
+            45,
+            49
+          ]
+        }
+      ],
+      "strategy": "题干锁定男士对自己的概括。前面 specializing in real estate 是领域，后文仲裁和防止升级是例子或总结，真正的答案在 Most of my work involves mediating land disputes。",
+      "pairs": [
+        {
+          "phrase": "Most of my work involves",
+          "equivalent": "most of his work involves",
+          "note": "人称转换，题干转述男士的话。",
+          "index": 42
+        },
+        {
+          "phrase": "mediating land disputes",
+          "equivalent": "Mediating land disputes.",
+          "note": "工作内容原词复现。",
+          "index": 42
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "prompt": "Why does the man say it's usually better to resolve problems outside of court whenever possible?",
+      "answer": "C",
+      "listen": "四项都在评价法院。注意抓形容词，并听清后面的建议是否承接这些评价。",
+      "evidence": [
+        52
+      ],
+      "clip": [
+        258.38,
+        271.49
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Courts are intended for fixing major legal disputes.",
+          "zh": "法院专管重大纠纷",
+          "reason": "男士给的是庭外解决的理由，集中在法院程序繁琐和成本高，没有说法院专管重大纠纷。",
+          "tag": "原文未提",
+          "refs": [
+            51,
+            52
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Courts are getting too bureaucratic to function.",
+          "zh": "官僚作风让法院瘫痪",
+          "reason": "他以官僚机构类比法院的繁琐，说到无法运转就把程度加重了。",
+          "tag": "程度夸大",
+          "refs": [
+            51
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Courts can be frustrating and expensive.",
+          "zh": "诉讼让人受挫且昂贵",
+          "reason": "原声直接提到 frustrating 和 expensive，随后说因此最好庭外解决。",
+          "tag": "原词复现",
+          "refs": [
+            51,
+            52
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Courts can be frightening and arbitrary.",
+          "zh": "法院可怕且任意",
+          "reason": "录音里的 frustrating 表示让人挫败，和 frightening“让人害怕”含义不同，也没说法院任意裁决。",
+          "tag": "词义混淆",
+          "refs": [
+            51
+          ]
+        }
+      ],
+      "promptZh": "男士为什么说只要可能，最好在庭外解决问题？",
+      "marks": [
+        {
+          "index": 51,
+          "role": "trap",
+          "option": "B",
+          "quote": "bureaucracies really",
+          "reason": "原文仅以官僚机构类比，B 把程度夸大到无法运转。"
+        },
+        {
+          "index": 51,
+          "role": "trap",
+          "option": "D",
+          "quote": "frustrating",
+          "reason": "原文是 frustrating，不是 frightening。"
+        },
+        {
+          "index": 51,
+          "role": "support",
+          "option": "C",
+          "quote": "expensive",
+          "reason": "直接对应 C 中的 expensive。"
+        },
+        {
+          "index": 52,
+          "role": "answer",
+          "option": "C",
+          "quote": "better to resolve problems outside of court",
+          "reason": "原文用 For this reason 承接前面的 frustrating 和 expensive，由此得出庭外解决的建议。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题目问为什么最好庭外解决。听的时候先抓住法院的评价：像官僚机构一样 messy、frustrating、expensive；紧接着 For this reason 说明这些正是庭外解决的原因。所以 C 把 frustrating 和 expensive 概括出来。B 虽然听到 bureaucracies，但原文只是类比法院混乱，没有说法院无法运转；D 的 frightening 和原文 frustrating 不是一个意思，arbitrary 也没有出现。",
+          "refs": [
+            51,
+            52
+          ]
+        }
+      ],
+      "strategy": "题干问庭外解决的原因。关键在 For this reason 之前，男士提到法院可能 messy、frustrating、expensive，随后说因此最好庭外解决。C 概括了 frustrating 和 expensive 两个原因。",
+      "pairs": [
+        {
+          "phrase": "frustrating",
+          "equivalent": "frustrating",
+          "note": "直接对应选项中的 frustrating。",
+          "index": 51
+        },
+        {
+          "phrase": "expensive",
+          "equivalent": "expensive",
+          "note": "直接对应选项中的 expensive。",
+          "index": 51
+        },
+        {
+          "phrase": "outside of court",
+          "equivalent": "outside of court",
+          "note": "题干原词复现。",
+          "index": 52
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "prompt": "What does the man think is required of any law professional?",
+      "answer": "D",
+      "listen": "留意说话人从自己的调解经历，转到所有法律从业者都要具备的本领；重点听 any law professional needs 后面的表达。",
+      "evidence": [
+        56
+      ],
+      "clip": [
+        277.5,
+        287.09
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "The ability to make arguments in a unique way.",
+          "zh": "以独特方式论证",
+          "reason": "男士强调表达得好，没要求论证方式独特。",
+          "tag": "原文未提",
+          "refs": [
+            56
+          ]
+        },
+        {
+          "key": "B",
+          "text": "The skill of preventing conflicts between parties concerned.",
+          "zh": "预防双方冲突",
+          "reason": "防止冲突升级是前面那个调解案例的效果。",
+          "tag": "张冠李戴",
+          "refs": [
+            49
+          ]
+        },
+        {
+          "key": "C",
+          "text": "The skill of foreseeing any potential stakes in their work.",
+          "zh": "预判潜在利害风险",
+          "reason": "后面说刑法案件 stakes 更高，是比较案件利害，没说要预判所有风险。",
+          "tag": "过度推断",
+          "refs": [
+            61
+          ]
+        },
+        {
+          "key": "D",
+          "text": "The ability to express themselves clearly and forcefully.",
+          "zh": "把观点讲清楚、有说服力",
+          "reason": "eloquent at articulating that argument 说的就是把论点表达得清楚有力。",
+          "tag": "同义改写",
+          "refs": [
+            56
+          ]
+        }
+      ],
+      "promptZh": "男士认为所有法律专业人士都需要具备什么？",
+      "marks": [
+        {
+          "index": 49,
+          "role": "trap",
+          "option": "B",
+          "quote": "prevents a problem from escalating",
+          "reason": "防止问题升级是调解例子中的效果，不是所有法律从业者的要求。"
+        },
+        {
+          "index": 56,
+          "role": "answer",
+          "option": "D",
+          "quote": "very eloquent",
+          "reason": "对应 D 中 clearly and forcefully 表达自己。"
+        },
+        {
+          "index": 56,
+          "role": "trap",
+          "option": "A",
+          "quote": "articulating that argument",
+          "reason": "男士强调表达得好，不是论证方式独特。"
+        },
+        {
+          "index": 61,
+          "role": "trap",
+          "option": "C",
+          "quote": "stakes are higher",
+          "reason": "这里比较案件利害，不是说从业者要预判所有风险。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问所有法律专业人士的要求。男士在谈到人际技能后用 any law professional needs to be very eloquent at articulating that argument，这里的 eloquent 和 articulating 就是要把论点讲得清楚有力，对应 D。A 的 unique 没有出现，原文只强调表达得好；B 的防止冲突升级是前面调解案例的效果；C 的 stakes 是后文比较刑法和财产法时用的，不是对从业者的能力要求。",
+          "refs": [
+            49,
+            56,
+            61
+          ]
+        }
+      ],
+      "strategy": "题干锁定 any law professional。男士先同意人际技能重要，然后说任何与人打交道的工作都需要 good interpersonal skills，并且任何法律专业人士需要 very eloquent at articulating that argument。D 是对 eloquent at articulating 的同义改写。",
+      "pairs": [
+        {
+          "phrase": "very eloquent",
+          "equivalent": "clearly and forcefully",
+          "note": "同义改写：口才好即表达清楚有力。",
+          "index": 56
+        },
+        {
+          "phrase": "articulating that argument",
+          "equivalent": "express themselves",
+          "note": "阐释论点即表达自己的观点。",
+          "index": 56
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "这段对话围绕是否学法律展开。女士先问男士有没有进一步考虑，男士说想多了解，于是女士请他介绍。男士认为法律职业本身很美好，虽然许多人觉得枯燥，但他不同意，并指出法律有多个分支。接着他介绍自己是房地产事务律师，大部分工作是在冲突双方之间仲裁、调解土地纠纷、谈判协议，尽量把问题解决在法院之外，因为诉讼又乱又贵。他还补充，法律从业者除了懂法，还要会与人沟通、善于表达论点。结尾女士表示想学刑法，男士比较说财产法更赚钱，但刑法的利害关系更高。",
+      "refs": [
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        41,
+        42,
+        45,
+        46,
+        47,
+        48,
+        49,
+        51,
+        52,
+        54,
+        56,
+        58,
+        59,
+        61,
+        62
+      ]
+    }
+  ]
+}

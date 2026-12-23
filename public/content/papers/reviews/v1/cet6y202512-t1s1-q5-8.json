@@ -1,0 +1,845 @@
+{
+  "edition": "2025 年 12 月六级 · 第 1 套",
+  "sectionName": "Section A · Conversation 2",
+  "titleEn": "Working Late on a Contract",
+  "titleZh": "一份合同熬到深夜",
+  "summary": "两位同事深夜仍在处理同一份合同，男方因两人疲惫提议收工，女方坚持继续，最后约定再干一小时。两人谈到两个月只做这份合同的疲惫，也争论下周能否完成。女方认为管理层和董事会均支持项目尽快实施，男方最终同意明天同一时间再碰面。",
+  "structure": [
+    {
+      "label": "提议收工与讨价还价",
+      "detail": "时间已晚，男方建议结束，女方争取继续，双方妥协为一小时",
+      "start": 23,
+      "end": 30
+    },
+    {
+      "label": "进展与疲惫",
+      "detail": "两人确认项目有进展，但长期只做同一合同让人疲惫",
+      "start": 31,
+      "end": 37
+    },
+    {
+      "label": "剩余任务与完工时间",
+      "detail": "女方预期下周完成，男方列举章节调整、校对等工作，女方认为只需几天",
+      "start": 38,
+      "end": 44
+    },
+    {
+      "label": "对提交后流程的担忧",
+      "detail": "男方担心董事会挑刺拖延，女方反驳其过于悲观",
+      "start": 45,
+      "end": 53
+    },
+    {
+      "label": "收工约定",
+      "detail": "男方接受，两人约定明天同一时间继续",
+      "start": 54,
+      "end": 54
+    }
+  ],
+  "difficulty": "对话围绕一份长期合同展开，双方对完工时间和后续流程态度相反。听时要分清男方对董事会的担忧和女方对管理层支持的描述，注意 nevertheless、but 和 too 等转折与补充词，以及 next week、a couple of days、a month 等时间表达的归属。",
+  "id": "cet6y202512-t1s1-q5-8",
+  "groupId": "cet6y202512-t1-p1-q1-8",
+  "section": "t1s1",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/2025-12-1.json",
+  "title": "Conversation 2 · Questions 5–8",
+  "audio": "cet6y202512/audio/cet6y202512-t1-p1.mp3",
+  "passageAudio": {
+    "start": 199.03,
+    "end": 385.07
+  },
+  "sentences": [
+    {
+      "index": 23,
+      "start": 201.33,
+      "end": 205.21,
+      "text": "It's getting late and we're both displaying signs of weariness.",
+      "zh": "时间已经很晚了，我们俩都显出了疲惫的样子。",
+      "phrase": "displaying signs of weariness",
+      "meaning": "流露出疲惫的迹象",
+      "grammar": "it 作非人称主语，表示时间晚；and 连接两个原因。we're both 指两人都处于疲劳状态。",
+      "listening": "先抓 late，再听 both displaying signs of weariness，确认是两个人一起累。"
+    },
+    {
+      "index": 24,
+      "start": 205.89,
+      "end": 208.83,
+      "text": "I think we should call it a day and meet again tomorrow morning.",
+      "zh": "我觉得我们今天就到此为止吧，明天早上再继续。",
+      "phrase": "call it a day",
+      "meaning": "今天到此为止；收工",
+      "grammar": "I think 后接宾语从句。we should 引出建议；and 连接两个并列建议：今天收工、明早再见。",
+      "listening": "听到 call it a day，注意它表示结束一天的工作。再听 meet again tomorrow morning，确认不是马上散。"
+    },
+    {
+      "index": 25,
+      "start": 208.73,
+      "end": 209.93,
+      "text": "Oh, come on, Jeff.",
+      "zh": "哎呀，别这样，杰夫。",
+      "phrase": "come on",
+      "meaning": "得了吧；别这样（表示不同意或请求）",
+      "grammar": "直接称呼 Jeff，说明上一句是 Jeff 在提议收工，这里是另一人在反对。",
+      "listening": "人名 Jeff 出现，分清说话人。come on 语气上表示不赞同。"
+    },
+    {
+      "index": 26,
+      "start": 210.01,
+      "end": 211.09,
+      "text": "We are so close!",
+      "zh": "我们马上就快完成了！",
+      "phrase": "so close",
+      "meaning": "非常接近完成",
+      "grammar": "so 加强语气。We are close 表示进度接近目标。",
+      "listening": "听到 close 后，结合上下文判断是接近工作完成，而非距离近。"
+    },
+    {
+      "index": 27,
+      "start": 211.55,
+      "end": 213.05,
+      "text": "Don't you think we are almost done?",
+      "zh": "你不觉得我们已经差不多做完了吗？",
+      "phrase": "almost done",
+      "meaning": "快要做完",
+      "grammar": "反问句 Don't you think 用于寻求认同。are almost done 表示几乎完成。",
+      "listening": "注意否定疑问句的语调，Don't you 表达希望对方同意。"
+    },
+    {
+      "index": 28,
+      "start": 213.49,
+      "end": 215.29,
+      "text": "Let's do two more hours, please.",
+      "zh": "我们再干两个小时吧，拜托了。",
+      "phrase": "two more hours",
+      "meaning": "再干两个小时",
+      "grammar": "Let's 表示提议一起继续；two more hours 是额外时长；please 带恳求语气。",
+      "listening": "重点抓数字 two 和时间单位 hours，记录为额外两小时。"
+    },
+    {
+      "index": 29,
+      "start": 216.37,
+      "end": 218.05,
+      "text": "One hour, then I'm going home.",
+      "zh": "就一个小时，然后我要回家。",
+      "phrase": "then I'm going home",
+      "meaning": "之后我就回家",
+      "grammar": "先给出还价后的时长 One hour，再用 then 交代之后的动作。I'm going home 表示说话人个人安排。",
+      "listening": "抓住数字 One，和前面的 two 对照。then 后面是回家，不是继续加班。"
+    },
+    {
+      "index": 30,
+      "start": 218.87,
+      "end": 219.17,
+      "text": "OK, fine.",
+      "zh": "好吧，行。",
+      "phrase": "OK, fine",
+      "meaning": "好吧，可以（勉强同意）",
+      "grammar": "简短回答表示接受对方提出的一小时安排。",
+      "listening": "听最后 fine 的语调，判断是勉强接受还是干脆同意。"
+    },
+    {
+      "index": 31,
+      "start": 219.65,
+      "end": 225.53,
+      "text": "I think we are making good progress, and that with a few more amendments, we will be all done.",
+      "zh": "我觉得我们进展不错，只要再修改几处，就能全部完成了。",
+      "phrase": "make good progress",
+      "meaning": "进展顺利",
+      "grammar": "I think 后的宾语从句由两个分句组成。第二分句 that 指前面“进展不错”，with a few more amendments 表示剩下要做的事。",
+      "listening": "先抓 making good progress；再听 a few more amendments，明白还需少量修改。"
+    },
+    {
+      "index": 32,
+      "start": 226.17,
+      "end": 227.71,
+      "text": "I'm sure looking forward to it.",
+      "zh": "我真的很期待它结束。",
+      "phrase": "look forward to",
+      "meaning": "期待",
+      "grammar": "look forward to 后接 it，代指工作完成。I'm sure 在这里是口语中加强肯定语气。",
+      "listening": "注意 sure 和 looking forward to it，表达期待完工。"
+    },
+    {
+      "index": 33,
+      "start": 228.17,
+      "end": 229.69,
+      "text": "I'm so tired of this project.",
+      "zh": "我实在厌倦这个项目了。",
+      "phrase": "be tired of",
+      "meaning": "对……感到厌倦",
+      "grammar": "so 强调程度。of this project 指出对象。注意与 tired from（因……累）区分。",
+      "listening": "听清 tired of 后面的 project，表示烦，而不是身体累。"
+    },
+    {
+      "index": 34,
+      "start": 230.31,
+      "end": 230.91,
+      "text": "Don't get me wrong.",
+      "zh": "别误会我的意思。",
+      "phrase": "Don't get me wrong",
+      "meaning": "别误解我",
+      "grammar": "祈使句用于澄清接下来要说的话，防止对方误解。",
+      "listening": "听到 Don't get me wrong，知道后面是解释或补充。"
+    },
+    {
+      "index": 35,
+      "start": 231.63,
+      "end": 237.81,
+      "text": "It's a great professional opportunity for me and a milestone for the company, but it's just been so long.",
+      "zh": "这对我来说是很好的职业机会，对公司也是一个里程碑，只是时间拖得太久了。",
+      "phrase": "a milestone for the company",
+      "meaning": "对公司来说是个里程碑",
+      "grammar": "and 连接两个评价：personal opportunity 与 company milestone。but 后转折，指出问题是持续时间过长。",
+      "listening": "先抓 professional opportunity 和 milestone，再听 but 后的 so long，表示负面感受。"
+    },
+    {
+      "index": 36,
+      "start": 238.21,
+      "end": 238.59,
+      "text": "Yeah.",
+      "zh": "嗯，是的。",
+      "phrase": "Yeah",
+      "meaning": "是，对",
+      "grammar": "仅表示认同对方上一句。",
+      "listening": "留意这个简短回应，表示赞同，不引入新信息。"
+    },
+    {
+      "index": 37,
+      "start": 238.71,
+      "end": 243.15,
+      "text": "Two months working on nothing but the same contract is a little tough.",
+      "zh": "两个月只做同一份合同，确实有点难熬。",
+      "phrase": "nothing but",
+      "meaning": "只有；仅仅",
+      "grammar": "主语是动名词短语 Two months working on nothing but the same contract。nothing but 强调除了这份合同什么也没做。",
+      "listening": "听清 Two months 和 nothing but the same contract，确认时长的对象。"
+    },
+    {
+      "index": 38,
+      "start": 243.31,
+      "end": 247.75,
+      "text": "Nevertheless, I think that with a bit of luck, we'll be done by next week.",
+      "zh": "不过，我觉得只要运气好一点，我们下周就能完成。",
+      "phrase": "with a bit of luck",
+      "meaning": "如果运气好一点",
+      "grammar": "Nevertheless 承接上一句的难熬，转折为乐观预测。with a bit of luck 是条件。",
+      "listening": "听到 Nevertheless，知道态度转向；再抓 by next week，这个时间点是后面争论的关键。"
+    },
+    {
+      "index": 39,
+      "start": 248.13,
+      "end": 250.25,
+      "text": "Ha, you must be delusional.",
+      "zh": "哈，你一定是想得太不切实际了。",
+      "phrase": "delusional",
+      "meaning": "妄想的；不切实际的",
+      "grammar": "must be 表示对现状的推断。you 指刚预测下周完成的人。",
+      "listening": "重点抓 delusional。听懂它表示一种否定评价，不要误听成 positive 的词。"
+    },
+    {
+      "index": 40,
+      "start": 250.67,
+      "end": 251.61,
+      "text": "You don't think so?",
+      "zh": "你不这么认为吗？",
+      "phrase": "think so",
+      "meaning": "这样认为",
+      "grammar": "反问句，用否定形式表达惊讶或寻求确认。so 代替上一句的看法。",
+      "listening": "听到 think so，判断是质疑对方刚才的判断。"
+    },
+    {
+      "index": 41,
+      "start": 251.99,
+      "end": 252.73,
+      "text": "No chance.",
+      "zh": "毫无可能。",
+      "phrase": "No chance",
+      "meaning": "根本不可能",
+      "grammar": "独立短句表达完全否定。",
+      "listening": "抓住 No chance，意为没有可能，强否定。"
+    },
+    {
+      "index": 42,
+      "start": 253.69,
+      "end": 258.13,
+      "text": "Sections 4, 5, 8 and 9 still have to be aligned to the new framework.",
+      "zh": "第4、5、8和9部分还需要按照新框架调整。",
+      "phrase": "be aligned to",
+      "meaning": "与……对齐；调整以符合",
+      "grammar": "主语是四个章节编号。still have to 表示尚未完成、必须做。",
+      "listening": "注意先听数字列表 4,5,8,9，再听 aligned to the new framework，记录具体待办。"
+    },
+    {
+      "index": 43,
+      "start": 258.73,
+      "end": 263.85,
+      "text": "Then we need to proofread the whole thing and make sure all selling points are watertight.",
+      "zh": "然后我们需要把整个文件校对一遍，确保所有卖点都无懈可击。",
+      "phrase": "watertight",
+      "meaning": "严密无懈；没有漏洞",
+      "grammar": "need to 后接两个动作 proofread 和 make sure。all selling points are watertight 是确保的内容。",
+      "listening": "听到 proofread the whole thing，再抓 watertight，这里表示内容严密。"
+    },
+    {
+      "index": 44,
+      "start": 264.29,
+      "end": 267.07,
+      "text": "But that will all take no more than a couple of days.",
+      "zh": "但所有这些最多只需要几天时间。",
+      "phrase": "a couple of days",
+      "meaning": "两三天；几天",
+      "grammar": "But 表示反驳前面列出的任务会很久。no more than 强调耗时不超上限。",
+      "listening": "先听 But 的转折，再抓 no more than a couple of days，表达不会拖太久。"
+    },
+    {
+      "index": 45,
+      "start": 267.78,
+      "end": 268.77,
+      "text": "I wasn't finished.",
+      "zh": "我还没说完。",
+      "phrase": "wasn't finished",
+      "meaning": "还没说完；没结束",
+      "grammar": "过去进行时表示刚才说话被打断。finished 在这里指话语结束而非工作完成。",
+      "listening": "听 wasn't finished，判断是发言被打断，继续听后文。"
+    },
+    {
+      "index": 46,
+      "start": 268.77,
+      "end": 272.87,
+      "text": "When we are done with it and send it upstairs, what do you think will happen?",
+      "zh": "等我们完成并把它交上去之后，你觉得会发生什么？",
+      "phrase": "send it upstairs",
+      "meaning": "交给上级；提交上级",
+      "grammar": "When 引导时间状语从句，假设完成并提交后的情形。what do you think will happen 是问句。",
+      "listening": "先抓 when 后的 done with it and send it upstairs，明确前提；再注意问什么会发生。"
+    },
+    {
+      "index": 47,
+      "start": 273.43,
+      "end": 273.61,
+      "text": "What?",
+      "zh": "什么？",
+      "phrase": "What?",
+      "meaning": "什么？",
+      "grammar": "表疑问，要求对方重复或解释。",
+      "listening": "听辨简单反问，提示对方刚才的问题她没有直接料到。"
+    },
+    {
+      "index": 48,
+      "start": 273.97,
+      "end": 276.27,
+      "text": "They'll argue about it for like a month.",
+      "zh": "他们大概会为它争论一个月。",
+      "phrase": "for like a month",
+      "meaning": "大约一个月之久",
+      "grammar": "They 指上层或董事会。will 表示推测。like 是口语中“大约”。",
+      "listening": "抓 They'll argue 和 like a month，记录这个持续时间。"
+    },
+    {
+      "index": 49,
+      "start": 276.65,
+      "end": 281.51,
+      "text": "There's always going to be the odd board member who intervenes and demands rectifications be made.",
+      "zh": "总会有那么一两个爱插手的董事，要求进行修改。",
+      "phrase": "the odd board member",
+      "meaning": "个别董事；零星一两个",
+      "grammar": "there's always going to be 表示反复发生。who 引导定语从句修饰 board member，intervenes 和 demands 并列。",
+      "listening": "抓住 odd board member，听后面 intervenes 和 demands rectifications，表示阻挠行为。"
+    },
+    {
+      "index": 50,
+      "start": 282.01,
+      "end": 286.79,
+      "text": "They might think they're being helpful, but in reality they're being obstructive and hampering progress.",
+      "zh": "他们可能觉得自己在帮忙，但实际上是在添乱、妨碍进展。",
+      "phrase": "obstructive and hampering progress",
+      "meaning": "阻碍并拖延进展",
+      "grammar": "might think 表示推测，but 后转折到事实。being obstructive 和 hampering progress 并列说明真实效果。",
+      "listening": "听到 but in reality 后，抓住 obstructive 和 hampering，注意是负面评价。"
+    },
+    {
+      "index": 51,
+      "start": 287.41,
+      "end": 290.27,
+      "text": "Oh, Jeff, you're too preoccupied and cynical.",
+      "zh": "哦，杰夫，你太钻牛角尖，也太愤世嫉俗了。",
+      "phrase": "preoccupied and cynical",
+      "meaning": "过于耿耿于怀且不信任他人",
+      "grammar": "you're too + 两形容词，表示对 Jeff 态度的评价。",
+      "listening": "听到 too preoccupied 和 cynical，都是描述人的负面态度。"
+    },
+    {
+      "index": 52,
+      "start": 290.75,
+      "end": 292.63,
+      "text": "It won't be anywhere as bad as that.",
+      "zh": "事情绝不会像你说的那么糟。",
+      "phrase": "anywhere as bad as",
+      "meaning": "远不至于那么糟",
+      "grammar": "anywhere as + 形容词 + as 用于否定句，加强否定，表示程度远不及对方所说。",
+      "listening": "先抓 won't，再听 anywhere as bad as，确认否定程度。"
+    },
+    {
+      "index": 53,
+      "start": 292.67,
+      "end": 302.83,
+      "text": "You'll see, the entire managerial hierarchy wants to see this project implemented as soon as possible, and the board, too, is virtually unanimous in its support.",
+      "zh": "你等着看吧，整个管理层都希望这个项目尽快实施，董事会也几乎一致支持。",
+      "phrase": "virtually unanimous",
+      "meaning": "几乎一致",
+      "grammar": "the entire managerial hierarchy 作主语，wants 表示整体愿望。the board, too 是插入语，is virtually unanimous 表示支持程度。",
+      "listening": "抓住 implemented as soon as possible；再抓 virtually unanimous，确认几乎一致支持。"
+    },
+    {
+      "index": 54,
+      "start": 303.53,
+      "end": 307.01,
+      "text": "Go on then, let's stop there and meet up again same time tomorrow.",
+      "zh": "那好吧，我们先到这里，明天同一时间再碰面。",
+      "phrase": "meet up again",
+      "meaning": "再次见面",
+      "grammar": "Go on then 表示同意对方提议。let's 连接 stop 和 meet up。same time tomorrow 是时间安排。",
+      "listening": "听 Go on then，表示终于接受；后面 stop there 和 meet again same time tomorrow 表示约定。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 5,
+      "prompt": "Why does the man suggest they call it a day?",
+      "answer": "B",
+      "listen": "先听提议停工前给的理由，再比较另一人是否也想立刻结束。",
+      "evidence": [
+        24
+      ],
+      "clip": [
+        201.32,
+        208.85
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "They have got their work done.",
+          "zh": "工作已经做完",
+          "reason": "女方只说快做完了，还提议继续，工作并没有完成。",
+          "tag": "事实相悖",
+          "refs": [
+            26,
+            27
+          ]
+        },
+        {
+          "key": "B",
+          "text": "They both look tired",
+          "zh": "两人都累了",
+          "reason": "both displaying signs of weariness 就是两人都显出疲态。",
+          "tag": "同义改写",
+          "refs": [
+            23,
+            24
+          ]
+        },
+        {
+          "key": "C",
+          "text": "They can meet again tomorrow anyway.",
+          "zh": "反正明天可再见",
+          "reason": "明早再见是停工后的安排，男方先给的原因是天晚、人累。",
+          "tag": "时间混淆",
+          "refs": [
+            24
+          ]
+        },
+        {
+          "key": "D",
+          "text": "They are both anxious to go home.",
+          "zh": "两人都急于回家",
+          "reason": "男方想回家，女方还要再工作，不能说两人都急于回家。",
+          "tag": "范围扩大",
+          "refs": [
+            25,
+            28,
+            29
+          ]
+        }
+      ],
+      "promptZh": "男方为什么提议今天到此为止？",
+      "marks": [
+        {
+          "index": 23,
+          "role": "support",
+          "option": "B",
+          "quote": "both displaying signs of weariness",
+          "reason": "两人疲惫，是提议收工的原因。"
+        },
+        {
+          "index": 24,
+          "role": "turn",
+          "option": "C",
+          "quote": "call it a day",
+          "reason": "这是被询问的提议本身，不是原因；真正的原因在前一句。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问男方为什么提议收工。开头先听到 It's getting late and we're both displaying signs of weariness，说两人都累了，这就是原因。紧接着听到 call it a day，那是收工的建议，后面 meet again tomorrow morning 只是停工后的安排。女方用 Oh, come on 表示还想继续，说明她并不想立刻回家。因此选 B。",
+          "refs": [
+            23,
+            24,
+            25,
+            28
+          ]
+        }
+      ],
+      "strategy": "先定位 call it a day，再回听它前面的理由句。both displaying signs of weariness 对应两人疲惫；明早再见面是安排，不是原因。",
+      "pairs": [
+        {
+          "phrase": "both displaying signs of weariness",
+          "equivalent": "They both look tired",
+          "note": "把显示疲惫改写为看起来累。",
+          "index": 23
+        },
+        {
+          "phrase": "call it a day",
+          "equivalent": "call it a day",
+          "note": "题干原词复现。",
+          "index": 24
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "prompt": "What does the woman say is a little tough?",
+      "answer": "B",
+      "listen": "抓住时长后面接的工作内容，也要分清两人说的是共同经历还是一方状态。",
+      "evidence": [
+        37
+      ],
+      "clip": [
+        238.43,
+        243.17
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "The board members' insufficient support.",
+          "zh": "董事会支持不足",
+          "reason": "后面说董事会几乎一致支持，疲惫不是来自支持不足。",
+          "tag": "原文相反",
+          "refs": [
+            53
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Two months devoted to the same contract.",
+          "zh": "同一合同做了两月",
+          "reason": "连续两个月只做同一份合同，正好对应 B。",
+          "tag": "同义改写",
+          "refs": [
+            37
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Working two months without any progress.",
+          "zh": "两个月毫无进展",
+          "reason": "录音明确评价他们正在取得进展。",
+          "tag": "事实相悖",
+          "refs": [
+            31
+          ]
+        },
+        {
+          "key": "D",
+          "text": "The man's long concentration on the project.",
+          "zh": "男方一人长期专注",
+          "reason": "同一合同是两人一直在做的事，女方没有单独评价男方的专注。",
+          "tag": "主体偷换",
+          "refs": [
+            37
+          ]
+        }
+      ],
+      "promptZh": "女方说什么是有点难熬的？",
+      "marks": [
+        {
+          "index": 37,
+          "role": "answer",
+          "option": "B",
+          "quote": "Two months working on nothing but the same contract",
+          "reason": "直接对应选项 B 的同义表达。"
+        },
+        {
+          "index": 37,
+          "role": "support",
+          "option": "B",
+          "quote": "a little tough",
+          "reason": "点明女方的评价。"
+        },
+        {
+          "index": 31,
+          "role": "trap",
+          "option": "C",
+          "quote": "making good progress",
+          "reason": "与选项“毫无进展”相反。"
+        },
+        {
+          "index": 53,
+          "role": "trap",
+          "option": "A",
+          "quote": "virtually unanimous in its support",
+          "reason": "董事会几乎一致支持，不是支持不足。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问女方说什么有点难熬。听到 Two months 时先记下时长，接着是 working on nothing but the same contract，指两个月只做同一份合同。后面 a little tough 是女方的评价。所以选 B。选项 C 说没有任何进展，与前面 making good progress 冲突；选项 D 把这件事说成男方一个人的状态，也不是女方表达的重点。",
+          "refs": [
+            31,
+            37
+          ]
+        }
+      ],
+      "strategy": "定位 a little tough 前的动名词短语。关键信息是 Two months 和 same contract，说明长期只做同一件事。注意 making good progress 排除毫无进展。",
+      "pairs": [
+        {
+          "phrase": "Two months working on nothing but the same contract",
+          "equivalent": "Two months devoted to the same contract",
+          "note": "同义概括，强调投入同一份合同。",
+          "index": 37
+        },
+        {
+          "phrase": "a little tough",
+          "equivalent": "is a little tough",
+          "note": "题干原词复现。",
+          "index": 37
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "prompt": "What does the man say the woman must be in thinking they'll finish by next week?",
+      "answer": "D",
+      "listen": "听清一个人预测完工时间后，另一人用哪个形容词回应。",
+      "evidence": [
+        39
+      ],
+      "clip": [
+        243.24,
+        250.27
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Unprofessional.",
+          "zh": "不专业",
+          "reason": "男方质疑的是工期判断，没有批评专业能力。",
+          "tag": "无中生有",
+          "refs": [
+            39
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Inspirational.",
+          "zh": "鼓舞人心",
+          "reason": "他不赞同这个预期，也没说受到鼓舞。",
+          "tag": "无中生有",
+          "refs": [
+            39
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Exceptional.",
+          "zh": "非同寻常",
+          "reason": "他的措辞带有明显的否定态度。",
+          "tag": "无中生有",
+          "refs": [
+            39
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Delusional.",
+          "zh": "想得太不切实际",
+          "reason": "delusional 在这里是「想得不切实际」。",
+          "tag": "原词复现",
+          "refs": [
+            39
+          ]
+        }
+      ],
+      "promptZh": "男方说女方认为下周能完成是怎么样？",
+      "marks": [
+        {
+          "index": 39,
+          "role": "answer",
+          "option": "D",
+          "quote": "delusional",
+          "reason": "男方直接评价女方不切实际。"
+        },
+        {
+          "index": 38,
+          "role": "support",
+          "option": "D",
+          "quote": "by next week",
+          "reason": "女方此前的预测触发男方这一评价。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问男方如何评价女方下周完成的想法。听到 by next week 时，知道这是女方的预测。紧接着男方说 Ha, you must be delusional。delusional 意思是“想得不切实际”，所以选 D。不要听到专业、鼓舞等词就误选 A 或 B。",
+          "refs": [
+            38,
+            39
+          ]
+        }
+      ],
+      "strategy": "定位 by next week 是女方的预测。男方紧接着用 must be 引出判断，关键词是 delusional。不要被表示专业或鼓舞的形容词干扰。",
+      "pairs": [
+        {
+          "phrase": "delusional",
+          "equivalent": "Delusional",
+          "note": "原词复现，形容不切实际。",
+          "index": 39
+        },
+        {
+          "phrase": "by next week",
+          "equivalent": "by next week",
+          "note": "题干中的预测时间点。",
+          "index": 38
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "prompt": "What does the entire managerial hierarchy want to see according to the woman?",
+      "answer": "C",
+      "listen": "留意是谁在谈修改、谁在谈管理层的期待，别把待办事项当成最终目标。",
+      "evidence": [
+        53
+      ],
+      "clip": [
+        290.68,
+        302.83
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Fewer rectifications of the contract.",
+          "zh": "少改合同",
+          "reason": "修改次数是男方担心的过程，女方没有说管理层要求少改。",
+          "tag": "原文未提",
+          "refs": [
+            49
+          ]
+        },
+        {
+          "key": "B",
+          "text": "More support from the board members.",
+          "zh": "争取更多董事支持",
+          "reason": "女方说董事会几乎一致支持，未提出争取更多支持。",
+          "tag": "过度推断",
+          "refs": [
+            53
+          ]
+        },
+        {
+          "key": "C",
+          "text": "The early implementation of the project.",
+          "zh": "尽快实施项目",
+          "reason": "implemented as soon as possible 对应 early implementation。",
+          "tag": "同义改写",
+          "refs": [
+            53
+          ]
+        },
+        {
+          "key": "D",
+          "text": "The alignment of all sections of the contract.",
+          "zh": "统一所有条款",
+          "reason": "要调整的是列出的若干条款，而管理层希望看到的是项目实施。",
+          "tag": "原词干扰",
+          "refs": [
+            42
+          ]
+        }
+      ],
+      "promptZh": "按照女方的说法，整个管理层希望看到什么？",
+      "marks": [
+        {
+          "index": 53,
+          "role": "answer",
+          "option": "C",
+          "quote": "implemented as soon as possible",
+          "reason": "对应选项 C 中的 early implementation。"
+        },
+        {
+          "index": 53,
+          "role": "support",
+          "option": "C",
+          "quote": "the entire managerial hierarchy wants to see this project",
+          "reason": "管理层主语和期待对象。"
+        },
+        {
+          "index": 42,
+          "role": "trap",
+          "option": "D",
+          "quote": "Sections 4, 5, 8 and 9 still have to be aligned",
+          "reason": "这是待办工作，并非管理层希望看到的最终结果。"
+        },
+        {
+          "index": 49,
+          "role": "trap",
+          "option": "A",
+          "quote": "demands rectifications be made",
+          "reason": "这是男方对董事会的担忧，不是管理层要求少改合同。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问按照女方的说法，管理层希望看到什么。听到 the entire managerial hierarchy wants to see this project 之后，紧跟的是 implemented as soon as possible，这就是管理层希望尽快实施项目。选项 D 的条款调整只是目前尚未完成的待办工作，不是管理层想要看到的最终结果。因此选 C。",
+          "refs": [
+            53
+          ]
+        }
+      ],
+      "strategy": "定位 the entire managerial hierarchy wants to see，跟住 implemented as soon as possible。board 支持也是女方论据，但题干问管理层想看到的目标。",
+      "pairs": [
+        {
+          "phrase": "the entire managerial hierarchy",
+          "equivalent": "the entire managerial hierarchy",
+          "note": "题干主体原词复现。",
+          "index": 53
+        },
+        {
+          "phrase": "implemented as soon as possible",
+          "equivalent": "The early implementation",
+          "note": "表示尽快实施，对应 early implementation。",
+          "index": 53
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "这段对话讲的是两位同事深夜还在加班赶合同，一方想收工，另一方还想继续。两人先为再干几小时讨价还价，最后同意再干一小时。接着他们说起项目进展和疲惫感：同一份合同已经磨了两个月。一人预测下周可以完成，另一人则列出一堆待办事项，还担心交上去之后董事会挑毛病、拖进度。最后另一方反驳说管理层和董事会都支持项目尽快实施，两人约定明天同一时间再碰面。听的时候要分清谁在表达乐观、谁在抱怨，以及他们真正想完成的目标是“项目尽快实施”，而不是继续修改合同。",
+      "refs": [
+        23,
+        24,
+        29,
+        31,
+        37,
+        38,
+        42,
+        48,
+        53,
+        54
+      ]
+    }
+  ]
+}

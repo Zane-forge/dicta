@@ -1,0 +1,687 @@
+{
+  "edition": "2026 年 6 月四级 · 第 2 套",
+  "sectionName": "Section B · Conversation 2",
+  "titleEn": "A Week Without a Mobile Phone",
+  "titleZh": "停用手机的一周",
+  "summary": "女士因男士最近不回短信而询问原因。男士解释自己已经关掉手机近一周，因为一个应用让他发现自己平均每天用手机 8 小时，主要问题不是游戏，而是社交媒体耗时过多。男士改用现金购物、线下见朋友，女士却因亲友不在本地，只能继续用手机在线聊天。",
+  "structure": [
+    {
+      "label": "未回复短信与关机原因",
+      "detail": "女士询问，男士解释已关机一周",
+      "start": 22,
+      "end": 24
+    },
+    {
+      "label": "手机使用记录",
+      "detail": "应用发现平均每天用手机 8 小时",
+      "start": 25,
+      "end": 27
+    },
+    {
+      "label": "真实问题",
+      "detail": "不是游戏，而是社交媒体耗时",
+      "start": 28,
+      "end": 30
+    },
+    {
+      "label": "双方分歧",
+      "detail": "线下替代与必须线上联系",
+      "start": 31,
+      "end": 36
+    }
+  ],
+  "difficulty": "对话在男女两位说话人之间快速切换，需要不断判断手机各用途属于谁。前半部分注意男士否认游戏成瘾后转向 social media；后半部分区分男士已改用线下方式、女士却因亲友异地只能继续在线联系。",
+  "id": "cet4y202606-t2s2-q12-15",
+  "groupId": "cet4y202606-t2-p2-q8-15",
+  "section": "t2s2",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/cet4-2026-06-2.json",
+  "title": "Conversation 2 · Questions 12–15",
+  "audio": "cet4y202606/audio/cet4y202606-t2-p2.mp3",
+  "passageAudio": {
+    "start": 173.73,
+    "end": 354.45
+  },
+  "sentences": [
+    {
+      "index": 22,
+      "start": 176.06,
+      "end": 179.9,
+      "text": "Hi, John, why haven't you answered my text messages lately?",
+      "zh": "嗨，约翰，你最近怎么一直不回我的短信？",
+      "phrase": "answered my text messages",
+      "meaning": "回复我的短信",
+      "grammar": "现在完成时 haven't answered 表示从过去持续到现在仍未回复，lately 提示最近一段时间。",
+      "listening": "听到 why haven't you answered 和 text messages，确定女士在询问未回复短信的原因。"
+    },
+    {
+      "index": 23,
+      "start": 180.74,
+      "end": 183.18,
+      "text": "Oh, I didn't know you had sent any.",
+      "zh": "哦，我不知道你发过短信。",
+      "phrase": "had sent any",
+      "meaning": "发过（短信）",
+      "grammar": "过去完成 had sent 表示发短信发生在 didn't know 之前；any 指代 text messages。",
+      "listening": "听到 didn't know 和 had sent any，确认男士不知道短信的存在。"
+    },
+    {
+      "index": 24,
+      "start": 184.18,
+      "end": 188.78,
+      "text": "I turned off my phone almost a week ago and haven't turned it back on since then.",
+      "zh": "我差不多一周前关了手机，此后一直没再开机。",
+      "phrase": "turned off",
+      "meaning": "关闭（设备）",
+      "grammar": "and 连接两个动作：turned off 是过去动作，haven't turned it back on 是现在完成时，表示状态持续。",
+      "listening": "先听 almost a week ago 定位时间，再听 haven't turned it back on 确认一直没开机。"
+    },
+    {
+      "index": 25,
+      "start": 189.46,
+      "end": 194.42,
+      "text": "Why would you do something like that, when our phones make our lives so much more convenient?",
+      "zh": "手机让生活方便这么多，你为什么要这样做呢？",
+      "phrase": "so much more convenient",
+      "meaning": "方便得多",
+      "grammar": "when 在这里表示“既然”，引出反问：手机既然让生活更方便，为什么还要关掉。",
+      "listening": "听到 why would you do something like that 后，注意后面的 convenient，这是女士对关机表示不理解。"
+    },
+    {
+      "index": 26,
+      "start": 194.42,
+      "end": 200.84,
+      "text": "Well, I downloaded an APP that recorded how much time I spent on my phone.",
+      "zh": "嗯，我下载了一个应用，它可以记录我花在手机上的时间。",
+      "phrase": "recorded how much time",
+      "meaning": "记录了多少时间",
+      "grammar": "that 引导定语从句修饰 an APP；how much time 是 recorded 的宾语从句。",
+      "listening": "听到 downloaded an APP 后，跟住 recorded 和 how much time，确认应用的功能。"
+    },
+    {
+      "index": 27,
+      "start": 201.16,
+      "end": 211.18,
+      "text": "And I was shocked to realize I was using my phone an average of 8 hours a day, and on my worst day, I used it for 12 hours.",
+      "zh": "我震惊地发现，我平均每天用手机 8 小时，最多的一天用了 12 小时。",
+      "phrase": "an average of",
+      "meaning": "平均",
+      "grammar": "and 连接两个数据说明程度：8 hours a day 和 worst day 的 12 hours；was using 表示当时持续的状态。",
+      "listening": "先抓 an average of 8 hours，再等 worst day 后的 12 hours，两个数字共同说明使用量。"
+    },
+    {
+      "index": 28,
+      "start": 211.86,
+      "end": 214.22,
+      "text": "Were you addicted to mobile phone games?",
+      "zh": "你当时是不是沉迷手机游戏？",
+      "phrase": "addicted to",
+      "meaning": "对……上瘾",
+      "grammar": "Were you addicted to ...? 是一般疑问句，主语 you 指向男士。",
+      "listening": "听到 addicted to mobile phone games，识别这是女士的疑问，不是男士自己的结论。"
+    },
+    {
+      "index": 29,
+      "start": 214.88,
+      "end": 219.5,
+      "text": "I had a friend who was, and he sometimes played them all day and into the night.",
+      "zh": "我有个朋友是这样，有时他从白天一直玩到深夜。",
+      "phrase": "into the night",
+      "meaning": "到深夜",
+      "grammar": "who was 指代上文的 addicted；he 指这位朋友；them 指代 mobile phone games；sometimes 表示不是每次都这样。",
+      "listening": "听到 I had a friend who was，区分成瘾的是朋友而不是男士本人。"
+    },
+    {
+      "index": 30,
+      "start": 219.5,
+      "end": 228.48,
+      "text": "No, my problem was I was spending too much time on social media, messaging friends and commenting on other people's posts.",
+      "zh": "不，我的问题是我花在社交媒体上的时间太多，给朋友发消息、评论别人发的帖子。",
+      "phrase": "spending too much time on",
+      "meaning": "在……上花太多时间",
+      "grammar": "No 否定上一句的猜想；my problem was 后面是表语从句；messaging 和 commenting 两个 V-ing 并列说明具体活动。",
+      "listening": "先听到 No，再抓 social media 后的 messaging friends 和 commenting on posts。"
+    },
+    {
+      "index": 31,
+      "start": 229.38,
+      "end": 234.84,
+      "text": "I do all of that too, as well as shopping online and paying for everything with my phone.",
+      "zh": "那些我也都做，还上网购物、用手机付所有款。",
+      "phrase": "as well as",
+      "meaning": "也；除……之外还",
+      "grammar": "do all of that 指代上文的发消息和评论；as well as 后接两个 V-ing，补充女士自己还购物和付款。",
+      "listening": "听到 as well as 后，把 shopping online 和 paying 归给女士。"
+    },
+    {
+      "index": 32,
+      "start": 235.66,
+      "end": 239.74,
+      "text": "That is really why I don't see how anyone could live without a mobile phone.",
+      "zh": "所以我真的无法理解没有手机怎么生活。",
+      "phrase": "don't see how",
+      "meaning": "无法理解/不明白",
+      "grammar": "That is really why 承接上文，why 引导表语从句；how anyone could live... 是 see 的宾语，表示难以想象。",
+      "listening": "听到 That is really why 和 live without a mobile phone，确认这是女士的结论。"
+    },
+    {
+      "index": 33,
+      "start": 240.56,
+      "end": 243.54,
+      "text": "How do you buy things or communicate with your friends?",
+      "zh": "那你怎么买东西、怎么和朋友联系呢？",
+      "phrase": "communicate with",
+      "meaning": "与……交流",
+      "grammar": "or 连接 buy things 和 communicate with your friends 两个疑问内容，女士继续询问男士没有手机的替代办法。",
+      "listening": "听到 buy things 和 communicate with friends，确定问题范围。"
+    },
+    {
+      "index": 34,
+      "start": 244.14,
+      "end": 249.08,
+      "text": "Since I stopped using my phone, I go to physical stores and pay in cash.",
+      "zh": "自从停用手机后，我就去实体店购物、用现金付款。",
+      "phrase": "physical stores",
+      "meaning": "实体店",
+      "grammar": "Since I stopped using my phone 是时间状语，主句用一般现在时描述现在的常规做法：go 和 pay 并列。",
+      "listening": "先听 Since I stopped using my phone，再抓 physical stores 和 pay in cash。"
+    },
+    {
+      "index": 35,
+      "start": 249.72,
+      "end": 252.82,
+      "text": "I've actually met friends for meals at cafés and restaurants.",
+      "zh": "我确实会和朋友们约在咖啡馆、餐厅见面吃饭。",
+      "phrase": "met friends for meals",
+      "meaning": "与朋友约饭见面",
+      "grammar": "'ve actually met 是现在完成时，强调自停用手机以来已经有过的见面经历；at cafés and restaurants 为地点。",
+      "listening": "听到 actually 后，确认男士有线下聚会的具体方式。"
+    },
+    {
+      "index": 36,
+      "start": 253.6,
+      "end": 263.12,
+      "text": "That's great for you, but my friends and family don't live in this city, so we can't see each other often, and I don't have any choice but to chat with them online.",
+      "zh": "这对你来说很好，但我的朋友和家人不在这个城市，所以我们不能经常见面，我别无选择，只能在网上和他们聊。",
+      "phrase": "don't have any choice but to",
+      "meaning": "别无选择只能",
+      "grammar": "but 转折把焦点从男士的情况转到女士自己；so 引导结果；not have any choice but to 固定结构，后接动词原形 chat。",
+      "listening": "听到 but 后转到女士，重点抓 friends and family don't live in this city 和 chat with them online。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 12,
+      "prompt": "Why hasn't the man answered the woman's text messages lately?",
+      "answer": "B",
+      "listen": "先抓收不到消息的直接原因，再听他为什么决定那样用手机。",
+      "evidence": [
+        24
+      ],
+      "clip": [
+        175.99,
+        188.88
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "He finds it bothersome to reply.",
+          "zh": "他觉得回复短信很麻烦。",
+          "reason": "男士没有表达对回复短信的厌烦，他根本不知道有消息，也未提到回复麻烦。",
+          "tag": "原文未提",
+          "refs": []
+        },
+        {
+          "key": "B",
+          "text": "He has switched off his phone.",
+          "zh": "他已经关掉了手机。",
+          "reason": "男士说手机将近一周前就关掉了，这期间一直没打开。turned off 和 switched off 同义，都指关机。",
+          "tag": "同义替换",
+          "refs": [
+            24
+          ]
+        },
+        {
+          "key": "C",
+          "text": "He hasn't got the time to text back.",
+          "zh": "他没有时间回复短信。",
+          "reason": "后面谈到时间，但说的是他过去用手机的时间过多，录音没有说没时间回复，选项把“花在手机上的时间”曲解为“没时间回复”。",
+          "tag": "过度推断",
+          "refs": [
+            27
+          ]
+        },
+        {
+          "key": "D",
+          "text": "He doesn't know how to respond.",
+          "zh": "他不知道该如何回应。",
+          "reason": "男士说不知道女士发过短信，而不是不知道如何回复。选项把不知道的对象从“有消息”改成“怎么回”。",
+          "tag": "偷换概念",
+          "refs": [
+            23
+          ]
+        }
+      ],
+      "promptZh": "为什么男士最近没有回复女士的短信？",
+      "marks": [
+        {
+          "index": 24,
+          "role": "answer",
+          "option": "B",
+          "quote": "I turned off my phone almost a week ago",
+          "reason": "直接说明男士关掉了手机，时间也交代清楚。"
+        },
+        {
+          "index": 24,
+          "role": "answer",
+          "option": "B",
+          "quote": "haven't turned it back on since then",
+          "reason": "说明关机状态持续到提问时。"
+        },
+        {
+          "index": 23,
+          "role": "trap",
+          "option": "D",
+          "quote": "I didn't know you had sent any",
+          "reason": "他不知道自己收到过短信，不是不知道如何回复。"
+        },
+        {
+          "index": 27,
+          "role": "trap",
+          "option": "C",
+          "quote": "an average of 8 hours a day",
+          "reason": "长时间用手机不等于没时间回复；原文没有说忙到没空回消息。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问男士为什么一直没回短信。开头女士问 why haven't you answered，男士先说 I didn't know you had sent any，但这只是他不知道有消息。真正的直接原因在下一句：他说自己 almost a week ago 关掉手机，之后一直没开机。选项 B 的 switched off 就是原文 turned off 的同义表达。听到关机状态持续到最近，就能确定答案。",
+          "refs": [
+            23,
+            24
+          ]
+        }
+      ],
+      "strategy": "先由 why haven't you answered 定位到男士的解释。男士先说不知道有消息，但不是答案；紧跟的 almost a week ago 和 turn off 才说明直接原因。听到 switched off 与 turned off 同义替换即可确认 B。",
+      "pairs": [
+        {
+          "phrase": "turned off my phone",
+          "equivalent": "switched off his phone",
+          "note": "关机动作同义替换，对应选项 B。",
+          "index": 24
+        }
+      ]
+    },
+    {
+      "number": 13,
+      "prompt": "What was the man shocked to realize after he downloaded the APP?",
+      "answer": "C",
+      "listen": "应用先给出记录，后面对话才讨论他具体用手机做什么。",
+      "evidence": [
+        27
+      ],
+      "clip": [
+        189.39,
+        211.28
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "His lack of sufficient sleep at night.",
+          "zh": "自己夜间睡眠不足。",
+          "reason": "原文提到 played them all day and into the night，但那是女士那个爱玩游戏的朋友，应用记录的是男士每天使用手机的时长，没有说他睡眠不足。",
+          "tag": "主体偷换",
+          "refs": [
+            29
+          ]
+        },
+        {
+          "key": "B",
+          "text": "His addiction to mobile phone games.",
+          "zh": "自己沉迷于手机游戏。",
+          "reason": "沉迷手机游戏是女士追问时的猜测，男士先用朋友的例子回应，后来又用 No 明确否认。主语不是男士本人。",
+          "tag": "主体偷换",
+          "refs": [
+            29,
+            30
+          ]
+        },
+        {
+          "key": "C",
+          "text": "His excessive use of the mobile phone.",
+          "zh": "自己过度使用手机。",
+          "reason": "应用记录显示他平均每天用手机 8 小时，最多一天 12 小时，总时长过高，概括为过度使用。",
+          "tag": "原文概括",
+          "refs": [
+            27
+          ]
+        },
+        {
+          "key": "D",
+          "text": "His high frequency of surfing the net.",
+          "zh": "自己上网的频率很高。",
+          "reason": "应用统计的是手机使用时长，不是上网浏览的次数；原文没有给出上网频率。",
+          "tag": "原文未提",
+          "refs": []
+        }
+      ],
+      "promptZh": "下载这款应用后，男士震惊地发现了什么？",
+      "marks": [
+        {
+          "index": 27,
+          "role": "answer",
+          "option": "C",
+          "quote": "an average of 8 hours a day",
+          "reason": "平均每天用 8 小时，说明使用过多。"
+        },
+        {
+          "index": 27,
+          "role": "answer",
+          "option": "C",
+          "quote": "on my worst day, I used it for 12 hours",
+          "reason": "极端数据进一步支撑过度使用。"
+        },
+        {
+          "index": 29,
+          "role": "trap",
+          "option": "B",
+          "quote": "I had a friend who was",
+          "reason": "游戏成瘾说的是朋友，不是男士本人。"
+        },
+        {
+          "index": 30,
+          "role": "trap",
+          "option": "B",
+          "quote": "No",
+          "reason": "男士明确否认自己沉迷手机游戏。"
+        },
+        {
+          "index": 29,
+          "role": "trap",
+          "option": "A",
+          "quote": "into the night",
+          "reason": "朋友玩到夜里，不能推出男士夜间睡眠不足。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问男士下载应用后震惊地意识到什么。听到 downloaded an APP 后，注意记录数据的下一句。他说自己平均每天用手机 8 小时，最多一天 12 小时，这就是他震惊的原因，对应 C 的 excessive use。后面女士问是否沉迷游戏，男士先举例朋友，再用 No 否认自己，所以别选 B。",
+          "refs": [
+            26,
+            27,
+            29,
+            30
+          ]
+        }
+      ],
+      "strategy": "题干问 shocked to realize 的内容。应用记录手机使用时长，男士说平均每天8小时、最多12小时，属于过度使用。C 项 excessive use 概括了这一数据。游戏成瘾是女士追问，男士后来否认。",
+      "pairs": [
+        {
+          "phrase": "I was shocked to realize",
+          "equivalent": "shocked to realize",
+          "note": "题干复现震惊发现的动作。",
+          "index": 27
+        },
+        {
+          "phrase": "I was using my phone an average of 8 hours a day",
+          "equivalent": "excessive use of the mobile phone",
+          "note": "8 小时日均数据概括为过度使用。",
+          "index": 27
+        }
+      ]
+    },
+    {
+      "number": 14,
+      "prompt": "What did the man spend much time doing with his phone?",
+      "answer": "B",
+      "listen": "区分两个人各自的手机用途，再听男士否认玩游戏后怎样解释。",
+      "evidence": [
+        30
+      ],
+      "clip": [
+        214.81,
+        228.58
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Shopping online and paying for his purchases.",
+          "zh": "网上购物并为所购商品付款。",
+          "reason": "网上购物、手机付款是女士接着补充的个人习惯，不是男士之前花时间做的事。",
+          "tag": "主体偷换",
+          "refs": [
+            31
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Communicating with friends on social media.",
+          "zh": "在社交媒体上与朋友交流。",
+          "reason": "男士说自己花大量时间用社交媒体，给朋友发消息、评论帖子；选项概括为借社交媒体和朋友交流，主体一致。",
+          "tag": "同义概括",
+          "refs": [
+            30
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Exploring whatever content to his liking.",
+          "zh": "浏览自己喜欢的各种内容。",
+          "reason": "男士具体说的是发消息和评论别人的帖子，并非到处浏览自己感兴趣的内容。",
+          "tag": "无中生有",
+          "refs": [
+            30
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Sharing and posting pictures and videos.",
+          "zh": "分享和发布图片及视频。",
+          "reason": "原文提到 posts 时说的是评论别人发的内容，选项又加上他自己分享图片和视频，属于过度延伸。",
+          "tag": "过度推断",
+          "refs": [
+            30
+          ]
+        }
+      ],
+      "promptZh": "男士过去花很多时间用手机做什么？",
+      "marks": [
+        {
+          "index": 30,
+          "role": "answer",
+          "option": "B",
+          "quote": "spending too much time on social media",
+          "reason": "直接说出他耗时的主要活动。"
+        },
+        {
+          "index": 30,
+          "role": "answer",
+          "option": "B",
+          "quote": "messaging friends",
+          "reason": "与朋友在线交流，对应 B 项。"
+        },
+        {
+          "index": 30,
+          "role": "answer",
+          "option": "B",
+          "quote": "commenting on other people's posts",
+          "reason": "社交媒体互动的另一项。"
+        },
+        {
+          "index": 31,
+          "role": "trap",
+          "option": "A",
+          "quote": "shopping online and paying for everything with my phone",
+          "reason": "这是女士补充的用途，不是男士之前花时间做的事。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问男士之前花大量时间用手机做什么。听到女士问 Were you addicted to mobile phone games 时先不要下结论；男士先举了朋友，接着用 No 否定。关键是后面的 my problem was：他把时间花在 social media 上，包括 messaging friends 和 commenting on posts。A 项的购物、手机支付是女士后面说的，别张冠李戴。",
+          "refs": [
+            29,
+            30,
+            31
+          ]
+        }
+      ],
+      "strategy": "题干问男士之前花时间做什么。女士先问是否游戏成瘾，男士用 No 否定，然后说自己的问题是 social media 上的 messaging 和 commenting。答案 B 把这两项概括为在社交媒体上与朋友交流。A 是女士本人的用途。",
+      "pairs": [
+        {
+          "phrase": "spending too much time on social media",
+          "equivalent": "Communicating with friends on social media",
+          "note": "社交媒体耗时对应选项核心场景。",
+          "index": 30
+        },
+        {
+          "phrase": "messaging friends",
+          "equivalent": "with friends",
+          "note": "给朋友发消息即线上交流。",
+          "index": 30
+        },
+        {
+          "phrase": "commenting on other people's posts",
+          "equivalent": "on social media",
+          "note": "评论帖子也发生在社交媒体上。",
+          "index": 30
+        }
+      ]
+    },
+    {
+      "number": 15,
+      "prompt": "Why does the woman say she has to use her mobile phone?",
+      "answer": "D",
+      "listen": "女士也用手机购物付款，听她最后说为什么有件事只能在线上做。",
+      "evidence": [
+        36
+      ],
+      "clip": [
+        249.65,
+        263.22
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "She prefers chatting with others online to meeting them.",
+          "zh": "比起与他人见面，她更喜欢在网上与他人聊天。",
+          "reason": "她是因为亲友异地、难以常见面才在网上聊；选项把现实限制改成了个人偏好。",
+          "tag": "偷换概念",
+          "refs": [
+            36
+          ]
+        },
+        {
+          "key": "B",
+          "text": "There are few physical stores near where she lives.",
+          "zh": "她居住地附近几乎没有实体店。",
+          "reason": "去实体店并用现金是男士停用手机后的做法，女士没有提住所附近缺少实体店。",
+          "tag": "主体偷换",
+          "refs": [
+            34
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Ordering meals online is a great convenience to her.",
+          "zh": "网上订餐给她带来了极大的便利。",
+          "reason": "两人提到手机支付和外出见面吃饭，但没有说女士需要网上订餐。她说没有选择时谈的是联系亲友，不是订餐便利。",
+          "tag": "无中生有",
+          "refs": [
+            35,
+            36
+          ]
+        },
+        {
+          "key": "D",
+          "text": "She needs to talk with her friends and family far away.",
+          "zh": "她需要和远方的朋友及家人交谈。",
+          "reason": "她的家人和朋友不在这个城市，没法常见面，只好通过网络聊天。听清 but 后谁不在本地，对应选项 D。",
+          "tag": "原文概括",
+          "refs": [
+            36
+          ]
+        }
+      ],
+      "promptZh": "为什么女士说她必须使用手机？",
+      "marks": [
+        {
+          "index": 36,
+          "role": "answer",
+          "option": "D",
+          "quote": "my friends and family don't live in this city",
+          "reason": "说明亲友不在本地，是必须线上联系的原因。"
+        },
+        {
+          "index": 36,
+          "role": "answer",
+          "option": "D",
+          "quote": "I don't have any choice but to chat with them online",
+          "reason": "别无选择，只能用手机聊天，对应 D 项。"
+        },
+        {
+          "index": 36,
+          "role": "trap",
+          "option": "A",
+          "quote": "we can't see each other often",
+          "reason": "她不能常见面是客观限制，不是更喜欢网上聊。"
+        },
+        {
+          "index": 34,
+          "role": "trap",
+          "option": "B",
+          "quote": "go to physical stores and pay in cash",
+          "reason": "这是男士停用手机后的做法，与女士居住地附近有无实体店无关。"
+        },
+        {
+          "index": 35,
+          "role": "trap",
+          "option": "C",
+          "quote": "met friends for meals at cafés and restaurants",
+          "reason": "线下用餐是男士的做法，不能推出女士依赖网上订餐。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问女士必须用手机的原因。结尾先听到 That's great for you，这是对男士线下生活的让步；紧接着 but 转折，重点在后面。她说自己的 friends and family 不在这个城市，不能常见面，所以 I don't have any choice but to chat with them online。这正好说明她不是为了购物方便，而是需要和远方的亲友联系，选 D。",
+          "refs": [
+            36
+          ]
+        }
+      ],
+      "strategy": "题干问女士必须用手机的原因。男士说可以现金购物、线下见朋友，女士先用 That's great for you 让步，接着 but 转折：她的亲友不在这个城市，不能常见面，只能 online chat。D 项把这一理由概括为需要和远方的亲友交谈。",
+      "pairs": [
+        {
+          "phrase": "my friends and family don't live in this city",
+          "equivalent": "friends and family far away",
+          "note": "不在同一城市改述为远方。",
+          "index": 36
+        },
+        {
+          "phrase": "chat with them online",
+          "equivalent": "talk with",
+          "note": "在线聊天对应交谈。",
+          "index": 36
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "这段对话从女士问 John 为什么最近不回短信开始。John 解释自己已经关机近一周，因为他下载的应用显示他平均每天用手机 8 小时，最多 12 小时。他否认自己沉迷游戏，说真正的问题是花太多时间在社交媒体上。随后两人展开对比：John 改用现金和线下聚会，女士却因亲友不在本城市，只能继续用手机在线联系。结尾的 but 是理解女士理由的关键。",
+      "refs": [
+        22,
+        24,
+        26,
+        27,
+        30,
+        31,
+        34,
+        36
+      ]
+    }
+  ]
+}

@@ -1,0 +1,705 @@
+{
+  "edition": "2024 年 12 月四级 · 第 2 套",
+  "sectionName": "Section B · Conversation 1",
+  "titleEn": "Giving Up Online Payments",
+  "titleZh": "放弃在线支付",
+  "summary": "男士为控制冲动消费停用手机支付，改用每周取现、留卡在家和记账来限制支出；女士也有同感并提出每晚回顾开支，但男士认为对自己无效。最终男士坚持预算，不再超支。",
+  "structure": [
+    {
+      "label": "停用原因",
+      "detail": "男士需要现金，解释放弃手机支付是因为太方便导致超支",
+      "start": 0,
+      "end": 6
+    },
+    {
+      "label": "双方讨论控制方法",
+      "detail": "女士承认冲动购物，提出每晚回顾；男士说明自己无效的旧行为",
+      "start": 7,
+      "end": 11
+    },
+    {
+      "label": "现在的现金管理",
+      "detail": "每周取现、留卡在家、记账，并养成不超支的习惯",
+      "start": 12,
+      "end": 18
+    }
+  ],
+  "difficulty": "对话中男女双方观点容易混。听时要分清谁停用了在线支付、谁承认冲动购物、谁提出方法。后半段注意每周取现与早期多取现金的区别，以及结尾 it 指代的是坚持预算。",
+  "id": "cet4y202412-t2s2-q8-11",
+  "groupId": "cet4y202412-t2-p2-q8-15",
+  "section": "t2s2",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/cet4-2024-12-2.json",
+  "title": "Conversation 1 · Questions 8–11",
+  "audio": "cet4y202412/audio/cet4y202412-t2-p2.mp3",
+  "passageAudio": {
+    "start": 0,
+    "end": 183.74
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "start": 2.15,
+      "end": 4.97,
+      "text": "I need to stop at the bank to withdraw some cash.",
+      "zh": "我得在银行停一下，取点现金。",
+      "phrase": "stop at",
+      "meaning": "在……短暂停留",
+      "grammar": "主语 I 指男士。不定式 to withdraw 表示去银行的目的。",
+      "listening": "先抓 bank，再听 to withdraw some cash，确认男士的需求。"
+    },
+    {
+      "index": 1,
+      "start": 5.77,
+      "end": 7.37,
+      "text": "Why not just pay with your phone?",
+      "zh": "为什么不用手机支付呢？",
+      "phrase": "pay with",
+      "meaning": "用……支付",
+      "grammar": "Why not 表建议。your phone 指对方的手机。",
+      "listening": "听到 Why not 后的 pay with 和 phone，判断这是建议。"
+    },
+    {
+      "index": 2,
+      "start": 8.39,
+      "end": 12.25,
+      "text": "Well, actually, I've stopped using online payments for the past three months now.",
+      "zh": "嗯，实际上，过去三个月我已经停止使用在线支付了。",
+      "phrase": "stop doing",
+      "meaning": "停止做某事",
+      "grammar": "现在完成时 have stopped 表示从过去至今的状态。for the past three months 表示时间段。",
+      "listening": "抓住 stopped using online payments 和 for the past three months，确认停用时长。"
+    },
+    {
+      "index": 3,
+      "start": 13.01,
+      "end": 14.17,
+      "text": "Stopped paying online?",
+      "zh": "停止在线支付了？",
+      "phrase": "pay online",
+      "meaning": "在线支付",
+      "grammar": "省略句，用升调确认。问话人是女士。",
+      "listening": "听到升调，确认女士在核实男士的说法。"
+    },
+    {
+      "index": 4,
+      "start": 14.83,
+      "end": 18.29,
+      "text": "Oh, you must be worried that online payments aren't secure.",
+      "zh": "哦，你一定是在担心在线支付不安全。",
+      "phrase": "must be",
+      "meaning": "一定，表推测",
+      "grammar": "must be 表示较有把握的猜测。that 引出担心的内容。",
+      "listening": "听到 must be worried 和 aren't secure，判断这是女士的猜测。"
+    },
+    {
+      "index": 5,
+      "start": 19.01,
+      "end": 20.61,
+      "text": "No, they are safe.",
+      "zh": "不，它们是安全的。",
+      "phrase": "safe",
+      "meaning": "安全的",
+      "grammar": "否定先否定女士猜测，they 指 online payments。",
+      "listening": "先听到 No，捕捉否定。再听 safe，确认男士对安全性的态度。"
+    },
+    {
+      "index": 6,
+      "start": 21.25,
+      "end": 26.27,
+      "text": "But paying online is too convenient and I spent too much money on things I didn't need.",
+      "zh": "但在线支付太方便了，我在不需要的东西上花了太多钱。",
+      "phrase": "too convenient",
+      "meaning": "太方便",
+      "grammar": "but 引出转折，真正原因。and 连接两个并列原因，spent 是过去时，说明已发生。",
+      "listening": "听到 but 后跟住 too convenient，再听 spent too much money，这是男士停用的真正原因。"
+    },
+    {
+      "index": 7,
+      "start": 27.03,
+      "end": 30.83,
+      "text": "Oh, impulse purchases can be an issue for me, too.",
+      "zh": "哦，冲动购物对我来说也是个问题。",
+      "phrase": "impulse purchases",
+      "meaning": "冲动购物",
+      "grammar": "can be 表示可能。for me 点明女士自己也受影响，too 表示同感。",
+      "listening": "抓住 impulse purchases 和 for me, too，确认女士承认的问题。"
+    },
+    {
+      "index": 8,
+      "start": 30.83,
+      "end": 38.61,
+      "text": "I've definitely bought clothes and shoes I didn't need because they were on sale, and paying with my phone was so easy.",
+      "zh": "我确实买过不需要的衣服和鞋子，因为它们在打折，而且用手机支付太容易了。",
+      "phrase": "on sale",
+      "meaning": "打折出售",
+      "grammar": "定语从句 I didn't need 修饰 clothes and shoes。because 引出两个原因：打折、手机支付容易。",
+      "listening": "听到 bought clothes and shoes，再听 because they were on sale，确认女士冲动消费的例子。"
+    },
+    {
+      "index": 9,
+      "start": 39.23,
+      "end": 44.77,
+      "text": "But I've found that if I review my spending every night, that keeps me from spending too much.",
+      "zh": "但我发现，如果我每晚回顾自己的开销，这能防止我花太多钱。",
+      "phrase": "review my spending",
+      "meaning": "回顾支出",
+      "grammar": "found 后接 that 从句，从句中含 if 条件句。that 指前文的每晚回顾。",
+      "listening": "先抓 but 后的 I've found，再听 if 条件中的 review my spending 和 keeps me from spending。"
+    },
+    {
+      "index": 10,
+      "start": 45.27,
+      "end": 50.93,
+      "text": "I tried that strategy, but it just didn't work, because I'd be busy studying all day.",
+      "zh": "我试过那个方法，但没用，因为我整天忙着学习。",
+      "phrase": "try a strategy",
+      "meaning": "尝试某种方法",
+      "grammar": "but 转折说明方法无效。because 引出原因，I'd 是 I would，表示过去习惯。",
+      "listening": "听到 tried that strategy 和 didn't work，再听 busy studying all day，抓住方法对男士无效的原因。"
+    },
+    {
+      "index": 11,
+      "start": 51.07,
+      "end": 61.39,
+      "text": "Then, when I was tired and hungry, I'd use my phone to order food, like burgers and other junk, instead of going to the canteen, where I could get a healthier meal for half the price.",
+      "zh": "然后，当我累了饿了，我会用手机点食物，比如汉堡和其他垃圾食品，而不是去食堂，在那里我可以花一半的价钱吃到更健康的饭菜。",
+      "phrase": "instead of",
+      "meaning": "而不是",
+      "grammar": "when 引导时间状语从句。主句 I'd use my phone to order food。instead of 引出对比。where 引导定语从句修饰 canteen。",
+      "listening": "听到 tired and hungry 后，跟住 use my phone to order food，再听 instead of going to the canteen，最后抓住 healthier meal 和 half the price 的对比。"
+    },
+    {
+      "index": 12,
+      "start": 62.27,
+      "end": 63.81,
+      "text": "Well, what do you do now then?",
+      "zh": "那么，你现在怎么做呢？",
+      "phrase": "what do you do",
+      "meaning": "你怎么做",
+      "grammar": "疑问句，now 强调现状。then 承接上文。",
+      "listening": "听到 now then，注意问的是当前的解决办法。"
+    },
+    {
+      "index": 13,
+      "start": 64.21,
+      "end": 66.71,
+      "text": "It seems like you'd have the same problems with cash.",
+      "zh": "似乎你用现金也会有同样的问题。",
+      "phrase": "seem like",
+      "meaning": "似乎，好像",
+      "grammar": "It seems like 引出推测。you'd 是 you would。with cash 指用现金时。",
+      "listening": "听到 you'd have the same problems，再听 with cash，判断女士的质疑。"
+    },
+    {
+      "index": 14,
+      "start": 67.55,
+      "end": 74.25,
+      "text": "I go to the bank once a week, and the rest of the time I keep my bank card at home, so I can't get more cash out.",
+      "zh": "我每周去一次银行，其余时间把银行卡放在家里，这样我就不能多取现金了。",
+      "phrase": "the rest of the time",
+      "meaning": "其余时间",
+      "grammar": "and 连接两个并列做法。so 引出结果。can't get more cash out 表示无法取出更多现金。",
+      "listening": "先抓住 once a week，再听 keep my bank card at home，最后听 can't get more cash out。"
+    },
+    {
+      "index": 15,
+      "start": 74.99,
+      "end": 78.13,
+      "text": "And I also have a notebook where I record my expenses.",
+      "zh": "我还有一个笔记本，用来记录我的支出。",
+      "phrase": "record expenses",
+      "meaning": "记录开支",
+      "grammar": "where 引导定语从句修饰 notebook。record 是动词，记录。",
+      "listening": "听到 a notebook 后，听 where I record my expenses，确认记录用途。"
+    },
+    {
+      "index": 16,
+      "start": 78.89,
+      "end": 83.89,
+      "text": "But what prevents you from just going to the bank and getting more money, if you want to buy something?",
+      "zh": "但是，如果你想买东西，什么能阻止你去银行多取钱呢？",
+      "phrase": "prevent ... from",
+      "meaning": "阻止……做……",
+      "grammar": "疑问句。what 作主语，prevents you from 后接两个动名词 going 和 getting。if 条件句。",
+      "listening": "听到 But what prevents you from，然后跟住 going to the bank and getting more money，判断这是质疑漏洞。"
+    },
+    {
+      "index": 17,
+      "start": 86.55,
+      "end": 89.59,
+      "text": "The first month I did withdraw extra cash twice, but I felt guilty about it.",
+      "zh": "第一个月我确实多取了两次现金，但我对此感到内疚。",
+      "phrase": "withdraw cash",
+      "meaning": "取现金",
+      "grammar": "did 表强调。but 转折。felt guilty about 表示对……感到内疚。",
+      "listening": "注意 did 强调，再听 extra cash twice 和 felt guilty。"
+    },
+    {
+      "index": 18,
+      "start": 89.75,
+      "end": 96.13,
+      "text": "And after that I refused to spend more than what I had budgeted, and by now it's just a habit.",
+      "zh": "在那之后，我拒绝花超过预算的钱，到现在这已经成了习惯。",
+      "phrase": "spend more than",
+      "meaning": "支出超过",
+      "grammar": "after that 引出后续做法。refused to spend more than... 表示拒绝超支。by now 表示到现在，it 指拒绝超支这种做法。",
+      "listening": "先抓 after that 后的 refused to spend more than，再听 by now 和 it's just a habit，确认什么成了习惯。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 8,
+      "prompt": "Why has the man stopped paying online for the last three months?",
+      "answer": "B",
+      "listen": "先不要被安全担忧带偏，注意男士用 But 说出的真实原因。",
+      "evidence": [
+        6
+      ],
+      "clip": [
+        14.76,
+        26.37
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "He found it had caused him much inconvenience.",
+          "zh": "他发现这给他造成了很多不便。",
+          "reason": "too convenient 的意思是太方便了。男士觉得付款越省事，自己越容易买下用不着的东西。选项与原文相反。",
+          "tag": "与原文相反",
+          "refs": [
+            6
+          ]
+        },
+        {
+          "key": "B",
+          "text": "It led him to spend more money than necessary.",
+          "zh": "这导致他花费了超出必要的钱。",
+          "reason": "他说网付 safe，接着 but 改讲自己花太多钱买用不上的东西。停用的原因是消费容易超支。",
+          "tag": "同义改写",
+          "refs": [
+            6
+          ]
+        },
+        {
+          "key": "C",
+          "text": "It was much less secure than paying with cash.",
+          "zh": "这比用现金支付安全性差得多。",
+          "reason": "先猜线上支付不安全的是女士。男士立刻说支付是安全的，听到 but 后再抓他的实际原因。",
+          "tag": "与原文相反",
+          "refs": [
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "key": "D",
+          "text": "He wanted to be less dependent on his phone.",
+          "zh": "他想减少对手机的依赖。",
+          "reason": "手机只是线上付款的工具。男士解释这项改变时说的是多花了钱，选项改成了减少使用手机的动机。",
+          "tag": "原文未提",
+          "refs": []
+        }
+      ],
+      "promptZh": "为什么这位男士过去三个月停止在线支付？",
+      "marks": [
+        {
+          "index": 5,
+          "role": "trap",
+          "option": "C",
+          "quote": "they are safe",
+          "reason": "男士明确说在线支付安全，否定C的安全性差。"
+        },
+        {
+          "index": 6,
+          "role": "turn",
+          "option": "B",
+          "quote": "But",
+          "reason": "转折后才是停用的真正原因。"
+        },
+        {
+          "index": 6,
+          "role": "trap",
+          "option": "A",
+          "quote": "too convenient",
+          "reason": "原文说太方便，A却说不便，意思相反。"
+        },
+        {
+          "index": 6,
+          "role": "answer",
+          "option": "B",
+          "quote": "spent too much money on things I didn't need",
+          "reason": "直接说明多花钱在不必要的东西上，对应B。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问男士为什么停用在线支付。开头女士猜他担心线上支付不安全，男士马上说 No，they are safe，排除 C。接着听到 But，后面讲 paying online is too convenient 和 spent too much money on things I didn't need，意思是太方便导致多花钱。B 就是这一句的同义改写，选 B。A 把方便说成不便，D 在对话里没有提到。",
+          "refs": [
+            4,
+            5,
+            6
+          ]
+        }
+      ],
+      "strategy": "用 stopped paying online 定位；先排掉安全担忧；but 后是原因，抓住 too convenient 和 spent too much 即可。",
+      "pairs": [
+        {
+          "index": 6,
+          "phrase": "spent too much money on things I didn't need",
+          "equivalent": "spend more money than necessary",
+          "note": "原文说花太多钱买不需要的东西，选项概括为超出必要花费。"
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "prompt": "What problem does the woman say she may also have?",
+      "answer": "D",
+      "listen": "注意女士承认自己也有的消费问题，听她举的例子。",
+      "evidence": [
+        8
+      ],
+      "clip": [
+        21.18,
+        38.71
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Living beyond her means.",
+          "zh": "入不敷出。",
+          "reason": "living beyond her means 指花销超出经济能力。女士举的是看到打折就买了用不着的东西，光凭这些买过的东西还判断不了收支。",
+          "tag": "过度推断",
+          "refs": []
+        },
+        {
+          "key": "B",
+          "text": "Lack of budgeting strategies.",
+          "zh": "缺乏预算策略。",
+          "reason": "女士已经有一个办法，每晚回顾开销。接下来说这个方法对自己没效果的人是男士。",
+          "tag": "与原文相反",
+          "refs": [
+            9,
+            10
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Fashion addiction.",
+          "zh": "时尚成瘾。",
+          "reason": "衣服和鞋是女士随手买下的例子。她说下单是因为打折和付款方便，话题落在冲动消费上。",
+          "tag": "以偏概全",
+          "refs": [
+            8
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Impulse purchasing.",
+          "zh": "冲动购物。",
+          "reason": "impulse purchases 是冲动购买。女士承认折扣让她买了本来不需要的衣服和鞋子。",
+          "tag": "原词复现",
+          "refs": [
+            7,
+            8
+          ]
+        }
+      ],
+      "promptZh": "女士说她可能也有什么问题？",
+      "marks": [
+        {
+          "index": 7,
+          "role": "support",
+          "option": "D",
+          "quote": "impulse purchases",
+          "reason": "女士直接说出冲动购物是自己的问题。"
+        },
+        {
+          "index": 8,
+          "role": "answer",
+          "option": "D",
+          "quote": "I didn't need because they were on sale",
+          "reason": "打折买不需要的东西，正是冲动消费。"
+        },
+        {
+          "index": 8,
+          "role": "trap",
+          "option": "C",
+          "quote": "clothes and shoes",
+          "reason": "衣物只是例子，不能推出时尚成瘾。"
+        },
+        {
+          "index": 9,
+          "role": "trap",
+          "option": "B",
+          "quote": "I review my spending every night",
+          "reason": "女士有自己的控制方法，并非缺乏策略。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问女士说自己可能有什么问题。男士说完自己停用在线支付的原因后，女士说 impulse purchases can be an issue for me, too，直接点出冲动购物，选 D。接下来的 bought clothes and shoes I didn't need because they were on sale 是具体例子，不需要的衣服、鞋子加上打折，仍然是冲动消费。B 说她缺少预算方法，但后面她明确提出了每晚回顾开支的办法；C 的时尚成瘾超出原文。",
+          "refs": [
+            7,
+            8,
+            9
+          ]
+        }
+      ],
+      "strategy": "题目问女士，定位到后半段她的发言；impulse purchases 原词，后用打折买衣物例子验证。",
+      "pairs": [
+        {
+          "index": 7,
+          "phrase": "impulse purchases",
+          "equivalent": "Impulse purchasing.",
+          "note": "原词复现，仅词性形式略有变化。"
+        },
+        {
+          "index": 8,
+          "phrase": "bought clothes and shoes I didn't need because they were on sale",
+          "equivalent": "Impulse purchasing.",
+          "note": "打折买不需要的衣物是冲动购物的具体表现。"
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "prompt": "What does the man say he could do at the canteen?",
+      "answer": "A",
+      "listen": "抓住食堂与手机点餐的对比，听价格和营养。",
+      "evidence": [
+        11
+      ],
+      "clip": [
+        45.2,
+        61.49
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Eat healthier food with less money.",
+          "zh": "用更少的钱吃更健康的食物。",
+          "reason": "where I could get a healthier meal for half the price 里的 where 指食堂。在那里能花一半的钱吃到更健康的饭。",
+          "tag": "同义改写",
+          "refs": [
+            11
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Order food like burgers and chips.",
+          "zh": "点汉堡和薯条之类的食物。",
+          "reason": "汉堡和其他吃的是男士又累又饿时用手机点的。instead of going to the canteen 把手机点餐与去食堂分开了。",
+          "tag": "地点混淆",
+          "refs": [
+            11
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Avoid getting addicted to junk food",
+          "zh": "避免对垃圾食品上瘾。",
+          "reason": "男士把手机点的食物叫作 junk food。提到食堂时，他比较的是营养和价格，选项又加上了避免上瘾的结果。",
+          "tag": "过度推断",
+          "refs": []
+        },
+        {
+          "key": "D",
+          "text": "Pay either in cash or with his phone.",
+          "zh": "用现金或手机支付。",
+          "reason": "用手机说的是在外面点餐，现金说的是他改用的消费方式。录音没有介绍食堂接受哪些付款方式。",
+          "tag": "原文未提",
+          "refs": []
+        }
+      ],
+      "promptZh": "男士说他在食堂可以做到什么？",
+      "marks": [
+        {
+          "index": 11,
+          "role": "trap",
+          "option": "B",
+          "quote": "burgers and other junk",
+          "reason": "这是用手机点的垃圾食品，不在食堂。"
+        },
+        {
+          "index": 11,
+          "role": "turn",
+          "option": "A",
+          "quote": "instead of",
+          "reason": "引出与手机点餐的对比，食堂才是更好的选择。"
+        },
+        {
+          "index": 11,
+          "role": "answer",
+          "option": "A",
+          "quote": "a healthier meal for half the price",
+          "reason": "直接说明食堂能提供更健康、更便宜的食物。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问男士在食堂能做什么。听他讲到疲惫饥饿时用手机点 junk food，接着出现 instead of going to the canteen，表示原本没去食堂。再听 where I could get a healthier meal for half the price，where 指食堂，半价买到更健康的饭菜。A 选项 eat healthier food with less money 正好对应，选 A。B 的汉堡薯条是手机点的，不是食堂的。",
+          "refs": [
+            11
+          ]
+        }
+      ],
+      "strategy": "抓住 canteen 后的 where 定语从句，两个关键词 healthier 和 half the price 一起对应选项。",
+      "pairs": [
+        {
+          "index": 11,
+          "phrase": "a healthier meal for half the price",
+          "equivalent": "healthier food with less money",
+          "note": "meal 对 food，half the price 对 less money。"
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "prompt": "What is now just a habit for the man?",
+      "answer": "B",
+      "listen": "结尾听什么成了习惯，先分清之前的多取现金和现在的坚持预算。",
+      "evidence": [
+        18
+      ],
+      "clip": [
+        86.48,
+        96.23
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Making a shopping list.",
+          "zh": "列购物清单。",
+          "reason": "男士的本子记的是已经发生的开销。shopping list 是采购前列的待买清单，留意记录发生在买东西之前还是之后。",
+          "tag": "概念混淆",
+          "refs": [
+            15
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Sticking to his budget.",
+          "zh": "坚持他的预算。",
+          "reason": "refused to spend more than what I had budgeted 指不花超过预算的钱。后面的 it 指这项做法，已经成了习惯。",
+          "tag": "同义改写",
+          "refs": [
+            18
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Withdrawing cash only once a month.",
+          "zh": "每月只取一次现金。",
+          "reason": "他平时每周去一次银行。第一个月多取了两次是早期例外，容易让人误把 month 听成固定取款周期。",
+          "tag": "细节混淆",
+          "refs": [
+            14,
+            17
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Thinking twice before buying something.",
+          "zh": "买东西前三思而后行。",
+          "reason": "听 by now it's just a habit 前面紧接的动作。他说的是花钱控制在预算内，选项改成了每次下单前反复考虑。",
+          "tag": "动作偷换",
+          "refs": [
+            18
+          ]
+        }
+      ],
+      "promptZh": "对男士来说，什么现在已经成了习惯？",
+      "marks": [
+        {
+          "index": 15,
+          "role": "trap",
+          "option": "A",
+          "quote": "record my expenses",
+          "reason": "笔记本记录的是已发生的开支，不是购物清单。"
+        },
+        {
+          "index": 17,
+          "role": "trap",
+          "option": "C",
+          "quote": "withdraw extra cash twice",
+          "reason": "第一个月多取现金只是早期例外。"
+        },
+        {
+          "index": 18,
+          "role": "turn",
+          "option": "B",
+          "quote": "after that",
+          "reason": "从早期例外转向后来的坚持预算。"
+        },
+        {
+          "index": 18,
+          "role": "answer",
+          "option": "B",
+          "quote": "refused to spend more than what I had budgeted",
+          "reason": "拒绝超支等于坚持预算。"
+        },
+        {
+          "index": 18,
+          "role": "answer",
+          "option": "B",
+          "quote": "it's just a habit",
+          "reason": "指这件事已经成为习惯。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问现在已经成为习惯的事。男士先说第一个月确实多取了两次现金，but felt guilty，排除 C 的每月取一次。接着听到 after that，他说 refused to spend more than what I had budgeted，也就是不花超过预算的钱。最后 by now it's just a habit 里的 it 指前面的坚持预算。B 的 sticking to his budget 是同义改写，选 B。A 把记账说成列购物清单，D 把拒绝超支改成三思后行。",
+          "refs": [
+            15,
+            17,
+            18
+          ]
+        }
+      ],
+      "strategy": "先听到第一个月的失误，再听 after that 后的做法和 by now 的习惯，it 指代 refused to spend more than budgeted。",
+      "pairs": [
+        {
+          "index": 18,
+          "phrase": "refused to spend more than what I had budgeted",
+          "equivalent": "Sticking to his budget.",
+          "note": "拒绝超支等于坚持预算。"
+        },
+        {
+          "index": 18,
+          "phrase": "it's just a habit",
+          "equivalent": "now just a habit",
+          "note": "题干问现在的习惯，原词对应。"
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "这段对话围绕放弃在线支付和如何控制冲动消费。男士说要去银行取现金，女士建议手机支付，但男士已经停用三个月。女士猜他是担心安全，男士否认，真正原因是手机支付太方便，让他在不需要的东西上花了太多钱。女士承认自己也有冲动购物的问题，并提出每晚回顾开支，但男士觉得这方法对自己没用，累的时候还是会用手机点垃圾食品，而不是去食堂吃更便宜的饭菜。男士现在的做法是每周取一次现金、把银行卡留在家、用笔记本记账。第一个月他多取了两次现金，感到内疚，后来就坚持不超预算，慢慢成了习惯。",
+      "refs": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        14,
+        15,
+        17,
+        18
+      ]
+    }
+  ]
+}

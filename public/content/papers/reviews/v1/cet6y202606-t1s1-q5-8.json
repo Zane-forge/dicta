@@ -1,0 +1,718 @@
+{
+  "edition": "2026 年 6 月六级 · 第 1 套",
+  "sectionName": "Section A · Conversation 2",
+  "titleEn": "Dividing Presentation Tasks",
+  "titleZh": "分配展示任务",
+  "summary": "围绕一次展示分工，女方提出先分配任务，男方对承担背景部分有异议，反问自己已经做了大部分工作。双方随后协商出公平方案：研究部分按时间分成两段，明确各自负责的设计和结果，最后把开场白和结论分给两人，目的是轮流呈现，避免听众觉得单调。",
+  "structure": [
+    {
+      "label": "提出分工与部分说明",
+      "detail": "先决定分配展示任务，并排除摘要部分",
+      "start": 26,
+      "end": 31
+    },
+    {
+      "label": "背景部分引发争议",
+      "detail": "女方建议男方讲背景，男方抱怨，女方劝止",
+      "start": 32,
+      "end": 41
+    },
+    {
+      "label": "协商公平安排",
+      "detail": "重新分配各部分，确定开场白和结论及交替原则",
+      "start": 42,
+      "end": 50
+    }
+  ],
+  "difficulty": "展示各部分名称密集出现，需边听边对应人物。注意反问句后紧跟的拒绝理由，结尾 so as to 引出目的，不要与前文的公平分工混淆。",
+  "id": "cet6y202606-t1s1-q5-8",
+  "groupId": "cet6y202606-t1-p1-q1-8",
+  "section": "t1s1",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/2026-06-1.json",
+  "title": "Conversation 2 · Questions 5–8",
+  "audio": "cet6y202606/audio/cet6y202606-t1-p1.mp3",
+  "passageAudio": {
+    "start": 180.81,
+    "end": 371.72
+  },
+  "sentences": [
+    {
+      "index": 26,
+      "start": 183.03,
+      "end": 187.27,
+      "text": "I think we first need to decide how to divide up the presentation responsibilities.",
+      "zh": "我认为我们首先需要决定如何分配展示任务。",
+      "phrase": "divide up",
+      "meaning": "分配，划分",
+      "grammar": "主句是 I think，后面接宾语从句。first 修饰 need，decide 后跟 how to do 结构。",
+      "listening": "先抓住 first need to decide，再听 how to divide up 和 presentation responsibilities。"
+    },
+    {
+      "index": 27,
+      "start": 188.17,
+      "end": 194.57,
+      "text": "From what I recall, the presentation consists of five parts, not including the introduction and conclusion.",
+      "zh": "据我回忆，这次展示由五个部分组成，不包括开场白和结论。",
+      "phrase": "consist of",
+      "meaning": "由……组成",
+      "grammar": "From what I recall 作状语，主干是 presentation consists of five parts，not including 作补充说明。",
+      "listening": "听到 five parts，然后留意 not including，区分总部分数。"
+    },
+    {
+      "index": 28,
+      "start": 195.53,
+      "end": 199.81,
+      "text": "That would mean altogether, we need to allocate seven parts between the two of us.",
+      "zh": "那就意味着我们总共需要在两人之间分配七个部分。",
+      "phrase": "allocate",
+      "meaning": "分配",
+      "grammar": "That 指上句提到的五个内容部分加上开场白和结论，altogether 表示总共，between the two of us 表示在两人之间。",
+      "listening": "听到 altogether 后，确认 total 是 seven parts。"
+    },
+    {
+      "index": 29,
+      "start": 200.21,
+      "end": 207.09,
+      "text": "So, we have the abstract, background research, the project design, the results and the discussion portions.",
+      "zh": "那么，我们有摘要、背景研究、项目设计、结果和讨论这些部分。",
+      "phrase": "portions",
+      "meaning": "部分",
+      "grammar": "列举五个部分，注意并列结构。So 引出具体分配对象。",
+      "listening": "依次听列举的五个名词，注意 abstract 是否包括在内。"
+    },
+    {
+      "index": 30,
+      "start": 209.25,
+      "end": 212.71,
+      "text": "As the abstract section only applies to the article, we needn't include it in the presentation.",
+      "zh": "由于摘要部分只适用于文章，我们不需要把它放进展示里。",
+      "phrase": "apply to",
+      "meaning": "适用于",
+      "grammar": "As 引导原因状语从句，only applies to 限定范围，needn't 表示不必。",
+      "listening": "听到 As 后，抓住 only applies to the article，后面 needn't include 说明不包含摘要。"
+    },
+    {
+      "index": 31,
+      "start": 213.55,
+      "end": 215.61,
+      "text": "How would you suggest we dole out the rest?",
+      "zh": "你建议我们怎么分配剩下的部分？",
+      "phrase": "dole out",
+      "meaning": "分发，分配",
+      "grammar": "How would you suggest 后接从句，dole out 是分配，the rest 指去掉摘要后的部分。",
+      "listening": "听到 How would you suggest，抓住 dole out 和 the rest。"
+    },
+    {
+      "index": 32,
+      "start": 216.55,
+      "end": 218.85,
+      "text": "How do you feel about handling the background bit?",
+      "zh": "你觉得由你负责背景部分怎么样？",
+      "phrase": "How do you feel about",
+      "meaning": "你觉得……怎么样",
+      "grammar": "问句形式，handling 作介词 about 的宾语，background bit 指背景研究部分。",
+      "listening": "先听 How do you feel about，再听 handling，确认对象是 background bit。"
+    },
+    {
+      "index": 33,
+      "start": 219.27,
+      "end": 224.01,
+      "text": "In this way, we can both discuss the part of the project that we devoted most of our time to.",
+      "zh": "这样，我们就能都讨论自己投入最多时间的项目部分。",
+      "phrase": "devote ... to",
+      "meaning": "投入，奉献",
+      "grammar": "in this way 表示方式，that we devoted most of our time to 是定语从句修饰 the part。",
+      "listening": "听到 we can both discuss，再听 that 从句，确认 devoted most of our time to 指各自负责的部分。"
+    },
+    {
+      "index": 34,
+      "start": 224.43,
+      "end": 225.37,
+      "text": "Hold on a minute.",
+      "zh": "等一下。",
+      "phrase": "hold on",
+      "meaning": "等一下",
+      "grammar": "祈使句。",
+      "listening": "听到 Hold on，表示打断。"
+    },
+    {
+      "index": 35,
+      "start": 226.03,
+      "end": 231.09,
+      "text": "You want me, the one who did the bulk of the task, to also do the majority of the presentation?",
+      "zh": "你想让我这个做了大部分任务的人，同时承担展示的大部分内容？",
+      "phrase": "the bulk of",
+      "meaning": "大部分",
+      "grammar": "the one 是 me 的同位语，who did the bulk of the task 是定语从句。主句是 You want me ... to also do ...",
+      "listening": "听到 You want me，接着 the one who did the bulk，确认男方强调自己已经做了大部分。"
+    },
+    {
+      "index": 36,
+      "start": 231.67,
+      "end": 235.51,
+      "text": "The background research which was so meticulous took more than a month.",
+      "zh": "这项背景研究做得非常细致，花了一个多月。",
+      "phrase": "meticulous",
+      "meaning": "一丝不苟的，细致的",
+      "grammar": "which was so meticulous 是定语从句修饰 background research。主语很长，谓语是 took。",
+      "listening": "先抓住 background research，然后留意 which was so meticulous，后面 took more than a month 说明耗时。"
+    },
+    {
+      "index": 37,
+      "start": 235.99,
+      "end": 236.37,
+      "text": "OK.",
+      "zh": "好的。",
+      "phrase": "OK",
+      "meaning": "好的",
+      "grammar": "独词句。",
+      "listening": "听到 OK，表示一方简短同意。"
+    },
+    {
+      "index": 38,
+      "start": 236.04,
+      "end": 236.37,
+      "text": "OK.",
+      "zh": "好的。",
+      "phrase": "OK",
+      "meaning": "好的",
+      "grammar": "独词句。",
+      "listening": "再听到 OK，可能是另一方回应。"
+    },
+    {
+      "index": 39,
+      "start": 236.79,
+      "end": 237.41,
+      "text": "I get it.",
+      "zh": "我明白了。",
+      "phrase": "get it",
+      "meaning": "明白",
+      "grammar": "主谓宾简单句。",
+      "listening": "听到 I get it，表示领会对方的意思。"
+    },
+    {
+      "index": 40,
+      "start": 237.53,
+      "end": 238.33,
+      "text": "Quit your moaning.",
+      "zh": "别抱怨了。",
+      "phrase": "quit",
+      "meaning": "停止",
+      "grammar": "祈使句，quit 后接动名词 moaning。",
+      "listening": "听到 Quit，直接跟上 your moaning，确认要求停止的行为是抱怨。"
+    },
+    {
+      "index": 41,
+      "start": 238.81,
+      "end": 245.93,
+      "text": "I appreciate the rigorous work ethic you applied to the research, but not the sarcasm that comes up every time I mention it.",
+      "zh": "我欣赏你在研究中投入的严谨工作态度，但不喜欢每次我提到这件事时你冒出来的讽刺。",
+      "phrase": "work ethic",
+      "meaning": "职业道德，工作态度",
+      "grammar": "appreciate 后接两个宾语，the work ethic 和 not the sarcasm。but not 表示转折，that comes up... 定语从句修饰 sarcasm。",
+      "listening": "听到 I appreciate 后是肯定，再听 but not，后面 sarcasm 是批评。"
+    },
+    {
+      "index": 42,
+      "start": 246.37,
+      "end": 248.25,
+      "text": "What do you think would be a fair arrangement?",
+      "zh": "你觉得怎样安排才公平？",
+      "phrase": "fair arrangement",
+      "meaning": "公平的安排",
+      "grammar": "what 引导宾语从句，would be 是虚拟语气。",
+      "listening": "听到 What do you think，抓住 fair arrangement。"
+    },
+    {
+      "index": 43,
+      "start": 248.87,
+      "end": 255.07,
+      "text": "I think the best arrangement would be to split the research into two parts: before-1980 and afterward.",
+      "zh": "我认为最好的安排是把研究分成两部分：1980 年之前和之后。",
+      "phrase": "split into",
+      "meaning": "分成",
+      "grammar": "I think 后接宾语从句，to split... 是不定式作表语。before-1980 and afterward 是两部分。",
+      "listening": "听到 split the research，注意 before-1980 和 afterward 两个时间点。"
+    },
+    {
+      "index": 44,
+      "start": 255.75,
+      "end": 261.91,
+      "text": "I would take the before-portion and you would be assigned the after-1980, leaving the project and results.",
+      "zh": "我负责 1980 年之前的部分，你负责 1980 年之后的部分，这样项目设计和结果部分就留出来了。",
+      "phrase": "be assigned",
+      "meaning": "被分配",
+      "grammar": "I would take... and you would be assigned... 是并列，leaving... 是现在分词表结果。",
+      "listening": "听到 I would take，再听 and you would be assigned，注意 leaving 后面留下的是 project and results。"
+    },
+    {
+      "index": 45,
+      "start": 262.81,
+      "end": 264.45,
+      "text": "I volunteer to describe the project.",
+      "zh": "我主动提出讲解项目设计。",
+      "phrase": "volunteer to do",
+      "meaning": "自愿做",
+      "grammar": "简单句，volunteer 后接不定式。",
+      "listening": "听到 volunteer 和 describe，确认主动承担的是 project。"
+    },
+    {
+      "index": 46,
+      "start": 264.45,
+      "end": 270.31,
+      "text": "But as I struggled a bit with the statistics in the results section, how about you handling that?",
+      "zh": "但由于我在结果部分的统计上费了点劲，你来负责那部分怎么样？",
+      "phrase": "struggle with",
+      "meaning": "在……上有困难",
+      "grammar": "as 引导原因状语，how about 后接动名词 handling。",
+      "listening": "听到 But as I struggled，后面 how about you handling that，确认建议对方做 results。"
+    },
+    {
+      "index": 47,
+      "start": 270.67,
+      "end": 271.85,
+      "text": "That's agreeable to me.",
+      "zh": "我同意。",
+      "phrase": "agreeable",
+      "meaning": "赞同的",
+      "grammar": "That 指代前面建议，agreeable to me 表示接受。",
+      "listening": "听到 That's agreeable，表示同意。"
+    },
+    {
+      "index": 48,
+      "start": 272.29,
+      "end": 280.95,
+      "text": "I propose we both handle the discussion section in parts along with the question and answer afterward, leaving only the introduction and conclusion.",
+      "zh": "我建议我们俩共同负责讨论部分，各自承担一部分，再加上之后的问答环节，这样只剩下开场白和结论。",
+      "phrase": "in parts",
+      "meaning": "分开，各自",
+      "grammar": "propose 后接宾语从句，we both handle... in parts，along with 表示伴随，leaving only... 现在分词表结果。",
+      "listening": "听到 I propose，注意 both handle 和 in parts，后面 leaving only 引出剩下部分。"
+    },
+    {
+      "index": 49,
+      "start": 281.77,
+      "end": 286.63,
+      "text": "I will take responsibility for the conclusion and put you in charge of the introduction.",
+      "zh": "我负责结论，让你负责开场白。",
+      "phrase": "take responsibility for",
+      "meaning": "负责",
+      "grammar": "I will take... and put you in charge of... 并列谓语。",
+      "listening": "先听 I will take responsibility for，再听 and put you in charge of，确认各自负责的部分。"
+    },
+    {
+      "index": 50,
+      "start": 287.13,
+      "end": 292.85,
+      "text": "This will make it so that we alternate presenting, so as to avoid sounding monotonous to the audience.",
+      "zh": "这样安排能让我们轮流上场，免得听众觉得单调。",
+      "phrase": "alternate",
+      "meaning": "交替，轮流",
+      "grammar": "This 指代前面安排，make it so that... 表示使得，so as to avoid... 表目的。",
+      "listening": "听到 so that，注意 we alternate presenting，后面 so as to avoid sounding monotonous 是目的。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 5,
+      "prompt": "What does the woman say they first need to do?",
+      "answer": "A",
+      "listen": "留意开头的 first，以及双方是在讨论项目本身，还是已经开始安排上台展示。",
+      "evidence": [
+        26
+      ],
+      "clip": [
+        183.02,
+        187.29
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Decide how to divide up the presentation tasks.",
+          "zh": "分配展示任务",
+          "reason": "divide up 与分配任务对应，presentation 指这次展示。",
+          "tag": "原词复现",
+          "refs": [
+            26
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Investigate the available background research.",
+          "zh": "查背景研究",
+          "reason": "背景研究是其中一块内容，后面才协商交给谁讲。",
+          "tag": "内容混淆",
+          "refs": [
+            29
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Complete the project design together.",
+          "zh": "一起做项目设计",
+          "reason": "项目设计也是展示的一部分，当场讨论的是谁来讲。",
+          "tag": "内容混淆",
+          "refs": [
+            29
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Find a suitable topic for their article.",
+          "zh": "给文章找主题",
+          "reason": "后面提到文章是为了说明摘要不用放进展示，谈话没有在给文章选题。",
+          "tag": "无中生有",
+          "refs": [
+            30
+          ]
+        }
+      ],
+      "promptZh": "女方说他们首先需要做什么？",
+      "marks": [
+        {
+          "index": 26,
+          "role": "answer",
+          "option": "A",
+          "quote": "divide up the presentation responsibilities",
+          "reason": "对应选项中的分配展示任务，responsibilities 与 tasks 同义。"
+        },
+        {
+          "index": 29,
+          "role": "trap",
+          "option": "B",
+          "quote": "background research",
+          "reason": "这是展示的一部分，但开头提出的是总体分配，而不是先查背景。"
+        },
+        {
+          "index": 29,
+          "role": "trap",
+          "option": "C",
+          "quote": "the project design",
+          "reason": "项目设计也是后续讨论的部分，不是当前第一个要做的事。"
+        },
+        {
+          "index": 30,
+          "role": "trap",
+          "option": "D",
+          "quote": "the article",
+          "reason": "提到文章只是为了说明摘要排除，没有提到找主题。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问女方首先需要做什么。开头先听到 I think we first need to decide，直接锁定 first need 后的动作。接着听 how to divide up the presentation responsibilities，这就是分配展示任务，对应 A。后面列举的 background research、project design 都是展示的各个部分，不是此刻要做的事，容易误选，别把细节当成开头目标。",
+          "refs": [
+            26,
+            29
+          ]
+        }
+      ],
+      "strategy": "题干问女方首先需要做什么。开头的 first 是定位信号，听到 divide up 和 presentation 即可确定是分配展示任务。其他选项提到的背景研究、项目设计都是之后讨论的细节。",
+      "pairs": [
+        {
+          "phrase": "divide up the presentation responsibilities",
+          "equivalent": "divide up the presentation tasks",
+          "note": "responsibilities 改为 tasks，同义替换。",
+          "index": 26
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "prompt": "Why does the man refuse to handle the background part?",
+      "answer": "C",
+      "listen": "女方提出让男方讲背景后，听男方用哪一件已经发生的事反问。",
+      "evidence": [
+        35
+      ],
+      "clip": [
+        219.2,
+        235.53
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "He wants to devote his time to other portions.",
+          "zh": "想把时间留给其他部分",
+          "reason": "他抱怨已经做了很多，没把时间留给其他部分当成理由。",
+          "tag": "过度推断",
+          "refs": [
+            35
+          ]
+        },
+        {
+          "key": "B",
+          "text": "He believes the woman is better able to handle it.",
+          "zh": "觉得女方更胜任",
+          "reason": "男方反问的是自己的工作量，没有评价女方更能胜任。",
+          "tag": "原文未提",
+          "refs": []
+        },
+        {
+          "key": "C",
+          "text": "He claims to have done most of the work already.",
+          "zh": "自己已做了大部分",
+          "reason": "the bulk 就是大部分，且 did 指已经完成的工作。",
+          "tag": "原词复现",
+          "refs": [
+            35
+          ]
+        },
+        {
+          "key": "D",
+          "text": "He finds the woman more meticulous about details.",
+          "zh": "觉得女方更仔细",
+          "reason": "meticulous 形容背景研究繁琐细致，没说女方更仔细。",
+          "tag": "原词干扰",
+          "refs": [
+            36
+          ]
+        }
+      ],
+      "promptZh": "男方为什么拒绝负责背景部分？",
+      "marks": [
+        {
+          "index": 35,
+          "role": "answer",
+          "option": "C",
+          "quote": "did the bulk of the task",
+          "reason": "对应选项中的 done most of the work，bulk 与 most 同义。"
+        },
+        {
+          "index": 35,
+          "role": "trap",
+          "option": "A",
+          "quote": "to also do the majority of the presentation",
+          "reason": "男方反问的是自己还要做展示的大部分，并未说要把时间留给其他部分。"
+        },
+        {
+          "index": 36,
+          "role": "trap",
+          "option": "D",
+          "quote": "meticulous",
+          "reason": "细致是形容背景研究本身，不是男方认为女方更仔细。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问男方为什么拒绝讲背景。女方先问 How do you feel about handling the background bit，男方紧接着 Hold on a minute 打断。关键在后面的反问：You want me, the one who did the bulk of the task, to also do the majority of the presentation？他把自己称为做了大部分任务的人，表明不想再承担大部分展示，所以选 C。D 会听到 meticulous，但它形容背景研究本身，不是男方对女方的评价。",
+          "refs": [
+            32,
+            35,
+            36
+          ]
+        }
+      ],
+      "strategy": "定位男方反问句。听到 You want me... the one who did the bulk of the task... 表明他觉得自己已经做了大部分工作，不想再承担大部分展示。C 选项概括已做大部分工作。",
+      "pairs": [
+        {
+          "phrase": "did the bulk of the task",
+          "equivalent": "done most of the work",
+          "note": "bulk 与 most 同义，did 对应 done，task 对应 work。",
+          "index": 35
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "prompt": "What does the woman urge the man to stop doing?",
+      "answer": "B",
+      "listen": "这四项都能形容谈话情绪。听女方直接要求对方停止的那个动词。",
+      "evidence": [
+        40
+      ],
+      "clip": [
+        231.66,
+        238.35
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Questioning.",
+          "zh": "质疑",
+          "reason": "男方前面用了反问，但女方要求停止的是一直发牢骚。",
+          "tag": "部分干扰",
+          "refs": [
+            35
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Complaining.",
+          "zh": "抱怨",
+          "reason": "moaning 在这个语境里就是抱怨，等同 complaining。",
+          "tag": "同义替换",
+          "refs": [
+            40
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Arguing.",
+          "zh": "争论",
+          "reason": "两人在商量分工，女方在这句没有要求他停止争论。",
+          "tag": "无中生有",
+          "refs": []
+        },
+        {
+          "key": "D",
+          "text": "Worrying.",
+          "zh": "担心",
+          "reason": "她针对的是男方说话的方式，没有劝他别担心。",
+          "tag": "无中生有",
+          "refs": []
+        }
+      ],
+      "promptZh": "女方要求男方停止做什么？",
+      "marks": [
+        {
+          "index": 40,
+          "role": "answer",
+          "option": "B",
+          "quote": "moaning",
+          "reason": "对应 complaining，同义替换。"
+        },
+        {
+          "index": 35,
+          "role": "trap",
+          "option": "A",
+          "quote": "You want me",
+          "reason": "反问不是女方要求停止的内容，女方后来说 Quit your moaning。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问女方要男方停止做什么。前面男方一直在反问和抱怨，女方先表示 I appreciate 你的工作态度，然后说 but not the sarcasm... 这里容易误选 questioning。但真正直接的要求是接下来那句 Quit your moaning。moaning 在这就是抱怨，对应 B。arguing 和 worrying 原文没有对应的动词。",
+          "refs": [
+            40,
+            41
+          ]
+        }
+      ],
+      "strategy": "定位祈使句。听到 Quit 后直接动名词 moaning，moaning 等于 complaining。其他选项如 questioning、arguing、worrying 都没有出现相同动词。",
+      "pairs": [
+        {
+          "phrase": "moaning",
+          "equivalent": "Complaining",
+          "note": "同义替换，注意选项首字母大写。",
+          "index": 40
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "prompt": "Why does the man suggest he present the conclusion and the woman do the introduction?",
+      "answer": "A",
+      "listen": "先听他们最后怎么分开场和结尾，再等 so as to 后说明目的。",
+      "evidence": [
+        50
+      ],
+      "clip": [
+        272.22,
+        292.87
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "To avoid sounding monotonous to the listeners.",
+          "zh": "听众不觉得单调",
+          "reason": "轮流讲的直接目的是让听众听起来不单调。",
+          "tag": "原词复现",
+          "refs": [
+            50
+          ]
+        },
+        {
+          "key": "B",
+          "text": "To make the division of labor more reasonable.",
+          "zh": "分工更合理",
+          "reason": "合理分工是前面协商研究部分时的目标，结尾安排另给了轮换的理由。",
+          "tag": "张冠李戴",
+          "refs": [
+            42
+          ]
+        },
+        {
+          "key": "C",
+          "text": "To keep himself from being overburdened.",
+          "zh": "男方减轻负担",
+          "reason": "最后安排讲的是呈现效果，没有说男方想减负。",
+          "tag": "无中生有",
+          "refs": []
+        },
+        {
+          "key": "D",
+          "text": "To bring their capabilities fully into play.",
+          "zh": "发挥各自特长",
+          "reason": "前面讨论过谁熟悉哪部分，最后这两项的安排强调的是轮流讲。",
+          "tag": "无中生有",
+          "refs": []
+        }
+      ],
+      "promptZh": "男方为什么建议自己讲结论、让女方讲开场白？",
+      "marks": [
+        {
+          "index": 50,
+          "role": "answer",
+          "option": "A",
+          "quote": "avoid sounding monotonous to the audience",
+          "reason": "对应选项中的 avoid sounding monotonous to the listeners，audience 与 listeners 同义。"
+        },
+        {
+          "index": 42,
+          "role": "trap",
+          "option": "B",
+          "quote": "fair arrangement",
+          "reason": "公平安排在之前提到，但最后这一安排的直接目的是轮换呈现。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问男方这样安排开场白和结论的原因。最后一句先说 This will make it so that we alternate presenting，然后跟出目的 so as to avoid sounding monotonous to the audience。轮流讲是为了不让听众觉得单调，所以选 A。B 的公平安排在前面讨论过，但不是最后这一安排的直接理由。",
+          "refs": [
+            49,
+            50
+          ]
+        }
+      ],
+      "strategy": "定位结尾句。听到 This will make it so that we alternate presenting，然后 so as to avoid sounding monotonous to the audience。目的就是避免听众觉得单调，对应 A。其他选项在前文有提到分工合理、减轻负担、发挥特长等，但原文最后没有给出这些理由。",
+      "pairs": [
+        {
+          "phrase": "avoid sounding monotonous to the audience",
+          "equivalent": "avoid sounding monotonous to the listeners",
+          "note": "audience 与 listeners 同义替换。",
+          "index": 50
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "这段对话讲两个人如何分配一次展示的各个部分。女方提出先定展示分工，男方回忆展示包括五个内容部分，再加上开场白和结论，共七部分，但摘要只用于文章，不必展示。女方建议男方讲背景研究，男方反问自己已经做了大部分任务，不愿再承担大部分展示。女方让他别抱怨，肯定他的工作态度但不喜欢他的讽刺。接着男方提出公平方案：把研究按1980年前后分成两半，女方主动讲项目设计，男方讲结果，两人共同承担讨论和问答，最后由男方讲结论、女方讲开场白，目的是轮流呈现，避免听众觉得单调。",
+      "refs": [
+        26,
+        27,
+        28,
+        29,
+        30,
+        32,
+        35,
+        36,
+        40,
+        41,
+        43,
+        44,
+        45,
+        46,
+        48,
+        49,
+        50
+      ]
+    }
+  ]
+}

@@ -1,0 +1,518 @@
+{
+  "edition": "2025 年 6 月四级 · 第 1 套",
+  "sectionName": "Section C · Passage 1",
+  "titleEn": "How Talking Evolved",
+  "titleZh": "语言是如何进化来的",
+  "summary": "本文讨论人类语言的起源。研究者不认为语言是发明出来的，而是进化而来。短文介绍两种主要理论：第一种认为语言始于人们模仿周围的声音；第二种认为语言始于手势，后来逐渐转向发声，以便与看不见的人交流。",
+  "structure": [
+    {
+      "label": "语言的独特性与起源问题",
+      "detail": "从人类语言独有到引出语言如何进化",
+      "start": 0,
+      "end": 4
+    },
+    {
+      "label": "第一种理论：模仿声音",
+      "detail": "始于模仿自然与工具声音，逐步形成词语和句子",
+      "start": 5,
+      "end": 9
+    },
+    {
+      "label": "第二种理论：从手势到发声",
+      "detail": "手势发展成手语，再转向发声并解释原因",
+      "start": 10,
+      "end": 14
+    }
+  ],
+  "difficulty": "本文理论术语多，如 imitation、gesturing、sign language，且两种理论的起点和转变过程容易混淆。听时要抓住 first theory 和 other main theory 的分界，以及后一个理论中从手势到发声的原因链条。",
+  "id": "cet4y202506-t1s3-q16-18",
+  "groupId": "cet4y202506-t1-p3-q16-25",
+  "section": "t1s3",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/cet4-2025-06-1.json",
+  "title": "Passage 1 · Questions 16–18",
+  "audio": "cet4y202506/audio/cet4y202506-t1-p3.mp3",
+  "passageAudio": {
+    "start": 0,
+    "end": 173.94
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "start": 2.11,
+      "end": 3.61,
+      "text": "Talking is unique to humans.",
+      "zh": "说话是人类独有的能力。",
+      "phrase": "unique to",
+      "meaning": "为……所独有",
+      "grammar": "主语 Talking 是动名词，指说话这种行为。unique to humans 作表语，说明只有人类具备。",
+      "listening": "先抓住 Talking 和 unique，确认说话行为被限定在人类身上。"
+    },
+    {
+      "index": 1,
+      "start": 4.17,
+      "end": 10.13,
+      "text": "An animal might make 10 different sounds, but an adult human knows more than 20,000 words.",
+      "zh": "动物也许能发出十种不同的声音，但成年人掌握的词汇超过两万个。",
+      "phrase": "more than",
+      "meaning": "超过，多于",
+      "grammar": "并列句由 but 连接，前面说动物声音有限，后面说人类词汇量巨大，形成对比。",
+      "listening": "听到 but 后关注 human 与 more than 20,000 words，理解数量上的悬殊。"
+    },
+    {
+      "index": 2,
+      "start": 10.79,
+      "end": 15.25,
+      "text": "Additionally, we're the only animal that expresses thoughts in full sentences.",
+      "zh": "此外，我们是唯一能用完整句子表达思想的动物。",
+      "phrase": "the only animal that",
+      "meaning": "唯一……的动物",
+      "grammar": "Additionally 表示递进。that 引导定语从句修饰 the only animal，说明只有人类用完整句子表达思想。",
+      "listening": "听到 we're the only animal，后面 that 从句说明具体独特之处是 full sentences。"
+    },
+    {
+      "index": 3,
+      "start": 17.87,
+      "end": 21.01,
+      "text": "Researchers don't think language was invented; instead, they think it evolved.",
+      "zh": "研究者不认为语言是被发明出来的，而是认为它是逐渐进化来的。",
+      "phrase": "instead",
+      "meaning": "相反，而是",
+      "grammar": "分号连接两个对比看法。don't think 否定发明说，instead 引出进化说。it 指 language。",
+      "listening": "先听 don't think 和 invented，然后注意 instead 后面 they think it evolved，这是研究者真正的判断。"
+    },
+    {
+      "index": 4,
+      "start": 21.91,
+      "end": 23.03,
+      "text": "How did talking evolve?",
+      "zh": "说话是如何进化来的？",
+      "phrase": "evolve",
+      "meaning": "进化，逐步发展",
+      "grammar": "疑问句询问进化方式，起到引出下文两种理论的作用。",
+      "listening": "听到 How did talking evolve，知道接下来会解释进化过程。"
+    },
+    {
+      "index": 5,
+      "start": 23.87,
+      "end": 25.33,
+      "text": "There are two main theories.",
+      "zh": "对此有两种主要理论。",
+      "phrase": "two main theories",
+      "meaning": "两种主要理论",
+      "grammar": "There be 句型引出下文要介绍的两个理论。",
+      "listening": "抓住 two main theories，准备分点听清每种理论的核心内容。"
+    },
+    {
+      "index": 6,
+      "start": 26.17,
+      "end": 37.53,
+      "text": "The first theory is that language started with people making different sounds, mostly imitating the things around them, like animal calls, nature sounds, and the sounds of tools.",
+      "zh": "第一种理论认为，语言始于人们发出不同的声音，主要是在模仿周围的事物，比如动物的叫声、自然界的声响以及工具发出的声音。",
+      "phrase": "imitating the things around them",
+      "meaning": "模仿周围的事物",
+      "grammar": "that 引导表语从句。started with 后接动名词复合结构 people making different sounds。mostly imitating... 是现在分词短语作方式说明，like 列举模仿对象。",
+      "listening": "听到 The first theory 和 started with，然后抓住 mostly imitating 以及后面三个例子，确认核心是模仿。"
+    },
+    {
+      "index": 7,
+      "start": 38.35,
+      "end": 46.55,
+      "text": "Perhaps they made the sound of wind to comment on the weather or imitated the sound of a bird to tell a friend that there was a bird nearby.",
+      "zh": "也许他们模仿风声来谈论天气，或者模仿鸟叫来告诉朋友附近有鸟。",
+      "phrase": "comment on",
+      "meaning": "评论，谈论",
+      "grammar": "or 连接两种推测，说明模仿不同声音的用途。to 不定式表目的，两个 that 从句中第一个作 tell 的宾语，第二个作说明内容。",
+      "listening": "听清 or 前后两个例子，注意 to 后面的目的，如 to comment 和 to tell。"
+    },
+    {
+      "index": 8,
+      "start": 47.27,
+      "end": 55.33,
+      "text": "Then over hundreds of thousands of years, those sounds turned into words that people began to learn as part of their language.",
+      "zh": "然后，经过数十万年的演变，这些声音变成了人们开始作为语言的一部分来学习的词语。",
+      "phrase": "turned into",
+      "meaning": "变成",
+      "grammar": "Then 表示时间推进。that 引导定语从句修饰 words。as part of their language 说明这些词语进入了语言系统。",
+      "listening": "听到 over hundreds of thousands of years，知道这是一个漫长过程，然后抓 turned into words。"
+    },
+    {
+      "index": 9,
+      "start": 55.83,
+      "end": 60.95,
+      "text": "At some point, people started stringing the words together to form sentences.",
+      "zh": "在某一阶段，人们开始把词语串联起来组成句子。",
+      "phrase": "stringing ... together",
+      "meaning": "把……串联起来",
+      "grammar": "At some point 指不确定的时间点。started 后接动名词 stringing，to form sentences 表示目的。",
+      "listening": "听到 started stringing，接着注意 together 和 to form sentences，完整理解从词到句的发展。"
+    },
+    {
+      "index": 10,
+      "start": 62.13,
+      "end": 72.81,
+      "text": "The other main theory, which is more recent, is that people started off by gesturing—pointing at things with their hands and imitating actions using their bodies.",
+      "zh": "另一种主要理论出现得更晚，认为人们最初是通过手势开始的——用手指向事物，并用身体模仿动作。",
+      "phrase": "started off by gesturing",
+      "meaning": "以手势作为开始",
+      "grammar": "which 引导非限制性定语从句修饰 theory。破折号后的两个现在分词短语解释 gesturing 的具体内容。",
+      "listening": "听到 The other main theory，注意 more recent，然后抓住 gesturing 和破折号后的 pointing、imitating actions。"
+    },
+    {
+      "index": 11,
+      "start": 73.67,
+      "end": 77.51,
+      "text": "Eventually these gestures turned into a full sign language.",
+      "zh": "最终，这些手势发展成了一套完整的手语。",
+      "phrase": "turned into",
+      "meaning": "变成",
+      "grammar": "Eventually 表示最终结果。these gestures 指前一句的手势。",
+      "listening": "听到 Eventually 和 turned into a full sign language，理解手势到语言的转变。"
+    },
+    {
+      "index": 12,
+      "start": 78.27,
+      "end": 86.63,
+      "text": "This theory guesses that after developing sign languages, people eventually started making sounds along with their gestures.",
+      "zh": "这一理论推测，在形成手语之后，人们最终开始在做手势的同时发出声音。",
+      "phrase": "along with",
+      "meaning": "与……一起",
+      "grammar": "that 引导宾语从句。after developing sign languages 是时间状语。started making sounds 是谓语，along with their gestures 表示伴随。",
+      "listening": "听到 after developing sign languages，然后注意 started making sounds 和 along with，捕捉从手势到发声的过渡。"
+    },
+    {
+      "index": 13,
+      "start": 87.17,
+      "end": 94.27,
+      "text": "At some point, they switched to mostly making sounds that became words instead of just using their bodies.",
+      "zh": "在某一阶段，他们转而主要发出后来变成词语的声音，而不再仅仅使用身体。",
+      "phrase": "switched to",
+      "meaning": "转而，切换到",
+      "grammar": "At some point 再次表示不确定时间。switched to 后接动名词 making sounds。that became words 修饰 sounds，instead of just using their bodies 表示替代。",
+      "listening": "听到 switched to，关注后面的 making sounds，再听 instead of 引出被替代的身体使用方式。"
+    },
+    {
+      "index": 14,
+      "start": 94.95,
+      "end": 104.43,
+      "text": "The reason they switched to making sounds, the theory goes, is that talking out loud lets you communicate with someone even when you can't see them.",
+      "zh": "该理论认为，他们之所以转向发出声音，是因为大声说话能让你与看不见的人交流。",
+      "phrase": "lets you communicate with",
+      "meaning": "使你能与……交流",
+      "grammar": "The reason ... is that ... 结构解释原因。the theory goes 是插入语。even when 引导让步状语从句，强调看不到对方的情形。",
+      "listening": "听到 The reason 和 switched to making sounds，然后抓住 is that 后 talking out loud 的好处，尤其听清 even when you can't see them。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 16,
+      "prompt": "How did language come into being according to researchers?",
+      "answer": "B",
+      "listen": "先听研究者用哪种说法概括起源，后面再有两条理论作展开。",
+      "evidence": [
+        3
+      ],
+      "clip": [
+        10.72,
+        21.11
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Through deliberation.",
+          "zh": "通过深思熟虑。",
+          "reason": "原文没有提到 deliberation，只否定了 invention。",
+          "tag": "无中生有",
+          "refs": []
+        },
+        {
+          "key": "B",
+          "text": "Through evolution.",
+          "zh": "通过进化。",
+          "reason": "与原文 evolved 同义，是 instead 后研究者的观点。",
+          "tag": "同义替换",
+          "refs": [
+            3
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Through invention.",
+          "zh": "通过发明。",
+          "reason": "invented 是研究者明确否定的观点。",
+          "tag": "原文相反",
+          "refs": [
+            3
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Through collaboration.",
+          "zh": "通过协作。",
+          "reason": "原文未提及 collaboration，属于未提到。",
+          "tag": "无中生有",
+          "refs": []
+        }
+      ],
+      "promptZh": "研究者认为语言是怎样产生的？",
+      "marks": [
+        {
+          "index": 3,
+          "role": "answer",
+          "option": "B",
+          "quote": "it evolved",
+          "reason": "研究者真正的判断是语言进化而来。"
+        },
+        {
+          "index": 3,
+          "role": "turn",
+          "option": "B",
+          "quote": "instead",
+          "reason": "转折信号，后面才是研究者真正看法。"
+        },
+        {
+          "index": 3,
+          "role": "trap",
+          "option": "C",
+          "quote": "was invented",
+          "reason": "发明说是研究者否定的观点。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问研究者认为语言如何产生。听时先抓 Researchers don't think language was invented，注意 don't think 已经否定了 invention 这个选项；真正要听的是 instead 后面的 it evolved。后面的两种理论只是对 evolution 的具体解释，所以选 B。不要被前文 talking is unique 或后面的模仿声音干扰，那些不是对语言起源的总判断。",
+          "refs": [
+            3
+          ]
+        }
+      ],
+      "strategy": "题干问研究者如何解释语言形成。定位到 researchers don't think... instead... 结构，听清 don't think 后是被否定的 invention，instead 后才是真正观点 evolution。因此选 B。",
+      "pairs": [
+        {
+          "phrase": "it evolved",
+          "equivalent": "evolution",
+          "note": "原句 evolved 与选项 evolution 同源。",
+          "index": 3
+        }
+      ]
+    },
+    {
+      "number": 17,
+      "prompt": "How did language start according to the first theory?",
+      "answer": "A",
+      "listen": "听到 first theory 后，把注意力放在 people making different sounds 后面，看这些声音的共同特点。",
+      "evidence": [
+        6
+      ],
+      "clip": [
+        23.8,
+        37.63
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "With people imitating sounds around them.",
+          "zh": "人们模仿周围的声音。",
+          "reason": "与原文 mostly imitating the things around them 相符，三个例子都是声音来源。",
+          "tag": "原文概括",
+          "refs": [
+            6
+          ]
+        },
+        {
+          "key": "B",
+          "text": "With people interacting with animals close by.",
+          "zh": "人们与附近的动物互动。",
+          "reason": "原文提到 animal calls 是模仿的对象，不是互动对象。",
+          "tag": "对象误判",
+          "refs": [
+            6
+          ]
+        },
+        {
+          "key": "C",
+          "text": "With people showing each other things nearby.",
+          "zh": "人们相互展示附近的事物。",
+          "reason": "这更接近第二种理论中的手势，不属于第一种理论。",
+          "tag": "理论混淆",
+          "refs": [
+            10
+          ]
+        },
+        {
+          "key": "D",
+          "text": "With people trying to string sounds together.",
+          "zh": "人们试图将声音串联起来。",
+          "reason": "例子的共同点是模仿已有声响；拼接声音是第9句说的事情。",
+          "tag": "时间错位",
+          "refs": [
+            9
+          ]
+        }
+      ],
+      "promptZh": "第一种理论认为语言是如何开始的？",
+      "marks": [
+        {
+          "index": 6,
+          "role": "answer",
+          "option": "A",
+          "quote": "imitating the things around them",
+          "reason": "模仿周围的事物，与选项 A 的核心一致。"
+        },
+        {
+          "index": 6,
+          "role": "trap",
+          "option": "B",
+          "quote": "animal calls",
+          "reason": "动物叫声只是模仿的对象，不是互动的动物。"
+        },
+        {
+          "index": 6,
+          "role": "trap",
+          "option": "D",
+          "quote": "started with people making different sounds",
+          "reason": "开始的起点是发出不同声音，重点不是串联。"
+        },
+        {
+          "index": 10,
+          "role": "trap",
+          "option": "C",
+          "quote": "gesturing—pointing at things with their hands",
+          "reason": "这是第二种理论中的手势，不属于第一种理论的起点。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问第一种理论认为语言怎样开始。听到 first theory 后，捕捉 language started with people making different sounds，再看后面 mostly imitating the things around them。动物叫声、自然声和工具声都是模仿的对象，说明起点是模仿周围的声音，因此选 A。B 错在把 animal calls 当成与动物互动，C 属于第二种理论的手势，D 把后来的 stringing 当成了开始。",
+          "refs": [
+            6,
+            10
+          ]
+        }
+      ],
+      "strategy": "题干问第一种理论如何开始。定位 the first theory，谓语 started with，后面 making different sounds 伴随 mostly imitating the things around them，动物叫声、自然声、工具声都是模仿对象。选 A。注意 B 把动物当作互动对象，D 把拼接声音提前到开头的错误。",
+      "pairs": [
+        {
+          "phrase": "imitating the things around them",
+          "equivalent": "imitating sounds around them",
+          "note": "选项用 sounds 概括 things around them，核心动作一致。",
+          "index": 6
+        }
+      ]
+    },
+    {
+      "number": 18,
+      "prompt": "Why did people switch from gesturing to making sounds according to the more recent theory?",
+      "answer": "D",
+      "listen": "听清最后解释里的原因信号，明确转换是为了与谁交流。",
+      "evidence": [
+        14
+      ],
+      "clip": [
+        87.1,
+        104.53
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Making sounds can free one's hands for doing other things.",
+          "zh": "发出声音可以解放双手去做其他事情。",
+          "reason": "原文没有提到解放双手，只是说需要在看不见时交流。",
+          "tag": "无中生有",
+          "refs": []
+        },
+        {
+          "key": "B",
+          "text": "Making sounds proves markedly easier than sign languages.",
+          "zh": "发出声音明显比手语更容易。",
+          "reason": "原文没有比较声音和手语的难易。",
+          "tag": "无中生有",
+          "refs": []
+        },
+        {
+          "key": "C",
+          "text": "Making sounds enables one to express their ideas more explicitly.",
+          "zh": "发出声音使人能更明确地表达自己的想法。",
+          "reason": "原文说能交流，并未说表达更明确。",
+          "tag": "过度推断",
+          "refs": [
+            14
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Making sounds helps one communicate with people they can't see.",
+          "zh": "发出声音有助于人们与看不见的人交流。",
+          "reason": "与原文 talking out loud lets you communicate with someone even when you can't see them 相符，是转换原因。",
+          "tag": "原词复现",
+          "refs": [
+            14
+          ]
+        }
+      ],
+      "promptZh": "根据较新的理论，人们为什么从打手势转向发出声音？",
+      "marks": [
+        {
+          "index": 14,
+          "role": "answer",
+          "option": "D",
+          "quote": "lets you communicate with someone even when you can't see them",
+          "reason": "发声能让你与看不见的人交流，对应选项 D。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问较新的理论中人们为什么从手势转向发声。先听到 they switched to making sounds，后面马上出现 The reason... is that，所以要集中听原因部分。关键在 talking out loud 能让你与看不见的人交流，对应 D。A 的解放双手没有出现，B 的比较更容易也没有证据，C 的更明确也不是原文强调的优势。",
+          "refs": [
+            13,
+            14
+          ]
+        }
+      ],
+      "strategy": "题干问 more recent theory 中从手势转向发声的原因。定位到 The reason... is that...，重点听 talking out loud 带来的 ability：communicate with someone even when you can't see them。选 D。A 中解放双手原文未提；B 难度比较未提；C 表达清晰度未比较。",
+      "pairs": [
+        {
+          "phrase": "talking out loud",
+          "equivalent": "Making sounds",
+          "note": "发声方式替换。",
+          "index": 14
+        },
+        {
+          "phrase": "lets you communicate with someone",
+          "equivalent": "helps one communicate with people",
+          "note": "让你与他人交流改写。",
+          "index": 14
+        },
+        {
+          "phrase": "even when you can't see them",
+          "equivalent": "they can't see",
+          "note": "看不见对方的情形。",
+          "index": 14
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "这篇短文讲人类语言是如何进化来的。开头先用动物能发出的声音数量有限、人类词汇量极大以及只有人类能用完整句子表达思想，说明语言是人类独有的能力。研究者不认为语言是被发明出来的，而是逐渐进化而来。接着短文给出两种主要理论：第一种认为语言始于模仿周围的声音，后来这些声音慢慢变成词语并组合成句子；第二种较新的理论认为语言始于手势，先形成手语，再在手势中加上声音，最后转向主要发声，因为出声能让你和看不见的人交流。",
+      "refs": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ]
+    }
+  ]
+}

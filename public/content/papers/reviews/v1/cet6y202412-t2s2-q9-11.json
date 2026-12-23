@@ -1,0 +1,544 @@
+{
+  "edition": "2024 年 12 月六级 · 第 2 套",
+  "sectionName": "Section B · Passage 1",
+  "titleEn": "Talking During TV Time and Children's Curiosity",
+  "titleZh": "看电视时交谈与儿童好奇心",
+  "summary": "短文讨论幼儿看电视与好奇心发展的关系。新研究发现，父母在看电视时与幼儿交谈越多，孩子到幼儿园时好奇心水平越高，对弱势儿童尤其明显。研究还指出电视仍占主导屏幕时间，过度媒体暴露会挤占探索活动，因此父母应主动创造对话机会。",
+  "structure": [
+    {
+      "label": "现象与对策",
+      "detail": "电视时间过长与发展较差相关，边看边交谈或许能缓解",
+      "start": 0,
+      "end": 1
+    },
+    {
+      "label": "新研究发现",
+      "detail": "交谈越多，好奇心越高，对弱势儿童尤其明显",
+      "start": 2,
+      "end": 3
+    },
+    {
+      "label": "作者观点",
+      "detail": "研究负责人强调父母交谈的重要性",
+      "start": 4,
+      "end": 5
+    },
+    {
+      "label": "研究设计",
+      "detail": "测量1500名幼儿看电视和交谈，特别关注好奇心及其益处",
+      "start": 6,
+      "end": 7
+    },
+    {
+      "label": "电视地位",
+      "detail": "尽管移动设备普及，电视仍占屏幕时间72%，98%家庭有电视",
+      "start": 8,
+      "end": 9
+    },
+    {
+      "label": "过度暴露后果",
+      "detail": "会挤占探索活动，父母应创造交谈机会",
+      "start": 10,
+      "end": 11
+    }
+  ],
+  "difficulty": "开头 has long been linked 说的是旧关联，与新研究的 the more 比较结构容易混淆。中间列举 curiosity levels 和多个益处，需听清 specifically focused on 后的焦点。结尾 displace 表示挤占，要能对应 cut into。",
+  "id": "cet6y202412-t2s2-q9-11",
+  "groupId": "cet6y202412-t2-p2-q9-15",
+  "section": "t2s2",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/2024-12-2.json",
+  "title": "Passage 1 · Questions 9–11",
+  "audio": "cet6y202412/audio/cet6y202412-t2-p2.mp3",
+  "passageAudio": {
+    "start": 0,
+    "end": 198.13
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "start": 2.06,
+      "end": 8.86,
+      "text": "Increased television time for young children has long been linked with poorer progress in some areas of development.",
+      "zh": "幼儿看电视时间增加，一直与某些方面发育进展较差相关。",
+      "phrase": "be linked with",
+      "meaning": "与……相关联",
+      "grammar": "主语是 Increased television time for young children，has long been linked 是现在完成时被动；with poorer progress 表示关联；in some areas of development 限定范围。",
+      "listening": "先抓 has long been linked，了解是长期已知关联；再听 in some areas，留意“某些方面”的限定。"
+    },
+    {
+      "index": 1,
+      "start": 10.12,
+      "end": 14.94,
+      "text": "One possible way to counter those negative effects is talking while watching the screen.",
+      "zh": "抵消这些负面影响的一个可能方法是边看屏幕边交谈。",
+      "phrase": "counter",
+      "meaning": "抵消；对抗",
+      "grammar": "One possible way 是主语，to counter those negative effects 是后置定语；is talking 是动名词作表语；those negative effects 指上句的 poorer progress。",
+      "listening": "听到 One possible way，预期后面要给出办法；注意 is talking 是内容，while watching 说明场景。"
+    },
+    {
+      "index": 2,
+      "start": 15.62,
+      "end": 28.14,
+      "text": "As a new study suggests, the more parents engaged in conversation with preschoolers during TV time, the more likely those children were to have higher curiosity levels when they reached kindergarten.",
+      "zh": "一项新研究表明，父母在幼儿看电视时越多参与对话，孩子到幼儿园时好奇心水平越可能越高。",
+      "phrase": "the more… the more…",
+      "meaning": "越……就越……",
+      "grammar": "As a new study suggests 作状语；主句是 the more parents engaged…, the more likely those children were to have…，表达两者同向变化；when they reached kindergarten 是时间状语。",
+      "listening": "听到 As a new study suggests 就知道后面是新发现；抓住 the more 和 the more likely，配对交谈频率与好奇心水平。"
+    },
+    {
+      "index": 3,
+      "start": 29.12,
+      "end": 33.8,
+      "text": "This was particularly true for children with socioeconomic disadvantages.",
+      "zh": "这对社会经济处境不利的儿童尤其明显。",
+      "phrase": "particularly true",
+      "meaning": "尤其如此",
+      "grammar": "This 指代上一句的关联；was true for 表示适用于；particularly 强调程度；with socioeconomic disadvantages 是后置定语修饰 children。",
+      "listening": "听到 This was particularly true，明确是在重申前一句关联；再听 for 后面的对象是谁。"
+    },
+    {
+      "index": 4,
+      "start": 35.72,
+      "end": 47.52,
+      "text": "\"Our findings reinforce the importance of parent conversation to promote early childhood development and curiosity,\" said lead author Prachi Shah at University of Michigan Health C.S.",
+      "zh": "“我们的发现强调了父母交谈对促进幼儿发展和好奇心的重要性，”该研究的主要作者、密歇根大学健康中心的普拉奇·沙阿说。",
+      "phrase": "reinforce",
+      "meaning": "加强；巩固",
+      "grammar": "引语是 said 的宾语提前；lead author 是 Prachi Shah 的同位语；介词短语 at University of Michigan Health C.S. 修饰人名，可能机构名被断开。",
+      "listening": "听到 Our findings reinforce the importance，抓住“强调重要性”；重点听 parent conversation 和 curiosity。"
+    },
+    {
+      "index": 5,
+      "start": 48.14,
+      "end": 49.74,
+      "text": "Mott Children's Hospital.",
+      "zh": "莫特儿童医院。",
+      "phrase": "Mott Children's Hospital",
+      "meaning": "莫特儿童医院",
+      "grammar": "独立名词短语，补全上句机构名；在听力中经常跨句出现。",
+      "listening": "与上一句连起来听完整机构名；若只听到上一句末尾 C.S.，要在这里接住 Mott Children's Hospital。"
+    },
+    {
+      "index": 6,
+      "start": 50.98,
+      "end": 64.36,
+      "text": "Researchers assessed hours of daily television exposure and frequency of parent-screen-time conversation among 1,500 preschoolers, and then measured early childhood curiosity in kindergarten.",
+      "zh": "研究人员评估了1500名学龄前儿童每天看电视的小时数以及父母在屏幕时间内的交谈频率，然后测量了他们在幼儿园时期的幼儿好奇心。",
+      "phrase": "assess",
+      "meaning": "评估；评价",
+      "grammar": "主语 Researchers 接两个并列宾语：hours… 和 frequency…；among 1,500 preschoolers 修饰前面的调查对象；and then measured 与 assessed 并列，表示先后两个步骤。",
+      "listening": "听到 assessed 后面跟两个对象：hours 和 frequency；再听 then measured 后接 curiosity，分清测量对象。"
+    },
+    {
+      "index": 7,
+      "start": 65.66,
+      "end": 83.4,
+      "text": "The study specifically focused on curiosity levels, which are associated with enhanced learning and higher academic achievement in reading and math at kindergarten, and behavioral-developmental benefits, especially for children from families with lower socioeconomic status.",
+      "zh": "这项研究特别关注好奇心水平；好奇心水平与更强的学习能力、幼儿园阶段阅读和数学方面更高的学业成绩，以及行为发展方面的益处相关，对来自社会经济地位较低家庭的儿童尤为如此。",
+      "phrase": "focus on",
+      "meaning": "集中于；关注",
+      "grammar": "主句 The study specifically focused on curiosity levels；which 引导非限定性定语从句，从句谓语 are associated with 后接三个并列成分：enhanced learning、higher academic achievement、behavioral-developmental benefits；especially for 表示特别适用于。",
+      "listening": "听到 specifically focused on 后面是关键名词 curiosity levels；再听 which are associated with 引出相关的益处，分清焦点与连带好处。"
+    },
+    {
+      "index": 8,
+      "start": 84.32,
+      "end": 98.76,
+      "text": "While many young children are now growing up with digital media exposure through mobile devices like tablets and phones, television remains a dominant screen activity, accounting for 72% of all screen time.",
+      "zh": "尽管现在许多幼儿通过平板电脑和手机等移动设备接触数字媒体，电视仍然是主要的屏幕活动，占所有屏幕时间的72%。",
+      "phrase": "dominant",
+      "meaning": "占主导地位的",
+      "grammar": "While 引导让步状语从句；主句 television remains a dominant screen activity；accounting for 72% 是现在分词短语作伴随状语，说明电视的占比。",
+      "listening": "听到 While 就知道后面会有对比；重点抓主句 television remains a dominant screen activity；数字 72% 对应 accounting for。"
+    },
+    {
+      "index": 9,
+      "start": 99.86,
+      "end": 107.84,
+      "text": "TVs are in 98% of all homes, keeping television exposure a relevant developmental context in young children.",
+      "zh": "98%的家庭拥有电视，这使得电视接触对幼儿而言仍是一个与发展相关的环境因素。",
+      "phrase": "keep… (as)…",
+      "meaning": "使……保持……的状态",
+      "grammar": "主句说明电视普及率；keeping television exposure a relevant developmental context 是现在分词短语作结果状语；a relevant developmental context 是宾语补足语。",
+      "listening": "听到 98% of all homes，与上句的 72% 分开记；keeping 后面说明这种普及带来的影响。"
+    },
+    {
+      "index": 10,
+      "start": 109.1,
+      "end": 121.66,
+      "text": "Excessive media exposure, including television, can displace exploratory activities such as play and parent-child interactions, which are believed to be key to cultivating curiosity in kids.",
+      "zh": "过度的媒体接触，包括电视，会挤占探索性活动，比如游戏和亲子互动，而这些活动被认为是培养孩子好奇心的关键。",
+      "phrase": "displace",
+      "meaning": "取代；挤占",
+      "grammar": "Excessive media exposure 是主语，including television 是插入语；can displace exploratory activities 是谓宾；such as play and parent-child interactions 举例；which 引导非限定性定语从句补充说明这些活动的重要性。",
+      "listening": "听到 Excessive media exposure 抓住问题主体；can displace 是影响方向；such as 后列出的活动要听全，最后 which 说明它们对好奇心的作用。"
+    },
+    {
+      "index": 11,
+      "start": 123.0,
+      "end": 135.4,
+      "text": "\"Our findings suggest the importance of parents finding opportunities to foster conversational exchanges in daily routines with their young children—including while watching television,\" Shah said.",
+      "zh": "“我们的发现表明，父母在日常生活中寻找机会与年幼子女进行对话交流非常重要——包括在看电视的时候，”沙阿说。",
+      "phrase": "foster",
+      "meaning": "培养；促进",
+      "grammar": "引语中 Our findings suggest 的宾语是 the importance of parents finding opportunities…；to foster conversational exchanges 表示目的；including while watching television 补充场景。",
+      "listening": "听到 parents finding opportunities to foster conversational exchanges，抓住“找机会促进对话交流”；最后的 including while watching television 呼应主题。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 9,
+      "prompt": "What do we learn from a new study about young children?",
+      "promptZh": "关于幼儿，我们从一项新研究中了解到什么？",
+      "answer": "A",
+      "listen": "开头既提旧发现又提新研究。把多做什么和孩子后来哪项指标更高配成一对。",
+      "evidence": [
+        2
+      ],
+      "clip": [
+        10.05,
+        28.16
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Parents' talking with them during TV time raises their curiosity levels.",
+          "zh": "父母在看电视时与他们交谈会提高他们的好奇心水平。",
+          "reason": "正文说父母在幼儿看电视时更多参与对话，孩子上幼儿园时好奇心水平更可能更高。A 用 talking 对应交谈，raises 对应更可能更高。",
+          "tag": "同义改写",
+          "refs": [
+            2
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Their daily television exposure cuts parent-child conversation time.",
+          "zh": "他们每天看电视会减少亲子交谈时间。",
+          "reason": "后文提到过度媒体接触会挤占亲子互动，但 B 说看电视直接压缩交谈时间，且这不是新研究的主要发现。",
+          "tag": "过度推断",
+          "refs": [
+            10
+          ]
+        },
+        {
+          "key": "C",
+          "text": "The more TV they watch the poorer their progress in development.",
+          "zh": "他们看电视越多，发育进展越差。",
+          "reason": "开场句说的是早已发现的关联（has long been linked），且限定在 some areas of development，不是新研究的发现。",
+          "tag": "时态混淆",
+          "refs": [
+            0
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Their socioeconomic levels impact their academic achievement.",
+          "zh": "他们的社会经济水平影响学业成绩。",
+          "reason": "经济劣势用来指出关联在哪些孩子身上尤其明显，研究观察的是好奇心，不是学业成绩。",
+          "tag": "偷换概念",
+          "refs": [
+            3
+          ]
+        }
+      ],
+      "marks": [
+        {
+          "index": 2,
+          "role": "answer",
+          "option": "A",
+          "quote": "parents engaged in conversation with preschoolers during TV time",
+          "reason": "对应 A 中 Parents' talking with them during TV time。"
+        },
+        {
+          "index": 2,
+          "role": "answer",
+          "option": "A",
+          "quote": "the more likely those children were to have higher curiosity levels",
+          "reason": "对应 A 中 raises their curiosity levels。"
+        },
+        {
+          "index": 0,
+          "role": "trap",
+          "option": "C",
+          "quote": "poorer progress",
+          "reason": "这里说的是长期已知关联，且限定 some areas，不是新研究。"
+        },
+        {
+          "index": 3,
+          "role": "trap",
+          "option": "D",
+          "quote": "socioeconomic disadvantages",
+          "reason": "说明关联在哪些群体更明显，不涉及学业成绩。"
+        },
+        {
+          "index": 10,
+          "role": "trap",
+          "option": "B",
+          "quote": "displace exploratory activities such as play and parent-child interactions",
+          "reason": "讨论过度媒体接触的后果，不是看电视直接减少交谈。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "听到 As a new study suggests，立刻抓住后面的 the more... the more 结构。前半句说父母在幼儿看电视时更多参与对话，后半句说这些孩子到幼儿园时更可能具有更高好奇心水平，与 A 的 talking 和 curiosity levels 对应。开头 has long been linked 说的是早已发现的负面关联，范围是 some areas，不能选 C。后面 socioeconomic disadvantages 只说明关联在弱势儿童中更明显，不等于 D 的学业成绩影响。再往后听到过度媒体接触时，displace parent-child interactions 是后果，不能推出 B。",
+          "refs": [
+            0,
+            2,
+            3,
+            10
+          ]
+        }
+      ],
+      "strategy": "题干问新研究的发现，用 As a new study suggests 定位。重点听 the more parents engaged in conversation... the more likely... higher curiosity levels，把交谈频率和好奇心配对。开头 has long been linked 是已有发现，不能作为新研究答案。",
+      "pairs": [
+        {
+          "index": 2,
+          "phrase": "parents engaged in conversation with preschoolers during TV time",
+          "equivalent": "Parents' talking with them during TV time",
+          "note": "主动对话改写为名词短语，核心动作不变。"
+        },
+        {
+          "index": 2,
+          "phrase": "the more likely those children were to have higher curiosity levels",
+          "equivalent": "raises their curiosity levels",
+          "note": "原文用比较级和可能性，选项概括为 raises。"
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "prompt": "What did Prachi Shah's study specifically focus on?",
+      "promptZh": "普拉奇·沙阿的研究特别关注什么？",
+      "answer": "B",
+      "listen": "分清研究真正测量的指标和讲者随后列出的相关益处，尤其听 specifically focused on 后的名词。",
+      "evidence": [
+        7
+      ],
+      "clip": [
+        50.91,
+        83.4
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Kids' enhanced learning.",
+          "zh": "孩子们增强的学习能力。",
+          "reason": "更好的学习是和好奇心相关的益处，不是研究直接测量的焦点。",
+          "tag": "主次混淆",
+          "refs": [
+            7
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Kids' curiosity levels.",
+          "zh": "孩子们的好奇心水平。",
+          "reason": "测量对象和研究者点明的焦点都落在 curiosity levels。",
+          "tag": "原词复现",
+          "refs": [
+            7
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Kids' reading and math.",
+          "zh": "孩子们的阅读与数学。",
+          "reason": "读写与数学是举例说明可能受益的学习表现。",
+          "tag": "主次混淆",
+          "refs": [
+            7
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Kids' behavioral development.",
+          "zh": "孩子们的行为发展。",
+          "reason": "行为发展也列在好奇心的相关益处中。",
+          "tag": "主次混淆",
+          "refs": [
+            7
+          ]
+        }
+      ],
+      "marks": [
+        {
+          "index": 7,
+          "role": "answer",
+          "option": "B",
+          "quote": "curiosity levels",
+          "reason": "直接指出研究特别关注的对象。"
+        },
+        {
+          "index": 7,
+          "role": "trap",
+          "option": "A",
+          "quote": "enhanced learning",
+          "reason": "这是好奇心带来的益处，不是焦点。"
+        },
+        {
+          "index": 7,
+          "role": "trap",
+          "option": "C",
+          "quote": "higher academic achievement in reading and math",
+          "reason": "阅读与数学是相关学业表现，不是研究焦点。"
+        },
+        {
+          "index": 7,
+          "role": "trap",
+          "option": "D",
+          "quote": "behavioral-developmental benefits",
+          "reason": "行为发展是相关益处，不是焦点。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "听到 The study specifically focused on，后面紧跟的名词是 curiosity levels，这就是答案 B。接下来 which 引导的从句列出一串相关益处：学习能力增强、阅读数学成绩更高、行为发展益处，这些都是好奇心带来的好处，不是研究直接测量的焦点，所以 A、C、D 都不能选。前面研究人员评估的是看电视小时数和交谈频率，也可以作为背景。",
+          "refs": [
+            6,
+            7
+          ]
+        }
+      ],
+      "strategy": "题干问研究特别关注什么，用 specifically focused on 定位。答案是 curiosity levels。注意后面 which are associated with 列举的 enhanced learning、reading and math、behavioral benefits 都是好奇心带来的作用，不是焦点。",
+      "pairs": [
+        {
+          "index": 7,
+          "phrase": "curiosity levels",
+          "equivalent": "curiosity levels",
+          "note": "原词复现。"
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "prompt": "What does the passage say about excessive media exposure?",
+      "promptZh": "关于过度媒体接触，短文说了什么？",
+      "answer": "B",
+      "listen": "听到 excessive media exposure 后，抓住影响的方向，再找被挤走的活动是什么。",
+      "evidence": [
+        10
+      ],
+      "clip": [
+        99.79,
+        121.68
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "It can hinder kids from getting on with their peers.",
+          "zh": "它会妨碍孩子与同伴相处。",
+          "reason": "原文举的是游戏与亲子互动，没说孩子和同伴相处不好。",
+          "tag": "无中生有",
+          "refs": [
+            10
+          ]
+        },
+        {
+          "key": "B",
+          "text": "It can cut into kids' time on exploratory activities.",
+          "zh": "它会挤占孩子们进行探索活动的时间。",
+          "reason": "cut into 对应 displace，exploratory activities 原词相同。",
+          "tag": "同义改写",
+          "refs": [
+            10
+          ]
+        },
+        {
+          "key": "C",
+          "text": "It can arouse kids' interest in how people interact in real life.",
+          "zh": "它会激发孩子对现实生活中人际互动的兴趣。",
+          "reason": "人际互动是可能被挤掉的活动，方向与激发兴趣相反。",
+          "tag": "正反混淆",
+          "refs": [
+            10
+          ]
+        },
+        {
+          "key": "D",
+          "text": "It can widen the gap between kids from different economic statuses.",
+          "zh": "它会拉大不同经济状况孩子之间的差距。",
+          "reason": "前文提到家庭经济差异，但没有说过度接触媒体会拉大差距。",
+          "tag": "过度推断",
+          "refs": [
+            3
+          ]
+        }
+      ],
+      "marks": [
+        {
+          "index": 10,
+          "role": "answer",
+          "option": "B",
+          "quote": "displace exploratory activities",
+          "reason": "直接对应 cut into kids' time on exploratory activities。"
+        },
+        {
+          "index": 10,
+          "role": "trap",
+          "option": "A",
+          "quote": "play",
+          "reason": "原文举例是游戏，未提到与同伴相处。"
+        },
+        {
+          "index": 10,
+          "role": "trap",
+          "option": "C",
+          "quote": "parent-child interactions",
+          "reason": "亲子互动是被挤掉的探索活动之一，不是激发兴趣。"
+        },
+        {
+          "index": 3,
+          "role": "trap",
+          "option": "D",
+          "quote": "socioeconomic disadvantages",
+          "reason": "家庭经济差异只在前面提到，且没有说过度媒体接触会拉大差距。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "听到 Excessive media exposure，立刻注意 can displace，后面说被挤占的是 exploratory activities，例子是游戏和亲子互动。这与 B 的 cut into 和 exploratory activities 对应。亲子互动是家庭内部互动，不是与同伴相处，更不能说激发人际兴趣，所以 A 和 C 不对。前面虽然提到 socioeconomic disadvantages，但只说明关联更强，并没有说过度媒体接触会拉大经济差距。",
+          "refs": [
+            3,
+            10
+          ]
+        }
+      ],
+      "strategy": "题干问过度媒体接触的影响，用 excessive media exposure 定位。抓住 can displace，后面 such as 列举被挤掉的活动。答案 B 用 cut into 对应 displace。注意 parent-child interactions 是亲子互动，不是同伴关系，也不能说激发兴趣。",
+      "pairs": [
+        {
+          "index": 10,
+          "phrase": "Excessive media exposure",
+          "equivalent": "excessive media exposure",
+          "note": "题干原词定位。"
+        },
+        {
+          "index": 10,
+          "phrase": "displace exploratory activities",
+          "equivalent": "cut into kids' time on exploratory activities",
+          "note": "displace 改写为 cut into，探索活动原词保留。"
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "这篇短文先提出旧关联：幼儿看电视时间增加与某些发育进展较差相关。然后提出一种可能方法：边看边交谈。新研究进一步显示，父母在看电视时与幼儿交谈越多，孩子到幼儿园时好奇心水平越高，这对社会经济弱势儿童尤其明显。研究特别关注 curiosity levels，并说明好奇心与学习、学业成绩和行为发展相关。后面解释电视仍是主要屏幕活动，过度暴露会挤占游戏和亲子互动，而这些对培养好奇心很关键。最后作者建议父母在日常中找机会与孩子交谈，包括看电视时。注意 the more… the more… 结构把交谈频率和好奇心水平绑定，听时不要只记“电视不好”。",
+      "refs": [
+        0,
+        1,
+        2,
+        3,
+        7,
+        8,
+        10,
+        11
+      ]
+    }
+  ]
+}

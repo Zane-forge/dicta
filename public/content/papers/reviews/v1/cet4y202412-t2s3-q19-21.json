@@ -1,0 +1,551 @@
+{
+  "edition": "2024 年 12 月四级 · 第 2 套",
+  "sectionName": "Section C · Passage 2",
+  "titleEn": "How Pets Help Children Develop",
+  "titleZh": "宠物如何帮助孩子成长",
+  "summary": "文章介绍养宠物对孩子多方面成长的促进作用：朗读给宠物听能提高不愿朗读孩子的信心；与宠物交流带来安全感；照顾宠物培养责任感和独立性；研究宠物促进认知与身体发展；家里没有宠物时，拜访养宠物的朋友也能受益。",
+  "structure": [
+    {
+      "label": "情感与信心",
+      "detail": "照顾宠物对情绪、阅读信心和沟通能力的作用",
+      "start": 15,
+      "end": 17
+    },
+    {
+      "label": "责任与独立",
+      "detail": "通过照顾宠物培养责任感，逐步独立",
+      "start": 18,
+      "end": 19
+    },
+    {
+      "label": "学习与认知",
+      "detail": "宠物成为研究主题，促进认知发展",
+      "start": 20,
+      "end": 22
+    },
+    {
+      "label": "身体发展",
+      "detail": "遛宠物和精细动作锻炼",
+      "start": 23,
+      "end": 24
+    },
+    {
+      "label": "条件与替代方式",
+      "detail": "合理安排责任、没宠物时也能受益",
+      "start": 25,
+      "end": 26
+    }
+  ],
+  "difficulty": "材料围绕宠物对孩子发展的多种好处展开，段落并列明显，容易把阅读信心、沟通能力和上网研究等不同情境混淆。听时抓住每个段落的主题词，并留意 reluctant、supervised、when visiting 等限定条件。",
+  "id": "cet4y202412-t2s3-q19-21",
+  "groupId": "cet4y202412-t2-p3-q16-25",
+  "section": "t2s3",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/cet4-2024-12-2.json",
+  "title": "Passage 2 · Questions 19–21",
+  "audio": "cet4y202412/audio/cet4y202412-t2-p3.mp3",
+  "passageAudio": {
+    "start": 186.1,
+    "end": 366.14
+  },
+  "sentences": [
+    {
+      "index": 15,
+      "start": 186.99,
+      "end": 194.31,
+      "text": "Helping to look after a pet can facilitate numerous aspects of a child's emotional development.",
+      "zh": "帮助照顾宠物可以促进儿童情感发展的许多方面。",
+      "phrase": "facilitate",
+      "meaning": "促进，使便利",
+      "grammar": "Helping to look after a pet 是动名词短语作主语，can facilitate 表示可能促进，numerous aspects 说明影响面广。",
+      "listening": "先抓主语 Helping 和宾语 aspects，确认段首讲的是宠物对情绪发展的整体作用。"
+    },
+    {
+      "index": 16,
+      "start": 195.29,
+      "end": 207.51,
+      "text": "Research shows that reading to a loyal and nonjudgmental companion, such as a dog or cat, can encourage reluctant readers to read aloud, which will in turn boost their self-confidence.",
+      "zh": "研究表明，给一个忠诚、不做评判的伙伴——比如小狗或小猫——朗读，可以鼓励不愿阅读的孩子大声朗读，这反过来又会增强他们的自信。",
+      "phrase": "reluctant readers",
+      "meaning": "不愿意阅读的孩子",
+      "grammar": "that 引出宾语从句。such as a dog or cat 举例说明 companion；which 指代 encourage reluctant readers to read aloud 这件事，in turn 表示反过来。",
+      "listening": "听到 encourage reluctant readers 后，等 read aloud。读到后来的是 boost self-confidence，先发生的是开口朗读。"
+    },
+    {
+      "index": 17,
+      "start": 208.49,
+      "end": 216.71,
+      "text": "Having a companion to talk to about their feelings can also help children feel secure and develop communication skills.",
+      "zh": "有一个可以聊感受的伙伴，也能帮助孩子获得安全感，并发展沟通能力。",
+      "phrase": "feel secure",
+      "meaning": "感到安心、有安全感",
+      "grammar": "Having a companion to talk to about their feelings 是动名词短语作主语，to talk to 修饰 companion，about their feelings 说明话题。help children feel secure and develop... 省略 to。",
+      "listening": "先听 Having a companion to talk to，再轻轻抓住 secure 和 communication skills 两项结果。"
+    },
+    {
+      "index": 18,
+      "start": 218.07,
+      "end": 228.83,
+      "text": "A household pet can also cultivate a child's sense of responsibility as their parent explains the necessary processes of keeping their pet happy and healthy.",
+      "zh": "当家长解释让宠物快乐健康的必要过程时，家养宠物也能培养孩子的责任感。",
+      "phrase": "sense of responsibility",
+      "meaning": "责任感",
+      "grammar": "as 引出时间/原因从句，表示当父母解释这些过程时。keeping their pet happy and healthy 中 and 连接两个形容词作补语。",
+      "listening": "先听 cultivate a child's sense of responsibility，再听 as 后面家长具体做了什么。"
+    },
+    {
+      "index": 19,
+      "start": 229.87,
+      "end": 236.33,
+      "text": "As a child matures, they can then take on more of the daily responsibilities, boosting their sense of independence.",
+      "zh": "随着孩子逐渐成熟，他们可以承担更多日常照料责任，从而增强独立感。",
+      "phrase": "take on",
+      "meaning": "承担",
+      "grammar": "As 引出时间从句。主句 they can then take on more of the daily responsibilities，boosting 现在分词作结果状语。then 表示递进。",
+      "listening": "听到 As a child matures 先放心态变化，再等 take on more responsibilities 和 independence。"
+    },
+    {
+      "index": 20,
+      "start": 237.99,
+      "end": 241.87,
+      "text": "Pets also provide a fantastic subject for research and learning.",
+      "zh": "宠物还能成为研究和学习的绝佳主题。",
+      "phrase": "fantastic subject",
+      "meaning": "极好的主题",
+      "grammar": "Pets also provide... 说明另一项好处。fantastic 强调程度，research and learning 是两个并列领域。",
+      "listening": "先听 Pets also provide，并注意 subject for research and learning 是本段主题句。"
+    },
+    {
+      "index": 21,
+      "start": 242.65,
+      "end": 249.81,
+      "text": "Parents can encourage their child to research their favourite pets at the library or during a supervised internet search.",
+      "zh": "家长可以鼓励孩子在图书馆查资料，或在有人监督下上网搜索他们最喜欢的宠物。",
+      "phrase": "supervised internet search",
+      "meaning": "有人监督的上网搜索",
+      "grammar": "to research their favourite pets 是 encourage 的目的，at the library or during a supervised internet search 提供两种研究方式。",
+      "listening": "重点听 encourage their child to research，并记住 supervised 是上网搜索的前提。"
+    },
+    {
+      "index": 22,
+      "start": 250.81,
+      "end": 259.47,
+      "text": "Taking children along to the pet shop to buy food and supplies will support their cognitive development as their passion for learning flourishes.",
+      "zh": "随着孩子学习热情的高涨，带他们去宠物店购买食物和用品也有助于他们的认知发展。",
+      "phrase": "cognitive development",
+      "meaning": "认知发展",
+      "grammar": "Taking children along to the pet shop to buy food and supplies 是动名词短语作主语，as 从句表示同时发生的状态。",
+      "listening": "先抓 support their cognitive development，再听 as their passion for learning flourishes。"
+    },
+    {
+      "index": 23,
+      "start": 260.97,
+      "end": 266.31,
+      "text": "A child's physical development can benefit greatly from taking pets for walks in the fresh air.",
+      "zh": "孩子的身体发育会因在新鲜空气中遛宠物而大大受益。",
+      "phrase": "benefit greatly from",
+      "meaning": "从……中获益良多",
+      "grammar": "A child's physical development 是主语。taking pets for walks in the fresh air 说明身体活动来源。",
+      "listening": "先听 physical development，再听 taking pets for walks。benefit greatly from 连接了活动与好处。"
+    },
+    {
+      "index": 24,
+      "start": 267.11,
+      "end": 271.73,
+      "text": "Even their fine-motor skills can be utilised in taking care of a beloved animal.",
+      "zh": "即使是他们的精细动作技能，也能在照顾心爱动物的过程中得到锻炼。",
+      "phrase": "fine-motor skills",
+      "meaning": "精细动作技能",
+      "grammar": "Even 表示范围进一步扩大。their 指 child's，be utilised 是被动语态，in taking care of 说明途径。",
+      "listening": "听到 Even 时，注意从身体发育延伸到了 fine-motor skills。"
+    },
+    {
+      "index": 25,
+      "start": 272.69,
+      "end": 281.29,
+      "text": "When responsibilities are well paced and communicated, a child can benefit greatly from involvement in bringing up a happy and healthy pet.",
+      "zh": "如果责任安排得当、沟通到位，孩子能从参与养育一只快乐健康的宠物中获益良多。",
+      "phrase": "well paced and communicated",
+      "meaning": "安排恰当且沟通清晰",
+      "grammar": "When 引出条件从句，responsibilities 是主语。主句 benefit greatly from involvement in bringing up...，动名词 bringing up 作介词宾语。",
+      "listening": "先抓 When responsibilities are well paced and communicated，再听 benefit greatly。条件未被满足时结论不成立。"
+    },
+    {
+      "index": 26,
+      "start": 282.51,
+      "end": 291.25,
+      "text": "And of course, if a child doesn't have a pet in their own household, they can still benefit from all of the above when visiting a friend who does.",
+      "zh": "当然，如果孩子自己家里没有宠物，他们去养了宠物的朋友家做客时，同样能获得上述所有好处。",
+      "phrase": "all of the above",
+      "meaning": "上述所有好处",
+      "grammar": "if 引导条件状语从句，主句 they can still benefit from...。when visiting a friend who does 中 who does 替代 who has a pet。",
+      "listening": "先听 doesn't have a pet，再等 visiting a friend who does。句尾 who does 指养宠物的朋友。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 19,
+      "prompt": "What does research show about reading to a loyal and nonjudgmental companion?",
+      "answer": "B",
+      "listen": "听时先抓 encourage 后接的对象，再听 read aloud 和随后的结果。",
+      "evidence": [
+        16
+      ],
+      "clip": [
+        186.92,
+        207.61
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "It can help unskilled readers feel more secure.",
+          "zh": "它可以帮助阅读能力不足的读者感到更安心。",
+          "reason": "feel secure 来自孩子与宠物谈心后的安全感。原文说的是不愿阅读的孩子，A 把 reluctant 理解成阅读能力弱。",
+          "tag": "概念混淆",
+          "refs": [
+            16,
+            17
+          ]
+        },
+        {
+          "key": "B",
+          "text": "It can encourage reluctant readers to read aloud.",
+          "zh": "它可以鼓励不愿意阅读的读者大声朗读。",
+          "reason": "先听 encourage reluctant readers to read aloud，意思是让原本不愿读的孩子开口。随后 boost their self-confidence 是读出来以后更有信心。",
+          "tag": "原词复现",
+          "refs": [
+            16
+          ]
+        },
+        {
+          "key": "C",
+          "text": "It can strengthen children's confidence in others.",
+          "zh": "它可以增强儿童对他人的信心。",
+          "reason": "self-confidence 是孩子对自己的信心。选项中的 confidence in others 把信心的对象换成了别人。",
+          "tag": "对象偷换",
+          "refs": [
+            16
+          ]
+        },
+        {
+          "key": "D",
+          "text": "It can boost children's interest in communication.",
+          "zh": "它可以提高儿童对交流的兴趣。",
+          "reason": "沟通能力出现在下一部分，来自和宠物聊自己的感受。题目锁定上面对宠物朗读的作用，注意切开两种活动。",
+          "tag": "张冠李戴",
+          "refs": [
+            16,
+            17
+          ]
+        }
+      ],
+      "promptZh": "研究表明，对着一个忠诚且不做评判的伙伴朗读有什么作用？",
+      "marks": [
+        {
+          "index": 16,
+          "role": "answer",
+          "option": "B",
+          "quote": "encourage reluctant readers to read aloud",
+          "reason": "研究显示的直接结果，对应 B 项。"
+        },
+        {
+          "index": 16,
+          "role": "trap",
+          "option": "C",
+          "quote": "self-confidence",
+          "reason": "自信指的是自己，不是对他人的 confidence。"
+        },
+        {
+          "index": 17,
+          "role": "trap",
+          "option": "A",
+          "quote": "feel secure",
+          "reason": "安全感来自和宠物谈心，不是朗读。"
+        },
+        {
+          "index": 17,
+          "role": "trap",
+          "option": "D",
+          "quote": "communication skills",
+          "reason": "沟通能力来自聊天，不是朗读带来的结果。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问研究表明给宠物朗读有什么作用。听到 research shows that reading to a loyal and nonjudgmental companion 后，重点听 encourage 后面的宾语 reluctant readers to read aloud，这直接对应 B。接着的 which will in turn boost their self-confidence 是朗读之后的结果，不要把它和对他人的信心混在一起。再往后听到 Having a companion to talk to 时，feel secure 和 communication skills 来自和宠物聊感受，不属于朗读的作用。",
+          "refs": [
+            16,
+            17
+          ]
+        }
+      ],
+      "strategy": "题干锁定 research shows。先抓 reading to a loyal and nonjudgmental companion 的研究场景，再用 encourage 后的内容判断直接作用。随后出现的 boost self-confidence 是结果，后面的 feel secure 和 communication skills 属于另一项交流活动。",
+      "pairs": [
+        {
+          "phrase": "reading to a loyal and nonjudgmental companion",
+          "equivalent": "reading to a loyal and nonjudgmental companion",
+          "note": "题干原词复现研究行为",
+          "index": 16
+        },
+        {
+          "phrase": "encourage reluctant readers to read aloud",
+          "equivalent": "encourage reluctant readers to read aloud",
+          "note": "正确选项直接复现研究结论",
+          "index": 16
+        }
+      ]
+    },
+    {
+      "number": 20,
+      "prompt": "How can parents make pets a fantastic subject for their children's research and learning?",
+      "answer": "A",
+      "listen": "听时先抓 encourage their child to research，再留意家长提供的具体方式和限制条件。",
+      "evidence": [
+        21
+      ],
+      "clip": [
+        237.92,
+        249.91
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "By motivating children to find out about their favourite pets.",
+          "zh": "通过激励孩子去了解他们喜爱的宠物。",
+          "reason": "research their favourite pets 给了具体做法。家长可以鼓励孩子去图书馆找资料，或者在家长看护下上网查。",
+          "tag": "同义替换",
+          "refs": [
+            21
+          ]
+        },
+        {
+          "key": "B",
+          "text": "By taking children to the library to borrow books on animals.",
+          "zh": "通过带孩子去图书馆借阅有关动物的书籍。",
+          "reason": "图书馆是孩子可以查资料的地方。录音给出的做法是鼓励他们研究最喜欢的宠物，选项自行限定成家长带去借书。",
+          "tag": "过度具体",
+          "refs": [
+            21
+          ]
+        },
+        {
+          "key": "C",
+          "text": "By allowing children to surf the internet about pets by themselves.",
+          "zh": "通过允许孩子自己上网查询有关宠物的信息。",
+          "reason": "上网查资料确实出现了，前面的 supervised 表示有人监督。by themselves 把这一条件反过来了。",
+          "tag": "条件反转",
+          "refs": [
+            21
+          ]
+        },
+        {
+          "key": "D",
+          "text": "By showing children how to acquire knowledge about healthy pets.",
+          "zh": "通过向孩子展示如何获取有关健康宠物的知识。",
+          "reason": "favourite pets 是孩子最感兴趣的宠物。healthy 出现在照顾宠物、让它保持健康的部分，选项把两个情境合在了一起。",
+          "tag": "张冠李戴",
+          "refs": [
+            21,
+            25
+          ]
+        }
+      ],
+      "promptZh": "家长如何能让宠物成为孩子研究和学习的绝佳主题？",
+      "marks": [
+        {
+          "index": 21,
+          "role": "answer",
+          "option": "A",
+          "quote": "encourage their child to research",
+          "reason": "家长的做法是鼓励孩子去研究，对应 A 的 motivating。"
+        },
+        {
+          "index": 21,
+          "role": "trap",
+          "option": "B",
+          "quote": "at the library",
+          "reason": "图书馆是研究地点，不是说家长带孩子去借动物书。"
+        },
+        {
+          "index": 21,
+          "role": "trap",
+          "option": "C",
+          "quote": "supervised internet search",
+          "reason": "上网搜索必须有人监督，by themselves 相反。"
+        },
+        {
+          "index": 21,
+          "role": "trap",
+          "option": "D",
+          "quote": "their favourite pets",
+          "reason": "研究对象是孩子喜欢的宠物，不是 healthy pets。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问家长如何把宠物变成研究主题。先听到 Pets also provide a fantastic subject for research and learning，这是过渡句。紧接着 Parents can encourage their child to research their favourite pets，A 用 motivating children to find out about 替换了这里的鼓励和研究。然后听到 at the library or during a supervised internet search，是两种可操作的方式。听到 internet search 时别漏掉 supervised，C 的 by themselves 把它说反了。",
+          "refs": [
+            20,
+            21
+          ]
+        }
+      ],
+      "strategy": "题干问家长的具体做法。先定位 parents can encourage their child to research，把 encourage 和 research 与 A 的同义表达对应。后面的 at the library 和 supervised internet search 是方式，不是单独选项的充分条件。",
+      "pairs": [
+        {
+          "phrase": "encourage their child to research",
+          "equivalent": "By motivating children to find out about",
+          "note": "用 motivate 和 find out about 同义替换 encourage 和 research",
+          "index": 21
+        },
+        {
+          "phrase": "their favourite pets",
+          "equivalent": "their favourite pets",
+          "note": "研究对象原词复现",
+          "index": 21
+        }
+      ]
+    },
+    {
+      "number": 21,
+      "prompt": "How can children still benefit even when their family doesn't have a pet?",
+      "answer": "D",
+      "listen": "听结尾时留意 visiting 后面的对象，并确认谁家里有宠物。",
+      "evidence": [
+        26
+      ],
+      "clip": [
+        272.62,
+        291.35
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "By learning that raising pets can do much good.",
+          "zh": "通过了解饲养宠物可以带来很多好处。",
+          "reason": "前文说孩子实际参与养宠会受益。题目问自己家没养宠物时还能怎么受益，听结尾就能找到具体做法。",
+          "tag": "未提供具体途径",
+          "refs": [
+            25,
+            26
+          ]
+        },
+        {
+          "key": "B",
+          "text": "By watching how healthy pets are brought up.",
+          "zh": "通过观察健康的宠物是如何被养育的。",
+          "reason": "healthy pet 出现在实际参与照顾的情境里。文章最后另说了没有宠物的孩子可以去哪里体验，选项将行动简化成在旁观看。",
+          "tag": "动作替换",
+          "refs": [
+            25,
+            26
+          ]
+        },
+        {
+          "key": "C",
+          "text": "By hearing about their peers' passion for pets.",
+          "zh": "通过听说同龄人对宠物的热情。",
+          "reason": "文中的 passion 指孩子在了解宠物时增长的学习热情。题目说的是没养宠物时也能获得这些体验，听同伴聊宠物是选项另加的做法。",
+          "tag": "无中生有",
+          "refs": [
+            22,
+            26
+          ]
+        },
+        {
+          "key": "D",
+          "text": "By visiting friends who have household pets.",
+          "zh": "通过拜访有家养宠物的朋友。",
+          "reason": "when visiting a friend who does 中的 does 代指家里有宠物。孩子可以去养宠物的朋友家，仍能获得这些好处。",
+          "tag": "同义替换",
+          "refs": [
+            26
+          ]
+        }
+      ],
+      "promptZh": "家里没有宠物时，孩子仍能如何从中受益？",
+      "marks": [
+        {
+          "index": 26,
+          "role": "answer",
+          "option": "D",
+          "quote": "visiting a friend who does",
+          "reason": "does 指代养有宠物，直接对应 D 的拜访有宠物的朋友。"
+        },
+        {
+          "index": 26,
+          "role": "support",
+          "option": "D",
+          "quote": "still benefit from all of the above",
+          "reason": "说明没有宠物也不会失去这些好处。"
+        },
+        {
+          "index": 26,
+          "role": "trap",
+          "option": "A",
+          "quote": "doesn't have a pet",
+          "reason": "这是题干条件，A 只停留在认识好处，没有说出具体途径。"
+        },
+        {
+          "index": 22,
+          "role": "trap",
+          "option": "C",
+          "quote": "passion for learning",
+          "reason": "原文的 passion 指学习热情，不是同伴对宠物的热情。"
+        },
+        {
+          "index": 25,
+          "role": "trap",
+          "option": "B",
+          "quote": "bringing up a happy and healthy pet",
+          "reason": "前文说的是实际参与养育，不是没有宠物时去观察。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问家里没有宠物时还能怎么受益。结尾听到 And of course, if a child doesn't have a pet，这是条件。接着 they can still benefit from all of the above，说明好处仍可获得。最后跟住 when visiting a friend who does，does 代替 has a pet，意思就是去养了宠物的朋友家。这样选 D。不要停在 raising pets can do much good 或 healthy pets 这些前文对实际养宠的描述上。",
+          "refs": [
+            25,
+            26
+          ]
+        }
+      ],
+      "strategy": "题干 if 条件句对准结尾。先抓住 doesn't have a pet，再听 still benefit from all of the above。真正的途径在 when visiting a friend who does，who does 是个省略，需要理解成 has a pet。",
+      "pairs": [
+        {
+          "phrase": "doesn't have a pet",
+          "equivalent": "doesn't have a pet",
+          "note": "题干条件原词复现",
+          "index": 26
+        },
+        {
+          "phrase": "visiting a friend who does",
+          "equivalent": "By visiting friends who have household pets",
+          "note": "who does 替代 who has a pet，对应有家养宠物的朋友",
+          "index": 26
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "这篇短文讲宠物能给孩子成长带来多种好处。开头说帮助照顾宠物促进情绪发展，举了两个例子：对着宠物朗读能让不愿读的孩子开口并增强信心；和宠物聊感受能获得安全感并提高沟通能力。中间讲宠物还能培养责任感和独立感，同时为研究和学习提供主题，家长可带孩子查资料、去宠物店。后面补充身体发展、精细动作等好处。结尾强调即使家里没有宠物，去养宠物的朋友家也能获得同样收益。",
+      "refs": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        26
+      ]
+    }
+  ]
+}

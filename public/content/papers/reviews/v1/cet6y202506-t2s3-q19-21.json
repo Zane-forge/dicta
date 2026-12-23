@@ -1,0 +1,750 @@
+{
+  "edition": "2025 年 6 月六级 · 第 2 套",
+  "sectionName": "Section C · Recording 2",
+  "titleEn": "Mise-en-Place: A Chef's Secret to Organization",
+  "titleZh": "厨房里的组织哲学",
+  "summary": "本文从美国人对名厨的着迷引入，指出厨房组织原则可能比食谱技巧更有价值。讲者介绍 mise-en-place 这一厨房术语，说明职业厨师和学生如何应用它，最后提出时间、资源等都很宝贵，建议明智使用。",
+  "structure": [
+    {
+      "label": "话题引入",
+      "detail": "对名厨的着迷与能否学到更多",
+      "start": 20,
+      "end": 22
+    },
+    {
+      "label": "市场与教育落差",
+      "detail": "自助产品市场大，高校不教组织能力",
+      "start": 23,
+      "end": 25
+    },
+    {
+      "label": "什么是 mise-en-place",
+      "detail": "厨房组织系统的字面和深层意义",
+      "start": 26,
+      "end": 30
+    },
+    {
+      "label": "学生如何践行",
+      "detail": "把它作为生活方式并应用到日常",
+      "start": 31,
+      "end": 38
+    },
+    {
+      "label": "如何达到这种组织水平",
+      "detail": "从心态和准备开始",
+      "start": 39,
+      "end": 41
+    },
+    {
+      "label": "实践原则与哲思",
+      "detail": "教师解释、宝贵资源及行动建议",
+      "start": 42,
+      "end": 48
+    }
+  ],
+  "difficulty": "mise-en-place 这个法语术语反复出现，前半段要听清它与普通高校、烹饪学校的对比；后半段观点转换多，要区分说话人、学生和教师的引述；结尾的 Use them wisely 需要回指前文列举的宝贵资源。",
+  "id": "cet6y202506-t2s3-q19-21",
+  "groupId": "cet6y202506-t2-p3-q16-25",
+  "section": "t2s3",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/2025-06-2.json",
+  "title": "Recording 2 · Questions 19–21",
+  "audio": "cet6y202506/audio/cet6y202506-t2-p3.mp3",
+  "passageAudio": {
+    "start": 212.28,
+    "end": 444.92
+  },
+  "sentences": [
+    {
+      "index": 20,
+      "start": 214.79,
+      "end": 217.47,
+      "text": "Americans are obsessed with celebrity chefs.",
+      "zh": "美国人对名厨非常着迷。",
+      "phrase": "be obsessed with",
+      "meaning": "对……着迷",
+      "grammar": "主语 Americans，谓语 are obsessed with，描述普遍状态。",
+      "listening": "听到 celebrity chefs，确认话题对象是名厨。"
+    },
+    {
+      "index": 21,
+      "start": 217.47,
+      "end": 220.81,
+      "text": "We talk about them and try to eat like them.",
+      "zh": "我们谈论他们，并试图像他们那样吃。",
+      "phrase": "talk about",
+      "meaning": "谈论",
+      "grammar": "两个并列谓语 talk 和 try，them 指代前句的 celebrity chefs。",
+      "listening": "听到 talk about 和 try to eat like 两个动作，注意 them 指代名厨。"
+    },
+    {
+      "index": 22,
+      "start": 221.49,
+      "end": 225.21,
+      "text": "But could we learn something more from them than recipes and techniques?",
+      "zh": "但除了食谱和技巧，我们能否从他们身上学到更多？",
+      "phrase": "learn something from",
+      "meaning": "从……学到东西",
+      "grammar": "疑问句，them 指代名厨，than 引出比较对象。",
+      "listening": "听 could we learn... more than 后的两个对象 recipes and techniques。"
+    },
+    {
+      "index": 23,
+      "start": 226.65,
+      "end": 235.23,
+      "text": "According to market data enterprises, Americans spend nearly 10 billion dollars a year on self-help and personal-organization products.",
+      "zh": "根据市场数据企业，美国人每年在自助和个人组织产品上花费近100亿美元。",
+      "phrase": "spend...on",
+      "meaning": "花费……在……上",
+      "grammar": "According to 引出数据来源，主句 Americans spend nearly 10 billion dollars a year on...。",
+      "listening": "注意数字 10 billion 和对象 self-help and personal-organization products。"
+    },
+    {
+      "index": 24,
+      "start": 235.61,
+      "end": 246.29,
+      "text": "The market is huge, partly because most colleges and graduate schools don't teach basic organization, but cooking schools and professional kitchens do.",
+      "zh": "市场巨大，部分因为大多数高校和研究生院不教基本组织能力，但烹饪学校和职业厨房教。",
+      "phrase": "partly because",
+      "meaning": "部分因为",
+      "grammar": "主句 The market is huge，后接原因状语从句，but 转折对比。",
+      "listening": "听 but 前后谁不教谁教，关注 don't teach 和 do 的对比。"
+    },
+    {
+      "index": 25,
+      "start": 247.47,
+      "end": 254.15,
+      "text": "Perhaps the principles of cooking organization can be extended to help even those of us who aren't top chefs.",
+      "zh": "也许烹饪组织的原则可以推广，帮助那些不是顶级厨师的人。",
+      "phrase": "be extended to",
+      "meaning": "扩展到",
+      "grammar": "情态动词 can be extended，定语从句 who aren't top chefs 修饰 those of us。",
+      "listening": "听 principles 和 can be extended to help，注意 who aren't top chefs 限定对象。"
+    },
+    {
+      "index": 26,
+      "start": 255.57,
+      "end": 261.15,
+      "text": "The system that makes kitchens function is called \"mise-en-place\", or literally \"put in place\".",
+      "zh": "让厨房运转的系统叫“mise-en-place”，字面意思是“放到位”。",
+      "phrase": "literally",
+      "meaning": "字面上",
+      "grammar": "定语从句 that makes kitchens function 修饰 system，or 引出字面解释。",
+      "listening": "听到 mise-en-place，注意后面 literally 解释。"
+    },
+    {
+      "index": 27,
+      "start": 261.73,
+      "end": 267.21,
+      "text": "It's a French phrase that means to gather and arrange the ingredients and tools needed for cooking.",
+      "zh": "这是个法语短语，意思是收集并整理烹饪所需的食材和工具。",
+      "phrase": "gather and arrange",
+      "meaning": "收集并整理",
+      "grammar": "定语从句 that means...，to gather and arrange 为不定式作宾语。",
+      "listening": "听到 means to 后的两个动作 gather and arrange，以及对象 ingredients and tools。"
+    },
+    {
+      "index": 28,
+      "start": 268.41,
+      "end": 271.81,
+      "text": "But for many professional cooks, the phrase means something deeper.",
+      "zh": "但对许多职业厨师来说，这个短语意味着更深的东西。",
+      "phrase": "something deeper",
+      "meaning": "更深层次的含义",
+      "grammar": "介词短语 for many professional cooks 限定范围，means 后接宾语。",
+      "listening": "听到 but 转折，关注 something deeper 后面如何解释。"
+    },
+    {
+      "index": 29,
+      "start": 272.43,
+      "end": 274.09,
+      "text": "Some cooks call it their religion.",
+      "zh": "有些厨师把它称为自己的宗教。",
+      "phrase": "call it",
+      "meaning": "称它为",
+      "grammar": "call 后接宾语 it 和宾语补足语 their religion。",
+      "listening": "听到 religion，理解为比喻。"
+    },
+    {
+      "index": 30,
+      "start": 274.09,
+      "end": 283.15,
+      "text": "It helps them coordinate vast amounts of labor and material, and transforms the lives of its practitioners through focus and self-discipline.",
+      "zh": "它帮助他们协调大量的劳动和材料，并通过专注和自律改变实践者的生活。",
+      "phrase": "coordinate",
+      "meaning": "协调",
+      "grammar": "两个谓语 helps 和 transforms，through focus and self-discipline 为方式状语。",
+      "listening": "听 helps 后的 coordinate，以及 transforms 的对象 lives，注意 through 后的 focus and self-discipline。"
+    },
+    {
+      "index": 31,
+      "start": 284.51,
+      "end": 288.31,
+      "text": "Students at the culinary institute of America view it as a way of life.",
+      "zh": "美国烹饪学院的学生把它视为一种生活方式。",
+      "phrase": "view...as",
+      "meaning": "把……视为",
+      "grammar": "主语 Students at the culinary institute of America，view it as a way of life 为宾语补足语。",
+      "listening": "听主语 students 和 view as 后的 a way of life。"
+    },
+    {
+      "index": 32,
+      "start": 288.95,
+      "end": 297.69,
+      "text": "It's a way of concentrating their mind to only focus on the aspects that they need to be working on at the moment, to kind of rid themselves of distractions.",
+      "zh": "这是一种集中注意力的方式，只专注于当下需要处理的事情，以摆脱干扰。",
+      "phrase": "concentrate their mind",
+      "meaning": "集中注意力",
+      "grammar": "a way of 后接动名词短语，不定式 to kind of rid... 表目的。",
+      "listening": "听 way of concentrating 和 only focus，再听 to rid themselves of distractions。"
+    },
+    {
+      "index": 33,
+      "start": 298.63,
+      "end": 302.63,
+      "text": "And it's a habit that some students carry with them even when they're not in the kitchen.",
+      "zh": "这是一些学生即使不在厨房也保持的习惯。",
+      "phrase": "carry with them",
+      "meaning": "随身携带，这里指保持习惯",
+      "grammar": "a habit that 引导定语从句，even when 引导让步状语从句。",
+      "listening": "听 habit 和 even when they're not in the kitchen。"
+    },
+    {
+      "index": 34,
+      "start": 304.09,
+      "end": 305.19,
+      "text": "They mise-en-place their life.",
+      "zh": "他们把生活也“mise-en-place”。",
+      "phrase": "mise-en-place",
+      "meaning": "这里作动词用，把生活安排得井井有条",
+      "grammar": "将法语词直接动词化，they 指代学生。",
+      "listening": "听到 They mise-en-place their life，理解为把厨房组织法应用到生活。"
+    },
+    {
+      "index": 35,
+      "start": 305.95,
+      "end": 307.43,
+      "text": "They set up their books for class.",
+      "zh": "他们为上课准备好书本。",
+      "phrase": "set up",
+      "meaning": "整理好、准备好",
+      "grammar": "set up 及物动词，宾语 books，for class 表目的。",
+      "listening": "听到 set up 后接 books，表示课前准备。"
+    },
+    {
+      "index": 36,
+      "start": 307.97,
+      "end": 309.11,
+      "text": "They set up their chef whites.",
+      "zh": "他们准备好白色厨师服。",
+      "phrase": "chef whites",
+      "meaning": "白色厨师服",
+      "grammar": "chef whites 是名词短语，指白色厨师工作服。",
+      "listening": "听到 set up their chef whites，注意 chef whites 指服装。"
+    },
+    {
+      "index": 37,
+      "start": 309.57,
+      "end": 310.47,
+      "text": "They shine their shoes.",
+      "zh": "他们擦亮鞋子。",
+      "phrase": "shine",
+      "meaning": "擦亮",
+      "grammar": "shine 及物动词，宾语 shoes。",
+      "listening": "听到 shine their shoes，表示保持整洁。"
+    },
+    {
+      "index": 38,
+      "start": 310.97,
+      "end": 314.37,
+      "text": "They know everything that they need every step of the day.",
+      "zh": "他们知道一天中每一步需要什么。",
+      "phrase": "every step of the day",
+      "meaning": "一天中的每一步",
+      "grammar": "宾语从句 everything that they need，every step of the day 作时间状语。",
+      "listening": "听 know everything 和 every step，理解准备充分。"
+    },
+    {
+      "index": 39,
+      "start": 315.27,
+      "end": 318.35,
+      "text": "Then how does one attain this level of organization?",
+      "zh": "那么一个人如何达到这种组织水平呢？",
+      "phrase": "attain",
+      "meaning": "达到",
+      "grammar": "疑问句 how does one attain，this level 指前文描述的组织水平。",
+      "listening": "听到 how does one attain，引出下文解答。"
+    },
+    {
+      "index": 40,
+      "start": 319.31,
+      "end": 322.69,
+      "text": "The key to high-level organization is the mindset.",
+      "zh": "高水平组织的关键在于心态。",
+      "phrase": "the key to",
+      "meaning": "关键在于",
+      "grammar": "主语 The key to high-level organization，系表结构 is the mindset。",
+      "listening": "听到 the key to 和 is the mindset，标记答案线索。"
+    },
+    {
+      "index": 41,
+      "start": 323.63,
+      "end": 328.21,
+      "text": "Cooks can easily do six hours of preparation for a three-hour dinner shift.",
+      "zh": "厨师们可以轻松地为三小时的晚餐班次做六小时的准备。",
+      "phrase": "dinner shift",
+      "meaning": "晚餐班次",
+      "grammar": "can easily do，for 表目的，数字对比强调准备充分。",
+      "listening": "听数字 six hours 和 three-hour dinner shift 的对比。"
+    },
+    {
+      "index": 42,
+      "start": 329.09,
+      "end": 334.91,
+      "text": "\"Mise-en-place forces cooks to account for every minute of their time and every movement.",
+      "zh": "“Mise-en-place 迫使厨师对每一分钟和每一个动作负责。”",
+      "phrase": "account for",
+      "meaning": "解释、对……负责",
+      "grammar": "forces cooks to account for，并列宾语 every minute 和 every movement。",
+      "listening": "听 forces 和 account for，关注 every minute 和 every movement。"
+    },
+    {
+      "index": 43,
+      "start": 335.95,
+      "end": 347.67,
+      "text": "Every component of one single dish is in one single corner, so their hand literally moves inches,\" explains Dwayne Lipuma, an instructor at the culinary institute of America.",
+      "zh": "一道菜的每种配料都放在一个角落，所以手只需移动几英寸，”美国烹饪学院讲师 Dwayne Lipuma 解释道。",
+      "phrase": "component",
+      "meaning": "组成部分、配料",
+      "grammar": "explains 后置，引语内两个分句由 so 连接。",
+      "listening": "听 component 和 in one single corner，再听 so their hand literally moves inches。"
+    },
+    {
+      "index": 44,
+      "start": 348.53,
+      "end": 352.73,
+      "text": "\"Once students set up their station, I should be able to cover up their eyes.",
+      "zh": "“一旦学生布置好他们的工作台，我就可以蒙住他们的眼睛。”",
+      "phrase": "set up their station",
+      "meaning": "布置好工作台",
+      "grammar": "once 引导时间状语从句，主句 I should be able to。",
+      "listening": "听到 once students set up their station，再听 cover up their eyes。"
+    },
+    {
+      "index": 45,
+      "start": 352.73,
+      "end": 360.49,
+      "text": "And they should know that their knives are always here, their oil is always right here, their salt and pepper is always right here.\"",
+      "zh": "他们应该知道刀总是在这里，油就在这儿，盐和胡椒也在这儿。”",
+      "phrase": "right here",
+      "meaning": "就在这里",
+      "grammar": "know that 后接三个并列从句，重复结构强调位置固定。",
+      "listening": "听 knives are always here、oil is always right here、salt and pepper is always right here 的重复。"
+    },
+    {
+      "index": 46,
+      "start": 360.43,
+      "end": 374.29,
+      "text": "But practiced at its highest level, mise-en-place says that time is precious, resources are precious, space is precious, your self-respect and the respect of others are precious.",
+      "zh": "但在最高层次上实践时，mise-en-place 表明时间宝贵、资源宝贵、空间宝贵，你的自尊和他人对你的尊重也宝贵。",
+      "phrase": "practiced at its highest level",
+      "meaning": "在最高层次上实践",
+      "grammar": "practiced 过去分词作状语，主句 mise-en-place says that 引导宾语从句。",
+      "listening": "听列举的 precious 对象，注意 time, resources, space, self-respect and respect of others。"
+    },
+    {
+      "index": 47,
+      "start": 374.63,
+      "end": 375.61,
+      "text": "Use them wisely.",
+      "zh": "明智地使用它们。",
+      "phrase": "wisely",
+      "meaning": "明智地",
+      "grammar": "祈使句，them 指代前文列举的宝贵事物。",
+      "listening": "听 Use them wisely，确认 them 指代。"
+    },
+    {
+      "index": 48,
+      "start": 376.51,
+      "end": 378.21,
+      "text": "Isn't that a philosophy for our time?",
+      "zh": "这难道不是我们时代的一种哲学吗？",
+      "phrase": "philosophy for our time",
+      "meaning": "我们时代的一种哲学",
+      "grammar": "反意疑问句，表强调。",
+      "listening": "听 Isn't that a philosophy，确认作者态度。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 19,
+      "prompt": "What does the speaker say about most colleges and graduate schools in America?",
+      "answer": "A",
+      "listen": "普通高校、烹饪学校和职业厨房都在一段里。听 but 前后谁教、谁不教，以及教授的内容。",
+      "evidence": [
+        24
+      ],
+      "clip": [
+        226.58,
+        246.31
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "They don't teach basic organization.",
+          "zh": "他们不教基础组织能力。",
+          "reason": "讲者直接说大多数普通高校和研究生院不教基本的组织能力。",
+          "tag": "原词复现",
+          "refs": [
+            24
+          ]
+        },
+        {
+          "key": "B",
+          "text": "They don't focus on teaching techniques.",
+          "zh": "他们不重视教技术。",
+          "reason": "techniques 出现在人们可从厨师那里学到什么的开场，没有说普通高校不教技术。",
+          "tag": "无中生有",
+          "refs": [
+            22
+          ]
+        },
+        {
+          "key": "C",
+          "text": "They attach little importance to recipes.",
+          "zh": "他们不看重食谱。",
+          "reason": "原声把食谱当作向厨师学习的起点，没有评价普通高校如何看食谱。",
+          "tag": "无中生有",
+          "refs": [
+            22
+          ]
+        },
+        {
+          "key": "D",
+          "text": "They hire very few distinguished chefs.",
+          "zh": "他们很少聘请名厨。",
+          "reason": "名厨是开场背景，普通高校聘不聘用名厨没有提到。",
+          "tag": "无中生有",
+          "refs": [
+            20
+          ]
+        }
+      ],
+      "promptZh": "关于美国大多数高校和研究生院，讲者说了什么？",
+      "marks": [
+        {
+          "index": 24,
+          "role": "answer",
+          "option": "A",
+          "quote": "most colleges and graduate schools",
+          "reason": "题干主语直接对应。"
+        },
+        {
+          "index": 24,
+          "role": "answer",
+          "option": "A",
+          "quote": "don't teach basic organization",
+          "reason": "直接对应选项 A 的谓语和宾语。"
+        },
+        {
+          "index": 22,
+          "role": "trap",
+          "option": "B",
+          "quote": "techniques",
+          "reason": "出现在开头提问，与高校教学无关。"
+        },
+        {
+          "index": 22,
+          "role": "trap",
+          "option": "C",
+          "quote": "recipes",
+          "reason": "同样属于开头提问，不是高校的评价。"
+        },
+        {
+          "index": 20,
+          "role": "trap",
+          "option": "D",
+          "quote": "celebrity chefs",
+          "reason": "只是背景信息，未涉及高校雇用。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问美国大多数高校和研究生院怎么样。听到 market is huge 后，跟住 partly because，后面说 most colleges and graduate schools don't teach basic organization，直接对应 A。but 之后 cooking schools and professional kitchens do 是干扰，说明烹饪学校教。开头 recipes and techniques 是问能从厨师那里学什么，不是高校教学；celebrity chefs 也只作背景。选 A。",
+          "refs": [
+            20,
+            22,
+            24
+          ]
+        }
+      ],
+      "strategy": "题干问大多数高校和研究生院。听到 most colleges and graduate schools 后，重点听 don't teach 后面的内容。but 转折后烹饪学校和职业厨房才教。选项 B/C 的 recipes/techniques 来自开头提问，D 的 celebrity chefs 是背景，都不符合。",
+      "pairs": [
+        {
+          "phrase": "most colleges and graduate schools",
+          "equivalent": "most colleges and graduate schools",
+          "note": "题干主语对应原文主语。",
+          "index": 24
+        },
+        {
+          "phrase": "don't teach basic organization",
+          "equivalent": "They don't teach basic organization.",
+          "note": "选项 A 将主语替换为 They，谓语和宾语原词复现。",
+          "index": 24
+        }
+      ]
+    },
+    {
+      "number": 20,
+      "prompt": "How do students of the culinary institute of America view \"mise-en-place\" or \"put in place\"?",
+      "answer": "D",
+      "listen": "同一个词 mise-en-place 先后从厨师和学生角度讲。记下每句话是谁的看法，别只抓 transform。",
+      "evidence": [
+        30,
+        31
+      ],
+      "clip": [
+        274.02,
+        288.33
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "It's unique to celebrity chefs.",
+          "zh": "只有名厨才用。",
+          "reason": "做法在职业厨房之外也可用，讲者还举了学生课前准备的例子。",
+          "tag": "过度推断",
+          "refs": []
+        },
+        {
+          "key": "B",
+          "text": "It's a way of transformation.",
+          "zh": "一种改变生活的方式。",
+          "reason": "transforms the lives 描述做法的影响，这句话还没切到学生的自我看法。",
+          "tag": "张冠李戴",
+          "refs": [
+            30
+          ]
+        },
+        {
+          "key": "C",
+          "text": "It's too demanding for them.",
+          "zh": "对学生要求太高。",
+          "reason": "学生把这习惯带进生活，没有说它让他们难以承受。",
+          "tag": "无中生有",
+          "refs": []
+        },
+        {
+          "key": "D",
+          "text": "It's a way of life to them.",
+          "zh": "学生把它当生活方式。",
+          "reason": "原声直接说美国烹饪学院的学生把它视为生活方式。",
+          "tag": "同义转述",
+          "refs": [
+            30,
+            31
+          ]
+        }
+      ],
+      "promptZh": "美国烹饪学院的学生如何看待“mise-en-place”或“put in place”？",
+      "marks": [
+        {
+          "index": 31,
+          "role": "answer",
+          "option": "D",
+          "quote": "Students at the culinary institute of America",
+          "reason": "题干主语直接对应。"
+        },
+        {
+          "index": 31,
+          "role": "answer",
+          "option": "D",
+          "quote": "view it as a way of life",
+          "reason": "对应选项 D 的 a way of life。"
+        },
+        {
+          "index": 30,
+          "role": "trap",
+          "option": "B",
+          "quote": "transforms the lives",
+          "reason": "这是做法的影响，不是学生自己的看法。"
+        },
+        {
+          "index": 30,
+          "role": "support",
+          "option": "D",
+          "quote": "through focus and self-discipline",
+          "reason": "解释如何融入生活，支撑生活方式。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问烹饪学院学生怎么看 mise-en-place。先听到 it helps them coordinate... and transforms the lives... 这里的 transforms 可能让人想选 B，但主语是做法的影响，不是学生自己的看法。接着听到 Students at the culinary institute of America view it as a way of life，直接对应 D。A 的 unique 和 C 的 too demanding 都没提到。选 D。",
+          "refs": [
+            30,
+            31
+          ]
+        }
+      ],
+      "strategy": "题干问学生的看法。先听到 transforms 可能会误选 B，但那是针对实践者的整体影响。继续听到 Students at the culinary institute of America 和 view it as a way of life，才对应 D。A/C 无中生有。",
+      "pairs": [
+        {
+          "phrase": "Students at the culinary institute of America",
+          "equivalent": "students of the culinary institute of America",
+          "note": "题干主语稍作介词变化，主体相同。",
+          "index": 31
+        },
+        {
+          "phrase": "view it as a way of life",
+          "equivalent": "It's a way of life to them.",
+          "note": "学生把它视为生活方式，选项 D 用同义表达。",
+          "index": 31
+        }
+      ]
+    },
+    {
+      "number": 21,
+      "prompt": "What does the speaker advise us to do at the end of the talk?",
+      "answer": "B",
+      "listen": "结尾可能提到很多好品质。听明白最后一个祈使句的 them 指回哪些东西。",
+      "evidence": [
+        47
+      ],
+      "clip": [
+        352.63,
+        375.63
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Respect others so as to be respected.",
+          "zh": "尊重别人以获尊重。",
+          "reason": "原声珍惜自己和别人的尊重，没有说尊重别人是为了换取尊重。",
+          "tag": "因果倒置",
+          "refs": [
+            46
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Use time and resources in a wise way.",
+          "zh": "明智使用时间和资源。",
+          "reason": "use them wisely 中的 them 包括刚列出的 time 和 resources。",
+          "tag": "同义转述",
+          "refs": [
+            46,
+            47
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Cultivate a habit of self-discipline.",
+          "zh": "培养自律习惯。",
+          "reason": "自律是前面说这种做法带来的效果，不是最后的行动句。",
+          "tag": "信息错位",
+          "refs": [
+            30
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Learn from philosophers earnestly.",
+          "zh": "认真向哲学家学习。",
+          "reason": "最后用 philosophy 来形容这种态度，没要求向哲学家学习。",
+          "tag": "过度推断",
+          "refs": [
+            48
+          ]
+        }
+      ],
+      "promptZh": "讲者在讲座最后建议我们做什么？",
+      "marks": [
+        {
+          "index": 47,
+          "role": "answer",
+          "option": "B",
+          "quote": "Use them wisely",
+          "reason": "祈使句直接给出建议。"
+        },
+        {
+          "index": 46,
+          "role": "trap",
+          "option": "A",
+          "quote": "your self-respect and the respect of others are precious",
+          "reason": "尊重是宝贵资源之一，但未说尊重他人是为了被尊重。"
+        },
+        {
+          "index": 30,
+          "role": "trap",
+          "option": "C",
+          "quote": "self-discipline",
+          "reason": "自律是前面做法带来的效果，不是最后建议。"
+        },
+        {
+          "index": 48,
+          "role": "trap",
+          "option": "D",
+          "quote": "a philosophy for our time",
+          "reason": "哲学是评价，不是建议向哲学家学习。"
+        },
+        {
+          "index": 46,
+          "role": "support",
+          "option": "B",
+          "quote": "time is precious, resources are precious",
+          "reason": "them 的一部分指代，支撑 B 的 time and resources。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问讲者最后建议我们做什么。临近结尾听到列举 time is precious, resources are precious, space is precious, your self-respect and the respect of others are precious，然后出现祈使句 Use them wisely。them 指这些宝贵的东西，B 用 time and resources 概括了主要部分。A 的 respect 只是其中一项且逻辑不同，C 的自律在前文，D 的 philosophy 不是要求向哲学家学习。选 B。",
+          "refs": [
+            46,
+            47
+          ]
+        }
+      ],
+      "strategy": "题干问结尾建议。最后一段列举 time, resources, space 等 precious，随后祈使句 Use them wisely 是建议。B 概括 cleverly，A 曲解尊重，C 是前面提到的自律，D 把 philosophy 当成了向哲学家学习。",
+      "pairs": [
+        {
+          "phrase": "Use them wisely",
+          "equivalent": "Use time and resources in a wise way",
+          "note": "them 指代前文 time, resources 等，表述为明智使用。",
+          "index": 47
+        },
+        {
+          "phrase": "time is precious",
+          "equivalent": "time",
+          "note": "原文列举时间宝贵，选项 B 提取 time。",
+          "index": 46
+        },
+        {
+          "phrase": "resources are precious",
+          "equivalent": "resources",
+          "note": "原文列举资源宝贵，选项 B 提取 resources。",
+          "index": 46
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "这篇讲座从美国人对名厨的着迷切入，提出除了食谱和技巧，我们或许还能学到组织能力。讲者指出自助产品市场巨大，因为多数高校不教基本组织，而烹饪学校教。随后介绍厨房运转的核心是 mise-en-place，字面意思是“放到位”，它帮助厨师协调劳动和材料，并通过专注自律改变生活。美国烹饪学院的学生把它当作生活方式，甚至应用到课前准备。最后讲者说高水平组织的关键是心态，并借用厨师的话说明要对每一分钟负责。结尾列举时间、资源、空间等都很宝贵，进而建议我们明智使用它们，并反问这算不算一种时代哲学。",
+      "refs": [
+        20,
+        22,
+        24,
+        26,
+        30,
+        31,
+        40,
+        46,
+        47,
+        48
+      ]
+    }
+  ]
+}

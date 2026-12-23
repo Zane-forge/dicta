@@ -1,0 +1,556 @@
+{
+  "edition": "2026 年 6 月四级 · 第 1 套",
+  "sectionName": "Section C · Passage 1",
+  "titleEn": "Emotion Drives Purchasing Decisions",
+  "titleZh": "情感驱动购买决策",
+  "summary": "文章指出消费者自认为理性比较，实际购买行为主要受情感驱动。营销人员应牢记这一点，在强调产品功能的同时，销售生活方式和感受，并突出产品引发的情感反应。最后说明借助多感官激发情感并非操控。",
+  "structure": [
+    {
+      "label": "观点引入",
+      "detail": "消费者自认理性，实际并非如此",
+      "start": 0,
+      "end": 3
+    },
+    {
+      "label": "原因解释",
+      "detail": "无意识冲动和情感驱动",
+      "start": 4,
+      "end": 5
+    },
+    {
+      "label": "营销例证",
+      "detail": "不同商品对应不同情感",
+      "start": 6,
+      "end": 10
+    },
+    {
+      "label": "营销策略与道德性",
+      "detail": "售卖感受，突出情感反应",
+      "start": 11,
+      "end": 16
+    }
+  ],
+  "difficulty": "本文抽象词较多，转折信号明显。需抓住 however 和 this important fact 的指代；后半段多种商品对应不同情感，注意题目针对的是通用建议而非个别例子。",
+  "id": "cet4y202606-t1s3-q16-18",
+  "groupId": "cet4y202606-t1-p3-q16-25",
+  "section": "t1s3",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/cet4-2026-06-1.json",
+  "title": "Passage 1 · Questions 16–18",
+  "audio": "cet4y202606/audio/cet4y202606-t1-p3.mp3",
+  "passageAudio": {
+    "start": 0,
+    "end": 180.04
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "start": 1.0,
+      "end": 6.92,
+      "text": "Contrary to popular belief, consumers aren't as smart as they like to believe.",
+      "zh": "与普遍看法相反，消费者并不像他们自己以为的那样聪明。",
+      "phrase": "contrary to popular belief",
+      "meaning": "与普遍看法相反",
+      "grammar": "Contrary to 是介词短语作状语。aren't as smart as 是同级比较的否定，表示并没有那么聪明。",
+      "listening": "开头抓住 Contrary to，预感后面要推翻常见观点。听清 aren't 否定。"
+    },
+    {
+      "index": 1,
+      "start": 7.74,
+      "end": 13.6,
+      "text": "Many consumers report comparing multiple competing brands and prices when evaluating a purchase.",
+      "zh": "许多消费者称，在评估购买时会比较多个竞争品牌和价格。",
+      "phrase": "evaluate a purchase",
+      "meaning": "评估一次购买",
+      "grammar": "report 后接动名词 comparing。when evaluating 是现在分词短语作时间状语，省略主语 they。",
+      "listening": "听到 report 就知道这是他们自己说的做法。跟住 comparing multiple competing brands and prices，确认声称行为。"
+    },
+    {
+      "index": 2,
+      "start": 16.04,
+      "end": 18.98,
+      "text": "However, research indicates that this is not actually the case.",
+      "zh": "然而，研究表明事实并非如此。",
+      "phrase": "not actually the case",
+      "meaning": "实际情况并非如此",
+      "grammar": "However 转折，this 指上一句消费者自述比较的行为。indicates 后面接 that 从句。",
+      "listening": "听到 However 一定要放慢，后面的否定 not actually 是关键，前面的声称被推翻。"
+    },
+    {
+      "index": 3,
+      "start": 20.14,
+      "end": 24.5,
+      "text": "What consumers really think or feel often contradicts what they say.",
+      "zh": "消费者真正所想所感往往与他们所说相矛盾。",
+      "phrase": "contradicts what they say",
+      "meaning": "与他们的说法相矛盾",
+      "grammar": "What 引导主语从句，作句子的主语。contradicts 强调言行不一。",
+      "listening": "注意 think or feel 和 say 的对比，听清 contradicts 这个动词。"
+    },
+    {
+      "index": 4,
+      "start": 25.26,
+      "end": 31.16,
+      "text": "A big reason is that they are driven by unconscious urges, the biggest of which is emotion.",
+      "zh": "一个重要的原因是他们受到无意识冲动的驱使，其中最主要的是情感。",
+      "phrase": "unconscious urges",
+      "meaning": "无意识冲动",
+      "grammar": "a big reason 后面接表语从句 that they are driven by...，the biggest of which 是定语从句修饰 urges，which 指代 urges。",
+      "listening": "抓住 driven by 和 unconscious urges，再听 the biggest of which 后具体点出 emotion。"
+    },
+    {
+      "index": 5,
+      "start": 32.16,
+      "end": 38.0,
+      "text": "Emotion is what really drives the purchasing behaviors, and also, decision making in general.",
+      "zh": "情感是真正推动购买行为乃至一般决策的因素。",
+      "phrase": "drive the purchasing behaviors",
+      "meaning": "推动购买行为",
+      "grammar": "what 引导表语从句，说明情感的作用。and also 递进到一般决策。",
+      "listening": "紧跟上一句 emotion，听到 drives 时确认其作用对象，先 purchasing behaviors，再 decision making。"
+    },
+    {
+      "index": 6,
+      "start": 39.12,
+      "end": 46.96,
+      "text": "Good marketers keep in mind this important fact all the time, and examples of emotion-based campaigns are everywhere.",
+      "zh": "优秀的营销人员始终牢记这一重要事实，基于情感的营销活动随处可见。",
+      "phrase": "keep in mind",
+      "meaning": "牢记",
+      "grammar": "this important fact 指上句情感驱动购买。all the time 强调始终。后半句举例说明普遍性。",
+      "listening": "听到 keep in mind 和 this important fact，要回忆上句情感驱动；后半句 examples 说明有很多案例。"
+    },
+    {
+      "index": 7,
+      "start": 47.84,
+      "end": 52.36,
+      "text": "Think for a moment, what is actually being sold in most marketing campaigns?",
+      "zh": "想一想，大多数营销活动实际上在卖什么？",
+      "phrase": "marketing campaigns",
+      "meaning": "营销活动",
+      "grammar": "Think for a moment 是祈使句，后面是疑问句，实际在卖什么——引起思考。",
+      "listening": "听到 actually 质疑表面现象。疑问句注意听后续回答。"
+    },
+    {
+      "index": 8,
+      "start": 53.44,
+      "end": 58.88,
+      "text": "Luxury goods target our feelings of self-worth, acceptance, and status in the world.",
+      "zh": "奢侈品瞄准我们的自我价值感、被接纳感和社会地位感。",
+      "phrase": "target our feelings",
+      "meaning": "以我们的情感为目标",
+      "grammar": "target 是动词，后面三个并列的名词短语 feelings of self-worth, acceptance, and status。",
+      "listening": "听到 Luxury goods 后，注意 target 后并列的三个名词，分别对应不同心理需求。"
+    },
+    {
+      "index": 9,
+      "start": 59.92,
+      "end": 66.86,
+      "text": "Communication devices excite us by offering a connection to friends, family and a broader network of people.",
+      "zh": "通信设备通过提供与朋友、家人和更广泛人际网络的联系来让我们兴奋。",
+      "phrase": "a broader network of people",
+      "meaning": "更广泛的人际网络",
+      "grammar": "by offering 表示方式，connection to 后并列三个对象。excite us 是结果。",
+      "listening": "听清 excite 和 by offering 后面跟的 connection 对象，理解情感来自联系。"
+    },
+    {
+      "index": 10,
+      "start": 67.68,
+      "end": 73.58,
+      "text": "And many other products, such as rings, target emotions related to love and relationships.",
+      "zh": "而许多其他产品，比如戒指，瞄准与爱情和人际关系相关的情感。",
+      "phrase": "related to love and relationships",
+      "meaning": "与爱情和人际关系相关",
+      "grammar": "such as rings 插入举例。target emotions related to... 是动宾，后面是过去分词短语修饰 emotions。",
+      "listening": "举例戒指，听清 related to 后面的 love and relationships，与前面的自我价值、联系区分。"
+    },
+    {
+      "index": 11,
+      "start": 74.8,
+      "end": 82.5,
+      "text": "As marketers, we should focus on the features of the product, but we must also sell the lifestyle and the feeling.",
+      "zh": "作为营销人员，我们应该关注产品功能，但也必须销售生活方式和感受。",
+      "phrase": "sell the lifestyle",
+      "meaning": "销售生活方式",
+      "grammar": "As marketers 表示身份。but 转折，must also 强调除了功能还要卖感受。",
+      "listening": "先抓 features，再听 but 后的 also sell the lifestyle and the feeling。"
+    },
+    {
+      "index": 12,
+      "start": 83.5,
+      "end": 88.86,
+      "text": "The key is to highlight the emotional response a consumer will have by using the product.",
+      "zh": "关键是突出消费者使用产品时会有的情感反应。",
+      "phrase": "highlight the emotional response",
+      "meaning": "突出情感反应",
+      "grammar": "不定式 to highlight 作表语，a consumer will have 是定语从句修饰 response，by using 表示方式。",
+      "listening": "听 The key is to 后的动词 highlight，之后紧接 emotional response，这就是核心建议。"
+    },
+    {
+      "index": 13,
+      "start": 89.98,
+      "end": 95.9,
+      "text": "To achieve the highest emotional response, we should target our consumer through many different senses.",
+      "zh": "为了达到最高的情感反应，我们应该通过多种不同的感官来吸引消费者。",
+      "phrase": "through many different senses",
+      "meaning": "通过多种不同感官",
+      "grammar": "不定式 To achieve 表示目的。should target 是建议。through 表示途径。",
+      "listening": "听目的状语里的 highest emotional response，再听 through many different senses。"
+    },
+    {
+      "index": 14,
+      "start": 96.9,
+      "end": 100.38,
+      "text": "A lot of what drives consumers is subconscious behavior.",
+      "zh": "驱动消费者行为的很多是潜意识行为。",
+      "phrase": "subconscious behavior",
+      "meaning": "潜意识行为",
+      "grammar": "A lot of what drives consumers 是主语从句，谓语 is 后面表语 subconscious behavior。",
+      "listening": "抓住 drives consumers 和 is，表语 subconscious behavior 是结论。"
+    },
+    {
+      "index": 15,
+      "start": 101.02,
+      "end": 101.72,
+      "text": "But this isn't a bad thing.",
+      "zh": "但这并不是坏事。",
+      "phrase": "isn't a bad thing",
+      "meaning": "不是坏事",
+      "grammar": "But 转折，this 指上句潜意识驱动。否定 isn't 表明态度。",
+      "listening": "听 But 和 isn't 的否定，与前面的 subconscious 形成转折。"
+    },
+    {
+      "index": 16,
+      "start": 103.02,
+      "end": 109.16,
+      "text": "There's nothing manipulative about helping consumers achieve desired states of emotion.",
+      "zh": "帮助消费者达到期望的情感状态并无任何操纵性。",
+      "phrase": "achieve desired states of emotion",
+      "meaning": "达到期望的情感状态",
+      "grammar": "There's nothing ... about doing 是句型，表示做某事没有什么不妥。helping 是动名词，achieve 表示目标。",
+      "listening": "听 nothing manipulative 否定操纵，再听 helping consumers achieve desired states of emotion。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 16,
+      "prompt": "What does research indicate about many consumers when they evaluate a purchase?",
+      "answer": "B",
+      "listen": "注意消费者声称会做的事，再等着听研究结论是否否定它。",
+      "evidence": [
+        2
+      ],
+      "clip": [
+        0.93,
+        19.08
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "They do not tell marketers their feeling about a product.",
+          "zh": "他们不会告诉营销人员自己对某一产品的感受。",
+          "reason": "研究对照的是人们自述的比较行为和实际行为，没有说他们拒绝向营销人员透露感受。",
+          "tag": "无中生有",
+          "refs": []
+        },
+        {
+          "key": "B",
+          "text": "They do not compare competing brands and prices.",
+          "zh": "他们不会比较竞争品牌和价格。",
+          "reason": "消费者自称会比较品牌和价格，随后 however 引出研究结论，推翻了前面的自述。否定的是“实际会比较”这件事。",
+          "tag": "转折否定",
+          "refs": [
+            1,
+            2
+          ]
+        },
+        {
+          "key": "C",
+          "text": "They are not hesitant to contradict themselves.",
+          "zh": "他们毫不犹豫地自相矛盾。",
+          "reason": "言行有出入是研究观察到的现象，选项加上了人们愿不愿意自相矛盾的态度。",
+          "tag": "过度推断",
+          "refs": [
+            3
+          ]
+        },
+        {
+          "key": "D",
+          "text": "They are not sure what they really like to buy.",
+          "zh": "他们不确定自己真正喜欢购买什么。",
+          "reason": "文中说情绪会影响购买，没说这些人拿不定主意买什么。",
+          "tag": "原文未提",
+          "refs": []
+        }
+      ],
+      "promptZh": "研究显示，许多消费者在评估购买时会怎样？",
+      "marks": [
+        {
+          "index": 1,
+          "role": "support",
+          "option": "B",
+          "quote": "comparing multiple competing brands and prices",
+          "reason": "这是消费者自称的行为，与选项B相反，为转折提供语境。"
+        },
+        {
+          "index": 2,
+          "role": "answer",
+          "option": "B",
+          "quote": "not actually the case",
+          "reason": "研究否定实际会比较，直接对应选项B。"
+        },
+        {
+          "index": 3,
+          "role": "trap",
+          "option": "C",
+          "quote": "contradicts what they say",
+          "reason": "原文只说言行矛盾，选项夸大为毫不犹豫。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问研究对消费者购买评估行为的发现。先听到 Many consumers report 和 comparing multiple competing brands and prices，这是他们自称的做法。接着 However 转折，听到 research indicates that this is not actually the case，this 指前面的比较行为，说明实际并不比较，选B。不要因为听到比较就认为他们真的会比较。",
+          "refs": [
+            1,
+            2
+          ]
+        }
+      ],
+      "strategy": "定位到消费者自称比较的部分，随后 however 转折，抓住 this 指代前面的比较行为，not actually the case 直接否定。",
+      "pairs": [
+        {
+          "phrase": "comparing multiple competing brands and prices",
+          "equivalent": "compare competing brands and prices",
+          "note": "省略 multiple，动名词转为动词原形，语义相同。",
+          "index": 1
+        }
+      ]
+    },
+    {
+      "number": 17,
+      "prompt": "What do good marketers keep in mind all the time?",
+      "answer": "D",
+      "listen": "听到“营销人员牢记这一点”时，回到前一句找“这一点”具体指什么。",
+      "evidence": [
+        6
+      ],
+      "clip": [
+        25.19,
+        47.06
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Consumers are often attracted by new products.",
+          "zh": "消费者常常会被新产品吸引。",
+          "reason": "文中举了多种产品来说明情绪的作用，没有说产品因为新颖才吸引人。",
+          "tag": "无中生有",
+          "refs": []
+        },
+        {
+          "key": "B",
+          "text": "Consumers tend to make decisions on the spot.",
+          "zh": "消费者往往会当场作出决定。",
+          "reason": "文中谈作决定的动力，并未交代消费者是在现场还是事先作决定。",
+          "tag": "原文未提",
+          "refs": []
+        },
+        {
+          "key": "C",
+          "text": "Consumers find it hard to resist temptation.",
+          "zh": "消费者觉得很难抵制诱惑。",
+          "reason": "难以抵抗诱惑只是一种可能的感受；文中还举出自我价值、亲友联系、爱情等动机。",
+          "tag": "过度推断",
+          "refs": [
+            14
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Consumers are actually driven by emotion.",
+          "zh": "消费者实际上是受情感驱动的。",
+          "reason": "紧前一句用 drives 说明情绪推动购买行为，也推动一般的决定；营销人员牢记的就是这一点。",
+          "tag": "原文概括",
+          "refs": [
+            5,
+            6
+          ]
+        }
+      ],
+      "promptZh": "优秀的营销人员始终牢记什么？",
+      "marks": [
+        {
+          "index": 5,
+          "role": "support",
+          "option": "D",
+          "quote": "Emotion is what really drives the purchasing behaviors",
+          "reason": "直接揭示情感驱动购买，为营销人员牢记的事实提供依据。"
+        },
+        {
+          "index": 6,
+          "role": "answer",
+          "option": "D",
+          "quote": "emotion-based campaigns",
+          "reason": "营销人员常牢记的事实，对应基于情感的营销，指向D。"
+        },
+        {
+          "index": 8,
+          "role": "trap",
+          "option": "A",
+          "quote": "Luxury goods",
+          "reason": "奢侈品只是举例，不能等同于消费者被新产品吸引。"
+        },
+        {
+          "index": 14,
+          "role": "trap",
+          "option": "C",
+          "quote": "subconscious behavior",
+          "reason": "潜意识行为不等于难以抵制诱惑。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问营销人员始终牢记什么。听到 Good marketers keep in mind this important fact，要往回找 this 指代上一句的 Emotion is what really drives the purchasing behaviors，所以事实就是消费者实际上受情感驱动，选D。不要被后面奢侈品、通信设备的例子带偏。",
+          "refs": [
+            5,
+            6
+          ]
+        }
+      ],
+      "strategy": "题干关键词 keep in mind all the time。原文句子6出现 this important fact，需结合前一句确定其指代情感驱动。",
+      "pairs": [
+        {
+          "phrase": "Emotion is what really drives",
+          "equivalent": "driven by emotion",
+          "note": "主动语态转换为被动，原文强调情感是驱动力。",
+          "index": 5
+        }
+      ]
+    },
+    {
+      "number": 18,
+      "prompt": "What should marketers do besides stressing the features of a product?",
+      "answer": "C",
+      "listen": "题目问产品功能之外还该强调什么，区别通用建议和文中的个别商品。",
+      "evidence": [
+        12
+      ],
+      "clip": [
+        67.61,
+        88.96
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Draw consumers' attention to the luxury goods symbolizing quality life.",
+          "zh": "将消费者的注意力吸引到象征高品质生活的奢侈品上。",
+          "reason": "奢侈品只是用来举例，说明某类商品如何吸引看重身份和自我价值的人。",
+          "tag": "以偏概全",
+          "refs": [
+            8
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Leave consumers the impression they are doing nothing manipulative.",
+          "zh": "让消费者觉得他们没有在进行任何操纵。",
+          "reason": "末尾讨论帮助消费者获得想要的感受是否属于操控；题目问营销时应突出什么。",
+          "tag": "无关选项",
+          "refs": [
+            16
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Highlight the emotional response it will trigger in the consumer.",
+          "zh": "强调产品将引发消费者的情感反应。",
+          "reason": "文中把产品功能和使用感受并列，接着要求突出使用产品会唤起的情绪。trigger 在选项里就是“引起”。",
+          "tag": "原词复现",
+          "refs": [
+            11,
+            12
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Remind consumers of the wide connections it can help to build.",
+          "zh": "提醒消费者产品可以帮助建立广泛的人际联系。",
+          "reason": "联系亲友是通信设备带来的具体感受，只适用于这个例子。",
+          "tag": "以偏概全",
+          "refs": [
+            9
+          ]
+        }
+      ],
+      "promptZh": "除了强调产品功能，营销人员还应该做什么？",
+      "marks": [
+        {
+          "index": 12,
+          "role": "answer",
+          "option": "C",
+          "quote": "highlight the emotional response",
+          "reason": "直接对应选项强调情感反应。"
+        },
+        {
+          "index": 8,
+          "role": "trap",
+          "option": "A",
+          "quote": "Luxury goods",
+          "reason": "这是针对奢侈品的例子，不能当作对营销人员的通用要求。"
+        },
+        {
+          "index": 16,
+          "role": "trap",
+          "option": "B",
+          "quote": "nothing manipulative",
+          "reason": "原文说帮助消费者达到情感状态没有操纵性，选项却说给消费者留下这种印象，方向反了。"
+        },
+        {
+          "index": 9,
+          "role": "trap",
+          "option": "D",
+          "quote": "a broader network of people",
+          "reason": "广泛联系是通信设备的情感点，不是所有产品的营销重点。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问除了产品功能还要强调什么。先听到 As marketers, we should focus on the features of the product，接着 but we must also sell the lifestyle and the feeling。继续听到 The key is to highlight the emotional response，所以具体做法是突出情感反应，选C。注意前文的奢侈品和通信设备只是例子，不是通用策略。",
+          "refs": [
+            11,
+            12
+          ]
+        }
+      ],
+      "strategy": "题干 besides stressing features 对应原文 focus on features but must also sell lifestyle and feeling，随后 The key is to 引出具体建议突出情感反应。",
+      "pairs": [
+        {
+          "phrase": "highlight the emotional response",
+          "equivalent": "Highlight the emotional response",
+          "note": "原文与选项几乎逐词对应，仅大小写不同。",
+          "index": 12
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "这篇文章推翻了一个常见看法：消费者并不像自己以为的那样理性。他们自称购买前会比较多品牌和价格，但研究显示实际情况并非如此，背后真正起作用的是情感。营销人员牢记这一点，因为奢侈品、通信设备和戒指等产品都在瞄准自我价值、人际联系或爱情等情感。因此营销不能只讲产品功能，还要销售生活方式和感受，突出使用产品会带来的情感反应。最后指出，帮助消费者达到期望的情感状态并不是操控。",
+      "refs": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        9,
+        10,
+        11,
+        12,
+        16
+      ]
+    }
+  ]
+}

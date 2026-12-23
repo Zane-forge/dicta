@@ -1,0 +1,371 @@
+{
+  "edition": "2025 年 12 月四级 · 第 1 套",
+  "sectionName": "Section A · News Report 1",
+  "titleEn": "Cat Survives Five-Mile Trip Under Engine Cover",
+  "titleZh": "小猫在引擎盖下经历五英里车程后获救",
+  "summary": "金先生送孙子上学后检查机油，发现一只黑猫蜷缩在汽车引擎盖下。妻子尝试把猫弄出来但没有成功。英国慈善机构猫咪保护组织救出猫后，将它送回了主人、金先生的邻居家。",
+  "structure": [
+    {
+      "label": "发现与起因",
+      "detail": "黑猫在车引擎盖下被发现",
+      "start": 0,
+      "end": 1
+    },
+    {
+      "label": "家人现场反应",
+      "detail": "妻子讲述发现经过与尝试救援",
+      "start": 2,
+      "end": 5
+    },
+    {
+      "label": "救援与结局",
+      "detail": "慈善机构救援并送回主人",
+      "start": 6,
+      "end": 6
+    }
+  ],
+  "difficulty": "地名 Kent、人名 David King 和车主身份容易让考生把发现地点与学校、邻居车辆混淆。听完发现位置后还要抓住结尾 reunite with its owner，区分慈善机构是营救方而非最终归宿。",
+  "id": "cet4y202512-t1s1-q1-2",
+  "groupId": "cet4y202512-t1-p1-q1-7",
+  "section": "t1s1",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/cet4-2025-12-1.json",
+  "title": "News Report 1 · Questions 1–2",
+  "audio": "cet4y202512/audio/cet4y202512-t1-p1.mp3",
+  "passageAudio": {
+    "start": 0,
+    "end": 104.44
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "start": 1.88,
+      "end": 9.06,
+      "text": "A terrified cat has survived a five-mile round trip under the engine cover of a car on a school run.",
+      "zh": "在一次送孩子上学的车程中，一只受惊的猫躲在汽车引擎盖下，经历了往返五英里的路程活了下来。",
+      "phrase": "survive a five-mile round trip",
+      "meaning": "在往返五英里的路程中活下来",
+      "grammar": "主句为 cat has survived...。under the engine cover of a car 是地点状语，on a school run 交代这趟车程的目的。",
+      "listening": "先听主语 A terrified cat 和 survived，再听 under the engine cover，确认事件发生的位置。"
+    },
+    {
+      "index": 1,
+      "start": 9.96,
+      "end": 21.0,
+      "text": "The black cat was found curled up under the engine cover of David King's car when he decided to do an oil check after dropping his grandson off at school in Kent.",
+      "zh": "大卫·金把孙子送到肯特郡的学校后，决定检查机油，这时发现黑猫蜷缩在自己汽车的引擎盖下。",
+      "phrase": "curl up",
+      "meaning": "蜷缩",
+      "grammar": "when 引导时间状语从句，说明发现猫是在检查机油的时候。after dropping his grandson off 又说明检查发生在送完孙子之后。",
+      "listening": "先听 found curled up 后面的位置描述，再听 when。注意送孙子和检查机油只是发现猫的背景。"
+    },
+    {
+      "index": 2,
+      "start": 21.0,
+      "end": 28.48,
+      "text": "Mr King's wife said her husband had come \"running in\" and was \"shouting for me to come have a look\".",
+      "zh": "金先生的妻子说，丈夫跑进屋来，大声喊她出来看看。",
+      "phrase": "come running in",
+      "meaning": "跑着进来",
+      "grammar": "said 后接宾语从句，从句中用过去完成时 had come 和过去进行时 was shouting，表示丈夫先跑进来，随后一直喊着。",
+      "listening": "跟住 said 后的引述内容，先听 running in，再听 shouting for me，判断说话人的动作。"
+    },
+    {
+      "index": 3,
+      "start": 29.42,
+      "end": 38.26,
+      "text": "\"We weren't even sure it was alive, so I gently pushed it with a stick to check it was breathing and saw it was a terrified little cat.",
+      "zh": "“我们甚至不敢确定它还活着，所以我用一根棍子轻轻推了推它，看它还有没有呼吸，结果看到它是一只受惊的小猫。”",
+      "phrase": "check it was breathing",
+      "meaning": "确认它是否在呼吸",
+      "grammar": "这是妻子的直接引语。so 引出她确认猫是否活着的做法，to check it was breathing 表示目的，and 后 saw 是实际看到的结果。",
+      "listening": "先听 weren't even sure，再听 pushed it with a stick。留意 to check 后跟的内容，说明他们当时并没有直接用手碰猫。"
+    },
+    {
+      "index": 4,
+      "start": 39.2,
+      "end": 42.68,
+      "text": "It reversed even further into the engine and was stuck.",
+      "zh": "它反而又往发动机深处退，结果卡住了。",
+      "phrase": "reverse further into",
+      "meaning": "倒退到更深处",
+      "grammar": "It 指猫，两个谓语 reversed 和 was stuck 表示先后或同时的动作，stuck 是形容词。",
+      "listening": "听到 reversed 和 further into，说明猫不但没出来，反而缩得更深。"
+    },
+    {
+      "index": 5,
+      "start": 43.72,
+      "end": 48.36,
+      "text": "I tried to reach it, but it was too far down and there wasn't any way I could get it out.\"",
+      "zh": "我试图把手伸进去够它，但它藏得太深，我没办法把它弄出来。”",
+      "phrase": "too far down",
+      "meaning": "位置太靠下",
+      "grammar": "but 转折，前一句妻子尝试施救，后一句说明为什么没能成功，and 后是补充。",
+      "listening": "先听 tried to reach，再听 but。转折后 too far down 交代失败原因。"
+    },
+    {
+      "index": 6,
+      "start": 51.36,
+      "end": 60.16,
+      "text": "Following a rescue by UK charity Cats Protection, the four-year-old cat was later reunited with its owner, Mr King's neighbour.",
+      "zh": "英国慈善机构“猫咪保护组织”实施救援后，这只四岁的猫后来与主人——金先生的邻居——团聚了。",
+      "phrase": "be reunited with",
+      "meaning": "与……重聚",
+      "grammar": "Following a rescue 是时间状语，说明先有救援，后有团聚。its owner 后接同位语 Mr King's neighbour，解释主人是谁。",
+      "listening": "先听 Following a rescue 和 charity，明确营救方是谁。再听 was later reunited with，确认最终结果。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 1,
+      "prompt": "Where was the black cat found?",
+      "answer": "C",
+      "listen": "注意区分送孩子上学的背景地点和猫被发现的具体位置。",
+      "evidence": [
+        1
+      ],
+      "clip": [
+        1.81,
+        21.1
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Outside the office of a charity foundation.",
+          "zh": "在一家慈善基金会的办公室外面。",
+          "reason": "发现地点是金先生汽车的引擎盖下，时间是在他检查机油时。慈善机构是后来参与救援，发现猫时并不在场。",
+          "tag": "地点混淆",
+          "refs": [
+            1,
+            6
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Inside the car of David King's neighbour.",
+          "zh": "在David King邻居的车内。",
+          "reason": "车是 David King 的，猫是蜷在发动机盖下面，而不是车厢内；邻居只是猫的主人。",
+          "tag": "主体偷换",
+          "refs": [
+            1,
+            6
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Under the engine cover of a man's car.",
+          "zh": "在一名男子汽车的引擎盖下面。",
+          "reason": "King 送完孙子上学后检查机油，发现猫蜷缩在自己车的发动机盖下面。C 的 under the engine cover 和 a man's car 都与原文一致。",
+          "tag": "原文概括",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "key": "D",
+          "text": "At the gate of a grade school in Kent.",
+          "zh": "在Kent一所小学的大门口。",
+          "reason": "Kent 和 school 只是送孙子的行程背景，猫是在车上发现的，不在学校门口。",
+          "tag": "地点混淆",
+          "refs": [
+            1
+          ]
+        }
+      ],
+      "promptZh": "这只黑猫在哪里被发现？",
+      "marks": [
+        {
+          "index": 1,
+          "role": "answer",
+          "option": "C",
+          "quote": "under the engine cover",
+          "reason": "发现猫的具体位置，对应选项 C 的 Under the engine cover。"
+        },
+        {
+          "index": 1,
+          "role": "answer",
+          "option": "C",
+          "quote": "David King's car",
+          "reason": "车属于 David King，用 a man's car 概括。"
+        },
+        {
+          "index": 1,
+          "role": "trap",
+          "option": "D",
+          "quote": "school in Kent",
+          "reason": "这是送孙子的目的地，不是发现猫的地点。"
+        },
+        {
+          "index": 6,
+          "role": "trap",
+          "option": "B",
+          "quote": "Mr King's neighbour",
+          "reason": "这里只说明邻居是猫的主人，不能据此判断猫是在邻居车里发现的。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问黑猫在哪里被发现。听到关键词 found 后，重点锁定后面的地点短语 under the engine cover。这里直接表明猫躲在发动机盖下面。送孩子去 school in Kent 只是背景，慈善机构 Cats Protection 要到结尾才出现，不能把营救方当成发现地点。听完这段就能选 C。",
+          "refs": [
+            1,
+            6
+          ]
+        }
+      ],
+      "strategy": "题干要求定位发现地点。先跟着 found 找到 under the engine cover，明确具体位置；送孩子上学的时间背景不构成地点答案。听到慈善机构时注意它是后来的救援者，不是发现者。",
+      "pairs": [
+        {
+          "phrase": "The black cat",
+          "equivalent": "the black cat",
+          "note": "题干询问的对象一致。",
+          "index": 1
+        },
+        {
+          "phrase": "under the engine cover",
+          "equivalent": "Under the engine cover",
+          "note": "地点短语原词复现。",
+          "index": 1
+        },
+        {
+          "phrase": "David King's car",
+          "equivalent": "a man's car",
+          "note": "David King 就是那名男子。",
+          "index": 1
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "prompt": "What do we learn about the cat at the end of the news report?",
+      "answer": "A",
+      "listen": "沿着发现、救援、结果这条线听，结尾一定要听清小猫最终和谁在一起。",
+      "evidence": [
+        6
+      ],
+      "clip": [
+        43.65,
+        60.26
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "It got reunited with its owner.",
+          "zh": "它与主人团聚了。",
+          "reason": "结尾提到猫被慈善机构救出后，与主人团聚。主人是金先生的邻居。A 的 reunited with its owner 是最终结果。",
+          "tag": "原词复现",
+          "refs": [
+            6
+          ]
+        },
+        {
+          "key": "B",
+          "text": "It was injured during the rescue.",
+          "zh": "它在救援过程中受伤了。",
+          "reason": "报道只说猫受惊并被卡住，后由慈善机构救出，没提救援过程中受伤。B 无中生有。",
+          "tag": "原文未提",
+          "refs": [
+            4,
+            6
+          ]
+        },
+        {
+          "key": "C",
+          "text": "It became a pet of Mr King's grandson.",
+          "zh": "它成为了King先生孙子的宠物。",
+          "reason": "孙子出现在金先生送其上学的背景中，与猫的主人无关。猫的主人是邻居。",
+          "tag": "人物混淆",
+          "refs": [
+            1,
+            6
+          ]
+        },
+        {
+          "key": "D",
+          "text": "It was placed in the care of a UK charity.",
+          "zh": "它被交由一家英国慈善机构照料。",
+          "reason": "慈善机构只是实施救援，结尾明确说猫后来与主人团聚，并非留在慈善机构照料。",
+          "tag": "以偏概全",
+          "refs": [
+            6
+          ]
+        }
+      ],
+      "promptZh": "从新闻报道结尾我们了解到这只猫的什么信息？",
+      "marks": [
+        {
+          "index": 6,
+          "role": "answer",
+          "option": "A",
+          "quote": "was later reunited with its owner",
+          "reason": "最终结果是猫与主人团聚，对应选项 A。"
+        },
+        {
+          "index": 6,
+          "role": "support",
+          "option": "A",
+          "quote": "Mr King's neighbour",
+          "reason": "补充说明主人的身份。"
+        },
+        {
+          "index": 6,
+          "role": "trap",
+          "option": "D",
+          "quote": "UK charity Cats Protection",
+          "reason": "慈善机构实施救援，但并未留下猫。"
+        },
+        {
+          "index": 4,
+          "role": "trap",
+          "option": "B",
+          "quote": "was stuck",
+          "reason": "猫被卡住并不等于救援时受伤。"
+        },
+        {
+          "index": 1,
+          "role": "trap",
+          "option": "C",
+          "quote": "grandson",
+          "reason": "孙子只是行程涉及的人物，与猫的归宿无关。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题目问结尾关于猫的信息。重听时先抓住结尾的 Following a rescue，知道慈善机构只负责营救。接着听到 was later reunited with its owner 时，确认小猫的最后归属是和主人团聚。后面的 Mr King's neighbour 进一步说明主人是谁。不要把慈善机构当成最终照顾者。",
+          "refs": [
+            6
+          ]
+        }
+      ],
+      "strategy": "题干问 at the end 的情况，定位到最后一句。抓住 reunited with 和 its owner，再听同位语 Mr King's neighbour 确认主人身份。慈善机构只负责救援，不构成最终状态。",
+      "pairs": [
+        {
+          "phrase": "was later reunited with its owner",
+          "equivalent": "got reunited with its owner",
+          "note": "时态由过去被动态改写，核心意思相同。",
+          "index": 6
+        },
+        {
+          "phrase": "Mr King's neighbour",
+          "equivalent": "its owner",
+          "note": "邻居就是猫的主人。",
+          "index": 6
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "这篇新闻讲的是一只受惊的猫躲在汽车引擎盖下活了下来。开头先说它在一次送孩子上学的车程中经历了五英里。金先生送完孙子上学后检查机油，才发现黑猫蜷缩在引擎盖下。妻子起初不确定猫是否活着，用棍子轻轻推了推，猫又往发动机深处缩，她没办法把它弄出来。最后英国慈善机构猫咪保护组织救出猫，并把它送回主人，也就是金先生的邻居家。",
+      "refs": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6
+      ]
+    }
+  ]
+}

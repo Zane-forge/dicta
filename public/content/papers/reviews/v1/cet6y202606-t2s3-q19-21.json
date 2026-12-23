@@ -1,0 +1,606 @@
+{
+  "edition": "2026年6月六级 · 第2套",
+  "sectionName": "Section C · Recording 2",
+  "titleEn": "Pluto's Haze and Its Cooling Effect",
+  "titleZh": "冥王星的雾霾与降温效应",
+  "summary": "新视野号飞掠冥王星后发现其大气雾霾比预期厚、温度比预期低。一项研究用计算机模型提出，高层大气中的微小液滴散射阳光，阻止热量到达行星表面，解释了低温。研究者期待詹姆斯·韦伯太空望远镜未来观测验证这一假说。",
+  "structure": [
+    {
+      "label": "飞掠与初步发现",
+      "detail": "新视野号拍摄并测量冥王星大气，发现雾霾更厚、温度更低",
+      "start": 18,
+      "end": 21
+    },
+    {
+      "label": "模型解释",
+      "detail": "《自然》研究用计算机模型把两项观察联系起来，提出雾霾散射阳光导致低温",
+      "start": 22,
+      "end": 23
+    },
+    {
+      "label": "与地球对比",
+      "detail": "地球雾霾及温度主导因素，冥王星雾霾影响可能更大",
+      "start": 24,
+      "end": 29
+    },
+    {
+      "label": "意义与验证",
+      "detail": "拓展行星大气认识，目前是猜测，期待韦伯望远镜验证",
+      "start": 30,
+      "end": 35
+    }
+  ],
+  "difficulty": "天体物理词汇较密集，且容易把冥王星与地球的机制混淆。需抓住 'But on Earth' 等转折词区分主体，并注意 'topping out at' 表示最高温度而非温差。",
+  "id": "cet6y202606-t2s3-q19-21",
+  "groupId": "cet6y202606-t2-p3-q16-25",
+  "section": "t2s3",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/2026-06-2.json",
+  "title": "Recording 2 · Questions 19–21",
+  "audio": "cet6y202606/audio/cet6y202606-t2-p3.mp3",
+  "passageAudio": {
+    "start": 226.51,
+    "end": 474.78
+  },
+  "sentences": [
+    {
+      "index": 18,
+      "start": 228.81,
+      "end": 242.45,
+      "text": "It was a lazy, hazy, crazy day on the dwarf planet Pluto when New Horizons, a spacecraft from Earth, flew by at a speed of 31,000 mph (miles per hour) two years ago.",
+      "zh": "两年前，来自地球的航天器“新视野号”以每小时3.1万英里的速度飞掠矮行星冥王星，那是一个慵懒、朦胧又疯狂的日子。",
+      "phrase": "flew by",
+      "meaning": "飞掠，经过",
+      "grammar": "when引导时间状语从句，主句描述冥王星那天的状态。New Horizons后同位语a spacecraft from Earth。",
+      "listening": "先抓住Pluto，再听New Horizons和速度31,000 mph。"
+    },
+    {
+      "index": 19,
+      "start": 243.43,
+      "end": 257.13,
+      "text": "The spacecraft took a bunch of photos, made some quick measurements of Pluto's atmosphere, and sent them all back here, giving planetary scientists their first up-close look of the distant dwarf planet.",
+      "zh": "航天器拍摄了大量照片，对冥王星大气做了一些快速测量，并全部传回地球，让行星科学家第一次近距离观察这颗遥远的矮行星。",
+      "phrase": "a bunch of",
+      "meaning": "大量的，许多",
+      "grammar": "三个并列谓语took, made, sent；giving...是现在分词作结果状语。",
+      "listening": "抓三个并列动作took, made, sent，留意photos和measurements。"
+    },
+    {
+      "index": 20,
+      "start": 258.23,
+      "end": 266.05,
+      "text": "One of the more bizarre things they found was that the haze in Pluto's atmosphere was much thicker than previously thought.",
+      "zh": "他们发现的更奇怪的事情之一是，冥王星大气中的雾霾比之前以为的要厚得多。",
+      "phrase": "bizarre",
+      "meaning": "奇怪的，怪异的",
+      "grammar": "主语是One of the more bizarre things，they found是定语从句；表语从句说明发现内容。",
+      "listening": "听到bizarre先注意后面发现，再跟住haze和比较级much thicker。"
+    },
+    {
+      "index": 21,
+      "start": 266.89,
+      "end": 275.75,
+      "text": "The planet also had an atmosphere much cooler than earlier estimates, topping out at −333.4°F.",
+      "zh": "这颗行星的大气也比早先估计的冷得多，最高温度只有华氏−333.4度。",
+      "phrase": "topping out",
+      "meaning": "达到最高点，至多",
+      "grammar": "主句说明温度更低，topping out现在分词补充具体数值。much cooler than是比较。",
+      "listening": "注意温度数字−333.4°F，确认是最高温度而非差值。"
+    },
+    {
+      "index": 22,
+      "start": 277.67,
+      "end": 281.59,
+      "text": "Now, a study published in Nature links those two atmospheric observations.",
+      "zh": "现在，发表在《自然》上的一项研究把这两项大气观测联系了起来。",
+      "phrase": "links",
+      "meaning": "把……联系起来",
+      "grammar": "主语a study published in Nature，谓语links，宾语those two atmospheric observations指前面雾霾更厚和温度更低。",
+      "listening": "听到published in Nature定位研究，再听links关联哪两者。"
+    },
+    {
+      "index": 23,
+      "start": 283.49,
+      "end": 298.69,
+      "text": "A computer model developed by planetary scientist Xi Zhang and colleagues shows the haze of tiny droplets in the upper atmosphere is likely scattering light from the Sun, preventing heat from reaching the planet below.",
+      "zh": "行星科学家张曦及其同事开发的计算机模型显示，高层大气中的微小液滴雾霾很可能散射了太阳光，阻止热量到达下方行星。",
+      "phrase": "scattering light",
+      "meaning": "散射光线",
+      "grammar": "主语A computer model，developed by...作定语；shows后接宾语从句，从句中is likely scattering说明推测语气；preventing...现在分词作结果。",
+      "listening": "抓主语computer model，再听shows后面scattering和preventing heat。"
+    },
+    {
+      "index": 24,
+      "start": 298.69,
+      "end": 313.75,
+      "text": "We see hazy skies on Earth too, from time to time, whenever solid particles get suspended in the air—from water-based fogs, to ash from fires, to the toxic droplets that make up a thick smog.",
+      "zh": "在地球上，我们也时不时看到朦胧的天空，每当固体颗粒悬浮在空气中——从水基雾、火灾灰烬到构成浓雾的有毒液滴。",
+      "phrase": "get suspended",
+      "meaning": "悬浮",
+      "grammar": "whenever引导时间状语从句，破折号后举例说明solid particles。from...to...to...列举。",
+      "listening": "听到hazy skies on Earth too，注意地球也有类似现象，但不必混淆主体。"
+    },
+    {
+      "index": 25,
+      "start": 314.41,
+      "end": 320.83,
+      "text": "But on Earth, the overall temperature of the planet is dominated by the distribution of gases in our atmosphere.",
+      "zh": "但在地球上，整颗行星的总体温度由大气中气体的分布主导。",
+      "phrase": "is dominated by",
+      "meaning": "由……主导",
+      "grammar": "But转折，主语the overall temperature of the planet，is dominated by被动，by后是主导因素。",
+      "listening": "抓住But与Earth，跟住is dominated by后的distribution of gases。"
+    },
+    {
+      "index": 26,
+      "start": 321.63,
+      "end": 326.09,
+      "text": "On Pluto, the authors suggest, haze might be more influential.",
+      "zh": "作者认为，在冥王星上，雾霾可能影响更大。",
+      "phrase": "influential",
+      "meaning": "有影响的",
+      "grammar": "the authors suggest是插入语，haze might be more influential是主要意思。On Pluto与前面On Earth对比。",
+      "listening": "听到authors suggest，了解这是研究者的推测；注意对比Pluto与Earth。"
+    },
+    {
+      "index": 27,
+      "start": 328.69,
+      "end": 337.71,
+      "text": "Particles can reflect light from the Sun here on Earth: It happens after volcanoes erupt, emitting clouds of particles that reflect the Sun's rays into the atmosphere.",
+      "zh": "在地球上，颗粒也能反射太阳光：火山喷发后就会这样，喷发出颗粒云把太阳光线反射到大气中。",
+      "phrase": "reflect light",
+      "meaning": "反射光线",
+      "grammar": "冒号后具体说明；It happens after volcanoes erupt是主句，emitting...是现在分词伴随。",
+      "listening": "听Earth和reflect light，留意火山喷发是例子，不是地球温度主导因素。"
+    },
+    {
+      "index": 28,
+      "start": 338.75,
+      "end": 344.85,
+      "text": "Some people even propose imitating this phenomenon to alleviate the effects of climate change.",
+      "zh": "有些人甚至提议模仿这一现象来缓解气候变化的影响。",
+      "phrase": "alleviate",
+      "meaning": "缓解，减轻",
+      "grammar": "propose后接动名词imitating；to alleviate表目的。this phenomenon指颗粒反射阳光。",
+      "listening": "听到propose imitating，注意这是有人提出的设想，不是已发生的事实。"
+    },
+    {
+      "index": 29,
+      "start": 345.73,
+      "end": 351.91,
+      "text": "But our planet isn't dominated by that process, or at least it hasn't been for a few billion years.",
+      "zh": "但我们的行星并不由这一过程主导，至少几十亿年来都不是。",
+      "phrase": "a few billion years",
+      "meaning": "几十亿年",
+      "grammar": "But转折，否定前面提到的反射过程；or at least补充说明，hasn't been后省略了dominated。",
+      "listening": "听清isn't dominated和hasn't been，确认地球不依赖此过程。"
+    },
+    {
+      "index": 30,
+      "start": 352.83,
+      "end": 363.63,
+      "text": "If Pluto's atmosphere is very different from ours and from that of other nearby planets, it could help scientists expand their understanding of planetary atmospheres.",
+      "zh": "如果冥王星大气与我们以及其他邻近行星的大气非常不同，这有助于科学家拓展对行星大气的理解。",
+      "phrase": "expand their understanding",
+      "meaning": "拓展理解",
+      "grammar": "if条件句，主句用could表示可能性；that of代替atmosphere。",
+      "listening": "抓住If条件，再听主句could help...expand understanding。"
+    },
+    {
+      "index": 31,
+      "start": 364.57,
+      "end": 375.45,
+      "text": "But right now, this is just a good guess based on data from New Horizons and a sophisticated computer model, not direct observations of the haze's composition.",
+      "zh": "但目前这只是一个基于“新视野号”数据和复杂计算机模型的合理猜测，并非对雾霾成分的直接观测。",
+      "phrase": "sophisticated",
+      "meaning": "复杂的，精密的",
+      "grammar": "But转折；based on...作定语；not direct observations是补充否定，强调目前证据的局限。",
+      "listening": "听到right now和not direct observations，理解这只是猜测。"
+    },
+    {
+      "index": 32,
+      "start": 376.69,
+      "end": 385.51,
+      "text": "There are other theories floating around to explain Pluto's cool temperatures, including blaming the cold air on gases in the atmosphere.",
+      "zh": "还有其他理论试图解释冥王星的低温，包括将冷空气归因于大气中的气体。",
+      "phrase": "floating around",
+      "meaning": "流传，存在",
+      "grammar": "There are句型，floating around作后置定语；including引出例子，blaming...on...结构。",
+      "listening": "听到other theories，注意与前面模型不同；blaming...on gases是其中一种解释。"
+    },
+    {
+      "index": 33,
+      "start": 386.57,
+      "end": 393.53,
+      "text": "Luckily, the authors will get a chance to test their notions when the James Webb Space Telescope launches later.",
+      "zh": "幸运的是，当詹姆斯·韦伯太空望远镜稍后发射时，这些作者将有机会检验他们的想法。",
+      "phrase": "test their notions",
+      "meaning": "检验他们的想法",
+      "grammar": "Luckily句首；when引导时间状语从句；launches用一般现在时表将来。",
+      "listening": "听到get a chance to test，再跟住James Webb Space Telescope launches。"
+    },
+    {
+      "index": 34,
+      "start": 394.37,
+      "end": 404.15,
+      "text": "That observatory can detect different spectrums of light, which the hazy Plutonian atmosphere would be positively glowing with as it scattered sunlight.",
+      "zh": "那座天文台能探测不同光谱的光，而冥王星朦胧大气在散射阳光时会发出这些光。",
+      "phrase": "detect different spectrums",
+      "meaning": "探测不同光谱",
+      "grammar": "which引导非限制性定语从句，指代different spectrums of light；would be glowing with是虚拟语气，as引导时间。",
+      "listening": "抓住observatory can detect，再听which后面如何联系冥王星大气。"
+    },
+    {
+      "index": 35,
+      "start": 404.95,
+      "end": 411.71,
+      "text": "The researchers just have to wait and see if the light from the telescope validates their bright idea.",
+      "zh": "研究者们只需等待，看看来自望远镜的光是否能验证他们这个聪明的想法。",
+      "phrase": "validates",
+      "meaning": "验证，证实",
+      "grammar": "wait and see if是固定表达，if引导宾语从句；their bright idea指前面模型假说。",
+      "listening": "听wait and see if，跟住validates their bright idea。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 19,
+      "prompt": "What was one of the more bizarre findings about Pluto's atmosphere?",
+      "answer": "B",
+      "listen": "注意雾霾和温度分别与什么比较，温度数字表达什么含义。",
+      "evidence": [
+        20
+      ],
+      "clip": [
+        243.36,
+        275.75
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "It resembles that of Earth in many inconceivable ways.",
+          "zh": "与地球大气出奇相似",
+          "reason": "本题问的是冥王星大气发现，原文没有说它与地球大气相似；后文提到地球只是作对比，并非相似性。",
+          "tag": "原文未提",
+          "refs": []
+        },
+        {
+          "key": "B",
+          "text": "It has a haze much thicker than previously believed.",
+          "zh": "雾霾比原以为的厚",
+          "reason": "原文说雾霾比先前设想的浓厚得多，与 B 同义。",
+          "tag": "同义改写",
+          "refs": [
+            20
+          ]
+        },
+        {
+          "key": "C",
+          "text": "It is 333.4°F cooler than earlier estimates.",
+          "zh": "比预估温度低333.4°F",
+          "reason": "topping out at 给出的是最高温度数值，不能读成比原估值低了这么多度。",
+          "tag": "偷换概念",
+          "refs": [
+            21
+          ]
+        },
+        {
+          "key": "D",
+          "text": "It is far beyond any quick measurements.",
+          "zh": "难以快速测量",
+          "reason": "飞船已经 made some quick measurements，D 的说法与这句相反。",
+          "tag": "反向干扰",
+          "refs": [
+            19
+          ]
+        }
+      ],
+      "promptZh": "关于冥王星大气，更奇怪的发现之一是什么？",
+      "marks": [
+        {
+          "index": 20,
+          "role": "answer",
+          "option": "B",
+          "quote": "much thicker than previously thought",
+          "reason": "直接对应正确选项的 much thicker than previously believed。"
+        },
+        {
+          "index": 21,
+          "role": "trap",
+          "option": "C",
+          "quote": "topping out at −333.4°F",
+          "reason": "这是最高温度值，不是温度差值。"
+        },
+        {
+          "index": 19,
+          "role": "trap",
+          "option": "D",
+          "quote": "made some quick measurements",
+          "reason": "快速测量已完成，与 D 的难以快速测量相反。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问关于冥王星大气更奇怪的发现。先抓住 bizarre findings 定位，听到 haze 和 much thicker than previously thought，就能对应 B。注意后面 also 引出温度，说的是 atmosphere much cooler，topping out at −333.4°F 是最高温度，不是“低了多少度”，所以不能选 C。快速测量已经完成，D 与之相反。",
+          "refs": [
+            19,
+            20,
+            21
+          ]
+        }
+      ],
+      "strategy": "题干中的 more bizarre 对应原文 one of the more bizarre things，定位到发现内容。听清 haze 的比较对象和程度，再区分温度数字的含义。",
+      "pairs": [
+        {
+          "phrase": "haze in Pluto's atmosphere",
+          "equivalent": "It has a haze",
+          "note": "选项用 It 指代冥王星大气。",
+          "index": 20
+        },
+        {
+          "phrase": "much thicker than previously thought",
+          "equivalent": "much thicker than previously believed",
+          "note": "previously thought 与 believed 同义。",
+          "index": 20
+        }
+      ]
+    },
+    {
+      "number": 20,
+      "prompt": "What is said to determine the overall temperature on Earth?",
+      "answer": "B",
+      "listen": "注意区分地球与冥王星，以及哪些只是暂时现象，哪些主导整体温度。",
+      "evidence": [
+        25
+      ],
+      "clip": [
+        298.62,
+        320.85
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "The accumulation of solid particles in the air.",
+          "zh": "空气中固体颗粒聚集",
+          "reason": "悬浮颗粒解释地球偶尔出现的朦胧天空，不是整体温度的主导因素。",
+          "tag": "以偏概全",
+          "refs": [
+            24
+          ]
+        },
+        {
+          "key": "B",
+          "text": "The distribution of gases in its atmosphere.",
+          "zh": "大气中气体的分布",
+          "reason": "原文明确说地球整体温度由大气中气体分布主导。",
+          "tag": "原词复现",
+          "refs": [
+            25
+          ]
+        },
+        {
+          "key": "C",
+          "text": "The clouds of particles reflecting sun rays.",
+          "zh": "颗粒云反射阳光",
+          "reason": "火山喷发后的颗粒云确实反射阳光，但后面说明这一过程并不主导整个地球。",
+          "tag": "以偏概全",
+          "refs": [
+            27,
+            29
+          ]
+        },
+        {
+          "key": "D",
+          "text": "The aggravated effects of climate change.",
+          "zh": "气候变化影响加剧",
+          "reason": "原文说的是缓解气候变化影响，D 将方向反转。",
+          "tag": "反向干扰",
+          "refs": [
+            28
+          ]
+        }
+      ],
+      "promptZh": "什么决定了地球的整体温度？",
+      "marks": [
+        {
+          "index": 25,
+          "role": "answer",
+          "option": "B",
+          "quote": "distribution of gases in our atmosphere",
+          "reason": "直接对应正确答案的大气气体分布。"
+        },
+        {
+          "index": 24,
+          "role": "trap",
+          "option": "A",
+          "quote": "solid particles get suspended in the air",
+          "reason": "这解释地球偶尔有雾霾，不是温度主导因素。"
+        },
+        {
+          "index": 27,
+          "role": "trap",
+          "option": "C",
+          "quote": "clouds of particles that reflect the Sun's rays",
+          "reason": "火山颗粒云反射阳光只是暂时现象，不主导地球温度。"
+        },
+        {
+          "index": 28,
+          "role": "trap",
+          "option": "D",
+          "quote": "alleviate the effects of climate change",
+          "reason": "原文是缓解气候变化影响，D 加剧方向相反。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问地球整体温度由什么决定。听到 But on Earth 先定位地球，接着 overall temperature of the planet is dominated by，后面 the distribution of gases in our atmosphere 就是答案，选 B。前面听到 solid particles get suspended 只解释地球偶尔有雾霾，不是整体温度主导；火山颗粒反射阳光也只是暂时现象，后面 But our planet isn't dominated by that process 再次排除。",
+          "refs": [
+            24,
+            25,
+            27,
+            29
+          ]
+        }
+      ],
+      "strategy": "定位 Earth 和 overall temperature，句25明确由气体分布主导。其他选项来自周围句，但都不是地球整体温度的主导因素。",
+      "pairs": [
+        {
+          "phrase": "overall temperature of the planet",
+          "equivalent": "overall temperature on Earth",
+          "note": "原文 of the planet 即指地球。",
+          "index": 25
+        },
+        {
+          "phrase": "is dominated by",
+          "equivalent": "determine",
+          "note": "dominated by 与 determine 同义表达。",
+          "index": 25
+        },
+        {
+          "phrase": "distribution of gases in our atmosphere",
+          "equivalent": "distribution of gases in its atmosphere",
+          "note": "原文 our 对应选项 its，均指地球大气。",
+          "index": 25
+        }
+      ]
+    },
+    {
+      "number": 21,
+      "prompt": "What does the speaker say the researchers have to wait and see?",
+      "answer": "D",
+      "listen": "听清研究者等待的结果是什么，以及望远镜能提供什么证据。",
+      "evidence": [
+        35
+      ],
+      "clip": [
+        394.3,
+        411.73
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "If spectrums of light can be better detected by telescope.",
+          "zh": "望远镜能否更好地检测光谱",
+          "reason": "原文 can detect 交代已有能力，没有比较检测能力是否变强。",
+          "tag": "无中生有",
+          "refs": [
+            34
+          ]
+        },
+        {
+          "key": "B",
+          "text": "If Pluto's hazy atmosphere can be more easily observed.",
+          "zh": "大气是否更易观测",
+          "reason": "讲话人没有比较冥王星大气观测起来是否更容易。",
+          "tag": "无中生有",
+          "refs": [
+            34
+          ]
+        },
+        {
+          "key": "C",
+          "text": "If Pluto's hazy atmosphere scatters strong sunlight.",
+          "zh": "雾霾是否散射强烈阳光",
+          "reason": "散射是模型内容，strong sunlight 这一强度要求没有出现。",
+          "tag": "偷换概念",
+          "refs": [
+            34
+          ]
+        },
+        {
+          "key": "D",
+          "text": "If the light from the telescope confirms their idea.",
+          "zh": "观测到的光能否证实假说",
+          "reason": "研究者想知道观测证据能否验证自己的解释。",
+          "tag": "同义改写",
+          "refs": [
+            34,
+            35
+          ]
+        }
+      ],
+      "promptZh": "说话人说研究者们需要等待并观察什么？",
+      "marks": [
+        {
+          "index": 35,
+          "role": "answer",
+          "option": "D",
+          "quote": "the light from the telescope validates their bright idea",
+          "reason": "直接说明等待的是光能否验证他们的想法。"
+        },
+        {
+          "index": 34,
+          "role": "trap",
+          "option": "A",
+          "quote": "can detect different spectrums of light",
+          "reason": "表示已有能力，不是等待更好检测。"
+        },
+        {
+          "index": 34,
+          "role": "trap",
+          "option": "B",
+          "quote": "the hazy Plutonian atmosphere would be positively glowing with",
+          "reason": "原文没有比较观测是否更容易。"
+        },
+        {
+          "index": 34,
+          "role": "trap",
+          "option": "C",
+          "quote": "scattered sunlight",
+          "reason": "原文只提到散射阳光，没有 strong 强度。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问研究者等待看到什么。结尾听到 The researchers just have to wait and see，重点在 if the light from the telescope validates their bright idea，即望远镜的光能否证实他们的想法，选 D。前面听到 observatory can detect different spectrums of light，说明望远镜已经具备探测能力，A 的“更好检测”和 B 的“更容易观测”都不是研究者等待的内容；原文只说 as it scattered sunlight，没有说 strong sunlight，C 不成立。",
+          "refs": [
+            34,
+            35
+          ]
+        }
+      ],
+      "strategy": "定位 wait and see，句35明确等待望远镜光验证想法。句34提供望远镜能探测不同光谱的背景，但验证才是关键。",
+      "pairs": [
+        {
+          "phrase": "wait and see",
+          "equivalent": "wait and see",
+          "note": "原词复现。",
+          "index": 35
+        },
+        {
+          "phrase": "the light from the telescope",
+          "equivalent": "the light from the telescope",
+          "note": "原词复现，指望远镜观测到的光。",
+          "index": 35
+        },
+        {
+          "phrase": "validates their bright idea",
+          "equivalent": "confirms their idea",
+          "note": "validates 与 confirms 同义，bright idea 指他们的假说。",
+          "index": 35
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "这篇讲座从新视野号飞掠冥王星的两个意外发现讲起：大气雾霾比预期厚，温度比预期低。接着介绍发表在《自然》的计算机模型，提出高层雾霾中的微小液滴散射阳光，阻止热量到达行星表面，把两项观察联系起来。然后对比地球：地球温度主要由大气中气体分布主导，雾霾反射阳光只是偶尔现象，而在冥王星上雾霾可能影响更大。最后强调目前只是推测，研究者期待詹姆斯·韦伯太空望远镜发射后，通过观测光来验证这个想法。全文按照“发现—解释—对比—验证”展开。",
+      "refs": [
+        20,
+        21,
+        22,
+        23,
+        25,
+        26,
+        29,
+        31,
+        33,
+        34,
+        35
+      ]
+    }
+  ]
+}

@@ -1,0 +1,494 @@
+{
+  "edition": "2025 年 12 月四级 · 第 1 套",
+  "sectionName": "Section A · News Report 3",
+  "titleEn": "Chocolate Rabbit Copyright Dispute",
+  "titleZh": "巧克力兔子版权纠纷",
+  "summary": "德国超市在与瑞士巧克力制造商的官司中败诉，瑞士最高法院下令销毁其仿制巧克力兔子。法院建议巧克力不必浪费，可以融化后用于其他产品。法院认定尽管两款兔子有细微差别，包装和外观仍可能让消费者混淆。",
+  "structure": [
+    {
+      "label": "事件起因与主张",
+      "detail": "德国超市败诉，瑞士公司主张金箔包装兔子受版权保护",
+      "start": 17,
+      "end": 18
+    },
+    {
+      "label": "最高法院裁决",
+      "detail": "推翻商业法院原判，下令销毁仿制兔，但建议融化巧克力再利用",
+      "start": 19,
+      "end": 21
+    },
+    {
+      "label": "判决理由",
+      "detail": "产品虽有差异但包装相似，仍可能使消费者混淆",
+      "start": 22,
+      "end": 24
+    },
+    {
+      "label": "公司过往诉讼",
+      "detail": "巧克力公司此前也曾为保护同款产品打官司，金色包装色调已受保护",
+      "start": 25,
+      "end": 26
+    }
+  ],
+  "difficulty": "本篇涉及多方主体和两个层级法院，容易混淆谁下令、谁败诉。听时先抓住德国超市接收命令和瑞士公司的主张，再注意最高法院推翻商业法院原判。后半段注意 but suggested 后的建议和 even though 后的原因，避免把包装相似误当成处理对象。",
+  "id": "cet4y202512-t1s1-q5-7",
+  "groupId": "cet4y202512-t1-p1-q1-7",
+  "section": "t1s1",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/cet4-2025-12-1.json",
+  "title": "News Report 3 · Questions 5–7",
+  "audio": "cet4y202512/audio/cet4y202512-t1-p1.mp3",
+  "passageAudio": {
+    "start": 212.43,
+    "end": 356.44
+  },
+  "sentences": [
+    {
+      "index": 17,
+      "start": 214.24,
+      "end": 222.54,
+      "text": "A German supermarket has been ordered to destroy its chocolate rabbits after it lost a court battle with a Swiss chocolate manufacturer.",
+      "zh": "一家德国超市在与一家瑞士巧克力制造商的官司败诉后，被勒令销毁其巧克力兔子。",
+      "phrase": "be ordered to do",
+      "meaning": "被命令做某事",
+      "grammar": "主句交代德国超市被命令销毁兔子，after引导时间状语从句说明原因，lost a court battle 是败诉。",
+      "listening": "先抓住 German supermarket 和 ordered to destroy，再听 after 后败诉对象。"
+    },
+    {
+      "index": 18,
+      "start": 222.54,
+      "end": 232.68,
+      "text": "The Swiss firm had argued its gold-wrapped chocolate rabbit deserved copyright protection from a similar product sold by the budget supermarket.",
+      "zh": "瑞士公司此前主张，其金箔包装的巧克力兔子应当受到版权保护，以免遭廉价超市销售的类似产品侵权。",
+      "phrase": "deserve copyright protection",
+      "meaning": "应受版权保护",
+      "grammar": "had argued 用过去完成时表示先于裁决的主张。deserved 前省略了 that。from a similar product 说明保护免遭类似产品影响。",
+      "listening": "听清主语 The Swiss firm 和 argued，再抓住 gold-wrapped 和 copyright protection。"
+    },
+    {
+      "index": 19,
+      "start": 234.24,
+      "end": 242.6,
+      "text": "Switzerland's highest court agreed and overturned a ruling last year by the country's commercial court that had sided with the supermarket.",
+      "zh": "瑞士最高法院同意这一主张，并推翻了这个国家商事法院去年做出的、曾站在超市一边的裁决。",
+      "phrase": "overturn a ruling",
+      "meaning": "推翻裁决",
+      "grammar": "主干 highest court agreed and overturned a ruling。last year by the country's commercial court 说明原裁决来自商事法院，that had sided with the supermarket 修饰 ruling。",
+      "listening": "听到 highest court 和 overturned，明确最高法院推翻了下级法院原判。"
+    },
+    {
+      "index": 20,
+      "start": 243.26,
+      "end": 250.28,
+      "text": "It ordered that all the imitation rabbits be destroyed, but suggested the chocolate needn't be wasted.",
+      "zh": "法院下令销毁所有仿制兔子，但表示巧克力不必浪费。",
+      "phrase": "imitation rabbits",
+      "meaning": "仿制兔子",
+      "grammar": "It 指代最高法院。ordered that... 从句用了虚拟语气 be destroyed。but 引出转折后的建议。",
+      "listening": "先抓 ordered，再听 but suggested，区分命令与建议。"
+    },
+    {
+      "index": 21,
+      "start": 250.84,
+      "end": 253.08,
+      "text": "It could be melted for use in other products.",
+      "zh": "它可以被融化后用于其他产品。",
+      "phrase": "be melted for use",
+      "meaning": "被融化以供使用",
+      "grammar": "It 指上文的巧克力，could be melted 表示可能性建议。for use 说明用途。",
+      "listening": "听到 melted 和 for use，确认巧克力可再利用。"
+    },
+    {
+      "index": 22,
+      "start": 253.98,
+      "end": 261.3,
+      "text": "It said even though there are some differences between the two products, there was still the possibility of confusion for consumers.",
+      "zh": "法院表示，尽管两种产品之间存在一些差异，消费者仍有可能产生混淆。",
+      "phrase": "the possibility of confusion",
+      "meaning": "混淆的可能性",
+      "grammar": "even though 引导让步状语从句，主句 there was still the possibility... 强调仍可能混淆。",
+      "listening": "听到 even though 后先听差异，再抓住主句 the possibility of confusion。"
+    },
+    {
+      "index": 23,
+      "start": 262.64,
+      "end": 269.86,
+      "text": "The Swiss manufacturer's rabbit has a red bow and bell, while the German supermarket's has a green bow and bell.",
+      "zh": "瑞士制造商的兔子配红色蝴蝶结和铃铛，而德国超市的兔子则是绿色蝴蝶结和铃铛。",
+      "phrase": "bow and bell",
+      "meaning": "蝴蝶结和铃铛",
+      "grammar": "while 对比两者的不同颜色：red 与 green。",
+      "listening": "抓住 red 和 green，区分两边的颜色差异。"
+    },
+    {
+      "index": 24,
+      "start": 272.6,
+      "end": 275.08,
+      "text": "The colour of the wrapper is similar, as are the illustrations of the features.",
+      "zh": "包装颜色相似，特征图案也很相像。",
+      "phrase": "as are",
+      "meaning": "……也一样",
+      "grammar": "as are 是倒装结构，表示 illustrations 也同样 similar。",
+      "listening": "听到 similar 后，注意 as are 引出的另一项相似之处。"
+    },
+    {
+      "index": 25,
+      "start": 276.08,
+      "end": 280.66,
+      "text": "The chocolate company has been to court before to protect its popular chocolate treat.",
+      "zh": "这家巧克力公司此前也曾为保护其广受欢迎的巧克力产品而诉诸法庭。",
+      "phrase": "has been to court",
+      "meaning": "上过法庭、打过官司",
+      "grammar": "has been to court 是现在完成时，before 强调此前就有类似诉讼。to protect 说明目的。",
+      "listening": "听到 has been to court before，说明这不是第一次维权。"
+    },
+    {
+      "index": 26,
+      "start": 281.5,
+      "end": 287.42,
+      "text": "Last year, a German federal court said the shade of the gold wrapping was also protected.",
+      "zh": "去年，德国一家联邦法院曾表示，金色包装的色调也受到保护。",
+      "phrase": "the shade of",
+      "meaning": "色调、深浅",
+      "grammar": "时间状语 Last year 放在句首；主语 a German federal court；宾语从句说明保护的具体方面。",
+      "listening": "抓住 German federal court 和 gold wrapping，听清是什么受到保护。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 5,
+      "prompt": "What has the German supermarket been ordered to do?",
+      "answer": "A",
+      "listen": "先抓住被命令的主体和动作，别把包装相似当成处理对象。",
+      "evidence": [
+        17
+      ],
+      "clip": [
+        214.17,
+        222.64
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Destroy its imitation chocolate rabbits.",
+          "zh": "销毁其仿制巧克力兔子。",
+          "reason": "第一句 ordered to destroy its chocolate rabbits 直接对应；后续也提到 all the imitation rabbits be destroyed，证实命令的是仿制兔。",
+          "tag": "原词复现",
+          "refs": [
+            17,
+            20
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Change the wrapping of its commodities.",
+          "zh": "更改其商品的包装。",
+          "reason": "原文只说包装颜色相似，法院命令销毁仿制兔，没有要求更换包装。",
+          "tag": "张冠李戴",
+          "refs": [
+            24
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Compensate for the Swiss manufacturer's loss.",
+          "zh": "赔偿瑞士制造商的损失。",
+          "reason": "原文只提到销毁产品，未提及任何赔偿损失。",
+          "tag": "原文未提",
+          "refs": []
+        },
+        {
+          "key": "D",
+          "text": "Defend itself in the country's commercial court.",
+          "zh": "在该国商事法院为自己辩护。",
+          "reason": "商业法院审理是此前的诉讼阶段，题干问的是最高法院裁决后超市应执行的义务。",
+          "tag": "阶段混淆",
+          "refs": [
+            19
+          ]
+        }
+      ],
+      "promptZh": "德国超市被命令做什么？",
+      "marks": [
+        {
+          "index": 17,
+          "role": "answer",
+          "option": "A",
+          "quote": "ordered to destroy its chocolate rabbits",
+          "reason": "直接对应销毁巧克力兔子的命令。"
+        },
+        {
+          "index": 20,
+          "role": "support",
+          "option": "A",
+          "quote": "all the imitation rabbits be destroyed",
+          "reason": "进一步明确命令对象是所有仿制兔。"
+        },
+        {
+          "index": 24,
+          "role": "trap",
+          "option": "B",
+          "quote": "The colour of the wrapper is similar",
+          "reason": "包装相似只是案由，法院命令的不是改包装而是销毁。"
+        },
+        {
+          "index": 19,
+          "role": "trap",
+          "option": "D",
+          "quote": "the country's commercial court",
+          "reason": "商业法院是先前裁定机构，题干问的是最高法院命令后的义务。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问德国超市被命令做什么。开头就听到 A German supermarket 和 has been ordered，直接跟出 destroy its chocolate rabbits，动作和对象都对应 A。听到 lost a court battle 是背景，不要因此分心。后面又提到 all the imitation rabbits be destroyed，进一步确认命令对象。看到 B 的 packaging 会想到包装相似，但原文说的是销毁成品，不是改包装。",
+          "refs": [
+            17,
+            20,
+            24
+          ]
+        }
+      ],
+      "strategy": "题干问德国超市被责令采取的措施。开头第一句直接给出答案：德国超市败诉后，法院命其销毁巧克力兔子。注意动作是 destroy，对象是 chocolate rabbits，而不是包装或赔偿。",
+      "pairs": [
+        {
+          "phrase": "ordered to destroy",
+          "equivalent": "Destroy",
+          "note": "命令动作对应",
+          "index": 17
+        },
+        {
+          "phrase": "its chocolate rabbits",
+          "equivalent": "its imitation chocolate rabbits",
+          "note": "选项补充了 imitation，指仿制品",
+          "index": 17
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "prompt": "What did Switzerland's highest court suggest about the chocolate in question?",
+      "answer": "D",
+      "listen": "先听清命令之后是否出现转折，再抓巧克力可以怎样处理。",
+      "evidence": [
+        21
+      ],
+      "clip": [
+        234.17,
+        253.18
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "It could be rewrapped and sold by the budget supermarket.",
+          "zh": "它可以被重新包装并由廉价超市出售。",
+          "reason": "原文只提到融化后用于其他产品，没有重新包装后出售。",
+          "tag": "无中生有",
+          "refs": [
+            20,
+            21
+          ]
+        },
+        {
+          "key": "B",
+          "text": "It could be reshaped into animals other than rabbits.",
+          "zh": "它可以被重新塑造成兔子以外的动物。",
+          "reason": "原文只说用于其他产品，未指定重新塑造成其他动物。",
+          "tag": "过度推断",
+          "refs": [
+            21
+          ]
+        },
+        {
+          "key": "C",
+          "text": "It could be resold cheaper to avoid waste.",
+          "zh": "它可以以更低价格转售以避免浪费。",
+          "reason": "避免浪费的方式是融化再利用，而不是降价转售。",
+          "tag": "偷换概念",
+          "refs": [
+            20,
+            21
+          ]
+        },
+        {
+          "key": "D",
+          "text": "It could be reused in other products.",
+          "zh": "它可以在其他产品中重新使用。",
+          "reason": "原文 could be melted for use in other products 与选项同义，融化后用于其他产品就是再利用。",
+          "tag": "同义改写",
+          "refs": [
+            21
+          ]
+        }
+      ],
+      "promptZh": "瑞士最高法院对涉事巧克力提出了什么建议？",
+      "marks": [
+        {
+          "index": 21,
+          "role": "answer",
+          "option": "D",
+          "quote": "could be melted",
+          "reason": "融化后仍可利用"
+        },
+        {
+          "index": 21,
+          "role": "answer",
+          "option": "D",
+          "quote": "for use in other products",
+          "reason": "对应在其他产品中再使用"
+        },
+        {
+          "index": 20,
+          "role": "trap",
+          "option": "A",
+          "quote": "the chocolate needn't be wasted",
+          "reason": "只说不浪费，未提重新包装出售"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问瑞士最高法院建议如何处理这些巧克力。先听到 It ordered 是命令销毁仿制兔，接着 but suggested 表示建议，说巧克力不必浪费。继续听下一句 It could be melted for use in other products，融化后用于其他产品，对应 D 的 reused。A 说重新包装出售、C 说降价转售，原文都没提；B 说做成其他动物，原文只说其他产品。",
+          "refs": [
+            20,
+            21
+          ]
+        }
+      ],
+      "strategy": "题干问最高法院的 suggestion。定位到 but suggested 后的内容：巧克力不必浪费，可以融化后用于其他产品。注意问的是对巧克力原料的建议，不是对兔子成品的命令。",
+      "pairs": [
+        {
+          "phrase": "could be melted",
+          "equivalent": "could be reused",
+          "note": "融化后可重新利用",
+          "index": 21
+        },
+        {
+          "phrase": "for use in other products",
+          "equivalent": "in other products",
+          "note": "用于其他产品即再使用",
+          "index": 21
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "prompt": "Why did Switzerland's highest court overturn the commercial court's ruling?",
+      "answer": "D",
+      "listen": "先听到最高法院承认两件商品有差异，再听它担心什么。",
+      "evidence": [
+        22
+      ],
+      "clip": [
+        250.77,
+        261.4
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "To be fair to the German supermarkets.",
+          "zh": "为了对德国超市公平。",
+          "reason": "最高法院推翻裁决意味着德国超市败诉，不能说是为了对超市公平。",
+          "tag": "与事实相反",
+          "refs": [
+            19
+          ]
+        },
+        {
+          "key": "B",
+          "text": "To protect chocolate retailers' interests.",
+          "zh": "为了保护巧克力零售商的利益。",
+          "reason": "原文说的是消费者可能混淆，没有提零售商利益。",
+          "tag": "主体偷换",
+          "refs": [
+            22
+          ]
+        },
+        {
+          "key": "C",
+          "text": "To boost the growth of the chocolate industry.",
+          "zh": "为了促进巧克力行业的增长。",
+          "reason": "原文没有涉及行业增长。",
+          "tag": "原文未提",
+          "refs": []
+        },
+        {
+          "key": "D",
+          "text": "To prevent consumers' possible confusion.",
+          "zh": "为了防止消费者可能产生的混淆。",
+          "reason": "原文 possibility of confusion for consumers 直接对应，最高法院正是基于这一点推翻原判。",
+          "tag": "原词复现",
+          "refs": [
+            22
+          ]
+        }
+      ],
+      "promptZh": "瑞士最高法院为什么推翻商业法院的裁决？",
+      "marks": [
+        {
+          "index": 22,
+          "role": "answer",
+          "option": "D",
+          "quote": "the possibility of confusion",
+          "reason": "对应消费者混淆的可能性"
+        },
+        {
+          "index": 22,
+          "role": "trap",
+          "option": "B",
+          "quote": "consumers",
+          "reason": "原文说的是消费者，选项替换成零售商"
+        },
+        {
+          "index": 19,
+          "role": "trap",
+          "option": "A",
+          "quote": "had sided with the supermarket",
+          "reason": "商业法院曾支持超市，最高法院推翻并非为超市公平"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "问最高法院为何推翻商业法院的裁决。听到 It said 后，先出现 even though there are some differences between the two products，表示承认产品有差异；但紧接着 there was still the possibility of confusion for consumers，仍有消费者混淆的可能。这就是推翻原判的原因，对应 D。A 说为了对超市公平，方向相反；B 把 consumers 偷换成 retailers。",
+          "refs": [
+            19,
+            22
+          ]
+        }
+      ],
+      "strategy": "题干问推翻裁决的原因。定位到 It said 后，even though 引出差异，但主句强调仍存在消费者混淆的可能性，这就是依据。注意原因不是零售商利益或行业增长。",
+      "pairs": [
+        {
+          "phrase": "the possibility of confusion",
+          "equivalent": "possible confusion",
+          "note": "对应混淆可能性，前者名词短语，后者形容词+名词",
+          "index": 22
+        },
+        {
+          "phrase": "for consumers",
+          "equivalent": "consumers'",
+          "note": "消费者所有格形式",
+          "index": 22
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "这篇新闻讲巧克力兔子版权纠纷。德国超市败诉后，瑞士法院下令销毁其仿制兔子。事件起因是瑞士公司认为德国超市的同类产品侵犯了其金箔包装兔子的版权。最高法院推翻了此前商业法院支持超市的裁决，但表示巧克力不必浪费，可以融化后用于其他产品。法院承认产品虽有些差异，但包装等相似，仍可能让消费者混淆。公司此前也曾为保护这款人气产品打过官司。",
+      "refs": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        24,
+        25,
+        26
+      ]
+    }
+  ]
+}

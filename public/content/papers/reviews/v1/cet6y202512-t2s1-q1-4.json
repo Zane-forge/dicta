@@ -1,0 +1,961 @@
+{
+  "edition": "2025 年 12 月六级 · 第 2 套",
+  "sectionName": "Section A · Conversation 1",
+  "titleEn": "Discussing the University Canteen",
+  "titleZh": "讨论大学食堂",
+  "summary": "两人从食堂的见面功能聊到食物和价格。女生觉得总体价格合适，但承认甜点偏贵；男生起初说价格离谱，后来做出让步。随后他们聊到炒蛋、出餐速度、良好的环境和几年前的翻新，认为食堂是个多功能空间。",
+  "structure": [
+    {
+      "label": "开头：见面点与食物遗憾",
+      "detail": "称赞食堂适合师生见面，但提及食物不尽人意",
+      "start": 0,
+      "end": 3
+    },
+    {
+      "label": "价格争论",
+      "detail": "男生抱怨价格离谱，女生认为价格合适并用午餐人多反驳",
+      "start": 4,
+      "end": 10
+    },
+    {
+      "label": "甜点价格与个人习惯",
+      "detail": "男生举例甜点贵，女生承认但不感兴趣",
+      "start": 11,
+      "end": 17
+    },
+    {
+      "label": "炒蛋与出餐速度",
+      "detail": "女生喜欢炒蛋，两人称赞出餐快和厨房员工",
+      "start": 18,
+      "end": 25
+    },
+    {
+      "label": "环境与翻新",
+      "detail": "称赞建筑、玻璃窗，提到几年前的大规模翻新和花费",
+      "start": 26,
+      "end": 33
+    },
+    {
+      "label": "多功能空间",
+      "detail": "食堂既适合吃饭、放松，也适合工作和小组活动",
+      "start": 34,
+      "end": 38
+    }
+  ],
+  "difficulty": "对话话题跳跃，评价对象多，需要区分两人对总体价格和甜点的不同看法；注意 a pretty penny、brisk pace 等表达，以及 one of the best things 后的真正宾语。",
+  "id": "cet6y202512-t2s1-q1-4",
+  "groupId": "cet6y202512-t2-p1-q1-8",
+  "section": "t2s1",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/2025-12-2.json",
+  "title": "Conversation 1 · Questions 1–4",
+  "audio": "cet6y202512/audio/cet6y202512-t2-p1.mp3",
+  "passageAudio": {
+    "start": 0,
+    "end": 197.29
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "start": 2.25,
+      "end": 4.75,
+      "text": "I must say, I love our canteen!",
+      "zh": "我得说，我太喜欢我们的食堂了！",
+      "phrase": "I must say",
+      "meaning": "我得说，表示强调语气",
+      "grammar": "I must say 作插入语，主句是 I love our canteen。",
+      "listening": "听到 must say 后，听清后面的情感和对象 canteen。"
+    },
+    {
+      "index": 1,
+      "start": 5.07,
+      "end": 6.55,
+      "text": "It's such a great meeting point!",
+      "zh": "这里真是个绝佳的碰面地点！",
+      "phrase": "meeting point",
+      "meaning": "碰面、聚会的地方",
+      "grammar": "such a 加强语气，修饰名词短语 great meeting point。",
+      "listening": "重点听 meeting point，这是对食堂社交功能的评价。"
+    },
+    {
+      "index": 2,
+      "start": 7.21,
+      "end": 10.11,
+      "text": "Yeah, it really is, both for students and teachers.",
+      "zh": "是啊，确实如此，对学生和老师都一样。",
+      "phrase": "both for ... and ...",
+      "meaning": "对两者都适用",
+      "grammar": "it really is 省略了 a great meeting point，作肯定回应。",
+      "listening": "听 both for 后并列的 students 和 teachers，确认范围。"
+    },
+    {
+      "index": 3,
+      "start": 10.97,
+      "end": 11.83,
+      "text": "Shame about the food.",
+      "zh": "可惜食物不怎么样。",
+      "phrase": "Shame about",
+      "meaning": "对……感到可惜、遗憾",
+      "grammar": "省略句，完整类似 It's a shame about the food。",
+      "listening": "听清 Shame about 后面的 food，说明话题转向对食物的评价。"
+    },
+    {
+      "index": 4,
+      "start": 12.31,
+      "end": 12.99,
+      "text": "What do you mean?",
+      "zh": "你是什么意思？",
+      "phrase": "What do you mean?",
+      "meaning": "询问对方的言下之意",
+      "grammar": "特殊疑问句，询问对方刚说过的话。",
+      "listening": "听到问句语调时，留意下文解释。"
+    },
+    {
+      "index": 5,
+      "start": 13.25,
+      "end": 14.55,
+      "text": "I think the food is fine.",
+      "zh": "我觉得食物挺好的。",
+      "phrase": "I think",
+      "meaning": "表达个人看法",
+      "grammar": "主句 I think 后接宾语从句 the food is fine。",
+      "listening": "听准 fine 的肯定态度，与前面的 shame 形成对照。"
+    },
+    {
+      "index": 6,
+      "start": 15.17,
+      "end": 19.07,
+      "text": "I would say the food is just OK, but the prices are absurd.",
+      "zh": "要我说，食物只是还行，但价格太离谱了。",
+      "phrase": "absurd",
+      "meaning": "荒唐的，不合理的",
+      "grammar": "but 连接两个评价，重点在后面的 prices are absurd。",
+      "listening": "听到 just OK 后转折到 but，重点听 prices 和 absurd。"
+    },
+    {
+      "index": 7,
+      "start": 19.41,
+      "end": 20.03,
+      "text": "Don't you agree?",
+      "zh": "你不同意吗？",
+      "phrase": "Don't you agree?",
+      "meaning": "反问对方，希望得到认同",
+      "grammar": "否定疑问句，实际是寻求对方同意。",
+      "listening": "听出疑问语气，前面观点是 prices are absurd。"
+    },
+    {
+      "index": 8,
+      "start": 19.97,
+      "end": 21.89,
+      "text": "I don't, actually.",
+      "zh": "实际上我不同意。",
+      "phrase": "I don't",
+      "meaning": "表示否定前文观点",
+      "grammar": "省略句，完整为 I don't agree。actually 表示转折或强调真实情况。",
+      "listening": "听到 actually 前面的 I don't，否定对方观点。"
+    },
+    {
+      "index": 9,
+      "start": 22.15,
+      "end": 24.75,
+      "text": "I personally think they're perfectly appropriate.",
+      "zh": "我个人认为这些价格完全合适。",
+      "phrase": "perfectly appropriate",
+      "meaning": "完全合适的",
+      "grammar": "they 指代前面的 prices。personally 强调个人观点。",
+      "listening": "听清 perfectly appropriate 与前面的 absurd 形成对立。"
+    },
+    {
+      "index": 10,
+      "start": 25.55,
+      "end": 28.95,
+      "text": "If it's overpriced, why does it get so frantically busy at lunchtimes?",
+      "zh": "如果它定价过高，为什么午餐时间会那么火爆？",
+      "phrase": "frantically busy",
+      "meaning": "极其拥挤、繁忙",
+      "grammar": "条件句 If it's overpriced 反问 why...，用事实反驳对方。",
+      "listening": "抓 if 和 why，理解用午餐人多反驳价格过高。"
+    },
+    {
+      "index": 11,
+      "start": 30.33,
+      "end": 32.09,
+      "text": "Hmm, you make a good point.",
+      "zh": "嗯，你说得有道理。",
+      "phrase": "make a good point",
+      "meaning": "提出有说服力的观点",
+      "grammar": "主语 you，make a good point 固定表达。",
+      "listening": "听到 make a good point 表示让步。"
+    },
+    {
+      "index": 12,
+      "start": 32.79,
+      "end": 36.33,
+      "text": "I guess a lot of it is good value, maybe even most of it.",
+      "zh": "我想很多饭菜还是物有所值的，也许大部分都是。",
+      "phrase": "good value",
+      "meaning": "性价比高，划算",
+      "grammar": "I guess 引导推测。a lot of it 和 most of it 递进。",
+      "listening": "听 a lot 和 most，注意让步幅度。"
+    },
+    {
+      "index": 13,
+      "start": 36.83,
+      "end": 42.13,
+      "text": "However, don't you think 6 bucks for a slice of apple crumble is beyond most students' budgets?",
+      "zh": "不过，你不觉得6美元一片苹果酥对大多数学生来说太贵了吗？",
+      "phrase": "beyond someone's budget",
+      "meaning": "超出某人的预算",
+      "grammar": "However 转折引出反例。don't you think 后接宾语从句，is beyond most students' budgets。",
+      "listening": "听到 However 后，注意例子中的价格和 beyond budgets。"
+    },
+    {
+      "index": 14,
+      "start": 43.05,
+      "end": 45.13,
+      "text": "Um, yes, desserts are overpriced.",
+      "zh": "嗯，是的，甜点是定价过高了。",
+      "phrase": "overpriced",
+      "meaning": "定价过高的",
+      "grammar": "主语 desserts，are overpriced 直接评价。",
+      "listening": "先听 yes 表示认同，再听 desserts，注意女生只承认甜点贵。"
+    },
+    {
+      "index": 15,
+      "start": 45.53,
+      "end": 46.27,
+      "text": "I'll give you that.",
+      "zh": "这一点我同意你。",
+      "phrase": "give you that",
+      "meaning": "承认对方这一点说得对",
+      "grammar": "口语表达，表示部分让步。",
+      "listening": "听到 I'll give you that，表示有限度地同意。"
+    },
+    {
+      "index": 16,
+      "start": 46.85,
+      "end": 50.29,
+      "text": "To be honest, I've forgotten about those, as I never eat them.",
+      "zh": "说实话，我都忘了那些甜点了，因为我从来不吃。",
+      "phrase": "To be honest",
+      "meaning": "说实话，表示坦白",
+      "grammar": "as 引导原因状语从句，解释忘记的原因。",
+      "listening": "注意 as 后的 never eat them，这是她不吃甜点的线索。"
+    },
+    {
+      "index": 17,
+      "start": 50.65,
+      "end": 54.69,
+      "text": "I never really crave sweet things or any fancy delicacies.",
+      "zh": "我从来不怎么想吃甜食或任何花哨的美味。",
+      "phrase": "crave",
+      "meaning": "渴望，非常想吃",
+      "grammar": "never really 表否定，crave 的宾语是 sweet things or any fancy delicacies。",
+      "listening": "听清 never really crave 后的对象，对应甜点。"
+    },
+    {
+      "index": 18,
+      "start": 55.93,
+      "end": 58.57,
+      "text": "What I always go for is their scrambled eggs.",
+      "zh": "我总去吃的就是他们的炒蛋。",
+      "phrase": "go for",
+      "meaning": "选择，喜欢",
+      "grammar": "What 引导主语从句，is 后是表语 their scrambled eggs。",
+      "listening": "听 What 引导的主语从句，重点落在 scrambled eggs。"
+    },
+    {
+      "index": 19,
+      "start": 59.11,
+      "end": 60.79,
+      "text": "They have such a great variety.",
+      "zh": "他们的炒蛋种类非常多。",
+      "phrase": "variety",
+      "meaning": "种类，多样性",
+      "grammar": "such a 强调 variety，主语 they 指代 scrambled eggs 可能指食堂。",
+      "listening": "听 variety 一词，表示炒蛋花样多。"
+    },
+    {
+      "index": 20,
+      "start": 61.55,
+      "end": 63.17,
+      "text": "Yeah, those are good.",
+      "zh": "是的，那些炒蛋很不错。",
+      "phrase": "those",
+      "meaning": "指代前面提到的 scrambled eggs",
+      "grammar": "those 指代复数名词 scrambled eggs，are good 评价。",
+      "listening": "听 those 的指代，确认在夸炒蛋。"
+    },
+    {
+      "index": 21,
+      "start": 63.71,
+      "end": 65.47,
+      "text": "They also come out really fast.",
+      "zh": "它们上菜还特别快。",
+      "phrase": "come out",
+      "meaning": "出餐，端上来",
+      "grammar": "come out 指食物被做好端出，fast 修饰速度。",
+      "listening": "抓 come out really fast，注意 speaking of 炒蛋的速度。"
+    },
+    {
+      "index": 22,
+      "start": 66.07,
+      "end": 70.11,
+      "text": "Actually, that's one of the best things about the canteen — the speed.",
+      "zh": "其实，这是食堂最棒的一点——上菜速度。",
+      "phrase": "one of the best things",
+      "meaning": "最棒的事情之一",
+      "grammar": "破折号后 the speed 解释 that's 指代的内容。",
+      "listening": "听 Actually 后面 that 指代前一句的快，破折号后的 the speed 是重点。"
+    },
+    {
+      "index": 23,
+      "start": 70.61,
+      "end": 78.43,
+      "text": "If I fancy something more substantial than a sandwich, but I don't have much time for lunch, the university canteen is always a good option.",
+      "zh": "如果我想吃点比三明治更实在的东西，但午餐时间又不多，大学食堂总是一个好选择。",
+      "phrase": "fancy",
+      "meaning": "想要，喜欢",
+      "grammar": "If 引导条件句，but 连接两个条件：想要更充实的食物但没时间。主句是 canteen is always a good option。",
+      "listening": "听 If...but... 两个条件，最后听 canteen 是 good option。"
+    },
+    {
+      "index": 24,
+      "start": 80.03,
+      "end": 81.57,
+      "text": "The kitchen staff work at such a brisk pace.",
+      "zh": "厨房员工工作节奏非常快。",
+      "phrase": "brisk pace",
+      "meaning": "轻快的步伐，快速的节奏",
+      "grammar": "work at a brisk pace 描述工作速度。",
+      "listening": "听 brisk pace，确认在夸厨房人员效率。"
+    },
+    {
+      "index": 25,
+      "start": 82.07,
+      "end": 84.27,
+      "text": "They really deserve to be complimented for it.",
+      "zh": "他们真的值得为此受到表扬。",
+      "phrase": "deserve to be complimented",
+      "meaning": "值得被表扬",
+      "grammar": "deserve to do 结构，for it 指代前面工作的快节奏。",
+      "listening": "听 deserve 和 complimented，注意表扬的对象。"
+    },
+    {
+      "index": 26,
+      "start": 84.87,
+      "end": 87.63,
+      "text": "Totally, and it's such a great environment too.",
+      "zh": "完全同意，而且这里的环境也特别棒。",
+      "phrase": "environment",
+      "meaning": "环境",
+      "grammar": "Totally 表示完全同意前面观点。and 连接新的评价 environment。",
+      "listening": "先听 Totally 表示赞同，再听 environment，话题从速度转向环境。"
+    },
+    {
+      "index": 27,
+      "start": 88.05,
+      "end": 89.95,
+      "text": "Like the entire building is beautiful.",
+      "zh": "整栋楼都很漂亮。",
+      "phrase": "entire building",
+      "meaning": "整栋建筑",
+      "grammar": "Like 引出例证，主句是 the entire building is beautiful。",
+      "listening": "听 entire building 和 beautiful，注意建筑外观。"
+    },
+    {
+      "index": 28,
+      "start": 90.57,
+      "end": 91.45,
+      "text": "It is very nice.",
+      "zh": "确实很漂亮。",
+      "phrase": "very nice",
+      "meaning": "非常不错",
+      "grammar": "it 指代前面的 building 或环境，作肯定回应。",
+      "listening": "听 it is 的简略回应，表示认同。"
+    },
+    {
+      "index": 29,
+      "start": 91.85,
+      "end": 94.37,
+      "text": "The massive glass windows make all the difference.",
+      "zh": "巨大的玻璃窗让这里大不一样。",
+      "phrase": "make all the difference",
+      "meaning": "产生重大影响，起关键作用",
+      "grammar": "主语 The massive glass windows，make all the difference 固定表达。",
+      "listening": "听 massive glass windows 和 make all the difference，理解玻璃窗的重要性。"
+    },
+    {
+      "index": 30,
+      "start": 94.85,
+      "end": 95.93,
+      "text": "I think they're so cool.",
+      "zh": "我觉得那些窗户太酷了。",
+      "phrase": "so cool",
+      "meaning": "非常酷",
+      "grammar": "they 指代前面的 glass windows，so cool 评价。",
+      "listening": "听 they 的指代和 so cool 的喜爱之情。"
+    },
+    {
+      "index": 31,
+      "start": 96.55,
+      "end": 99.91,
+      "text": "Apparently, they did a massive renovation a few years ago.",
+      "zh": "据说，几年前他们做了一次大规模翻新。",
+      "phrase": "massive renovation",
+      "meaning": "大规模翻新",
+      "grammar": "Apparently 表示听说的信息。they 指代学校或食堂管理方。",
+      "listening": "听到 Apparently 提示接下来是不确定或传闻的信息，重点听 renovation。"
+    },
+    {
+      "index": 32,
+      "start": 100.09,
+      "end": 101.35,
+      "text": "It cost them a pretty penny.",
+      "zh": "那花了他们一大笔钱。",
+      "phrase": "a pretty penny",
+      "meaning": "一大笔钱",
+      "grammar": "it 指代 renovation，cost them a pretty penny 表示花费高昂。",
+      "listening": "听 a pretty penny，理解花钱多。"
+    },
+    {
+      "index": 33,
+      "start": 101.97,
+      "end": 102.77,
+      "text": "Yeah, I'm not surprised.",
+      "zh": "是啊，我一点也不惊讶。",
+      "phrase": "not surprised",
+      "meaning": "不感到意外",
+      "grammar": "主系表结构，表示对前文花费高的理解。",
+      "listening": "听 not surprised，表示对方认为贵很自然。"
+    },
+    {
+      "index": 34,
+      "start": 103.37,
+      "end": 107.57,
+      "text": "It's a very versatile space, suitable both for eating and relaxing.",
+      "zh": "这是一个非常多功能的场所，既适合吃饭也适合放松。",
+      "phrase": "versatile",
+      "meaning": "多功能的，多用途的",
+      "grammar": "it 指代 canteen。suitable both for...and... 补充说明用途。",
+      "listening": "听 versatile 和 both for eating and relaxing，注意并列对象。"
+    },
+    {
+      "index": 35,
+      "start": 108.11,
+      "end": 108.85,
+      "text": "And for working.",
+      "zh": "还适合工作。",
+      "phrase": "for working",
+      "meaning": "用于工作",
+      "grammar": "省略句，承接上文 suitable，表示还适合工作。",
+      "listening": "听 for working 的补充，是第三项用途。"
+    },
+    {
+      "index": 36,
+      "start": 110.03,
+      "end": 110.77,
+      "text": "You're right, working too.",
+      "zh": "你说得对，也适合工作。",
+      "phrase": "working too",
+      "meaning": "工作也是",
+      "grammar": "too 表示也，同意对方补充的工作用途。",
+      "listening": "听 too，表示同意新增用途。"
+    },
+    {
+      "index": 37,
+      "start": 111.39,
+      "end": 113.41,
+      "text": "I've used my laptop there once or twice.",
+      "zh": "我在那里用过一两次笔记本电脑。",
+      "phrase": "once or twice",
+      "meaning": "一两次，偶尔",
+      "grammar": "现在完成时 have used，there 指食堂，once or twice 表示频率低。",
+      "listening": "听 once or twice，这是个人经历的例子。"
+    },
+    {
+      "index": 38,
+      "start": 113.83,
+      "end": 117.29,
+      "text": "And there's always a group project or meeting going on at the far end.",
+      "zh": "而且远处总是有小组项目或会议在进行。",
+      "phrase": "at the far end",
+      "meaning": "在另一端，远处",
+      "grammar": "there's ... going on 表示正在发生。a group project or meeting 并列。",
+      "listening": "听 at the far end，注意活动发生的位置。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 1,
+      "prompt": "What does the woman say about the food at the canteen?",
+      "answer": "B",
+      "listen": "对话有不同意见。把「谁这么说」和「评价的是总体还是某道点心」一起记。",
+      "evidence": [
+        9
+      ],
+      "clip": [
+        17.56,
+        24.77
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "It is absurdly expensive.",
+          "zh": "饭菜贵得离谱",
+          "reason": "这是男方起初的意见，女生先否定，再说价格合适。",
+          "tag": "主体偷换",
+          "refs": [
+            6,
+            8
+          ]
+        },
+        {
+          "key": "B",
+          "text": "It is appropriately priced.",
+          "zh": "饭菜定价合适",
+          "reason": "女生说价格总体合适，还用午餐时人多作旁证。",
+          "tag": "原文概括",
+          "refs": [
+            9,
+            10
+          ]
+        },
+        {
+          "key": "C",
+          "text": "It brings shame on the university.",
+          "zh": "让大学蒙羞",
+          "reason": "Shame about the food 是口语抱怨，没人说饭菜给学校丢脸。",
+          "tag": "曲解原文",
+          "refs": [
+            3
+          ]
+        },
+        {
+          "key": "D",
+          "text": "It caters to students and teachers.",
+          "zh": "食堂迎合师生的需求",
+          "reason": "开头说食堂适合师生见面，没有说饭菜迎合了两类人的需求。",
+          "tag": "概念偷换",
+          "refs": [
+            2
+          ]
+        }
+      ],
+      "promptZh": "女生对食堂的食物有什么看法？",
+      "marks": [
+        {
+          "index": 6,
+          "role": "trap",
+          "option": "A",
+          "quote": "prices are absurd",
+          "reason": "男生抱怨价格离谱，但女生并不认同。"
+        },
+        {
+          "index": 8,
+          "role": "trap",
+          "option": "A",
+          "quote": "I don't, actually",
+          "reason": "女生直接否定男生价格离谱的看法。"
+        },
+        {
+          "index": 9,
+          "role": "answer",
+          "option": "B",
+          "quote": "perfectly appropriate",
+          "reason": "女生认为价格完全合适，对应 appropriately priced。"
+        },
+        {
+          "index": 10,
+          "role": "support",
+          "option": "B",
+          "quote": "so frantically busy at lunchtimes",
+          "reason": "用午餐时人多反驳价格过高，支持价格合理。"
+        },
+        {
+          "index": 3,
+          "role": "trap",
+          "option": "C",
+          "quote": "Shame about the food",
+          "reason": "口语中的遗憾，不是给学校蒙羞。"
+        },
+        {
+          "index": 2,
+          "role": "trap",
+          "option": "D",
+          "quote": "both for students and teachers",
+          "reason": "说的是食堂适合师生见面，与食物迎合无关。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问女生对食堂食物的看法。开头听到男生抱怨 prices are absurd，女生先说 I don't 否定。接着听到女生说 prices are perfectly appropriate，意思是价格完全合适；她还用午餐时间火爆反问，说明定价并非离谱。所以选 B，A 是男生的观点；D 把 meeting point 误解为饭菜迎合师生；C 是对 Shame about the food 的曲解。",
+          "refs": [
+            2,
+            3,
+            6,
+            8,
+            9,
+            10
+          ]
+        }
+      ],
+      "strategy": "题干问女生对食物的看法，实质是她对价格的评价。先听女生否定男生的价格离谱，再听 prices perfectly appropriate，并用午餐人多佐证。选项中 A 是男生观点，B 正确，C、D 分别曲解 shame 和 meeting point。",
+      "pairs": [
+        {
+          "index": 9,
+          "phrase": "perfectly appropriate",
+          "equivalent": "appropriately priced",
+          "note": "女生认为价格完全合适，与选项同义改写。"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "prompt": "How does the woman feel about the canteen's sweet things or fancy delicacies?",
+      "answer": "A",
+      "listen": "听她先谈价格还是口味，再辨清 fast 指哪一种食物。",
+      "evidence": [
+        17
+      ],
+      "clip": [
+        46.78,
+        54.71
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "They never really appeal to her.",
+          "zh": "甜品很少吸引她",
+          "reason": "never really crave 是「从没特别想吃」，与 never really appeal 对应。",
+          "tag": "同义替换",
+          "refs": [
+            16,
+            17
+          ]
+        },
+        {
+          "key": "B",
+          "text": "They are never actually good value.",
+          "zh": "总是划不来",
+          "reason": "她承认甜点价格偏高，never 扩大了范围，也没有表达她个人为何不吃。",
+          "tag": "过度推断",
+          "refs": [
+            14,
+            17
+          ]
+        },
+        {
+          "key": "C",
+          "text": "They are within students' budgets.",
+          "zh": "学生负担得起",
+          "reason": "男方举出一片苹果酥 6 美元、很多学生负担不起的例子。",
+          "tag": "反向混淆",
+          "refs": [
+            13,
+            14
+          ]
+        },
+        {
+          "key": "D",
+          "text": "They always come at a high speed.",
+          "zh": "上菜一向快",
+          "reason": "上得快说的是炒蛋和食堂服务速度。",
+          "tag": "主体偷换",
+          "refs": [
+            21
+          ]
+        }
+      ],
+      "promptZh": "女生对食堂的甜食或花哨美味有什么感受？",
+      "marks": [
+        {
+          "index": 17,
+          "role": "answer",
+          "option": "A",
+          "quote": "never really crave",
+          "reason": "女生说自己从不想吃甜食，对应 never really appeal。"
+        },
+        {
+          "index": 14,
+          "role": "trap",
+          "option": "B",
+          "quote": "desserts are overpriced",
+          "reason": "她承认甜点定价高，但没有说所有甜点都总不划算。"
+        },
+        {
+          "index": 13,
+          "role": "trap",
+          "option": "C",
+          "quote": "beyond most students' budgets",
+          "reason": "这是男方举的例子，说明甜点超出学生预算，与选项相反。"
+        },
+        {
+          "index": 21,
+          "role": "trap",
+          "option": "D",
+          "quote": "come out really fast",
+          "reason": "上菜快说的是炒蛋，不是甜点。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问女生对甜食或花哨美味的感受。听时先听到女方承认 desserts are overpriced，但后面 To be honest 接着说她 as I never eat them，最后 never really crave sweet things or any fancy delicacies，说明她对这些不感兴趣。选项 A 的 appeal 是 crave 的同义替换。C 是男方说 beyond budgets，D 的 fast 指炒蛋。",
+          "refs": [
+            13,
+            14,
+            16,
+            17,
+            21
+          ]
+        }
+      ],
+      "strategy": "题干是细节感受题，先定位女生谈甜点的段落：男用甜点贵举例，女承认但补充自己从不吃，最后用 never really crave 表明没兴趣。注意 never really 的语气，排除 B 的过度概括。",
+      "pairs": [
+        {
+          "index": 17,
+          "phrase": "never really crave",
+          "equivalent": "never really appeal",
+          "note": "表示从未真正想要，与'不吸引她'同义。"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "prompt": "What does the man say is one of the best things about the canteen?",
+      "answer": "C",
+      "listen": "都是对食堂的评价。听到表扬时，分开记男女两人称赞的是什么。",
+      "evidence": [
+        22
+      ],
+      "clip": [
+        63.64,
+        70.13
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "The food.",
+          "zh": "食物",
+          "reason": "他们喜欢炒蛋，男方把优点明确落在上得快。",
+          "tag": "主体偷换",
+          "refs": [
+            20,
+            21
+          ]
+        },
+        {
+          "key": "B",
+          "text": "The space.",
+          "zh": "空间",
+          "reason": "空间用途多出现在稍后的建筑话题。",
+          "tag": "定位偏差",
+          "refs": [
+            34
+          ]
+        },
+        {
+          "key": "C",
+          "text": "The speed.",
+          "zh": "速度",
+          "reason": "男方直接说速度，并用午休时间不够的情境解释其好处。",
+          "tag": "原词复现",
+          "refs": [
+            21,
+            22,
+            23
+          ]
+        },
+        {
+          "key": "D",
+          "text": "The environment.",
+          "zh": "环境",
+          "reason": "环境好也是正面评价，但与男方说 one of the best things 时的宾语不同。",
+          "tag": "张冠李戴",
+          "refs": [
+            26
+          ]
+        }
+      ],
+      "promptZh": "男方说食堂最棒的一点是什么？",
+      "marks": [
+        {
+          "index": 22,
+          "role": "answer",
+          "option": "C",
+          "quote": "the speed",
+          "reason": "男方明确指出最佳点是速度。"
+        },
+        {
+          "index": 21,
+          "role": "support",
+          "option": "C",
+          "quote": "come out really fast",
+          "reason": "前一句提到上菜快，用 the speed 总结。"
+        },
+        {
+          "index": 20,
+          "role": "trap",
+          "option": "A",
+          "quote": "those are good",
+          "reason": "男方对食物的评价，但最佳点是速度。"
+        },
+        {
+          "index": 34,
+          "role": "trap",
+          "option": "B",
+          "quote": "versatile space",
+          "reason": "空间多功能是后文对建筑的评价，不是此处最佳点。"
+        },
+        {
+          "index": 26,
+          "role": "trap",
+          "option": "D",
+          "quote": "great environment",
+          "reason": "环境评价在此处之后，不是男方说的最佳点。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问男方说食堂最棒的一点是什么。听时定位男方说的 one of the best things，前面他说炒蛋 come out really fast，接着 Actually 总结 that's one of the best things — the speed。所以答案 C。A 是食物本身，D 是环境，B 是空间，都不是男方此处强调的点。",
+          "refs": [
+            20,
+            21,
+            22,
+            26,
+            34
+          ]
+        }
+      ],
+      "strategy": "男方先夸炒蛋上得快，再接 Actually 给出结论句。听破折号后的 the speed 是答案核心。其他选项虽然都是正面评价，但位置或说话对象不同。",
+      "pairs": [
+        {
+          "index": 22,
+          "phrase": "one of the best things",
+          "equivalent": "one of the best things",
+          "note": "题干原词定位。"
+        },
+        {
+          "index": 22,
+          "phrase": "the speed",
+          "equivalent": "The speed",
+          "note": "原词复现。"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "prompt": "What did the canteen undergo a few years ago?",
+      "answer": "D",
+      "listen": "留意建筑介绍从现在的样子转向过去发生的事情时，a few years ago 附近具体用了哪一个词。",
+      "evidence": [
+        31
+      ],
+      "clip": [
+        94.78,
+        99.93
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "A complete refurnishing.",
+          "zh": "全换家具",
+          "reason": "录音没有交代更换全部家具。",
+          "tag": "无中生有",
+          "refs": []
+        },
+        {
+          "key": "B",
+          "text": "A ruinous burning down.",
+          "zh": "遭大火烧毁",
+          "reason": "没有火灾情节。",
+          "tag": "无中生有",
+          "refs": []
+        },
+        {
+          "key": "C",
+          "text": "A substantial expansion.",
+          "zh": "明显扩建",
+          "reason": "只说翻新和花钱，没有说明扩大面积。",
+          "tag": "无中生有",
+          "refs": []
+        },
+        {
+          "key": "D",
+          "text": "A massive renovation.",
+          "zh": "大规模翻新",
+          "reason": "a massive renovation 直接对应 D。",
+          "tag": "原词复现",
+          "refs": [
+            31,
+            32
+          ]
+        }
+      ],
+      "promptZh": "食堂几年前经历了什么？",
+      "marks": [
+        {
+          "index": 31,
+          "role": "answer",
+          "option": "D",
+          "quote": "massive renovation",
+          "reason": "直接对应 D。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问食堂几年前经历了什么。听时定位 a few years ago，前面听到 Apparently，后面紧跟 massive renovation，就是 D 的同词复现。其它选项中的 refurnish、burning、expansion 原文都没有证据。",
+          "refs": [
+            31,
+            32
+          ]
+        }
+      ],
+      "strategy": "细节题靠原词定位。a few years ago 提示时间点，关键名词 massive renovation 与选项 D 完全一致，直接选出答案。",
+      "pairs": [
+        {
+          "index": 31,
+          "phrase": "massive renovation",
+          "equivalent": "A massive renovation",
+          "note": "原词复现。"
+        },
+        {
+          "index": 31,
+          "phrase": "a few years ago",
+          "equivalent": "a few years ago",
+          "note": "题干时间点原词。"
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "这段对话围绕大学食堂展开。两人先夸食堂适合师生碰面，但一方对食物不以为然。随后聚焦价格：男生认为价格离谱，女生说价格完全合适，还用午餐时人满为患反问。男生让步后，用苹果酥举例说甜点太贵，女生只同意甜点贵，但自己从不吃甜食，反而最爱炒蛋。接着两人称赞食堂出餐快，认为速度是最佳优点。最后聊到环境：漂亮建筑、大玻璃窗，以及几年前曾大规模翻新、花了不少钱。他们总结食堂是个多功能空间，可吃饭、放松、工作和小组活动。",
+      "refs": [
+        0,
+        2,
+        3,
+        6,
+        9,
+        10,
+        13,
+        14,
+        17,
+        18,
+        21,
+        22,
+        26,
+        27,
+        29,
+        31,
+        34,
+        35,
+        38
+      ]
+    }
+  ]
+}

@@ -1,0 +1,839 @@
+{
+  "edition": "2024 年 12 月四级 · 第 1 套",
+  "sectionName": "Section B · Conversation 2",
+  "titleEn": "The Tiny Home Movement",
+  "titleZh": "小住宅运动",
+  "summary": "主持人和嘉宾围绕小住宅运动展开讨论。嘉宾说运动主要目标是提高住房自有率和保护环境；主持人质疑20平方米的房子对家庭不现实，嘉宾则解释小住宅没有固定定义，四口之家也能住得开心。嘉宾认为考虑到高房价，人们应改变住大房子的梦想，并指出小住宅对许多人是好选择，还能节约土地和资源。",
+  "structure": [
+    {
+      "label": "开场介绍",
+      "detail": "主持人与嘉宾互相问候并介绍嘉宾身份",
+      "start": 16,
+      "end": 20
+    },
+    {
+      "label": "运动目标",
+      "detail": "主持人请嘉宾解释小住宅运动的宗旨",
+      "start": 21,
+      "end": 24
+    },
+    {
+      "label": "主持人对小面积的质疑",
+      "detail": "主持人提到20平方米的房子对家庭不现实",
+      "start": 25,
+      "end": 27
+    },
+    {
+      "label": "嘉宾解释小住宅无固定定义",
+      "detail": "嘉宾强调小住宅没有固定面积，并举四口之家的例子",
+      "start": 28,
+      "end": 30
+    },
+    {
+      "label": "大房子梦想与改变",
+      "detail": "主持人提到人们梦想大房子，嘉宾认为需要改变",
+      "start": 31,
+      "end": 34
+    },
+    {
+      "label": "经济性比较",
+      "detail": "嘉宾用价格数据说明小住宅省钱，并总结适用范围",
+      "start": 35,
+      "end": 40
+    },
+    {
+      "label": "环境效益",
+      "detail": "嘉宾解释小住宅如何减少土地和资源消耗",
+      "start": 41,
+      "end": 43
+    }
+  ],
+  "difficulty": "数字较多，容易把20、30、60、150平方米和房价$200,000、$50,000混在一起。听时要抓住每个数字对应的对象和说话人观点，特别是转折词but后的重点。",
+  "id": "cet4y202412-t1s2-q12-15",
+  "groupId": "cet4y202412-t1-p2-q8-15",
+  "section": "t1s2",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/cet4-2024-12-1.json",
+  "title": "Conversation 2 · Questions 12–15",
+  "audio": "cet4y202412/audio/cet4y202412-t1-p2.mp3",
+  "passageAudio": {
+    "start": 174.92,
+    "end": 384.77
+  },
+  "sentences": [
+    {
+      "index": 16,
+      "start": 176.61,
+      "end": 178.39,
+      "text": "Welcome to The Morning Show.",
+      "zh": "欢迎来到《早间节目》。",
+      "phrase": "Welcome to",
+      "meaning": "欢迎来到",
+      "grammar": "节目开场惯用说法，to后接节目名称。",
+      "listening": "听主持人说出节目名称，确认场景。"
+    },
+    {
+      "index": 17,
+      "start": 178.97,
+      "end": 184.55,
+      "text": "Our guest today is a popular blog writer and a major figure in the tiny home community.",
+      "zh": "我们今天的嘉宾是一位受欢迎的博客作者，也是小住宅圈的重要人物。",
+      "phrase": "major figure",
+      "meaning": "重要人物",
+      "grammar": "主语Our guest today，is后并列两个身份：a popular blog writer和a major figure。",
+      "listening": "先抓住guest和blog writer，再听tiny home community联系主题。"
+    },
+    {
+      "index": 18,
+      "start": 185.47,
+      "end": 186.51,
+      "text": "Welcome, Bob Jones.",
+      "zh": "欢迎，鲍勃·琼斯。",
+      "phrase": "welcome",
+      "meaning": "欢迎",
+      "grammar": "直接称呼人名，表示欢迎。",
+      "listening": "听到Bob Jones记住嘉宾名字。"
+    },
+    {
+      "index": 19,
+      "start": 187.09,
+      "end": 187.59,
+      "text": "Hi, Mary.",
+      "zh": "你好，玛丽。",
+      "phrase": "Hi",
+      "meaning": "你好",
+      "grammar": "回应问候。",
+      "listening": "注意Mary是主持人名字。"
+    },
+    {
+      "index": 20,
+      "start": 188.31,
+      "end": 188.79,
+      "text": "Hi, Bob.",
+      "zh": "你好，鲍勃。",
+      "phrase": "Hi",
+      "meaning": "你好",
+      "grammar": "互相问候。",
+      "listening": "听完双方名字后准备进入正题。"
+    },
+    {
+      "index": 21,
+      "start": 189.37,
+      "end": 191.93,
+      "text": "You're an advocate of the tiny home movement.",
+      "zh": "你是小住宅运动的倡导者。",
+      "phrase": "advocate",
+      "meaning": "倡导者",
+      "grammar": "主系表结构，advocate of后接小住宅运动。",
+      "listening": "抓住advocate of后的小住宅运动。"
+    },
+    {
+      "index": 22,
+      "start": 192.53,
+      "end": 194.77,
+      "text": "A lot of people don't know about this movement.",
+      "zh": "很多人不了解这项运动。",
+      "phrase": "know about",
+      "meaning": "了解",
+      "grammar": "否定句，don't know about表示很多人不了解。",
+      "listening": "听出don't know about，说明运动还不太为大众所知。"
+    },
+    {
+      "index": 23,
+      "start": 195.43,
+      "end": 197.55,
+      "text": "Can you tell our audience what it's about?",
+      "zh": "你能告诉听众它是关于什么的吗？",
+      "phrase": "tell our audience",
+      "meaning": "告诉我们的听众",
+      "grammar": "Can you引导请求句，what it's about作tell的宾语从句。",
+      "listening": "抓住tell our audience和what it's about，准备听定义。"
+    },
+    {
+      "index": 24,
+      "start": 197.55,
+      "end": 203.57,
+      "text": "Well, it's mainly about increasing home ownership and protecting the environment.",
+      "zh": "嗯，它主要是关于提高住房自有率和保护环境。",
+      "phrase": "mainly about",
+      "meaning": "主要是关于",
+      "grammar": "it指tiny home movement；increasing和protecting并列两个目标。",
+      "listening": "先听mainly about，再抓increasing home ownership和protecting the environment两个并列。"
+    },
+    {
+      "index": 25,
+      "start": 204.29,
+      "end": 206.13,
+      "text": "Of course, those are great goals.",
+      "zh": "当然，这些都是很好的目标。",
+      "phrase": "great goals",
+      "meaning": "很好的目标",
+      "grammar": "those指上一句的两个目标。",
+      "listening": "听those指代的对象。"
+    },
+    {
+      "index": 26,
+      "start": 206.55,
+      "end": 212.09,
+      "text": "But I've seen your blog, and you write about houses that are as small as 20 square meters.",
+      "zh": "但是我看了你的博客，你写到的房子小到20平方米。",
+      "phrase": "as small as",
+      "meaning": "小到",
+      "grammar": "as...as结构表程度，that引导定语从句修饰houses。",
+      "listening": "先听But表示转折，再抓as small as 20 square meters。"
+    },
+    {
+      "index": 27,
+      "start": 212.77,
+      "end": 215.41,
+      "text": "That's not a realistic size for families.",
+      "zh": "对家庭来说这不是一个现实的面积。",
+      "phrase": "realistic size",
+      "meaning": "现实的面积",
+      "grammar": "That指20平方米；not否定；for families限定适用对象。",
+      "listening": "听到That's not a realistic size后，留意for families限定范围。"
+    },
+    {
+      "index": 28,
+      "start": 215.41,
+      "end": 222.37,
+      "text": "I do talk about very small homes, but there's no set definition of a tiny home.",
+      "zh": "我确实谈到非常小的住宅，但小住宅没有固定的定义。",
+      "phrase": "set definition",
+      "meaning": "固定定义",
+      "grammar": "do talk表强调；but转折；there's no set definition存在句否定。",
+      "listening": "先听I do talk表示承认，再听but后no set definition。"
+    },
+    {
+      "index": 29,
+      "start": 222.69,
+      "end": 227.19,
+      "text": "And other people include homes that are much larger, say, 60 square meters.",
+      "zh": "其他人也把大得多的住宅算进去，比如说60平方米。",
+      "phrase": "say",
+      "meaning": "比如说",
+      "grammar": "include表示包括；say表举例；that are much larger作定语从句。",
+      "listening": "抓include和say举例，听清60 square meters。"
+    },
+    {
+      "index": 30,
+      "start": 228.27,
+      "end": 234.95,
+      "text": "And you'd be surprised many families of four are happy living in houses that are under 30 square meters.",
+      "zh": "你会惊讶，很多四口之家住在不到30平方米的房子里也很开心。",
+      "phrase": "under 30 square meters",
+      "meaning": "不到30平方米",
+      "grammar": "you'd be surprised后接省略that的宾语从句；many families of four是主语，are happy living...现在分词作伴随。",
+      "listening": "先听you'd be surprised，再抓families of four和under 30 square meters。"
+    },
+    {
+      "index": 31,
+      "start": 236.23,
+      "end": 239.43,
+      "text": "But I think most of us want spacious homes.",
+      "zh": "但我认为我们大多数人都想要宽敞的房子。",
+      "phrase": "spacious homes",
+      "meaning": "宽敞的房子",
+      "grammar": "I think引导观点；most of us作主语。",
+      "listening": "抓most of us want spacious homes。"
+    },
+    {
+      "index": 32,
+      "start": 239.97,
+      "end": 243.01,
+      "text": "The average new house in this area is 150 square meters.",
+      "zh": "这个地区新房子的平均面积是150平方米。",
+      "phrase": "average new house",
+      "meaning": "新房平均面积",
+      "grammar": "主语the average new house，is后接表语150 square meters。",
+      "listening": "抓average和150 square meters。"
+    },
+    {
+      "index": 33,
+      "start": 244.65,
+      "end": 246.91,
+      "text": "And that's what people dream of owning.",
+      "zh": "而那也是人们梦想拥有的。",
+      "phrase": "dream of",
+      "meaning": "梦想",
+      "grammar": "what people dream of owning作表语从句；that指150平方米的房子。",
+      "listening": "听that指代前一句的大房子。"
+    },
+    {
+      "index": 34,
+      "start": 246.91,
+      "end": 252.47,
+      "text": "Yes, but I think that dream needs to change, considering the cost of housing.",
+      "zh": "是的，但我认为考虑到住房成本，那个梦想需要改变。",
+      "phrase": "needs to change",
+      "meaning": "需要改变",
+      "grammar": "considering the cost of housing作原因状语；that dream指拥有150平米房子的梦想。",
+      "listening": "先听Yes, but表示部分同意，再抓that dream needs to change。"
+    },
+    {
+      "index": 35,
+      "start": 253.37,
+      "end": 258.41,
+      "text": "Housing costs are high, but do people really save that much by having a smaller home?",
+      "zh": "住房成本很高，但住小房子真的能省那么多吗？",
+      "phrase": "save that much",
+      "meaning": "省那么多钱",
+      "grammar": "转折疑问句；by having a smaller home作方式状语。",
+      "listening": "先抓Housing costs are high，再听do people really save that much。"
+    },
+    {
+      "index": 36,
+      "start": 259.43,
+      "end": 259.51,
+      "text": "Absolutely.",
+      "zh": "当然。",
+      "phrase": "absolutely",
+      "meaning": "当然，绝对",
+      "grammar": "完全肯定回答。",
+      "listening": "听absolutely表示肯定。"
+    },
+    {
+      "index": 37,
+      "start": 260.17,
+      "end": 266.25,
+      "text": "Many people who can only afford to rent a large home are able to buy a tiny home.",
+      "zh": "很多只能租得起大房子的人现在能买得起小房子。",
+      "phrase": "afford to",
+      "meaning": "负担得起",
+      "grammar": "who引导定语从句修饰people；主句are able to buy表示能够买。",
+      "listening": "先抓people who can only afford to rent，再听are able to buy。"
+    },
+    {
+      "index": 38,
+      "start": 266.25,
+      "end": 275.45,
+      "text": "In this city, the average home costs $200,000, and a tiny home costs just $50,000.",
+      "zh": "在这个城市，普通住宅平均要20万美元，而小住宅只要5万美元。",
+      "phrase": "costs just",
+      "meaning": "只要多少钱",
+      "grammar": "并列对比两个价格；just表程度。",
+      "listening": "抓the average home costs和a tiny home costs对比，注意数字。"
+    },
+    {
+      "index": 39,
+      "start": 276.09,
+      "end": 277.45,
+      "text": "Those are huge savings.",
+      "zh": "这是巨大的节省。",
+      "phrase": "huge savings",
+      "meaning": "巨大的节省",
+      "grammar": "Those指前一句的价格差。",
+      "listening": "听Those指代前文数字差距。"
+    },
+    {
+      "index": 40,
+      "start": 278.37,
+      "end": 283.87,
+      "text": "So, tiny homes might not be for everyone, but they're a good option for many.",
+      "zh": "所以，小住宅可能不适合所有人，但对许多人来说是个好选择。",
+      "phrase": "a good option",
+      "meaning": "一个不错的选择",
+      "grammar": "might not be for everyone让步，but后给出正面观点。",
+      "listening": "先听might not be for everyone，再听but后的good option for many。"
+    },
+    {
+      "index": 41,
+      "start": 284.49,
+      "end": 286.57,
+      "text": "You mentioned the environment earlier.",
+      "zh": "你之前提到了环境。",
+      "phrase": "mentioned",
+      "meaning": "提到过",
+      "grammar": "一般过去时。",
+      "listening": "抓mentioned the environment表示回顾之前内容。"
+    },
+    {
+      "index": 42,
+      "start": 287.19,
+      "end": 288.81,
+      "text": "How does this benefit the planet?",
+      "zh": "这如何使地球受益？",
+      "phrase": "benefit the planet",
+      "meaning": "使地球受益",
+      "grammar": "How does引导疑问句；this指小住宅。",
+      "listening": "抓How does this benefit the planet，准备听解释。"
+    },
+    {
+      "index": 43,
+      "start": 288.81,
+      "end": 295.65,
+      "text": "Well, if people have smaller homes, they use less land and fewer resources to build them.",
+      "zh": "嗯，如果人们住更小的房子，建造时就会使用更少的土地和资源。",
+      "phrase": "less land and fewer resources",
+      "meaning": "更少的土地和资源",
+      "grammar": "if条件句；use less land and fewer resources；less修饰不可数名词land，fewer修饰可数名词resources。",
+      "listening": "抓条件句if people have smaller homes，再听use less land and fewer resources。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 12,
+      "prompt": "What does the tiny home movement mainly advocate?",
+      "answer": "D",
+      "listen": "先听mainly about后并列的两个目标。",
+      "evidence": [
+        24
+      ],
+      "clip": [
+        195.36,
+        203.67
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Blog writing and natural resources saving.",
+          "zh": "博客写作和节约自然资源。",
+          "reason": "写博客是嘉宾的身份和宣传方式；节约资源与运动有关，但倡议没有要求大家写博客。",
+          "tag": "偷换概念",
+          "refs": [
+            17,
+            43
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Joint efforts to improve the local community.",
+          "zh": "共同努力改善当地社区。",
+          "reason": "介绍嘉宾时的community指关心小住宅的人群，访谈没提出共同改善当地社区的目标。",
+          "tag": "曲解词义",
+          "refs": [
+            17
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Audience participation in The Morning Show.",
+          "zh": "观众参与《早间节目》。",
+          "reason": "主持人请嘉宾向听众解释小住宅运动，但参加节目没有被列为运动目标。",
+          "tag": "无中生有",
+          "refs": [
+            23
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Home ownership and environmental protection.",
+          "zh": "拥有住房和环境保护。",
+          "reason": "mainly about后并列两个目标：让更多人拥有住房，以及保护环境。两项都听到才能确定。",
+          "tag": "原文概括",
+          "refs": [
+            24
+          ]
+        }
+      ],
+      "promptZh": "小住宅运动主要倡导什么？",
+      "marks": [
+        {
+          "index": 17,
+          "role": "trap",
+          "option": "A",
+          "quote": "popular blog writer",
+          "reason": "博客写作只是嘉宾身份，不是运动倡导的内容。"
+        },
+        {
+          "index": 17,
+          "role": "trap",
+          "option": "B",
+          "quote": "tiny home community",
+          "reason": "community指小住宅人群，不是当地社区改善。"
+        },
+        {
+          "index": 23,
+          "role": "trap",
+          "option": "C",
+          "quote": "audience",
+          "reason": "听众只是被告知运动内容，并未参与成为目标。"
+        },
+        {
+          "index": 24,
+          "role": "answer",
+          "option": "D",
+          "quote": "increasing home ownership",
+          "reason": "对应D项Home ownership。"
+        },
+        {
+          "index": 24,
+          "role": "answer",
+          "option": "D",
+          "quote": "protecting the environment",
+          "reason": "对应D项environmental protection。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问这个运动主要倡导什么。开头会先听到主持人介绍嘉宾是blog writer和tiny home community，这些是背景，不是运动目标。接着主持人请他对audience解释，这时要准备听定义。嘉宾回答mainly about，后面并列两个目标：increasing home ownership和protecting the environment，分别对应D项的Home ownership和environmental protection，听到两个都出现就能确定选D。",
+          "refs": [
+            17,
+            23,
+            24
+          ]
+        }
+      ],
+      "strategy": "题干问mainly advocate。听到mainly about后跟两个并列目标，排除写博客、社区、听众参与等场景信息。",
+      "pairs": [
+        {
+          "phrase": "increasing home ownership",
+          "equivalent": "Home ownership",
+          "note": "动词短语转为名词。",
+          "index": 24
+        },
+        {
+          "phrase": "protecting the environment",
+          "equivalent": "environmental protection",
+          "note": "动名词短语转为名词短语。",
+          "index": 24
+        },
+        {
+          "phrase": "mainly about",
+          "equivalent": "mainly advocate",
+          "note": "原文mainly about对应题干mainly advocate。",
+          "index": 24
+        }
+      ]
+    },
+    {
+      "number": 13,
+      "prompt": "What does the woman say about houses as small as 20 square meters?",
+      "answer": "A",
+      "listen": "先听女士对20平方米房子的评价，注意not和for families。",
+      "evidence": [
+        27
+      ],
+      "clip": [
+        204.22,
+        215.51
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Not a realistic size for families.",
+          "zh": "对家庭来说不是现实的面积。",
+          "reason": "That's not a realistic size for families里的that指面积只有20平方米，她认为这个面积对家庭来说不现实。",
+          "tag": "原文复现",
+          "refs": [
+            27
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Not welcomed by most Americans.",
+          "zh": "不受大多数美国人欢迎。",
+          "reason": "女士说二十平方米对家庭来说太小，她谈的是住不住得下，没调查大多数美国人喜不喜欢。",
+          "tag": "无中生有",
+          "refs": []
+        },
+        {
+          "key": "C",
+          "text": "Only fit for families of four or less.",
+          "zh": "只适合四口或四口以下的家庭。",
+          "reason": "四口之家是男士后来举的例子，说有些家庭住在不到三十平方米的房子里也很开心。女士没有为二十平方米设人数上限。",
+          "tag": "张冠李戴",
+          "refs": [
+            30
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Only suitable for renting to the poor.",
+          "zh": "只适合出租给穷人。",
+          "reason": "女士对二十平方米提出的是面积问题，这一句没有谈租给谁，也没限定住户的收入。",
+          "tag": "无中生有",
+          "refs": []
+        }
+      ],
+      "promptZh": "关于20平方米的小房子，女士说了什么？",
+      "marks": [
+        {
+          "index": 26,
+          "role": "support",
+          "option": "A",
+          "quote": "as small as 20 square meters",
+          "reason": "定位到主持人提出的面积，后面女士的评价由此而来。"
+        },
+        {
+          "index": 27,
+          "role": "answer",
+          "option": "A",
+          "quote": "not a realistic size for families",
+          "reason": "直接对应A项，not否定，for families限定范围。"
+        },
+        {
+          "index": 30,
+          "role": "trap",
+          "option": "C",
+          "quote": "many families of four",
+          "reason": "男士举例四口之家住小房，与女士对20平米的评价无关。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问女士如何评价20平方米的房子。听到女士先说great goals，接着but转折，说明她并不完全赞同。跟住houses that are as small as 20 square meters定位到这个面积。女士评价That's not a realistic size for families，not否定，for families限定适用对象，与A项意思一致，所以她认为对家庭来说不现实。后面男士说的四口之家住30平方米是另一回事，不要选C。",
+          "refs": [
+            26,
+            27,
+            30
+          ]
+        }
+      ],
+      "strategy": "定位20 square meters后，女士评价为not realistic，that指这个面积，for families限定。排除后面男士举例的四口之家。",
+      "pairs": [
+        {
+          "phrase": "not a realistic size for families",
+          "equivalent": "Not a realistic size for families.",
+          "note": "原词复现，大小写略有差异。",
+          "index": 27
+        },
+        {
+          "phrase": "houses that are as small as 20 square meters",
+          "equivalent": "houses as small as 20 square meters",
+          "note": "题干省略that are。",
+          "index": 26
+        }
+      ]
+    },
+    {
+      "number": 14,
+      "prompt": "What does the man think about the dream of owning a 150-square-meter house?",
+      "answer": "A",
+      "listen": "先听男士说到dream needs to change时的理由。",
+      "evidence": [
+        34
+      ],
+      "clip": [
+        244.58,
+        252.57
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "It should be changed.",
+          "zh": "应该改变。",
+          "reason": "that dream needs to change直说这个梦想要调整，considering the cost of housing给出考虑房价的理由。",
+          "tag": "同义改写",
+          "refs": [
+            34
+          ]
+        },
+        {
+          "key": "B",
+          "text": "It isn't easy to realize.",
+          "zh": "不容易实现。",
+          "reason": "男士提住房成本，是为了说明人们应该调整大房梦。选项只说梦想实现起来难，漏掉了他的主张。",
+          "tag": "偏离重点",
+          "refs": [
+            34
+          ]
+        },
+        {
+          "key": "C",
+          "text": "It will come true sooner or later.",
+          "zh": "迟早会实现。",
+          "reason": "男士希望大家改变对理想住房的期待，没说继续等就迟早能拥有一百五十平方米的房子。",
+          "tag": "反向干扰",
+          "refs": [
+            34
+          ]
+        },
+        {
+          "key": "D",
+          "text": "It doesn't appeal to average families.",
+          "zh": "不吸引普通家庭。",
+          "reason": "女士刚说许多人梦想住大房，男士也承认有这个梦想。他质疑的是该不该坚持，没说普通家庭对它没兴趣。",
+          "tag": "与原文相反",
+          "refs": [
+            31,
+            32,
+            33
+          ]
+        }
+      ],
+      "promptZh": "男士如何看待拥有150平方米房子的梦想？",
+      "marks": [
+        {
+          "index": 33,
+          "role": "support",
+          "option": "A",
+          "quote": "dream of owning",
+          "reason": "说明that dream指代拥有大房子的梦想。"
+        },
+        {
+          "index": 34,
+          "role": "answer",
+          "option": "A",
+          "quote": "that dream needs to change",
+          "reason": "直接表达应该改变，对应A项。"
+        },
+        {
+          "index": 31,
+          "role": "trap",
+          "option": "D",
+          "quote": "most of us want spacious homes",
+          "reason": "说明多数人还是想要大房子，与D项相反。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问男士如何看待拥有150平方米房子的梦想。先听到女士说the average new house in this area is 150 square meters，接着that's what people dream of owning，说明多数人确实有这个梦想。男士回答Yes, but表示部分同意后转折，重点在that dream needs to change，考虑到住房成本。这里的that dream就指拥有150平方米大房子，所以A项it should be changed是对needs to change的同义改写。",
+          "refs": [
+            32,
+            33,
+            34
+          ]
+        }
+      ],
+      "strategy": "定位150-square-meter house后，男士说Yes, but转折，认为梦想需要改变，原因是住房成本。",
+      "pairs": [
+        {
+          "phrase": "that dream needs to change",
+          "equivalent": "It should be changed.",
+          "note": "that dream改为It，needs to change改为should be changed。",
+          "index": 34
+        },
+        {
+          "phrase": "dream of owning",
+          "equivalent": "the dream of owning",
+          "note": "原文动词短语转为题干名词短语。",
+          "index": 33
+        }
+      ]
+    },
+    {
+      "number": 15,
+      "prompt": "What does the man say about tiny homes?",
+      "answer": "C",
+      "listen": "先听结尾but后对小住宅适用范围的总结。",
+      "evidence": [
+        40
+      ],
+      "clip": [
+        276.02,
+        283.97
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "They help to lower housing prices.",
+          "zh": "它们有助于降低住房价格。",
+          "reason": "男士用本地房价举例说明，个人买小住宅花钱更少。这两种房子的价差没有说明市场房价会下降。",
+          "tag": "偷换概念",
+          "refs": [
+            38
+          ]
+        },
+        {
+          "key": "B",
+          "text": "They help to save up for larger houses.",
+          "zh": "它们有助于为更大的住宅攒钱。",
+          "reason": "他举的例子是原先只能租大房的人，现在能买下小房。没说把小房当过渡，再攒钱换大房。",
+          "tag": "偷换概念",
+          "refs": [
+            37
+          ]
+        },
+        {
+          "key": "C",
+          "text": "They are a good choice for many people.",
+          "zh": "它们对许多人来说是一个好选择。",
+          "reason": "good option for many就是对很多人是个好选择。开头的not for everyone用来缩小范围。",
+          "tag": "同义改写",
+          "refs": [
+            40
+          ]
+        },
+        {
+          "key": "D",
+          "text": "They are vital to reducing waste worldwide.",
+          "zh": "它们对于减少全球浪费至关重要。",
+          "reason": "建小房可以少用土地和材料。选项把这项具体好处夸大为对全世界减少浪费都至关重要。",
+          "tag": "过度推断",
+          "refs": [
+            43
+          ]
+        }
+      ],
+      "promptZh": "男士对小住宅有什么看法？",
+      "marks": [
+        {
+          "index": 40,
+          "role": "answer",
+          "option": "C",
+          "quote": "a good option for many",
+          "reason": "对应C项a good choice for many people。"
+        },
+        {
+          "index": 38,
+          "role": "trap",
+          "option": "A",
+          "quote": "costs just $50,000",
+          "reason": "只是小房便宜，不等于市场房价降低。"
+        },
+        {
+          "index": 37,
+          "role": "trap",
+          "option": "B",
+          "quote": "able to buy a tiny home",
+          "reason": "买小房不等于攒钱换大房。"
+        },
+        {
+          "index": 43,
+          "role": "trap",
+          "option": "D",
+          "quote": "use less land and fewer resources",
+          "reason": "这是环境效益，但D夸大为全球减少浪费。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问男士对小住宅的看法。听到女士问是否真的能省钱，男士说Absolutely，然后举例对比：普通房20万美元，小住宅5万美元，说明huge savings。最后他总结tiny homes might not be for everyone, but they're a good option for many。先让步不是每个人，转折后强调对许多人是不错的选择，与C项a good choice for many people同义，因此选C。",
+          "refs": [
+            36,
+            38,
+            40
+          ]
+        }
+      ],
+      "strategy": "定位tiny homes总结句，先让步not for everyone，再肯定good option for many。选项C同义改写。",
+      "pairs": [
+        {
+          "phrase": "a good option for many",
+          "equivalent": "a good choice for many",
+          "note": "option与choice同义。",
+          "index": 40
+        },
+        {
+          "phrase": "tiny homes might not be for everyone",
+          "equivalent": "tiny homes",
+          "note": "定位到小住宅，后面but才是重点。",
+          "index": 40
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "这段对话围绕小住宅运动展开。主持人先请嘉宾介绍，嘉宾说运动主要是提高住房自有率和保护环境。主持人质疑20平方米的房子对家庭不现实，嘉宾解释小住宅没有固定定义，四口之家也能住得很开心。主持人又提出多数人梦想150平方米的大房子，嘉宾认为考虑到住房成本，这个梦想需要改变。接着他用房价对比说明小住宅能省很多钱，并总结小住宅虽不适合所有人，但对很多人是不错的选择。最后嘉宾补充小住宅还能少用土地和资源。",
+      "refs": [
+        24,
+        26,
+        27,
+        28,
+        30,
+        32,
+        33,
+        34,
+        38,
+        40,
+        43
+      ]
+    }
+  ]
+}

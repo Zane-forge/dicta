@@ -1,0 +1,600 @@
+{
+  "edition": "2026 年 6 月六级 · 第 2 套",
+  "sectionName": "Section C · Recording 1",
+  "titleEn": "Implementation Intentions and Habit Formation",
+  "titleZh": "执行意图与习惯养成",
+  "summary": "说话人从很多人想改善生活多个方面说起，指出持久的生活方式改变非常困难，因为我们容易回到旧习惯。随后介绍研究表明，把行为的具体时间、地点和方式写下来能显著提高坚持概率，这种计划叫执行意图。但执行意图一次只宜用于一个目标，新习惯初期也需要大量有意识的努力，后来才会自动化。",
+  "structure": [
+    {
+      "label": "引入：想改善多个方面",
+      "detail": "说话人和许多人都有多个想改善的生活领域",
+      "start": 0,
+      "end": 2
+    },
+    {
+      "label": "问题与转机",
+      "detail": "持久改变很难，但近期研究能提供帮助",
+      "start": 3,
+      "end": 5
+    },
+    {
+      "label": "反直觉的计划方法",
+      "detail": "具体计划能提高坚持概率，被称为执行意图",
+      "start": 6,
+      "end": 10
+    },
+    {
+      "label": "方法生效的条件",
+      "detail": "执行意图一次只能用于一个目标",
+      "start": 11,
+      "end": 12
+    },
+    {
+      "label": "新习惯的发展阶段",
+      "detail": "初期要有意识地努力，最终才自动化",
+      "start": 13,
+      "end": 17
+    }
+  ],
+  "difficulty": "讲座术语和数字较多，容易被开头多个目标、具体计划条件和新习惯阶段带偏。听时需用 really difficult、two to three times more likely、only work when、requires a lot of conscious effort 等短语定位研究结论和时间阶段。",
+  "id": "cet6y202606-t2s3-q16-18",
+  "groupId": "cet6y202606-t2-p3-q16-25",
+  "section": "t2s3",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/2026-06-2.json",
+  "title": "Recording 1 · Questions 16–18",
+  "audio": "cet6y202606/audio/cet6y202606-t2-p3.mp3",
+  "passageAudio": {
+    "start": 0,
+    "end": 226.51
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "start": 2.05,
+      "end": 7.79,
+      "text": "Many people, myself included, have multiple areas of life they would like to improve.",
+      "zh": "很多人，包括我自己在内，都有好几个生活方面想要改善。",
+      "phrase": "myself included",
+      "meaning": "包括我自己在内",
+      "grammar": "插入语 myself included 强调说话人也不例外；they would like to improve 修饰 areas of life。",
+      "listening": "先抓住 many people，再听 myself included 确认说话人也是其中一员，最后听 improve。"
+    },
+    {
+      "index": 1,
+      "start": 7.79,
+      "end": 17.63,
+      "text": "For example, I would like to reach more people with my writing, to lift heavier weights at the gym, and to start practising mindfulness more consistently.",
+      "zh": "例如，我想通过写作影响更多人，想在健身房举起更重的重量，还想开始更持续地练习正念。",
+      "phrase": "reach more people",
+      "meaning": "触达、影响更多人",
+      "grammar": "for example 引出三项目标并列，to reach、to lift、to start 都作 would like 的宾语。",
+      "listening": "听清三个并列目标的首个动词 reach、lift、start，别把目标当成已经做到。"
+    },
+    {
+      "index": 2,
+      "start": 18.49,
+      "end": 24.05,
+      "text": "Those are just a few of the goals I find desirable, and you probably have a long list yourself.",
+      "zh": "这些只是我想到的几个目标，你可能自己也有一长串。",
+      "phrase": "a long list",
+      "meaning": "一长串、很多",
+      "grammar": "Those 指上句的三项目标；I find desirable 是后置定语修饰 goals。",
+      "listening": "注意 just a few 限定这些只是少数，接着听 you probably 转折到对方也有许多。"
+    },
+    {
+      "index": 3,
+      "start": 25.23,
+      "end": 33.95,
+      "text": "The problem is, even if we are committed to working hard on our goals, our natural tendency is to return to our old habits at some point.",
+      "zh": "问题是，即使我们决心为目标努力工作，我们的自然倾向仍会在某个时候回到旧习惯。",
+      "phrase": "be committed to",
+      "meaning": "决心投入、致力于",
+      "grammar": "even if 引导让步从句，主句说明自然倾向是回到旧习惯；at some point 表示某个时候。",
+      "listening": "听到 problem is 定位问题，抓 even if 后的 committed，再听 natural tendency to return to old habits。"
+    },
+    {
+      "index": 4,
+      "start": 33.79,
+      "end": 37.95,
+      "text": "Making a permanent lifestyle change is really difficult.",
+      "zh": "实现持久的生活方式改变真的很难。",
+      "phrase": "permanent lifestyle change",
+      "meaning": "持久的生活方式改变",
+      "grammar": "Making a permanent lifestyle change 是动名词短语作主语；is really difficult 是系表结构。",
+      "listening": "抓住 Making a 后面的 permanent lifestyle change，再确认 difficult 的评价对象。"
+    },
+    {
+      "index": 5,
+      "start": 38.85,
+      "end": 44.67,
+      "text": "Recently I've come across a few studies that will make these difficult lifestyle changes a bit easier.",
+      "zh": "最近我读到几项研究，它们能让这些困难的生活方式改变变得容易一些。",
+      "phrase": "come across",
+      "meaning": "偶然读到、发现",
+      "grammar": "I've come across 是现在完成时，表示已经读到；that 从句修饰 studies；make changes a bit easier 是使役结构。",
+      "listening": "先听 come across a few studies，再听 make ... easier，判断研究带来的好处。"
+    },
+    {
+      "index": 6,
+      "start": 45.27,
+      "end": 51.51,
+      "text": "As you'll see, however, the approach to mastering many areas of life is somewhat counterintuitive.",
+      "zh": "不过，接下来你会明白，掌握生活多个领域的方法多少有些反直觉。",
+      "phrase": "counterintuitive",
+      "meaning": "反直觉的，与常理相反的",
+      "grammar": "As you'll see 是方式状语从句；however 与前句形成转折；the approach to mastering many areas of life 是主语。",
+      "listening": "听到 however 注意转折，抓 approach 和 counterintuitive，预计后面会解释不按直觉的方法。"
+    },
+    {
+      "index": 7,
+      "start": 52.81,
+      "end": 63.37,
+      "text": "Research has shown that you are two to three times more likely to stick with your habits if you make a specific plan for when, where, and how you will perform the behavior.",
+      "zh": "研究表明，如果你为何时、何地、如何执行行为制定具体计划，坚持习惯的可能性会提高到两到三倍。",
+      "phrase": "stick with",
+      "meaning": "坚持；继续沿用",
+      "grammar": "Research has shown that 后接宾语从句；if 条件句说明提高概率的办法；when、where、how 三并列作 for 的限定。",
+      "listening": "抓住 two to three times more likely，再听 if 后的具体计划内容 when, where, how。"
+    },
+    {
+      "index": 8,
+      "start": 64.39,
+      "end": 81.31,
+      "text": "For example, in one study, scientists asked people to fill out a sentence to specify during the next week they would do at least 20 minutes of vigorous exercise on which day, at what time of day, and at or in what place.",
+      "zh": "例如，在一项研究中，科学家让人们填写一个句子，具体说明下周他们至少要做二十分钟剧烈运动，并写清哪一天、什么时间、在什么地方。",
+      "phrase": "vigorous exercise",
+      "meaning": "剧烈运动",
+      "grammar": "scientists asked people to fill out a sentence；to specify 补充目的，后面三项 on which day、at what time of day、at or in what place 都是具体内容。",
+      "listening": "听到 fill out a sentence 后，跟上 specify 后面的三项信息，确认实验要求的是精确时间地点。"
+    },
+    {
+      "index": 9,
+      "start": 81.25,
+      "end": 93.05,
+      "text": "Researchers found that people who filled out this sentence were two to three times more likely to actually exercise compared to a control group who did not make plans for their future behavior.",
+      "zh": "研究人员发现，填写了这个句子的人实际进行锻炼的可能性，比没有为未来行为做计划的对照组高出两到三倍。",
+      "phrase": "control group",
+      "meaning": "对照组",
+      "grammar": "who filled out this sentence 修饰 people；who did not make plans... 修饰 control group；were two to three times more likely to actually exercise 是比较结果。",
+      "listening": "听 who filled out 和 compared to 后 control group，判断研究到底比较哪两类人。"
+    },
+    {
+      "index": 10,
+      "start": 94.55,
+      "end": 103.21,
+      "text": "Psychologists call these specific plans implementation intentions because they state when, where, and how you intend to implement a particular behavior.",
+      "zh": "心理学家称这些具体计划为执行意图，因为它们说明了你在何时、何地以及如何打算实施某个特定行为。",
+      "phrase": "implementation intentions",
+      "meaning": "执行意图",
+      "grammar": "call these plans implementation intentions 是双宾语结构；because 从句解释名称；intend to implement 表示打算实施。",
+      "listening": "听到 call 后抓专业术语 implementation intentions，并听 because 解释它是关于 when、where、how。"
+    },
+    {
+      "index": 11,
+      "start": 104.69,
+      "end": 112.89,
+      "text": "However, follow-up research has discovered implementation intentions only work when you focus on one thing at a time.",
+      "zh": "然而，后续研究发现，只有当你一次只专注一件事时，执行意图才有效。",
+      "phrase": "follow-up research",
+      "meaning": "后续研究",
+      "grammar": "only work when ... 表示必要条件；you focus on one thing at a time 是条件。",
+      "listening": "听到 however 转折，抓 only work when 后面的 one thing at a time。"
+    },
+    {
+      "index": 12,
+      "start": 113.49,
+      "end": 123.33,
+      "text": "In fact, researchers found that people who tried to accomplish multiple goals were less committed and less likely to succeed than those who focused on a single goal.",
+      "zh": "事实上，研究人员发现，试图完成多个目标的人，比专注于单一目标的人投入度更低，成功的可能性也更低。",
+      "phrase": "less committed",
+      "meaning": "投入度更低",
+      "grammar": "people who tried ... 与 those who focused ... 形成对比；less committed and less likely to succeed 是结果。",
+      "listening": "抓 tried to accomplish multiple goals 和 less committed，对比 focused on a single goal。"
+    },
+    {
+      "index": 13,
+      "start": 124.19,
+      "end": 134.61,
+      "text": "Another science-based reason to focus on one thing at a time is that when you begin practising a new habit, it requires a lot of conscious effort to remember to do it.",
+      "zh": "一次只专注一件事的另一条科学依据是，当你开始练习一个新习惯时，需要有意识地花很多精力去记住做这件事。",
+      "phrase": "conscious effort",
+      "meaning": "有意识的努力、心力",
+      "grammar": "主句 Another reason is that...；when you begin practising a new habit 是时间从句；it requires... 中 it 指坚持新习惯。",
+      "listening": "抓 Another science-based reason，再听 when you begin practising a new habit，然后等 requires 后的 conscious effort。"
+    },
+    {
+      "index": 14,
+      "start": 135.01,
+      "end": 138.59,
+      "text": "After a while, however, the pattern of behavior becomes easier.",
+      "zh": "然而，过一段时间后，这种行为模式会变得更容易。",
+      "phrase": "after a while",
+      "meaning": "过了一段时间",
+      "grammar": "however 表示与初期的费力形成对比；becomes easier 是变化结果。",
+      "listening": "听到 after a while 表示阶段变化，抓 becomes easier 与前面的 conscious effort 对比。"
+    },
+    {
+      "index": 15,
+      "start": 139.43,
+      "end": 145.53,
+      "text": "Eventually, your new habit becomes a normal routine, and the process is more or less mindless and automatic.",
+      "zh": "最终，你的新习惯会变成日常惯例，整个过程多少变得无需思考、自动进行。",
+      "phrase": "mindless and automatic",
+      "meaning": "无需思考且自动的",
+      "grammar": "and 连接两个并列分句，说明新习惯的最终状态；more or less 表示大致上、多少。",
+      "listening": "抓住 Eventually 和 becomes a normal routine，再听 more or less mindless and automatic。"
+    },
+    {
+      "index": 16,
+      "start": 146.55,
+      "end": 153.65,
+      "text": "The most important thing to note is that there is some tipping point at which new habits become more or less automatic.",
+      "zh": "最值得注意的一点是，存在某个临界点，新习惯到了那里会多少变得自动化。",
+      "phrase": "tipping point",
+      "meaning": "临界点、转折点",
+      "grammar": "The most important thing to note is that ...；at which 引导定语从句修饰 tipping point。",
+      "listening": "先抓 the most important thing，再听 tipping point，留意 at which 后面说明它是什么点。"
+    },
+    {
+      "index": 17,
+      "start": 153.65,
+      "end": 162.47,
+      "text": "The time it takes to build a habit depends on many factors, including how difficult the habit is, your genetics, and more.",
+      "zh": "养成一个习惯所需的时间取决于许多因素，包括这个习惯有多难、你的基因等等。",
+      "phrase": "depend on",
+      "meaning": "取决于",
+      "grammar": "it takes to build a habit 是省略 that 的定语从句，修饰 The time；including 后接并列因素。",
+      "listening": "抓 time 和 depends on，再听 including 后的 factors，判断养成时间并非固定。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 16,
+      "prompt": "What does the speaker say is really difficult?",
+      "answer": "B",
+      "listen": "先听清说话人列举的愿望，再用 really difficult 定位被他明确评价为很难的事情。",
+      "evidence": [
+        4
+      ],
+      "clip": [
+        18.42,
+        37.97
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Eliminating all the old habits at once.",
+          "zh": "一次戒掉所有旧习惯",
+          "reason": "原文只说人有回到旧习惯的倾向，并没有提出“一次戒掉所有旧习惯”这一做法；at once 又把范围夸大了。",
+          "tag": "过度推断",
+          "refs": [
+            3
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Making a permanent lifestyle change.",
+          "zh": "实现持久的生活方式改变",
+          "reason": "原文直接说 Making a permanent lifestyle change is really difficult，B 将动名词短语写成名词短语，主体一致。",
+          "tag": "原词复现",
+          "refs": [
+            4
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Realizing all the life goals one has set.",
+          "zh": "实现一个人设定的所有生活目标",
+          "reason": "开头列举的只是说话人想改善的几个方面，后文评价真正难的是持久改变，而不是实现所有目标。",
+          "tag": "定位偏离",
+          "refs": [
+            1,
+            4
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Improving multiple areas of one's life.",
+          "zh": "改善生活的多个方面",
+          "reason": "许多方面想要改善是说话人开头提到的愿望，但题干问的是 really difficult 的对象，D 没有抓住后面的具体评价。",
+          "tag": "范围扩大",
+          "refs": [
+            0,
+            4
+          ]
+        }
+      ],
+      "promptZh": "说话人说真正困难的是什么？",
+      "marks": [
+        {
+          "index": 0,
+          "role": "trap",
+          "option": "D",
+          "quote": "multiple areas of life",
+          "reason": "开头说许多方面想改善，容易误选，但这不是 difficult 的对象。"
+        },
+        {
+          "index": 4,
+          "role": "answer",
+          "option": "B",
+          "quote": "Making a permanent lifestyle change is really difficult",
+          "reason": "直接回答题干：真正难的是持久改变生活方式。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问说话人认为什么真的很难。开头列举了多个想改善的方面，容易让人往“多个目标”去选，但这是愿望，不是困难评价。听到 Making a permanent lifestyle change is really difficult，主语与评价连在一起，就能确定真正难的是持久的生活方式改变。",
+          "refs": [
+            0,
+            4
+          ]
+        }
+      ],
+      "strategy": "题干问 really difficult 的评价对象。前几句列举了想改善的多个方面，但那只是愿望；真正直接出现 really difficult 的是 Making a permanent lifestyle change。听时确认评价主语即可。",
+      "pairs": [
+        {
+          "phrase": "really difficult",
+          "equivalent": "really difficult",
+          "note": "题干复现难点评价，定位到该句。",
+          "index": 4
+        },
+        {
+          "phrase": "Making a permanent lifestyle change",
+          "equivalent": "Making a permanent lifestyle change.",
+          "note": "原文与选项完全一致。",
+          "index": 4
+        }
+      ]
+    },
+    {
+      "number": 17,
+      "prompt": "What did researchers find about people with implementation intentions?",
+      "answer": "A",
+      "listen": "分清研究者让受试者填写了什么，和实验真正比较的结果是什么。",
+      "evidence": [
+        9
+      ],
+      "clip": [
+        64.32,
+        93.57
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "They were more likely to implement a particular behavior.",
+          "zh": "他们更可能去实施某一特定行为",
+          "reason": "研究比较的是填了句子的组和没做计划的对照组：前一组实际锻炼的可能性高出两到三倍。actually exercise 就是实施了计划中的特定行为。",
+          "tag": "同义改写",
+          "refs": [
+            9,
+            10
+          ]
+        },
+        {
+          "key": "B",
+          "text": "They were more likely to make plans for their future.",
+          "zh": "他们更可能为未来制订计划",
+          "reason": "填句是该组被要求做的事，研究发现的不是他们更会制订计划，而是比对照组更可能真的去锻炼。",
+          "tag": "条件与结果混淆",
+          "refs": [
+            8,
+            9
+          ]
+        },
+        {
+          "key": "C",
+          "text": "They tended to be committed to a single goal.",
+          "zh": "他们倾向于只投入一个目标",
+          "reason": "单一目标的研究在后续说，但那是在限制执行意图有效的条件，不是本实验中这些人本身都更投入单一目标。",
+          "tag": "后续条件混入",
+          "refs": [
+            11,
+            12
+          ]
+        },
+        {
+          "key": "D",
+          "text": "They tended to focus on one thing at a time.",
+          "zh": "他们倾向于一次只关注一件事",
+          "reason": "focus on one thing at a time 是执行意图有效的前提，不是这些填写计划的人普遍倾向。把条件说成人群特征。",
+          "tag": "条件与特征混淆",
+          "refs": [
+            11
+          ]
+        }
+      ],
+      "promptZh": "研究人员发现，写下执行意图的人有什么表现？",
+      "marks": [
+        {
+          "index": 8,
+          "role": "trap",
+          "option": "B",
+          "quote": "fill out a sentence",
+          "reason": "这是实验对参与者的安排，不是研究发现的结果。"
+        },
+        {
+          "index": 9,
+          "role": "answer",
+          "option": "A",
+          "quote": "were two to three times more likely to actually exercise",
+          "reason": "直接对应正确项：这一组更可能实施行为。"
+        },
+        {
+          "index": 11,
+          "role": "trap",
+          "option": "D",
+          "quote": "focus on one thing at a time",
+          "reason": "这是后续研究的条件，不是本实验中填计划者的特点。"
+        },
+        {
+          "index": 12,
+          "role": "trap",
+          "option": "C",
+          "quote": "focused on a single goal",
+          "reason": "单一目标是后续对比，不是本题问的执行意图人群特征。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问到填写执行意图的人有什么发现。材料先说明科学家让一组人填写具体句子，写下运动时间地点；接着比较这组和没有做计划的对照组。关键结果是填写句子的人 actually exercise 的可能是对照组的两到三倍，说明他们更可能把计划行为做出来，所以选 A。",
+          "refs": [
+            8,
+            9
+          ]
+        }
+      ],
+      "strategy": "题干主体是 people with implementation intentions，问研究者发现了什么。听时先定位填句子的实验，再跟到比较结果：这些人比没有做计划的对照组更容易实际锻炼。不要停在 make plans，那是实验的安排；真正的结果是更可能行动。",
+      "pairs": [
+        {
+          "phrase": "people who filled out this sentence",
+          "equivalent": "people with implementation intentions",
+          "note": "填句子的那组人就是研究里的执行意图人群。",
+          "index": 9
+        },
+        {
+          "phrase": "two to three times more likely",
+          "equivalent": "more likely",
+          "note": "两三倍的概率对应更高可能性。",
+          "index": 9
+        },
+        {
+          "phrase": "actually exercise",
+          "equivalent": "implement a particular behavior",
+          "note": "实际锻炼对应把特定行为付诸实施。",
+          "index": 9
+        }
+      ]
+    },
+    {
+      "number": 18,
+      "prompt": "According to the speaker, what is required of you when you begin practising a new habit?",
+      "answer": "C",
+      "listen": "把新习惯分成刚开始、过一阵和最终三个阶段，听清每个阶段分别需要什么。",
+      "evidence": [
+        13
+      ],
+      "clip": [
+        113.42,
+        134.63
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "The ability to make the process automatic.",
+          "zh": "让过程自动化的能力",
+          "reason": "automatic 是后面 Eventually 才出现的状态，不是刚开始练习时就要求具备的能力。",
+          "tag": "时间错位",
+          "refs": [
+            15
+          ]
+        },
+        {
+          "key": "B",
+          "text": "A practical timetable for implementation.",
+          "zh": "一套可行的执行时间表",
+          "reason": "具体计划是关于增强执行意图的早前研究，而这里问刚开始新习惯时需要什么。时间表不是本段要求。",
+          "tag": "张冠李戴",
+          "refs": [
+            7,
+            8
+          ]
+        },
+        {
+          "key": "C",
+          "text": "A lot of conscious effort to remember to do it.",
+          "zh": "大量有意识的努力去记得去做",
+          "reason": "原文直接说 when you begin practising a new habit, it requires a lot of conscious effort to remember to do it。题干 required 对应 requires，内容原样对应 C。",
+          "tag": "原词复现",
+          "refs": [
+            13
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Concentration on the benefits it will provide.",
+          "zh": "专注它会带来的好处",
+          "reason": "原文只提到需要 conscious effort to remember，没有提到 benefits。属于无中生有。",
+          "tag": "无中生有",
+          "refs": []
+        }
+      ],
+      "promptZh": "根据说话人，开始练习新习惯时需要什么？",
+      "marks": [
+        {
+          "index": 8,
+          "role": "trap",
+          "option": "B",
+          "quote": "at what time of day",
+          "reason": "精确时间表是锻炼实验中的安排，与开始新习惯所需的努力无关。"
+        },
+        {
+          "index": 13,
+          "role": "support",
+          "option": "C",
+          "quote": "when you begin practising a new habit",
+          "reason": "定位题干的新习惯初期。"
+        },
+        {
+          "index": 13,
+          "role": "answer",
+          "option": "C",
+          "quote": "a lot of conscious effort to remember to do it",
+          "reason": "直接回答初期需要的内容。"
+        },
+        {
+          "index": 15,
+          "role": "trap",
+          "option": "A",
+          "quote": "mindless and automatic",
+          "reason": "这是最终阶段，不是开始时需要的能力。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "听到 begin practising a new habit 时，题干就在问这个阶段需要什么。接着直接给出了 requires a lot of conscious effort to remember to do it，对应 C。后面 however 讲到 After a while 变得 easier，Eventually 才出现 mindless and automatic，这些都说明 A 描述的是后期状态，不能选。",
+          "refs": [
+            13,
+            14,
+            15
+          ]
+        }
+      ],
+      "strategy": "题干锁定 begin practising a new habit。听到 when you begin practising a new habit 后，跟住 requires 后面内容：a lot of conscious effort to remember to do it。后面 however 说 after a while 才变容易，eventually 才 automatic，这些时间状语能排除错项。",
+      "pairs": [
+        {
+          "phrase": "when you begin practising a new habit",
+          "equivalent": "when you begin practising a new habit",
+          "note": "定位点原词复现。",
+          "index": 13
+        },
+        {
+          "phrase": "a lot of conscious effort to remember to do it",
+          "equivalent": "A lot of conscious effort to remember to do it.",
+          "note": "所需内容原词对应，只是选项首字母大写。",
+          "index": 13
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "讲话人开头先说很多人包括自己都有想改善的方面，但真正难的是做出持久的生活方式改变，因为我们容易回旧习惯。接着他引出几项研究，发现制定“何时、何地、如何做”的具体计划，能把坚持习惯的概率提高两到三倍，这种计划叫执行意图。但这个方法有个条件：一次只能专注一个目标，因为新习惯初期要有意识地提醒自己去做，之后才逐渐变自动化。",
+      "refs": [
+        0,
+        3,
+        4,
+        5,
+        7,
+        9,
+        10,
+        11,
+        13,
+        15
+      ]
+    }
+  ]
+}

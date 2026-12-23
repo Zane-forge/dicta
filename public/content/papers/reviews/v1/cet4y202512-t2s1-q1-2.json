@@ -1,0 +1,440 @@
+{
+  "edition": "2025 年 12 月四级 · 第 2 套",
+  "sectionName": "Section A · News Report 1",
+  "titleEn": "Rising Egg Prices and Border Egg Imports",
+  "titleZh": "蛋价上涨与边境鸡蛋走私",
+  "summary": "美国鸡蛋价格大幅上涨，墨西哥鸡蛋便宜，从墨西哥带鸡蛋入境的人数随之上升。边境官员通常会查扣销毁鸡蛋并处以罚款；不过大多数带蛋入境者只是不知道禁令，会在首次检查时如实申报。",
+  "structure": [
+    {
+      "label": "现象与价格背景",
+      "detail": "非法带蛋人数上升，美国蛋价大涨，墨西哥便宜",
+      "start": 0,
+      "end": 3
+    },
+    {
+      "label": "风险与处罚",
+      "detail": "带蛋入境面临罚款，通常查扣销毁并罚款",
+      "start": 4,
+      "end": 6
+    },
+    {
+      "label": "禁令原因",
+      "detail": "农业部因禽流感禁止墨西哥鸡蛋",
+      "start": 7,
+      "end": 8
+    },
+    {
+      "label": "边境实际情况",
+      "detail": "多数人如实申报，只是不知禁令；少数后续检查发现",
+      "start": 9,
+      "end": 13
+    }
+  ],
+  "difficulty": "多个金额和年份密集出现，容易把蛋价、罚款金额和禁令时间混在一起。前半部分抓住价格对比，后半部分区分多数人与少数人的申报行为。",
+  "id": "cet4y202512-t2s1-q1-2",
+  "groupId": "cet4y202512-t2-p1-q1-7",
+  "section": "t2s1",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/cet4-2025-12-2.json",
+  "title": "News Report 1 · Questions 1–2",
+  "audio": "cet4y202512/audio/cet4y202512-t2-p1.mp3",
+  "passageAudio": {
+    "start": 0,
+    "end": 140.36
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "start": 3.07,
+      "end": 11.87,
+      "text": "Customs and Border Protection officials are seeing a rise in people illegally bringing eggs from Mexico into border states, such as Texas.",
+      "zh": "海关与边境保护局官员发现，从墨西哥非法携带鸡蛋进入得克萨斯等边境州的人数在上升。",
+      "phrase": "see a rise in",
+      "meaning": "发现……在增加",
+      "grammar": "主语是官员，谓语 are seeing；in people... 是介词短语，bringing... 是现在分词修饰 people；such as Texas 举例边境州。",
+      "listening": "抓住 officials are seeing a rise，然后听 bring eggs from Mexico into...确认行为。"
+    },
+    {
+      "index": 1,
+      "start": 13.25,
+      "end": 19.31,
+      "text": "The U.S. average price for a dozen large eggs last month hit $4.25.",
+      "zh": "上月美国一打大鸡蛋的平均价格达到了4.25美元。",
+      "phrase": "hit",
+      "meaning": "达到（某个价格）",
+      "grammar": "主语 average price，for a dozen large eggs 定语，last month 时间状语。",
+      "listening": "先抓 price 和 $4.25，再听时间 last month。"
+    },
+    {
+      "index": 2,
+      "start": 19.99,
+      "end": 26.37,
+      "text": "That's more than double their $1.78 price in December, 2023.",
+      "zh": "这比 2023 年 12 月他们 1.78 美元的价格高出一倍多。",
+      "phrase": "more than double",
+      "meaning": "是……的两倍多",
+      "grammar": "That 指上句提到的价格；their 指代前面大鸡蛋的价格；时间对比。",
+      "listening": "抓住 more than double 和 $1.78，判断涨幅。"
+    },
+    {
+      "index": 3,
+      "start": 27.79,
+      "end": 31.63,
+      "text": "Meanwhile, 30 eggs in Mexico sell for just $3.4.",
+      "zh": "与此同时，墨西哥 30 个鸡蛋只卖 3.4 美元。",
+      "phrase": "sell for",
+      "meaning": "售价为",
+      "grammar": "30 eggs 作主语，sell for 表示售价；just 加强语气。",
+      "listening": "听到 Meanwhile 开始对比墨西哥价格；捕捉数量 30 eggs 和价格 $3.4，区别于美国每打。"
+    },
+    {
+      "index": 4,
+      "start": 33.57,
+      "end": 38.79,
+      "text": "Those bringing eggs into the U.S. risk fines of up to $10,000.",
+      "zh": "把鸡蛋带入美国的人可能面临最高 1 万美元的罚款。",
+      "phrase": "risk fines of up to",
+      "meaning": "冒着被罚……的风险",
+      "grammar": "Those bringing eggs into the U.S. 是主语，risk 是谓语；fines of up to $10,000 是宾语。",
+      "listening": "抓住 risk fines，再听最高金额 $10,000，这是潜在处罚。"
+    },
+    {
+      "index": 5,
+      "start": 38.79,
+      "end": 43.13,
+      "text": "But officials say they usually seize and destroy the eggs.",
+      "zh": "但官员们说，他们通常会查扣并销毁这些鸡蛋。",
+      "phrase": "seize and destroy",
+      "meaning": "查扣并销毁",
+      "grammar": "they 指前文官员或当局；usually 表示通常做法。",
+      "listening": "先听到 But 转折；跟住 usually seize and destroy，注意实际处理方式。"
+    },
+    {
+      "index": 6,
+      "start": 44.27,
+      "end": 47.15,
+      "text": "They also impose a $300 penalty.",
+      "zh": "他们还会处以 300 美元的罚款。",
+      "phrase": "impose a penalty",
+      "meaning": "处以罚款",
+      "grammar": "They 继续指官员；also 连接上句；金额 $300。",
+      "listening": "听到 also impose 后抓 $300，这是通常处罚金额，不同于最高额度。"
+    },
+    {
+      "index": 7,
+      "start": 48.35,
+      "end": 51.98,
+      "text": "The Department of Agriculture banned eggs from Mexico in 2012.",
+      "zh": "农业部在 2012 年就禁止了从墨西哥进口鸡蛋。",
+      "phrase": "ban ... from",
+      "meaning": "禁止……从……来",
+      "grammar": "主语 The Department of Agriculture；banned 过去时；eggs from Mexico 宾语。",
+      "listening": "听到 banned 和 2012 年份，确认禁令时间。"
+    },
+    {
+      "index": 8,
+      "start": 53.35,
+      "end": 55.61,
+      "text": "This was due to the risk of bird flu.",
+      "zh": "这是出于禽流感风险的考虑。",
+      "phrase": "due to",
+      "meaning": "由于",
+      "grammar": "This 指上句的禁令；was due to 引出原因。",
+      "listening": "听到 due to 后抓 risk of bird flu，这是禁令原因。"
+    },
+    {
+      "index": 9,
+      "start": 57.35,
+      "end": 63.23,
+      "text": "Officials said most people arriving at international borders with eggs are truthful about their purchases.",
+      "zh": "官员们说，大多数带着鸡蛋抵达国际边境的人会如实说明自己买了鸡蛋。",
+      "phrase": "be truthful about",
+      "meaning": "对……如实相告",
+      "grammar": "most people 为主语；arriving at international borders with eggs 后置定语；are truthful about their purchases 表语。",
+      "listening": "听到 most people，抓住 truthful，确认多数人的申报行为。"
+    },
+    {
+      "index": 10,
+      "start": 64.17,
+      "end": 67.51,
+      "text": "They simply don't know bringing eggs is not allowed.",
+      "zh": "他们只是不知道携带鸡蛋是不被允许的。",
+      "phrase": "bringing eggs is not allowed",
+      "meaning": "携带鸡蛋是不被允许的",
+      "grammar": "They 指代前文大多数人；bringing eggs is not allowed 是 know 的宾语从句。",
+      "listening": "听到 don't know 后跟 bringing eggs...not allowed，确认他们不知道的是禁令。"
+    },
+    {
+      "index": 11,
+      "start": 68.79,
+      "end": 72.09,
+      "text": "\"Generally, the items are declared during the first inspection.",
+      "zh": "“通常，这些物品在第一次检查时就会被申报。”",
+      "phrase": "be declared",
+      "meaning": "被申报",
+      "grammar": "引语开头；items 指鸡蛋等物品；during the first inspection 时间状语。",
+      "listening": "听到 Generally the items are declared，注意第一次检查的申报。"
+    },
+    {
+      "index": 12,
+      "start": 72.81,
+      "end": 79.45,
+      "text": "Then the person can abandon the eggs without consequence,\" a Customs and Border Protection spokesperson said.",
+      "zh": "然后此人可以交出鸡蛋而不承担后果。”海关与边境保护局的一位发言人说。",
+      "phrase": "abandon ... without consequence",
+      "meaning": "放弃……而不承担后果",
+      "grammar": "Then 连接；the person can abandon the eggs；without consequence 介词短语；引语结束，说话人是 spokesperson。",
+      "listening": "听到 abandon the eggs without consequence，注意放弃的选项。"
+    },
+    {
+      "index": 13,
+      "start": 80.59,
+      "end": 88.69,
+      "text": "Even so, there have been a very small number of cases recently when authorities discovered eggs during further inspections.",
+      "zh": "即便如此，最近也有极少数情况，当局在进一步检查时发现了鸡蛋。",
+      "phrase": "a very small number of",
+      "meaning": "极少数的",
+      "grammar": "Even so 让步；there have been 现在完成时；when 引导定语从句修饰 cases。",
+      "listening": "听到 Even so 后抓 a very small number of cases，留意少数例外。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 1,
+      "prompt": "What do we learn from the news report about the egg price in the U.S.?",
+      "answer": "A",
+      "listen": "先对比美国前后两次蛋价，再区分涨价现象和后文谈的进口限制。",
+      "evidence": [
+        2
+      ],
+      "clip": [
+        3.0,
+        26.47
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "It has gone up sharply.",
+          "zh": "价格大幅上涨。",
+          "reason": "每打大鸡蛋的均价从1.78美元升到4.25美元，超过原来的两倍，显示价格大幅上涨。",
+          "tag": "数据对比",
+          "refs": [
+            1,
+            2
+          ]
+        },
+        {
+          "key": "B",
+          "text": "It has been fluctuating.",
+          "zh": "价格一直在波动。",
+          "reason": "报道用两个价格说明大幅上涨，未描述反复涨跌。",
+          "tag": "无中生有",
+          "refs": [
+            1,
+            2
+          ]
+        },
+        {
+          "key": "C",
+          "text": "It has risen because of bird flu.",
+          "zh": "价格因禽流感而上涨。",
+          "reason": "禽流感风险解释的是为何限制从墨西哥带蛋入境。",
+          "tag": "因果错位",
+          "refs": [
+            8
+          ]
+        },
+        {
+          "key": "D",
+          "text": "It has been consumers' concern.",
+          "zh": "价格一直是消费者关注的问题。",
+          "reason": "报道给出的是价格走势，这一处未调查消费者关注度。",
+          "tag": "原文未提",
+          "refs": []
+        }
+      ],
+      "promptZh": "从新闻报道中，我们了解到美国鸡蛋价格的什么情况？",
+      "marks": [
+        {
+          "index": 2,
+          "role": "answer",
+          "option": "A",
+          "quote": "more than double",
+          "reason": "明确说明价格超过两倍，对应大幅上涨。"
+        },
+        {
+          "index": 1,
+          "role": "trap",
+          "option": "B",
+          "quote": "last month hit $4.25",
+          "reason": "只给出单个月份的价格，不能推出波动。"
+        },
+        {
+          "index": 8,
+          "role": "trap",
+          "option": "C",
+          "quote": "bird flu",
+          "reason": "这是禁令原因，不是蛋价上涨的原因。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问从报道中了解到美国蛋价的什么情况。先听到 average price ... hit $4.25，这是当前价格。紧接着听到 That's more than double their $1.78 price，说明现在价格是原来的一点几倍以上，可以概括为 sharply。之后出现的 bird flu 是墨西哥鸡蛋禁令的原因，不能解释美国蛋价上涨。所以选 A。",
+          "refs": [
+            1,
+            2,
+            8
+          ]
+        }
+      ],
+      "strategy": "定位提到蛋价的两句，抓住价格变化和比较词 more than double，排除只与禁令或消费者关注有关的干扰项。",
+      "pairs": [
+        {
+          "index": 1,
+          "phrase": "The U.S. average price",
+          "equivalent": "egg price in the U.S.",
+          "note": "两者都在说美国鸡蛋价格。"
+        },
+        {
+          "index": 2,
+          "phrase": "more than double",
+          "equivalent": "gone up sharply",
+          "note": "原文用超过两倍表达涨幅，选项用 sharply 概括。"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "prompt": "What does the news report say about most people arriving at American borders with eggs?",
+      "answer": "C",
+      "listen": "分辨旅客是否如实申报，以及他们对哪一条入境规定不知情。",
+      "evidence": [
+        10
+      ],
+      "clip": [
+        53.28,
+        67.61
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "They don't want to abandon their eggs.",
+          "zh": "他们不想放弃自己的鸡蛋。",
+          "reason": "报道说旅客在首次检查时可以交出鸡蛋，未说大多数人不愿交。",
+          "tag": "过度推测",
+          "refs": [
+            12
+          ]
+        },
+        {
+          "key": "B",
+          "text": "They don't know they will be heavily fined.",
+          "zh": "他们不知道会被处以重罚。",
+          "reason": "罚款是可能的后果，文中说他们不了解的是携带禁令本身。",
+          "tag": "偷换内容",
+          "refs": [
+            6,
+            10
+          ]
+        },
+        {
+          "key": "C",
+          "text": "They don't know they are forbidden to bring eggs.",
+          "zh": "他们不知道禁止携带鸡蛋。",
+          "reason": "官员说多数人会如实说明买了鸡蛋，只是原先不知道这种鸡蛋禁止入境。",
+          "tag": "同义改写",
+          "refs": [
+            9,
+            10
+          ]
+        },
+        {
+          "key": "D",
+          "text": "They don't declare their eggs during the inspection.",
+          "zh": "他们在检查时没有申报自己的鸡蛋。",
+          "reason": "多数人会在初检时申报，后续检查才发现的只是少数。",
+          "tag": "与原文相反",
+          "refs": [
+            9
+          ]
+        }
+      ],
+      "promptZh": "新闻说大多数带鸡蛋到达美国边境的人怎么样？",
+      "marks": [
+        {
+          "index": 10,
+          "role": "answer",
+          "option": "C",
+          "quote": "don't know bringing eggs is not allowed",
+          "reason": "明确多数人不知道禁令。"
+        },
+        {
+          "index": 9,
+          "role": "trap",
+          "option": "D",
+          "quote": "truthful about their purchases",
+          "reason": "说明多数人如实申报，与选项不申报相反。"
+        },
+        {
+          "index": 12,
+          "role": "trap",
+          "option": "A",
+          "quote": "abandon the eggs without consequence",
+          "reason": "原文说可以交出鸡蛋而不承担后果，并未说他们不想交出。"
+        },
+        {
+          "index": 6,
+          "role": "trap",
+          "option": "B",
+          "quote": "impose a $300 penalty",
+          "reason": "这里说的是通常罚款金额，但多数人不知道的是禁令本身。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问大多数带鸡蛋到美国边境的人怎么了。先听到 most people arriving ... are truthful about their purchases，说明多数人会如实申报，所以不能说他们没有申报。接着听到 They simply don't know bringing eggs is not allowed，这才是关键：他们只是不知道带鸡蛋是禁止的。因此选 C。",
+          "refs": [
+            9,
+            10
+          ]
+        }
+      ],
+      "strategy": "先定位 most people arriving... 后面听到 truthful about their purchases，再听下句 they simply don't know bringing eggs is not allowed，可知他们不知道禁令。多数人在初检时申报，少数后来才被查出，排除不申报等。",
+      "pairs": [
+        {
+          "index": 9,
+          "phrase": "most people arriving at international borders with eggs",
+          "equivalent": "most people arriving at American borders with eggs",
+          "note": "原文的 international borders 在题干中表述为 American borders，指同一类人群。"
+        },
+        {
+          "index": 10,
+          "phrase": "don't know bringing eggs is not allowed",
+          "equivalent": "don't know they are forbidden to bring eggs",
+          "note": "原文禁令表达在选项中改写为 forbidden to bring eggs。"
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "这条消息先讲美国鸡蛋价格大涨，墨西哥鸡蛋便宜，所以有人从墨西哥带鸡蛋入境。接着说明带蛋入境要面临罚款，但官员通常查扣销毁并处以三百美元罚款。然后补充禁令是2012年因禽流感风险开始的。最后说大多数带蛋过境的人会如实申报，只是不知道禁令；极少数是在进一步检查时才被发现。",
+      "refs": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        13
+      ]
+    }
+  ]
+}

@@ -1,0 +1,625 @@
+{
+  "edition": "2024年12月六级 · 第1套",
+  "sectionName": "Section C · Recording 1",
+  "titleEn": "Seven Universal Moral Rules",
+  "titleZh": "七条普遍道德规则",
+  "summary": "牛津大学研究发现，所有社会都受七条基本道德规则维系，包括帮助家人、回报恩惠、尊重财产等。这项基于60种文化、600多份资料的研究发现，这些规则在所有社会都被视为道德，但重视程度有所不同。研究者还指出未来需要在实地更系统地收集新数据来检验理论。",
+  "structure": [
+    {
+      "label": "研究结论与七条规则",
+      "detail": "牛津大学的结论、规则的列举及其作用",
+      "start": 0,
+      "end": 4
+    },
+    {
+      "label": "普遍道德准则及解释",
+      "detail": "Curry 的引语：共通准则、原因和左右翼例子",
+      "start": 5,
+      "end": 9
+    },
+    {
+      "label": "研究目的、方法与发现",
+      "detail": "研究发表信息、目的、样本和主要结论",
+      "start": 10,
+      "end": 13
+    },
+    {
+      "label": "研究者期望与后续研究建议",
+      "detail": "Curry 的期望与 Whitehouse 对实地研究的建议",
+      "start": 14,
+      "end": 19
+    }
+  ],
+  "difficulty": "研究结论、研究者引语和未来建议交替出现，需要区分 Curry 与 Whitehouse 的不同观点。数字七、若干研究术语（如 archives、field、moral codes）和左右翼例子容易混淆。听时抓住人名、引语标志和动作对象。",
+  "id": "cet6y202412-t1s3-q16-18",
+  "groupId": "cet6y202412-t1-p3-q16-25",
+  "section": "t1s3",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/2024-12-1.json",
+  "title": "Recording 1 · Questions 16–18",
+  "audio": "cet6y202412/audio/cet6y202412-t1-p3.mp3",
+  "passageAudio": {
+    "start": 0,
+    "end": 260.68
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "start": 1.89,
+      "end": 12.46,
+      "text": "All societies are held together by seven universal moral rules, which include deferring to superiors and respecting the property of others, Oxford University has concluded.",
+      "zh": "牛津大学得出结论：所有社会都由七条普遍道德规则维系在一起，其中包括服从上级和尊重他人财产。",
+      "phrase": "be held together",
+      "meaning": "被维系在一起，团结起来",
+      "grammar": "主句为 Oxford University has concluded，前面是结论内容；which 引导非限定性定语从句，补充说明规则；deferring to 和 respecting 是并列动名词。",
+      "listening": "先听 seven universal moral rules，再听 which 后的两个例子。"
+    },
+    {
+      "index": 1,
+      "start": 13.42,
+      "end": 29.1,
+      "text": "Although many cultures are moving towards more liberal, less hierarchical organizations, the new research suggests that traditional power structures and basic values of charity and brotherhood are the cornerstones of successful societies.",
+      "zh": "尽管许多文化正在走向更自由、层级更少的组织形式，但这项新研究表明，传统权力结构以及慈善和友爱的基本价值观是成功社会的基石。",
+      "phrase": "cornerstones",
+      "meaning": "基石，基础",
+      "grammar": "Although 引导让步从句，主句谓语 suggests 后接 that 宾语从句；traditional power structures 和 basic values of charity and brotherhood 并列作主语。",
+      "listening": "注意 Although 后的让步内容，重点抓 suggests 后的结论。"
+    },
+    {
+      "index": 2,
+      "start": 30.02,
+      "end": 38.06,
+      "text": "The huge study of 60 different cultures around the world found that all communities operate under seven basic moral codes.",
+      "zh": "这项涵盖全球60种不同文化的大型研究发现，所有社群都遵循七条基本道德准则。",
+      "phrase": "operate under",
+      "meaning": "在…之下运作，受…约束",
+      "grammar": "主句主语是 The huge study，谓语 found，that 引导宾语从句；of 60 different cultures 作定语修饰 study。",
+      "listening": "听到 study of 60 cultures 后，抓 found 后的 all communities 和 seven basic moral codes。"
+    },
+    {
+      "index": 3,
+      "start": 38.06,
+      "end": 52.42,
+      "text": "Those universal rules are: help your family, help your group, return favors, be brave, defer to superiors, divide resources fairly, and respect the property of others.",
+      "zh": "这些普遍规则是：帮助家人、帮助团体、回报恩惠、勇敢、服从上级、公平分配资源以及尊重他人财产。",
+      "phrase": "return favors",
+      "meaning": "回报恩惠",
+      "grammar": "冒号后列举七个并列的祈使短语或不定式；注意并列结构。",
+      "listening": "听冒号后的列举，可用数字七来核对。"
+    },
+    {
+      "index": 4,
+      "start": 53.54,
+      "end": 67.96,
+      "text": "The character traits held for every kind of community, be they traditional hunter gatherers or advanced civilizations, helping to uphold civilized society and foster social cooperation, researchers found.",
+      "zh": "研究人员发现，这些品质适用于每一种社群——无论是传统的狩猎采集者还是先进文明——都有助于维护文明社会和促进社会合作。",
+      "phrase": "uphold",
+      "meaning": "维护，支持",
+      "grammar": "句子结构松散，be they... 是让步插入语；主句 researchers found，前面整体是 found 的宾语从句；helping 现在分词短语补充说明 traits 的作用。",
+      "listening": "注意插入语 be they... 后继续听 helping to uphold...，抓住主语 traits 和作用。"
+    },
+    {
+      "index": 5,
+      "start": 69.36,
+      "end": 74.42,
+      "text": "\"Everyone everywhere shares a common moral code,\" said Dr.",
+      "zh": "“每个地方的每个人都共享一套共同的道德准则，”博士说。",
+      "phrase": "share a common moral code",
+      "meaning": "共享一套共同的道德准则",
+      "grammar": "直接引语被 said Dr. 分割，注意 said 后是 Dr.，完整人名在下一句。",
+      "listening": "先听引语内容，再听 said Dr.，注意人名还未完整。"
+    },
+    {
+      "index": 6,
+      "start": 74.42,
+      "end": 78.92,
+      "text": "Oliver Scott Curry, lead author and senior researcher at Oxford.",
+      "zh": "奥利弗·斯科特·库里，该研究的首席作者、牛津大学高级研究员。",
+      "phrase": "lead author",
+      "meaning": "第一作者，首席作者",
+      "grammar": "名词短语作前一句 Dr. 的同位语，补充身份。",
+      "listening": "听到 Oliver Scott Curry 和 lead author，确认这是引述来源。"
+    },
+    {
+      "index": 7,
+      "start": 80.24,
+      "end": 87.34,
+      "text": "\"These seven moral rules appear to be universal across cultures, because people face the same social problems.",
+      "zh": "“这七条道德规则在不同文化中似乎具有普遍性，因为人们面临着相同的社会问题。”",
+      "phrase": "appear to be",
+      "meaning": "似乎，好像",
+      "grammar": "because 引导原因状语从句；appear to be 表示推测。",
+      "listening": "听到 because 后，抓 same social problems 解释规则普遍的原因。"
+    },
+    {
+      "index": 8,
+      "start": 87.34,
+      "end": 100.84,
+      "text": "Even if some of these traits look right-wing or conservative, for example, deferring to authority, left-wing people will still have a group loyalty and deference to someone or something.",
+      "zh": "即使其中一些特质看起来偏右翼或保守，例如服从权威，左翼人士仍然会有群体忠诚以及对某人或某事的服从。",
+      "phrase": "deferring to authority",
+      "meaning": "服从权威",
+      "grammar": "Even if 引导让步从句，主句 left-wing people will still have...；for example 是插入语。",
+      "listening": "听 Even if 后的保守例子，重点在主句的左翼人士仍然有忠诚和服从。"
+    },
+    {
+      "index": 9,
+      "start": 101.58,
+      "end": 107.22,
+      "text": "This shows there really is more that unites us than divides us.\"",
+      "zh": "这表明，真正让我们团结的因素多于让我们分裂的因素。”",
+      "phrase": "unite",
+      "meaning": "团结，联合",
+      "grammar": "This shows 后接省略 that 的宾语从句；比较结构 more... than...；句尾是引语结束。",
+      "listening": "听到 more that unites us than divides us，抓住比较双方。"
+    },
+    {
+      "index": 10,
+      "start": 107.16,
+      "end": 122.7,
+      "text": "The study published in Current Anthropology is the largest and most comprehensive and widespread survey of morals ever conducted and aimed to find out whether different societies had different versions of morality.",
+      "zh": "这项发表在《当代人类学》上的研究是迄今为止规模最大、最全面、范围最广的道德调查，旨在探究不同社会是否拥有不同版本的道德。",
+      "phrase": "comprehensive",
+      "meaning": "全面的，综合的",
+      "grammar": "主句有两个并列谓语 is 和 aimed to find out；published 过去分词作定语；whether 引导宾语从句。",
+      "listening": "听到 published in... 作插入，重点抓 aimed to find out 后的 whether 从句。"
+    },
+    {
+      "index": 11,
+      "start": 123.52,
+      "end": 132.86,
+      "text": "The team accessed the world's best archives to analyze accounts from more than 600 sources of 60 societies around the world.",
+      "zh": "研究团队查阅了世界上最好的档案，分析了来自全球60个社会、600多份资料中的记述。",
+      "phrase": "archives",
+      "meaning": "档案，档案馆",
+      "grammar": "不定式 to analyze 表目的；from more than 600 sources of 60 societies 作 accounts 的后置定语。",
+      "listening": "注意数字 600 sources 和 60 societies，区分两者。"
+    },
+    {
+      "index": 12,
+      "start": 132.86,
+      "end": 142.78,
+      "text": "They found that the seven rules were considered morally good in all societies and were observed across all continents, religions and politics.",
+      "zh": "他们发现，这七条规则在所有社会都被视为道德的，并且在各大洲、各种宗教和政治制度中都被遵守。",
+      "phrase": "be observed",
+      "meaning": "被遵守，被奉行",
+      "grammar": "found that 引导宾语从句，从句有两个并列谓语 were considered 和 were observed；across all continents, religions and politics 作状语。",
+      "listening": "先抓 that 后的 seven rules，再听 were considered morally good 和 were observed，注意并列。"
+    },
+    {
+      "index": 13,
+      "start": 143.82,
+      "end": 148.32,
+      "text": "However, some communities valued certain rules more highly than others.",
+      "zh": "然而，一些社群比另一些社群更重视某些规则。",
+      "phrase": "value... highly",
+      "meaning": "高度重视",
+      "grammar": "However 表示转折；more highly than others 比较结构。",
+      "listening": "听到 However 后，注意比较对象 some communities 和 others。"
+    },
+    {
+      "index": 14,
+      "start": 149.78,
+      "end": 149.98,
+      "text": "Dr.",
+      "zh": "“博士。”",
+      "phrase": "Dr.",
+      "meaning": "博士（头衔）",
+      "grammar": "单独一句，实际是下一句人名前的称呼。",
+      "listening": "听到 Dr. 后，等待完整人名。"
+    },
+    {
+      "index": 15,
+      "start": 150.26,
+      "end": 161.98,
+      "text": "Curry hopes that this research helps to promote mutual understanding between people of different cultures and appreciation of what we have in common and how and why we differ.",
+      "zh": "库里希望这项研究有助于促进不同文化背景的人们之间的相互理解，并增进对彼此共同点以及差异方式和原因的认知。",
+      "phrase": "mutual understanding",
+      "meaning": "相互理解",
+      "grammar": "hopes that 引导宾语从句，从句谓语 helps to promote A and B，其中 B 是 appreciation of what... and how and why...；注意并列结构。",
+      "listening": "听到 Curry hopes that 后，抓 promote 后的两个宾语：mutual understanding 和 appreciation。"
+    },
+    {
+      "index": 16,
+      "start": 162.98,
+      "end": 173.46,
+      "text": "Co-author professor Harvey Whitehouse said social scientists should now set about testing the theory in the field, rather than relying on old data.",
+      "zh": "合著者哈维·怀特豪斯教授说，社会科学家现在应该着手在实地检验这一理论，而不是依赖旧数据。",
+      "phrase": "set about doing",
+      "meaning": "着手做某事",
+      "grammar": "said 后省略 that；should set about testing... rather than relying... 并列。",
+      "listening": "听到 Harvey Whitehouse 后，抓 should set about testing... 和 rather than relying on old data。"
+    },
+    {
+      "index": 17,
+      "start": 174.22,
+      "end": 178.76,
+      "text": "\"This study was based on historical descriptions of cultures around the world,\" he said.",
+      "zh": "“这项研究基于对世界各地文化的历史描述，”他说。",
+      "phrase": "be based on",
+      "meaning": "基于",
+      "grammar": "直接引语，said 后省略宾语；historical descriptions 是名词短语。",
+      "listening": "听到 This study was based on... 后，注意 historical descriptions。"
+    },
+    {
+      "index": 18,
+      "start": 179.38,
+      "end": 185.08,
+      "text": "\"These descriptions were made independent of and prior to the theory we're testing.",
+      "zh": "“这些描述是在我们正在检验的理论之前独立完成的。”",
+      "phrase": "prior to",
+      "meaning": "在…之前",
+      "grammar": "prior to 后接名词短语 the theory we're testing；we're testing 是省略 that 的定语从句。",
+      "listening": "听到 independent of and prior to，注意两个并列介词短语，说明描述与理论无关联。"
+    },
+    {
+      "index": 19,
+      "start": 185.94,
+      "end": 195.88,
+      "text": "In future, if social scientists are serious about testing theories of morality, they will need to gather new data, more systematically, out in the field.\"",
+      "zh": "将来，如果社会科学家认真对待检验道德理论，他们就需要在实地更系统地收集新数据。”",
+      "phrase": "out in the field",
+      "meaning": "在实地，在现场",
+      "grammar": "if 引导条件从句，主句 they will need to gather new data...；more systematically 是插入副词，out in the field 是地点状语。",
+      "listening": "听到 if 后条件，重点在主句 gather new data，并注意 more systematically 和 out in the field。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 16,
+      "prompt": "What do we learn from the conclusion of the Oxford University researchers?",
+      "answer": "C",
+      "listen": "这些说法有重叠，记下「谁／有几条／起什么作用」，再区分研究开场结论和后面引用的话。",
+      "evidence": [
+        0,
+        5
+      ],
+      "clip": [
+        1.88,
+        74.42
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "All societies are built upon the cornerstones of basic values.",
+          "zh": "基本价值构成社会根基。",
+          "tag": "概括不全",
+          "reason": "后文确实提到 basic values 和 cornerstones，但那是针对成功社会的基石，且遗漏了七条规则，范围也不对。",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Everyone everywhere demonstrates seven character traits.",
+          "zh": "所有人都表现出七种品质。",
+          "tag": "偷换概念",
+          "reason": "原文说的是所有社会遵循七条规则，而不是每个人都展示七种品质，主体和动作都被替换。",
+          "refs": [
+            0,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "key": "C",
+          "text": "All societies are kept together by seven basic moral rules.",
+          "zh": "七条道德规则维系社会。",
+          "tag": "原文概括",
+          "reason": "数量、范围和作用三个要点都与开场结论一致：所有社会由七条普遍规则维系。",
+          "refs": [
+            0,
+            5
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Everyone everywhere shares a universal moral standard.",
+          "zh": "人人有共同道德标准。",
+          "tag": "概括不全",
+          "reason": "接近 Curry 的引语，但少了七条规则和维系社会这两个关键细节。",
+          "refs": [
+            5
+          ]
+        }
+      ],
+      "promptZh": "从牛津大学研究者的结论中我们能了解到什么？",
+      "marks": [
+        {
+          "index": 0,
+          "role": "answer",
+          "option": "C",
+          "quote": "All societies are held together by seven universal moral rules",
+          "reason": "直接对应正确选项：所有社会由七条普遍规则维系。"
+        },
+        {
+          "index": 1,
+          "role": "trap",
+          "option": "A",
+          "quote": "cornerstones of successful societies",
+          "reason": "这里说的是成功社会的基石，不是所有社会，而且没有提到七条规则。"
+        },
+        {
+          "index": 4,
+          "role": "trap",
+          "option": "B",
+          "quote": "character traits",
+          "reason": "原文指社群的品质，且没有说每个人展示七种品质。"
+        },
+        {
+          "index": 5,
+          "role": "trap",
+          "option": "D",
+          "quote": "Everyone everywhere shares a common moral code",
+          "reason": "这句话强调共通准则，但完全没有提到七条规则和维系社会的功能。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题目问牛津研究者得出的结论。开头直接听到 All societies are held together by seven universal moral rules，数量、范围和作用都对上了 C。后面 Curry 说 Everyone everywhere shares a common moral code，容易误选 D，但 D 少了七条规则和维系社会这两个细节。A 的基石说法来自研究结果，但针对的是成功社会，也不包含七条规则。B 把社会遵循规则说成个人展示品质，主体错了。所以抓住开头结论句即可。",
+          "refs": [
+            0,
+            1,
+            4,
+            5
+          ]
+        }
+      ],
+      "strategy": "题干问结论，应定位开头 Oxford University has concluded 后的内容。抓住主语 all societies、数量 seven 和谓语 held together，对照选项时优先排除只抓单点或扩大主体的选项。",
+      "pairs": [
+        {
+          "phrase": "All societies are held together",
+          "equivalent": "All societies are kept together",
+          "note": "held together 与 kept together 同义替换。",
+          "index": 0
+        },
+        {
+          "phrase": "seven universal moral rules",
+          "equivalent": "seven basic moral rules",
+          "note": "universal 与 basic 近义，都指普遍基本规则。",
+          "index": 0
+        }
+      ]
+    },
+    {
+      "number": 17,
+      "prompt": "What did the new study by Oxford researchers aim to do?",
+      "answer": "B",
+      "listen": "听这项研究起初要调查什么。谈左右翼的例子和研究目的容易混在一起。",
+      "evidence": [
+        10
+      ],
+      "clip": [
+        101.51,
+        122.72
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Ascertain whether deferring to authority was confined to right-wing people.",
+          "zh": "确定服从权威是否仅限于右翼人士。",
+          "tag": "细节错位",
+          "reason": "右翼和服从权威只是解释规则普遍性时举的例子，并非研究目的。",
+          "refs": [
+            8
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Find out whether different societies had different versions of morality.",
+          "zh": "查明不同社会是否拥有不同版本的道德。",
+          "tag": "原词复现",
+          "reason": "aimed to find out 后的内容直接对应 B，研究目的就是探究不同社会的道德版本是否不同。",
+          "refs": [
+            10
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Make clear whether all societies faced the same moral issues.",
+          "zh": "弄清楚所有社会是否面临相同的道德问题。",
+          "tag": "原因混淆",
+          "reason": "相同的社会问题被用来解释规则为何普遍，并不是研究要调查的对象。",
+          "refs": [
+            7
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Find out whether left-wing people still had a group loyalty.",
+          "zh": "查明左翼人士是否仍有群体忠诚。",
+          "tag": "细节错位",
+          "reason": "左翼的群体忠诚只是说明规则可以跨文化存在的例子，不是研究目的。",
+          "refs": [
+            8
+          ]
+        }
+      ],
+      "promptZh": "牛津大学研究者的新研究旨在做什么？",
+      "marks": [
+        {
+          "index": 10,
+          "role": "answer",
+          "option": "B",
+          "quote": "whether different societies had different versions of morality",
+          "reason": "直接对应正确选项：探究不同社会道德版本是否不同。"
+        },
+        {
+          "index": 8,
+          "role": "trap",
+          "option": "A",
+          "quote": "deferring to authority",
+          "reason": "这是解释规则普遍性时举的保守例子，与研究目的无关。"
+        },
+        {
+          "index": 7,
+          "role": "trap",
+          "option": "C",
+          "quote": "face the same social problems",
+          "reason": "相同社会问题是规则普遍的原因，不是研究目的。"
+        },
+        {
+          "index": 8,
+          "role": "trap",
+          "option": "D",
+          "quote": "left-wing people will still have a group loyalty",
+          "reason": "左翼群体忠诚同样是例子，不是研究要调查的目标。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题目问新研究的目的。听到 study published... 后，重点抓 aimed to find out whether different societies had different versions of morality，这就是 B 的同义复现。A 和 D 里的右翼服从、左翼群体忠诚都来自后文解释规则普遍性的例子，不是研究目的。C 的相同社会问题也是解释原因，不是要调查的对象。所以跟住 aimed to find out 就能选 B。",
+          "refs": [
+            7,
+            8,
+            10
+          ]
+        }
+      ],
+      "strategy": "题干关键词 aim to do 对应原文 aimed to find out。听到研究发表信息后，直接定位目的从句 whether different societies had different versions of morality。右翼左翼例子和相同社会问题都是干扰，注意区分目的与解释。",
+      "pairs": [
+        {
+          "phrase": "whether different societies had different versions of morality",
+          "equivalent": "whether different societies had different versions of morality",
+          "note": "原文与选项完全一致。",
+          "index": 10
+        }
+      ]
+    },
+    {
+      "number": 18,
+      "prompt": "What does Harvey Whitehouse think social scientists should do to theories of morality?",
+      "answer": "D",
+      "listen": "听人名切换，先区分 Curry 的愿望和 Whitehouse 给下一步研究的建议。",
+      "evidence": [
+        19
+      ],
+      "clip": [
+        179.31,
+        195.9
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Make independent descriptions of cultures around the world.",
+          "zh": "独立记述世界文化。",
+          "tag": "时态错位",
+          "reason": "独立描述是旧资料的来源特点，不是未来要做的动作。",
+          "refs": [
+            18
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Strive to understand the basic differences between peoples.",
+          "zh": "努力理解人与人之间的基本差异。",
+          "tag": "主体偷换",
+          "reason": "促进相互理解是 Curry 的愿望，不是 Whitehouse 的建议。",
+          "refs": [
+            15
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Appreciate the foundational value of the existing data.",
+          "zh": "肯定现有数据的奠基价值。",
+          "tag": "反向干扰",
+          "reason": "Whitehouse 明确说 rather than relying on old data，主张走出旧数据。",
+          "refs": [
+            16
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Carry out systematic field studies to gather new data.",
+          "zh": "做系统实地研究收集新数据。",
+          "tag": "同义改写",
+          "reason": "原文要求 gather new data, more systematically, out in the field，与 D 一致。",
+          "refs": [
+            19
+          ]
+        }
+      ],
+      "promptZh": "哈维·怀特豪斯认为社会科学家应该对道德理论做什么？",
+      "marks": [
+        {
+          "index": 19,
+          "role": "answer",
+          "option": "D",
+          "quote": "gather new data, more systematically, out in the field",
+          "reason": "直接对应正确选项：在实地系统收集新数据。"
+        },
+        {
+          "index": 18,
+          "role": "trap",
+          "option": "A",
+          "quote": "independent of and prior to the theory",
+          "reason": "这是对旧资料特点的描述，不是建议要做的事。"
+        },
+        {
+          "index": 15,
+          "role": "trap",
+          "option": "B",
+          "quote": "mutual understanding between people of different cultures",
+          "reason": "这是 Curry 的期望，不是 Whitehouse 的观点。"
+        },
+        {
+          "index": 16,
+          "role": "trap",
+          "option": "C",
+          "quote": "rather than relying on old data",
+          "reason": "Whitehouse 反对依赖旧数据，与 C 的肯定现有数据相反。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题目问 Whitehouse 对社会科学家的建议。听到 Co-author professor Harvey Whitehouse said 后，先听到 should now set about testing the theory in the field, rather than relying on old data，说明要实地测试而不是依赖旧数据。接着他解释旧数据独立于理论，最后明确说 they will need to gather new data, more systematically, out in the field。综合起来就是 D。A 的独立描述是旧资料特点，B 是 Curry 的愿望，C 与 rather than relying on old data 相反。",
+          "refs": [
+            15,
+            16,
+            18,
+            19
+          ]
+        }
+      ],
+      "strategy": "先定位人名 Harvey Whitehouse，然后注意他的建议动作：set about testing theory in the field rather than relying on old data，后文进一步解释需要 gather new data, more systematically, out in the field。正确答案 D 是后文的同义概括。",
+      "pairs": [
+        {
+          "phrase": "gather new data, more systematically, out in the field",
+          "equivalent": "gather new data",
+          "note": "选项概括了原文的具体动作。",
+          "index": 19
+        },
+        {
+          "phrase": "more systematically, out in the field",
+          "equivalent": "systematic field studies",
+          "note": "原文副词和地点状语改写为形容词和名词。",
+          "index": 19
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "这篇讲座报道牛津大学的一项研究。开头直接给出结论：所有社会都由七条普遍道德规则维系，例如帮助家人、回报恩惠、尊重财产等。研究者解释这些规则普遍存在，因为人们面临相同的社会问题，甚至左右翼的例子也说明共性大于差异。中间介绍研究方法：基于60个社会、600多份资料，发现七条规则在所有社会都被视为道德，但重视程度不同。最后 Curry 希望研究促进理解，Whitehouse 则认为科学家需要在实地更系统地收集新数据来检验理论。",
+      "refs": [
+        0,
+        1,
+        2,
+        3,
+        7,
+        8,
+        10,
+        11,
+        12,
+        15,
+        16,
+        19
+      ]
+    }
+  ]
+}

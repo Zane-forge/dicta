@@ -27,6 +27,9 @@ import { getShadowingStatus, handleShadowingRoute } from "./shadowing/routes.ts"
 import { createOpenAiVisionOcrProvider, type ImportOcrProvider } from "./imports/ocr.ts";
 import { handleImportRoute } from "./imports/routes.ts";
 import { createPythonImportRunner, type ImportJobRunner } from "./imports/runner.ts";
+import { createReviewAiClient, type ReviewAiClient } from "./reviewAi/client.ts";
+import { ReviewAiRateLimiter } from "./reviewAi/rateLimit.ts";
+import { handleReviewAiAsk } from "./reviewAi/routes.ts";
 import type { Config } from "./config.ts";
 import { getDailyMaterialDetail, getTodayDailyList, readDailyAudio } from "./daily.ts";
 import {
@@ -140,6 +143,7 @@ export function createApp(
   notifier?: FeedbackNotifier,
   importOcrProvider?: ImportOcrProvider,
   importJobRunner?: ImportJobRunner,
+  options: { reviewAiClient?: ReviewAiClient } = {},
 ) {
   const auth = smsAuth(db,config,gateway,clock);
   const feedbackNotifier = notifier ?? createFeishuAppNotifier(db, config) ??
@@ -155,6 +159,8 @@ export function createApp(
     baseUrl: config.importOcrBaseUrl,
     usageDir: config.importMaterialsDir,
   });
+  const reviewAiClient = options.reviewAiClient ?? createReviewAiClient(config);
+  const reviewAiLimiter = new ReviewAiRateLimiter(config.reviewAiRateLimitPerMin, config.reviewAiRateLimitPerDay);
   const importRunner = importJobRunner ?? createPythonImportRunner(config);
   const importOcrBodyLimit = Math.ceil((config.importMaxImageBytes * 3 * 4) / 3) + 256 * 1024;
   const shadowingLimiter = new ShadowingRateLimiter({
@@ -195,7 +201,10 @@ export function createApp(
           const params = new URL(req.url!, "http://localhost").searchParams;
           const daysParam = params.get("days");
           const days = daysParam ? Number(daysParam) : 30;
-          return summarizeDailyCosts(config.dailyContentDir, { days });
+          return summarizeDailyCosts(config.dailyContentDir, {
+            days,
+            batchCostsPath: config.batchCostsPath,
+          });
         }
         case "GET /api/admin/daily/editions": {
           const params = new URL(req.url!, "http://localhost").searchParams;
@@ -402,6 +411,8 @@ export function createApp(
             req.method === "POST",
           );
         }
+        case "POST /api/papers/review-ai/ask":
+          return handleReviewAiAsk(req, res, body, { config, userId, now, client: reviewAiClient, limiter: reviewAiLimiter });
         case "GET /api/account/points": {
           const params = new URL(req.url ?? "/api/account/points", "http://localhost").searchParams;
           const parsePositiveParam = (name: string, max?: number) => {

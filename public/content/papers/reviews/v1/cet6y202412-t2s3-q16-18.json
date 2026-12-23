@@ -1,0 +1,701 @@
+{
+  "edition": "2024 年 12 月六级 · 第 2 套",
+  "sectionName": "Section C · Recording 1",
+  "titleEn": "Brain-Boosting Food and Drink for Revision",
+  "titleZh": "备考复习期间的健脑饮食",
+  "summary": "一名营养专家在备考季谈饮食对复习的帮助。她先指出咖啡虽有好处但需控制时间和用量，再推荐全谷物、莓果、坚果等健脑食物，并强调食物优于补充剂、充足饮水和规律进餐也很重要。",
+  "structure": [
+    {
+      "label": "引入",
+      "detail": "考试季与提分压力",
+      "start": 0,
+      "end": 1
+    },
+    {
+      "label": "核心话题",
+      "detail": "营养专家推荐健脑饮食",
+      "start": 2,
+      "end": 2
+    },
+    {
+      "label": "咖啡的益处与提醒",
+      "detail": "咖啡的短期效果、个体差异及控制建议",
+      "start": 3,
+      "end": 9
+    },
+    {
+      "label": "谷物、莓果和坚果",
+      "detail": "稳定血糖、抗衰老及选择注意",
+      "start": 10,
+      "end": 17
+    },
+    {
+      "label": "食物优先于补充剂",
+      "detail": "批评补剂优先，强调多样化饮食与天然食物",
+      "start": 18,
+      "end": 21
+    },
+    {
+      "label": "饮水与规律进餐",
+      "detail": "补充水分、避免跳餐以保证大脑能量",
+      "start": 22,
+      "end": 24
+    }
+  ],
+  "difficulty": "这段讲座信息点密集，咖啡优点和限制、全谷物与莓果坚果的例子、补充剂和天然食物的对比都可能在听时混淆。可以把 But 后讲者的个人观点、So 后的操作建议和 Finally 后的收束分别标注，分清哪些是背景、哪些是真正建议。",
+  "id": "cet6y202412-t2s3-q16-18",
+  "groupId": "cet6y202412-t2-p3-q16-25",
+  "section": "t2s3",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/2024-12-2.json",
+  "title": "Recording 1 · Questions 16–18",
+  "audio": "cet6y202412/audio/cet6y202412-t2-p3.mp3",
+  "passageAudio": {
+    "start": 0,
+    "end": 236.63
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "start": 1.97,
+      "end": 5.49,
+      "text": "It's revision time for exams and dissertations.",
+      "zh": "现在是考试和学位论文的复习时间。",
+      "phrase": "revision time",
+      "meaning": "复习时间",
+      "grammar": "It's 表示时间。for 引出复习的对象，exams 和 dissertations 并列。",
+      "listening": "听清 revision time，抓住全文的时间背景。"
+    },
+    {
+      "index": 1,
+      "start": 6.15,
+      "end": 12.09,
+      "text": "The pressure is on, so you want all the help you can get to aid your memory and raise your grades.",
+      "zh": "压力来了，所以你想尽一切办法帮助记忆、提高成绩。",
+      "phrase": "raise your grades",
+      "meaning": "提高成绩",
+      "grammar": "The pressure is on 表示压力很大。so 后说明目的，aid 和 raise 并列。you want all the help you can get 包含定语从句。",
+      "listening": "先听 to aid 和 and 后面的 raise，两处都是听众想要达到的目标。"
+    },
+    {
+      "index": 2,
+      "start": 13.11,
+      "end": 23.93,
+      "text": "As a nutrition expert, I want to say that eating well can make a real difference to your revision regime—so what brain-boosting food and drink would I recommend?",
+      "zh": "作为营养专家，我想说，吃得好对复习安排真的很有帮助。那么，我推荐哪些健脑食物和饮品呢？",
+      "phrase": "brain-boosting",
+      "meaning": "健脑的",
+      "grammar": "As a nutrition expert 表明身份。that 引导从句，eating well 是动名词短语作主语。破折号后 so 引出问题。",
+      "listening": "听清 brain-boosting food and drink，这是讲者接下来要展开的推荐范围。"
+    },
+    {
+      "index": 3,
+      "start": 25.37,
+      "end": 26.83,
+      "text": "Coffee can have numerous benefits.",
+      "zh": "咖啡可能有很多好处。",
+      "phrase": "numerous benefits",
+      "meaning": "许多好处",
+      "grammar": "情态动词 can 表示可能性，并非绝对。",
+      "listening": "先抓住 benefits，预判后面会讲咖啡的优点，但也可能转折。"
+    },
+    {
+      "index": 4,
+      "start": 27.49,
+      "end": 34.93,
+      "text": "However, while coffee may make you more alert, individuals can build up a tolerance, meaning this is short-lived.",
+      "zh": "不过，虽然咖啡可能让你更清醒，但人会产生耐受性，也就是说这种效果是短暂的。",
+      "phrase": "build up a tolerance",
+      "meaning": "产生耐受性",
+      "grammar": "while 引导让步从句，主句说 can build up。meaning 后是对前面效果的补充说明，this 指提神效果。",
+      "listening": "听到 However 后留意转折，再听 build up a tolerance，确认提神效果不持久。"
+    },
+    {
+      "index": 5,
+      "start": 36.03,
+      "end": 41.13,
+      "text": "Coffee can also increase blood sugar and eventually cause lack of focus and energy.",
+      "zh": "咖啡还可能使血糖升高，最终导致注意力不集中、精力不足。",
+      "phrase": "increase blood sugar",
+      "meaning": "使血糖升高",
+      "grammar": "and 连接 increase 和 cause 两个并列动作，eventually 表示最终后果。",
+      "listening": "先听 increase，再跟住 eventually cause，把两个后果分开。"
+    },
+    {
+      "index": 6,
+      "start": 42.01,
+      "end": 45.51,
+      "text": "It's also worth noting that people react differently to coffee.",
+      "zh": "另外值得注意的是，人们对咖啡的反应因人而异。",
+      "phrase": "react differently",
+      "meaning": "反应不同",
+      "grammar": "It's worth noting that 是常用句式，表示值得注意。that 后是完整句子。",
+      "listening": "听到 Also 后准备接收补充信息，留意 differently，预示后面会出现对比。"
+    },
+    {
+      "index": 7,
+      "start": 45.51,
+      "end": 53.93,
+      "text": "Some people can drink it at midnight and go straight to sleep, whereas others get feelings of anxiety after a small amount.",
+      "zh": "有些人半夜喝咖啡也能倒头就睡，而另一些人喝一点点就会感到焦虑。",
+      "phrase": "go straight to sleep",
+      "meaning": "立刻入睡",
+      "grammar": "Some people ... whereas others ... 构成对照。it 指咖啡，after a small amount 是时间状语。",
+      "listening": "听 whereas 前后的对比，把两种人的反应分开。"
+    },
+    {
+      "index": 8,
+      "start": 55.07,
+      "end": 60.61,
+      "text": "Also remember that coffee from a coffee shop may be stronger than coffee made at home.",
+      "zh": "还要记住，咖啡店卖的咖啡可能比自己在家煮的浓。",
+      "phrase": "stronger than",
+      "meaning": "比……更浓",
+      "grammar": "比较 coffee from a coffee shop 和 coffee made at home。may be stronger 表示可能性。",
+      "listening": "听到 Also remember 后，比较两个来源，尤其是 stronger，说明浓度不同。"
+    },
+    {
+      "index": 9,
+      "start": 61.35,
+      "end": 70.97,
+      "text": "So stop drinking coffee by 2 pm and have a maximum of 2 cups of coffee a day, but be aware of your own reaction to it.",
+      "zh": "所以要在下午两点前停止喝咖啡，每天最多喝两杯，同时注意自己的反应。",
+      "phrase": "a maximum of",
+      "meaning": "最多",
+      "grammar": "stop doing 表示停止做某事。and 连接两个建议。but 补充第三个提醒。",
+      "listening": "先听 stop drinking coffee by 2 pm，再听 a maximum of，两个数量限制一起记。"
+    },
+    {
+      "index": 10,
+      "start": 71.89,
+      "end": 74.75,
+      "text": "Whole grain foods will ward off hunger.",
+      "zh": "全谷物食品能抵御饥饿。",
+      "phrase": "ward off",
+      "meaning": "抵御，防止",
+      "grammar": "Whole grain foods 作主语，will 表将来或一般预测。",
+      "listening": "听清 Whole grain foods 和 ward off，确认全谷物的作用。"
+    },
+    {
+      "index": 11,
+      "start": 75.81,
+      "end": 78.27,
+      "text": "Examples include porridge and whole wheat bread.",
+      "zh": "例如燕麦粥和全麦面包。",
+      "phrase": "whole wheat bread",
+      "meaning": "全麦面包",
+      "grammar": "Examples include 后接两个并列例子。",
+      "listening": "听到 examples 后迅速抓住两个食物名称。"
+    },
+    {
+      "index": 12,
+      "start": 79.51,
+      "end": 87.69,
+      "text": "Combining whole grain foods with protein will help keep your blood sugar levels balanced, which is essential for mood and concentration.",
+      "zh": "把全谷物和蛋白质搭配食用，有助于保持血糖平稳，这对情绪和注意力都很重要。",
+      "phrase": "keep your blood sugar levels balanced",
+      "meaning": "保持血糖水平平衡",
+      "grammar": "动名词短语 combining ... 作主语，which 引导非限制性定语从句，指前面整件事。",
+      "listening": "先听 Combining ... with protein，再听 keep ... balanced，最后确认 which 解释重要性。"
+    },
+    {
+      "index": 13,
+      "start": 89.05,
+      "end": 92.83,
+      "text": "Berries and nuts are a convenient and nutritious snack.",
+      "zh": "莓果和坚果是方便又有营养的零食。",
+      "phrase": "nutritious snack",
+      "meaning": "有营养的零食",
+      "grammar": "主语 Berries and nuts 是复数，但表语用 a ... snack 表示一类事物。",
+      "listening": "听到 Berries and nuts 后，准备接收两个描述形容词 convenient 和 nutritious。"
+    },
+    {
+      "index": 14,
+      "start": 93.71,
+      "end": 100.85,
+      "text": "Blueberries, like many dark colored fruits and vegetables, can slow down brain damage and age-related decline.",
+      "zh": "蓝莓和许多深色果蔬一样，能延缓大脑损伤和与年龄相关的衰退。",
+      "phrase": "slow down",
+      "meaning": "减缓",
+      "grammar": "Blueberries 是主语，like 短语作比较。can slow down 后接两个并列宾语。",
+      "listening": "先听 Blueberries，再听 like 说明它属于哪类食物；跟住 can slow down 后的两个宾语。"
+    },
+    {
+      "index": 15,
+      "start": 101.99,
+      "end": 104.13,
+      "text": "Frozen berries are also a good choice.",
+      "zh": "冷冻莓果也是不错的选择。",
+      "phrase": "a good choice",
+      "meaning": "一个不错的选择",
+      "grammar": "also 表示补充，Frozen berries 是特指经过冷冻的莓果。",
+      "listening": "听到 Frozen berries 时留意它也被列为好选择。"
+    },
+    {
+      "index": 16,
+      "start": 104.81,
+      "end": 109.79,
+      "text": "They are usually cheap, last longer and don't lose their nutrients when frozen.",
+      "zh": "它们通常便宜、保存时间长，而且冷冻时不会失去营养。",
+      "phrase": "lose their nutrients",
+      "meaning": "失去营养",
+      "grammar": "They 指代 frozen berries。三个并列谓语：are、last、don't lose。when frozen 是时间状语。",
+      "listening": "听到 They 后要回到上一句的 Frozen berries。再听三个并列优点，特别是 don't lose。"
+    },
+    {
+      "index": 17,
+      "start": 111.01,
+      "end": 117.65,
+      "text": "But flavored and coated nuts are less healthy as they contain added oil, salt, and sugar.",
+      "zh": "但调味坚果和裹糖坚果不太健康，因为它们含有添加的油、盐和糖。",
+      "phrase": "flavored and coated nuts",
+      "meaning": "调味和裹层坚果",
+      "grammar": "But 引出对比。as 引导原因，they 指前面提到的坚果。",
+      "listening": "听到 But 后准备转折，跟住 less healthy 和 as they contain，区分不健康的原因。"
+    },
+    {
+      "index": 18,
+      "start": 119.79,
+      "end": 124.35,
+      "text": "Doctors often recommend taking vitamin supplements to top up on the nutrients you need.",
+      "zh": "医生常常建议服用维生素补充剂来补足所需营养。",
+      "phrase": "top up on",
+      "meaning": "补充",
+      "grammar": "recommend doing 是固定搭配。to top up 表示目的。",
+      "listening": "先抓住 Doctors 和 recommend，确认这是医生的常见建议，不等同于讲者观点。"
+    },
+    {
+      "index": 19,
+      "start": 124.83,
+      "end": 138.27,
+      "text": "But I would say food should always come before supplements and the key to getting as many nutrients as possible is to eat a varied diet with lots of different colors such as frozen berries and dark green vegetables.",
+      "zh": "但我要说，食物应始终优先于补充剂。获取尽可能多营养的关键是吃多样化的饮食，包含各种颜色的食物，比如冷冻莓果和深绿色蔬菜。",
+      "phrase": "come before",
+      "meaning": "优先于",
+      "grammar": "But 转折，强调讲者观点。and 连接两个并列分句：food should come before supplements 和 the key ... is to eat ...。",
+      "listening": "先听 But 后讲者自己的说法，再抓 come before 和 varied diet。两处共同说明食物优先。"
+    },
+    {
+      "index": 20,
+      "start": 140.97,
+      "end": 142.05,
+      "text": "It's better to get everything you need from food and drink.",
+      "zh": "最好从食物和饮品中获取你所需的一切。",
+      "phrase": "get everything you need",
+      "meaning": "获取你所需的一切",
+      "grammar": "It's better to do 是形式主语结构。you need 是定语从句修饰 everything。",
+      "listening": "听清 better to get everything，确认讲者观点是尽量靠饮食。"
+    },
+    {
+      "index": 21,
+      "start": 143.41,
+      "end": 154.25,
+      "text": "For example, oranges contain not only vitamin C which boosts the immune system, but also fiber and other components that you can't get packaged together in a tablet.",
+      "zh": "例如，橙子不仅含有能增强免疫系统的维生素 C，还含有纤维和其他成分，这些成分无法一起从片剂中获取。",
+      "phrase": "boosts the immune system",
+      "meaning": "增强免疫系统",
+      "grammar": "not only ... but also ... 连接两个宾语。which 引导定语从句修饰 vitamin C，that 引导定语从句修饰 components。",
+      "listening": "先听 not only 和 but also，把橙子含有的两类成分分开；句末 packaged together in a tablet 用来反衬食物优势。"
+    },
+    {
+      "index": 22,
+      "start": 155.51,
+      "end": 163.61,
+      "text": "Don't forget to drink a proper amount of water, which can boost attention by almost 25 percent and can elevate your mood as well.",
+      "zh": "别忘了喝适量的水，这能把注意力提高近 25%，还能改善情绪。",
+      "phrase": "a proper amount of",
+      "meaning": "适量的",
+      "grammar": "Don't forget to do 表示提醒。which 引导非限制性定语从句，先行词是前面整件事。",
+      "listening": "听到 Don't forget 后抓 water，再听 which can boost 和 and can elevate，记录饮水带来的两个好处。"
+    },
+    {
+      "index": 23,
+      "start": 164.95,
+      "end": 166.77,
+      "text": "Finally, don't skip meals.",
+      "zh": "最后，不要不吃饭。",
+      "phrase": "skip meals",
+      "meaning": "不吃饭，跳过正餐",
+      "grammar": "祈使句。Finally 表示最后一条建议。",
+      "listening": "听到 Finally 后记牢最后一条：别跳过正餐。"
+    },
+    {
+      "index": 24,
+      "start": 167.49,
+      "end": 173.11,
+      "text": "Eating regularly will help keep blood sugar balanced and feed the brain with the fuel it needs.",
+      "zh": "规律进食有助于保持血糖平衡，并给大脑提供所需能量。",
+      "phrase": "feed the brain",
+      "meaning": "给大脑供能",
+      "grammar": "动名词 Eating regularly 作主语。and 连接 keep 和 feed 两个并列动作。",
+      "listening": "先听 Eating regularly，再听 keep blood sugar balanced 和 feed the brain，确认规律饮食的双重作用。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 16,
+      "prompt": "What does the speaker recommend in this talk?",
+      "answer": "D",
+      "listen": "考试、压力和成绩在开头接连出现，先记背景，再听讲者亮出专业身份后列什么。",
+      "evidence": [
+        2
+      ],
+      "clip": [
+        6.08,
+        23.95
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Grade-raising ways and means.",
+          "zh": "提高成绩的各种办法",
+          "reason": "原文提到 raise your grades 只是听众想达到的目标，讲者并没有推荐所谓提高成绩的办法。",
+          "tag": "偷换对象",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Pressure-alleviating exercise.",
+          "zh": "减压运动",
+          "reason": "开头提到 The pressure is on，但讲者没有建议任何减压运动，exercise 在原文中也没有出现。",
+          "tag": "无中生有",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Revision-conducting approaches.",
+          "zh": "安排复习的方法",
+          "reason": "revision time 和 revision regime 只交代背景和适用范围，讲者没有介绍如何安排复习。",
+          "tag": "范围混淆",
+          "refs": [
+            0,
+            2
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Brain-boosting food and drink.",
+          "zh": "有益脑力的饮食",
+          "reason": "讲者以营养专家身份说 eating well 对复习很重要，接着用 what brain-boosting food and drink would I recommend 引出全篇推荐对象。D 项原词复现。",
+          "tag": "原文复现",
+          "refs": [
+            2
+          ]
+        }
+      ],
+      "promptZh": "讲者在这段讲话中推荐了什么？",
+      "marks": [
+        {
+          "index": 0,
+          "role": "trap",
+          "option": "C",
+          "quote": "revision time",
+          "reason": "这是背景时间，不是推荐的复习方法。"
+        },
+        {
+          "index": 1,
+          "role": "trap",
+          "option": "A",
+          "quote": "raise your grades",
+          "reason": "提高成绩只是听众目标，不是讲者推荐内容。"
+        },
+        {
+          "index": 1,
+          "role": "trap",
+          "option": "B",
+          "quote": "The pressure is on",
+          "reason": "压力背景不等于推荐减压运动。"
+        },
+        {
+          "index": 2,
+          "role": "answer",
+          "option": "D",
+          "quote": "brain-boosting food and drink",
+          "reason": "直接说出推荐对象，对应 D 项。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问讲者在整段话里推荐什么。开头连续听到 revision、pressure、raise grades，这些只是背景，不是推荐内容。接着听到 As a nutrition expert 表明身份，后面跟住 what brain-boosting food and drink would I recommend，这就是演讲的核心话题。用原文短语 brain-boosting food and drink 去对应 D 项，即可确定答案。A、B、C 分别用成绩、压力和复习来干扰，都只停留在背景，没有指向后面的具体建议。",
+          "refs": [
+            0,
+            1,
+            2
+          ]
+        }
+      ],
+      "strategy": "主旨题要抓讲者自我定位和设问。开头的考试压力、成绩和复习都是背景，真正主线出现在讲者以营养专家身份说出推荐对象之后。答案短语在原文中直接出现。",
+      "pairs": [
+        {
+          "index": 2,
+          "phrase": "brain-boosting food and drink",
+          "equivalent": "Brain-boosting food and drink",
+          "note": "题干问推荐内容，正确选项原词复现。"
+        }
+      ]
+    },
+    {
+      "number": 17,
+      "prompt": "What does the speaker warn against coffee?",
+      "answer": "C",
+      "listen": "听咖啡的效果和实际建议。讲者谈及咖啡店、耐受性之后，会给一个具体时间。",
+      "evidence": [
+        9
+      ],
+      "clip": [
+        55.0,
+        70.99
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Buying it from coffee shops.",
+          "zh": "避免到咖啡店买",
+          "reason": "原文说咖啡店卖的咖啡 may be stronger，只是提醒浓度可能更高，并未建议不要购买。",
+          "tag": "过度推断",
+          "refs": [
+            8
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Building up a tolerance of it.",
+          "zh": "避免产生耐受",
+          "reason": "build up a tolerance 是一种客观可能，讲者没有把避免耐受当作行为建议。实际的警告是 stop drinking coffee by 2 pm。",
+          "tag": "概念混淆",
+          "refs": [
+            4,
+            9
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Drinking it after 2 pm.",
+          "zh": "避免下午两点后喝",
+          "reason": "原文明确说 stop drinking coffee by 2 pm，与 C 项 after 2 pm 含义一致，属于同义改写。",
+          "tag": "同义改写",
+          "refs": [
+            9
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Consuming it with sugar.",
+          "zh": "避免加糖饮用",
+          "reason": "原文提到咖啡可能 increase blood sugar，但并未讲喝咖啡时是否该加糖，D 项把血糖和添加糖混在一起。",
+          "tag": "无中生有",
+          "refs": [
+            5
+          ]
+        }
+      ],
+      "promptZh": "讲者提醒关于咖啡不要做什么？",
+      "marks": [
+        {
+          "index": 8,
+          "role": "trap",
+          "option": "A",
+          "quote": "coffee from a coffee shop may be stronger",
+          "reason": "这里只比较浓度，不能推出不要到咖啡店买。"
+        },
+        {
+          "index": 4,
+          "role": "trap",
+          "option": "B",
+          "quote": "build up a tolerance",
+          "reason": "耐受是可能现象，不是讲者给出的行为警告。"
+        },
+        {
+          "index": 5,
+          "role": "trap",
+          "option": "D",
+          "quote": "increase blood sugar",
+          "reason": "血糖变化与是否加糖饮用不同，抓住 sugar 会误选。"
+        },
+        {
+          "index": 9,
+          "role": "answer",
+          "option": "C",
+          "quote": "stop drinking coffee by 2 pm",
+          "reason": "直接建议两点前停止，对应 C 项。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问讲者提醒不要对咖啡做什么。先听到 can have numerous benefits，随后 However 引出提神效果可能因 tolerance 而短暂。中间补充了个体差异和咖啡店浓度，但这些都是背景，不是要求遵守的禁令。真正带建议语气的是 So 之后，听到 stop drinking coffee by 2 pm 就能对应 C 项 Drinking it after 2 pm。A 把咖啡店浓度曲解为不能购买，B 和 D 都抓住了零散词，却偏离了实际警告。",
+          "refs": [
+            3,
+            4,
+            6,
+            7,
+            8,
+            9
+          ]
+        }
+      ],
+      "strategy": "题干问 warn against coffee，定位关于咖啡的建议。However 后讲的是提神效果的局限，个体差异和咖啡店浓度都只是背景，真正带 stop 的祈使句才是讲者给出的警告。",
+      "pairs": [
+        {
+          "index": 9,
+          "phrase": "stop drinking coffee by 2 pm",
+          "equivalent": "Drinking it after 2 pm",
+          "note": "原文建议两点前停止，选项用 after 2 pm 反向表达，含义一致。"
+        }
+      ]
+    },
+    {
+      "number": 18,
+      "prompt": "How can we get sufficient nutrients according to the speaker?",
+      "answer": "B",
+      "listen": "先分清医生常说什么、讲者本人推荐什么，再区分饮食原则与举例。",
+      "evidence": [
+        19
+      ],
+      "clip": [
+        119.69,
+        138.29
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "By taking varied vitamin supplements.",
+          "zh": "吃多种维生素补剂",
+          "reason": "Doctors often recommend taking vitamin supplements 是医生的常见建议，但讲者后面用 But 表达 food should always come before supplements，说明自己并不推荐把补充剂放在首位。",
+          "tag": "主体混淆",
+          "refs": [
+            18,
+            19
+          ]
+        },
+        {
+          "key": "B",
+          "text": "By consuming a rich variety of foods.",
+          "zh": "吃丰富多样的食物",
+          "reason": "讲者说 the key is to eat a varied diet with lots of different colors，B 项是 varied diet 的同义改写。",
+          "tag": "同义改写",
+          "refs": [
+            19
+          ]
+        },
+        {
+          "key": "C",
+          "text": "By eating both oranges and frozen berries.",
+          "zh": "兼吃橙子和冷冻莓果",
+          "reason": "oranges 和 frozen berries 分别只是举例，说明多种颜色和天然食物，不是获取足够营养的全部方案。",
+          "tag": "以偏概全",
+          "refs": [
+            19,
+            21
+          ]
+        },
+        {
+          "key": "D",
+          "text": "By getting components packaged in tablets.",
+          "zh": "服片剂补成分",
+          "reason": "原文说橙子里的纤维和其他成分 can't get packaged together in a tablet，说明片剂无法提供完整营养，D 与讲者观点相反。",
+          "tag": "与原文相反",
+          "refs": [
+            21
+          ]
+        }
+      ],
+      "promptZh": "根据讲者，我们怎样才能获得足够的营养？",
+      "marks": [
+        {
+          "index": 18,
+          "role": "trap",
+          "option": "A",
+          "quote": "taking vitamin supplements",
+          "reason": "这是医生的常规建议，不是讲者自己的答案。"
+        },
+        {
+          "index": 19,
+          "role": "answer",
+          "option": "B",
+          "quote": "eat a varied diet with lots of different colors",
+          "reason": "直接给出获取营养的关键方法，对应 B 项。"
+        },
+        {
+          "index": 19,
+          "role": "trap",
+          "option": "C",
+          "quote": "frozen berries",
+          "reason": "莓果只是多样饮食中的一个例子，不能单独代表完整方案。"
+        },
+        {
+          "index": 21,
+          "role": "trap",
+          "option": "C",
+          "quote": "oranges",
+          "reason": "橙子是解释天然食物优于片剂的例子，不是唯一必要条件。"
+        },
+        {
+          "index": 21,
+          "role": "trap",
+          "option": "D",
+          "quote": "packaged together in a tablet",
+          "reason": "原文否定片剂能提供完整营养，D 与原文相反。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问如何获得足够营养。先听到 Doctors often recommend taking vitamin supplements，这是医生的常规做法，A 项会在这里形成干扰。但后面马上出现 But，讲者用 I would say 亮出个人判断，说 food should always come before supplements。接着听到 the key to getting as many nutrients as possible is to eat a varied diet with lots of different colors。这里 as many nutrients 对应题干中的 sufficient nutrients，varied diet 对应 B 项的 rich variety of foods。她还补了一句，最好从食物和饮品中获取一切。C 只提了橙子和冷冻莓果两个例子，D 所说的片剂打包正是讲者反对的。",
+          "refs": [
+            18,
+            19,
+            20,
+            21
+          ]
+        }
+      ],
+      "strategy": "题干问营养来源，医生建议只是铺垫，But 后讲者以 I would say 明示自己的观点。抓住 food before supplements 和 varied diet，就能判断答案不是补充剂，而是丰富饮食。",
+      "pairs": [
+        {
+          "index": 19,
+          "phrase": "eat a varied diet with lots of different colors",
+          "equivalent": "consuming a rich variety of foods",
+          "note": "同义改写：多样饮食等于丰富多样的食物。"
+        },
+        {
+          "index": 19,
+          "phrase": "as many nutrients as possible",
+          "equivalent": "sufficient nutrients",
+          "note": "题干问足够营养，原文用尽可能多来表述。"
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "这是一段营养专家针对考试复习给出的饮食建议。开头先交代复习季压力大，大家都想提高记忆和成绩，讲者随即以营养专家身份引出核心问题：哪些食物和饮品能健脑。她先讲咖啡，虽然可能有好处，但提神效果会因耐受而变得短暂，还会影响血糖，所以建议下午两点前停止、每天最多两杯。接着她推荐全谷物、莓果和坚果，说明它们能稳定血糖、延缓大脑衰退，但提醒调味坚果不太健康。后半部分特别纠正了一个常见误区：医生常建议吃维生素补充剂，但她认为应优先从多样食物中获取营养，并辅以足量饮水和规律进餐。听的时候要抓住 But、So、Finally 这些标记，分清哪些是背景、哪些是讲者真正的建议。",
+      "refs": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        9,
+        10,
+        12,
+        13,
+        14,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ]
+    }
+  ]
+}

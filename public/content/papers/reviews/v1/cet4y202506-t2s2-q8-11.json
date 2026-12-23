@@ -1,0 +1,791 @@
+{
+  "edition": "2025 年 6 月四级 · 第 2 套",
+  "sectionName": "Section B · Conversation 1",
+  "titleEn": "Moving Off Campus Next Semester",
+  "titleZh": "下学期搬出校园",
+  "summary": "女生计划下学期搬出校园，与三位朋友合租。父亲担心她独居、费用和通勤问题，女生逐项回应。最后父亲仍有保留，但答应与妻子商量。",
+  "structure": [
+    {
+      "label": "计划与父亲顾虑",
+      "detail": "女生提出搬离校园，父亲担心独居与费用",
+      "start": 0,
+      "end": 3
+    },
+    {
+      "label": "合租与费用回应",
+      "detail": "女生说明朋友合租，费用可与宿舍持平",
+      "start": 4,
+      "end": 6
+    },
+    {
+      "label": "费用细节",
+      "detail": "父亲追问房租水电，女生回应已做预算并选择远离市中心",
+      "start": 7,
+      "end": 11
+    },
+    {
+      "label": "通勤担忧",
+      "detail": "父亲担心通勤耗时，女生提出可以在车上学",
+      "start": 12,
+      "end": 16
+    },
+    {
+      "label": "搬离理由",
+      "detail": "父亲问为何费周折，女生列举厨房、卧室、空间与隐私",
+      "start": 17,
+      "end": 21
+    },
+    {
+      "label": "父亲暂定行动",
+      "detail": "父亲仍有保留，但答应与妻子商量",
+      "start": 22,
+      "end": 22
+    }
+  ],
+  "difficulty": "对话逻辑紧密，关键信息多由 that、those、this 等代词承接。听到 factored those in 要回找前文列出的费用，听到 did that during high school 要回找在公交车上学。结尾要注意 but 之后才是男士承诺采取的行动。",
+  "id": "cet4y202506-t2s2-q8-11",
+  "groupId": "cet4y202506-t2-p2-q8-15",
+  "section": "t2s2",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/cet4-2025-06-2.json",
+  "title": "Conversation 1 · Questions 8–11",
+  "audio": "cet4y202506/audio/cet4y202506-t2-p2.mp3",
+  "passageAudio": {
+    "start": 0,
+    "end": 182.85
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "start": 1.15,
+      "end": 5.41,
+      "text": "I've been thinking about moving off campus next semester.",
+      "zh": "我一直在考虑下学期搬出校园。",
+      "phrase": "move off campus",
+      "meaning": "搬出校园，不在学校宿舍住",
+      "grammar": "用现在完成进行时 have been thinking 表示从过去开始一直在考虑。about 后接动名词 moving，说明考虑的事情是搬离校园。",
+      "listening": "开头先听到 I've been thinking about，接下来 moving off campus 是女生的计划。"
+    },
+    {
+      "index": 1,
+      "start": 5.41,
+      "end": 14.79,
+      "text": "Hmm… I don't know if that's a good idea as your mother and I would worry about you living all by yourself in an apartment so far from home.",
+      "zh": "嗯……我不确定那是不是个好主意，因为你妈妈和我会担心你一个人住在离家那么远的公寓里。",
+      "phrase": "all by yourself",
+      "meaning": "完全独自一人",
+      "grammar": "I don't know if 引出不确定的看法。as 表示原因。would worry 表示担心。your mother and I 表明说话人是父亲。living all by yourself 指女孩独居。",
+      "listening": "听完 that's a good idea 后，听 as 引导的原因：父母担心她独居且离家远。"
+    },
+    {
+      "index": 2,
+      "start": 15.43,
+      "end": 16.97,
+      "text": "And then there's the expense, too.",
+      "zh": "而且还有开销的问题。",
+      "phrase": "there's the expense",
+      "meaning": "还要考虑费用",
+      "grammar": "And then 追加另一个顾虑。there's 表示存在。too 强调费用也是问题之一。",
+      "listening": "抓住 expense，这是父亲除担心之外提出的第二个顾虑。"
+    },
+    {
+      "index": 3,
+      "start": 17.53,
+      "end": 19.31,
+      "text": "I'm not sure we can afford it.",
+      "zh": "我不确定我们负担得起。",
+      "phrase": "afford it",
+      "meaning": "负担得起这笔费用",
+      "grammar": "I'm not sure 后接省略 that 的宾语从句。afford 常与 can 连用，表示经济上能否承担。it 指搬出去住的开销。",
+      "listening": "听到 not sure 和 afford 一起出现，确认父亲担心钱不够。"
+    },
+    {
+      "index": 4,
+      "start": 19.51,
+      "end": 21.99,
+      "text": "Well, I wouldn't be alone, actually.",
+      "zh": "哦，其实我不会一个人住。",
+      "phrase": "wouldn't be alone",
+      "meaning": "不会独自一人",
+      "grammar": "would 表示在设想的情况下会发生。actually 修正父亲刚才的担心。",
+      "listening": "先听到 wouldn't be alone，否定父亲提到的独居假设。"
+    },
+    {
+      "index": 5,
+      "start": 22.51,
+      "end": 26.01,
+      "text": "Three of my friends from the dormitory would share the place with me.",
+      "zh": "我宿舍里的三个朋友会和我一起合租。",
+      "phrase": "share the place with",
+      "meaning": "和某人合住一处地方",
+      "grammar": "Three of my friends from the dormitory 说明朋友来自宿舍。would share 表示计划中的安排。the place 指要租的住处。",
+      "listening": "先抓 Three of my friends，再听 share the place，确认不是一个人住。"
+    },
+    {
+      "index": 6,
+      "start": 26.49,
+      "end": 30.59,
+      "text": "And with four of us, it wouldn't cost any more than living in the dorm.",
+      "zh": "而且四个人分摊的话，花费不会比住宿舍多。",
+      "phrase": "any more than",
+      "meaning": "并不比……更多",
+      "grammar": "with four of us 表示四个人合租的条件。it 指在外租房这件事。not ... any more than 构成比较。",
+      "listening": "听到 wouldn't cost any more than 后，注意比较的对象是 living in the dorm。"
+    },
+    {
+      "index": 7,
+      "start": 30.59,
+      "end": 32.57,
+      "text": "Are you sure about that?",
+      "zh": "你确定吗？",
+      "phrase": "Are you sure about that?",
+      "meaning": "你对此有把握吗",
+      "grammar": "反问句表示怀疑。that 指上一句四个人合租不比宿舍贵。",
+      "listening": "听到问句，确认父亲对费用持平表示怀疑。"
+    },
+    {
+      "index": 8,
+      "start": 33.15,
+      "end": 37.25,
+      "text": "Rents in big cities are high, and then there's the cost of electricity and gas.",
+      "zh": "大城市的房租很高，而且还有电费和燃气费。",
+      "phrase": "and then there's",
+      "meaning": "另外还有",
+      "grammar": "Rents 为主语，in big cities 限定范围。and then 追加第二类成本。the cost of electricity and gas 指电费和燃气费等开销。",
+      "listening": "先抓 Rents 和 high，再听到 cost of electricity and gas，这些都是费用项目。"
+    },
+    {
+      "index": 9,
+      "start": 37.83,
+      "end": 39.05,
+      "text": "Have you factored those in?",
+      "zh": "你有没有把这些算进去？",
+      "phrase": "factored those in",
+      "meaning": "把这些考虑在内",
+      "grammar": "Have you factored those in? 现在完成时问是否已考虑。those 指前面提到的房租、电费和燃气费。",
+      "listening": "听到 factored those in 时，回指上句的费用，确认父亲在问预算。"
+    },
+    {
+      "index": 10,
+      "start": 39.59,
+      "end": 43.39,
+      "text": "We've budgeted for those, and for Internet and transportation.",
+      "zh": "这些我们已经做了预算，网络和交通也都算进去了。",
+      "phrase": "budgeted for",
+      "meaning": "为……做预算",
+      "grammar": "We've budgeted for those 为现在完成时。those 指前面父亲提到的费用。后半句补充 Internet and transportation。",
+      "listening": "先抓住 budgeted for those，再继续听 Internet and transportation，看女生还算了哪些。"
+    },
+    {
+      "index": 11,
+      "start": 44.47,
+      "end": 51.11,
+      "text": "And if we move far enough from the city center, the rent is low enough for us to afford all of it.",
+      "zh": "如果我们搬到离市中心足够远的地方，房租就会低到我们承担得起全部费用。",
+      "phrase": "far enough from",
+      "meaning": "离……足够远",
+      "grammar": "if 引导条件。far enough、low enough 都表示程度足够。to afford all of it 表示负担全部费用。",
+      "listening": "听到 if 后抓 far from the city center，再看 rent is low enough 的结果。"
+    },
+    {
+      "index": 12,
+      "start": 51.77,
+      "end": 53.65,
+      "text": "What's about the commute to and from campus?",
+      "zh": "那往返校园的通勤怎么办？",
+      "phrase": "the commute to and from campus",
+      "meaning": "往返学校的通勤",
+      "grammar": "What's about 口语里相当于 What about，用来提出新问题。commute 名词表示通勤。to and from campus 指往返校园。",
+      "listening": "听到 What's about the commute 后，注意父亲把话题从费用转向时间成本。"
+    },
+    {
+      "index": 13,
+      "start": 54.33,
+      "end": 58.89,
+      "text": "It sounds like you'll be wasting several hours every day on the road instead of studying.",
+      "zh": "听起来你每天要在路上浪费好几个小时，而不是用来学习。",
+      "phrase": "wasting several hours every day",
+      "meaning": "每天浪费好几个小时",
+      "grammar": "It sounds like 表示推测。you'll be wasting 为将来进行时，预测未来的持续状态。instead of studying 说明与学习对比。",
+      "listening": "抓 wasting several hours every day，特别是 instead of studying，理解父亲担心通勤影响学习。"
+    },
+    {
+      "index": 14,
+      "start": 61.31,
+      "end": 64.27,
+      "text": "It's about an hour to campus, but there's no reason I can't study on the bus.",
+      "zh": "到学校大约要一个小时，但我没有理由不能在公交车上学。",
+      "phrase": "no reason I can't",
+      "meaning": "没有理由不能",
+      "grammar": "It's about an hour 指单程大概一小时。but 转折，引出女生的理由。there's no reason I can't 双重否定表达可以。",
+      "listening": "听到 about an hour 后，注意 but 转折，抓住 study on the bus。"
+    },
+    {
+      "index": 15,
+      "start": 64.91,
+      "end": 69.69,
+      "text": "After all, I did that during high school and my commute was even longer then.",
+      "zh": "毕竟我高中时就这么做过，而且那时通勤时间还更长。",
+      "phrase": "after all",
+      "meaning": "毕竟，别忘了",
+      "grammar": "After all 解释原因。that 指前一句的 study on the bus。did 为过去式，时间是 during high school。and 补充当时路程更长。",
+      "listening": "先抓住 during high school，并且往前回听 that 指在车上学习。"
+    },
+    {
+      "index": 16,
+      "start": 70.27,
+      "end": 70.87,
+      "text": "That's true.",
+      "zh": "这倒是真的。",
+      "phrase": "That's true",
+      "meaning": "确实，没错",
+      "grammar": "That 指女儿高中时期能在车上学习的事实。系表结构表示同意。",
+      "listening": "听到 That's true，确认父亲承认女生的过往经历。"
+    },
+    {
+      "index": 17,
+      "start": 71.45,
+      "end": 76.77,
+      "text": "But I'm not sure why you want to leave campus and go through all that trouble when the cost is the same.",
+      "zh": "但我不太明白，既然费用一样，你为什么想离开校园、费那么大劲。",
+      "phrase": "go through all that trouble",
+      "meaning": "费那么多周折",
+      "grammar": "But 转折。I'm not sure why 后接宾语从句。when the cost is the same 表示既然费用相同。",
+      "listening": "抓住 not sure why、go through all that trouble，父亲仍在质疑搬家的必要。"
+    },
+    {
+      "index": 18,
+      "start": 77.37,
+      "end": 78.43,
+      "text": "For a lot of reasons.",
+      "zh": "原因有很多。",
+      "phrase": "For a lot of reasons",
+      "meaning": "出于很多理由",
+      "grammar": "For 表示原因。简短回答回应 why 的提问。",
+      "listening": "听到 For a lot of reasons，知道女生接下来要列举理由。"
+    },
+    {
+      "index": 19,
+      "start": 79.05,
+      "end": 81.81,
+      "text": "We'd have a kitchen, so we could cook ourselves.",
+      "zh": "我们会有一个厨房，那样就能自己做饭。",
+      "phrase": "cook ourselves",
+      "meaning": "自己做饭",
+      "grammar": "We'd have 表示租住后将会拥有。so 引出结果。could 表示能够做某事。ourselves 强调自己动手。",
+      "listening": "先抓 kitchen，再听 so we could cook ourselves，这是第一个理由。"
+    },
+    {
+      "index": 20,
+      "start": 82.55,
+      "end": 87.85,
+      "text": "And we'd each have our own bedroom, where we could study instead of going to the library.",
+      "zh": "而且我们每人都有自己的卧室，可以在里面学习，不用去图书馆。",
+      "phrase": "each have our own bedroom",
+      "meaning": "每人都有独立卧室",
+      "grammar": "each 强调每人。where 引导定语从句修饰 bedroom。instead of going to the library 表明不用去图书馆。",
+      "listening": "听到 each have our own bedroom，再抓 study instead of going to the library，这是第二个理由。"
+    },
+    {
+      "index": 21,
+      "start": 88.93,
+      "end": 91.31,
+      "text": "We just have more space and privacy.",
+      "zh": "我们只是会有更多的空间和隐私。",
+      "phrase": "space and privacy",
+      "meaning": "空间和隐私",
+      "grammar": "just 语气词，概括上面两个理由。more space and privacy 说明校外住房的优势。",
+      "listening": "听到 more space and privacy，确认女生最后概括的重点。"
+    },
+    {
+      "index": 22,
+      "start": 92.25,
+      "end": 97.83,
+      "text": "I'm not convinced that the benefits are greater than the disadvantages, but I'll discuss this with your mother.",
+      "zh": "我不太相信好处会大于坏处，但我会和你妈妈商量这件事。",
+      "phrase": "not convinced that",
+      "meaning": "不相信，不认为",
+      "grammar": "I'm not convinced 表示存在疑虑。that 后接判断内容。but 转折，后句用 I'll 表示将来决定。this 指搬家这件事。",
+      "listening": "先听 not convinced，知道父亲还有顾虑，再听 but I'll discuss this with your mother，这才是他接下来的行动。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 8,
+      "prompt": "What has the woman been thinking of doing next semester?",
+      "answer": "C",
+      "listen": "留心女士开场提出的下学期计划，把计划本身和合租细节分开。",
+      "evidence": [
+        0
+      ],
+      "clip": [
+        1.08,
+        5.51
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Sharing her room with friends.",
+          "zh": "与朋友合住一个房间。",
+          "reason": "朋友确实会与她合租一套住处，但 A 说的是 sharing her room，后文还强调每人都有自己的卧室。",
+          "tag": "细节混淆",
+          "refs": [
+            5,
+            20
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Cutting down her living expenses.",
+          "zh": "削减她的生活开支。",
+          "reason": "她估计总花费和住宿舍持平，节省开支并非开场提出的计划。",
+          "tag": "无关计划",
+          "refs": [
+            6
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Living off campus.",
+          "zh": "住在校外。",
+          "reason": "她在开头说下学期想搬出校园，后面才解释跟谁住、怎样分摊费用。",
+          "tag": "原文概括",
+          "refs": [
+            0
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Moving to the city center.",
+          "zh": "搬到市中心。",
+          "reason": "她打算离市中心远一些以降低房租。",
+          "tag": "反向干扰",
+          "refs": [
+            11
+          ]
+        }
+      ],
+      "promptZh": "这位女士一直在考虑下学期做什么？",
+      "marks": [
+        {
+          "index": 0,
+          "role": "answer",
+          "option": "C",
+          "quote": "moving off campus",
+          "reason": "计划内容与选项 Living off campus 对应。"
+        },
+        {
+          "index": 0,
+          "role": "answer",
+          "option": "C",
+          "quote": "next semester",
+          "reason": "题干时间点原词复现。"
+        },
+        {
+          "index": 5,
+          "role": "trap",
+          "option": "A",
+          "quote": "share the place with me",
+          "reason": "朋友是合租整套住处，不是共住一个房间。"
+        },
+        {
+          "index": 6,
+          "role": "trap",
+          "option": "B",
+          "quote": "wouldn't cost any more than living in the dorm",
+          "reason": "这里说费用与宿舍持平，不是削减开支。"
+        },
+        {
+          "index": 11,
+          "role": "trap",
+          "option": "D",
+          "quote": "far enough from the city center",
+          "reason": "她打算远离市中心，与搬到市中心相反。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问女生下学期计划做什么。开头先听到 I've been thinking about，后面 moving off campus 就是她的计划。后面说 friends would share the place 是合租安排，不能和计划本身混在一起。D 提到 city center，但她说的是要搬得离市中心远一些来降低房租，因此选 C。",
+          "refs": [
+            0,
+            5,
+            11
+          ]
+        }
+      ],
+      "strategy": "题干问女生下学期在考虑的事情。开场先定位 thinking about next semester，moving off campus 直接对应正确答案。后面提到的合租、费用和市中心位置都是为了补充或排除干扰。",
+      "pairs": [
+        {
+          "phrase": "I've been thinking about",
+          "equivalent": "been thinking of doing",
+          "note": "题干改写计划表达，主语从女士转述为 She。",
+          "index": 0
+        },
+        {
+          "phrase": "moving off campus",
+          "equivalent": "Living off campus",
+          "note": "从行动换成状态表达。",
+          "index": 0
+        },
+        {
+          "phrase": "next semester",
+          "equivalent": "next semester",
+          "note": "时间原词复现。",
+          "index": 0
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "prompt": "What does the man suggest the woman take into consideration?",
+      "answer": "B",
+      "listen": "听男士反问她算进去没有时，前面列出的项目属于哪一类。",
+      "evidence": [
+        9
+      ],
+      "clip": [
+        26.42,
+        39.15
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "The facilities available.",
+          "zh": "可用的设施。",
+          "reason": "他列出的房租、电费和燃气费都要算钱，未问设施是否齐全。",
+          "tag": "未提及",
+          "refs": []
+        },
+        {
+          "key": "B",
+          "text": "Various costs involved.",
+          "zh": "涉及的各种费用。",
+          "reason": "男士提醒她大城市房租高，还要付电费和燃气费，几项都属于搬出去的生活成本。",
+          "tag": "概括归纳",
+          "refs": [
+            8,
+            9
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Changes in living conditions.",
+          "zh": "生活条件的变化。",
+          "reason": "居住条件变化是后面谈厨房和空间时的话题。",
+          "tag": "话题错位",
+          "refs": [
+            19,
+            20,
+            21
+          ]
+        },
+        {
+          "key": "D",
+          "text": "The distance to her home.",
+          "zh": "到她家的距离。",
+          "reason": "离家的距离让父母担心，但此处让她纳入计算的是费用。",
+          "tag": "张冠李戴",
+          "refs": [
+            1
+          ]
+        }
+      ],
+      "promptZh": "男士建议女士把什么考虑在内？",
+      "marks": [
+        {
+          "index": 9,
+          "role": "answer",
+          "option": "B",
+          "quote": "factored those in",
+          "reason": "对应题干里的 take into consideration。"
+        },
+        {
+          "index": 8,
+          "role": "support",
+          "option": "B",
+          "quote": "Rents in big cities are high",
+          "reason": "房租是必须考虑的费用之一。"
+        },
+        {
+          "index": 8,
+          "role": "support",
+          "option": "B",
+          "quote": "the cost of electricity and gas",
+          "reason": "电费和燃气费也属于各种成本。"
+        },
+        {
+          "index": 1,
+          "role": "trap",
+          "option": "D",
+          "quote": "so far from home",
+          "reason": "离家远是父母担心的内容，不是让她核算的费用。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问男士建议女生把什么考虑在内。先听到他说大城市房租高，还有电费和燃气费；这些都是钱。紧接着用 Have you factored those in? 反问有没有把这些算进去。Those 回指前面列出的费用，所以对应 B 项 Various costs。Distance to her home 是父母之前的担心，不是这里的费用问题。",
+          "refs": [
+            1,
+            8,
+            9
+          ]
+        }
+      ],
+      "strategy": "题干问男士建议考虑的内容。先听男士列举 rents、electricity and gas，再听他反问 Have you factored those in。those 的指代是关键，它把前文费用和问题的 consideration 连接起来。",
+      "pairs": [
+        {
+          "phrase": "Rents in big cities are high",
+          "equivalent": "Various costs",
+          "note": "房租是主要成本之一。",
+          "index": 8
+        },
+        {
+          "phrase": "the cost of electricity and gas",
+          "equivalent": "Various costs",
+          "note": "电费和燃气费也属于成本。",
+          "index": 8
+        },
+        {
+          "phrase": "factored those in",
+          "equivalent": "take into consideration",
+          "note": "同一个意思：把费用考虑在内。",
+          "index": 9
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "prompt": "What does the woman say she did during high school?",
+      "answer": "C",
+      "listen": "遇到“高中时也这样做”，回听前一句，确定“这样”代指哪个动作。",
+      "evidence": [
+        15
+      ],
+      "clip": [
+        54.26,
+        69.79
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Went through much trouble.",
+          "zh": "经历了很多麻烦。",
+          "reason": "费周折是男士评价她现在的计划。",
+          "tag": "张冠李戴",
+          "refs": [
+            17
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Commuted to save money.",
+          "zh": "通勤以省钱。",
+          "reason": "她提到高中路更远，没说通勤是为了省钱。",
+          "tag": "无中生有",
+          "refs": [
+            15
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Studied on the bus.",
+          "zh": "在公交车上学习。",
+          "reason": "她先说可以在公交车上学习，随即补充高中时就这样做过，因此指的是在车上学习。",
+          "tag": "指代识别",
+          "refs": [
+            14,
+            15
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Lived on campus.",
+          "zh": "住在校园里。",
+          "reason": "她回忆高中时从家通勤，未提住校。",
+          "tag": "原文未提",
+          "refs": []
+        }
+      ],
+      "promptZh": "女士说她在高中时做什么？",
+      "marks": [
+        {
+          "index": 14,
+          "role": "support",
+          "option": "C",
+          "quote": "study on the bus",
+          "reason": "明确她在车上可以做这件事。"
+        },
+        {
+          "index": 15,
+          "role": "answer",
+          "option": "C",
+          "quote": "I did that during high school",
+          "reason": "that 指前一句的 study on the bus，是题干所问的高中行为。"
+        },
+        {
+          "index": 15,
+          "role": "trap",
+          "option": "B",
+          "quote": "commute was even longer then",
+          "reason": "这里只比较通勤路程，没有提省钱。"
+        },
+        {
+          "index": 17,
+          "role": "trap",
+          "option": "A",
+          "quote": "go through all that trouble",
+          "reason": "费周折是男士说的，不是女士高中时做过的事。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问女生高中时做过什么。她先说没有理由不能在公交车上学，接着用 I did that during high school 承接。That 指的就是前面 study on the bus，所以答案选 C。A 的麻烦是男士形容她现在的搬家计划，B 只说通勤时间长，没有省钱。",
+          "refs": [
+            14,
+            15,
+            17
+          ]
+        }
+      ],
+      "strategy": "题干问高中时的行为。先听女士用 study on the bus 提出解决方案，再听 I did that during high school 回指该行为。这样通过代词 that 确定答案。",
+      "pairs": [
+        {
+          "phrase": "study on the bus",
+          "equivalent": "Studied on the bus",
+          "note": "时态从一般现在时转为过去时。",
+          "index": 14
+        },
+        {
+          "phrase": "did that during high school",
+          "equivalent": "did during high school",
+          "note": "that 指代前文在公交车上学。",
+          "index": 15
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "prompt": "What does the man say he'll do at the end of the conversation?",
+      "answer": "A",
+      "listen": "结尾先有男士的顾虑，转折后才是他答应采取的行动。",
+      "evidence": [
+        22
+      ],
+      "clip": [
+        88.86,
+        97.93
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Discuss the matter with the woman's mother.",
+          "zh": "与这位女士的母亲讨论这件事。",
+          "reason": "他说自己尚有疑虑，但会和她母亲讨论，这个将来时动作正好回答他接下来做什么。",
+          "tag": "原词复现",
+          "refs": [
+            22
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Make a decision within a few days.",
+          "zh": "在几天内做出决定。",
+          "reason": "他没有定作决定的期限。",
+          "tag": "无中生有",
+          "refs": []
+        },
+        {
+          "key": "C",
+          "text": "Try his best to persuade his wife.",
+          "zh": "尽力说服他的妻子。",
+          "reason": "他说会讨论，选项把讨论加强成了尽力说服。",
+          "tag": "过度推断",
+          "refs": [
+            22
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Weigh the benefits against the disadvantages.",
+          "zh": "权衡利弊。",
+          "reason": "利弊是他目前的疑虑，题目问他承诺采取什么行动。",
+          "tag": "动作混淆",
+          "refs": [
+            22
+          ]
+        }
+      ],
+      "promptZh": "男士在对话结尾说他会做什么？",
+      "marks": [
+        {
+          "index": 22,
+          "role": "answer",
+          "option": "A",
+          "quote": "I'll discuss this with your mother",
+          "reason": "对应与女士的母亲讨论这件事。"
+        },
+        {
+          "index": 22,
+          "role": "trap",
+          "option": "D",
+          "quote": "the benefits are greater than the disadvantages",
+          "reason": "这里只是在权衡利弊，不是要采取的行动。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问男士结尾说他会做什么。先听到他说 not convinced，还拿好处和坏处相比，这表示仍有疑虑。接着听到 but I'll discuss this with your mother，but 之后才是他承诺采取的行动，因此选 A。C 把讨论说成说服，属于过度推断。",
+          "refs": [
+            22
+          ]
+        }
+      ],
+      "strategy": "题干锁定男士结尾的下一步行动。先听 not convinced 和 benefits/disadvantages，知道他仍然犹豫；再听 but 转折后的 I'll discuss this with your mother。",
+      "pairs": [
+        {
+          "phrase": "I'll discuss this with your mother",
+          "equivalent": "Discuss the matter",
+          "note": "this 指代搬家这件事，换为 the matter。",
+          "index": 22
+        },
+        {
+          "phrase": "your mother",
+          "equivalent": "the woman's mother",
+          "note": "your mother 就是女士的母亲。",
+          "index": 22
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "这段对话围绕女儿下学期搬离校园的计划展开。女生先说打算搬出去，父亲立刻提出两个顾虑：她独居在外不安全，家里也可能负担不起。女生解释不是一个人住，三位宿舍朋友会合租，分摊后和住宿舍费用差不多。父亲继续追问房租和水电燃气是否都已算入，她回应连网络和交通都做了预算，并说若住得离市中心够远，总费用也能承担。父亲又担心通勤浪费时间，她则说自己可以在公交车上学，高中时路更远也这样过来。最后父亲仍不完全信服好处大于坏处，但答应会和她母亲商量。",
+      "refs": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        17,
+        19,
+        20,
+        21,
+        22
+      ]
+    }
+  ]
+}

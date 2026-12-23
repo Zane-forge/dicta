@@ -1,0 +1,839 @@
+{
+  "edition": "2024 年 12 月六级 · 第 1 套",
+  "sectionName": "Section A · Conversation 2",
+  "titleEn": "Medical School Interview",
+  "titleZh": "医学院面试",
+  "summary": "面试官问女士想学医的原因和所受影响，她提到家乡医疗条件差、父母督促及积极环境。谈到专业方向时她暂定内科，因其覆盖面广且连接各专科。面试官最后指出她的学业成绩不稳定，但愿意给予有条件录取，并提醒入学考试难度。",
+  "difficulty": "长对话话题多次切换，容易混淆不同对象：家乡医疗状况对她的影响与她服务社区的愿望、积极环境的来源与父母的具体做法、专业选择原因与个人梦想。结尾评价成绩时需听出 not very 与 consistent 之间的否定和犹豫。",
+  "id": "cet6y202412-t1s1-q5-8",
+  "groupId": "cet6y202412-t1-p1-q1-8",
+  "section": "t1s1",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/2024-12-1.json",
+  "title": "Conversation 2 · Questions 5–8",
+  "audio": "cet6y202412/audio/cet6y202412-t1-p1.mp3",
+  "passageAudio": {
+    "start": 212.96,
+    "end": 413.28
+  },
+  "structure": [
+    {
+      "label": "童年志向",
+      "detail": "学医动机与家乡医疗影响",
+      "start": 38,
+      "end": 42
+    },
+    {
+      "label": "成长支持",
+      "detail": "父母、老师和朋友的影响",
+      "start": 43,
+      "end": 49
+    },
+    {
+      "label": "专业倾向",
+      "detail": "暂定内科及其原因",
+      "start": 50,
+      "end": 56
+    },
+    {
+      "label": "学业与录取条件",
+      "detail": "入学要求和成绩评价",
+      "start": 57,
+      "end": 67
+    }
+  ],
+  "sentences": [
+    {
+      "index": 38,
+      "start": 215.35,
+      "end": 218.75,
+      "text": "So tell me, why do you wish to study medicine?",
+      "zh": "那么告诉我，你为什么想学医？",
+      "phrase": "wish to do",
+      "meaning": "希望做某事",
+      "grammar": "祈使句，tell me 后接 why 引导的宾语从句。wish 后接不定式表示意愿。",
+      "listening": "开头听 why 和 study medicine，确认提问范围。"
+    },
+    {
+      "index": 39,
+      "start": 219.85,
+      "end": 221.27,
+      "text": "I've always wanted to be a doctor.",
+      "zh": "我一直想成为一名医生。",
+      "phrase": "have always wanted",
+      "meaning": "一直想要",
+      "grammar": "现在完成时强调从过去持续到现在的愿望。",
+      "listening": "抓住 always，确认这是长期愿望。"
+    },
+    {
+      "index": 40,
+      "start": 221.89,
+      "end": 225.17,
+      "text": "I come from a small town where healthcare was never the best.",
+      "zh": "我来自一个小镇，那里的医疗条件从来都不太好。",
+      "phrase": "come from",
+      "meaning": "来自",
+      "grammar": "where 引导定语从句修饰 town，was never the best 是委婉说法。",
+      "listening": "听到 small town 和 healthcare，留意背景与医疗相关。"
+    },
+    {
+      "index": 41,
+      "start": 225.57,
+      "end": 227.89,
+      "text": "And I think that had a profound effect on me.",
+      "zh": "我认为那对我产生了深远的影响。",
+      "phrase": "have a profound effect on",
+      "meaning": "对……有深远影响",
+      "grammar": "that 指代前一句的医疗条件不好。I think 后接宾语从句。",
+      "listening": "听到 profound effect，确认影响来自哪件事。"
+    },
+    {
+      "index": 42,
+      "start": 228.53,
+      "end": 233.81,
+      "text": "As a child, I remember thinking how great it would be to serve the community and cure people!",
+      "zh": "小时候，我记得曾想过，为社区服务、治愈他人会是多么棒的事。",
+      "phrase": "serve the community",
+      "meaning": "为社区服务",
+      "grammar": "As a child 交代时间。remember thinking 后接感叹式从句，it 是形式主语。",
+      "listening": "先听 As a child，再抓 serve the community 和 cure people 两个并列动作。"
+    },
+    {
+      "index": 43,
+      "start": 234.75,
+      "end": 239.27,
+      "text": "What other people or events in your life have shaped your interest in becoming a doctor?",
+      "zh": "你生活中还有哪些人或事塑造了你对成为医生的兴趣？",
+      "phrase": "shape one's interest",
+      "meaning": "塑造某人的兴趣",
+      "grammar": "现在完成时问过往影响。in becoming a doctor 修饰 interest。",
+      "listening": "听 other people or events，确认话题从童年转向其他影响。"
+    },
+    {
+      "index": 44,
+      "start": 240.99,
+      "end": 241.61,
+      "text": "Well, that's hard to say.",
+      "zh": "嗯，这很难说。",
+      "phrase": "that's hard to say",
+      "meaning": "这很难说",
+      "grammar": "简略回答，that 指上一句的提问。",
+      "listening": "听到 hard to say，注意她接着会举例。"
+    },
+    {
+      "index": 45,
+      "start": 241.91,
+      "end": 244.97,
+      "text": "I would certainly say my parents have been a key factor.",
+      "zh": "我当然会说，我的父母一直是一个关键因素。",
+      "phrase": "a key factor",
+      "meaning": "关键因素",
+      "grammar": "would certainly say 用来引出确定的想法。have been 现在完成时强调持续影响。",
+      "listening": "抓住 parents 和 key factor，确认她开始谈父母。"
+    },
+    {
+      "index": 46,
+      "start": 245.33,
+      "end": 247.31,
+      "text": "They always pushed me to study hard.",
+      "zh": "他们总是督促我努力学习。",
+      "phrase": "push sb. to do",
+      "meaning": "督促某人做某事",
+      "grammar": "always 与 pushed 连用，表示一贯做法。",
+      "listening": "听到 They always，跟住 pushed 后面的动作 study hard。"
+    },
+    {
+      "index": 47,
+      "start": 247.71,
+      "end": 250.03,
+      "text": "And I certainly wouldn't be here without their support.",
+      "zh": "没有他们的支持，我当然不可能站在这里。",
+      "phrase": "wouldn't be here without",
+      "meaning": "没有……就不会在这里",
+      "grammar": "虚拟语气，表示对现在情况的假设。",
+      "listening": "听 wouldn't be here 和 without，理解支持的重要性。"
+    },
+    {
+      "index": 48,
+      "start": 250.95,
+      "end": 255.55,
+      "text": "I guess I was also immensely fortunate to have good teachers and friends around me.",
+      "zh": "我想我也非常幸运，身边有很好的老师和朋友。",
+      "phrase": "immensely fortunate",
+      "meaning": "非常幸运",
+      "grammar": "I guess 表示弱化语气。to have... 作原因状语。",
+      "listening": "听到 also，先留意她补充的其他影响因素。"
+    },
+    {
+      "index": 49,
+      "start": 256.15,
+      "end": 263.49,
+      "text": "At the end of the day, I've always been surrounded by a positive environment conducive to my working hard and pursuing my dreams.",
+      "zh": "说到底，我一直处在一个积极的环境中，这种环境有助于我努力学习和追求梦想。",
+      "phrase": "be conducive to",
+      "meaning": "有助于",
+      "grammar": "At the end of the day 表总结。conducive to 后接动名词短语。",
+      "listening": "先听 At the end of the day，知道她在概括，再抓 conducive to 后面的内容。"
+    },
+    {
+      "index": 50,
+      "start": 264.13,
+      "end": 267.73,
+      "text": "Is there any medical branch that you would like to specialize in?",
+      "zh": "有没有你想专攻的医学分支？",
+      "phrase": "specialize in",
+      "meaning": "专攻",
+      "grammar": "that 引导定语从句修饰 branch。would like to 表委婉询问。",
+      "listening": "听 medical branch 和 specialize in，确认话题转向专业方向。"
+    },
+    {
+      "index": 51,
+      "start": 267.73,
+      "end": 269.39,
+      "text": "I haven't decided yet.",
+      "zh": "我还没有决定。",
+      "phrase": "haven't decided yet",
+      "meaning": "还没有决定",
+      "grammar": "现在完成时否定，yet 表尚未。",
+      "listening": "听 haven't decided，注意后面可能仍有倾向。"
+    },
+    {
+      "index": 52,
+      "start": 269.95,
+      "end": 271.21,
+      "text": "It's still early days.",
+      "zh": "现在还为时过早。",
+      "phrase": "early days",
+      "meaning": "为时过早",
+      "grammar": "惯用表达，it 指做决定这件事。",
+      "listening": "听 early days，理解她为什么还没有决定。"
+    },
+    {
+      "index": 53,
+      "start": 271.95,
+      "end": 275.31,
+      "text": "However, if I had to say, internal medicine.",
+      "zh": "不过，如果非要我说的话，内科。",
+      "phrase": "if I had to say",
+      "meaning": "如果非要我说",
+      "grammar": "省略句，however 转折，后接假设条件。",
+      "listening": "听 However 后的 if I had to say，注意她给出了暂定答案。"
+    },
+    {
+      "index": 54,
+      "start": 276.09,
+      "end": 277.43,
+      "text": "Why internal medicine?",
+      "zh": "为什么选内科？",
+      "phrase": "Why internal medicine?",
+      "meaning": "为什么选内科",
+      "grammar": "省略式疑问句，承接上一句追问原因。",
+      "listening": "听到 Why internal medicine，准备记录接下来的理由。"
+    },
+    {
+      "index": 55,
+      "start": 278.19,
+      "end": 279.25,
+      "text": "I know it's no picnic.",
+      "zh": "我知道这并不轻松。",
+      "phrase": "no picnic",
+      "meaning": "不是轻松的事",
+      "grammar": "it 指内科。口语化否定说法。",
+      "listening": "先听 no picnic，注意她先承认难度再转折。"
+    },
+    {
+      "index": 56,
+      "start": 279.67,
+      "end": 285.91,
+      "text": "But I find it the most intriguing, because it covers so much and ties together so many other specialties.",
+      "zh": "但我觉得它最吸引人，因为它涵盖面广，还把许多其他专科联系在一起。",
+      "phrase": "tie together",
+      "meaning": "联结起来",
+      "grammar": "but 转折引出真正原因。because 引导原因状语从句。",
+      "listening": "听 But 后的 find it the most intriguing，再抓 because 后面的 covers so much 和 ties together。"
+    },
+    {
+      "index": 57,
+      "start": 286.71,
+      "end": 287.15,
+      "text": "Thank you.",
+      "zh": "谢谢。",
+      "phrase": "Thank you.",
+      "meaning": "谢谢",
+      "grammar": "礼貌回应。",
+      "listening": "简单礼貌语，不需要特别抓取。"
+    },
+    {
+      "index": 58,
+      "start": 287.61,
+      "end": 290.85,
+      "text": "Now I'd like to address your academic history and projected grades.",
+      "zh": "现在我想谈谈你的学业经历和预估成绩。",
+      "phrase": "address",
+      "meaning": "谈论，处理",
+      "grammar": "I'd like to address 引出新话题。academic history 和 projected grades 并列。",
+      "listening": "听到 Now，知道话题转换到学业成绩。"
+    },
+    {
+      "index": 59,
+      "start": 290.85,
+      "end": 299.41,
+      "text": "We like to think of ourselves as a prestigious institution with a highly competitive and promising student body.",
+      "zh": "我们喜欢把自己看作一所名校，拥有极具竞争力和前途的学生群体。",
+      "phrase": "prestigious institution",
+      "meaning": "著名学府",
+      "grammar": "think of ourselves as 表示自我定位。with 引导伴随成分。",
+      "listening": "留意 prestigious 和 competitive，它们修饰的是学校和学生群体。"
+    },
+    {
+      "index": 60,
+      "start": 300.61,
+      "end": 306.11,
+      "text": "As you know, to get into our programmes, you need at least 85% score in the entrance exam.",
+      "zh": "如你所知，要进入我们的项目，入学考试至少需要 85 分（百分制）。",
+      "phrase": "at least",
+      "meaning": "至少",
+      "grammar": "need 后接分数，at least 表下限。to get into 表目的。",
+      "listening": "抓住 at least 85% 和 entrance exam，这是具体要求。"
+    },
+    {
+      "index": 61,
+      "start": 306.93,
+      "end": 308.23,
+      "text": "Do you think you can attain this?",
+      "zh": "你认为你能达到这个分数吗？",
+      "phrase": "attain this",
+      "meaning": "达到这个目标",
+      "grammar": "this 指前一句的 85% 分数。一般疑问句。",
+      "listening": "听 attain this，注意女生的回答。"
+    },
+    {
+      "index": 62,
+      "start": 308.89,
+      "end": 309.83,
+      "text": "I think so.",
+      "zh": "我想可以。",
+      "phrase": "I think so.",
+      "meaning": "我想是的",
+      "grammar": "省略答句，so 指代能达到分数。",
+      "listening": "听 I think so，确认她的信心。"
+    },
+    {
+      "index": 63,
+      "start": 309.97,
+      "end": 310.23,
+      "text": "Yes.",
+      "zh": "是的。",
+      "phrase": "Yes.",
+      "meaning": "是的",
+      "grammar": "肯定回答。",
+      "listening": "这声 Yes 是加强肯定。"
+    },
+    {
+      "index": 64,
+      "start": 311.03,
+      "end": 314.23,
+      "text": "I'm looking at your school grades now and I'll be honest.",
+      "zh": "我现在正在看你的学校成绩，我会直说。",
+      "phrase": "I'll be honest",
+      "meaning": "我会实话实说",
+      "grammar": "现在进行时表示当前动作。and 连接两个并列谓语。",
+      "listening": "听到 I'm looking at your school grades，准备好听评价。"
+    },
+    {
+      "index": 65,
+      "start": 314.79,
+      "end": 316.83,
+      "text": "It's a bit of a mixed bag.",
+      "zh": "成绩有点参差不齐。",
+      "phrase": "a mixed bag",
+      "meaning": "好坏混杂，参差不齐",
+      "grammar": "it 指成绩单。a bit of a 缓和语气。",
+      "listening": "抓住 mixed bag，这是总评。"
+    },
+    {
+      "index": 66,
+      "start": 316.83,
+      "end": 322.95,
+      "text": "You do get top grades here and there, but you are not very… Shall we say \"consistent\"?",
+      "zh": "你确实时不时能拿到高分，但你并不是很……怎么说呢，“稳定”？",
+      "phrase": "here and there",
+      "meaning": "偶尔，零零散散",
+      "grammar": "do 强调 get top grades。but 转折引出不稳定。Shall we say 引出委婉用词。",
+      "listening": "听 but 后面的 not very，注意 consistent 前的犹豫。"
+    },
+    {
+      "index": 67,
+      "start": 323.95,
+      "end": 333.99,
+      "text": "I see no problem in making you a conditional offer, but consider yourself warned, our entrance exam is, to use your own words, no picnic.",
+      "zh": "我觉得给你有条件录取没有问题，但你要有心理准备，我们的入学考试，用你自己的话说，并不轻松。",
+      "phrase": "conditional offer",
+      "meaning": "有条件录取",
+      "grammar": "see no problem in doing 表示可以做。but 转折警告考试难度。to use your own words 作插入语。",
+      "listening": "先听 conditional offer，再注意 but 后面的 warned 和 no picnic。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 5,
+      "prompt": "What does the woman say she has always wanted to do since childhood?",
+      "answer": "A",
+      "listen": "抓小时候想做什么，区分成长背景、愿望和后来可能选择的专业。",
+      "evidence": [
+        42
+      ],
+      "clip": [
+        225.47,
+        233.83
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Provide medical service to the community.",
+          "zh": "为社区提供医疗服务",
+          "reason": "为社区服务、给人治病，正是她小时候的愿望。",
+          "tag": "同义改写",
+          "refs": [
+            42
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Make healthcare in her hometown the best.",
+          "zh": "让家乡医疗成为最好",
+          "reason": "她说家乡医疗水平欠佳，没提要让它成为最好。",
+          "tag": "过度推断",
+          "refs": [
+            40
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Obtain a doctoral degree in internal medicine.",
+          "zh": "拿到内科博士学位",
+          "reason": "内科是她后来暂选的方向，没说要拿博士学位。",
+          "tag": "过度推断",
+          "refs": [
+            53
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Have a profound impact on people around her.",
+          "zh": "给身边的人带来深远影响",
+          "reason": "profound effect 是家乡医疗状况对她的影响。",
+          "tag": "主体偷换",
+          "refs": [
+            41
+          ]
+        }
+      ],
+      "promptZh": "女士说她从小就一直想做什么？",
+      "marks": [
+        {
+          "index": 42,
+          "role": "answer",
+          "option": "A",
+          "quote": "serve the community and cure people",
+          "reason": "对应 A 选项的医疗服务与治愈他人。"
+        },
+        {
+          "index": 40,
+          "role": "trap",
+          "option": "B",
+          "quote": "healthcare was never the best",
+          "reason": "原文只说当地医疗过去不够好，没有要使之成为最好。"
+        },
+        {
+          "index": 53,
+          "role": "trap",
+          "option": "C",
+          "quote": "internal medicine",
+          "reason": "内科只是暂定方向，未提及博士学位。"
+        },
+        {
+          "index": 41,
+          "role": "trap",
+          "option": "D",
+          "quote": "had a profound effect on me",
+          "reason": "这里是说医疗条件对她有深远影响，不是她影响他人。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问女士从小就想做什么。先听 As a child，定位到小时候的想法。接着抓 serve the community and cure people，这对应 A 的为社区提供医疗服务。听到 healthcare 时不要被 B 带走，原文说家乡医疗从来不是最好，并没有说她要让家乡医疗最好。profound effect 说的是环境对她的影响，D 把方向搞反了。最后 internal medicine 是后来的专业，不是童年愿望。",
+          "refs": [
+            40,
+            41,
+            42,
+            53
+          ]
+        }
+      ],
+      "strategy": "题干问童年愿望，定位到 As a child。先听她想做什么，serve the community and cure people 对应 A。其他选项提到的家乡医疗、内科和 profound effect 都是不同话题，需排除。",
+      "pairs": [
+        {
+          "phrase": "As a child",
+          "equivalent": "since childhood",
+          "note": "题干问的是小时候，时间对应。",
+          "index": 42
+        },
+        {
+          "phrase": "serve the community and cure people",
+          "equivalent": "Provide medical service to the community",
+          "note": "为社区服务、治愈他人，即提供医疗服务。",
+          "index": 42
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "prompt": "What do we learn about the woman's parents from the conversation?",
+      "answer": "A",
+      "listen": "听到 parents 后找他们做过的具体事，也留意谁带来了整体的成长环境。",
+      "evidence": [
+        46
+      ],
+      "clip": [
+        239.77,
+        247.31
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "They have constantly urged her to study hard.",
+          "zh": "一直督促用功",
+          "reason": "always 和 pushed 分别对应「一直」和「督促」。",
+          "tag": "同义替换",
+          "refs": [
+            46
+          ]
+        },
+        {
+          "key": "B",
+          "text": "They have worked hard to finance her education.",
+          "zh": "努力挣钱供她上学",
+          "reason": "父母给予支持，录音没把它说成出钱供学。",
+          "tag": "过度推断",
+          "refs": [
+            47
+          ]
+        },
+        {
+          "key": "C",
+          "text": "They have tried to create a positive learning environment.",
+          "zh": "营造良好学习环境",
+          "reason": "积极的成长环境还包括老师和朋友，父母的具体做法是督促用功。",
+          "tag": "范围扩大",
+          "refs": [
+            49
+          ]
+        },
+        {
+          "key": "D",
+          "text": "They have pursued the family's dreams together with her.",
+          "zh": "一起追求家庭梦想",
+          "reason": "她说的是自己追求梦想，家人给予支持。",
+          "tag": "无中生有",
+          "refs": [
+            49
+          ]
+        }
+      ],
+      "promptZh": "从对话中我们可以了解到女士的父母什么？",
+      "marks": [
+        {
+          "index": 46,
+          "role": "answer",
+          "option": "A",
+          "quote": "always pushed me to study hard",
+          "reason": "always 对应 constantly，pushed 对应 urged，study hard 原词。"
+        },
+        {
+          "index": 47,
+          "role": "trap",
+          "option": "B",
+          "quote": "without their support",
+          "reason": "原文只说父母支持，没有具体到经济资助。"
+        },
+        {
+          "index": 49,
+          "role": "trap",
+          "option": "C",
+          "quote": "positive environment",
+          "reason": "积极环境是她周围整体氛围，不是父母单独营造的。"
+        },
+        {
+          "index": 49,
+          "role": "trap",
+          "option": "D",
+          "quote": "pursuing my dreams",
+          "reason": "她说的是追求自己的梦想，不是和家人一起追求家庭梦想。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问从对话中了解到女士的父母什么。听到 my parents have been a key factor，接着 They always pushed me to study hard。always 和 pushed 直接对应 A 的 constantly urged，study hard 是原词。听到 support 时不要急着选 B，原文只说 support，没有具体到 finance。positive environment 那句说的是她身边的整体环境，不是父母的功劳。所以选 A。",
+          "refs": [
+            45,
+            46,
+            47,
+            49
+          ]
+        }
+      ],
+      "strategy": "题干问女士父母的信息，定位到谈论 parents 的部分。重点听 They always pushed me to study hard，对应 A。support 和 positive environment 分别涉及其他主体或整体环境。",
+      "pairs": [
+        {
+          "phrase": "always pushed me to study hard",
+          "equivalent": "constantly urged her to study hard",
+          "note": "always 对应 constantly，pushed 对应 urged，study hard 复现。",
+          "index": 46
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "prompt": "Why does the woman say she wants to choose internal medicine as her specialty?",
+      "answer": "B",
+      "listen": "听到内科先等原因，区分她对这门专业的描述和对学校、家庭的描述。",
+      "evidence": [
+        56
+      ],
+      "clip": [
+        278.09,
+        285.93
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "It is a key medical branch conducive to realizing her dreams.",
+          "zh": "帮助实现梦想",
+          "reason": "conducive to pursuing my dreams 说的是整个成长环境。",
+          "tag": "移花接木",
+          "refs": [
+            49
+          ]
+        },
+        {
+          "key": "B",
+          "text": "It connects many other specialties with its broad coverage.",
+          "zh": "覆盖广且连接各专科",
+          "reason": "涵盖广、联系多个专科，两部分都在她的回答里。",
+          "tag": "同义改写",
+          "refs": [
+            56
+          ]
+        },
+        {
+          "key": "C",
+          "text": "It has a long history in the man's prestigious institution.",
+          "zh": "在该校历史悠久",
+          "reason": "prestigious 修饰学校，录音没交代内科历史。",
+          "tag": "无中生有",
+          "refs": [
+            59
+          ]
+        },
+        {
+          "key": "D",
+          "text": "It is a medical branch both of her parents specialize in.",
+          "zh": "父母都学内科",
+          "reason": "父母督促她学习，没提他们的专业。",
+          "tag": "原文未提",
+          "refs": []
+        }
+      ],
+      "promptZh": "女士为什么说她想选择内科作为专业？",
+      "marks": [
+        {
+          "index": 56,
+          "role": "answer",
+          "option": "B",
+          "quote": "covers so much and ties together so many other specialties",
+          "reason": "covers so much 对应 broad coverage，ties together 对应 connects many other specialties。"
+        },
+        {
+          "index": 49,
+          "role": "trap",
+          "option": "A",
+          "quote": "conducive to my working hard and pursuing my dreams",
+          "reason": "这个短语说的是整体环境，不是内科专业。"
+        },
+        {
+          "index": 59,
+          "role": "trap",
+          "option": "C",
+          "quote": "prestigious institution",
+          "reason": "这个词描述的是学校，没有说内科历史。"
+        },
+        {
+          "index": 45,
+          "role": "trap",
+          "option": "D",
+          "quote": "my parents have been a key factor",
+          "reason": "只说到父母是关键因素，未提专业。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问为什么女士想选内科。先听到 However, if I had to say, internal medicine，表示只是暂定。接着面试官问 Why internal medicine，女士先承认 no picnic，然后用 But 转折给出真正原因：because it covers so much and ties together so many other specialties。这直接对应 B 的覆盖广和连接各专科。听到 conducive to pursuing my dreams 时，那是之前说成长环境，A 偷换了对象。prestigious 是学校的描述，与内科无关。所以选 B。",
+          "refs": [
+            49,
+            53,
+            54,
+            55,
+            56,
+            59
+          ]
+        }
+      ],
+      "strategy": "题干问选内科的原因，定位到 Why internal medicine 之后的回答。注意 But 后的 because 从句，抓住 covers 和 ties together 两个并列原因，对应 B。",
+      "pairs": [
+        {
+          "phrase": "covers so much",
+          "equivalent": "broad coverage",
+          "note": "covers so much 改写为 broad coverage。",
+          "index": 56
+        },
+        {
+          "phrase": "ties together so many other specialties",
+          "equivalent": "connects many other specialties",
+          "note": "ties together 对应 connects。",
+          "index": 56
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "prompt": "How does the man describe the woman's school grades?",
+      "answer": "C",
+      "listen": "区分学生整体的形容词和她个人成绩的形容词。听到 but 后注意成绩哪里有落差。",
+      "evidence": [
+        66
+      ],
+      "clip": [
+        314.69,
+        323.07
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Problematic.",
+          "zh": "有问题",
+          "reason": "mixed bag 描述高低不一，problematic 没抓到差别。",
+          "tag": "概括不准",
+          "refs": [
+            65,
+            66
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Competitive.",
+          "zh": "有竞争力",
+          "reason": "competitive 形容在校学生群体。",
+          "tag": "主体偷换",
+          "refs": [
+            59
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Inconsistent.",
+          "zh": "不稳定",
+          "reason": "here and there 有高分，整体却不稳定。",
+          "tag": "反义替换",
+          "refs": [
+            66
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Trustworthy.",
+          "zh": "可信",
+          "reason": "谈话在比较不同科目或时候的得分，没评价成绩是否可信。",
+          "tag": "无中生有",
+          "refs": []
+        }
+      ],
+      "promptZh": "男士如何描述女士的学校成绩？",
+      "marks": [
+        {
+          "index": 66,
+          "role": "answer",
+          "option": "C",
+          "quote": "not very",
+          "reason": "not very 否定后面的 stable，暗示不稳定。"
+        },
+        {
+          "index": 66,
+          "role": "answer",
+          "option": "C",
+          "quote": "consistent",
+          "reason": "虽然用了引号，但 consistent 直接对应 C 的 Inconsistent 的反义。"
+        },
+        {
+          "index": 65,
+          "role": "trap",
+          "option": "A",
+          "quote": "mixed bag",
+          "reason": "mixed bag 表示有好有坏，但 A 的 problematic 过于负面。"
+        },
+        {
+          "index": 59,
+          "role": "trap",
+          "option": "B",
+          "quote": "competitive",
+          "reason": "competitive 是形容学生群体，不是她个人成绩。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问男士如何描述女士的成绩。听定位到 I'm looking at your school grades now。先听到 mixed bag，总评有好有坏。接着听到 You do get top grades here and there，说明偶尔有高分。然后 but 转折，听到 not very… Shall we say \"consistent\"，用否定加引号表示不稳定，对应 C。competitive 是学校对学生群体的描述，不是她的成绩，所以 B 排除。所以选 C。",
+          "refs": [
+            59,
+            64,
+            65,
+            66
+          ]
+        }
+      ],
+      "strategy": "题干问男士如何描述女士成绩，定位到 I'm looking at your school grades。重点听 but 后的 not very \"consistent\"，对应 C 的 Inconsistent。competitive 指全体学生，不是她的成绩。",
+      "pairs": [
+        {
+          "phrase": "consistent",
+          "equivalent": "Inconsistent",
+          "note": "原文用 not very… Shall we say \"consistent\" 反讽表达不稳定，选项直接取反义。",
+          "index": 66
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "这是一段医学院招生面试。面试官先问女士为什么想学医，她说一直想当医生，家乡医疗条件不好对她影响很深，小时候就渴望服务社区、治愈病人。随后她谈到父母和积极环境对她的支持。被问到专业方向时，她暂定内科，原因是内科覆盖面广且能连接多个专科。结尾面试官谈到入学要求和成绩，指出她的成绩时好时坏，但仍愿给有条件录取，同时提醒入学考试并不轻松。",
+      "refs": [
+        38,
+        39,
+        40,
+        42,
+        45,
+        46,
+        49,
+        53,
+        56,
+        58,
+        60,
+        64,
+        66,
+        67
+      ]
+    }
+  ]
+}

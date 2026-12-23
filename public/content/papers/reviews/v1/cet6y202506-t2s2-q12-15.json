@@ -1,0 +1,692 @@
+{
+  "edition": "2025 年 6 月六级 · 第 2 套",
+  "sectionName": "Section B · Passage 2",
+  "titleEn": "Smart Food Placement in Your Fridge",
+  "titleZh": "冰箱里的食物如何分区存放",
+  "summary": "这篇短文指出冰箱内部温度并不均匀，因此食物摆放位置很重要。现代冰箱通过低温抑制细菌生长，讲者按位置给出门内、上层、中层和底层后部的存放建议，并特别提醒底层后部最冷，高水分食物会结冰损坏。",
+  "structure": [
+    {
+      "label": "开场设问",
+      "detail": "冰箱并非均匀冷气",
+      "start": 18,
+      "end": 19
+    },
+    {
+      "label": "温度不均与摆放",
+      "detail": "不同位置温度不同，摆放很重要",
+      "start": 20,
+      "end": 21
+    },
+    {
+      "label": "制冷目的",
+      "detail": "抑制细菌生长与低温设定",
+      "start": 22,
+      "end": 23
+    },
+    {
+      "label": "整理的意义",
+      "detail": "让冰箱更好用、更易清洁、更安全",
+      "start": 24,
+      "end": 24
+    },
+    {
+      "label": "分区域存放",
+      "detail": "门内、上层、中层和底层后部的建议",
+      "start": 25,
+      "end": 31
+    }
+  ],
+  "difficulty": "冰箱分区和温度描述较多，如 varies from front to back、temperature-controlled、perishable、extra-chilly，听时容易把不同位置与食物类别对应错。建议先记住门、上层、中层、底层后部四处，再逐段抓每个位置后的食物及原因。",
+  "id": "cet6y202506-t2s2-q12-15",
+  "groupId": "cet6y202506-t2-p2-q9-15",
+  "section": "t2s2",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/2025-06-2.json",
+  "title": "Passage 2 · Questions 12–15",
+  "audio": "cet6y202506/audio/cet6y202506-t2-p2.mp3",
+  "passageAudio": {
+    "start": 188.81,
+    "end": 382.81
+  },
+  "sentences": [
+    {
+      "index": 18,
+      "start": 191.0,
+      "end": 194.94,
+      "text": "Think your refrigerator is just one big box of evenly cold air?",
+      "zh": "你以为冰箱只是一个充满均匀冷气的大箱子吗？",
+      "phrase": "evenly cold",
+      "meaning": "冷得均匀，温度一致",
+      "grammar": "Think 后接宾语从句，疑问句形式反问，隐含事实并非如此。",
+      "listening": "听到 evenly cold 先留意，后面 Not so 会否定这个判断。"
+    },
+    {
+      "index": 19,
+      "start": 195.56,
+      "end": 196.06,
+      "text": "Not so!",
+      "zh": "并非如此！",
+      "phrase": "Not so",
+      "meaning": "不是这样",
+      "grammar": "省略表达，否定前句内容。",
+      "listening": "这一句很短，听清 Not so，表示前面的说法被否定。"
+    },
+    {
+      "index": 20,
+      "start": 196.68,
+      "end": 203.92,
+      "text": "The temperature inside the average fridge actually varies from front to back, bottom to top and everywhere in between.",
+      "zh": "普通冰箱内部温度实际上从前到后、从下到上以及中间各处都有差异。",
+      "phrase": "vary from...to...",
+      "meaning": "从……到……各不相同",
+      "grammar": "主语是 temperature，谓语 varies。from front to back... 列举变化范围，everywhere in between 表示中间各处。actually 强调事实与设想不同。",
+      "listening": "抓 actually varies，随后连续听到 front to back、bottom to top，确认讲的是温度在不同位置的变化。"
+    },
+    {
+      "index": 21,
+      "start": 204.8,
+      "end": 211.08,
+      "text": "Because of this, food product placement within the appliance is far more important than you probably realize.",
+      "zh": "正因如此，冰箱里食物的摆放位置比你意识到的要重要得多。",
+      "phrase": "far more important",
+      "meaning": "重要得多",
+      "grammar": "Because of this 承接上句温度差异。主语是 placement，is far more important than... 做比较。within the appliance 是后置定语。",
+      "listening": "先抓 Because of this，再等 placement 和 important，确认因果关系。"
+    },
+    {
+      "index": 22,
+      "start": 212.42,
+      "end": 222.88,
+      "text": "The whole purpose of the modern refrigerator is to slow the growth of bacteria, which thrive in temperatures from 4.4 to 60 degrees Celsius.",
+      "zh": "现代冰箱的全部目的就是减缓细菌生长，而细菌在 4.4 到 60 摄氏度之间繁殖旺盛。",
+      "phrase": "slow the growth of",
+      "meaning": "减缓……的生长",
+      "grammar": "主干是 The whole purpose is to slow。which 非限定性从句补充说明 bacteria 适宜温度，from...to... 给温度区间。",
+      "listening": "听到 whole purpose 后跟 to slow，接着抓 bacteria 和后面的温度区间，别把温度和目的颠倒。"
+    },
+    {
+      "index": 23,
+      "start": 223.82,
+      "end": 231.34,
+      "text": "As a result, refrigerators are typically set at or below that low end to protect foods against bacteria.",
+      "zh": "因此，冰箱通常被设定在温度区间的低点或更低，以保护食物免受细菌侵害。",
+      "phrase": "at or below",
+      "meaning": "处于或低于",
+      "grammar": "As a result 引出结论。that low end 指上句 4.4 度区间的低端。to protect foods against bacteria 说明目的。",
+      "listening": "听清 set at or below 和后面的 low end，接着等 to protect foods against bacteria。"
+    },
+    {
+      "index": 24,
+      "start": 232.66,
+      "end": 244.26,
+      "text": "Although it might seem like time spent organizing the fridge will spoil your day, doing so will actually make it more user-friendly, easier to clean and food safety-conscious.",
+      "zh": "虽然花时间整理冰箱似乎会毁掉一天，但这样做实际上会让冰箱更好用、更易清洁，也更有利于食品安全。",
+      "phrase": "spoil your day",
+      "meaning": "毁掉你一天的心情；坏了一天的兴致",
+      "grammar": "Although 引导让步从句，it might seem like... 看似；doing so 指 organizing the fridge，是主句主语。will make 后接三个并列补语。",
+      "listening": "听到 Although 先知道要转折，后半句 doing so 后等 actually make 及其后三个并列形容词。"
+    },
+    {
+      "index": 25,
+      "start": 245.28,
+      "end": 255.94,
+      "text": "Those little bins on the inside of refrigerator doors are convenient, but they don't maintain a consistent temperature, so definitely refrain from putting perishable foods in there.",
+      "zh": "冰箱门内侧的那些小格子很方便，但温度不稳定，所以绝对不要把易腐坏的食物放在那里。",
+      "phrase": "refrain from",
+      "meaning": "避免、克制不做",
+      "grammar": "those little bins 后接介词短语说明位置。but 转折说明温度不稳定，so 引出建议。refrain from doing 为固定搭配。",
+      "listening": "先抓 convenient，再听 but 后 maintain a consistent temperature 是否否定，最后跟 so 后的 refrain from putting perishable foods。"
+    },
+    {
+      "index": 26,
+      "start": 256.76,
+      "end": 263.98,
+      "text": "The top area is not as cold as the bottom of the fridge, so save it for the foods that don't need extra-chilly temperatures.",
+      "zh": "冰箱上层不像底层那么冷，所以把不需要超低温的食品留给上层。",
+      "phrase": "extra-chilly",
+      "meaning": "超低温的，特别冷的",
+      "grammar": "not as cold as 比较上层和底层的温度。so save it for... 中 it 指 top area，that 从句修饰 the foods。",
+      "listening": "比较 top area 和 bottom，紧抓 not as cold as，然后 so 后听哪类食物适合放在上层。"
+    },
+    {
+      "index": 27,
+      "start": 265.06,
+      "end": 269.15,
+      "text": "Store foods that are ready to eat or already cooked on the top shelf.",
+      "zh": "把即食食品或已经做熟的食物放在上层搁板。",
+      "phrase": "ready to eat",
+      "meaning": "即食的，可直接吃的",
+      "grammar": "祈使句 store，宾语 foods 由 that 从句修饰，ready to eat or already cooked 并列。on the top shelf 说明位置。",
+      "listening": "听到 store 后找出 foods，再听 ready to eat 和 already cooked，末尾 on the top shelf 指明位置。"
+    },
+    {
+      "index": 28,
+      "start": 269.94,
+      "end": 275.66,
+      "text": "The middle shelf is the most temperature-controlled part of the fridge, so place eggs here.",
+      "zh": "中层搁板是冰箱中温度最受控的部分，所以把鸡蛋放在这里。",
+      "phrase": "temperature-controlled",
+      "meaning": "温度受控的，温度最稳定的",
+      "grammar": "most temperature-controlled 是最高级，作定语。so place eggs here 中 here 指 middle shelf。",
+      "listening": "抓 the middle shelf 和 most temperature-controlled，再听 so place eggs here。"
+    },
+    {
+      "index": 29,
+      "start": 276.8,
+      "end": 282.3,
+      "text": "Drinks and prepared foods can also live on the middle shelf if you ran out of room up top.",
+      "zh": "如果上层没有空间，饮料和预制食品也可以放在中层。",
+      "phrase": "run out of",
+      "meaning": "用完，耗尽；这里指没有空间",
+      "grammar": "can also live 表示也可以放置，主语是 Drinks and prepared foods。if 引导条件从句，ran out of room up top 指上层空间用完。",
+      "listening": "先抓 Drinks and prepared foods，然后等 if you ran out of room up top，确认放置条件。"
+    },
+    {
+      "index": 30,
+      "start": 283.44,
+      "end": 291.82,
+      "text": "The back of the bottom shelf is the coldest spot in the fridge, so store perishable dairy products here to keep them edible longer.",
+      "zh": "底层搁板后部是冰箱中最冷的位置，所以把易变质的乳制品放在这里，让它们能食用更久。",
+      "phrase": "perishable",
+      "meaning": "易腐坏的，易变质的",
+      "grammar": "主干是 The back is the coldest spot。so store... here 的 here 指这一位置。to keep them edible longer 作目的状语，them 指 dairy products。",
+      "listening": "听到 the back of the bottom shelf 和 coldest spot，再等 store 后的 perishable dairy products 以及 to keep them edible longer。"
+    },
+    {
+      "index": 31,
+      "start": 291.76,
+      "end": 300.7,
+      "text": "Never store foods with high water content here, because the water within them can and will freeze, effectively ruining them.",
+      "zh": "绝不要把含水量高的食物放在这里，因为食物中的水分能够并且一定会结冰，从而实打实地毁掉它们。",
+      "phrase": "high water content",
+      "meaning": "高含水量",
+      "grammar": "Never store 是否定祈使句。because 说明原因，can and will freeze 强调必然发生。effectively ruining 是结果状语，修饰前面内容。",
+      "listening": "先听 Never store 和 high water content，再抓 because 后的 can and will freeze，最后句尾 effectively ruining them。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 12,
+      "prompt": "Why is food product placement within the fridge very important?",
+      "answer": "A",
+      "listen": "开头如果听到整体都是均匀冷气，继续听有没有否定。留意上下、前后说的到底是温度还是空间。",
+      "evidence": [
+        21
+      ],
+      "clip": [
+        195.49,
+        211.6
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "The temperature inside it varies from place to place.",
+          "zh": "冰箱内部各位置温度不同。",
+          "reason": "开头先说冰箱内部温度从前到后、从下到上各不相同，Because of this 才引出摆放位置重要，A 是对原因的同义概括。",
+          "tag": "原文概括",
+          "refs": [
+            20,
+            21
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Proper placement facilitates access to food products.",
+          "zh": "放对位置便于取用食物。",
+          "reason": "原文虽然后来说整理冰箱会更好用，但本题问的是摆放为什么重要，开头给出的依据是温度差异，不是取用方便。",
+          "tag": "过度推断",
+          "refs": [
+            24
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Its different shelves are designed for different purposes.",
+          "zh": "不同搁板设计用途不同。",
+          "reason": "原文是按温度分区给出存放建议，并没有说各搁板本身就是为不同用途设计。",
+          "tag": "过度推断",
+          "refs": [
+            28
+          ]
+        },
+        {
+          "key": "D",
+          "text": "The space in an average fridge changes from top to bottom.",
+          "zh": "普通冰箱上下空间大小变化。",
+          "reason": "原声变化的主语是 temperature，不是 space；D 把温度换成了空间。",
+          "tag": "主体偷换",
+          "refs": [
+            20
+          ]
+        }
+      ],
+      "promptZh": "为什么冰箱内的食物摆放位置很重要？",
+      "marks": [
+        {
+          "index": 20,
+          "role": "support",
+          "option": "A",
+          "quote": "actually varies from front to back, bottom to top",
+          "reason": "具体说明温度在不同位置有差异，是正确答案的依据。"
+        },
+        {
+          "index": 21,
+          "role": "answer",
+          "option": "A",
+          "quote": "Because of this",
+          "reason": "this 指代上一句的温度差异，引出摆放重要的原因。"
+        },
+        {
+          "index": 20,
+          "role": "trap",
+          "option": "D",
+          "quote": "everywhere in between",
+          "reason": "仍在描述温度变化，与空间大小无关。"
+        },
+        {
+          "index": 24,
+          "role": "trap",
+          "option": "B",
+          "quote": "more user-friendly",
+          "reason": "虽然整理冰箱更易用，但不是开头摆放重要的核心原因。"
+        },
+        {
+          "index": 28,
+          "role": "trap",
+          "option": "C",
+          "quote": "place eggs here",
+          "reason": "只是建议鸡蛋放在中层，不等于搁架设计用途不同。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问摆放为什么重要。开头先听到反问和 Not so，说明冰箱不是一大箱均匀冷气。接着听到 temperature ... actually varies from front to back, bottom to top，意思是不同位置温度不一样；正是这一点让后面说 food product placement ... is far more important。所以选 A。D 也出现 top to bottom，但它的主语是 space，不是温度，别被带偏。",
+          "refs": [
+            18,
+            19,
+            20,
+            21
+          ]
+        }
+      ],
+      "strategy": "题干问摆放重要的原因。听到 Because of this 时，往前追 this 所指的内容：前一句说温度在不同位置 varies，接着才说 placement... important。抓住温度而非空间。",
+      "pairs": [
+        {
+          "phrase": "actually varies from front to back, bottom to top",
+          "equivalent": "varies from place to place",
+          "note": "原文的具体方位概括为“各处不同”。",
+          "index": 20
+        },
+        {
+          "phrase": "food product placement within the appliance is far more important",
+          "equivalent": "food product placement within the fridge very important",
+          "note": "原文 appliance 对应 fridge，far more important 对应 very important。",
+          "index": 21
+        }
+      ]
+    },
+    {
+      "number": 13,
+      "prompt": "What does the passage say is the whole purpose of the modern refrigerator?",
+      "answer": "C",
+      "listen": "先区分制冷的手段与制冷要防的风险，尤其听 whole purpose 紧接什么。",
+      "evidence": [
+        22
+      ],
+      "clip": [
+        204.79,
+        222.9
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "To slow the rising of temperature in it.",
+          "zh": "让温度升得慢。",
+          "reason": "原文目的是 slow the growth of bacteria，不是 slow the rising of temperature；A 把对象换成了温度上升。",
+          "tag": "对象替换",
+          "refs": [
+            22
+          ]
+        },
+        {
+          "key": "B",
+          "text": "To provide a big box of evenly cold air.",
+          "zh": "提供均匀冷气。",
+          "reason": "开头反问已否定这种认识，它也不是现代冰箱的目的。",
+          "tag": "与原文相反",
+          "refs": [
+            18,
+            19
+          ]
+        },
+        {
+          "key": "C",
+          "text": "To prevent germs from growing quickly.",
+          "zh": "减缓细菌繁殖。",
+          "reason": "原文 to slow the growth of bacteria 同义改写为 prevent germs from growing quickly。",
+          "tag": "同义改写",
+          "refs": [
+            22
+          ]
+        },
+        {
+          "key": "D",
+          "text": "To keep the food cold as long as possible.",
+          "zh": "把食物冷得更久。",
+          "reason": "低温设定确实有助于保冷，但原文整体目的明确是控制细菌繁殖，不是单纯把食物冷得更久。",
+          "tag": "主次混淆",
+          "refs": [
+            22,
+            23
+          ]
+        }
+      ],
+      "promptZh": "这篇短文说现代冰箱的全部目的是什么？",
+      "marks": [
+        {
+          "index": 22,
+          "role": "answer",
+          "option": "C",
+          "quote": "slow the growth of bacteria",
+          "reason": "直接对应 C 中的 prevent germs from growing quickly。"
+        },
+        {
+          "index": 22,
+          "role": "trap",
+          "option": "A",
+          "quote": "thrive in temperatures from 4.4 to 60 degrees Celsius",
+          "reason": "温度区间说的是细菌繁殖条件，不是目的中的温度变化。"
+        },
+        {
+          "index": 18,
+          "role": "trap",
+          "option": "B",
+          "quote": "one big box of evenly cold air",
+          "reason": "开头反问已否定这种说法，更不是冰箱目的。"
+        },
+        {
+          "index": 23,
+          "role": "trap",
+          "option": "D",
+          "quote": "set at or below that low end",
+          "reason": "低温是手段，不是最终目的。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问现代冰箱的整体目的。听到 whole purpose 后马上跟 to slow the growth of bacteria；bacteria 后面补充它在哪些温度区间容易繁殖。slow the growth of bacteria 就是 C 里 prevent germs from growing quickly 的同义表达。A 也听到 temperature，但目的不是让温度变慢，而是让细菌变慢。B 是开头被否定的均匀冷气概念，不要选。",
+          "refs": [
+            18,
+            19,
+            22,
+            23
+          ]
+        }
+      ],
+      "strategy": "用 whole purpose 定位，答案紧跟在 to slow 后面。别把温度区间当成目的；主语是冰箱的做法，对象是细菌繁殖。",
+      "pairs": [
+        {
+          "phrase": "The whole purpose of the modern refrigerator is to",
+          "equivalent": "the whole purpose of the modern refrigerator",
+          "note": "题干原词对应。",
+          "index": 22
+        },
+        {
+          "phrase": "slow the growth of bacteria",
+          "equivalent": "prevent germs from growing quickly",
+          "note": "slow the growth 与 prevent from growing quickly 同义，bacteria 与 germs 对应。",
+          "index": 22
+        }
+      ]
+    },
+    {
+      "number": 14,
+      "prompt": "Where in the fridge should we store foods already cooked?",
+      "answer": "A",
+      "listen": "边听边在脑里画位置图。门、上层、中层、底层后部各记一种典型食物。",
+      "evidence": [
+        27
+      ],
+      "clip": [
+        256.69,
+        269.15
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "On the top shelf.",
+          "zh": "上层搁板。",
+          "reason": "原声直接建议把 ready to eat 或 already cooked 的食物放在 on the top shelf。",
+          "tag": "原词复现",
+          "refs": [
+            27
+          ]
+        },
+        {
+          "key": "B",
+          "text": "In the middle section.",
+          "zh": "冰箱中部。",
+          "reason": "中层重点放鸡蛋；prepared foods 可放中层是当上层没空间时的补充建议，并不是已做熟食物的首选位置。",
+          "tag": "条件迁移",
+          "refs": [
+            28,
+            29
+          ]
+        },
+        {
+          "key": "C",
+          "text": "On the inside of its doors.",
+          "zh": "冰箱门内侧。",
+          "reason": "门内温度不稳定，原文明确提醒不要把易腐食品放这里，因此不应放已做熟的食物。",
+          "tag": "温度矛盾",
+          "refs": [
+            25
+          ]
+        },
+        {
+          "key": "D",
+          "text": "At the back of its bottom shelf.",
+          "zh": "底层搁板后方。",
+          "reason": "底层后部最冷，原文建议放易变质乳制品，不是已做熟食物。",
+          "tag": "位置错配",
+          "refs": [
+            30
+          ]
+        }
+      ],
+      "promptZh": "我们应该把已经做熟的食物放在冰箱里的哪个位置？",
+      "marks": [
+        {
+          "index": 27,
+          "role": "answer",
+          "option": "A",
+          "quote": "already cooked on the top shelf",
+          "reason": "题干中的已做熟食物和位置都直接对应 A。"
+        },
+        {
+          "index": 29,
+          "role": "trap",
+          "option": "B",
+          "quote": "prepared foods can also live on the middle shelf",
+          "reason": "预制食品放中层是有条件的，且题干问 already cooked，容易混。"
+        },
+        {
+          "index": 25,
+          "role": "trap",
+          "option": "C",
+          "quote": "refrain from putting perishable foods",
+          "reason": "门内不宜放易腐食品，C 方向相反。"
+        },
+        {
+          "index": 30,
+          "role": "trap",
+          "option": "D",
+          "quote": "perishable dairy products here",
+          "reason": "底层后部放乳制品，不是熟食。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问已做熟的食物该放哪里。原文按位置依次说：门内侧温度不稳，不要放易腐食品；上层放即食或已做熟的食物；中层放鸡蛋；底层后部放乳制品。听到 store foods that are ready to eat or already cooked，接着落在 on the top shelf，就选 A。B 里的 prepared foods 也出现在中层，但那是上层没地方时的选择，不要混。",
+          "refs": [
+            25,
+            27,
+            29,
+            30
+          ]
+        }
+      ],
+      "strategy": "题干问位置，听时按 shelves 定位。already cooked 与 ready to eat 都出现在 top shelf 附近；听到 middle shelf 和 prepared foods 时注意条件 if you ran out of room up top，别急着选中部。",
+      "pairs": [
+        {
+          "phrase": "foods that are ready to eat or already cooked",
+          "equivalent": "foods already cooked",
+          "note": "去掉 that are 和 ready to eat，保留已做熟核心信息。",
+          "index": 27
+        },
+        {
+          "phrase": "on the top shelf",
+          "equivalent": "On the top shelf.",
+          "note": "位置原词复现。",
+          "index": 27
+        }
+      ]
+    },
+    {
+      "number": 15,
+      "prompt": "Why should we never store foods with high water content at the back of the bottom shelf?",
+      "answer": "D",
+      "listen": "留意底层后部最冷这条提示，随后跟着听哪些食物不适合放，以及冷到最后会造成什么。",
+      "evidence": [
+        31
+      ],
+      "clip": [
+        283.37,
+        300.72
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "They will be extra-chilly.",
+          "zh": "会变得非常冷。",
+          "reason": "很冷只是底层后部的环境，不是高水分食物不能放的原因；句子最终落在食物被冻坏的后果。",
+          "tag": "条件混淆",
+          "refs": [
+            30,
+            31
+          ]
+        },
+        {
+          "key": "B",
+          "text": "They will be hard to defrost.",
+          "zh": "解冻很困难。",
+          "reason": "原文只说水分会结冰，没有讨论解冻的难度。",
+          "tag": "无中生有",
+          "refs": [
+            31
+          ]
+        },
+        {
+          "key": "C",
+          "text": "They will be contaminated.",
+          "zh": "会被污染。",
+          "reason": "细菌污染和冻结损坏是两回事，此处没有提到污染。",
+          "tag": "概念错位",
+          "refs": [
+            22
+          ]
+        },
+        {
+          "key": "D",
+          "text": "They will be ruined.",
+          "zh": "食物会冻坏。",
+          "reason": "原句直接说水分会结冰，effectively ruining them，即食物会被毁掉。",
+          "tag": "原词复现",
+          "refs": [
+            31
+          ]
+        }
+      ],
+      "promptZh": "为什么绝不能把高含水量食物放在底层搁板后部？",
+      "marks": [
+        {
+          "index": 30,
+          "role": "trap",
+          "option": "A",
+          "quote": "the coldest spot in the fridge",
+          "reason": "说明底层后部很冷，但问题问的是食物会怎样。"
+        },
+        {
+          "index": 31,
+          "role": "trap",
+          "option": "B",
+          "quote": "can and will freeze",
+          "reason": "原文只说会结冰，未提解冻困难。"
+        },
+        {
+          "index": 22,
+          "role": "trap",
+          "option": "C",
+          "quote": "bacteria",
+          "reason": "细菌与制冷温度有关，不是结冰毁坏食物的原因。"
+        },
+        {
+          "index": 31,
+          "role": "answer",
+          "option": "D",
+          "quote": "effectively ruining them",
+          "reason": "直接对应 D 的 will be ruined。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问为什么别把高水分食物放在底层后部。前面先听到 the back of the bottom shelf is the coldest spot，接着又听到 never store foods with high water content here。原因由 because 引出：the water within them can and will freeze，句尾 effectively ruining them。所以选 D。B 虽听到 freeze，但原文没提 defrost；A 说 extra-chilly，只是解释位置条件，不是后果。",
+          "refs": [
+            30,
+            31
+          ]
+        }
+      ],
+      "strategy": "用 high water content 定位到结尾的否定建议，重点听 because 后紧接的主语 the water 和 can and will freeze，再抓 effectively ruining them。",
+      "pairs": [
+        {
+          "phrase": "foods with high water content",
+          "equivalent": "foods with high water content",
+          "note": "题干原词复现。",
+          "index": 31
+        },
+        {
+          "phrase": "effectively ruining them",
+          "equivalent": "They will be ruined.",
+          "note": "原文分词结果改写为句子。",
+          "index": 31
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "这篇短文告诉我们冰箱内部温度并不均匀，食物要分区存放。开头先用反问，又用 Not so 否定“冰箱是一大箱均匀冷气”的说法。听到 Because of this 后，作者解释摆放位置很重要：因为不同位置温度不同。冰箱的整体目的是抑制细菌生长，所以温度要设定在低温区。整理虽然麻烦，但会更好用、更安全。接着分区：门内侧温度不稳，别放易腐食品；上层放即食或熟食；中层放鸡蛋，空间不够也可放饮料和预制食品；底层后部最冷，适合放乳制品，但高水分食物会结冰坏掉。",
+      "refs": [
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ]
+    }
+  ]
+}

@@ -1,0 +1,824 @@
+{
+  "edition": "2025 年 6 月六级 · 第 1 套",
+  "sectionName": "Section A · Conversation 1",
+  "titleEn": "A Delayed Computer Repair Visit",
+  "titleZh": "一次延迟上门的电脑维修",
+  "summary": "这段对话讲的是电脑维修迟迟未上门引发的不满。女士上周二就向维修公司总部报修，但维修员本周才到。双方沟通了延误原因后转入具体检修，维修员重点询问电脑数据是否已经备份，女士不清楚，便去找经理确认。",
+  "structure": [
+    {
+      "label": "开场与身份",
+      "detail": "维修员自我介绍并说明被指派来检修",
+      "start": 0,
+      "end": 6
+    },
+    {
+      "label": "报修等待的抱怨",
+      "detail": "女子上上周二报修，男子解释自己未负责派单",
+      "start": 7,
+      "end": 12
+    },
+    {
+      "label": "不满与道歉",
+      "detail": "女子强调经理不满，维修员道歉并承诺尽快处理",
+      "start": 13,
+      "end": 18
+    },
+    {
+      "label": "指出故障机器",
+      "detail": "女子带维修员查看电脑并描述故障",
+      "start": 19,
+      "end": 23
+    },
+    {
+      "label": "询问备份与寻找经理",
+      "detail": "维修员询问数据是否备份，女子去找经理确认",
+      "start": 24,
+      "end": 31
+    }
+  ],
+  "difficulty": "对话前半段围绕等待时间展开，容易把“上周二给总部打电话”和“本周才接到派单”的时间线听混。后半段备份问题用了一大段专业表达，但重点只在数据是否已复制保存。可以抓 I spoke to a lady、came as soon as I could、indignant、backed up 这些关键词。",
+  "id": "cet6y202506-t1s1-q1-4",
+  "groupId": "cet6y202506-t1-p1-q1-8",
+  "section": "t1s1",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/2025-06-1.json",
+  "title": "Conversation 1 · Questions 1–4",
+  "audio": "cet6y202506/audio/cet6y202506-t1-p1.mp3",
+  "passageAudio": {
+    "start": 0,
+    "end": 184.51
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "start": 1.59,
+      "end": 2.75,
+      "text": "Good morning.",
+      "zh": "早上好。",
+      "phrase": "Good morning",
+      "meaning": "早上好",
+      "grammar": "问候语。",
+      "listening": "听到 Good morning，确认对话开始，等待人物自报身份。"
+    },
+    {
+      "index": 1,
+      "start": 3.13,
+      "end": 4.63,
+      "text": "My name is Bob Fetterman.",
+      "zh": "我叫鲍勃·费特曼。",
+      "phrase": "My name is",
+      "meaning": "我的名字是",
+      "grammar": "介绍姓名的固定句型。",
+      "listening": "听到 My name is 后，记下人名 Bob Fetterman，判断说话人是维修员。"
+    },
+    {
+      "index": 2,
+      "start": 4.85,
+      "end": 6.17,
+      "text": "I'm the computer technician.",
+      "zh": "我是电脑维修员。",
+      "phrase": "computer technician",
+      "meaning": "电脑维修员",
+      "grammar": "说明职业身份。",
+      "listening": "听到 technician，确认来者身份。"
+    },
+    {
+      "index": 3,
+      "start": 6.95,
+      "end": 8.63,
+      "text": "Didn't I call for you last week?",
+      "zh": "难道我上周不是打电话要求你来吗？",
+      "phrase": "call for",
+      "meaning": "要求（某人）来",
+      "grammar": "反问句，表示疑问或不满。",
+      "listening": "听到 last week 和 call for，注意这是女子对上门时间的质疑。"
+    },
+    {
+      "index": 4,
+      "start": 9.53,
+      "end": 9.61,
+      "text": "Maybe?",
+      "zh": "也许吧？",
+      "phrase": "Maybe",
+      "meaning": "也许",
+      "grammar": "不确定的回答。",
+      "listening": "听到 Maybe，知道男子对上周是否被叫来并不确定。"
+    },
+    {
+      "index": 5,
+      "start": 10.05,
+      "end": 11.25,
+      "text": "I work for Alpha Maintenance.",
+      "zh": "我在阿尔法维修公司工作。",
+      "phrase": "work for",
+      "meaning": "为……工作",
+      "grammar": "交代所属公司。",
+      "listening": "听清公司名 Alpha Maintenance，与后面总部等关联。"
+    },
+    {
+      "index": 6,
+      "start": 12.01,
+      "end": 17.23,
+      "text": "I imagine someone from your office called our central office and I'm the engineer designated to your case.",
+      "zh": "我猜你们办公室有人给我们总部打过电话，而我就是被指派来处理你这个问题的工程师。",
+      "phrase": "designated to",
+      "meaning": "被指派到",
+      "grammar": "I imagine 引导推测；and 并列两个信息。",
+      "listening": "先听 someone from your office called our central office，再听 I'm the engineer，确认维修员与打电话的人是不同主体。"
+    },
+    {
+      "index": 7,
+      "start": 17.89,
+      "end": 22.19,
+      "text": "Yeah, I spoke to a lady there last Tuesday, which is now 10 days ago.",
+      "zh": "是的，我上周二和那边的一位女士通过话，算起来已经是十天前了。",
+      "phrase": "spoke to",
+      "meaning": "与……通话",
+      "grammar": "which 指 last Tuesday，补充说明那已是十天前。",
+      "listening": "听完 last Tuesday，记住这是女子打电话的时间；注意她 spoke to a lady，不是 this man。"
+    },
+    {
+      "index": 8,
+      "start": 22.53,
+      "end": 27.77,
+      "text": "I made it clear it was an urgent matter and please send someone as soon as possible.",
+      "zh": "我当时明确说了情况紧急，请他们尽快派人来。",
+      "phrase": "make it clear",
+      "meaning": "明确说明",
+      "grammar": "made it clear 后接 that 从句，it 是形式宾语。",
+      "listening": "听到 urgent 和 as soon as possible，确认女子曾要求尽快派人。"
+    },
+    {
+      "index": 9,
+      "start": 28.67,
+      "end": 30.67,
+      "text": "Couldn't you or someone else have come sooner?",
+      "zh": "你或者其他人就不能早点来吗？",
+      "phrase": "come sooner",
+      "meaning": "早点来",
+      "grammar": "Couldn't 反问，表达对等待时间的不满。",
+      "listening": "听到 sooner，判断女子仍在抱怨延误。"
+    },
+    {
+      "index": 10,
+      "start": 31.39,
+      "end": 34.47,
+      "text": "I'm sorry, but I'm not in charge of scheduling all logistics.",
+      "zh": "抱歉，但我不负责安排所有的调度事宜。",
+      "phrase": "in charge of",
+      "meaning": "负责",
+      "grammar": "but 后说明原因，否定责任。",
+      "listening": "听清 not in charge of，区分是否负责派单。"
+    },
+    {
+      "index": 11,
+      "start": 34.89,
+      "end": 36.01,
+      "text": "I simply do not know.",
+      "zh": "我确实不知道。",
+      "phrase": "simply",
+      "meaning": "只不过、确实（加强否定）",
+      "grammar": "强调不知道。",
+      "listening": "听到 simply 加强否定，确认男子不掌握调度信息。"
+    },
+    {
+      "index": 12,
+      "start": 36.33,
+      "end": 40.37,
+      "text": "All I can tell you is I got the call this week and came as soon as I could.",
+      "zh": "我能告诉你的就是，我这周才接到电话，然后尽快赶过来了。",
+      "phrase": "as soon as I could",
+      "meaning": "尽快",
+      "grammar": "All I can tell you is 后面接表语从句，说清个人行动。",
+      "listening": "听到 I got the call this week 和 came as soon as I could，重点抓男子接到电话后做了什么。"
+    },
+    {
+      "index": 13,
+      "start": 40.81,
+      "end": 41.29,
+      "text": "I see.",
+      "zh": "我明白了。",
+      "phrase": "I see",
+      "meaning": "我明白了",
+      "grammar": "表示勉强理解。",
+      "listening": "听到 I see，表示女子暂且接受解释，但后面可能还有不满。"
+    },
+    {
+      "index": 14,
+      "start": 41.83,
+      "end": 46.93,
+      "text": "Well, I'll have you know, my manager is rather indignant that it's taken you this long to come.",
+      "zh": "好，我告诉你，我经理对你们这么久才来相当气愤。",
+      "phrase": "indignant",
+      "meaning": "愤慨的",
+      "grammar": "I'll have you know 引出要强调的信息；that 从句说明生气原因。",
+      "listening": "听到 manager 和 indignant，抓准气愤的是经理，以及原因。"
+    },
+    {
+      "index": 15,
+      "start": 47.25,
+      "end": 53.23,
+      "text": "I understand it might not be your fault, but nevertheless, you should know what the feeling is around here.",
+      "zh": "我明白这也许不是你的错，但不管怎样，你应该知道我们这边的感受。",
+      "phrase": "nevertheless",
+      "meaning": "尽管如此、然而",
+      "grammar": "but nevertheless 双重转折，强调你应该知道。",
+      "listening": "听到 might not be your fault，先排除男子责任，再听 but nevertheless 后女子真正要求。"
+    },
+    {
+      "index": 16,
+      "start": 53.73,
+      "end": 56.11,
+      "text": "I understand, and I'm sorry for any inconvenience.",
+      "zh": "我理解，并且为给你们带来的不便道歉。",
+      "phrase": "inconvenience",
+      "meaning": "不便",
+      "grammar": "道歉。",
+      "listening": "听到 sorry 和 inconvenience，确认维修员正式道歉。"
+    },
+    {
+      "index": 17,
+      "start": 56.73,
+      "end": 60.83,
+      "text": "I will try to resolve your computer problem as swiftly and optimally as I can.",
+      "zh": "我会尽力又快又好地解决你的电脑问题。",
+      "phrase": "swiftly and optimally",
+      "meaning": "又快又好",
+      "grammar": "as...as I can 表达最大努力。",
+      "listening": "听到 resolve 和 computer problem，明确维修员承诺处理的问题。"
+    },
+    {
+      "index": 18,
+      "start": 61.31,
+      "end": 62.77,
+      "text": "What and where is the issue?",
+      "zh": "问题是什么，在哪里？",
+      "phrase": "What and where",
+      "meaning": "什么和哪里",
+      "grammar": "特殊疑问句，询问故障类型和位置。",
+      "listening": "听到 issue，注意男子转入具体检修。"
+    },
+    {
+      "index": 19,
+      "start": 63.39,
+      "end": 64.63,
+      "text": "It's this machine right here.",
+      "zh": "就是这里这台机器。",
+      "phrase": "right here",
+      "meaning": "就在这",
+      "grammar": "this machine 指代，right here 强调。",
+      "listening": "听到 this machine，结合 right here，判断女子指出身边的电脑。"
+    },
+    {
+      "index": 20,
+      "start": 64.89,
+      "end": 69.19,
+      "text": "It was running slow for a while, I guess, and gradually got worse and worse.",
+      "zh": "它之前有段时间运行很慢，大概是吧，后来就越来越糟。",
+      "phrase": "running slow",
+      "meaning": "运行缓慢",
+      "grammar": "I guess 插入，表示不太确定；and 后描述逐渐恶化。",
+      "listening": "听到 running slow 和 got worse and worse，梳理故障发展时间。"
+    },
+    {
+      "index": 21,
+      "start": 69.87,
+      "end": 72.43,
+      "text": "Last Tuesday, it just stopped working altogether.",
+      "zh": "上周二，它就彻底不工作了。",
+      "phrase": "stopped working",
+      "meaning": "停止工作",
+      "grammar": "Last Tuesday 复用时间；altogether 表示完全。",
+      "listening": "听清 Last Tuesday 是机器彻底坏掉的时间，与报修时间照应。"
+    },
+    {
+      "index": 22,
+      "start": 72.95,
+      "end": 75.25,
+      "text": "If you switch it on, you will see what I mean.",
+      "zh": "你打开它，就会明白我的意思了。",
+      "phrase": "switch it on",
+      "meaning": "打开它",
+      "grammar": "if 条件句；what I mean 宾语从句。",
+      "listening": "听到 switch it on，注意女子邀请技术人员亲自开机验证。"
+    },
+    {
+      "index": 23,
+      "start": 75.89,
+      "end": 76.17,
+      "text": "Okay.",
+      "zh": "好。",
+      "phrase": "Okay",
+      "meaning": "好",
+      "grammar": "应答。",
+      "listening": "听到 Okay，知道维修员准备按建议开机检查。"
+    },
+    {
+      "index": 24,
+      "start": 76.93,
+      "end": 78.49,
+      "text": "Do you know if it's backed up?",
+      "zh": "你知道它有没有备份吗？",
+      "phrase": "backed up",
+      "meaning": "备份",
+      "grammar": "if 引导宾语从句，作 know 的宾语。",
+      "listening": "听到 backed up，抓住核心词，这是后续追问重点。"
+    },
+    {
+      "index": 25,
+      "start": 78.99,
+      "end": 79.53,
+      "text": "Backed up?",
+      "zh": "备份？",
+      "phrase": "backed up",
+      "meaning": "备份",
+      "grammar": "重复对方提问，表示不解。",
+      "listening": "听到重复的 Backed up，判断女子对术语有些犹豫。"
+    },
+    {
+      "index": 26,
+      "start": 79.85,
+      "end": 83.67,
+      "text": "I mean, do you know if its contents have been copied and saved somewhere else?",
+      "zh": "我的意思是，你知道里面的内容有没有被复制并保存到别处吗？",
+      "phrase": "saved somewhere else",
+      "meaning": "保存到别处",
+      "grammar": "I mean 引出解释；have been copied and saved 现在完成被动。",
+      "listening": "听到 copied and saved，把它与 backed up 对应。"
+    },
+    {
+      "index": 27,
+      "start": 84.11,
+      "end": 85.01,
+      "text": "I don't know.",
+      "zh": "我不知道。",
+      "phrase": "I don't know",
+      "meaning": "我不知道",
+      "grammar": "否定知道。",
+      "listening": "听到 don't know，注意女子目前无法确认备份。"
+    },
+    {
+      "index": 28,
+      "start": 85.01,
+      "end": 99.73,
+      "text": "Well, depending on the ensuing operative scenario, if I need to wipe the system directories clean in order to reconfigure default protocols, then my first intervention should be to intricately retrieve all inventories that I can.",
+      "zh": "嗯，要看接下来的操作情况而定。如果为了重新配置默认协议，我需要把系统目录彻底清除，那么我的第一个处理步骤应该是尽量完整地把所有数据都提取出来。",
+      "phrase": "retrieve",
+      "meaning": "提取、找回",
+      "grammar": "depending on... 说明情况；if 条件状语从句；主句描述优先动作。",
+      "listening": "听到 then my first intervention，跟住 retrieve，明确第一步是提取而不是直接清除。"
+    },
+    {
+      "index": 29,
+      "start": 100.37,
+      "end": 104.59,
+      "text": "Otherwise, all data that was stored on its hard drive will be forever lost.",
+      "zh": "否则，硬盘上存储的所有数据就会永远丢失。",
+      "phrase": "forever lost",
+      "meaning": "永远丢失",
+      "grammar": "Otherwise 表示与前文相反的条件；that 定语从句。",
+      "listening": "听到 Otherwise，听清不提取数据的后果。"
+    },
+    {
+      "index": 30,
+      "start": 105.05,
+      "end": 106.47,
+      "text": "My manager would know.",
+      "zh": "我经理会知道。",
+      "phrase": "would know",
+      "meaning": "会知道",
+      "grammar": "用 would 表示假设或委婉，暗指可以问经理。",
+      "listening": "听到 My manager，注意女子把备份问题转向经理。"
+    },
+    {
+      "index": 31,
+      "start": 106.67,
+      "end": 107.57,
+      "text": "Let me go get him.",
+      "zh": "我去叫他来。",
+      "phrase": "go get",
+      "meaning": "去叫、去拿",
+      "grammar": "Let me 提出行动。",
+      "listening": "听到 go get him，确认女子离开去找经理。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 1,
+      "prompt": "What did the woman do last Tuesday?",
+      "answer": "C",
+      "listen": "留意女子提到的时间和联系对象。电话里和谁说过，跟现在当面见到谁，要分开记。",
+      "evidence": [
+        7
+      ],
+      "clip": [
+        11.94,
+        27.79
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Met the computer technician.",
+          "zh": "见过电脑维修员",
+          "reason": "原文中女士上周二接触的是接电话的女士，技术员今天才到，A 把见面时间偷换了。",
+          "tag": "主体混淆",
+          "refs": [
+            1,
+            2
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Told the man about her trouble.",
+          "zh": "向面前的男士说故障",
+          "reason": "女士把紧急情况告诉了电话里的女士，眼前的男士这时才来查看故障，对象不对。",
+          "tag": "对象混淆",
+          "refs": [
+            7,
+            8
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Called the man's company.",
+          "zh": "给男士的公司打电话",
+          "reason": "男士说有人打电话给总部，女士接话确认上周二就是她联系了那边。",
+          "tag": "原文概括",
+          "refs": [
+            6,
+            7
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Visited Alpha Maintenance.",
+          "zh": "到维修公司拜访",
+          "reason": "Alpha Maintenance 是男士供职的公司，女士与公司联系的方式是打电话，并非上门拜访。",
+          "tag": "方式错误",
+          "refs": [
+            5,
+            7
+          ]
+        }
+      ],
+      "promptZh": "这位女士上周二做了什么？",
+      "marks": [
+        {
+          "index": 7,
+          "role": "answer",
+          "option": "C",
+          "quote": "I spoke to a lady there last Tuesday",
+          "reason": "确认女士上周二通过电话联系了公司，而非见到维修员本人。"
+        },
+        {
+          "index": 5,
+          "role": "trap",
+          "option": "D",
+          "quote": "I work for Alpha Maintenance",
+          "reason": "Alpha Maintenance 是男士所在公司，女士并没有去公司拜访。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问女士上周二做了什么。开头男士自我介绍是电脑维修员，又提到有人从女士办公室打电话到总部。女士紧接着确认 Yeah, I spoke to a lady there last Tuesday。抓住 spoke to a lady 和 last Tuesday，就能判断她是通过电话联系公司，而不是当天见到了维修员本人，也不是上门拜访。",
+          "refs": [
+            6,
+            7
+          ]
+        }
+      ],
+      "strategy": "题干用时间 last Tuesday 定位。听到女士说 I spoke to a lady there last Tuesday，即可判断她联系的是公司，而不是见到技术员本人。选项里要区分通话、见面和拜访。",
+      "pairs": [
+        {
+          "index": 7,
+          "phrase": "I spoke to a lady there",
+          "equivalent": "Called the man's company",
+          "note": "通话联系公司，概括为给公司打电话。"
+        },
+        {
+          "index": 7,
+          "phrase": "last Tuesday",
+          "equivalent": "last Tuesday",
+          "note": "时间原词复现。"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "prompt": "What does the man say he did when he got the call?",
+      "answer": "B",
+      "listen": "几项都像处理报修的步骤。听男士自己做了什么，尤其分清接到派单和负责派单。",
+      "evidence": [
+        12
+      ],
+      "clip": [
+        28.6,
+        40.39
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Consulted someone in charge.",
+          "zh": "找负责人商量",
+          "reason": "男士说明自己不管调度，交代的行动是收到电话后直接赶来，没有找负责人商量。",
+          "tag": "原文未提",
+          "refs": [
+            10
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Came as soon as possible.",
+          "zh": "尽快赶来",
+          "reason": "他说本周接到电话，就尽自己所能赶来了。",
+          "tag": "原词复现",
+          "refs": [
+            12
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Informed the central office at once.",
+          "zh": "立即通知总部",
+          "reason": "接电话来报修的是总部，男士是随后接到通知来处理的人，C 把方向颠倒了。",
+          "tag": "动作反向",
+          "refs": [
+            6,
+            12
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Designated an engineer to the case.",
+          "zh": "指派工程师",
+          "reason": "总部指定男士负责这个报修，他是被派来的工程师，不是他指派别人。",
+          "tag": "主体偷换",
+          "refs": [
+            6
+          ]
+        }
+      ],
+      "promptZh": "这位男士说他接到电话后做了什么？",
+      "marks": [
+        {
+          "index": 12,
+          "role": "answer",
+          "option": "B",
+          "quote": "came as soon as I could",
+          "reason": "直接对应尽快赶来这一行动。"
+        },
+        {
+          "index": 12,
+          "role": "trap",
+          "option": "C",
+          "quote": "I got the call this week",
+          "reason": "这里是收到通知，不是通知总部，不能选 C。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问男士接到电话后做了什么。中间他会先说 I'm sorry, but I'm not in charge of scheduling all logistics，这里的 in charge of scheduling 是为了排除调度责任。接着听 All I can tell you，进入他的自述。I got the call this week 表示他本周才接到电话，后面 came as soon as I could 对应 B 的 Came as soon as possible。听到 call 不要误选通知总部，这里 call 是男士接到的派单。",
+          "refs": [
+            10,
+            12
+          ]
+        }
+      ],
+      "strategy": "题干锁定 got the call 和男士自己的行动。答案在男士解释自己不是调度人员之后，听到 All I can tell you，再跟出 I got the call this week and came as soon as I could。注意动作是 came，而不是 schedule。",
+      "pairs": [
+        {
+          "index": 12,
+          "phrase": "I got the call this week",
+          "equivalent": "got the call",
+          "note": "题干定位词原词复现。"
+        },
+        {
+          "index": 12,
+          "phrase": "came as soon as I could",
+          "equivalent": "Came as soon as possible",
+          "note": "同一动作，前者用 could，选项用 possible。"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "prompt": "What is the feeling about the problem around the woman's workplace?",
+      "answer": "D",
+      "listen": "四项都是情绪。维修等了很久会产生多种感受，重点听女子具体用了哪个形容词。",
+      "evidence": [
+        14
+      ],
+      "clip": [
+        40.74,
+        46.95
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Frustration.",
+          "zh": "受挫、烦闷",
+          "reason": "长时间等维修确实令人烦闷，但原文用了更明确的 indignant 描述当时的反应。",
+          "tag": "近义干扰",
+          "refs": [
+            14
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Intimidation.",
+          "zh": "受到威吓",
+          "reason": "双方在讨论延误和责任，女子是在表达不满，没有提到受到威胁。",
+          "tag": "原文未提",
+          "refs": [
+            14
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Desperation.",
+          "zh": "绝望",
+          "reason": "她还在积极要求处理，原文没有说同事已经失去希望。",
+          "tag": "过度推断",
+          "refs": [
+            14
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Indignation.",
+          "zh": "愤慨",
+          "reason": "indignant 和 indignation 是同词根，都是对不合理情况感到愤慨。",
+          "tag": "原词复现",
+          "refs": [
+            14
+          ]
+        }
+      ],
+      "promptZh": "女士工作场所对这件事的情绪是什么？",
+      "marks": [
+        {
+          "index": 14,
+          "role": "answer",
+          "option": "D",
+          "quote": "indignant",
+          "reason": "愤慨，直接对应 indignation。"
+        },
+        {
+          "index": 14,
+          "role": "trap",
+          "option": "A",
+          "quote": "it's taken you this long to come",
+          "reason": "等待过久容易联想到 frustration，但原文明确用了更有指向性的 indignant。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问女子工作场所的感受。听到 my manager，注意情绪的主语是经理，而不是女子本人。后接 is rather indignant，形容词直接表明愤慨。D 的 Indignation 是 indignant 的名词形式，意思对应。A 的 Frustration 虽然相近，但原文没有使用这个词，不能用常识替换。",
+          "refs": [
+            14
+          ]
+        }
+      ],
+      "strategy": "题干问工作场所人员的感受。听到 Well, I'll have you know，准备听女子强调的内容；跟住 my manager is rather indignant。indignant 与选项 D 的 Indignation 同根，表示愤慨。A 的 Frustration 和 C 的 Desperation 都未被提及。",
+      "pairs": [
+        {
+          "index": 14,
+          "phrase": "indignant",
+          "equivalent": "Indignation",
+          "note": "形容词与名词同根，表示愤慨。"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "prompt": "What does the woman say her manager would know?",
+      "answer": "A",
+      "listen": "先听维修员问了什么，再听女子把哪个问题交给经理。把实际发生的事和假设中的后果分开。",
+      "evidence": [
+        30
+      ],
+      "clip": [
+        75.83,
+        106.47
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Whether the contents have been backed up.",
+          "zh": "文件备份过没有",
+          "reason": "女士先说自己不知道文件有没有另存一份，随后表示经理会知道。",
+          "tag": "同义改写",
+          "refs": [
+            24,
+            26,
+            27,
+            30
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Whether they can find help somewhere else.",
+          "zh": "还能去哪儿找人帮忙",
+          "reason": "维修员已经在现场，叫经理来是为确认备份情况，不是找其他人帮忙。",
+          "tag": "原文未提",
+          "refs": []
+        },
+        {
+          "key": "C",
+          "text": "Whether all data stored on the hard drive has got lost.",
+          "zh": "硬盘数据已经丢失没有",
+          "reason": "数据丢失是清空前不提取数据可能造成的后果，不是经理知道的内容。",
+          "tag": "假设误当事实",
+          "refs": [
+            29
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Whether they need to wipe the system directories clean.",
+          "zh": "需不需要清空系统目录",
+          "reason": "是否需要清空目录是维修员根据故障作出的技术判断，不是要问经理的事。",
+          "tag": "未归属该人物",
+          "refs": [
+            28
+          ]
+        }
+      ],
+      "promptZh": "女士说她经理会知道什么？",
+      "marks": [
+        {
+          "index": 30,
+          "role": "answer",
+          "option": "A",
+          "quote": "My manager would know",
+          "reason": "女子把备份问题交给经理。"
+        },
+        {
+          "index": 29,
+          "role": "trap",
+          "option": "C",
+          "quote": "all data that was stored on its hard drive will be forever lost",
+          "reason": "这是不备份的后果，不是经理知道的内容。"
+        },
+        {
+          "index": 28,
+          "role": "trap",
+          "option": "D",
+          "quote": "wipe the system directories clean",
+          "reason": "清除目录是维修员的可能操作，不是要问经理的事。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问女士说经理会知道什么。维修员先问 Do you know if it's backed up? 女子没听懂，男子再解释：its contents have been copied and saved somewhere else。女子回答 I don't know。之后男子说明如果不提取数据，硬盘内容可能永远丢失。女子紧接着说 My manager would know。把代词和上下文连起来，她不知道的备份问题正是经理会知道的内容，所以选 A。不要被 wiped 或 hard drive 这些词带走，那是维修员的技术描述和后果，不是经理的答案。",
+          "refs": [
+            24,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        }
+      ],
+      "strategy": "题干问经理会知道什么。先看维修员的提问：Do you know if it's backed up? 随后担心数据丢失。女士先回答 I don't know，接着在维修员详细说明风险后，说 My manager would know。往前找，经理知道的内容就是她刚承认不知道的备份情况，即 contents have been copied and saved somewhere else。",
+      "pairs": [
+        {
+          "index": 26,
+          "phrase": "its contents have been copied and saved somewhere else",
+          "equivalent": "the contents have been backed up",
+          "note": "复制保存到别处就是对备份的解释。"
+        },
+        {
+          "index": 30,
+          "phrase": "My manager would know",
+          "equivalent": "manager would know",
+          "note": "经理会知道，题干问的内容就是往前的备份问题。"
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "这是一段关于维修服务延误的对话。女士办公室的电脑上周二就坏了，她当天打电话给维修公司总部，要求紧急派人，但维修员本周才来。女士和经理都感到不满，维修员道歉并承诺尽快处理。进入实际检修后，维修员先问电脑是否备份。女士不清楚，去叫经理来确认。最关键的是后半段关于备份的讨论：维修员担心需要清除系统目录，必须在操作前先提取数据，否则硬盘数据可能永远丢失。",
+      "refs": [
+        6,
+        7,
+        8,
+        12,
+        14,
+        17,
+        24,
+        26,
+        28,
+        29,
+        30,
+        31
+      ]
+    }
+  ]
+}

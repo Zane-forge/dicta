@@ -1,0 +1,451 @@
+{
+  "edition": "2024 年 12 月四级 · 第 2 套",
+  "sectionName": "Section A · News Report 1",
+  "titleEn": "Families Face Soaring Heating Costs",
+  "titleZh": "美国家庭面临取暖成本飙升",
+  "summary": "美国家庭因能源成本上升、取暖账单预计大幅上涨而忧心忡忡。天然气、取暖油和电价涨幅不一，通胀也在加速。依赖取暖油的地区负担尤重。联邦政府上月为低收入能源援助计划增拨资金，但总额低于去年。",
+  "structure": [
+    {
+      "label": "担忧与原因",
+      "detail": "能源成本上涨和供需矛盾",
+      "start": 0,
+      "end": 1
+    },
+    {
+      "label": "涨幅预测",
+      "detail": "天然气、取暖油和电力的上涨幅度",
+      "start": 2,
+      "end": 4
+    },
+    {
+      "label": "通胀背景",
+      "detail": "消费者价格上涨，为四十年来最快",
+      "start": 5,
+      "end": 6
+    },
+    {
+      "label": "重灾区与取暖油负担",
+      "detail": "依赖取暖油的地区取暖费尤为高昂",
+      "start": 7,
+      "end": 8
+    },
+    {
+      "label": "政府援助",
+      "detail": "上月增资，但总额低于去年",
+      "start": 9,
+      "end": 10
+    }
+  ],
+  "difficulty": "本篇数字密集，28%、27%、10%、6.6%、10 亿、48 亿、80 亿等分别对应不同对象，容易张冠李戴。听时先抓数字前的名词，再核对题干条件。长项目名 Low Income Home Energy Assistance Program 可抓住首字母组合或关键实体名词定位。",
+  "id": "cet4y202412-t2s1-q1-2",
+  "groupId": "cet4y202412-t2-p1-q1-7",
+  "section": "t2s1",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/cet4-2024-12-2.json",
+  "title": "News Report 1 · Questions 1–2",
+  "audio": "cet4y202412/audio/cet4y202412-t2-p1.mp3",
+  "passageAudio": {
+    "start": 0,
+    "end": 129.11
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "start": 4.37,
+      "end": 8.81,
+      "text": "U.S. families are looking to the winter with fear as energy costs soar.",
+      "zh": "随着能源成本飙升，美国家庭满怀恐惧地迎接这个冬天。",
+      "phrase": "look to ... with fear",
+      "meaning": "忧虑地看待/面对",
+      "grammar": "as 引导原因或伴随，说明恐惧的原因。look to 这里表示看待。注意 energy costs soar 是主因。",
+      "listening": "先抓 looking to ... with fear，再听 as 后原因 energy costs soar。"
+    },
+    {
+      "index": 1,
+      "start": 9.35,
+      "end": 16.81,
+      "text": "A number of factors are creating a bad situation: Global energy consumption is up, but supplies have been reduced.",
+      "zh": "多种因素造成了糟糕的局面：全球能源消耗上升，但供应已经减少。",
+      "phrase": "consumption is up",
+      "meaning": "消费量上升",
+      "grammar": "冒号后并列两项，but 转折强调供应减少与需求上升矛盾。A number of 修饰 factors。",
+      "listening": "听完 bad situation 后听冒号后的两个分句，先抓 consumption is up，再等 but 后 supplies 的情况。"
+    },
+    {
+      "index": 2,
+      "start": 17.59,
+      "end": 24.77,
+      "text": "The Energy Department projects heating bills will jump 28% this winter for those who rely on natural gas.",
+      "zh": "能源部预计，今年冬天依赖天然气取暖的家庭，取暖账单将上涨28%。",
+      "phrase": "rely on",
+      "meaning": "依赖",
+      "grammar": "projects 后接省略了 that 的宾语从句。heating bills 是从句主语，will jump 表示预测。those who 引导定语从句限定范围。",
+      "listening": "先听 projects 后抓 jump 前的百分比 28%，再听 those who rely on 后面接的 natural gas 确定人群。"
+    },
+    {
+      "index": 3,
+      "start": 25.63,
+      "end": 29.69,
+      "text": "Natural gas is used by nearly half of U.S. households for heat.",
+      "zh": "美国近一半家庭使用天然气取暖。",
+      "phrase": "nearly half",
+      "meaning": "将近一半",
+      "grammar": "is used by 被动语态，nearly half 修饰 households，for heat 说明用途。",
+      "listening": "听到 Natural gas is used 时，留意 by 后 nearly half 这个比例，再听句末 for heat 确认用途。"
+    },
+    {
+      "index": 4,
+      "start": 30.41,
+      "end": 35.97,
+      "text": "Heating oil is projected to be 27% higher and electricity 10% higher.",
+      "zh": "预计取暖油价格将上涨27%，电价上涨10%。",
+      "phrase": "be projected to be",
+      "meaning": "被预计为",
+      "grammar": "is projected to be 后接两个并列比较，electricity 后省略了 is projected to be，补全是 electricity is projected to be 10% higher。",
+      "listening": "先听 Heating oil 对应 27%，再听 electricity 对应 10%，两个数字不能对调。"
+    },
+    {
+      "index": 5,
+      "start": 35.97,
+      "end": 44.13,
+      "text": "That comes against inflation rates that accelerated last month with consumer prices growing 6.6%.",
+      "zh": "这一情况发生在通胀加速的背景下，上个月消费者价格增长了6.6%。",
+      "phrase": "come against",
+      "meaning": "在……的背景下发生",
+      "grammar": "That 指上一句的涨价预测。against 表示背景，inflation rates 后接定语从句。with consumer prices growing 是独立主格，补充说明通胀加速。",
+      "listening": "听完 That comes against 后抓 inflation rates，再听 accelerated 后的上月和 6.6%。不要只等到 6.6 就忽略前面的对象。"
+    },
+    {
+      "index": 6,
+      "start": 44.13,
+      "end": 46.91,
+      "text": "That's the fastest pace in four decades.",
+      "zh": "这是四十年来最快的速度。",
+      "phrase": "the fastest pace",
+      "meaning": "最快速度",
+      "grammar": "That 指上一句消费者价格增长6.6%的速度。in four decades 表示时间范围。",
+      "listening": "听到 fastest pace 后等 in four decades，确认这里说的是价格增速而不是冬天有多冷。"
+    },
+    {
+      "index": 7,
+      "start": 47.57,
+      "end": 54.17,
+      "text": "The pain will be especially acute in parts of the country that heavily rely on heating oil to keep homes warm.",
+      "zh": "在那些严重依赖取暖油为家庭供暖的地区，这种痛苦将尤为严重。",
+      "phrase": "be acute",
+      "meaning": "极为严重/剧烈",
+      "grammar": "主句为 The pain will be especially acute。in parts of the country 是地点状语，that 引导定语从句修饰 parts。heavily 修饰 rely on。",
+      "listening": "听 The pain 后注意 especially acute，再用 that 后 heavily rely on heating oil 确认是哪些地区。"
+    },
+    {
+      "index": 8,
+      "start": 54.85,
+      "end": 62.09,
+      "text": "It's projected to cost more than $2,300 to heat a typical home with heating oil this winter.",
+      "zh": "预计今年冬天，用取暖油为一户普通家庭供暖的费用将超过2300美元。",
+      "phrase": "be projected to cost",
+      "meaning": "预计花费",
+      "grammar": "It 作形式主语，真正主语是后面的 to heat...。more than 表示超过，typical home 指普通家庭。",
+      "listening": "抓到 projected to cost 后听 more than $2,300，再听 to heat a typical home with heating oil 完整限定对象。"
+    },
+    {
+      "index": 9,
+      "start": 62.09,
+      "end": 73.17,
+      "text": "Last month, the federal government added $1 billion in funding to Low Income Home Energy Assistance Program, bringing the total to $4.8 billion.",
+      "zh": "上个月，联邦政府向低收入家庭能源援助计划追加了10亿美元资金，使总额达到48亿美元。",
+      "phrase": "add ... to ...",
+      "meaning": "向……增加……",
+      "grammar": "Last month 是时间状语。主语 federal government，谓语 added。bringing 是现在分词作结果状语，表示增资后的总额。",
+      "listening": "先抓 Last month 后 federal government added 后面的 $1 billion，再听 to 后的具体项目名。最后注意 bringing the total to 后的 $4.8 billion。"
+    },
+    {
+      "index": 10,
+      "start": 74.13,
+      "end": 80.21,
+      "text": "But that represents a reduction from last year's energy assistance package of over $8 billion.",
+      "zh": "但这比去年超过80亿美元的能源援助方案有所减少。",
+      "phrase": "represent a reduction from",
+      "meaning": "相较于……有所减少",
+      "grammar": "But 与前句构成转折。That 指前一句的总额48亿。from last year's package 是比较对象，of over $8 billion 修饰 package。",
+      "listening": "听到 But 后先抓 reduction，再听 from 后 last year's 和 over $8 billion，注意今年 48 亿与去年 80 亿的对比。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 1,
+      "prompt": "Why are families across the U.S. looking to this winter with fear?",
+      "answer": "C",
+      "listen": "听正文时先留意恐惧的直接原因。",
+      "evidence": [
+        2
+      ],
+      "clip": [
+        4.3,
+        24.87
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "They will see a 27% higher price to buy natural gas.",
+          "zh": "他们购买天然气的价格将上涨27%。",
+          "reason": "27% 说的是取暖油。依赖天然气取暖的家庭，预计账单会涨 28%。",
+          "tag": "张冠李戴",
+          "refs": [
+            2,
+            4
+          ]
+        },
+        {
+          "key": "B",
+          "text": "They will have insufficient heating oil to keep warm.",
+          "zh": "他们将没有足够的取暖用油来保暖。",
+          "reason": "开头提到能源供应减少，后面说依赖取暖油的家庭开支尤其高。选项把费用上涨推成了家里会缺油。",
+          "tag": "过度推断",
+          "refs": [
+            1,
+            7
+          ]
+        },
+        {
+          "key": "C",
+          "text": "They will have a costly bill to pay to heat their homes.",
+          "zh": "他们将支付高昂的账单来为家里供暖。",
+          "reason": "as energy costs soar 给出恐惧的原因，soar 是猛涨。需求增加、供应减少是进一步解释能源成本为什么高。",
+          "tag": "原文概括",
+          "refs": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "key": "D",
+          "text": "They will experience the coldest winter in four decades.",
+          "zh": "他们将经历四十年来最冷的冬天。",
+          "reason": "四十年来最快说的是消费价格的涨幅。听到 four decades 时，留意前一句的 consumer prices。",
+          "tag": "张冠李戴",
+          "refs": [
+            5,
+            6
+          ]
+        }
+      ],
+      "promptZh": "为什么美国家庭对即将到来的冬天感到恐惧？",
+      "marks": [
+        {
+          "index": 0,
+          "role": "support",
+          "option": "C",
+          "quote": "energy costs soar",
+          "reason": "恐惧的直接来源是能源成本上涨。"
+        },
+        {
+          "index": 1,
+          "role": "trap",
+          "option": "B",
+          "quote": "supplies have been reduced",
+          "reason": "只说明全球供应减少，不等于家庭没有取暖油可用。"
+        },
+        {
+          "index": 2,
+          "role": "answer",
+          "option": "C",
+          "quote": "heating bills will jump 28%",
+          "reason": "取暖账单预计大幅上涨，对应昂贵的取暖费用。"
+        },
+        {
+          "index": 4,
+          "role": "trap",
+          "option": "A",
+          "quote": "27% higher",
+          "reason": "27% 修饰取暖油，不是天然气。"
+        },
+        {
+          "index": 5,
+          "role": "trap",
+          "option": "D",
+          "quote": "consumer prices growing 6.6%",
+          "reason": "这里说的是消费者价格上涨，与冬天寒冷无关。"
+        },
+        {
+          "index": 6,
+          "role": "trap",
+          "option": "D",
+          "quote": "the fastest pace in four decades",
+          "reason": "这是物价上涨速度，不是冬季低温。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问美国家庭为什么害怕这个冬天。开头的 as energy costs soar 直接点出原因。接下来听到 heating bills will jump 28%，说明依赖天然气取暖的家庭账单会大幅上涨，这就是 costly bill 的来源。听到 27% 时要小心，它修饰 heating oil，不是天然气，排除说天然气涨 27% 的选项。后面 four decades 前面讲的是 consumer prices 上涨速度，不是天气冷。综合起来选 C。",
+          "refs": [
+            0,
+            2,
+            4,
+            5,
+            6
+          ]
+        }
+      ],
+      "strategy": "题干问恐惧原因。先听到 as energy costs soar 给出总原因，再听到 heating bills will jump 28% 用具体涨幅支撑。听到 27% 时注意它修饰 heating oil，不是 natural gas。听到 fastest pace in four decades 也要回到 consumer prices 确认不是冬天。",
+      "pairs": [
+        {
+          "index": 0,
+          "phrase": "energy costs soar",
+          "equivalent": "a costly bill",
+          "note": "能源成本上升对应取暖账单昂贵。"
+        },
+        {
+          "index": 2,
+          "phrase": "heating bills will jump 28%",
+          "equivalent": "a costly bill",
+          "note": "账单涨幅大意味着取暖成本高。"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "prompt": "What did the federal government do last month?",
+      "answer": "A",
+      "listen": "听正文时先留意上月新增的钱。",
+      "evidence": [
+        9
+      ],
+      "clip": [
+        54.78,
+        73.27
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Provided additional funding to Low Income Home Energy Assistance Program.",
+          "zh": "为低收入家庭能源援助计划提供了额外资金。",
+          "reason": "Last month 后听 added $1 billion in funding，是给低收入家庭能源援助项目增拨十亿美元。48 亿是拨完之后的总额。",
+          "tag": "同义改写",
+          "refs": [
+            9
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Assured U.S. citizens of an increase in energy supplies by the end of this year.",
+          "zh": "向美国公民保证今年年底前能源供应将增加。",
+          "reason": "新闻交代的是全球能源供应已经减少。联邦政府上个月采取的行动是给低收入家庭能源援助项目追加拨款，录音未承诺年底增供。",
+          "tag": "原文未提",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Predicted a 10% jump in heating bills for most U.S. households this winter.",
+          "zh": "预测今冬大多数美国家庭的取暖费用将上涨10%。",
+          "reason": "10% 是预计电价的涨幅，范围只到 electricity。题目追问联邦政府上个月做了什么，这里说的是对冬季能源价格的预测。",
+          "tag": "主体混淆",
+          "refs": [
+            4
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Decided on this year's energy assistance package of $8 billion in total.",
+          "zh": "决定今年总额为80亿美元的能源援助方案。",
+          "reason": "超过 80 亿美元说的是去年那套援助方案。上个月加拨 10 亿美元后，今年项目的总额为 48 亿美元。",
+          "tag": "时态与金额",
+          "refs": [
+            9,
+            10
+          ]
+        }
+      ],
+      "promptZh": "联邦政府上个月做了什么？",
+      "marks": [
+        {
+          "index": 1,
+          "role": "trap",
+          "option": "B",
+          "quote": "supplies have been reduced",
+          "reason": "原文只说供应减少，未提政府保证年底增加供应。"
+        },
+        {
+          "index": 4,
+          "role": "trap",
+          "option": "C",
+          "quote": "electricity 10% higher",
+          "reason": "10% 是电价预测，不是政府上月行为。"
+        },
+        {
+          "index": 9,
+          "role": "answer",
+          "option": "A",
+          "quote": "added $1 billion in funding to Low Income Home Energy Assistance Program",
+          "reason": "增拨资金即 additional funding，项目名称原词复现。"
+        },
+        {
+          "index": 9,
+          "role": "trap",
+          "option": "D",
+          "quote": "bringing the total to $4.8 billion",
+          "reason": "今年增资后总额为 48 亿，不是 80 亿。"
+        },
+        {
+          "index": 10,
+          "role": "trap",
+          "option": "D",
+          "quote": "last year's energy assistance package of over $8 billion",
+          "reason": "超过 80 亿说的是去年方案。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问联邦政府上个月做了什么。听到 Last month 后跟住 the federal government，再抓 added $1 billion in funding，说明是追加资金。这笔钱给到 Low Income Home Energy Assistance Program，项目名称直接对应 A。后面 bringing the total to $4.8 billion 表示今年总额，容易和去年的 over $8 billion 混淆，听时不要选 D。",
+          "refs": [
+            9,
+            10
+          ]
+        }
+      ],
+      "strategy": "题干问联邦政府上个月的具体行动。用 Last month 和 federal government 定位，听 added 后面的 $1 billion in funding。正确选项用 additional funding 同义改写，项目名称原词保留。听到 $8 billion 要注意它属于去年，听到 10% 则注意它属于电价预测。",
+      "pairs": [
+        {
+          "index": 9,
+          "phrase": "Last month",
+          "equivalent": "last month",
+          "note": "题干时间信号，用于定位答案句。"
+        },
+        {
+          "index": 9,
+          "phrase": "added $1 billion in funding",
+          "equivalent": "additional funding",
+          "note": "增拨资金与提供额外资金同义改写。"
+        },
+        {
+          "index": 9,
+          "phrase": "Low Income Home Energy Assistance Program",
+          "equivalent": "Low Income Home Energy Assistance Program",
+          "note": "项目名称原词复现。"
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "这条新闻讲的是美国很多家庭为什么对冬天取暖感到担忧，以及政府如何回应。先说能源成本上涨，家庭带着担忧迎接冬天；随后解释需求上升、供应减少，并给出天然气、取暖油和电力的涨幅预测。紧接着用电费和通胀数据说明压力增加，特别指出依赖取暖油的地区取暖成本最高。最后提到联邦政府上月给低收入家庭能源援助计划增拨 10 亿美元，但今年总额仍低于去年。",
+      "refs": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    }
+  ]
+}

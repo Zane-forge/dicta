@@ -1,0 +1,857 @@
+{
+  "edition": "2025 年 6 月四级 · 第 1 套",
+  "sectionName": "Section B · Conversation 1",
+  "titleEn": "Complaining About the Commute",
+  "titleZh": "抱怨通勤之苦",
+  "summary": "女士向男士抱怨城市早高峰交通令人透不过气，尤其地铁炎热拥挤。两人谈到地铁应装空调，男士则庆幸自己坐公交直达。最后女士得知男士有位可靠的房产中介，请他发号码，想搬家离公司近些。",
+  "structure": [
+    {
+      "label": "开场抱怨",
+      "detail": "男士发现女士烦心，女士归因于高峰交通",
+      "start": 0,
+      "end": 5
+    },
+    {
+      "label": "建议与讨论",
+      "detail": "女士说政府可改善，提出地铁装空调，并描述地铁炎热拥挤",
+      "start": 6,
+      "end": 13
+    },
+    {
+      "label": "公交通勤",
+      "detail": "男士赞同政府投资新车，并说自己公交通勤方便",
+      "start": 14,
+      "end": 22
+    },
+    {
+      "label": "考虑搬家",
+      "detail": "女士说自己通勤也痛苦，想搬近，请男士发中介电话",
+      "start": 23,
+      "end": 30
+    }
+  ],
+  "difficulty": "对话围绕通勤展开，rush hour、subway、air conditioning 等词重复出现；后半段需要抓住 36 路公交、30 分钟车程和 housing agent 等细节。区分建议由女士提出、公交通勤属于男士，以及最终搬家想法属于女士，是听辨的关键。",
+  "id": "cet4y202506-t1s2-q8-11",
+  "groupId": "cet4y202506-t1-p2-q8-15",
+  "section": "t1s2",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/cet4-2025-06-1.json",
+  "title": "Conversation 1 · Questions 8–11",
+  "audio": "cet4y202506/audio/cet4y202506-t1-p2.mp3",
+  "passageAudio": {
+    "start": 0,
+    "end": 187.22
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "start": 2.14,
+      "end": 4.94,
+      "text": "Hey Mary, you seem to be very much annoyed.",
+      "zh": "嘿，玛丽，你看起来非常烦躁。",
+      "phrase": "annoyed",
+      "meaning": "生气的，烦躁的",
+      "grammar": "seem to be 后接形容词 annoyed，表示看起来处于烦躁状态；Mary 是称呼语。",
+      "listening": "抓住 Mary 和 annoyed，注意对方在关心状态。"
+    },
+    {
+      "index": 1,
+      "start": 5.46,
+      "end": 5.96,
+      "text": "What happened?",
+      "zh": "发生什么事了？",
+      "phrase": "What happened",
+      "meaning": "怎么了；发生什么事了",
+      "grammar": "What 作主语，询问已经发生的事情。",
+      "listening": "听清问句，为后面女士的抱怨作铺垫。"
+    },
+    {
+      "index": 2,
+      "start": 6.72,
+      "end": 9.28,
+      "text": "Rush hour in this city is killing me.",
+      "zh": "这座城市的高峰时段快把我折腾死了。",
+      "phrase": "rush hour",
+      "meaning": "高峰时段",
+      "grammar": "主语是 rush hour，is killing 是口语夸张，不是真的杀害。",
+      "listening": "抓住 rush hour 和 killing me，这是女士抱怨的核心。"
+    },
+    {
+      "index": 3,
+      "start": 9.54,
+      "end": 10.26,
+      "text": "Ah, yes.",
+      "zh": "啊，是的。",
+      "phrase": "Ah",
+      "meaning": "啊；表示同意",
+      "grammar": "感叹词，表示附和。",
+      "listening": "听出对方在应和，没有新信息。"
+    },
+    {
+      "index": 4,
+      "start": 10.82,
+      "end": 14.88,
+      "text": "Rush hour is terrible, especially in the morning between 8 and 9.",
+      "zh": "高峰时段很糟糕，尤其是早上八点到九点之间。",
+      "phrase": "especially",
+      "meaning": "尤其",
+      "grammar": "especially 引出最糟糕的时段；in the morning between 8 and 9 作时间状语。",
+      "listening": "先抓住 terrible，再听 especially 后面的具体时间。"
+    },
+    {
+      "index": 5,
+      "start": 15.36,
+      "end": 18.14,
+      "text": "But what else can you expect in a city this big?",
+      "zh": "但在这么大的城市里，你还能指望什么呢？",
+      "phrase": "what else can you expect",
+      "meaning": "还能指望什么",
+      "grammar": "反问句表示在这样的大城市里高峰拥挤是难免的；this big 修饰 city。",
+      "listening": "听到 what else can you expect，注意语气是在替城市辩护。"
+    },
+    {
+      "index": 6,
+      "start": 19.72,
+      "end": 21.9,
+      "text": "Well, I think the local government could help improve things.",
+      "zh": "嗯，我觉得当地政府可以帮忙改善情况。",
+      "phrase": "help improve",
+      "meaning": "帮助改善",
+      "grammar": "I think 后接宾语从句；could 表示可能性或建议。",
+      "listening": "抓住 local government 和 help improve，话题转向解决方案。"
+    },
+    {
+      "index": 7,
+      "start": 21.9,
+      "end": 29.46,
+      "text": "I mean, getting rid of rush hour may be impossible, but it could be made more tolerable, don't you think?",
+      "zh": "我的意思是，彻底消除高峰可能办不到，但可以让它变得更能忍受，你不觉得吗？",
+      "phrase": "get rid of",
+      "meaning": "消除；摆脱",
+      "grammar": "I mean 引出解释；but 转折，前否定后提出折中；don't you think 是反意疑问。",
+      "listening": "听到 getting rid of ... impossible，再听 but 后 could be made more tolerable。"
+    },
+    {
+      "index": 8,
+      "start": 31.7,
+      "end": 33.06,
+      "text": "Um… but I'm not sure how.",
+      "zh": "嗯……但我不确定具体该怎么做。",
+      "phrase": "not sure how",
+      "meaning": "不确定怎么做",
+      "grammar": "but 表转折，how 后面省略了 to do it。",
+      "listening": "听到 but 和 not sure，知道对方等解释。"
+    },
+    {
+      "index": 9,
+      "start": 33.72,
+      "end": 37.9,
+      "text": "Well, for example, the subway system could have air conditioning.",
+      "zh": "嗯，比如说，地铁系统可以装空调。",
+      "phrase": "for example",
+      "meaning": "例如",
+      "grammar": "for example 引出具体建议；could 表建议或可能性。",
+      "listening": "抓住 for example 后提到的 subway system 和 air conditioning。"
+    },
+    {
+      "index": 10,
+      "start": 38.68,
+      "end": 44.38,
+      "text": "I know many cities in the world have air conditioning in their subway, so why can't we?",
+      "zh": "我知道世界上很多城市的地铁都有空调，那我们为什么不行呢？",
+      "phrase": "why can't we",
+      "meaning": "我们为什么不能",
+      "grammar": "so 连接原因与反问，why can't we 表示我们也应该能做到。",
+      "listening": "听到 many cities ... air conditioning，再听 so why can't we 的反问。"
+    },
+    {
+      "index": 11,
+      "start": 44.9,
+      "end": 46.88,
+      "text": "It gets so hot in the summer.",
+      "zh": "夏天里面变得特别热。",
+      "phrase": "get hot",
+      "meaning": "变热",
+      "grammar": "It 指地铁内环境；gets 是系动词，后接形容词 hot。",
+      "listening": "留意 hot 和 summer，支持装空调的理由。"
+    },
+    {
+      "index": 12,
+      "start": 47.38,
+      "end": 49.2,
+      "text": "I can hardly breathe down there.",
+      "zh": "我在下面几乎喘不过气来。",
+      "phrase": "can hardly breathe",
+      "meaning": "几乎不能呼吸",
+      "grammar": "hardly 是否定副词，表示几乎不；down there 指地铁里。",
+      "listening": "抓住 hardly breathe，体会闷热程度。"
+    },
+    {
+      "index": 13,
+      "start": 50.36,
+      "end": 58.92,
+      "text": "And add to that the rush-hour crowds with strangers packed close together in the subway carriages, the whole thing is just horrible.",
+      "zh": "再加上高峰时段车厢里挤满了陌生人，人贴着人，整件事简直糟透了。",
+      "phrase": "packed close together",
+      "meaning": "紧挤在一起",
+      "grammar": "add to that 后面接名词短语 the rush-hour crowds；with 介词短语修饰 crowds；the whole thing 指代前面描述的乘车体验。",
+      "listening": "听到 And add to that，知道还有另一条理由：人群和拥挤。"
+    },
+    {
+      "index": 14,
+      "start": 58.92,
+      "end": 62.06,
+      "text": "Ah, yes, you are completely right.",
+      "zh": "啊，是的，你说得完全对。",
+      "phrase": "completely right",
+      "meaning": "完全正确",
+      "grammar": "completely 修饰 right，表示完全同意。",
+      "listening": "听出对方完全赞同。"
+    },
+    {
+      "index": 15,
+      "start": 62.06,
+      "end": 64.08,
+      "text": "The trains here are too old.",
+      "zh": "这里的地铁列车太旧了。",
+      "phrase": "too old",
+      "meaning": "太旧了",
+      "grammar": "too 修饰 old，表示超出合理程度。",
+      "listening": "抓住 trains 和 too old，把讨论从车厢温度延伸到车龄。"
+    },
+    {
+      "index": 16,
+      "start": 64.08,
+      "end": 68.3,
+      "text": "The government should definitely invest in new ones with air conditioning.",
+      "zh": "政府绝对应该投资购买带空调的新列车。",
+      "phrase": "invest in",
+      "meaning": "投资于",
+      "grammar": "should definitely 表强烈建议；ones 代替前文的 trains；with air conditioning 作后置定语。",
+      "listening": "听到 invest in new ones，再听 with air conditioning。"
+    },
+    {
+      "index": 17,
+      "start": 68.3,
+      "end": 71.66,
+      "text": "I guess I'm fortunate I take the bus instead.",
+      "zh": "我想我很幸运，还好我坐的是公交车。",
+      "phrase": "fortunate",
+      "meaning": "幸运的",
+      "grammar": "I guess 后接从句；instead 表示没有坐地铁而是坐公交。",
+      "listening": "听到 I take the bus instead，注意男士的通勤方式。"
+    },
+    {
+      "index": 18,
+      "start": 71.66,
+      "end": 73.38,
+      "text": "Oh, that's much better.",
+      "zh": "哦，那好多了。",
+      "phrase": "much better",
+      "meaning": "好多了",
+      "grammar": "that 指男士坐公交这件事；much 修饰比较级 better。",
+      "listening": "听出比较中的肯定态度。"
+    },
+    {
+      "index": 19,
+      "start": 73.38,
+      "end": 75.32,
+      "text": "Yeah, it's more convenient.",
+      "zh": "是啊，更方便。",
+      "phrase": "more convenient",
+      "meaning": "更方便",
+      "grammar": "it 指坐公交通勤；比较级 more convenient 与坐地铁相比。",
+      "listening": "抓住 convenient，确认公交车优势。"
+    },
+    {
+      "index": 20,
+      "start": 75.32,
+      "end": 77.76,
+      "text": "Bus No. 36 goes straight from my house to the office.",
+      "zh": "36 路公交从我家直达办公室。",
+      "phrase": "go straight",
+      "meaning": "直达",
+      "grammar": "主语是 Bus No. 36；goes straight from ... to ... 表示两点间直达。",
+      "listening": "抓住 Bus No. 36 和 straight，确认线路。"
+    },
+    {
+      "index": 21,
+      "start": 80.02,
+      "end": 83.14,
+      "text": "It's a 30-minute ride and I don't have to make any changes.",
+      "zh": "车程三十分钟，而且我不用换乘。",
+      "phrase": "make any changes",
+      "meaning": "换乘",
+      "grammar": "It 指坐公交的路程；and 连接两个优点；don't have to 表示不必。",
+      "listening": "先抓 30-minute ride，再听 don't have to ... changes。"
+    },
+    {
+      "index": 22,
+      "start": 83.14,
+      "end": 84.48,
+      "text": "That sounds nice.",
+      "zh": "那听起来不错。",
+      "phrase": "sounds nice",
+      "meaning": "听起来不错",
+      "grammar": "that 指男士描述的乘车路线；sounds 是系动词。",
+      "listening": "听出女士对男士路线表示羡慕。"
+    },
+    {
+      "index": 23,
+      "start": 85.1,
+      "end": 88.3,
+      "text": "I tell you, my current commute is killing me.",
+      "zh": "我跟你说，我现在的通勤也快把我折腾死了。",
+      "phrase": "current commute",
+      "meaning": "目前的通勤",
+      "grammar": "I tell you 是口语强调；my current commute 为主语。",
+      "listening": "抓住 current commute 和 killing me，注意话题回到女士的痛苦。"
+    },
+    {
+      "index": 24,
+      "start": 88.82,
+      "end": 90.82,
+      "text": "Maybe I should move closer to the office.",
+      "zh": "也许我应该搬到离办公室更近的地方。",
+      "phrase": "move closer to",
+      "meaning": "搬到离……更近",
+      "grammar": "Maybe 表示打算；should 提出自己的计划。",
+      "listening": "听清 move closer to the office，确定女士的想法。"
+    },
+    {
+      "index": 25,
+      "start": 91.56,
+      "end": 93.72,
+      "text": "Well, I know a great housing agent.",
+      "zh": "嗯，我认识一位很棒的房产中介。",
+      "phrase": "housing agent",
+      "meaning": "房产中介",
+      "grammar": "I know 后接人；a great housing agent 作宾语。",
+      "listening": "抓住 housing agent，为后面要号码作铺垫。"
+    },
+    {
+      "index": 26,
+      "start": 94.28,
+      "end": 96.44,
+      "text": "I found the flat I'm living in now through him.",
+      "zh": "我现在住的公寓就是通过他找到的。",
+      "phrase": "through him",
+      "meaning": "通过他",
+      "grammar": "定语从句 I'm living in now 修饰 the flat；through him 说明途径。",
+      "listening": "听到 found the flat ... through him，知道中介可靠。"
+    },
+    {
+      "index": 27,
+      "start": 96.58,
+      "end": 97.54,
+      "text": "And I love it.",
+      "zh": "而且我很喜欢这套房子。",
+      "phrase": "love it",
+      "meaning": "很喜欢它",
+      "grammar": "it 指前一句的 flat；and 补充说明。",
+      "listening": "听出男士对房子的满意。"
+    },
+    {
+      "index": 28,
+      "start": 97.94,
+      "end": 100.28,
+      "text": "Hmm, could you send me his number, please?",
+      "zh": "嗯，能把他的电话号码发给我吗？",
+      "phrase": "send me his number",
+      "meaning": "把他的号码发给我",
+      "grammar": "could you ... please 是礼貌请求；his number 指中介的电话。",
+      "listening": "抓住 send me his number，这是女士的请求。"
+    },
+    {
+      "index": 29,
+      "start": 100.76,
+      "end": 101.22,
+      "text": "Sure thing.",
+      "zh": "当然可以。",
+      "phrase": "Sure thing",
+      "meaning": "没问题",
+      "grammar": "口语，表示答应对方请求。",
+      "listening": "听出对方爽快同意。"
+    },
+    {
+      "index": 30,
+      "start": 101.76,
+      "end": 106.18,
+      "text": "Just tell him exactly what you are looking for and I'm sure he will find something good.",
+      "zh": "你只要明确告诉他你想要什么样的房子，我相信他会找到不错的。",
+      "phrase": "what you are looking for",
+      "meaning": "你正在寻找的东西",
+      "grammar": "前半句是祈使句，tell 后接双宾语；what 引导宾语从句；and 后接 I'm sure + 宾语从句。",
+      "listening": "听到 tell him exactly what you are looking for，注意这是让女士直接告诉中介需求。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 8,
+      "prompt": "Why is the woman complaining?",
+      "answer": "A",
+      "listen": "开场先抓女士对通勤的情绪，区分她在抱怨路况还是评价市政。",
+      "evidence": [
+        2
+      ],
+      "clip": [
+        5.39,
+        9.38
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "The city's rush-hour traffic is intolerable.",
+          "zh": "这座城市的高峰时段交通令人无法忍受。",
+          "reason": "她开场就说 rush hour in this city is killing me，用夸张表达说明高峰交通无法忍受，A 用 intolerable 同义替换。",
+          "tag": "同义改写",
+          "refs": [
+            2
+          ]
+        },
+        {
+          "key": "B",
+          "text": "She cannot avoid rush-hour traffic.",
+          "zh": "她无法避开高峰时段的交通。",
+          "reason": "原文只说她被高峰交通折磨，没有讨论她是否能避开。选项把焦点转为能否避开高峰，原文未提。",
+          "tag": "话题转移",
+          "refs": [
+            2
+          ]
+        },
+        {
+          "key": "C",
+          "text": "The local government is inefficient.",
+          "zh": "当地政府效率低下。",
+          "reason": "女士在后续提到政府可以改善，不是说政府低效，且开场抱怨的是交通本身。",
+          "tag": "话题错位",
+          "refs": [
+            2,
+            6
+          ]
+        },
+        {
+          "key": "D",
+          "text": "The city is too big to move around easily.",
+          "zh": "这座城市太大了，出行不便。",
+          "reason": "城市大在原文是男士说的，女士没有说城市太大导致出行不便，她抱怨的是高峰交通。",
+          "tag": "因果错位",
+          "refs": [
+            2,
+            5
+          ]
+        }
+      ],
+      "promptZh": "那位女士为什么抱怨？",
+      "marks": [
+        {
+          "index": 2,
+          "role": "answer",
+          "option": "A",
+          "quote": "Rush hour in this city is killing me",
+          "reason": "女士抱怨对象是城市高峰时段交通，用夸张表达说明无法忍受。"
+        },
+        {
+          "index": 6,
+          "role": "trap",
+          "option": "C",
+          "quote": "local government",
+          "reason": "这是女士后来提到的政府可改善，不是说政府低效。"
+        },
+        {
+          "index": 5,
+          "role": "trap",
+          "option": "D",
+          "quote": "a city this big",
+          "reason": "城市大是男士的辩护，不是女士抱怨的原因。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问女士为什么抱怨。开头听到 Rush hour in this city is killing me，她说的是城市高峰交通让她受不了。这句直接把原因落在高峰交通上，和选项 A 的 intolerable 对应。B 强调能否避开，C 转向政府效率，D 怪城市太大，都不是她当时说的话。",
+          "refs": [
+            2
+          ]
+        }
+      ],
+      "strategy": "题干问女士抱怨的原因。用开头 rush hour 定位，直接听她怎么形容这座城市的高峰交通。选项 B、D 容易把话题带偏，但真正让她痛苦的是高峰时段本身，而不是能否避开或城市大小。",
+      "pairs": [
+        {
+          "index": 2,
+          "phrase": "Rush hour in this city",
+          "equivalent": "The city's rush-hour traffic",
+          "note": "表述不同，内容一致，指城市高峰交通。"
+        },
+        {
+          "index": 2,
+          "phrase": "is killing me",
+          "equivalent": "intolerable",
+          "note": "夸张表达同义改写为无法忍受。"
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "prompt": "What does the woman suggest doing?",
+      "answer": "C",
+      "listen": "注意女士举别的城市为例时，想给本地哪种交通工具加什么。",
+      "evidence": [
+        10
+      ],
+      "clip": [
+        31.63,
+        44.48
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Upgrading subway carriages.",
+          "zh": "升级地铁车厢。",
+          "reason": "原文建议的是给地铁装空调，没有说要整体升级车厢。A 把具体设施扩大成车厢升级，不能等同。",
+          "tag": "范围过宽",
+          "refs": [
+            9,
+            10
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Increasing the number of bus routes.",
+          "zh": "增加公交线路数量。",
+          "reason": "她在此谈的是地铁，公交车是男士通勤方式，出现在后面，不属于女士这条建议。",
+          "tag": "主体偷换",
+          "refs": [
+            10
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Air conditioning the city's subway.",
+          "zh": "为城市地铁安装空调。",
+          "reason": "女士先说 subway system could have air conditioning，接着用别的城市佐证，反问 why can't we，所以建议就是给地铁装空调。",
+          "tag": "原词复现",
+          "refs": [
+            9,
+            10
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Learning from other big cities.",
+          "zh": "向其他大城市学习。",
+          "reason": "提到别的城市是为了支持空调建议，不是建议学习其他城市。",
+          "tag": "过度推断",
+          "refs": [
+            10
+          ]
+        }
+      ],
+      "promptZh": "女士建议做什么？",
+      "marks": [
+        {
+          "index": 9,
+          "role": "support",
+          "option": "C",
+          "quote": "the subway system could have air conditioning",
+          "reason": "这是具体建议内容，指向给地铁装空调。"
+        },
+        {
+          "index": 10,
+          "role": "answer",
+          "option": "C",
+          "quote": "air conditioning in their subway",
+          "reason": "拿别处地铁空调作例，支撑本地也应安装。"
+        },
+        {
+          "index": 10,
+          "role": "trap",
+          "option": "D",
+          "quote": "many cities in the world",
+          "reason": "提到其他城市只是例证，不是建议去学习。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问女士建议做什么。听到 for example，接着 subway system could have air conditioning，已经说明她希望地铁有空调。后面 many cities in the world have air conditioning in their subway 是举例，再听到 why can't we，强调本地也应该这么做。这样就能锁定 C。A 说升级车厢，范围过大；B 谈公交线路，主体不对；D 把佐证当建议。",
+          "refs": [
+            9,
+            10
+          ]
+        }
+      ],
+      "strategy": "题干问女士的具体建议。用 for example 定位，先听她拿别的城市的地铁空调举例，再听反问 why can't we，最后对应到给这座城市的地铁装空调。选项 A、B 要么范围太宽，要么主体错误。",
+      "pairs": [
+        {
+          "index": 9,
+          "phrase": "the subway system could have air conditioning",
+          "equivalent": "Air conditioning the city's subway",
+          "note": "建议具体内容与选项一致。"
+        },
+        {
+          "index": 10,
+          "phrase": "why can't we",
+          "equivalent": "Air conditioning the city's subway",
+          "note": "反问强调本地也应装空调。"
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "prompt": "What do we learn about the man from the conversation?",
+      "answer": "C",
+      "listen": "把男士所乘线路、通勤时间和是否换乘放在一起听。",
+      "evidence": [
+        21
+      ],
+      "clip": [
+        71.59,
+        83.24
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "He suffers from rush-hour crowding too.",
+          "zh": "他也深受高峰时段拥挤之苦。",
+          "reason": "高峰拥挤和痛苦是女士抱怨的内容，男士说自己坐公交很幸运，没有同样的痛苦。",
+          "tag": "人物错位",
+          "refs": [
+            2,
+            17
+          ]
+        },
+        {
+          "key": "B",
+          "text": "He is fortunate to live very near to work.",
+          "zh": "他很幸运住得离工作地点非常近。",
+          "reason": "原文只说他乘 36 路公交直达，三十分钟车程，没有说家与单位距离近。",
+          "tag": "过度推断",
+          "refs": [
+            17,
+            20,
+            21
+          ]
+        },
+        {
+          "key": "C",
+          "text": "He takes a half-hour bus ride to work.",
+          "zh": "他乘坐半小时公交车上班。",
+          "reason": "男士先说自己 take the bus，然后给出 36 路直达、30-minute ride、不用换乘。C 把这三项概括为半小时公交上班。",
+          "tag": "同义改写",
+          "refs": [
+            17,
+            20,
+            21
+          ]
+        },
+        {
+          "key": "D",
+          "text": "He is going to move closer to his office.",
+          "zh": "他打算搬到离办公室更近的地方。",
+          "reason": "想搬离公司更近的是女士，不是男士。",
+          "tag": "人物错位",
+          "refs": [
+            23,
+            24
+          ]
+        }
+      ],
+      "promptZh": "从对话中我们能了解到男士什么情况？",
+      "marks": [
+        {
+          "index": 21,
+          "role": "answer",
+          "option": "C",
+          "quote": "It's a 30-minute ride",
+          "reason": "对应选项中的 half-hour 半小时。"
+        },
+        {
+          "index": 2,
+          "role": "trap",
+          "option": "A",
+          "quote": "Rush hour in this city is killing me",
+          "reason": "这是女士的抱怨，不是男士的情况。"
+        },
+        {
+          "index": 20,
+          "role": "trap",
+          "option": "B",
+          "quote": "goes straight from my house to the office",
+          "reason": "直达只说明路线方便，不代表住得近。"
+        },
+        {
+          "index": 24,
+          "role": "trap",
+          "option": "D",
+          "quote": "Maybe I should move closer to the office.",
+          "reason": "想搬近办公室的是女士。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问关于男士的信息。听到他说 I take the bus instead，接着注意 Bus No. 36 goes straight from my house to the office，再抓住 It's a 30-minute ride and I don't have to make any changes。把公交、半小时和直达办公室合起来，就是 C。A 的拥挤是女士说的，D 的搬近办公室也是女士的想法，B 的住得近无依据。",
+          "refs": [
+            17,
+            20,
+            21
+          ]
+        }
+      ],
+      "strategy": "根据题干 the man 定位。尾部男士先说他坐公交，然后给出 36 路、30 分钟、不用换乘三个细节，C 就是这三点的组合。A 是女士的抱怨，D 是女士的想法，B 的居住距离原文未提。",
+      "pairs": [
+        {
+          "index": 20,
+          "phrase": "Bus No. 36",
+          "equivalent": "a half-hour bus ride to work",
+          "note": "具体公交车次概括为公交通勤。"
+        },
+        {
+          "index": 21,
+          "phrase": "30-minute ride",
+          "equivalent": "half-hour",
+          "note": "三十分钟即半小时。"
+        },
+        {
+          "index": 20,
+          "phrase": "my house to the office",
+          "equivalent": "to work",
+          "note": "从家到办公室即上班通勤。"
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "prompt": "What does the woman ask the man to do at the end of the conversation?",
+      "answer": "B",
+      "listen": "听结尾的请求，特别留心女士想让男士发来谁的什么信息。",
+      "evidence": [
+        28
+      ],
+      "clip": [
+        96.51,
+        100.38
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Recommend to her a good house near his office.",
+          "zh": "向她推荐他办公室附近的好房子。",
+          "reason": "男士只是说自己通过中介找到房，女士请他把中介号码发来，没有让他推荐房子。",
+          "tag": "动作错位",
+          "refs": [
+            25,
+            28
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Send her his housing agent's telephone number.",
+          "zh": "把他的房产中介的电话号码发给她。",
+          "reason": "结尾女士直接说 could you send me his number，his number 指男士认识的房产中介电话。",
+          "tag": "同义改写",
+          "refs": [
+            25,
+            28
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Tell her exactly what kind of property to look for.",
+          "zh": "准确告诉她应该寻找什么类型的房产。",
+          "reason": "后一句是男士建议女士告诉中介需求，不是女士要求男士告诉她自己该找什么。",
+          "tag": "动作错位",
+          "refs": [
+            30
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Make sure the agent finds something good for her.",
+          "zh": "确保中介为她找到好房子。",
+          "reason": "男士只是说中介会找到不错的房子，没有要求男士保证结果，女士也没这么拜托他。",
+          "tag": "过度推断",
+          "refs": [
+            30
+          ]
+        }
+      ],
+      "promptZh": "对话结尾女士请男士做什么？",
+      "marks": [
+        {
+          "index": 28,
+          "role": "answer",
+          "option": "B",
+          "quote": "could you send me his number",
+          "reason": "女士请求男士把中介号码发来。"
+        },
+        {
+          "index": 25,
+          "role": "trap",
+          "option": "A",
+          "quote": "a great housing agent",
+          "reason": "提到中介不等于请他推荐房子。"
+        },
+        {
+          "index": 30,
+          "role": "trap",
+          "option": "C",
+          "quote": "tell him exactly what you are looking for",
+          "reason": "这是男士让女士告诉中介需求，不是女士对男士的要求。"
+        },
+        {
+          "index": 30,
+          "role": "trap",
+          "option": "D",
+          "quote": "he will find something good",
+          "reason": "这是男士对中介能力的信心，不是女士要求保证。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问结尾女士的请求。先听到男士提到 a great housing agent，再听到女士问 could you send me his number。his number 指的就是这位中介的电话，所以选 B。A 把请求扩大成推荐房子；C 和 D 把男士后来嘱咐女士的事项当成女士的要求。",
+          "refs": [
+            25,
+            28
+          ]
+        }
+      ],
+      "strategy": "题目关键词是 the woman ask the man 和 at the end。先听男士提出 housing agent，再听女士说 could you send me his number，明确请求对象是中介电话。A 是找房子，C、D 都偏离了女士的直接请求。",
+      "pairs": [
+        {
+          "index": 28,
+          "phrase": "send me his number",
+          "equivalent": "Send her his housing agent's telephone number",
+          "note": "me 指女士，his number 指中介号码；选项改为第三人称。"
+        },
+        {
+          "index": 25,
+          "phrase": "housing agent",
+          "equivalent": "housing agent's telephone number",
+          "note": "中介身份对应号码。"
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "这段对话从女士抱怨早高峰交通开始。她说 rush hour is killing me，点出城市高峰让人窒息，接着建议给地铁装空调，理由是自己夏天在地铁里几乎喘不过气。男士附和说政府该投资新车，然后话锋一转，说自己搭公交更幸运，36 路车从家直达办公室，三十分钟不用换乘。结尾女士说自己通勤也痛苦，想搬近公司，男士提到一位可靠中介，女士请他发电话号码。",
+      "refs": [
+        0,
+        2,
+        9,
+        10,
+        16,
+        17,
+        20,
+        21,
+        24,
+        25,
+        26,
+        28
+      ]
+    }
+  ]
+}

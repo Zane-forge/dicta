@@ -1,0 +1,536 @@
+{
+  "edition": "2026 年 6 月四级 · 第 1 套",
+  "sectionName": "Section A · News Report 3",
+  "titleEn": "Denver Suspends Electric Bike Incentive Program",
+  "titleZh": "丹佛暂停电动自行车激励计划",
+  "summary": "丹佛暂停其广受欢迎的电动自行车激励计划。该计划四月启动，居民购车前可申请政府补贴，一般 400 美元，符合收入条件可获 1200 美元。申请火爆后城市先限制每月申请，后宣布暂停，原因是六个月内耗尽三年资金。项目已投放 4400 辆电动自行车并投入 860 万美元，预计明年初恢复并改进设计。",
+  "structure": [
+    {
+      "label": "暂停与基本规则",
+      "detail": "宣布暂停并介绍计划启动时间和补贴额",
+      "start": 17,
+      "end": 19
+    },
+    {
+      "label": "资格与申请调整",
+      "detail": "收入条件与申请数量限制",
+      "start": 20,
+      "end": 22
+    },
+    {
+      "label": "暂停原因",
+      "detail": "周一宣布暂停及官员解释资金耗尽",
+      "start": 23,
+      "end": 25
+    },
+    {
+      "label": "成果与恢复计划",
+      "detail": "项目成果、低收入支持及明年初恢复",
+      "start": 26,
+      "end": 29
+    }
+  ],
+  "difficulty": "数字密集且时间层次多，容易混淆补贴额、车辆数、投资额和百分比。听时注意抓时间状语和动词，区分已发生与计划中的动作。",
+  "id": "cet4y202606-t1s1-q5-7",
+  "groupId": "cet4y202606-t1-p1-q1-7",
+  "section": "t1s1",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/cet4-2026-06-1.json",
+  "title": "News Report 3 · Questions 5–7",
+  "audio": "cet4y202606/audio/cet4y202606-t1-p1.mp3",
+  "passageAudio": {
+    "start": 232.88,
+    "end": 391.88
+  },
+  "sentences": [
+    {
+      "index": 17,
+      "start": 235.53,
+      "end": 239.57,
+      "text": "Denver is suspending its popular electric bike incentive program.",
+      "zh": "丹佛正在暂停其广受欢迎的电动自行车激励计划。",
+      "phrase": "suspend",
+      "meaning": "暂停",
+      "grammar": "现在进行时表示正在发生的动作，its 指代丹佛的。",
+      "listening": "听清主语 Denver 和动词 suspending，确认是暂停而不是调整或取消。"
+    },
+    {
+      "index": 18,
+      "start": 240.39,
+      "end": 242.29,
+      "text": "The program was launched in April.",
+      "zh": "该计划于四月启动。",
+      "phrase": "launch",
+      "meaning": "启动，发起",
+      "grammar": "一般过去时被动语态，说明计划启动的时间。",
+      "listening": "抓住 was launched 和 April，确认这是过去的时间。"
+    },
+    {
+      "index": 19,
+      "start": 242.29,
+      "end": 252.29,
+      "text": "It allowed Denver residents to apply for $400 in government funds before buying an electric bike from a participating shop.",
+      "zh": "该计划允许丹佛居民在参与商店购买电动自行车之前申请400美元的政府资金。",
+      "phrase": "apply for",
+      "meaning": "申请",
+      "grammar": "allow sb to do sth，before doing 引导时间状语。",
+      "listening": "听 allowed 后的 to apply for，注意 $400 和 government funds，以及 before buying 的先后顺序。"
+    },
+    {
+      "index": 20,
+      "start": 253.39,
+      "end": 259.45,
+      "text": "Residents who met certain income qualifications could qualify for $1,200.",
+      "zh": "满足特定收入资格的居民可以获得1200美元。",
+      "phrase": "qualify for",
+      "meaning": "有资格获得",
+      "grammar": "who 引导定语从句修饰 residents，could qualify 表示可能性。",
+      "listening": "听到 income qualifications 后抓住 qualify for $1,200，区分不同补贴额。"
+    },
+    {
+      "index": 21,
+      "start": 260.59,
+      "end": 266.39,
+      "text": "More than 3,000 Denver residents applied for incentives within the first 3 weeks.",
+      "zh": "在前三周内，超过3000名丹佛居民申请了激励。",
+      "phrase": "within the first 3 weeks",
+      "meaning": "在前三周之内",
+      "grammar": "More than 修饰数字，within 引导时间范围。",
+      "listening": "听清 3,000 residents 和 3 weeks 两个数字。"
+    },
+    {
+      "index": 22,
+      "start": 266.39,
+      "end": 271.77,
+      "text": "The city then changed the program to limit the number of applications each month.",
+      "zh": "市政府随后修改了该计划，限制每月的申请数量。",
+      "phrase": "limit the number of",
+      "meaning": "限制...的数量",
+      "grammar": "then 表示时间顺序，不定式 to limit 表示目的。",
+      "listening": "听 then 表示先后动作，抓住 limit 后确认限制的是申请数量。"
+    },
+    {
+      "index": 23,
+      "start": 272.43,
+      "end": 275.09,
+      "text": "On Monday, the city announced the pause.",
+      "zh": "周一，市政府宣布暂停。",
+      "phrase": "announce",
+      "meaning": "宣布",
+      "grammar": "时间状语 On Monday，主谓宾结构清晰。",
+      "listening": "听清 On Monday 和 announced，注意 pause 是名词，指暂停。"
+    },
+    {
+      "index": 24,
+      "start": 276.97,
+      "end": 284.33,
+      "text": "\"We're honored to be a part of transforming the way Denver wants to move around,\" said Grace Rink, Denver's chief climate officer.",
+      "zh": "丹佛首席气候官格蕾丝·林克说：“我们很荣幸能参与改变丹佛的出行方式。”",
+      "phrase": "be honored to do",
+      "meaning": "很荣幸做某事",
+      "grammar": "引语中 We're honored to be a part of...，transforming 是动名词，后面 Denver wants to move around 是 the way 的定语从句。",
+      "listening": "听说话人宾语后置，先听引语内容，再听 said 后面人物身份。"
+    },
+    {
+      "index": 25,
+      "start": 284.87,
+      "end": 288.55,
+      "text": "\"We exhausted three years' worth of funding in six months.",
+      "zh": "“我们在六个月内用完了三年的资金。”",
+      "phrase": "exhaust",
+      "meaning": "耗尽",
+      "grammar": "直接引语，three years' worth of 修饰 funding，in six months 表示时间。",
+      "listening": "听 exhausted 和对比数字 three years 与 six months。"
+    },
+    {
+      "index": 26,
+      "start": 289.37,
+      "end": 299.97,
+      "text": "The city said the program has put 4,400 electric bikes on the streets of Denver and invested $8.6 million into the local economy.",
+      "zh": "市政府表示，该计划已使丹佛街头增加了4400辆电动自行车，并向当地经济投入了860万美元。",
+      "phrase": "put ... on the streets",
+      "meaning": "使...上路",
+      "grammar": "said 后接宾语从句，has put 和 (has) invested 并列。",
+      "listening": "听清 4,400 electric bikes 和 $8.6 million，注意 has put 和 invested 是并列动作。"
+    },
+    {
+      "index": 27,
+      "start": 300.85,
+      "end": 309.87,
+      "text": "The city has provided 2,200 incentives to lower-income residents that represent 68% of the program funding.",
+      "zh": "市政府已向低收入居民提供了2200项激励，占该计划资金的68%。",
+      "phrase": "lower-income",
+      "meaning": "低收入的",
+      "grammar": "that 引导定语从句修饰 incentives，represent 是谓语。",
+      "listening": "听 2,200 incentives，接着 that represent 68%，注意百分比指向。"
+    },
+    {
+      "index": 28,
+      "start": 310.73,
+      "end": 314.89,
+      "text": "The city expects to resume the program early next year.",
+      "zh": "市政府预计明年初恢复该计划。",
+      "phrase": "resume",
+      "meaning": "恢复",
+      "grammar": "expect to do sth，early next year 表示时间。",
+      "listening": "听 expects to resume，注意时间 early next year。"
+    },
+    {
+      "index": 29,
+      "start": 315.51,
+      "end": 322.39,
+      "text": "It also plans design changes to make participation easier and increase access to the program.",
+      "zh": "它还计划进行设计变更，使参与更容易，并增加计划的可及性。",
+      "phrase": "make ... easier",
+      "meaning": "使...更容易",
+      "grammar": "also 表示并列，plans 后接名词 design changes，不定式 to make 和 increase 并列表示目的。",
+      "listening": "听 It also plans design changes，后面 to make... easier 和 increase access 是目的。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 5,
+      "prompt": "What is Denver doing with its popular electric bike incentive program?",
+      "answer": "B",
+      "listen": "一段话里有几次政策变化，先听新闻开头宣布现在要做什么。",
+      "evidence": [
+        17
+      ],
+      "clip": [
+        235.46,
+        239.67
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Adjusting it.",
+          "zh": "调整该计划。",
+          "reason": "限制每月申请人数是较早的一次调整；随后城市又宣布了暂停。",
+          "tag": "时态混淆",
+          "refs": [
+            22
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Suspending it.",
+          "zh": "暂停该计划。",
+          "reason": "开头的 suspending 和后文的 pause 互相印证，指暂时停办这项补贴。",
+          "tag": "原文概括",
+          "refs": [
+            17,
+            23
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Reevaluating it.",
+          "zh": "重新评估该计划。",
+          "reason": "报道说明经费耗尽，并给出暂停决定，没说正在重新评估项目。",
+          "tag": "原文未提",
+          "refs": []
+        },
+        {
+          "key": "D",
+          "text": "Expanding it.",
+          "zh": "扩大该计划。",
+          "reason": "很多人申请说明项目受欢迎；市政府现阶段已暂停受理。",
+          "tag": "过度推断",
+          "refs": []
+        }
+      ],
+      "promptZh": "丹佛正在对其受欢迎的电动自行车激励计划做什么？",
+      "marks": [
+        {
+          "index": 17,
+          "role": "answer",
+          "option": "B",
+          "quote": "is suspending",
+          "reason": "直接对应选项 B 的 suspending。"
+        },
+        {
+          "index": 22,
+          "role": "trap",
+          "option": "A",
+          "quote": "changed the program",
+          "reason": "这里指较早的限制申请人数调整，不是现在的举措。"
+        },
+        {
+          "index": 23,
+          "role": "support",
+          "option": "B",
+          "quote": "announced the pause",
+          "reason": "pause 与 suspending 同义，印证暂停决定。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "开头直接听到 Denver is suspending its popular electric bike incentive program，这就是现在进行的动作，选 B。后面听到 changed the program，那是之前限制申请数量的调整，不要选 A。再往后 announced the pause 再次确认暂停。",
+          "refs": [
+            17,
+            22,
+            23
+          ]
+        }
+      ],
+      "strategy": "定位开头句，抓住 is suspending，同时注意后面出现的 pause 呼应。由于题问现在做什么，需区分过去的变化（限制申请）和现在的决定（暂停）。",
+      "pairs": [
+        {
+          "phrase": "suspending",
+          "equivalent": "Suspending it",
+          "note": "选项省略了主语和宾语，核心动词对应。",
+          "index": 17
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "prompt": "How did the electric bike incentive program benefit residents?",
+      "answer": "D",
+      "listen": "听金额时记下钱的用途和申请条件，区分补贴额、车价和折扣。",
+      "evidence": [
+        20
+      ],
+      "clip": [
+        240.32,
+        259.55
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "They could buy an electric bike for $400 in April.",
+          "zh": "他们可以在四月份花400美元购买一辆电动自行车。",
+          "reason": "四月是启动时间，400 美元是可申请的补贴额。报道没给出电动自行车售价。",
+          "tag": "数字混淆",
+          "refs": [
+            18,
+            19
+          ]
+        },
+        {
+          "key": "B",
+          "text": "They could buy their first electric bike at a discount.",
+          "zh": "他们可以以折扣价购买自己的第一辆电动自行车。",
+          "reason": "补贴用于购买符合项目要求的车，报道没有把“第一次买车”列为条件。",
+          "tag": "过度推断",
+          "refs": [
+            19
+          ]
+        },
+        {
+          "key": "C",
+          "text": "They could enjoy free after-sale service for their purchase.",
+          "zh": "他们可以享受所购电动自行车的免费售后服务。",
+          "reason": "报道说的是购车前申请政府补贴，没有提免费售后服务。",
+          "tag": "原文未提",
+          "refs": []
+        },
+        {
+          "key": "D",
+          "text": "They could get $1,200 from government funds if they qualified.",
+          "zh": "如果符合条件，他们可以从政府资金中获得1200美元。",
+          "reason": "一般补贴为 400 美元；满足指定收入条件的居民有资格获得 1,200 美元。听到 income 后要把条件和第二个金额配对。",
+          "tag": "原文概括",
+          "refs": [
+            19,
+            20
+          ]
+        }
+      ],
+      "promptZh": "电动自行车激励计划如何使居民受益？",
+      "marks": [
+        {
+          "index": 20,
+          "role": "answer",
+          "option": "D",
+          "quote": "could qualify for $1,200",
+          "reason": "满足收入条件的居民可获得 1200 美元。"
+        },
+        {
+          "index": 19,
+          "role": "trap",
+          "option": "A",
+          "quote": "$400",
+          "reason": "这是可申请的补贴额，不是车辆售价。"
+        },
+        {
+          "index": 19,
+          "role": "trap",
+          "option": "B",
+          "quote": "buying an electric bike",
+          "reason": "原文没有提及这是第一辆电动自行车。"
+        },
+        {
+          "index": 20,
+          "role": "support",
+          "option": "D",
+          "quote": "met certain income qualifications",
+          "reason": "对应 D 中的 if they qualified。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问居民如何受益。先听到一般居民可申请 $400 政府资金，这是基础补贴。接着听到 who met certain income qualifications，注意 income 条件，后面 could qualify for $1,200，说明符合条件者可获更高补贴，选 D。听 $400 时别误以为车价；听 buying an electric bike 时别自己加上 first；没有提到售后服务。",
+          "refs": [
+            19,
+            20
+          ]
+        }
+      ],
+      "strategy": "题干问 benefit residents，需关注补贴金额和资格条件。听先出现 $400 是一般补贴，再听 who met certain income qualifications could qualify for $1,200，将资格与较高金额配对，即可选 D。注意区分车价、折扣和售后服务等未提及信息。",
+      "pairs": [
+        {
+          "phrase": "met certain income qualifications",
+          "equivalent": "if they qualified",
+          "note": "原文条件对应选项的 qualified。",
+          "index": 20
+        },
+        {
+          "phrase": "could qualify for $1,200",
+          "equivalent": "could get $1,200",
+          "note": "获得资格对应选项的 get。",
+          "index": 20
+        },
+        {
+          "phrase": "government funds",
+          "equivalent": "government funds",
+          "note": "资金表述一致。",
+          "index": 19
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "prompt": "What does the city of Denver expect to do early next year?",
+      "answer": "C",
+      "listen": "给数字和动作标上时间，题目只问明年初的安排。",
+      "evidence": [
+        28
+      ],
+      "clip": [
+        300.78,
+        314.99
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Put 400 more electric bikes on its streets.",
+          "zh": "在街头投放另外400辆电动自行车。",
+          "reason": "400 是美元补贴；已经上路的是 4,400 辆车。两个数字都不指明年新增车辆。",
+          "tag": "数字混淆",
+          "refs": [
+            19,
+            26
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Increase the program funding by 8 percent.",
+          "zh": "将该计划的资金增加8%。",
+          "reason": "68% 是流向低收入居民的资金占比，报道没有宣布明年把经费提高 8%。",
+          "tag": "数字混淆",
+          "refs": [
+            27
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Resume its electric bike incentive program.",
+          "zh": "恢复其电动自行车激励计划。",
+          "reason": "听到 resume，再接上明年初这个时间，就能判断城市预计恢复补贴项目。",
+          "tag": "原词复现",
+          "refs": [
+            28
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Invest millions of dollars into the local economy.",
+          "zh": "向当地经济投入数百万美元。",
+          "reason": "投向当地经济的 860 万美元是项目已有的投入，题目问未来计划。",
+          "tag": "时态混淆",
+          "refs": [
+            26
+          ]
+        }
+      ],
+      "promptZh": "丹佛市预计明年初做什么？",
+      "marks": [
+        {
+          "index": 28,
+          "role": "answer",
+          "option": "C",
+          "quote": "expects to resume the program",
+          "reason": "计划中的动作是恢复项目。"
+        },
+        {
+          "index": 26,
+          "role": "trap",
+          "option": "A",
+          "quote": "4,400 electric bikes",
+          "reason": "这是已经上路的车辆数，不是明年新增。"
+        },
+        {
+          "index": 27,
+          "role": "trap",
+          "option": "B",
+          "quote": "68%",
+          "reason": "这是低收入居民补贴占比，不是资金增幅。"
+        },
+        {
+          "index": 26,
+          "role": "trap",
+          "option": "D",
+          "quote": "$8.6 million",
+          "reason": "这是已投入当地经济的金额，不是未来计划。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问明年初的安排。定位 early next year 之前，听到 The city expects to resume the program，就是恢复计划，选 C。之前会听到 4400 辆车和 860 万美元投资，是已经发生的，不是未来计划；68% 是低收入补贴占比，都不是明年初动作。",
+          "refs": [
+            26,
+            27,
+            28
+          ]
+        }
+      ],
+      "strategy": "题干问 early next year 的未来行动，需要定位该时间状语，听到 expects to resume the program，选 C。注意区分已发生的投资和车辆数，以及百分比数字。",
+      "pairs": [
+        {
+          "phrase": "expects to resume the program",
+          "equivalent": "Resume its electric bike incentive program",
+          "note": "选项保留恢复计划的核心动作，省略了 expects to。",
+          "index": 28
+        },
+        {
+          "phrase": "early next year",
+          "equivalent": "early next year",
+          "note": "时间状语对应题干。",
+          "index": 28
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "这条新闻讲丹佛暂停电动自行车激励计划。开头就说明正在暂停，接着介绍计划四月启动，居民购车前可申请政府补贴，一般 400 美元，符合收入条件可获 1200 美元。前三周申请火爆，城市先限制每月申请，后来在周一宣布暂停。官员说六个月内用完了三年的资金。不过项目已经让 4400 辆车上路，投入了 860 万美元，并预计明年初恢复，还会改进设计让参与更容易。",
+      "refs": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        25,
+        26,
+        28,
+        29
+      ]
+    }
+  ]
+}

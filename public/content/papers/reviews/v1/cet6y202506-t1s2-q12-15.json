@@ -1,0 +1,681 @@
+{
+  "edition": "2025 年 6 月六级 · 第 1 套",
+  "sectionName": "Section B · Passage 2",
+  "titleEn": "Four Problems with Work and the Post-Work Vision",
+  "titleZh": "美国工作的四大问题与后工作愿景",
+  "summary": "短文开篇指出美国工作存在四大问题：异化、工资未反映劳动价值、时间匮乏和自动化风险。接着提出“后工作”立场作为解决方案之一，主张工作不应占据生活中心，意义、目的和社会价值在工作场所之外，生活本身就是目的。",
+  "structure": [
+    {
+      "label": "美国工作的四大问题",
+      "detail": "异化、工资、时间与自动化",
+      "start": 9,
+      "end": 19
+    },
+    {
+      "label": "寻求解决方案",
+      "detail": "提出问题并指出存在不同愿景",
+      "start": 20,
+      "end": 21
+    },
+    {
+      "label": "后工作立场",
+      "detail": "工作不应占中心，生活本身是目的",
+      "start": 22,
+      "end": 25
+    }
+  ],
+  "difficulty": "本段信息密集，四个问题需分别记住关键词和因果链，尤其注意长工时与心理健康的细节、自动化观点中“理论可能”与“现实风险”的区分。unless 转折和后工作理论中的否定与地点状语是理解难点。",
+  "id": "cet6y202506-t1s2-q12-15",
+  "groupId": "cet6y202506-t1-p2-q9-15",
+  "section": "t1s2",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/2025-06-1.json",
+  "title": "Passage 2 · Questions 12–15",
+  "audio": "cet6y202506/audio/cet6y202506-t1-p2.mp3",
+  "passageAudio": {
+    "start": 178.62,
+    "end": 370.27
+  },
+  "sentences": [
+    {
+      "index": 9,
+      "start": 180.03,
+      "end": 184.83,
+      "text": "There are at least four major problems with work in America today.",
+      "zh": "如今美国的工作至少存在四大问题。",
+      "phrase": "at least",
+      "meaning": "至少，表示最低数量",
+      "grammar": "There be 句型引出存在。at least 强调四大问题只是最低数。主语为 four major problems。",
+      "listening": "开篇先抓 at least four major problems，预告接下来会逐项列举。"
+    },
+    {
+      "index": 10,
+      "start": 185.59,
+      "end": 188.25,
+      "text": "First, work can be alienating.",
+      "zh": "第一，工作可能使人异化。",
+      "phrase": "alienating",
+      "meaning": "使疏离的，异化的",
+      "grammar": "First 引出第一个问题。情态动词 can 表示可能性。",
+      "listening": "听到 First，知道进入第一点。注意 alienating 是关键词。"
+    },
+    {
+      "index": 11,
+      "start": 189.27,
+      "end": 199.29,
+      "text": "Workers are often not in control of how they work, when they work, what is done with the goods and services they produce, and what is done with the profits made from their work.",
+      "zh": "工人往往无法掌控自己如何工作、何时工作，也无法决定他们生产的商品与服务如何处置，以及自己劳动所产生的利润如何分配。",
+      "phrase": "be in control of",
+      "meaning": "掌控，控制",
+      "grammar": "主句 Workers are not in control of，后接四个并列宾语：how they work, when they work, what is done with..., what is done with...。they produce 作 goods and services 的定语；made from their work 作 profits 的定语。",
+      "listening": "听到 not in control of 后，注意后面的四个并列结构，确认工人缺乏决定权的范围。"
+    },
+    {
+      "index": 12,
+      "start": 200.99,
+      "end": 203.79,
+      "text": "Second, workers are not paid the full value of their labor.",
+      "zh": "第二，工人的工资没有体现其劳动的全部价值。",
+      "phrase": "full value",
+      "meaning": "全部价值",
+      "grammar": "Second 引出第二个问题。被动语态 are not paid 说明工资支付情况。of their labor 限定价值。",
+      "listening": "抓 not paid the full value，听清否定词 not 和 full。"
+    },
+    {
+      "index": 13,
+      "start": 204.85,
+      "end": 212.23,
+      "text": "Real wages have not kept pace with productivity, driving economic inequality and a decline in labor's share of income.",
+      "zh": "实际工资未能跟上生产率，导致经济不平等加剧和劳动收入占比下降。",
+      "phrase": "keep pace with",
+      "meaning": "跟上，与……同步",
+      "grammar": "主句 Real wages have not kept pace with productivity。现在完成时表示至今仍未跟上。driving 是现在分词短语作结果状语，引出两个结果。",
+      "listening": "听到 kept pace with 注意是否定。接着 driving 后跟两个结果，需区分因果。"
+    },
+    {
+      "index": 14,
+      "start": 213.67,
+      "end": 215.67,
+      "text": "Third, people are time poor.",
+      "zh": "第三，人们时间匮乏。",
+      "phrase": "time poor",
+      "meaning": "时间贫困，可支配时间少",
+      "grammar": "Third 引出第三个问题。形容词 poor 修饰 time，意为缺乏时间。",
+      "listening": "抓 Third 和 time poor，这是第三种问题的概括。"
+    },
+    {
+      "index": 15,
+      "start": 216.29,
+      "end": 224.89,
+      "text": "In the U.S., full time employees work an average of 8.72 hours per day despite productivity increases.",
+      "zh": "在美国，全职员工平均每天工作 8.72 小时，尽管生产率有所提高。",
+      "phrase": "an average of",
+      "meaning": "平均",
+      "grammar": "主语 full time employees。In the U.S. 作地点状语。despite 是介词，引出让步成分，表示生产率虽然提高，工作时长仍高。",
+      "listening": "先听数字 8.72 hours per day，再听 despite 后面 productivity increases，注意转折关系。"
+    },
+    {
+      "index": 16,
+      "start": 225.61,
+      "end": 233.45,
+      "text": "Long working hours contribute to the feeling of \"time poverty\", which has an adverse effect on psychological well-being.",
+      "zh": "长时间工作导致“时间贫困”的感觉，进而对心理健康产生不利影响。",
+      "phrase": "contribute to",
+      "meaning": "导致，促成",
+      "grammar": "主语 Long working hours，谓语 contribute to，宾语 the feeling of \"time poverty\"。which 引导非限制性定语从句，指代前面“时间贫困感”这件事，补充说明其影响。",
+      "listening": "听到 contribute to 后，抓住 feeling of time poverty；继续听 which has 后是 psychological，不是 physical。"
+    },
+    {
+      "index": 17,
+      "start": 235.05,
+      "end": 239.07,
+      "text": "Fourth, automation puts jobs and wages at risk.",
+      "zh": "第四，自动化使工作岗位和工资面临风险。",
+      "phrase": "put... at risk",
+      "meaning": "使……面临风险",
+      "grammar": "Fourth 引出第四个问题。主语 automation，谓语 puts，宾语 jobs and wages，补语 at risk。",
+      "listening": "听第四点时，直接抓 automation 和 puts... at risk，注意两个对象 jobs 和 wages。"
+    },
+    {
+      "index": 18,
+      "start": 239.79,
+      "end": 243.83,
+      "text": "Technological innovation could in theory liberate people from the 40-hour work week.",
+      "zh": "理论上，技术创新可以把人们从每周 40 小时的工作中解放出来。",
+      "phrase": "in theory",
+      "meaning": "理论上",
+      "grammar": "主语 Technological innovation。could 表示理论上的可能性。liberate... from... 表示使摆脱。",
+      "listening": "听到 could 和 in theory，知道这是假设的可能性，不是现实。"
+    },
+    {
+      "index": 19,
+      "start": 244.69,
+      "end": 253.79,
+      "text": "But unless changes are made to the structure of work, automation will simply exert downward pressure on wages and further diminish work opportunities.",
+      "zh": "但除非改变工作结构，否则自动化只会压低工资并进一步减少工作机会。",
+      "phrase": "exert downward pressure on",
+      "meaning": "对……施加下行压力",
+      "grammar": "unless 引导条件状语从句，表示“除非……否则”。主句 automation will simply exert... and further diminish...，两个并列谓语说明后果。",
+      "listening": "先听 unless，注意条件；再抓 will simply exert 后面的 downward pressure 和 diminish work opportunities。"
+    },
+    {
+      "index": 20,
+      "start": 255.07,
+      "end": 258.45,
+      "text": "So, what can be done to alleviate these problems?",
+      "zh": "那么，如何才能缓解这些问题呢？",
+      "phrase": "alleviate",
+      "meaning": "缓解，减轻",
+      "grammar": "特殊疑问句。what can be done 是被动语态的疑问形式。to alleviate these problems 作目的状语。",
+      "listening": "听到 So，知道开始转向解决方案。注意问题关注的对象这些问题。"
+    },
+    {
+      "index": 21,
+      "start": 259.31,
+      "end": 262.93,
+      "text": "There are competing visions of the best way to arrive at a solution.",
+      "zh": "对于达成解决方案的最佳途径，存在相互竞争的不同观点。",
+      "phrase": "competing visions",
+      "meaning": "相互竞争的观点",
+      "grammar": "There are 句型。visions 为复数，表示多种观点。of the best way 作定语；to arrive at a solution 修饰 way。",
+      "listening": "抓住 competing 和 solution，提示下文会介绍不同方案。"
+    },
+    {
+      "index": 22,
+      "start": 264.27,
+      "end": 267.31,
+      "text": "One vision is what's known as the \"post-work\" position.",
+      "zh": "其中一种观点是所谓的“后工作”立场。",
+      "phrase": "what's known as",
+      "meaning": "所谓的，被称为",
+      "grammar": "One vision 是主语。is 后接表语从句 what's known as the \"post-work\" position。",
+      "listening": "听到 post-work，记住这是要介绍的立场名称。"
+    },
+    {
+      "index": 23,
+      "start": 268.13,
+      "end": 275.77,
+      "text": "The post-work theorists believe that work should not hold a central position in our lives or take up so much of our time.",
+      "zh": "后工作理论家认为，工作不应在我们的生活中占据中心位置，也不应占用我们过多的时间。",
+      "phrase": "hold a central position",
+      "meaning": "占据中心位置",
+      "grammar": "that 引导宾语从句，从句有两个并列谓语 should not hold... or take up...。so much of our time 中的 so much 强调程度。",
+      "listening": "听到 believe that 后，注意 not hold a central position 和 take up so much time，这是该立场核心。"
+    },
+    {
+      "index": 24,
+      "start": 276.39,
+      "end": 287.65,
+      "text": "They assert that although doing some work might be necessary, meaning, purpose and social value reside in the communities and relationships built and sustained outside of the workplace.",
+      "zh": "他们断言，尽管做些工作或许是必要的，但意义、目的和社会价值存在于工作场所之外建立并维持的社区与人际关系中。",
+      "phrase": "reside in",
+      "meaning": "存在于，位于",
+      "grammar": "assert 后接 that 宾语从句。although 引导让步状语从句。主句主语为三个并列名词 meaning, purpose and social value；reside in 作谓语。built and sustained 是过去分词短语作定语修饰 communities and relationships。outside of the workplace 作地点状语。",
+      "listening": "听到 although，注意后面的让步；再抓 reside in 后面的 communities and relationships，并确认 outside of the workplace。"
+    },
+    {
+      "index": 25,
+      "start": 287.59,
+      "end": 292.01,
+      "text": "Thus, life should be seen as an end in itself.",
+      "zh": "因此，生活本身应被视为目的。",
+      "phrase": "an end in itself",
+      "meaning": "本身就是目的",
+      "grammar": "Thus 表示结论。should be seen as 是含情态动词的被动结构。an end in itself 是固定表达。",
+      "listening": "听到 Thus，知道是总结。注意 an end in itself，表达生活自身有价值。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 12,
+      "prompt": "What do we learn about American workers from the passage?",
+      "answer": "C",
+      "listen": "听到列举产品、服务和利润时，听清这些名词前的总判断。四项的区别在工人怎样看待或掌控它们。",
+      "evidence": [
+        11
+      ],
+      "clip": [
+        185.52,
+        199.31
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "They are actually proud of the goods and services they produce.",
+          "zh": "他们对自己生产的商品和服务感到自豪。",
+          "reason": "原文只提到工人无法决定商品和服务的处置，没有提到 proud。",
+          "tag": "无中生有",
+          "refs": [
+            11
+          ]
+        },
+        {
+          "key": "B",
+          "text": "They are worried about being alienated from the outside world.",
+          "zh": "担心与外界疏远。",
+          "reason": "alienating 在原文指工作使人与劳动过程疏离，不是工人害怕脱离外部世界。",
+          "tag": "概念偷换",
+          "refs": [
+            10,
+            11
+          ]
+        },
+        {
+          "key": "C",
+          "text": "They are rarely in control of many things related to their work.",
+          "zh": "许多工作事务缺乏控制权。",
+          "reason": "四个并列内容说明工人对如何工作、何时工作、产出和利润的处置都缺乏控制，rarely in control of many things 是对此的概括。",
+          "tag": "原文概括",
+          "refs": [
+            11
+          ]
+        },
+        {
+          "key": "D",
+          "text": "They are longing to share the profits made from their work.",
+          "zh": "渴望分享工作利润。",
+          "reason": "原文只提到利润处置不由工人控制，没有说工人渴望分享。",
+          "tag": "无中生有",
+          "refs": [
+            11
+          ]
+        }
+      ],
+      "promptZh": "从短文中我们了解到美国工人什么情况？",
+      "marks": [
+        {
+          "index": 11,
+          "role": "answer",
+          "option": "C",
+          "quote": "not in control of how they work, when they work",
+          "reason": "直接说明工人对工作方式、时间缺乏控制。"
+        },
+        {
+          "index": 11,
+          "role": "answer",
+          "option": "C",
+          "quote": "what is done with the goods and services they produce",
+          "reason": "说明工人无法决定产出处置。"
+        },
+        {
+          "index": 11,
+          "role": "answer",
+          "option": "C",
+          "quote": "what is done with the profits made from their work",
+          "reason": "说明利润处置也不由工人控制。"
+        },
+        {
+          "index": 10,
+          "role": "trap",
+          "option": "B",
+          "quote": "alienating",
+          "reason": "原文指工作带来疏离感，不是工人担心与外界疏远。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问美国工人的整体状况。开头听到 First 和 alienating 后，注意 Workers are often not in control of 后面的四个并列宾语：如何工作、何时工作、商品服务如何处置、利润如何分配。四个内容都说明工人对许多与工作相关的事情缺乏控制，所以选 C。A 中 proud、D 中 longing to share 都未提及，B 把 alienating 误解为工人担心与外界疏远。",
+          "refs": [
+            10,
+            11
+          ]
+        }
+      ],
+      "strategy": "题干问美国工人的整体状况，对应第一个问题中的 alienating。定位到 Workers are often not in control of 后的四个并列宾语，确认“对许多工作相关事物缺乏控制”。干扰项借 goods, services, profits 原词，但都偏离了控制权这一核心。",
+      "pairs": [
+        {
+          "phrase": "not in control of how they work, when they work",
+          "equivalent": "rarely in control of many things related to their work",
+          "note": "rarely 对应 not，many things 概括工作方式、时间等。",
+          "index": 11
+        }
+      ]
+    },
+    {
+      "number": 13,
+      "prompt": "What does the passage say long working hours contribute to?",
+      "answer": "C",
+      "listen": "把工资、生产率和工时分开记。听清长工时直接造成什么，以及它后面还会带来什么影响。",
+      "evidence": [
+        16
+      ],
+      "clip": [
+        216.22,
+        233.47
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "The steady decrease in productivity.",
+          "zh": "生产率持续下降。",
+          "reason": "原文提到 despite productivity increases，生产率是提高而非下降。",
+          "tag": "原文相反",
+          "refs": [
+            15
+          ]
+        },
+        {
+          "key": "B",
+          "text": "The adverse effect on physical health.",
+          "zh": "身体健康受影响。",
+          "reason": "原文说 psychological well-being，指心理健康，不是 physical。",
+          "tag": "用词混淆",
+          "refs": [
+            16
+          ]
+        },
+        {
+          "key": "C",
+          "text": "The feeling of being time poor.",
+          "zh": "觉得时间不够用。",
+          "reason": "long working hours contribute to the feeling of \"time poverty\"，即感到时间匮乏。",
+          "tag": "同义概括",
+          "refs": [
+            16
+          ]
+        },
+        {
+          "key": "D",
+          "text": "The rising economic inequality.",
+          "zh": "经济不平等加剧。",
+          "reason": "economic inequality 出现在工资未跟上生产率那一句，不是长工时直接后果。",
+          "tag": "因果错位",
+          "refs": [
+            13
+          ]
+        }
+      ],
+      "promptZh": "短文说长时间工作会导致什么？",
+      "marks": [
+        {
+          "index": 16,
+          "role": "answer",
+          "option": "C",
+          "quote": "contribute to the feeling of \"time poverty\"",
+          "reason": "直接对应正确选项的时间贫困感。"
+        },
+        {
+          "index": 16,
+          "role": "trap",
+          "option": "B",
+          "quote": "psychological",
+          "reason": "原文是心理层面，不是生理。"
+        },
+        {
+          "index": 15,
+          "role": "trap",
+          "option": "A",
+          "quote": "productivity increases",
+          "reason": "生产率是提高，不是下降。"
+        },
+        {
+          "index": 13,
+          "role": "trap",
+          "option": "D",
+          "quote": "economic inequality",
+          "reason": "经济不平等来自工资未跟上生产率，不是长工时导致。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问长工时直接导致什么。听到 Third 和 time poor 时进入第三点。先听到数字 8.72 hours per day，再听 Long working hours contribute to the feeling of \"time poverty\"，直接对应 C。继续听 which has 后，注意 adverse effect 落在 psychological well-being 上，不是 physical health，排除 B。A 的 productivity 前面有 despite，表示生产率提高而非下降；D 的经济不平等出现在第二点工资与生产率的关系里。",
+          "refs": [
+            13,
+            15,
+            16
+          ]
+        }
+      ],
+      "strategy": "定位第三点 time poor。先听到长工时数据，再听到 contribute to the feeling of \"time poverty\"，并注意后置定语从句说明对心理健康的影响。正确选项是原文的概括；干扰项错把生产率、生理健康或经济不平等与长工时直接关联。",
+      "pairs": [
+        {
+          "phrase": "contribute to the feeling of \"time poverty\"",
+          "equivalent": "The feeling of being time poor",
+          "note": "time poverty 与 being time poor 同义改写。",
+          "index": 16
+        }
+      ]
+    },
+    {
+      "number": 14,
+      "prompt": "What does automation do, according to the passage?",
+      "answer": "B",
+      "listen": "听讲者谈自动化时，分清当下风险、理论上的可能性，以及需要先改变的条件。",
+      "evidence": [
+        19
+      ],
+      "clip": [
+        225.6,
+        253.79
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "It alters the structure of work.",
+          "zh": "改变工作结构。",
+          "reason": "unless changes are made to the structure of work 是假设条件，自动化本身并不改变工作结构。",
+          "tag": "条件混淆",
+          "refs": [
+            19
+          ]
+        },
+        {
+          "key": "B",
+          "text": "It puts jobs and wages at risk.",
+          "zh": "威胁岗位和工资。",
+          "reason": "第四点直接说明 automation puts jobs and wages at risk，句19进一步说明这一风险。",
+          "tag": "原文复现",
+          "refs": [
+            17,
+            19
+          ]
+        },
+        {
+          "key": "C",
+          "text": "It liberates people from tedious and laborious work.",
+          "zh": "摆脱繁重单调的劳动。",
+          "reason": "原文说理论上可以解放人们于每周 40 小时工作制，并没有提到 tedious and laborious work，且未成为现实。",
+          "tag": "过度推断",
+          "refs": [
+            18
+          ]
+        },
+        {
+          "key": "D",
+          "text": "It creates new work opportunities in the IT industry.",
+          "zh": "创造信息技术岗位。",
+          "reason": "原文只提到工作机会减少，没有提到 IT 行业新岗位。",
+          "tag": "无中生有",
+          "refs": [
+            19
+          ]
+        }
+      ],
+      "promptZh": "根据短文，自动化会做什么？",
+      "marks": [
+        {
+          "index": 19,
+          "role": "answer",
+          "option": "B",
+          "quote": "exert downward pressure on wages and further diminish work opportunities",
+          "reason": "工资下行压力对应 wages at risk，工作机会减少对应 jobs at risk。"
+        },
+        {
+          "index": 17,
+          "role": "support",
+          "option": "B",
+          "quote": "puts jobs and wages at risk",
+          "reason": "第四点开头的直接概括。"
+        },
+        {
+          "index": 19,
+          "role": "trap",
+          "option": "A",
+          "quote": "unless changes are made to the structure of work",
+          "reason": "这是条件，不是自动化的行为。"
+        },
+        {
+          "index": 18,
+          "role": "trap",
+          "option": "C",
+          "quote": "could in theory liberate people from the 40-hour work week",
+          "reason": "只是理论可能，且对象与选项不符。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问自动化做什么。听到 Fourth 进入第四点，先听到 automation puts jobs and wages at risk，直接对应 B。接着听到 Technological innovation could in theory liberate people，注意 could 和 in theory 表示理论可能，不是现实，排除 C。最后听到 But unless changes are made to the structure of work，注意 unless 是条件，不是自动化本身改变结构，排除 A。主句 will simply exert downward pressure on wages and further diminish work opportunities 进一步支撑 B。",
+          "refs": [
+            17,
+            18,
+            19
+          ]
+        }
+      ],
+      "strategy": "题干问自动化做什么。先听到第四点直接说明 puts jobs and wages at risk，之后注意理论上可解放的条件，最后 unless 转折强调在现有结构下只会压低工资、减少机会。正确选项综合直接风险与后果；干扰项混淆条件与结果。",
+      "pairs": [
+        {
+          "phrase": "exert downward pressure on wages and further diminish work opportunities",
+          "equivalent": "puts jobs and wages at risk",
+          "note": "下行压力和机会减少概括为工作和工资的风险。",
+          "index": 19
+        }
+      ]
+    },
+    {
+      "number": 15,
+      "prompt": "What do post-work theorists advocate?",
+      "answer": "B",
+      "listen": "听到 post-work 时，留意工作和生活谁居中心，以及讲者把意义、目的和价值放在哪里。",
+      "evidence": [
+        25
+      ],
+      "clip": [
+        264.2,
+        292.03
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Finding meaning in work.",
+          "zh": "在工作中找意义。",
+          "reason": "原文把意义、目的和社会价值放在工作场所之外的社区和关系中。",
+          "tag": "原文相反",
+          "refs": [
+            24
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Prioritizing life over work.",
+          "zh": "生活优先于工作。",
+          "reason": "工作不应占据中心，生活本身是目的，因此应优先于工作。",
+          "tag": "归纳总结",
+          "refs": [
+            23,
+            24,
+            25
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Improving relationships in the community.",
+          "zh": "改善社区关系。",
+          "reason": "社区关系只是价值存在的场所之一，主张本身是让生活成为中心，不是改善关系。",
+          "tag": "范围缩小",
+          "refs": [
+            24
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Realizing one's social value in the workplace.",
+          "zh": "在职场实现社会价值。",
+          "reason": "social value 出现，但在工作场所之外，不是 in the workplace。",
+          "tag": "位置偷换",
+          "refs": [
+            24
+          ]
+        }
+      ],
+      "promptZh": "后工作理论家主张什么？",
+      "marks": [
+        {
+          "index": 25,
+          "role": "answer",
+          "option": "B",
+          "quote": "life should be seen as an end in itself",
+          "reason": "生活本身是目的，对应生活优先。"
+        },
+        {
+          "index": 23,
+          "role": "support",
+          "option": "B",
+          "quote": "work should not hold a central position in our lives",
+          "reason": "工作不应占据生活中心。"
+        },
+        {
+          "index": 24,
+          "role": "trap",
+          "option": "A",
+          "quote": "meaning, purpose and social value reside",
+          "reason": "意义存在于职场之外，不是在工作中。"
+        },
+        {
+          "index": 24,
+          "role": "trap",
+          "option": "C",
+          "quote": "built and sustained outside of the workplace",
+          "reason": "关系存在于职场外，但主张本身不是改善关系。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问后工作理论家的主张。听到 post-work position 后，注意 believe 后两个否定：work should not hold a central position or take up so much time，说明工作不应居中心。接着听到 although doing some work might be necessary，让步后强调 meaning, purpose and social value reside outside of the workplace。最后 Thus life should be seen as an end in itself，总结生活本身就是目的，所以选 B，生活优先于工作。A 相反，C 把社区关系当成主张本身，D 把社会价值放错地点。",
+          "refs": [
+            23,
+            24,
+            25
+          ]
+        }
+      ],
+      "strategy": "听到 post-work 后，注意 believe 后两个否定：工作不应占中心、不应占太多时间。再听 although 让步，强调意义、目的和社会价值在工作场所之外。最后 Thus 总结生活本身就是目的。正确选项将生活置于工作之前。",
+      "pairs": [
+        {
+          "phrase": "work should not hold a central position in our lives",
+          "equivalent": "Prioritizing life over work",
+          "note": "工作不占中心，生活优先。",
+          "index": 23
+        },
+        {
+          "phrase": "life should be seen as an end in itself",
+          "equivalent": "Prioritizing life over work",
+          "note": "生活本身是目的，故应优先于工作。",
+          "index": 25
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "短文先摆出美国工作存在的四大问题，再引出一种解决方案。四个问题依次是：工作让人异化，工人对工作方式、时间、产出和利润缺乏控制；工资没有体现劳动全部价值，实际工资未跟上生产率，导致经济不平等；人们时间匮乏，全职员工平均每天工作 8.72 小时，长时间工作带来“时间贫困”并影响心理健康；自动化威胁工作和工资，理论上虽可能解放人，但若不改变工作结构，只会压低工资、减少机会。接着提出“后工作”立场，认为工作不应占据生活中心，意义、目的和社会价值在工作场所之外，生活本身就是目的。听的时候尤其注意 unless 后面的条件和 although 后面的让步。",
+      "refs": [
+        9,
+        11,
+        13,
+        15,
+        16,
+        17,
+        18,
+        19,
+        23,
+        24,
+        25
+      ]
+    }
+  ]
+}

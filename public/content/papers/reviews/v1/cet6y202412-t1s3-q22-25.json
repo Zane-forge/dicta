@@ -1,0 +1,726 @@
+{
+  "edition": "2024 年 12 月六级 · 第 1 套",
+  "sectionName": "Section C · Recording 3",
+  "titleEn": "How Income Shapes Meaning and Happiness",
+  "titleZh": "收入如何影响意义与幸福",
+  "summary": "本文介绍一项关于意义感、幸福感与经济资源关系的研究。研究基于全球超50万人的数据，发现低收入人群中意义与幸福关联更强，而高收入人群中关联较弱。原因可能是富人拥有更多外部幸福来源，内在意义感的重要性降低。",
+  "structure": [
+    {
+      "label": "引入：寻找意义与幸福",
+      "detail": "寻找意义是普遍现象，并能带来幸福",
+      "start": 45,
+      "end": 47
+    },
+    {
+      "label": "研究问题与主要发现",
+      "detail": "新研究考察经济资源背景下的意义与幸福关系",
+      "start": 48,
+      "end": 49
+    },
+    {
+      "label": "第一项研究：美国样本",
+      "detail": "数据来源、测量方法与结果",
+      "start": 50,
+      "end": 56
+    },
+    {
+      "label": "第二项研究：全球数据",
+      "detail": "全球范围重复验证",
+      "start": 57,
+      "end": 58
+    },
+    {
+      "label": "第三项研究与总体结论",
+      "detail": "法国样本与社会阶梯，结论一致",
+      "start": 59,
+      "end": 62
+    },
+    {
+      "label": "原因解释",
+      "detail": "富人外部幸福来源更多",
+      "start": 63,
+      "end": 64
+    }
+  ],
+  "difficulty": "术语较多（如 meaning, happiness, income brackets, predictor, social ladder）且包含三项子研究的步骤。听时需区分 first、second、final 各研究的样本和测量方式，并抓住比较级和因果关系。",
+  "id": "cet6y202412-t1s3-q22-25",
+  "groupId": "cet6y202412-t1-p3-q16-25",
+  "section": "t1s3",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/2024-12-1.json",
+  "title": "Recording 3 · Questions 22–25",
+  "audio": "cet6y202412/audio/cet6y202412-t1-p3.mp3",
+  "passageAudio": {
+    "start": 484.24,
+    "end": 780.78
+  },
+  "sentences": [
+    {
+      "index": 45,
+      "start": 486.14,
+      "end": 490.82,
+      "text": "Searching for meaning is something many of us experience throughout our lives.",
+      "zh": "寻找意义是我们许多人在一生中都会经历的事情。",
+      "phrase": "search for meaning",
+      "meaning": "寻找意义",
+      "grammar": "动名词短语 Searching for meaning 作主语，many of us experience 是定语从句修饰 something，省略了关系代词 that。",
+      "listening": "开头听到 Searching for 后，等后面的 meaning，确认寻找的对象。"
+    },
+    {
+      "index": 46,
+      "start": 491.36,
+      "end": 496.82,
+      "text": "For some, this meaning is religious, some political and some interpersonal.",
+      "zh": "对一些人来说，这种意义是宗教性的，对另一些人是政治性的，还有一些人是人际方面的。",
+      "phrase": "for some",
+      "meaning": "对一些人来说",
+      "grammar": "后两个 some 前省略了 for，完整是 for some, for some political, for some interpersonal，构成并列。",
+      "listening": "注意并列的三个形容词 religious、political、interpersonal，分别指不同类型的意义。"
+    },
+    {
+      "index": 47,
+      "start": 497.16,
+      "end": 500.56,
+      "text": "And having a sense of meaning can bring us happiness.",
+      "zh": "拥有意义感能给我们带来幸福。",
+      "phrase": "a sense of meaning",
+      "meaning": "意义感",
+      "grammar": "动名词短语 having a sense of meaning 作主语，can bring 是情态动词加动词原形。",
+      "listening": "听到 having a sense of meaning 后，注意 can bring 引出的结果 happiness。"
+    },
+    {
+      "index": 48,
+      "start": 501.68,
+      "end": 507.26,
+      "text": "A new study looks at the relationship between meaning and happiness in the context of financial resources.",
+      "zh": "一项新研究考察了在经济资源背景下意义与幸福之间的关系。",
+      "phrase": "in the context of",
+      "meaning": "在……背景下",
+      "grammar": "介词短语 in the context of financial resources 修饰 relationship，说明研究的角度。",
+      "listening": "抓住 study 后，重点听 relationship between 后面的两个词 meaning 和 happiness，以及 context 后的 financial resources。"
+    },
+    {
+      "index": 49,
+      "start": 508.9,
+      "end": 524.96,
+      "text": "Rhea Catapano from the University of Toronto and colleagues find meaning is a far weaker predictor of happiness for rich people than poorer people, suggesting economic resources can impact how we experience meaning.",
+      "zh": "多伦多大学的雷亚·卡塔帕诺及其同事发现，对富人而言，意义对幸福的预测作用比对穷人弱得多，这表明经济资源会影响我们体验意义的方式。",
+      "phrase": "a far weaker predictor",
+      "meaning": "远弱的预测指标",
+      "grammar": "主干是 Rhea Catapano and colleagues find (that) ...。find 后接宾语从句，省略 that。suggesting 是现在分词作结果状语。",
+      "listening": "听到 Rhea Catapano 和 colleagues 后，注意 find 后的比较：weaker predictor for rich people than poorer people，再听 suggesting 引出结论。"
+    },
+    {
+      "index": 50,
+      "start": 527.16,
+      "end": 532.26,
+      "text": "The team analysed data from over 500,000 people across 123 countries.",
+      "zh": "研究团队分析了来自123个国家超过50万人的数据。",
+      "phrase": "over 500,000",
+      "meaning": "超过五十万",
+      "grammar": "过去时 analysed，主语 the team 指前文的研究团队。from over... 和 across... 两个介词短语分别说明数据来源的规模和范围。",
+      "listening": "记住两个数字 500,000 和 123，并对应 people 和 countries。"
+    },
+    {
+      "index": 51,
+      "start": 533.6,
+      "end": 541.68,
+      "text": "The first study used data from a daily poll of US residents collected between 2013 and 2015.",
+      "zh": "第一项研究使用了2013年至2015年间收集的美国居民每日民意调查数据。",
+      "phrase": "a daily poll",
+      "meaning": "每日民意调查",
+      "grammar": "过去分词短语 collected between... 作后置定语修饰 poll，说明数据收集的时间。",
+      "listening": "听到 The first study 时，留意 used data from 后面的来源 daily poll 和 US residents，并记住年份。"
+    },
+    {
+      "index": 52,
+      "start": 542.72,
+      "end": 556.48,
+      "text": "Well-being was tracked using measures of positive affect—whether, during the day before they were surveyed, participants had smiled or laughed a lot or experienced a lot of happiness.",
+      "zh": "幸福感通过积极情感的指标来测量——即在接受调查的前一天，参与者是否经常微笑、大笑或感受到很多快乐。",
+      "phrase": "positive affect",
+      "meaning": "积极情感",
+      "grammar": "破折号后 whether 引导同位语从句，解释 positive affect 的具体内容。had smiled or laughed 是过去完成时，表示在调查前发生。",
+      "listening": "注意 Well-being was tracked 后，using measures of positive affect 是测量方式，破折号后列举具体表现 smile、laugh、happiness。"
+    },
+    {
+      "index": 53,
+      "start": 558.34,
+      "end": 571.84,
+      "text": "Meaning was measured through a daily \"purpose index\", which explored the extent to which participants felt that they like what they do every day and are motivated to achieve their goals.",
+      "zh": "意义感通过每日“目的指数”来测量，该指数探究参与者在多大程度上觉得自己喜欢每天所做的事，并有动力去实现目标。",
+      "phrase": "purpose index",
+      "meaning": "目的指数",
+      "grammar": "定语从句 which explored... 修饰 purpose index。the extent to which 引导宾语从句。felt 后接两个并列的 that 从句（省略了第二个 that）。",
+      "listening": "听到 Meaning was measured 后，注意 through 后面的 daily \"purpose index\"，再听 which 后解释的两个判断：like what they do 和 are motivated to achieve goals。"
+    },
+    {
+      "index": 54,
+      "start": 573.12,
+      "end": 575.74,
+      "text": "Finally, income levels were assessed.",
+      "zh": "最后，评估了收入水平。",
+      "phrase": "income levels",
+      "meaning": "收入水平",
+      "grammar": "被动语态 were assessed，主语是 income levels。",
+      "listening": "听到 Finally 表示测量步骤的最后一步，income levels 后注意 assessed。"
+    },
+    {
+      "index": 55,
+      "start": 575.74,
+      "end": 585.82,
+      "text": "The results showed that the correlation between meaning and happiness was strongest among those in lower income brackets.",
+      "zh": "结果显示，在较低收入群体中，意义与幸福之间的相关性最强。",
+      "phrase": "income brackets",
+      "meaning": "收入档次",
+      "grammar": "that 引导宾语从句，主句过去时 showed。从句中 the correlation was strongest 是最高级，among those in lower income brackets 说明范围。",
+      "listening": "抓住 strongest 和 lower income brackets，比较的是相关性。"
+    },
+    {
+      "index": 56,
+      "start": 586.7,
+      "end": 591.34,
+      "text": "But as income levels increased, the correlation became weaker.",
+      "zh": "但随着收入水平提高，这种相关性变得更弱。",
+      "phrase": "as income levels increased",
+      "meaning": "随着收入水平提高",
+      "grammar": "as 引导时间/伴随状语，表示随着。主句 the correlation became weaker 使用比较级。",
+      "listening": "听到 But 转折，as 引出的 income levels increased，主句 became weaker，与前面 strongest 形成对比。"
+    },
+    {
+      "index": 57,
+      "start": 592.28,
+      "end": 596.0,
+      "text": "The second study looked at worldwide data.",
+      "zh": "第二项研究考察了全球数据。",
+      "phrase": "worldwide data",
+      "meaning": "全球数据",
+      "grammar": "简单句，the second study 主语，looked at 谓语，worldwide data 宾语。",
+      "listening": "听到 The second study 时，明确研究切换，注意 looked at 后的 worldwide data。"
+    },
+    {
+      "index": 58,
+      "start": 596.56,
+      "end": 624.96,
+      "text": "Happiness was measured using the same questions as in the first study, while meaning was measured using the single question: \"Do you feel your life has an important purpose or meaning?\" Again, the strength of the relationship between meaning and happiness depended on participants' income: meaning had a greater influence on happiness for those on lower incomes compared to those in higher brackets.",
+      "zh": "幸福感的测量问题与第一项研究相同，而意义感则通过一个单一问题来测量：“你觉得你的生活有重要的目的或意义吗？”同样，意义与幸福之间关系的强度取决于参与者的收入：与较高收入群体相比，意义对低收入人群幸福感的影响更大。",
+      "phrase": "the strength of the relationship",
+      "meaning": "关系强度",
+      "grammar": "while 连接两个并列分句，表示对比。Again 后面的冒号引出具体说明，compared to 表示比较。",
+      "listening": "注意 Happiness 和 meaning 使用了不同的测量问题，然后 Again 后再次出现收入对关系强度的影响，听清 depended on participants' income 和后面的比较。"
+    },
+    {
+      "index": 59,
+      "start": 626.0,
+      "end": 639.76,
+      "text": "In the final study, French participants indicated the extent to which they felt they led a purposeful and meaningful life and how much they considered themselves a happy person.",
+      "zh": "在最后一项研究中，法国参与者说明了他们在多大程度上觉得自己过着有目的、有意义的生活，以及在多大程度上认为自己是个幸福的人。",
+      "phrase": "led a purposeful and meaningful life",
+      "meaning": "过有目的有意义的生活",
+      "grammar": "indicated 后接两个并列的宾语：the extent to which... 和 how much...。felt 后接省略 that 的从句。",
+      "listening": "听到 In the final study，注意研究对象 French participants，然后听 indicated 后并列的两个方面。"
+    },
+    {
+      "index": 60,
+      "start": 641.08,
+      "end": 655.36,
+      "text": "Finally, rather than using specific income brackets, they placed themselves on a \"social ladder\", representing where they stand in society with regard to wealth, education, and career.",
+      "zh": "最后，他们没有使用具体的收入档次，而是把自己放在一个“社会阶梯”上，代表自己在财富、教育和职业方面所处的社会地位。",
+      "phrase": "social ladder",
+      "meaning": "社会阶梯",
+      "grammar": "rather than 表示“而不是”，比较两种方法。representing 现在分词作定语修饰 social ladder，解释其含义。",
+      "listening": "听到 Finally 和 rather than，区分两种衡量方式：specific income brackets 和 social ladder，再听 social ladder 后面的 wealth, education, career。"
+    },
+    {
+      "index": 61,
+      "start": 656.28,
+      "end": 661.0,
+      "text": "The results from the study duplicated those of the first two.",
+      "zh": "这项研究的结果与前两项研究相同。",
+      "phrase": "duplicated",
+      "meaning": "重复，与……相同",
+      "grammar": "过去时 duplicated，those 指代 results。of the first two 指前两项研究。",
+      "listening": "注意 duplicated 和 those 的指代，确认第三项研究结果与前两项一致。"
+    },
+    {
+      "index": 62,
+      "start": 662.26,
+      "end": 671.44,
+      "text": "So overall, meaning and happiness had a stronger relationship in those with fewer resources than those with more.",
+      "zh": "所以总体而言，资源较少的人比资源较多的人，意义与幸福之间的关系更强。",
+      "phrase": "fewer resources",
+      "meaning": "较少的资源",
+      "grammar": "比较级 stronger，than 引出比较对象。in those with fewer resources 是介词短语。",
+      "listening": "听 overall 总结，抓住 had a stronger relationship 和后面的比较对象。"
+    },
+    {
+      "index": 63,
+      "start": 672.4,
+      "end": 684.0,
+      "text": "This might be the case because rich individuals have more access to other sources of happiness—many of which will be external, like lack of stress or community.",
+      "zh": "这可能是因为富人拥有更多获得其他幸福来源的途径——其中许多是外部因素，比如压力较少或社区环境。",
+      "phrase": "have more access to",
+      "meaning": "有更多途径获得",
+      "grammar": "This 指前一句的现象。because 引导原因状语从句。破折号后 which 引导定语从句修饰 other sources。like 举例说明外部来源。",
+      "listening": "听到 This might be the case because，准备听原因，再抓住 more access to other sources of happiness 和后面的 external，like 后的例子。"
+    },
+    {
+      "index": 64,
+      "start": 684.96,
+      "end": 692.54,
+      "text": "Thus, a focus on an internal sense of satisfaction, purpose or meaning is less important.",
+      "zh": "因此，关注内在的满足感、目的或意义就不那么重要了。",
+      "phrase": "internal sense of satisfaction",
+      "meaning": "内在满足感",
+      "grammar": "主语是 a focus on...，谓语 is less important。Thus 表示结果。",
+      "listening": "听到 Thus 总结，注意主语 a focus on an internal sense... 和表语 less important。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 22,
+      "prompt": "What does the speaker say many of us search for throughout our lives?",
+      "answer": "C",
+      "listen": "开篇留意 search for 直接接什么，再分清追求的东西和它带来的感受。",
+      "evidence": [
+        45
+      ],
+      "clip": [
+        486.13,
+        500.56
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Social status.",
+          "zh": "社会地位",
+          "tag": "无关干扰",
+          "reason": "社会地位是最后一项研究中社会阶梯的维度之一，并非贯穿一生寻找的对象。",
+          "refs": [
+            60
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Financial resources.",
+          "zh": "经济资源",
+          "tag": "偷换概念",
+          "reason": "经济资源是研究考察的背景条件，不是人们一生追寻的东西。",
+          "refs": [
+            48
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Meaning.",
+          "zh": "意义",
+          "tag": "原词复现",
+          "reason": "开头第一句 Searching for meaning 明确点出寻找对象。",
+          "refs": [
+            45
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Happiness.",
+          "zh": "幸福",
+          "tag": "因果倒置",
+          "reason": "幸福是拥有意义感后可能带来的结果，而不是被寻找的对象。",
+          "refs": [
+            47
+          ]
+        }
+      ],
+      "promptZh": "说话人说我们许多人在一生中都在寻找什么？",
+      "marks": [
+        {
+          "index": 45,
+          "role": "answer",
+          "option": "C",
+          "quote": "Searching for meaning",
+          "reason": "直接点明寻找的对象是意义。"
+        },
+        {
+          "index": 47,
+          "role": "trap",
+          "option": "D",
+          "quote": "happiness",
+          "reason": "幸福是意义感带来的结果，不是被寻找的对象。"
+        },
+        {
+          "index": 48,
+          "role": "trap",
+          "option": "B",
+          "quote": "financial resources",
+          "reason": "经济资源是研究背景，不是人们追寻的目标。"
+        },
+        {
+          "index": 60,
+          "role": "trap",
+          "option": "A",
+          "quote": "social ladder",
+          "reason": "社会阶梯是第三项研究的自我定位方法，不涉及一生追寻。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问我们一生中寻找的是什么。开篇第一句先说 Searching for meaning，动名词短语作主语，说明寻找的对象就是 meaning。接着听到 many of us experience throughout our lives，对应题干中的 many of us search for throughout our lives。注意不要把 happiness 当成答案：后面一句才说 having a sense of meaning can bring us happiness，那是意义感带来的结果。听到 searching for 就应锁定 meaning，选 C。",
+          "refs": [
+            45,
+            47
+          ]
+        }
+      ],
+      "strategy": "题干问寻找的对象。开篇第一句直接点明 Searching for meaning，注意动名词短语作主语，后面 many of us experience 是补充说明。听时要抓住 search for 的宾语，同时区分 meaning 和 happiness 的角色。",
+      "pairs": [
+        {
+          "index": 45,
+          "phrase": "Searching for meaning",
+          "equivalent": "Meaning",
+          "note": "原文动名词短语对应选项名词。"
+        },
+        {
+          "index": 45,
+          "phrase": "throughout our lives",
+          "equivalent": "throughout our lives",
+          "note": "时间状语原词复现。"
+        }
+      ]
+    },
+    {
+      "number": 23,
+      "prompt": "What do Rhia Catapano and colleagues find about economic resources?",
+      "answer": "C",
+      "listen": "听研究把收入加进来后哪种关系变强或变弱，别把「影响」认成「保证」。",
+      "evidence": [
+        49
+      ],
+      "clip": [
+        501.61,
+        524.98
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Their effect on people's happiness has long been overstated.",
+          "zh": "经济资源对幸福的作用被高估",
+          "tag": "过度推断",
+          "reason": "原文讨论的是意义对幸福的预测作用在富人群体中较弱，并没有说金钱对幸福的作用被长期高估。",
+          "refs": [
+            49
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Their influence on people's life varies with social contexts.",
+          "zh": "对生活的影响因社会背景不同",
+          "tag": "偷换概念",
+          "reason": "研究涉及多个国家，但比较的是收入水平差异，而非社会背景。",
+          "refs": [
+            50
+          ]
+        },
+        {
+          "key": "C",
+          "text": "They can affect people's experience of meaning.",
+          "zh": "会影响人体验意义的方式",
+          "tag": "原词复现",
+          "reason": "原句 suggesting economic resources can impact how we experience meaning 直接对应。",
+          "refs": [
+            49
+          ]
+        },
+        {
+          "key": "D",
+          "text": "They can ensure people's overall well-being.",
+          "zh": "能保证整体幸福",
+          "tag": "过度推断",
+          "reason": "原文只说 impact，并未说 ensure，语气绝对化。",
+          "refs": [
+            49
+          ]
+        }
+      ],
+      "promptZh": "Rhia Catapano 及其同事对经济资源有何发现？",
+      "marks": [
+        {
+          "index": 49,
+          "role": "answer",
+          "option": "C",
+          "quote": "economic resources can impact how we experience meaning",
+          "reason": "直接对应 C 项的 affect 和 experience of meaning。"
+        },
+        {
+          "index": 49,
+          "role": "trap",
+          "option": "A",
+          "quote": "far weaker predictor of happiness",
+          "reason": "说富人中意义对幸福的预测更弱，不是金钱对幸福的作用被高估。"
+        },
+        {
+          "index": 50,
+          "role": "trap",
+          "option": "B",
+          "quote": "across 123 countries",
+          "reason": "虽然涉及多国，但研究比较的是收入，不是社会背景。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问经济资源有什么作用。听到 Rhea Catapano 和 colleagues 后，注意 find 引出的发现：meaning is a far weaker predictor of happiness for rich people than poorer people。这里说明富人中意义对幸福的预测力更弱。然后 suggesting 引出更概括的结论：economic resources can impact how we experience meaning。impact 对应选项中的 affect，how we experience meaning 对应 experience of meaning，所以选 C。注意 D 中的 ensure 太绝对，原文只说 impact 可能影响，不是保证。",
+          "refs": [
+            49
+          ]
+        }
+      ],
+      "strategy": "题干问经济资源的作用。定位到 Rhea Catapano 和 colleagues 的研究结论，注意 find 后接的宾语从句，然后用 suggesting 引出直接结论 economic resources can impact how we experience meaning。",
+      "pairs": [
+        {
+          "index": 49,
+          "phrase": "economic resources can impact",
+          "equivalent": "They can affect",
+          "note": "economic resources 对应 they，impact 同义词 affect。"
+        },
+        {
+          "index": 49,
+          "phrase": "how we experience meaning",
+          "equivalent": "people's experience of meaning",
+          "note": "how we experience 转化为名词短语 experience of meaning。"
+        }
+      ]
+    },
+    {
+      "number": 24,
+      "prompt": "What do we learn about Rhia Catapano and colleagues' second study?",
+      "answer": "D",
+      "listen": "把 first、second、final 当成三个标签，每换一次研究就重置样本来源。",
+      "evidence": [
+        57
+      ],
+      "clip": [
+        586.63,
+        624.96
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "It used questions totally different from those in their first study.",
+          "zh": "问题与第一项研究全不同",
+          "tag": "正反混淆",
+          "reason": "原文说 Happiness was measured using the same questions as in the first study，所以并非 totally different。",
+          "refs": [
+            58
+          ]
+        },
+        {
+          "key": "B",
+          "text": "It focused on the sense of meaning of French participants.",
+          "zh": "研究法国参与者",
+          "tag": "主体错位",
+          "reason": "法国参与者出现在 final study，不是 second study。",
+          "refs": [
+            59
+          ]
+        },
+        {
+          "key": "C",
+          "text": "It analysed cases from a daily poll of US residents.",
+          "zh": "用美国居民每日民调",
+          "tag": "主体错位",
+          "reason": "美国民调属于第一项研究。",
+          "refs": [
+            51
+          ]
+        },
+        {
+          "key": "D",
+          "text": "It examined data collected from multiple countries.",
+          "zh": "分析多个国家的数据",
+          "tag": "同义替换",
+          "reason": "worldwide data 对应多个国家的数据。",
+          "refs": [
+            57
+          ]
+        }
+      ],
+      "promptZh": "关于 Rhia Catapano 及其同事的第二项研究，我们了解到什么？",
+      "marks": [
+        {
+          "index": 57,
+          "role": "answer",
+          "option": "D",
+          "quote": "worldwide data",
+          "reason": "worldwide 意味着来自多个国家。"
+        },
+        {
+          "index": 58,
+          "role": "trap",
+          "option": "A",
+          "quote": "same questions as in the first study",
+          "reason": "问题并不完全不同，而是相同。"
+        },
+        {
+          "index": 59,
+          "role": "trap",
+          "option": "B",
+          "quote": "French participants",
+          "reason": "法国参与者属于最后一项研究。"
+        },
+        {
+          "index": 51,
+          "role": "trap",
+          "option": "C",
+          "quote": "a daily poll of US residents",
+          "reason": "美国民调属于第一项研究。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问第二项研究的特点。听到 The second study 这个信号，马上注意后面的 looked at worldwide data。worldwide 指全球，说明数据来自多个国家，对应 D 项 multiple countries。接着如果听到 same questions as in the first study，可以排除 A，因为问题并不完全不同。French participants 是后面 final study 的内容，不是第二项。美国 daily poll 出现在 first study。所以本题选 D。",
+          "refs": [
+            51,
+            57,
+            58,
+            59
+          ]
+        }
+      ],
+      "strategy": "题干问第二项研究的特点。定位到 The second study，后面直接说 looked at worldwide data。worldwide 对应 multiple countries，因此 D 正确。注意区分 first、second、final 对应的样本。",
+      "pairs": [
+        {
+          "index": 57,
+          "phrase": "worldwide data",
+          "equivalent": "data collected from multiple countries",
+          "note": "worldwide 即来自多个国家。"
+        }
+      ]
+    },
+    {
+      "number": 25,
+      "prompt": "Why do meaning and happiness have a weaker relationship in those with more resources?",
+      "answer": "A",
+      "listen": "先听结论，接着听 might be because 引出的解释，区分外部来源和内在意义。",
+      "evidence": [
+        63
+      ],
+      "clip": [
+        662.19,
+        684.1
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "They might have more access to external sources of happiness.",
+          "zh": "外部幸福来源更多",
+          "tag": "原词复现",
+          "reason": "原句 rich individuals have more access to other sources of happiness—many of which will be external 直接支持。",
+          "refs": [
+            63
+          ]
+        },
+        {
+          "key": "B",
+          "text": "They might focus on an individual sense of satisfaction or meaning.",
+          "zh": "更依赖内在满足和意义",
+          "tag": "正反混淆",
+          "reason": "原文说对内在满足的关注 less important，与选项相反。",
+          "refs": [
+            64
+          ]
+        },
+        {
+          "key": "C",
+          "text": "They might be less easily affected by a community's overall feeling.",
+          "zh": "不容易受社区整体情绪影响",
+          "tag": "曲解原文",
+          "reason": "community 是外部幸福来源的例子，但原文并未讨论受影响程度，属于曲解。",
+          "refs": [
+            63
+          ]
+        },
+        {
+          "key": "D",
+          "text": "They might be less adversely impacted by failure to achieve a purpose.",
+          "zh": "未达成目标的影响小",
+          "tag": "无中生有",
+          "reason": "原文没有讨论未达成目标的影响。",
+          "refs": []
+        }
+      ],
+      "promptZh": "为什么在资源较多的人中，意义和幸福之间的关系较弱？",
+      "marks": [
+        {
+          "index": 63,
+          "role": "answer",
+          "option": "A",
+          "quote": "rich individuals have more access to other sources of happiness",
+          "reason": "直接对应 A 的 more access to external sources，external 在破折号后。"
+        },
+        {
+          "index": 63,
+          "role": "answer",
+          "option": "A",
+          "quote": "external",
+          "reason": "强调这些来源是外部的。"
+        },
+        {
+          "index": 64,
+          "role": "trap",
+          "option": "B",
+          "quote": "an internal sense of satisfaction, purpose or meaning",
+          "reason": "原文说这种内在关注不重要，B 却说更依赖，方向相反。"
+        },
+        {
+          "index": 63,
+          "role": "trap",
+          "option": "C",
+          "quote": "community",
+          "reason": "community 是外部来源的例子，未讨论受影响程度。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问为什么资源多的人意义与幸福关系较弱。先听前文结论，然后注意 This might be the case because 引出的原因。关键听到 rich individuals have more access to other sources of happiness，尤其破折号后 many of which will be external，说明外部幸福来源更多，对应 A。后面 Thus 提到 internal sense of satisfaction... is less important，说明他们不依赖内在意义，排除 B。C 中的 community 只是外部来源的一个例子，并没有说受影响程度。D 属于原文未提。因此选 A。",
+          "refs": [
+            63,
+            64
+          ]
+        }
+      ],
+      "strategy": "题干问原因。定位到前文结论后，出现 This might be the case because...，原因明确：rich individuals have more access to other sources of happiness，且这些来源很多是 external。对应 A。注意 B 与原文相反，原文说内在满足感 less important。",
+      "pairs": [
+        {
+          "index": 63,
+          "phrase": "have more access to",
+          "equivalent": "have more access to",
+          "note": "核心表达原词复现。"
+        },
+        {
+          "index": 63,
+          "phrase": "other sources of happiness",
+          "equivalent": "external sources of happiness",
+          "note": "other 对应 external，说明这些来源是外部的。"
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "这篇讲座介绍一项研究，探讨经济资源如何影响意义感与幸福感的关系。开头先说明寻找意义是普遍现象，并能带来幸福。接着介绍 Rhea Catapano 团队的研究，他们分析了全球超50万人的数据，通过三项子研究逐步验证。核心发现是：在低收入人群中，意义与幸福的相关性更强；随着收入提高，相关性减弱。最后解释原因：富人拥有更多外部幸福来源，如压力少、社区等，因此内在意义感的重要性降低。听时需抓住 first、second、final 三个研究的样本区别，以及结论中的比较级和因果关系。",
+      "refs": [
+        45,
+        47,
+        49,
+        55,
+        56,
+        62,
+        63,
+        64
+      ]
+    }
+  ]
+}

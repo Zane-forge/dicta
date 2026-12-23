@@ -1,0 +1,762 @@
+{
+  "edition": "2025 年 12 月六级 · 第 1 套",
+  "sectionName": "Section A · Conversation 1",
+  "titleEn": "A Diplomat on Winopia and a Foreign Service Career",
+  "titleZh": "外交官谈温诺皮亚局势与职业道路",
+  "summary": "主持人专访资深外交官布莱克威尔勋爵，先问及新闻中的温诺皮亚局势，嘉宾坦言了解有限，只提到该国政府似乎出现合法性危机。随后话题转入外交职业，嘉宾介绍了多样化的入行路径、自己的求学与外交经历，以及外交官所需的关键技能。",
+  "structure": [
+    {
+      "label": "开场介绍",
+      "detail": "主持人介绍嘉宾身份，并追问 Winopia 当前局势",
+      "start": 0,
+      "end": 5
+    },
+    {
+      "label": "嘉宾谈 Winopia",
+      "detail": "有限了解、合法性危机与使馆监测",
+      "start": 6,
+      "end": 11
+    },
+    {
+      "label": "入行途径与个人经历",
+      "detail": "路径多样，嘉宾自己的求学与外交生涯",
+      "start": 12,
+      "end": 16
+    },
+    {
+      "label": "外交官关键技能",
+      "detail": "勤奋、持续学习、表达和沟通能力",
+      "start": 17,
+      "end": 22
+    }
+  ],
+  "difficulty": "本段对话信息密度较大，既有新闻话题，又有职业话题。开头嘉宾身份容易与后续 Winopia 表态混淆；中间需区分嘉宾的一般性介绍与个人经历；结尾多项技能并列，需概括范围而不是只抓个别词。建议抓住每个问答的提问范围，答案常在同轮回答的前两句内。",
+  "id": "cet6y202512-t1s1-q1-4",
+  "groupId": "cet6y202512-t1-p1-q1-8",
+  "section": "t1s1",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/2025-12-1.json",
+  "title": "Conversation 1 · Questions 1–4",
+  "audio": "cet6y202512/audio/cet6y202512-t1-p1.mp3",
+  "passageAudio": {
+    "start": 0,
+    "end": 199.03
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "start": 1.11,
+      "end": 8.61,
+      "text": "Today's special guest is Lord Blackwell, one of our country's most experienced and distinguished career diplomats.",
+      "zh": "今天的特邀嘉宾是布莱克威尔勋爵，他是我国最有经验、最杰出的职业外交官之一。",
+      "phrase": "distinguished career diplomats",
+      "meaning": "杰出的职业外交官",
+      "grammar": "one of... 是 Lord Blackwell 的同位语，对其身份作解释；experienced 和 distinguished 并列修饰 career diplomats。",
+      "listening": "抓住 special guest 后的人名和 diplomats，确认其职业身份。"
+    },
+    {
+      "index": 1,
+      "start": 9.15,
+      "end": 9.57,
+      "text": "Welcome!",
+      "zh": "欢迎您！",
+      "phrase": "Welcome",
+      "meaning": "欢迎",
+      "grammar": "省略了主语和谓语，是主持人向嘉宾表示欢迎的固定表达。",
+      "listening": "听到 welcome 即可确认主持人向嘉宾致意。"
+    },
+    {
+      "index": 2,
+      "start": 10.17,
+      "end": 10.99,
+      "text": "It's my pleasure.",
+      "zh": "这是我的荣幸。",
+      "phrase": "my pleasure",
+      "meaning": "我的荣幸",
+      "grammar": "It 作形式主语，真正需要表达的内容隐含在上下文中。",
+      "listening": "听清 my pleasure，确认嘉宾礼貌回应。"
+    },
+    {
+      "index": 3,
+      "start": 11.65,
+      "end": 16.41,
+      "text": "Our audience will be most interested in learning about a career in the foreign service.",
+      "zh": "我们的听众会对了解外交部门职业非常感兴趣。",
+      "phrase": "foreign service",
+      "meaning": "外交部门；驻外事务",
+      "grammar": "will be interested in learning about 后接话题内容，most 强调感兴趣的程度。",
+      "listening": "抓住 foreign service，为后面询问职业路径定位。"
+    },
+    {
+      "index": 4,
+      "start": 17.05,
+      "end": 25.63,
+      "text": "However, before we talk about that, I'd like to ask you about the current developments hitting the news today regarding the Republic of Winopia.",
+      "zh": "不过，在谈那个话题之前，我想先问问你今天新闻里有关温诺皮亚共和国的当前局势。",
+      "phrase": "current developments",
+      "meaning": "当前事态发展",
+      "grammar": "before 引导时间状语，说明先谈新闻；regarding 引出所涉及的国家。",
+      "listening": "听到 However 和 before that，留意 ask about 后谈到的是 Winopia 而非原来的职业话题。"
+    },
+    {
+      "index": 5,
+      "start": 26.35,
+      "end": 27.49,
+      "text": "What can you tell us?",
+      "zh": "你能给我们透露些什么？",
+      "phrase": "tell us",
+      "meaning": "告诉我们；向……介绍",
+      "grammar": "what 作 tell 的宾语，构成特殊疑问句。",
+      "listening": "跟住 what can you tell us，确认主持人在询问最新消息。"
+    },
+    {
+      "index": 6,
+      "start": 28.09,
+      "end": 31.61,
+      "text": "I'm afraid I don't know much beyond what we've all seen on the news.",
+      "zh": "恐怕除了大家在新闻上看到的，我了解得不多。",
+      "phrase": "beyond",
+      "meaning": "超出；除了",
+      "grammar": "I'm afraid 用于礼貌地给出否定回答，beyond 后接名词性从句表示信息范围。",
+      "listening": "听 don't know much beyond，确认他掌握的信息有限。"
+    },
+    {
+      "index": 7,
+      "start": 31.93,
+      "end": 43.91,
+      "text": "It looks like the government of Winopia seems to be undergoing some sort of crisis of legitimacy, and an interim administration has been transitionally established until a head of state is agreed on.",
+      "zh": "看起来温诺皮亚政府似乎正在经历某种合法性危机，并且已经临时成立了一个过渡政府，直到国家元首人选达成一致。",
+      "phrase": "crisis of legitimacy",
+      "meaning": "合法性危机",
+      "grammar": "It looks like 后接完整句表推测；seems to be undergoing 进一步减弱确定性；and 并列危机与临时政府两个情况，until 说明临时政府存续的时间条件。",
+      "listening": "听 undergoing 后面的 crisis of legitimacy；再抓 interim administration 直到 head of state。"
+    },
+    {
+      "index": 8,
+      "start": 44.25,
+      "end": 53.89,
+      "text": "But my career work has mostly focused around the continental spheres of Europe and the Americas, and thus I've never been involved with Winopian relations.",
+      "zh": "但我的职业工作主要集中在欧洲和美洲大陆范围，因此我从未参与过与温诺皮亚的关系事务。",
+      "phrase": "be involved with",
+      "meaning": "参与；与……有关",
+      "grammar": "But 表示转折；and thus 引出结果；现在完成时表示从过去到现在一直如此。",
+      "listening": "听到 But 后转折；抓住 Europe and the Americas 和 never been involved，解释为何他不熟此事。"
+    },
+    {
+      "index": 9,
+      "start": 54.57,
+      "end": 60.19,
+      "text": "It's for this reason that I don't know anything on this matter beyond what we can all read in the newspapers.",
+      "zh": "正是因为这个原因，我对这件事的了解不会超出我们都能在报纸上读到的内容。",
+      "phrase": "for this reason",
+      "meaning": "正因为如此",
+      "grammar": "It's... that... 是强调句型，强调原因；beyond 再次限制知悉范围。",
+      "listening": "听 for this reason 后面的否定表达，确认他所知仅限于公开报道。"
+    },
+    {
+      "index": 10,
+      "start": 60.71,
+      "end": 61.51,
+      "text": "Oh, I see.",
+      "zh": "哦，我明白了。",
+      "phrase": "I see",
+      "meaning": "我明白了",
+      "grammar": "I see 是回应性固定表达，表示说话人理解对方的意思。",
+      "listening": "听到 I see，确认主持人接受嘉宾的解释。"
+    },
+    {
+      "index": 11,
+      "start": 62.11,
+      "end": 74.21,
+      "text": "Nevertheless, be rest assured that our expert envoys at our consulate there will be closely monitoring the situation, and I expect our bilateral relations with that country will not be affected.",
+      "zh": "不过请放心，我们在当地领事馆的专业使节会密切监测局势，我也预计我们与该国的双边关系不会受到影响。",
+      "phrase": "rest assured",
+      "meaning": "放心；安心",
+      "grammar": "Nevertheless 转折；rest assured 后接 that 从句表示保证内容；and 并列专家监测和双边关系预期，will 强调未来动作。",
+      "listening": "听 rest assured 后的 monitoring 和 will not be affected，区分事实与预期。"
+    },
+    {
+      "index": 12,
+      "start": 74.85,
+      "end": 78.09,
+      "text": "So how does one get a career in foreign relations?",
+      "zh": "那么一个人怎样才能进入外交关系领域工作？",
+      "phrase": "foreign relations",
+      "meaning": "外交关系；对外事务",
+      "grammar": "how 引导方式问句，one 泛指任何一个人。",
+      "listening": "听 how does one get a career，转入求问职业路径。"
+    },
+    {
+      "index": 13,
+      "start": 78.83,
+      "end": 81.11,
+      "text": "There are many different paths one can take.",
+      "zh": "可以走的路有很多。",
+      "phrase": "many different paths",
+      "meaning": "多种不同途径",
+      "grammar": "there are 句型，one can take 是省略关系词的定语从句，修饰 paths。",
+      "listening": "听 many different paths，对应入行途径的多样性。"
+    },
+    {
+      "index": 14,
+      "start": 81.43,
+      "end": 83.39,
+      "text": "All diplomats have their own story.",
+      "zh": "每位外交官都有自己的故事。",
+      "phrase": "own story",
+      "meaning": "个人独特的经历",
+      "grammar": "all 加复数表示全体，their own 强调每个人的经历各不相同。",
+      "listening": "听 All diplomats 和 own story，区分总体情况与个人经历。"
+    },
+    {
+      "index": 15,
+      "start": 83.69,
+      "end": 90.05,
+      "text": "But in my case, I got a degree in electrical engineering followed by six years' service in the air force.",
+      "zh": "但就我而言，我先拿到了电气工程学位，随后在空军服役六年。",
+      "phrase": "in my case",
+      "meaning": "就我个人来说",
+      "grammar": "in my case 引出个人经历；followed by 表示时间上的先后顺序。",
+      "listening": "听 But in my case 后，记下 electrical engineering 和 air force 的顺序。"
+    },
+    {
+      "index": 16,
+      "start": 90.67,
+      "end": 98.45,
+      "text": "Then I went to law school, and upon obtaining a degree in international law, I joined the diplomatic corps where I have been for 22 years.",
+      "zh": "然后我进入法学院，拿到国际法学位后加入了外交使团，至今已在那里工作 22 年。",
+      "phrase": "diplomatic corps",
+      "meaning": "外交使团；外交队伍",
+      "grammar": "then 表示顺序；upon obtaining 表示“一获得……就……”；where I have been for 22 years 是定语从句，说明在外交使团的持续年限。",
+      "listening": "听 law school 和 international law；最后抓住 diplomatic corps 和 22 years。"
+    },
+    {
+      "index": 17,
+      "start": 99.03,
+      "end": 102.95,
+      "text": "What would you say are the key skills one needs for the job?",
+      "zh": "你会说从事这份工作需要哪些关键技能？",
+      "phrase": "key skills",
+      "meaning": "关键技能",
+      "grammar": "What would you say 引出看法；key skills 作表语；one needs for the job 是定语从句。",
+      "listening": "听 key skills 和 for the job，转入技能话题。"
+    },
+    {
+      "index": 18,
+      "start": 103.43,
+      "end": 104.43,
+      "text": "There are so many.",
+      "zh": "有很多。",
+      "phrase": "so many",
+      "meaning": "非常多",
+      "grammar": "there are 句型，后面省略了 skills，指前面提到的 key skills。",
+      "listening": "听到 so many，确认技能并不单一。"
+    },
+    {
+      "index": 19,
+      "start": 104.97,
+      "end": 107.75,
+      "text": "Being a hard worker and a good student is important.",
+      "zh": "做一个勤奋的人和好学生很重要。",
+      "phrase": "hard worker",
+      "meaning": "努力工作的人",
+      "grammar": "动名词短语 Being a hard worker and a good student 作主语，谓语用单数 is。",
+      "listening": "听 Being a hard worker 和 good student 两项品质。"
+    },
+    {
+      "index": 20,
+      "start": 107.99,
+      "end": 108.63,
+      "text": "You never stop learning.",
+      "zh": "你永远不会停止学习。",
+      "phrase": "never stop",
+      "meaning": "永不停止",
+      "grammar": "you 泛指外交官或从事该职业的人，never 否定学习停止。",
+      "listening": "听 never stop learning，强化持续学习的重要性。"
+    },
+    {
+      "index": 21,
+      "start": 109.59,
+      "end": 114.03,
+      "text": "In addition, a diplomat needs to be very articulate in their discourse and rhetoric.",
+      "zh": "此外，外交官在话语和表达上需要非常清晰有力。",
+      "phrase": "articulate",
+      "meaning": "表达清晰、能言善道的",
+      "grammar": "In addition 表递进；a diplomat 泛指外交官；in 后面的 discourse and rhetoric 说明表达方面。",
+      "listening": "听 In addition 后 a diplomat needs to be 和 articulate，记录具体技能。"
+    },
+    {
+      "index": 22,
+      "start": 114.55,
+      "end": 120.21,
+      "text": "Whether it is defusing attention or enacting policy, people and communication skills are vital.",
+      "zh": "无论是化解关注还是实施政策，人际和沟通技能都至关重要。",
+      "phrase": "people and communication skills",
+      "meaning": "人际和沟通技能",
+      "grammar": "Whether... or... 引出两种情形；people and communication skills 是主句主语，are vital 说明其重要性。",
+      "listening": "听 Whether... or... 后，重点落在 people and communication skills are vital。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 1,
+      "prompt": "What do we learn about the man from the conversation?",
+      "answer": "A",
+      "listen": "留心主持人介绍嘉宾时用的头衔和评价；采访中说到的地点、学历要另记。",
+      "evidence": [
+        16
+      ],
+      "clip": [
+        1.1,
+        98.45
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "He has distinguished himself in foreign service.",
+          "zh": "他在外交工作中表现出色。",
+          "reason": "开场用 experienced 和 distinguished 评价他的外交生涯；后面又提到他加入外交队伍并已工作 22 年。",
+          "tag": "原文概括",
+          "refs": [
+            0,
+            16
+          ]
+        },
+        {
+          "key": "B",
+          "text": "He is his country's ambassador to Winopia.",
+          "zh": "他是本国驻温诺皮亚大使。",
+          "reason": "他说自己的工作集中在欧洲和美洲，从未参与过对温诺皮亚的外交事务，因此不可能是驻温诺皮亚大使。",
+          "tag": "原文相反",
+          "refs": [
+            8
+          ]
+        },
+        {
+          "key": "C",
+          "text": "He is currently an electrical engineer.",
+          "zh": "他目前是一名电气工程师。",
+          "reason": "电气工程只是他早年所学阶段，之后他先后从军、学法律并加入外交队伍。",
+          "tag": "时态混淆",
+          "refs": [
+            15,
+            16
+          ]
+        },
+        {
+          "key": "D",
+          "text": "He craves attention from the media.",
+          "zh": "他渴望获得媒体关注。",
+          "reason": "原文只说明他是访谈嘉宾，没有提到他想博取关注。",
+          "tag": "无中生有",
+          "refs": []
+        }
+      ],
+      "promptZh": "从对话中我们了解到有关这位男士的什么信息？",
+      "marks": [
+        {
+          "index": 0,
+          "role": "support",
+          "option": "A",
+          "quote": "most experienced and distinguished career diplomats",
+          "reason": "开场评价直接说明其外交生涯的资历与卓越。"
+        },
+        {
+          "index": 16,
+          "role": "answer",
+          "option": "A",
+          "quote": "diplomatic corps",
+          "reason": "外交使团即 foreign service；工作 22 年进一步说明其在对外事务领域长期任职。"
+        },
+        {
+          "index": 8,
+          "role": "trap",
+          "option": "B",
+          "quote": "never been involved with Winopian relations",
+          "reason": "明确排除其与 Winopia 的外交工作关联。"
+        },
+        {
+          "index": 15,
+          "role": "trap",
+          "option": "C",
+          "quote": "electrical engineering",
+          "reason": "只是他早期所学阶段，后续已转入法律和外交。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问从对话里能了解到这位男嘉宾的哪些情况，范围较宽。先抓住开头的 experienced and distinguished career diplomats，可以知道他是一位资深外交官。中间他表示自己从未参与 Winopian relations，所以不能选 B；他早期学过 electrical engineering，但不是现任职业，不能选 C。后面提到加入 diplomatic corps 并工作 22 年，进一步对应 A 的外交服务经历。",
+          "refs": [
+            0,
+            8,
+            15,
+            16
+          ]
+        }
+      ],
+      "strategy": "题干问对男士的了解，需要综合开场介绍和他的自述。开头称他是最有经验、最杰出的职业外交官之一；后来他提到加入外交队伍并在其中工作 22 年。B 的 Winopia 被明确排除，C 的电气工程师只是过去阶段，D 的媒体关注没有依据。",
+      "pairs": [
+        {
+          "phrase": "distinguished career diplomats",
+          "equivalent": "distinguished himself in foreign service",
+          "note": "开场评价对应 A 项的外交工作出色，措辞从名词转为动词表达。",
+          "index": 0
+        },
+        {
+          "phrase": "diplomatic corps",
+          "equivalent": "foreign service",
+          "note": "外交使团即外交服务领域，对应 A 项的 foreign service。",
+          "index": 16
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "prompt": "What does the man say the government of Winopia is probably undergoing?",
+      "answer": "D",
+      "listen": "四项都是政局变化。听 undergo 后面的具体名词，另记临时政府是在什么情况下成立的。",
+      "evidence": [
+        7
+      ],
+      "clip": [
+        28.02,
+        43.93
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "A government reshuffle.",
+          "zh": "政府改组",
+          "reason": "临时政府的成立容易让人联想到改组，但他说的危机针对执政正当性，而非人员调整。",
+          "tag": "概念混淆",
+          "refs": [
+            7
+          ]
+        },
+        {
+          "key": "B",
+          "text": "A fundamental reform.",
+          "zh": "根本性改革",
+          "reason": "原文没有提到改革的措施或深度。",
+          "tag": "无中生有",
+          "refs": [
+            7
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Some sort of political reorientation.",
+          "zh": "某种政治方向调整",
+          "reason": "他说的是合法性危机，没有说政治路线发生转向。",
+          "tag": "偷换概念",
+          "refs": [
+            7
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Some sort of crisis of legitimacy.",
+          "zh": "某种合法性危机",
+          "reason": "crisis of legitimacy 就是对政府执政正当性的质疑，与原文直接对应。",
+          "tag": "原词复现",
+          "refs": [
+            7
+          ]
+        }
+      ],
+      "promptZh": "这位男士说温诺皮亚政府可能正在经历什么？",
+      "marks": [
+        {
+          "index": 7,
+          "role": "answer",
+          "option": "D",
+          "quote": "crisis of legitimacy",
+          "reason": "直接对应 D 项核心名词。"
+        },
+        {
+          "index": 7,
+          "role": "trap",
+          "option": "A",
+          "quote": "interim administration",
+          "reason": "临时政府是危机后的安排，不等于政府改组。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问温诺皮亚政府可能正在经历什么。听到 government of Winopia 后，重点抓 undergoing 的宾语。嘉宾用 looks like 和 seems to be 表达不确定，后接 some sort of crisis of legitimacy，与 D 重合。interim administration 是后面补充的情况，容易被理解成 reshuffle，但原文说的是合法性危机。",
+          "refs": [
+            7
+          ]
+        }
+      ],
+      "strategy": "题干定位 Winopia government 和 probably。在嘉宾回答中，looks like、seems to be undergoing 直接引出 crisis of legitimacy。其他项虽然都像政局描述，但原文没有提到 reshuffle、reform 或 reorientation。",
+      "pairs": [
+        {
+          "phrase": "seems to be undergoing",
+          "equivalent": "is probably undergoing",
+          "note": "seems to be 表达推测，与题干 probably 对应。",
+          "index": 7
+        },
+        {
+          "phrase": "crisis of legitimacy",
+          "equivalent": "Some sort of crisis of legitimacy",
+          "note": "核心名词原词复现，直接对应 D。",
+          "index": 7
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "prompt": "According to the man, how does one get a career in foreign relations?",
+      "answer": "C",
+      "listen": "注意说话人何时概括所有外交官，何时转为讲自己的求学经历。",
+      "evidence": [
+        13
+      ],
+      "clip": [
+        74.78,
+        83.41
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "All diplomats have more or less similar stories to tell.",
+          "zh": "所有外交官的经历大体相似。",
+          "reason": "他说每个外交官都有自己的故事，强调差异而非相似。",
+          "tag": "原文相反",
+          "refs": [
+            14
+          ]
+        },
+        {
+          "key": "B",
+          "text": "It is a prerequisite to get some practice in diplomacy.",
+          "zh": "必须先有外交实践。",
+          "reason": "他描述了自己的入行过程，没有设定必须先有外交实践经验。",
+          "tag": "无中生有",
+          "refs": []
+        },
+        {
+          "key": "C",
+          "text": "Different people can take different paths.",
+          "zh": "不同的人可以走不同的路。",
+          "reason": "many different paths 正好对应不同人可以走不同的路。",
+          "tag": "同义转述",
+          "refs": [
+            13,
+            14
+          ]
+        },
+        {
+          "key": "D",
+          "text": "It is a must to first obtain a law degree.",
+          "zh": "必须先获得法律学位。",
+          "reason": "国际法学位只是他的个人经历，不能推出所有人都得先学法律。",
+          "tag": "个人经历扩大化",
+          "refs": [
+            16
+          ]
+        }
+      ],
+      "promptZh": "根据这位男士的说法，一个人怎样才能进入外交关系领域工作？",
+      "marks": [
+        {
+          "index": 13,
+          "role": "answer",
+          "option": "C",
+          "quote": "many different paths",
+          "reason": "直接对应入行途径多样。"
+        },
+        {
+          "index": 14,
+          "role": "support",
+          "option": "C",
+          "quote": "All diplomats have their own story",
+          "reason": "强调每位外交官的经历各不相同。"
+        },
+        {
+          "index": 16,
+          "role": "trap",
+          "option": "D",
+          "quote": "degree in international law",
+          "reason": "这只是个人经历的一部分，不能推广为所有人的前提。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问按照男士的说法，怎样进入外交关系领域。听到 foreign relations 后的回答要抓总起句：There are many different paths one can take，直接对应 C。紧接着 All diplomats have their own story 也是在强调路径不同。后面 electrical engineering、law school 都只是男士自己的故事，不能当成统一要求。",
+          "refs": [
+            13,
+            14,
+            15,
+            16
+          ]
+        }
+      ],
+      "strategy": "题干问外交关系的入行途径，对应主持人问 how does one get a career 后的第一句。男士先给总体回答：There are many different paths one can take。后面 All diplomats have their own story 进一步强调个体差异；他的个人经历只是举例，不能作为所有人的前提。",
+      "pairs": [
+        {
+          "phrase": "different paths",
+          "equivalent": "different paths",
+          "note": "多种路径对应 C 项 different paths。",
+          "index": 13
+        },
+        {
+          "phrase": "one can take",
+          "equivalent": "people can take",
+          "note": "泛指的 one 与 C 项的 people 同义。",
+          "index": 13
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "prompt": "What do the speakers mainly discuss by the end of the conversation?",
+      "answer": "A",
+      "listen": "看清 A 的范围包含 C。留意后半段是否持续围绕一种本领，还是接连列出几种。",
+      "evidence": [
+        21
+      ],
+      "clip": [
+        90.6,
+        114.03
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Key skills required of a diplomat.",
+          "zh": "外交官所需的关键技能",
+          "reason": "收尾部分先谈勤奋和持续学习，再谈表达及人际沟通，A 能概括整段。",
+          "tag": "范围概括",
+          "refs": [
+            19,
+            20,
+            21,
+            22
+          ]
+        },
+        {
+          "key": "B",
+          "text": "The making of an expert diplomat.",
+          "zh": "专家型外交官的成长过程",
+          "reason": "此前确实讲了入行经历，但结尾已经转到任职所需技能。",
+          "tag": "话题错位",
+          "refs": [
+            15,
+            16
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Diplomatic discourse and rhetoric.",
+          "zh": "外交辞令与表达",
+          "reason": "discourse 和 rhetoric 都出现，但只覆盖表达能力这一项。",
+          "tag": "以偏概全",
+          "refs": [
+            21
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Contributions by diplomatic envoys.",
+          "zh": "外交使节的贡献",
+          "reason": "领事馆使节监测局势出现在较早的新闻话题中，与结尾的技能讨论无关。",
+          "tag": "话题错位",
+          "refs": [
+            11
+          ]
+        }
+      ],
+      "promptZh": "对话结尾两位说话者主要讨论了什么？",
+      "marks": [
+        {
+          "index": 21,
+          "role": "answer",
+          "option": "A",
+          "quote": "a diplomat needs to be very articulate",
+          "reason": "对应外交官所需的关键技能之一。"
+        },
+        {
+          "index": 19,
+          "role": "support",
+          "option": "A",
+          "quote": "Being a hard worker and a good student is important",
+          "reason": "勤奋和善于学习属于关键技能。"
+        },
+        {
+          "index": 20,
+          "role": "support",
+          "option": "A",
+          "quote": "You never stop learning",
+          "reason": "持续学习也是所需素养。"
+        },
+        {
+          "index": 22,
+          "role": "support",
+          "option": "A",
+          "quote": "people and communication skills are vital",
+          "reason": "人际和沟通技能是结尾概括的关键技能。"
+        },
+        {
+          "index": 21,
+          "role": "trap",
+          "option": "C",
+          "quote": "discourse and rhetoric",
+          "reason": "只截取表达一项，不能覆盖后半段全部技能。"
+        },
+        {
+          "index": 11,
+          "role": "trap",
+          "option": "D",
+          "quote": "expert envoys at our consulate there",
+          "reason": "这是早前 Winopia 话题中的使节，不属于结尾技能讨论。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问对话结尾主要在谈什么。结尾主持人问到 key skills，之后男士没有只给一个答案：先讲 hard worker 和 good student，再说 never stop learning，接着点出 articulate in discourse and rhetoric，最后落到 people and communication skills。这一串并列内容都围绕外交官所需技能展开，选 A。C 虽然提到 discourse and rhetoric，但只截取其中一项；B 的入行经历和 D 的使节监测都发生在更早的话题里。",
+          "refs": [
+            17,
+            19,
+            20,
+            21,
+            22
+          ]
+        }
+      ],
+      "strategy": "题干问结尾的主要话题。结尾主持人问 key skills，接下来男士列举了勤奋、持续学习、表达清晰以及人际沟通；A 能概括这些并列技能。C 的 discourse and rhetoric 只涵盖表达能力，B 指向更早的入行经历，D 是新闻部分的领事工作。",
+      "pairs": [
+        {
+          "phrase": "a diplomat needs to be",
+          "equivalent": "required of a diplomat",
+          "note": "需要具备某种能力，与 required 形成同义转述，指向关键技能。",
+          "index": 21
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "这段对话是一档访谈。主持人先介绍资深外交官布莱克威尔勋爵，随后从新闻中的温诺皮亚局势切入，询问他的看法。嘉宾坦言了解有限，只说明该国政府似乎出现合法性危机，并强调自己以前的工作集中在欧洲和美洲。接着话题转入外交职业：如何入行、嘉宾本人从电气工程到空军、法学再到外交使团的经历，最后讨论外交官所需的勤奋、持续学习、表达和沟通等关键技能。",
+      "refs": [
+        0,
+        3,
+        4,
+        7,
+        8,
+        12,
+        13,
+        15,
+        16,
+        17,
+        19,
+        21,
+        22
+      ]
+    }
+  ]
+}

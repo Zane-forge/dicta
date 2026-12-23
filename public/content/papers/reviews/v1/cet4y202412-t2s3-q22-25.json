@@ -1,0 +1,644 @@
+{
+  "edition": "2024 年 12 月四级 · 第 2 套",
+  "sectionName": "Section C · Passage 3",
+  "titleEn": "Ohio Bill Requires Colleges to Send Information Packets",
+  "titleZh": "俄亥俄州要求高校发送信息包法案",
+  "summary": "俄亥俄州一项新法案要求州立公立高校向准学生发送信息包，内容涵盖费用、奖助学金、还贷额和预期薪资。提案人马修斯认为这能帮助学生把技能和梦想与学校匹配，并希望私立院校跟进。俄亥俄州高校已有竞争力；许多高校目前在网上提供类似信息，但学生需自行查找。",
+  "structure": [
+    {
+      "label": "法案要求",
+      "detail": "公立高校需向准学生发送信息包及内容",
+      "start": 27,
+      "end": 29
+    },
+    {
+      "label": "提案人观点",
+      "detail": "信息包能帮学生匹配技能与梦想",
+      "start": 30,
+      "end": 32
+    },
+    {
+      "label": "权限与期待",
+      "detail": "州只监管公立院校，希望私立跟进；提升竞争力",
+      "start": 33,
+      "end": 35
+    },
+    {
+      "label": "现有竞争力",
+      "detail": "州吸引的本科生多于外流学生",
+      "start": 36,
+      "end": 37
+    },
+    {
+      "label": "现状与不足",
+      "detail": "许多高校网站已有类似信息，但学生需自行查找",
+      "start": 38,
+      "end": 41
+    }
+  ],
+  "difficulty": "本篇细节多且易混：开头法案要求 sending a packet，后文又提到网上信息需要 search，两个动作容易弄反；only 限定的范围是公立院校，听到 private institutions 后需区分是 hopes 还是强制；结尾 But 转折后的 need to search 才是网站信息的问题。",
+  "id": "cet4y202412-t2s3-q22-25",
+  "groupId": "cet4y202412-t2-p3-q16-25",
+  "section": "t2s3",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/cet4-2024-12-2.json",
+  "title": "Passage 3 · Questions 22–25",
+  "audio": "cet4y202412/audio/cet4y202412-t2-p3.mp3",
+  "passageAudio": {
+    "start": 366.14,
+    "end": 568.52
+  },
+  "sentences": [
+    {
+      "index": 27,
+      "start": 366.89,
+      "end": 376.65,
+      "text": "A new bill in the Ohio legislature would require state public colleges and universities to send prospective students a packet of information.",
+      "zh": "俄亥俄州议会提出的一项新法案将要求州立公立高校向准学生发送一份信息资料包。",
+      "phrase": "prospective students",
+      "meaning": "潜在学生，未来可能入学的学生",
+      "grammar": "主语 A new bill，谓语 would require，宾语 state public colleges and universities to send prospective students a packet of information。动词不定式作宾语补足语。",
+      "listening": "先抓住 A new bill 和 would require，确认被要求的是 send prospective students a packet of information。注意 packet。"
+    },
+    {
+      "index": 28,
+      "start": 377.43,
+      "end": 381.81,
+      "text": "This would include costs of college, grants and scholarships.",
+      "zh": "这些信息将包括大学费用、助学金和奖学金。",
+      "phrase": "grants and scholarships",
+      "meaning": "助学金和奖学金",
+      "grammar": "This 指上一句的信息包。would include 列举三项。",
+      "listening": "听到 This would include 后，逐项抓 costs of college、grants、scholarships。"
+    },
+    {
+      "index": 29,
+      "start": 382.61,
+      "end": 388.97,
+      "text": "It would also include expected monthly loan payments and projected salary after college.",
+      "zh": "这些信息还将包括预期每月还贷额和毕业后的预期薪资。",
+      "phrase": "projected salary",
+      "meaning": "预期的薪资",
+      "grammar": "also include 接着列举。expected monthly loan payments 和 projected salary after college 是并列宾语。",
+      "listening": "听到 also include 后，记下 loan payments 和 salary after college。"
+    },
+    {
+      "index": 30,
+      "start": 390.43,
+      "end": 395.67,
+      "text": "State Representative Adam Mathews is one of the two legislators who proposed the bill.",
+      "zh": "州众议员亚当·马修斯是提出该法案的两名议员之一。",
+      "phrase": "State Representative",
+      "meaning": "州众议员",
+      "grammar": "who proposed the bill 是定语从句修饰 legislators。one of the two legislators 表示两个提案人之一。",
+      "listening": "抓住人名 Adam Mathews 和 one of the two legislators，记住他的身份。"
+    },
+    {
+      "index": 31,
+      "start": 396.89,
+      "end": 402.79,
+      "text": "He said it would give prospective students more information about what to expect once they graduate.",
+      "zh": "他说，该法案将使准学生在毕业后对前景有更多了解。",
+      "phrase": "what to expect",
+      "meaning": "预期会发生的事情",
+      "grammar": "said 后接宾语从句，it 指法案。what to expect once they graduate 作 about 的宾语。",
+      "listening": "听到 more information 后，抓 what to expect 和 graduate。"
+    },
+    {
+      "index": 32,
+      "start": 403.93,
+      "end": 413.23,
+      "text": "\"Putting that information in front of them will give them the best opportunity to match their skills and their dreams to what our schools can provide,\" said Mathews.",
+      "zh": "马修斯说：“将这些信息摆在他们面前，将给他们最好的机会，让自己的技能和梦想与学校所能提供的相匹配。”",
+      "phrase": "match their skills and their dreams to",
+      "meaning": "将技能与梦想和……相匹配",
+      "grammar": "动名词短语 Putting... 作主语，will give 谓语。match A to B 结构。",
+      "listening": "听清主语 Putting that information in front of them 和 will give them the best opportunity。注意 match A to B。"
+    },
+    {
+      "index": 33,
+      "start": 414.99,
+      "end": 427.41,
+      "text": "He notes that the state can only regulate public institutions in this way, but he hopes private institutions in Ohio follow the lead of the state and post similar information.",
+      "zh": "他指出，州政府只能以这种方式监管公立院校，但他希望俄亥俄州的私立院校能效仿州政府，发布类似的信息。",
+      "phrase": "follow the lead of",
+      "meaning": "效仿……的做法",
+      "grammar": "notes that 后接两个并列分句，but 转折。can only regulate 限定 public institutions；private institutions 后是希望。",
+      "listening": "先抓 only regulate public institutions，再听 but 后的 hopes private institutions follow the lead。"
+    },
+    {
+      "index": 34,
+      "start": 428.15,
+      "end": 434.85,
+      "text": "He believes giving out this information will help Ohio's colleges and universities to be more competitive.",
+      "zh": "他认为，发布这些信息将有助于俄亥俄州的高校更具竞争力。",
+      "phrase": "giving out this information",
+      "meaning": "发布这些信息",
+      "grammar": "believes 后接宾语从句，动名词短语作从句主语。help ... to be more competitive。",
+      "listening": "听到 He believes 后，抓 giving out this information 和 help ... more competitive。"
+    },
+    {
+      "index": 35,
+      "start": 435.73,
+      "end": 441.11,
+      "text": "The information will highlight what a great value they have for their very reasonable cost.",
+      "zh": "这些信息将突出它们以非常合理的费用提供的高价值。",
+      "phrase": "highlight what a great value",
+      "meaning": "突出有多么高的价值",
+      "grammar": "highlight 后接名词性从句。they 指 Ohio's colleges and universities。for their very reasonable cost 表示以合理成本。",
+      "listening": "听到 The information will highlight 后，抓 what a great value 和 very reasonable cost。"
+    },
+    {
+      "index": 36,
+      "start": 442.29,
+      "end": 444.97,
+      "text": "Ohio's schools are already competitive.",
+      "zh": "俄亥俄州的高校已经很有竞争力。",
+      "phrase": "already competitive",
+      "meaning": "已经具有竞争力",
+      "grammar": "简单主系表。already 强调现状。",
+      "listening": "抓住 already competitive，确认是现状描述。"
+    },
+    {
+      "index": 37,
+      "start": 445.73,
+      "end": 451.07,
+      "text": "The state attracts more undergraduate students than it sends to colleges out of state.",
+      "zh": "该州吸引的本科生数量超过其送往州外高校的数量。",
+      "phrase": "attracts more ... than it sends",
+      "meaning": "吸引来的多于送出的",
+      "grammar": "比较结构 more ... than ...。attracts more undergraduate students 与 sends to colleges out of state 比较。",
+      "listening": "听清比较双方：attracts more undergraduate students 和 sends out of state。注意流量方向。"
+    },
+    {
+      "index": 38,
+      "start": 452.29,
+      "end": 457.51,
+      "text": "Many colleges and universities currently provide similar information on their websites.",
+      "zh": "目前许多高校在其网站上提供类似信息。",
+      "phrase": "currently provide",
+      "meaning": "目前提供",
+      "grammar": "Many colleges and universities 是主语，currently provide 一般现在时。",
+      "listening": "听到 currently provide，记住这是现状。再听 on their websites。"
+    },
+    {
+      "index": 39,
+      "start": 458.35,
+      "end": 463.59,
+      "text": "This includes tuition, fees, graduation rates and more.",
+      "zh": "这包括学费、杂费、毕业率等。",
+      "phrase": "tuition, fees",
+      "meaning": "学费与杂费",
+      "grammar": "This 指代网站上的信息。includes 后列举例项。",
+      "listening": "听到 includes 后，逐项抓 tuition、fees、graduation rates。"
+    },
+    {
+      "index": 40,
+      "start": 464.19,
+      "end": 466.81,
+      "text": "But students need to search for the information.",
+      "zh": "但学生需要自己去查找这些信息。",
+      "phrase": "search for",
+      "meaning": "寻找，查找",
+      "grammar": "But 转折。need to 表示必须。search for 是固定搭配。",
+      "listening": "抓 But 转折和 need to search for。"
+    },
+    {
+      "index": 41,
+      "start": 467.35,
+      "end": 473.51,
+      "text": "This bill would require the universities and colleges to send a packet directly to students.",
+      "zh": "这项法案将要求高校直接把资料包发送给学生。",
+      "phrase": "directly to students",
+      "meaning": "直接发给学生",
+      "grammar": "This bill 指本段开头的新法案。would require 与第一句呼应。directly to students 强调直接送达。",
+      "listening": "听到 This bill 和 would require，再抓 send a packet directly to students，与开头呼应。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 22,
+      "prompt": "What would the new bill in the Ohio legislature require public colleges and universities to do?",
+      "answer": "A",
+      "listen": "先抓新法案要求谁向谁发送什么。",
+      "evidence": [
+        27
+      ],
+      "clip": [
+        366.82,
+        376.75
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Send would-be students a packet of information.",
+          "zh": "向准学生发送一份信息资料包。",
+          "reason": "原文开头 would require...send prospective students a packet of information，A 用 would-be 替换了 prospective，语序一致。",
+          "tag": "同义替换",
+          "refs": [
+            27
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Update regularly all information on their websites.",
+          "zh": "定期更新其网站上的所有信息。",
+          "reason": "原文提到 many colleges...currently provide similar information on their websites，但没提定期更新所有信息。",
+          "tag": "原文未提",
+          "refs": [
+            38
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Inform prospective students of their yearly enrollment.",
+          "zh": "告知未来学生其年度招生人数。",
+          "reason": "信息包内容为费用、奖助学金、还款额和薪资，没有提到年度招生人数。",
+          "tag": "内容遗漏",
+          "refs": [
+            28,
+            29
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Answer questions raised by applicants and their parents.",
+          "zh": "回答申请者及其家长提出的问题。",
+          "reason": "法案要求学校发送资料包，并非回答申请者及家长问题。",
+          "tag": "动作偷换",
+          "refs": [
+            27
+          ]
+        }
+      ],
+      "promptZh": "俄亥俄州议会的新法案将要求公立高校做什么？",
+      "marks": [
+        {
+          "index": 27,
+          "role": "answer",
+          "option": "A",
+          "quote": "send prospective students a packet of information",
+          "reason": "法案要求的核心动作，对应给准学生发信息包。"
+        },
+        {
+          "index": 38,
+          "role": "trap",
+          "option": "B",
+          "quote": "currently provide similar information on their websites",
+          "reason": "这是学校官网现状，不是法案要求的新动作。"
+        },
+        {
+          "index": 28,
+          "role": "trap",
+          "option": "C",
+          "quote": "grants and scholarships",
+          "reason": "信息包列出的内容与年度招生人数无关。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问新法案要求公立高校做什么。开头听到 A new bill 和 would require 后，重点抓不定式 to send。听到 send prospective students a packet of information，就对应 A 项的 would-be students 和 packet of information，选 A。B 说定期更新网站信息，原文只说目前提供类似信息，没有定期更新要求。C 的 enrollment 不在后面列举的费用和薪资里。D 的回答问题没有提到。",
+          "refs": [
+            27,
+            28,
+            29,
+            38
+          ]
+        }
+      ],
+      "strategy": "从题干问法案要求出发，可在开头抓 would require 后的动词原形；注意与后文网站已有信息区分。",
+      "pairs": [
+        {
+          "phrase": "send prospective students a packet of information",
+          "equivalent": "Send would-be students a packet of information",
+          "note": "prospective students 与 would-be students 同义替换，send a packet of information 原词复现。",
+          "index": 27
+        },
+        {
+          "phrase": "state public colleges and universities",
+          "equivalent": "public colleges and universities",
+          "note": "题干要求对象为公立高校，原文含 state，与题干一致。",
+          "index": 27
+        }
+      ]
+    },
+    {
+      "number": 23,
+      "prompt": "What can the state only do according to Adam Mathews?",
+      "answer": "D",
+      "listen": "听正文时先留意 only 限定哪类学校。",
+      "evidence": [
+        33
+      ],
+      "clip": [
+        403.86,
+        427.51
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Oversee private institutions directly.",
+          "zh": "直接监管私立院校。",
+          "reason": "原文说州只能监管公立院校，对私立只是 hopes 其跟进，并未直接监管。",
+          "tag": "过度引申",
+          "refs": [
+            33
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Follow other states' example.",
+          "zh": "效仿其他州的做法。",
+          "reason": "follow the lead of the state 指的是私立院校效仿州的做法，而不是州去效仿其他州。",
+          "tag": "主客体颠倒",
+          "refs": [
+            33
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Supervise all schools consistently.",
+          "zh": "一致地监督所有学校。",
+          "reason": "only regulate public institutions 限定的是公立院校，并非所有学校。",
+          "tag": "扩大范围",
+          "refs": [
+            33
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Regulate public institutions by law.",
+          "zh": "依法监管公立院校。",
+          "reason": "can only regulate public institutions 直接对应 D 的监管公立院校，by law 体现州立法权限。",
+          "tag": "同义改写",
+          "refs": [
+            33
+          ]
+        }
+      ],
+      "promptZh": "根据亚当·马修斯，州政府只能做什么？",
+      "marks": [
+        {
+          "index": 33,
+          "role": "answer",
+          "option": "D",
+          "quote": "can only regulate public institutions",
+          "reason": "直接限定州政府能做的是监管公立院校。"
+        },
+        {
+          "index": 33,
+          "role": "trap",
+          "option": "A",
+          "quote": "hopes private institutions",
+          "reason": "私立院校只是被希望跟进，不是被直接监管。"
+        },
+        {
+          "index": 33,
+          "role": "trap",
+          "option": "B",
+          "quote": "follow the lead of the state",
+          "reason": "跟进的应该是私立院校，不是州政府效仿其他州。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问 Mathews 说州政府只能做什么。听到 He notes 后，注意 only 后面的 regulate public institutions，这是州政府能做的范围，选 D。后面 but 转折，说州政府希望私立院校 follow the lead，说明私立院校只是被鼓励，不是被直接监管。B 说州政府效仿其他州，把 follow the lead 的主体弄反了。C 说所有学校，扩大了 only 限定的范围。",
+          "refs": [
+            33
+          ]
+        }
+      ],
+      "strategy": "关键词 only 限定了州政府权限范围。but 后面的 hopes 说明私立院校不在强制监管之列。",
+      "pairs": [
+        {
+          "phrase": "can only regulate public institutions",
+          "equivalent": "Regulate public institutions by law",
+          "note": "by law 对应 in this way，表达州政府依法监管。",
+          "index": 33
+        }
+      ]
+    },
+    {
+      "number": 24,
+      "prompt": "What do we learn about Ohio's schools from the passage?",
+      "answer": "B",
+      "listen": "听正文时先留意流入还是流出更多。",
+      "evidence": [
+        37
+      ],
+      "clip": [
+        435.66,
+        451.17
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "They are resourceful.",
+          "zh": "它们富有资源。",
+          "reason": "原文提到 great value 和 reasonable cost，但并未说 resourceful。",
+          "tag": "过度推断",
+          "refs": [
+            35
+          ]
+        },
+        {
+          "key": "B",
+          "text": "They are competitive.",
+          "zh": "它们竞争激烈。",
+          "reason": "原文已明确申明 schools are already competitive，且本州吸引的本科生多于外送生，B 正确。",
+          "tag": "原词复现",
+          "refs": [
+            36,
+            37
+          ]
+        },
+        {
+          "key": "C",
+          "text": "They provide the best opportunity to realize one's dream.",
+          "zh": "它们提供实现梦想的最佳机会。",
+          "reason": "the best opportunity 是信息包能提供的，并非学校本身。选项把信息包的作用安到学校上。",
+          "tag": "偷换主语",
+          "refs": [
+            32
+          ]
+        },
+        {
+          "key": "D",
+          "text": "They appeal most to students from other states in the U.S.",
+          "zh": "它们对来自美国其他州的学生最具吸引力。",
+          "reason": "原文只说本州吸引的本科生比外送多，未说对外州学生最具吸引力。",
+          "tag": "过度比较",
+          "refs": [
+            37
+          ]
+        }
+      ],
+      "promptZh": "关于俄亥俄州的高校，我们从文中了解到什么？",
+      "marks": [
+        {
+          "index": 37,
+          "role": "answer",
+          "option": "B",
+          "quote": "attracts more undergraduate students than it sends",
+          "reason": "流入多于流出，直接说明学校具有竞争力。"
+        },
+        {
+          "index": 36,
+          "role": "support",
+          "option": "B",
+          "quote": "already competitive",
+          "reason": "明确评价学校已经有竞争力。"
+        },
+        {
+          "index": 35,
+          "role": "trap",
+          "option": "A",
+          "quote": "what a great value they have for their very reasonable cost",
+          "reason": "说的是性价比高，不是 resourceful。"
+        },
+        {
+          "index": 32,
+          "role": "trap",
+          "option": "C",
+          "quote": "best opportunity to match their skills and their dreams to what our schools can provide",
+          "reason": "最好的机会来自信息未提供，不是学校本身。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问俄亥俄州高校的情况。听到 Ohio's schools are already competitive，已经点明有竞争力，再听到 The state attracts more undergraduate students than it sends to colleges out of state，通过流入多于流出进一步支撑这一评价，选 B。C 把信息包带来的 best opportunity 安到了学校身上。D 只说了对外州学生吸引力最强，但原文只说净流入，没有给出吸引力最高。A 的 resourceful 未提及。",
+          "refs": [
+            32,
+            35,
+            36,
+            37
+          ]
+        }
+      ],
+      "strategy": "答案由评价句和后续比较句构成。先抓 already competitive 的评价，再听流入和流出的数量对比。",
+      "pairs": [
+        {
+          "phrase": "already competitive",
+          "equivalent": "competitive",
+          "note": "省略程度副词，保留核心形容词。",
+          "index": 36
+        }
+      ]
+    },
+    {
+      "number": 25,
+      "prompt": "What is the problem with schools providing information on their websites?",
+      "answer": "C",
+      "listen": "听正文时先留意已有资料为什么仍不方便。",
+      "evidence": [
+        40
+      ],
+      "clip": [
+        445.66,
+        466.91
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Some students waste much time surfing the net.",
+          "zh": "一些学生在网上浏览浪费大量时间。",
+          "reason": "原文只说学生需要搜索信息，未说浪费时间。",
+          "tag": "过度推断",
+          "refs": [
+            40
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Students may need to visit too many websites.",
+          "zh": "学生可能需要访问过多网站。",
+          "reason": "原文未说学生需要访问很多网站；问题在于需要自行查找，而非网站数量。",
+          "tag": "无中生有",
+          "refs": [
+            38,
+            40
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Students have to search for the information.",
+          "zh": "学生必须搜索相关信息。",
+          "reason": "转折后直接说 need to search，与 C 同义。",
+          "tag": "原词复现",
+          "refs": [
+            40
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Some students may lack adequate access.",
+          "zh": "一些学生可能缺乏足够的访问途径。",
+          "reason": "原文未提到学生缺乏访问途径。",
+          "tag": "无中生有",
+          "refs": [
+            40
+          ]
+        }
+      ],
+      "promptZh": "学校在网站上提供信息有什么问题？",
+      "marks": [
+        {
+          "index": 40,
+          "role": "answer",
+          "option": "C",
+          "quote": "students need to search for the information",
+          "reason": "明确指出学生必须自己去查资料。"
+        },
+        {
+          "index": 38,
+          "role": "trap",
+          "option": "B",
+          "quote": "provide similar information on their websites",
+          "reason": "网站提供信息不是问题，问题在于需要自己去搜。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问网站提供信息的问题。前文说许多高校目前在网站上提供类似信息，包括学费、毕业率等，但 But 转折后说 students need to search for the information。转折后的 need to search 就是问题所在，选 C。A 说浪费时间，原文没有提到，B 说访问太多网站，D 说缺乏访问途径，都是添加了原文没有的信息。",
+          "refs": [
+            38,
+            39,
+            40
+          ]
+        }
+      ],
+      "strategy": "题干问的是什么问题，答案藏在 But 转折后的 need to search。前面 provide similar information 只是背景。",
+      "pairs": [
+        {
+          "phrase": "need to search for the information",
+          "equivalent": "have to search for the information",
+          "note": "need to 与 have to 同义，后接相同动作。",
+          "index": 40
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "这篇短文讲的是俄亥俄州一项新法案。法案要求州立公立高校直接向准学生发送信息包，里面包括大学费用、奖助学金、毕业后月供和预期薪资。提案人马修斯认为，把这些信息摆到学生面前，能帮助他们把自己的技能和梦想与学校能提供的相匹配。州政府只能强制公立院校这么做，私立院校只是被希望跟进。短文后半段说俄亥俄州高校已经很有竞争力，吸引的本州学生多于外送的学生。很多高校在网站上也有类似信息，但学生得自己去查，这项法案就是为了把信息直接送到学生手里。",
+      "refs": [
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        36,
+        37,
+        38,
+        40,
+        41
+      ]
+    }
+  ]
+}

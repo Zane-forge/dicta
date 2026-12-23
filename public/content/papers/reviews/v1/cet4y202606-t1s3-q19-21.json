@@ -1,0 +1,548 @@
+{
+  "edition": "2026 年 6 月四级 · 第 1 套",
+  "sectionName": "Section C · Passage 2",
+  "titleEn": "Microplastics in Americans' Diet and Air",
+  "titleZh": "美国人饮食与空气中的微塑料",
+  "summary": "短文指出美国人每年通过饮食和呼吸摄入大量微塑料，实际数量可能因数据不全而更高。微塑料主要来自大块塑料碎裂，经空气、动物和食物进入人体。数据显示空气、瓶装水和海鲜是最大来源，但现有食物数据仅覆盖约15%的饮食，其余85%含多少塑料尚不清楚。",
+  "structure": [
+    {
+      "label": "塑料进入人体",
+      "detail": "从用途广泛到进入环境、食物和空气",
+      "start": 17,
+      "end": 19
+    },
+    {
+      "label": "摄入量估计",
+      "detail": "每年摄入颗粒数量及数据局限",
+      "start": 20,
+      "end": 21
+    },
+    {
+      "label": "进入途径",
+      "detail": "塑料碎裂并经动物、空气和食物传递",
+      "start": 22,
+      "end": 26
+    },
+    {
+      "label": "来源排序与未知部分",
+      "detail": "最大来源、保守估计及未覆盖的饮食",
+      "start": 27,
+      "end": 31
+    }
+  ],
+  "difficulty": "数字和来源名称较多，容易把瓶装水和自来水、最大来源和较少来源混在一起。听时要跟随句子中的比较词，如 biggest、less、minimal，并区分已经知道的数据和 still unknown 的部分。",
+  "id": "cet4y202606-t1s3-q19-21",
+  "groupId": "cet4y202606-t1-p3-q16-25",
+  "section": "t1s3",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/cet4-2026-06-1.json",
+  "title": "Passage 2 · Questions 19–21",
+  "audio": "cet4y202606/audio/cet4y202606-t1-p3.mp3",
+  "passageAudio": {
+    "start": 180.04,
+    "end": 355.84
+  },
+  "sentences": [
+    {
+      "index": 17,
+      "start": 180.8,
+      "end": 186.9,
+      "text": "Plastics have for years been used to make nearly everything that surrounds us.",
+      "zh": "多年来，塑料一直被用来制造我们周围几乎所有的东西。",
+      "phrase": "for years",
+      "meaning": "多年来",
+      "grammar": "现在完成时 have been used 表示从过去持续到现在；to make 是目的状语；that surrounds us 是定语从句修饰 everything。",
+      "listening": "先抓住 plastics 和 used，再听 to make nearly everything，确认塑料的广泛用途。"
+    },
+    {
+      "index": 18,
+      "start": 189.54,
+      "end": 196.14,
+      "text": "But along the way, they escaped the confines of packaging and objects and settled in the environment, the food we eat and the air we breathe.",
+      "zh": "但在此过程中，它们突破了包装和物品的限制，进入环境、我们吃的食物和呼吸的空气。",
+      "phrase": "settled in",
+      "meaning": "进入并留存",
+      "grammar": "they 指 plastics；escaped 和 settled 是并列谓语，along the way 是时间状语，后面的 the food we eat and the air we breathe 是并列宾语，说明塑料的去向。",
+      "listening": "听到 But 后注意塑料去向，尤其 environment、food、air 三个并列地点。"
+    },
+    {
+      "index": 19,
+      "start": 197.0,
+      "end": 200.7,
+      "text": "Americans are consuming and breathing in a lot of plastic.",
+      "zh": "美国人正在吃进和吸入大量塑料。",
+      "phrase": "breathing in",
+      "meaning": "吸入",
+      "grammar": "are consuming and breathing in 是现在进行时，说明美国人正在摄入塑料；a lot of 表示量大。",
+      "listening": "抓住 Americans 后的两个动作 consuming 和 breathing in，确认摄入途径。"
+    },
+    {
+      "index": 20,
+      "start": 201.46,
+      "end": 211.1,
+      "text": "Based on available data, Americans take in an estimated 74,000 to 121,000 microplastic particles every year.",
+      "zh": "根据现有数据，美国人每年估计摄入74,000至121,000个微塑料颗粒。",
+      "phrase": "take in",
+      "meaning": "摄入",
+      "grammar": "Based on available data 是过去分词短语作状语；take in 表示摄入；estimated 修饰后面的数字范围；every year 是时间状语。",
+      "listening": "先听 Based on available data，再等数字区间，注意单位是 microplastic particles。"
+    },
+    {
+      "index": 21,
+      "start": 212.22,
+      "end": 221.48,
+      "text": "However, scientists believe the true number is probably much higher, because for some likely sources of microplastics, there were no strong data available.",
+      "zh": "然而，科学家认为真实数字可能要高得多，因为有些可能的微塑料来源缺乏可靠数据。",
+      "phrase": "no strong data available",
+      "meaning": "缺乏可靠数据",
+      "grammar": "scientists believe 后接宾语从句；because 引出原因状语从句，说明估计偏低的原因；much higher 是比较级。",
+      "listening": "听到 However 和 believe，注意转折：真实数字更高，原因是数据不足。"
+    },
+    {
+      "index": 22,
+      "start": 222.86,
+      "end": 226.38,
+      "text": "Microplastics get into food and air in several ways.",
+      "zh": "微塑料通过几种方式进入食物和空气。",
+      "phrase": "get into",
+      "meaning": "进入",
+      "grammar": "简单句，主语 microplastics，get into 是谓语，in several ways 是方式状语，为下文列举做铺垫。",
+      "listening": "抓住 in several ways，准备听下面具体途径。"
+    },
+    {
+      "index": 23,
+      "start": 227.12,
+      "end": 238.88,
+      "text": "Many start off as part of larger plastic objects, which over time fragment into smaller and smaller pieces until they become tiny: 5 millimeters or less in diameter.",
+      "zh": "许多微塑料起初是较大塑料物品的一部分，随着时间推移碎裂成越来越小的碎片，直到变成直径不超过5毫米的微小颗粒。",
+      "phrase": "start off as",
+      "meaning": "起初是",
+      "grammar": "which 引导非限制性定语从句修饰 larger plastic objects；over time 是时间状语；until they become tiny 是时间状语从句；冒号后解释 tiny 的大小。",
+      "listening": "先听 start off as，再听 fragment into smaller and smaller pieces，注意最后的尺寸限定 5 millimeters or less。"
+    },
+    {
+      "index": 24,
+      "start": 239.64,
+      "end": 244.16,
+      "text": "They are breathed in or consumed by animals, and then become our food.",
+      "zh": "它们被动物吸入或吃下，然后成为我们的食物。",
+      "phrase": "become our food",
+      "meaning": "成为我们的食物",
+      "grammar": "they 指微塑料；are breathed in or consumed 是并列被动语态；and then 表示先后顺序；become our food 是结果。",
+      "listening": "听到 animals 后，注意动作 breathed in or consumed，再听 become our food，理解动物传递链。"
+    },
+    {
+      "index": 25,
+      "start": 244.9,
+      "end": 248.76,
+      "text": "The particles float through the air until people breathe them in.",
+      "zh": "这些颗粒漂浮在空气中，直到被人吸入。",
+      "phrase": "float through the air",
+      "meaning": "在空气中飘浮",
+      "grammar": "until 引导时间状语从句，说明漂浮持续到人们吸入为止。",
+      "listening": "抓住 float through the air 和 until people breathe them in，确认空气传播路径。"
+    },
+    {
+      "index": 26,
+      "start": 249.54,
+      "end": 252.0,
+      "text": "They also settle on the food that people eat.",
+      "zh": "它们也会落在人们吃的食物上。",
+      "phrase": "settle on",
+      "meaning": "落在…上",
+      "grammar": "they 指 particles；also 表示另一种途径；that people eat 是定语从句修饰 food。",
+      "listening": "听到 also 后注意 settle on，区别于漂浮空气路径。"
+    },
+    {
+      "index": 27,
+      "start": 253.22,
+      "end": 262.08,
+      "text": "Data shows that for Americans, air, bottled water and seafood were the biggest sources for breathed-in or consumed microplastics.",
+      "zh": "数据显示，对美国人来说，空气、瓶装水和海鲜是吸入或摄入微塑料的最大来源。",
+      "phrase": "the biggest sources",
+      "meaning": "最大来源",
+      "grammar": "Data shows that 引导宾语从句；for Americans 是范围状语；air, bottled water and seafood 是并列主语；were 是过去时，表示数据显示。",
+      "listening": "先听 Data shows，再等三个并列名词，尤其注意 seafood 前没有自来水。"
+    },
+    {
+      "index": 28,
+      "start": 263.02,
+      "end": 269.94,
+      "text": "Added sugars accounted for less, and salts, tap water and beer contributed minimal amounts.",
+      "zh": "添加糖贡献较少，盐、自来水和啤酒贡献极少量。",
+      "phrase": "accounted for less",
+      "meaning": "占比较少",
+      "grammar": "两个并列分句由 and 连接；accounted for 和 contributed 都表示所占比例，less 和 minimal 都是少量含义。",
+      "listening": "听到 added sugars 后跟 less，再听 salts, tap water and beer，注意它们与前三名来源的对比。"
+    },
+    {
+      "index": 29,
+      "start": 271.18,
+      "end": 272.72,
+      "text": "These estimates are conservative.",
+      "zh": "这些估计是保守的。",
+      "phrase": "conservative",
+      "meaning": "保守的，偏低的",
+      "grammar": "简单句，these estimates 指上文提到的数字，conservative 说明估计偏低。",
+      "listening": "抓住 conservative 这个词，理解估计值可能低于实际。"
+    },
+    {
+      "index": 30,
+      "start": 273.78,
+      "end": 278.66,
+      "text": "The included foods only make up about 15% of the average American diet.",
+      "zh": "纳入统计的食物仅占美国人平均饮食的约15%。",
+      "phrase": "make up",
+      "meaning": "占（比例）",
+      "grammar": "The included foods 是主语，make up 是谓语，about 15% 是比例，of the average American diet 是范围。",
+      "listening": "先听 only，强调比例低，再听 15%，对应 average American diet。"
+    },
+    {
+      "index": 31,
+      "start": 279.54,
+      "end": 285.58,
+      "text": "It's not yet known how much plastic is contained in the remaining 85% of the typical diet.",
+      "zh": "目前还不知道美国典型饮食中剩余85%的部分含有多少塑料。",
+      "phrase": "not yet known",
+      "meaning": "尚不知道",
+      "grammar": "It 是形式主语，真正主语是 how much 引导的主语从句；is contained in 表示包含在；the remaining 85% 是剩余部分。",
+      "listening": "听到 not yet known 后，注意 how much plastic 和 remaining 85%，这是未知的信息。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 19,
+      "prompt": "What does the passage say about Americans?",
+      "answer": "A",
+      "listen": "抓住句中 Americans 做的动作，同时留意塑料从哪些途径进入人体。",
+      "evidence": [
+        19
+      ],
+      "clip": [
+        189.47,
+        200.8
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "They are taking in a lot of plastic.",
+          "zh": "他们摄入了大量塑料。",
+          "reason": "动词一组说吃进去，一组说呼吸进去。选项用 take in 概括这两条摄入途径。",
+          "tag": "原文概括",
+          "refs": [
+            19
+          ]
+        },
+        {
+          "key": "B",
+          "text": "They are polluting the environment.",
+          "zh": "他们正在污染环境。",
+          "reason": "开头提到塑料进入环境，转到美国人这一句时，说的是人吃进、吸进塑料。",
+          "tag": "主体偷换",
+          "refs": [
+            18
+          ]
+        },
+        {
+          "key": "C",
+          "text": "They consume much processed food.",
+          "zh": "他们食用大量加工食品。",
+          "reason": "文中讨论食品含有微塑料，没有比较美国人吃多少加工食品。",
+          "tag": "原文未提",
+          "refs": []
+        },
+        {
+          "key": "D",
+          "text": "They make everything with plastics.",
+          "zh": "他们用塑料制造一切东西。",
+          "reason": "开头说塑料用途很广，既没把制造者限定为美国人，也没说所有东西都由塑料制成。",
+          "tag": "主体偷换",
+          "refs": [
+            17
+          ]
+        }
+      ],
+      "promptZh": "短文关于美国人说了什么？",
+      "marks": [
+        {
+          "index": 19,
+          "role": "answer",
+          "option": "A",
+          "quote": "Americans",
+          "reason": "明确主语是美国人。"
+        },
+        {
+          "index": 19,
+          "role": "answer",
+          "option": "A",
+          "quote": "consuming and breathing in a lot of plastic",
+          "reason": "两个动作对应 taking in 的概括。"
+        },
+        {
+          "index": 18,
+          "role": "trap",
+          "option": "B",
+          "quote": "settled in the environment",
+          "reason": "塑料进入环境，不是美国人污染环境。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问美国人怎么样。听到 Americans 时注意后面的两个动词：先听到 consuming，再听到 breathing in，这两件事合起来就是选项 A 的 taking in a lot of plastic。不要一听到 environment 就选 B，那里说的是塑料进入环境，主语不是美国人；开头虽然提到 plastics 被用来制造物品，但也没说美国人制造一切。",
+          "refs": [
+            17,
+            18,
+            19
+          ]
+        }
+      ],
+      "strategy": "本题问美国人的情况，定位到 Americans 作主语的句子。原文用 consuming 和 breathing in 两个具体动作，选项 A 用 take in 概括，其余选项分别把主体或内容换成环境、加工食品、制造塑料。注意不要把塑料进入环境误当成美国人污染环境。",
+      "pairs": [
+        {
+          "phrase": "Americans",
+          "equivalent": "They",
+          "note": "用代词指代美国人。",
+          "index": 19
+        },
+        {
+          "phrase": "consuming and breathing in",
+          "equivalent": "taking in",
+          "note": "两个具体动作概括为摄入。",
+          "index": 19
+        }
+      ]
+    },
+    {
+      "number": 20,
+      "prompt": "What counted as the biggest sources for Americans breathing in or consuming microplastics?",
+      "answer": "D",
+      "listen": "来源分了高低几档，听名词时要连同它们前后表示多少的词一起记。",
+      "evidence": [
+        27
+      ],
+      "clip": [
+        249.47,
+        262.18
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Beer, salts and added sugars.",
+          "zh": "啤酒、盐和添加糖。",
+          "reason": "添加糖贡献较少，盐和啤酒贡献极少；三者都出现在排名靠后的部分。",
+          "tag": "比较级混淆",
+          "refs": [
+            28
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Tap water and take-away food.",
+          "zh": "自来水和外带食品。",
+          "reason": "自来水被归入贡献极少的一组；主要来源清单中也没有外卖。",
+          "tag": "原文未提",
+          "refs": [
+            28
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Food packages and plastic bags.",
+          "zh": "食品包装和塑料袋。",
+          "reason": "包装出现在开头介绍塑料用途的背景里，调查汇总摄入来源时没有把包装和塑料袋列为前三。",
+          "tag": "背景干扰",
+          "refs": [
+            18
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Air, bottled water and seafood.",
+          "zh": "空气、瓶装水和海鲜。",
+          "reason": "原文把空气、瓶装水和海鲜列在同一组，随后用 biggest 说明这组贡献最大；尤其要分清瓶装水和自来水。",
+          "tag": "原词复现",
+          "refs": [
+            27
+          ]
+        }
+      ],
+      "promptZh": "对美国人吸入或摄入微塑料来说，什么算最大来源？",
+      "marks": [
+        {
+          "index": 27,
+          "role": "answer",
+          "option": "D",
+          "quote": "air, bottled water and seafood",
+          "reason": "三个并列的最大来源。"
+        },
+        {
+          "index": 27,
+          "role": "answer",
+          "option": "D",
+          "quote": "the biggest sources",
+          "reason": "说明三者贡献最大。"
+        },
+        {
+          "index": 28,
+          "role": "trap",
+          "option": "A",
+          "quote": "Added sugars accounted for less",
+          "reason": "添加糖占比较少，不是最大。"
+        },
+        {
+          "index": 28,
+          "role": "trap",
+          "option": "B",
+          "quote": "tap water",
+          "reason": "自来水贡献极少，易与 bottled water 混淆。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问最大来源。听到 Data shows that 后，等 for Americans 后面并列的三个词：air、bottled water 和 seafood，然后听到 biggest sources，就可以选 D。B 里的 tap water 在下一句和 beer 一起被归为 minimal amounts；A 里的 added sugars 只是 less，都不是最大。C 说的是包装和塑料袋，录音把它们作为塑料来源的背景，并不是统计中摄入量最大的来源。",
+          "refs": [
+            27,
+            28
+          ]
+        }
+      ],
+      "strategy": "题干问最大来源，定位到 Data shows that... 一句。原文列出 air, bottled water and seafood，并用 biggest 描述。选项 A、B 把靠后的来源混入，C 把开头包装背景当来源，D 是原文复现。听的时候注意区分 bottled water 和 tap water。",
+      "pairs": [
+        {
+          "phrase": "air, bottled water and seafood",
+          "equivalent": "Air, bottled water and seafood",
+          "note": "原词复现，注意首字母大小写。",
+          "index": 27
+        },
+        {
+          "phrase": "the biggest sources",
+          "equivalent": "the biggest sources",
+          "note": "题干原词复现。",
+          "index": 27
+        }
+      ]
+    },
+    {
+      "number": 21,
+      "prompt": "What does the passage say is still unknown?",
+      "answer": "A",
+      "listen": "听到 15% 和 85% 时，分别记下已统计的部分和仍缺少的那项数据。",
+      "evidence": [
+        31
+      ],
+      "clip": [
+        273.71,
+        285.68
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "How much plastic there is in the remaining 85% of Americans' typical diet.",
+          "zh": "美国人日常饮食中剩余的85%含有多少塑料。",
+          "reason": "已有食物数据只覆盖典型饮食的约 15%，其余 85% 含多少塑料仍待测定。85% 表示饮食份额。",
+          "tag": "同义改写",
+          "refs": [
+            31
+          ]
+        },
+        {
+          "key": "B",
+          "text": "What measures can be taken to prevent plastic objects from fragmenting.",
+          "zh": "可以采取哪些措施来防止塑料物品碎裂。",
+          "reason": "原文解释大块塑料如何碎裂，没有把防止碎裂的措施列作本题所问的未知事项。",
+          "tag": "原文未提",
+          "refs": []
+        },
+        {
+          "key": "C",
+          "text": "What harm microplastics may actually do to the average Americans.",
+          "zh": "微塑料实际上可能对普通美国人造成多大危害。",
+          "reason": "知道人会摄入塑料很容易让人想到健康风险，结尾明确点出的问题是摄入量数据不足。",
+          "tag": "过度推断",
+          "refs": []
+        },
+        {
+          "key": "D",
+          "text": "How many ways there are for microplastics to get into food and air.",
+          "zh": "微塑料进入食物和空气的方式有多少种。",
+          "reason": "文中已举出微粒随空气、动物和食物进入人体的途径，结尾追问的是其余饮食里的含量。",
+          "tag": "主体偷换",
+          "refs": [
+            22
+          ]
+        }
+      ],
+      "promptZh": "短文说什么是仍然未知的？",
+      "marks": [
+        {
+          "index": 31,
+          "role": "answer",
+          "option": "A",
+          "quote": "not yet known",
+          "reason": "对应题干 still unknown。"
+        },
+        {
+          "index": 31,
+          "role": "answer",
+          "option": "A",
+          "quote": "how much plastic is contained in the remaining 85%",
+          "reason": "未知的具体内容。"
+        },
+        {
+          "index": 22,
+          "role": "trap",
+          "option": "D",
+          "quote": "several ways",
+          "reason": "短文只说有几种方式，并没有把方式数量列为未知。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问 still unknown。听到结尾 not yet known 时，后面接的就是未知内容：how much plastic is contained in the remaining 85% of the typical diet。A 把这句话改写为剩余 85% 饮食里有多少塑料。前面听到 15% 时不要急着选，那只是已纳入统计的部分。B、C、D 中防止碎裂、健康危害、进入途径数量在短文中都没有被说成未知。",
+          "refs": [
+            30,
+            31
+          ]
+        }
+      ],
+      "strategy": "题干问 still unknown，定位到最后一句 not yet known。原文说剩下的 85% 饮食中含多少塑料尚不清楚。A 改写成 how much plastic in the remaining 85%，与原文一致。B、C、D 都是文中其他内容或无关话题。注意 15% 是已有数据覆盖比例，未知的是 85%。",
+      "pairs": [
+        {
+          "phrase": "not yet known",
+          "equivalent": "still unknown",
+          "note": "同义改写。",
+          "index": 31
+        },
+        {
+          "phrase": "how much plastic is contained in the remaining 85%",
+          "equivalent": "How much plastic there is in the remaining 85%",
+          "note": "原文 is contained 改写为 there is。",
+          "index": 31
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "这段短文讲美国人通过饮食和呼吸摄入微塑料，实际数量可能更高。开头从塑料用途广泛转到塑料进入环境、食物和空气，然后给出每年摄入的颗粒数。听到 However 时留意转折：科学家认为真实数字更高，因为有些来源没有可靠数据。接着短文解释微塑料的进入途径：大块塑料碎裂成小颗粒，被动物吸入或吃下后成为人的食物，也会漂浮在空气或落在食物上。最后按来源排序，空气、瓶装水和海鲜是最大来源，但现有食物数据只覆盖约15%，其余85%含多少塑料仍未知。",
+      "refs": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        30,
+        31
+      ]
+    }
+  ]
+}

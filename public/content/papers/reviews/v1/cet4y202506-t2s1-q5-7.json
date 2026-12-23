@@ -1,0 +1,464 @@
+{
+  "edition": "2025 年 6 月四级 · 第 2 套",
+  "sectionName": "Section A · News Report 3",
+  "titleEn": "Five Cats Settle in a Welsh Supermarket",
+  "titleZh": "五只猫安家威尔士超市",
+  "summary": "威尔士一家阿斯达超市成了至少五只猫的家。第一只猫约一年前开始定期光顾，顾客一度发帖询问它是否走失，主人回应说它在家备受宠爱。猫没有离开，反而带来朋友，现在它们几乎每天出现，员工贴出告示请顾客不要喂猫。",
+  "structure": [
+    {
+      "label": "现状与顾客熟悉",
+      "detail": "五只猫在店内安家，常客已看惯它们",
+      "start": 22,
+      "end": 24
+    },
+    {
+      "label": "第一只猫的来历",
+      "detail": "12个月前开始，顾客发帖寻主人，主人回应",
+      "start": 25,
+      "end": 28
+    },
+    {
+      "label": "数量增多",
+      "detail": "猫带来朋友，常客增多",
+      "start": 29,
+      "end": 30
+    },
+    {
+      "label": "当前状况与告示",
+      "detail": "至少五只猫每日来访，员工贴告示禁止喂食",
+      "start": 31,
+      "end": 32
+    }
+  ],
+  "difficulty": "猫的数量从一只发展到至少五只，容易把第一只猫和后来的猫群混淆。注意时间线索（12 months ago、now）和结尾告示的具体要求（not to feed them），同时区分 loyal customers 指的是顾客而非猫。",
+  "id": "cet4y202506-t2s1-q5-7",
+  "groupId": "cet4y202506-t2-p1-q1-7",
+  "section": "t2s1",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/cet4-2025-06-2.json",
+  "title": "News Report 3 · Questions 5–7",
+  "audio": "cet4y202506/audio/cet4y202506-t2-p1.mp3",
+  "passageAudio": {
+    "start": 242.45,
+    "end": 390.52
+  },
+  "sentences": [
+    {
+      "index": 22,
+      "start": 243.58,
+      "end": 252.18,
+      "text": "An Asda store in Wales is now home to five cats after they wandered in and made themselves comfortable.",
+      "zh": "威尔士的一家阿斯达超市如今成了五只猫的家，它们溜达进来后便安顿了下来。",
+      "phrase": "make oneself comfortable",
+      "meaning": "安顿下来，让自己舒服",
+      "grammar": "after 引导时间状语从句，they 指代 five cats。主句 is now home to 表示结果。",
+      "listening": "先听 An Asda store in Wales 和 five cats，确认地点和数量；after 后听 they wandered in，注意是猫自己进入。"
+    },
+    {
+      "index": 23,
+      "start": 253.22,
+      "end": 261.12,
+      "text": "The supermarket is known for its loyal customers, but now has a different kind of visitor that has appeared over the last year.",
+      "zh": "这家超市以拥有忠实顾客而闻名，但现在却出现了过去一年里才有的另一类访客。",
+      "phrase": "be known for",
+      "meaning": "因……而闻名",
+      "grammar": "but 表转折，different kind of visitor 指后文的猫，定语从句 that has appeared 修饰 visitor。",
+      "listening": "听完 loyal customers 后注意 but，重点是 different kind of visitor。"
+    },
+    {
+      "index": 24,
+      "start": 261.12,
+      "end": 269.46,
+      "text": "Regular shoppers at the supermarket are familiar with the sight of several cats settling down in the shop aisles.",
+      "zh": "在这家超市购物的常客已经看惯了几只猫在过道里安顿下来的景象。",
+      "phrase": "be familiar with",
+      "meaning": "熟悉",
+      "grammar": "settling down 是现在分词作定语，修饰 cats，表示猫的动作。谓宾结构 are familiar with the sight。",
+      "listening": "抓住 several cats 和 settling down，在 shop aisles 里。"
+    },
+    {
+      "index": 25,
+      "start": 270.58,
+      "end": 277.78,
+      "text": "The unusual situation started about 12 months ago, when one cat routinely started visiting the store.",
+      "zh": "这一不寻常的情况大约始于 12 个月前，当时一只猫开始定期光顾这家商店。",
+      "phrase": "routinely",
+      "meaning": "定期地，惯常地",
+      "grammar": "when 引导非限定性定语从句，修饰 12 months ago，补充说明起始情况。",
+      "listening": "抓 about 12 months ago 和 one cat，以及 routinely started visiting。"
+    },
+    {
+      "index": 26,
+      "start": 279.08,
+      "end": 286.86,
+      "text": "Local newspapers reported that puzzled customers posted on Facebook groups to try to find out if the cat was lost.",
+      "zh": "当地报纸报道说，感到困惑的顾客在脸书群组里发帖，想弄清楚这只猫是不是走失了。",
+      "phrase": "find out",
+      "meaning": "查明，弄清楚",
+      "grammar": "reported that 后接宾语从句，puzzled customers 作主语，to try to find out if... 表示目的。",
+      "listening": "注意 posted on Facebook groups，目的是 find out if the cat was lost。"
+    },
+    {
+      "index": 27,
+      "start": 286.86,
+      "end": 293.26,
+      "text": "But its owner assured the concerned customers it was very much loved and fed at home.",
+      "zh": "但猫的主人向这些关心的顾客保证，猫在家里备受宠爱，也有人喂养。",
+      "phrase": "assure",
+      "meaning": "向……保证",
+      "grammar": "assured sb (that) 省略了 that；its owner 指第一只猫的主人，it 指 the cat。",
+      "listening": "but 后 its owner 回应，注意 was loved and fed at home。"
+    },
+    {
+      "index": 28,
+      "start": 293.94,
+      "end": 296.1,
+      "text": "It just enjoyed visiting the shop.",
+      "zh": "它只是喜欢来逛商店。",
+      "phrase": "enjoy doing",
+      "meaning": "喜欢做某事",
+      "grammar": "enjoy 后接动名词 visiting。it 指代 the cat。",
+      "listening": "just 强调唯一原因，enjoyed visiting the shop。"
+    },
+    {
+      "index": 29,
+      "start": 297.54,
+      "end": 300.98,
+      "text": "Staff did their best to discourage the pet from hanging around.",
+      "zh": "员工们尽力劝阻这只宠物不要在这里逗留。",
+      "phrase": "discourage ... from",
+      "meaning": "劝阻……不要做",
+      "grammar": "did their best to do sth 尽力做某事；discourage sb from doing sth 劝阻某人做某事。",
+      "listening": "听 Staff 和 discourage，以及后面的 hanging around。"
+    },
+    {
+      "index": 30,
+      "start": 301.54,
+      "end": 305.98,
+      "text": "But instead of leaving and never coming back, it invited its friends round.",
+      "zh": "但猫非但没有离开、再也不回来，反而把它的朋友们都叫来了。",
+      "phrase": "instead of",
+      "meaning": "而不是",
+      "grammar": "instead of 后接 leaving and never coming back，表示没有发生的行为；主句是 it invited its friends round，invite round 意为邀请来。",
+      "listening": "but instead of 后没有发生的行为，再听 invited its friends round。"
+    },
+    {
+      "index": 31,
+      "start": 307.26,
+      "end": 312.32,
+      "text": "There are now at least five different cats who come almost on a daily basis.",
+      "zh": "现在至少有五只不同的猫几乎每天都会来。",
+      "phrase": "on a daily basis",
+      "meaning": "每天",
+      "grammar": "who 引导定语从句修饰 cats，almost 表示几乎。",
+      "listening": "抓 at least five different cats 和 almost on a daily basis。"
+    },
+    {
+      "index": 32,
+      "start": 312.32,
+      "end": 321.98,
+      "text": "They visit the store so much that staff have been forced to put up signs, asking their customers not to feed them.",
+      "zh": "它们来得太频繁，员工们不得不张贴告示，请顾客不要给它们喂食。",
+      "phrase": "put up",
+      "meaning": "张贴",
+      "grammar": "so...that 引导结果状语从句；have been forced to 为被动语态；asking... 是现在分词作伴随状语，说明告示内容。",
+      "listening": "听 put up signs，再听 asking customers not to feed them，注意动作是 feed。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 5,
+      "prompt": "What do we learn about the five cats seen in the Asda store?",
+      "answer": "C",
+      "listen": "对比选项里的主人、顾客和员工，再听报道实际观察到猫有什么习惯。",
+      "evidence": [
+        31
+      ],
+      "clip": [
+        301.47,
+        312.42
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "They are known for their loyalty to their owners.",
+          "zh": "它们以对主人的忠诚而闻名。",
+          "tag": "主体偷换",
+          "reason": "被称为忠实的是这家店的老顾客，选项把忠诚安到了猫身上。",
+          "refs": [
+            23
+          ]
+        },
+        {
+          "key": "B",
+          "text": "They are brought in by the store's customers.",
+          "zh": "它们是由商店的顾客带进来的。",
+          "tag": "原文未提",
+          "reason": "报道描述的是猫自己 wander in，没有说顾客把它们带来。",
+          "refs": [
+            22
+          ]
+        },
+        {
+          "key": "C",
+          "text": "They are regular visitors to the store.",
+          "zh": "它们是商店的常客。",
+          "tag": "原文概括",
+          "reason": "至少五只不同的猫几乎每天来店里，这个频率就说明它们是常客。",
+          "refs": [
+            31
+          ]
+        },
+        {
+          "key": "D",
+          "text": "They are pets kept by the store staff.",
+          "zh": "它们是商店员工饲养的宠物。",
+          "tag": "无中生有",
+          "reason": "员工负责张贴告示，报道没有说员工养了这些猫。",
+          "refs": [
+            32
+          ]
+        }
+      ],
+      "promptZh": "关于在阿斯达商店里看到的五只猫，我们了解到什么？",
+      "marks": [
+        {
+          "index": 31,
+          "role": "answer",
+          "option": "C",
+          "quote": "at least five different cats",
+          "reason": "明确数量与不同个体，说明它们是常客群体"
+        },
+        {
+          "index": 31,
+          "role": "answer",
+          "option": "C",
+          "quote": "come almost on a daily basis",
+          "reason": "几乎每天来，直接对应 regular visitors"
+        },
+        {
+          "index": 23,
+          "role": "trap",
+          "option": "A",
+          "quote": "loyal customers",
+          "reason": "忠实的是顾客，不是猫"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问五只猫的情况。先听到结尾 there are now at least five different cats，数量已经不是一只。接着 who come almost on a daily basis，用 almost daily 说明它们几乎天天来，所以是 regular visitors，选 C。前面 loyal customers 说的是超市的顾客，A 把 loyal 安到猫身上；B 说顾客带来猫，但原文是它们自己 wander in；D 说员工养宠物，实际员工只是贴了告示。",
+          "refs": [
+            22,
+            23,
+            31,
+            32
+          ]
+        }
+      ],
+      "strategy": "题干问五只猫的情况。定位到结尾处数量变为至少五只，从它们来的频率判断身份。注意区分忠诚的顾客、带入的顾客和饲养的员工。",
+      "pairs": [
+        {
+          "index": 31,
+          "phrase": "come almost on a daily basis",
+          "equivalent": "regular visitors",
+          "note": "几乎每天来，对应常客"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "prompt": "What did some customers think when they saw the first cat routinely appear in the store?",
+      "answer": "D",
+      "listen": "听第一只猫频繁出现时，顾客上网想查清哪件事。",
+      "evidence": [
+        26
+      ],
+      "clip": [
+        270.51,
+        286.96
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "It might be a nuisance to the loyal shoppers.",
+          "zh": "它可能会给忠实顾客带来麻烦。",
+          "tag": "无中生有",
+          "reason": "顾客发帖寻求信息，并未投诉猫妨碍购物。",
+          "refs": []
+        },
+        {
+          "key": "B",
+          "text": "It might have been abandoned by its owner.",
+          "zh": "它可能被主人遗弃了。",
+          "tag": "过度推断",
+          "reason": "被主人遗弃比走失多了一层主人的主观行为。",
+          "refs": [
+            26,
+            27
+          ]
+        },
+        {
+          "key": "C",
+          "text": "It might be 12 months old.",
+          "zh": "它可能有12个月大。",
+          "tag": "偷换概念",
+          "reason": "他们想弄清猫的处境，未打听猫的年龄。",
+          "refs": [
+            25
+          ]
+        },
+        {
+          "key": "D",
+          "text": "It might have got lost.",
+          "zh": "它可能迷路了。",
+          "tag": "同义替换",
+          "reason": "顾客发帖想知道它是否走失，问句本身就表明了他们的猜测。",
+          "refs": [
+            26
+          ]
+        }
+      ],
+      "promptZh": "一些顾客看到第一只猫定期出现在商店里时，有什么想法？",
+      "marks": [
+        {
+          "index": 26,
+          "role": "answer",
+          "option": "D",
+          "quote": "if the cat was lost",
+          "reason": "顾客发帖想查清是否走失，选项 D 同义"
+        },
+        {
+          "index": 25,
+          "role": "trap",
+          "option": "C",
+          "quote": "12 months ago",
+          "reason": "12个月是时间起点，不是猫的年龄"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问顾客的想法。当听到 reported that，注意顾客 posted on Facebook groups 的目的是 to try to find out if the cat was lost。lost 就是关键，选项 D 的 got lost 是同义替换。C 里的 12 months 是 the unusual situation started 的时间，不是年龄；B 的 abandoned 是遗弃，比 lost 多了一层意思。",
+          "refs": [
+            25,
+            26,
+            27
+          ]
+        }
+      ],
+      "strategy": "题干问顾客的猜测。定位到 reported that 后的宾语从句，抓住顾客发帖的目的 if the cat was lost。选项 D 是原文的同义转述。",
+      "pairs": [
+        {
+          "index": 26,
+          "phrase": "was lost",
+          "equivalent": "got lost",
+          "note": "was lost 与 got lost 同义"
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "prompt": "What are customers asked not to do?",
+      "answer": "A",
+      "listen": "先找告示面向谁，再记被禁止的具体动作。",
+      "evidence": [
+        32
+      ],
+      "clip": [
+        307.19,
+        322.08
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Feed the cats.",
+          "zh": "喂猫。",
+          "tag": "原文重现",
+          "reason": "店员张贴告示，请顾客别给猫喂食，题目问的就是告示里的动作。",
+          "refs": [
+            32
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Remove any store signs.",
+          "zh": "移除任何商店标识。",
+          "tag": "主体偷换",
+          "reason": "告示是传达请求的工具，顾客没有被要求保留标牌。",
+          "refs": [
+            32
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Sit in the shop aisles.",
+          "zh": "坐在商店过道里。",
+          "tag": "无关干扰",
+          "reason": "过道是猫可能停留的地方，告示未限制顾客坐在哪里。",
+          "refs": [
+            24
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Bring in pets with them.",
+          "zh": "随身带宠物进来。",
+          "tag": "无中生有",
+          "reason": "告示针对顾客给现有的猫投喂，没有提顾客携宠物入店。",
+          "refs": []
+        }
+      ],
+      "promptZh": "顾客被要求不要做什么？",
+      "marks": [
+        {
+          "index": 32,
+          "role": "answer",
+          "option": "A",
+          "quote": "not to feed them",
+          "reason": "告示要求顾客不要喂猫，选项 A 概括"
+        },
+        {
+          "index": 32,
+          "role": "trap",
+          "option": "B",
+          "quote": "put up signs",
+          "reason": "告示是员工张贴的，不是顾客移除"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问顾客被要求别做什么。结尾听到 staff have been forced to put up signs，后面 asking their customers not to feed them，直接对应 A。B 里的 signs 是员工 put up 的，不是让顾客移除的；D 的 bring in pets 原文没有提到。",
+          "refs": [
+            31,
+            32
+          ]
+        }
+      ],
+      "strategy": "题干问顾客被禁止的行为。定位到结尾 staff have been forced to put up signs，后面 asking customers not to feed them 直接点明。",
+      "pairs": [
+        {
+          "index": 32,
+          "phrase": "feed them",
+          "equivalent": "Feed the cats",
+          "note": "them 指代 cats，动作相同"
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "这篇新闻讲威尔士一家超市成了五只猫的家。第一只猫约一年前开始定期光顾，顾客发帖怀疑它走失，主人回应它在家备受宠爱。猫没有离开，反而 invite its friends round，带来更多猫。现在至少五只几乎每天出现。注意 invite its friends round 是拟人说法，表示猫带来了其他猫。结尾员工贴告示请顾客不要喂猫。",
+      "refs": [
+        22,
+        25,
+        26,
+        27,
+        30,
+        31,
+        32
+      ]
+    }
+  ]
+}

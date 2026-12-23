@@ -1,0 +1,501 @@
+{
+  "edition": "2025 年 6 月四级 · 第 1 套",
+  "sectionName": "Section A · News Report 3",
+  "titleEn": "Can Fast-Fashion Be Sustainable?",
+  "titleZh": "快时尚能否可持续？",
+  "summary": "本篇讨论快时尚能否可持续发展。服装行业因制造大量废弃物并造成严重环境后果而受到批评。研究人员提出生产税等政策，激励制造商和消费者减少浪费；但制定有效政策前必须先在供应链中找到问题根源，之后各方才能采取行动。",
+  "structure": [
+    {
+      "label": "问题与初步判断",
+      "detail": "可持续性提问和研究者的肯定回答",
+      "start": 19,
+      "end": 20
+    },
+    {
+      "label": "研究目标",
+      "detail": "找出浪费原因与激励措施以减废",
+      "start": 21,
+      "end": 21
+    },
+    {
+      "label": "行业现状与问题",
+      "detail": "服装业受批评及快时尚制造浪费",
+      "start": 22,
+      "end": 23
+    },
+    {
+      "label": "政策建议",
+      "detail": "提出生产税等激励措施",
+      "start": 24,
+      "end": 24
+    },
+    {
+      "label": "政策先决条件与各方行动",
+      "detail": "先定位供应链问题源头，各方采取行动",
+      "start": 25,
+      "end": 26
+    }
+  ],
+  "difficulty": "快时尚话题词汇密集，长句较多，需要抓住 for、to incentivize、in order to 等逻辑标记。听辨时要区分哪些是已经存在的问题，哪些是研究人员提出的解决办法，尤其是政策目的和第一步行动。",
+  "id": "cet4y202506-t1s1-q5-7",
+  "groupId": "cet4y202506-t1-p1-q1-7",
+  "section": "t1s1",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/cet4-2025-06-1.json",
+  "title": "News Report 3 · Questions 5–7",
+  "audio": "cet4y202506/audio/cet4y202506-t1-p1.mp3",
+  "passageAudio": {
+    "start": 229.11,
+    "end": 389.99
+  },
+  "sentences": [
+    {
+      "index": 19,
+      "start": 231.37,
+      "end": 233.27,
+      "text": "Can fast-fashion be sustainable?",
+      "zh": "快时尚能否实现可持续发展？",
+      "phrase": "fast-fashion",
+      "meaning": "快时尚，指快速更新、低成本大批量生产的时尚服装",
+      "grammar": "这是一个一般疑问句，主语是 fast-fashion，形容词 sustainable 作表语。",
+      "listening": "先抓住 fast-fashion，留意句尾 sustainable，确认问的是可持续性。"
+    },
+    {
+      "index": 20,
+      "start": 234.95,
+      "end": 235.99,
+      "text": "Researchers think yes.",
+      "zh": "研究人员认为可以。",
+      "phrase": "think yes",
+      "meaning": "认为答案是肯定的",
+      "grammar": "句子的主语是 Researchers，think 后接 yes，省略了完整从句，代替前面的问题。",
+      "listening": "听到 Researchers 后抓住 think yes，确认研究者对可持续性持肯定态度。"
+    },
+    {
+      "index": 21,
+      "start": 237.31,
+      "end": 249.77,
+      "text": "Identifying why the fast-fashion business model creates waste and determining whether regulators can establish incentives for consumers and manufacturers are steps to reduce waste.",
+      "zh": "弄清楚快时尚商业模式为何会产生浪费，并确定监管者能否为消费者和制造商建立激励机制，都是减少浪费的步骤。",
+      "phrase": "establish incentives",
+      "meaning": "建立激励措施",
+      "grammar": "主语是 Identifying... and determining... 两个动名词短语，谓语是 are steps to reduce waste。whether 引导的从句作 determining 的宾语。",
+      "listening": "先听 Identifying why ... creates waste，再听 and determining whether...，最后确认 steps to reduce waste 是两项研究工作的目标。"
+    },
+    {
+      "index": 22,
+      "start": 250.81,
+      "end": 259.11,
+      "text": "Recently, the clothing industry has come under attack for creating a waste problem with serious environmental consequences.",
+      "zh": "最近，服装行业因造成严重环境后果的浪费问题而受到抨击。",
+      "phrase": "come under attack",
+      "meaning": "受到抨击",
+      "grammar": "句子用现在完成时 has come under attack，for 引出原因：creating a waste problem with serious environmental consequences。",
+      "listening": "听到 Recently 后抓住 clothing industry，再听 for creating a waste problem 后面的 environmental consequences。"
+    },
+    {
+      "index": 23,
+      "start": 260.35,
+      "end": 275.21,
+      "text": "In the absence of environmentally and economically feasible recycling options, fast-fashion manufacturers pump out low-quality clothes produced in high volumes that are worn only a few times and then discarded.",
+      "zh": "由于缺乏环境上和经济上可行的回收方案，快时尚制造商大量生产低质量服装，这些衣服只穿几次就被丢弃。",
+      "phrase": "pump out",
+      "meaning": "大量生产",
+      "grammar": "In the absence of... 是条件状语，主句主语是 fast-fashion manufacturers，谓语 pump out。produced in high volumes 是过去分词短语修饰 clothes，that 从句进一步说明这些衣服穿几次就被扔。",
+      "listening": "先听 In the absence of 后面的 feasible recycling options，再跟住 pump out low-quality clothes，最后听 worn only a few times and then discarded。"
+    },
+    {
+      "index": 24,
+      "start": 275.21,
+      "end": 290.47,
+      "text": "The researchers put forth policy contributions, ranging from sustainable disposal of leftover stock to production tax to incentivize both manufacturers and consumers to be more waste conscious.",
+      "zh": "研究人员提出了政策建议，从可持续处理剩余库存到征收生产税，以激励制造商和消费者都更加关注浪费问题。",
+      "phrase": "put forth",
+      "meaning": "提出",
+      "grammar": "主句是 The researchers put forth policy contributions，ranging from... to... 列举政策范围，to incentivize... 是目的状语。both manufacturers and consumers 是激励对象。",
+      "listening": "听到 put forth 后抓 policy contributions，注意 ranging from 到 production tax，最后听 to incentivize 的目的。"
+    },
+    {
+      "index": 25,
+      "start": 291.51,
+      "end": 302.55,
+      "text": "In order to devise effective policies to curb the environmental impact of the clothing industry, it is important to identify the source of the problem in the supply chain.",
+      "zh": "为了制定有效政策来遏制服装行业对环境的影响，必须先找出供应链中问题的根源。",
+      "phrase": "devise effective policies",
+      "meaning": "制定有效政策",
+      "grammar": "In order to devise... 是目的状语，主句是 it is important to identify...。这里的 it 是形式主语，真正主语是 to identify...。",
+      "listening": "先听 In order to 后面的 devise effective policies，再听 it is important to identify，重点在 supply chain 的 source。"
+    },
+    {
+      "index": 26,
+      "start": 305.21,
+      "end": 323.55,
+      "text": "Manufacturers, consumers, and regulatory bodies can then take an informed approach to recognize the environmental impact of fast-fashion and to design an ecosystem to reduce waste, incentivize innovation, and create new business models to manage waste.",
+      "zh": "制造商、消费者和监管机构随后可以采取明智的方法，认识快时尚对环境的影响，并设计一个生态系统来减少浪费、激励创新、创建管理废弃物的新商业模式。",
+      "phrase": "take an informed approach",
+      "meaning": "采取明智的方法",
+      "grammar": "主语是三个并列名词 Manufacturers, consumers, and regulatory bodies，谓语 can then take... and design...。to recognize... and to design... 是目的状语。design 后接 an ecosystem 和并列的 to reduce, incentivize, create 三个动作。",
+      "listening": "听到三个主语后，抓住 take an informed approach，再听 to design an ecosystem 后面的 reduce waste, incentivize innovation, create new business models。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 5,
+      "prompt": "Why has the clothing industry come under attack?",
+      "answer": "C",
+      "listen": "先分清题目问行业挨批的原因，还是后文提出的整治措施。",
+      "evidence": [
+        22
+      ],
+      "clip": [
+        237.24,
+        259.21
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "It escapes regulation and misleads consumers.",
+          "zh": "它逃避监管并误导消费者。",
+          "reason": "原文只在研究人员建议中提到监管者能否建立激励机制，并未说服装业逃避监管或误导消费者。",
+          "tag": "原文未提",
+          "refs": [
+            21
+          ]
+        },
+        {
+          "key": "B",
+          "text": "It ignores economically feasible recycling options.",
+          "zh": "它忽视经济上可行的回收选择。",
+          "reason": "文中说缺少环境上和经济上可行的回收途径，与有现成途径却忽视它含义不同。",
+          "tag": "偷换概念",
+          "refs": [
+            23
+          ]
+        },
+        {
+          "key": "C",
+          "text": "It creates waste and severely impacts the environment.",
+          "zh": "它制造废物并严重影响环境。",
+          "reason": "服装业制造大量废弃物，并带来严重的环境后果，这两点一起解释行业为何挨批。",
+          "tag": "原文概括",
+          "refs": [
+            22
+          ]
+        },
+        {
+          "key": "D",
+          "text": "It produces clothes affordable only to a tiny minority.",
+          "zh": "它生产的服装只有极少数人能够负担得起。",
+          "reason": "批评针对衣物被迅速丢弃，没谈多数人负担不起售价。原文没有价格承受力的信息。",
+          "tag": "无中生有",
+          "refs": []
+        }
+      ],
+      "promptZh": "服装行业为什么会受到抨击？",
+      "marks": [
+        {
+          "index": 22,
+          "role": "answer",
+          "option": "C",
+          "quote": "creating a waste problem",
+          "reason": "对应选项中的 creates waste。"
+        },
+        {
+          "index": 22,
+          "role": "answer",
+          "option": "C",
+          "quote": "serious environmental consequences",
+          "reason": "对应选项中的 severely impacts the environment。"
+        },
+        {
+          "index": 23,
+          "role": "trap",
+          "option": "B",
+          "quote": "In the absence of environmentally and economically feasible recycling options",
+          "reason": "原文说缺少可行回收方案，B 却偷换为忽视现成方案。"
+        },
+        {
+          "index": 21,
+          "role": "trap",
+          "option": "A",
+          "quote": "regulators can establish incentives",
+          "reason": "原文只是在研究监管者能否建立激励机制，没有提到行业逃避监管或误导消费者。"
+        },
+        {
+          "index": 23,
+          "role": "trap",
+          "option": "D",
+          "quote": "worn only a few times and then discarded",
+          "reason": "原文强调衣物只穿几次就被丢弃，并未提及只有少数人买得起。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问行业挨批的原因。听到 recently 后，关注 clothing industry has come under attack，for 后面连续给出 creating a waste problem 和 serious environmental consequences，这就是 C 的两个要点。选项 B 虽然出现 feasible recycling options，但前面有 in the absence of，意思是缺少回收方案，不是忽视现成方案。D 在原文中没有提到价格负担问题。",
+          "refs": [
+            22,
+            23
+          ]
+        }
+      ],
+      "strategy": "题干问 Why 引导原因，定位 has come under attack。紧跟 for 后面的内容就是直接原因，两个名词短语对应 waste 和 environmental impact。干扰项 B 的关键是听清 absence 表达的否定含义。",
+      "pairs": [
+        {
+          "phrase": "come under attack",
+          "equivalent": "come under attack",
+          "note": "题干复现了原文表达。",
+          "index": 22
+        },
+        {
+          "phrase": "creating a waste problem",
+          "equivalent": "creates waste",
+          "note": "动名词短语改写为动词短语，含义不变。",
+          "index": 22
+        },
+        {
+          "phrase": "serious environmental consequences",
+          "equivalent": "severely impacts the environment",
+          "note": "名词短语改写为动词短语，语义对应。",
+          "index": 22
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "prompt": "Why did the researchers put forth such policies as production tax?",
+      "answer": "D",
+      "listen": "政策目的要同时听出它影响哪两类人、想改变什么行为。",
+      "evidence": [
+        24
+      ],
+      "clip": [
+        260.28,
+        290.57
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "To cut consumers' expenses in buying quality clothes.",
+          "zh": "为了削减消费者购买优质服装的开支。",
+          "reason": "生产税的目的落在减少浪费，文中没有给消费者降价或谈优质服装开支。",
+          "tag": "无关干扰",
+          "refs": [
+            24
+          ]
+        },
+        {
+          "key": "B",
+          "text": "To enable the whole fast-fashion industry to be sustainable.",
+          "zh": "为了使整个快时尚行业能够可持续发展。",
+          "reason": "可持续是整篇的大方向，但这里问具体政策想促成哪种行为，目的更具体。",
+          "tag": "过度推断",
+          "refs": [
+            20
+          ]
+        },
+        {
+          "key": "C",
+          "text": "To incentivize manufacturers to be more consumer-friendly.",
+          "zh": "为了激励制造商更加关注消费者利益。",
+          "reason": "原文同时提到厂商和消费者，行为指向减少浪费，不是对消费者更友好。",
+          "tag": "对象混淆",
+          "refs": [
+            24
+          ]
+        },
+        {
+          "key": "D",
+          "text": "To urge manufacturers and consumers to reduce waste.",
+          "zh": "为了敦促制造商和消费者减少废物。",
+          "reason": "研究人员希望生产税等措施能促使生产者和购买者都留意浪费，因而选减少浪费。",
+          "tag": "同义改写",
+          "refs": [
+            24
+          ]
+        }
+      ],
+      "promptZh": "研究人员为什么提出生产税这类政策？",
+      "marks": [
+        {
+          "index": 24,
+          "role": "answer",
+          "option": "D",
+          "quote": "to incentivize both manufacturers and consumers",
+          "reason": "对应选项中的 manufacturers and consumers。"
+        },
+        {
+          "index": 24,
+          "role": "answer",
+          "option": "D",
+          "quote": "to be more waste conscious",
+          "reason": "对应选项中的 reduce waste。"
+        },
+        {
+          "index": 24,
+          "role": "trap",
+          "option": "A",
+          "quote": "production tax",
+          "reason": "税收只涉及生产端，没有说要降低消费者购买优质服装的开支。"
+        },
+        {
+          "index": 20,
+          "role": "trap",
+          "option": "B",
+          "quote": "Researchers think yes",
+          "reason": "研究者只是肯定快时尚可能可持续，不等于生产税的直接目的。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问研究人员为什么提出生产税等政策。听到 put forth policy contributions 后，注意 ranging from... to production tax，最后 to incentivize both manufacturers and consumers to be more waste conscious。目的就是让厂商和消费者都减少浪费，选 D。B 的 sustainable 是开头的肯定回答，不是具体政策目的；A 和 C 都改动了对象或行为。",
+          "refs": [
+            20,
+            24
+          ]
+        }
+      ],
+      "strategy": "题干锁定 put forth 和 production tax。在 24 中，production tax 是政策之一，后面紧跟 to incentivize 引导目的状语，both manufacturers and consumers 和 waste conscious 对应 D 的 manufacturers and consumers 和 reduce waste。",
+      "pairs": [
+        {
+          "phrase": "policy contributions",
+          "equivalent": "policies as production tax",
+          "note": "政策贡献概括为生产税等政策。",
+          "index": 24
+        },
+        {
+          "phrase": "incentivize both manufacturers and consumers",
+          "equivalent": "urge manufacturers and consumers",
+          "note": "激励与敦促同义，对象一致。",
+          "index": 24
+        },
+        {
+          "phrase": "to be more waste conscious",
+          "equivalent": "to reduce waste",
+          "note": "更加关注浪费问题同义改写为减少浪费。",
+          "index": 24
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "prompt": "What should be done first to eliminate the harm caused by the clothing industry?",
+      "answer": "B",
+      "listen": "留意制定有效政策之前，研究人员要求先查清什么。",
+      "evidence": [
+        25
+      ],
+      "clip": [
+        275.14,
+        302.65
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Recognizing the impact on consumers.",
+          "zh": "认识到对消费者的影响。",
+          "reason": "调查重点在供应链中问题出在哪里，而不是认识对消费者的影响。",
+          "tag": "对象错误",
+          "refs": [
+            26
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Identifying the source of the problem.",
+          "zh": "找出问题的根源。",
+          "reason": "原文说制定政策要先找出供应链中问题的源头，选项把这个前提概括出来。",
+          "tag": "原文概括",
+          "refs": [
+            25
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Abandoning the current business model.",
+          "zh": "放弃当前的商业模式。",
+          "reason": "文中分析现有商业模式如何造成浪费，未提出先废除它。",
+          "tag": "无中生有",
+          "refs": [
+            21
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Establishing powerful regulatory bodies.",
+          "zh": "建立强有力的监管机构。",
+          "reason": "监管部门可能参与治理，成立新机构没有被列为第一步。",
+          "tag": "偷换概念",
+          "refs": [
+            26
+          ]
+        }
+      ],
+      "promptZh": "首先应该做什么来消除服装行业造成的危害？",
+      "marks": [
+        {
+          "index": 25,
+          "role": "answer",
+          "option": "B",
+          "quote": "identify the source of the problem",
+          "reason": "对应选项 B 的 Identifying the source of the problem。"
+        },
+        {
+          "index": 26,
+          "role": "trap",
+          "option": "A",
+          "quote": "recognize the environmental impact of fast-fashion",
+          "reason": "原文说的是认识对环境的影响，A 偷换成对消费者的影响。"
+        },
+        {
+          "index": 21,
+          "role": "trap",
+          "option": "C",
+          "quote": "fast-fashion business model",
+          "reason": "原文分析商业模式如何造成浪费，而非要先放弃它。"
+        },
+        {
+          "index": 26,
+          "role": "trap",
+          "option": "D",
+          "quote": "regulatory bodies",
+          "reason": "原文只是说监管机构可以采取行动，没有说要建立新的强大监管机构。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问首先应该做什么。听到 in order to devise effective policies，先说明制定政策的前提，接着听到 it is important to identify the source of the problem in the supply chain，对应 B 找出问题根源。A 把认识对象偷换成消费者，原文说的 environmental impact；D 把监管机构参与行动曲解为建立机构。",
+          "refs": [
+            25,
+            26
+          ]
+        }
+      ],
+      "strategy": "题干问 first 步骤。定位 in order to 引导的目的，后面接 it is important to identify，顺序是制定政策之前先找出问题源头。B 是对 identify the source of the problem 的概括。",
+      "pairs": [
+        {
+          "phrase": "identify the source of the problem",
+          "equivalent": "Identifying the source of the problem",
+          "note": "选项首字母大写，原文为动词不定式。",
+          "index": 25
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "开头用问句 Can fast-fashion be sustainable? 引出话题，研究者很快回答 yes。接着报告说明服装行业挨批的原因：它带来 waste problem，并造成 serious environmental consequences。由于缺少可行的回收方案，快时尚厂商大量生产穿几次就扔的低质衣服。研究者提出生产税等政策，目的是让制造商和消费者都更重视浪费。最后强调，在制定有效政策之前，重要的是在供应链中找到问题根源，之后各方才能采取行动。听的时候要区分哪些是已经存在的问题，哪些是研究者提出的解决办法。",
+      "refs": [
+        19,
+        20,
+        22,
+        23,
+        24,
+        25,
+        26
+      ]
+    }
+  ]
+}

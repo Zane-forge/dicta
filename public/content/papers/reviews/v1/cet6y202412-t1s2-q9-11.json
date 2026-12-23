@@ -1,0 +1,513 @@
+{
+  "edition": "2024 年 12 月六级 · 第 1 套",
+  "sectionName": "Section B · Passage 1",
+  "titleEn": "Why We Forget Our Passwords",
+  "titleZh": "我们为什么会忘记密码",
+  "summary": "这篇短文先说明登录邮箱的各种繁琐要求，如不同账户使用不同密码、双重验证和选择路标照片等。随后介绍芬兰阿尔托大学的研究：能否记住密码与密码本身关系较小，更取决于预计使用频率。研究者因此建议网站鼓励用户更频繁登录，以帮助记住密码。",
+  "structure": [
+    {
+      "label": "密码登录的繁琐",
+      "detail": "安全指引与图片验证让密码难以记住",
+      "start": 0,
+      "end": 3
+    },
+    {
+      "label": "研究目的与发现",
+      "detail": "芬兰大学研究努力弄清忘密码原因，发现使用频率比密码本身更重要",
+      "start": 4,
+      "end": 5
+    },
+    {
+      "label": "发现的进一步解释",
+      "detail": "复杂密码常登录比简单密码不常登录更容易记住",
+      "start": 6,
+      "end": 6
+    },
+    {
+      "label": "研究建议",
+      "detail": "网站应激励用户更频繁登录",
+      "start": 7,
+      "end": 7
+    }
+  ],
+  "difficulty": "前半篇大量并列安全步骤和学术词汇（incomprehensible、two-step verification、compromised）容易漏听，后半篇比较 likely 和 frequency 的关系。听时抓住每个步骤的目的，结尾注意研究 advise 后是建议还是发现。",
+  "id": "cet6y202412-t1s2-q9-11",
+  "groupId": "cet6y202412-t1-p2-q9-15",
+  "section": "t1s2",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/2024-12-1.json",
+  "title": "Passage 1 · Questions 9–11",
+  "audio": "cet6y202412/audio/cet6y202412-t1-p2.mp3",
+  "passageAudio": {
+    "start": 0,
+    "end": 166.16
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "start": 1.84,
+      "end": 6.84,
+      "text": "Logging into your email account can sometimes feel like trying to hack into the Pentagon.",
+      "zh": "登录你的电子邮箱有时感觉就像试图入侵五角大楼一样困难。",
+      "phrase": "log into",
+      "meaning": "登录（账户）",
+      "grammar": "Logging into your email account 是动名词短语作主语；can sometimes feel like 表示一种比喻，把登录邮箱比作攻入五角大楼，强调过程繁琐。",
+      "listening": "听开头这个比喻，抓住 Logging into 和 hack into，确认说的是登录邮箱而不是真的攻击。"
+    },
+    {
+      "index": 1,
+      "start": 7.88,
+      "end": 25.8,
+      "text": "If you follow all of the guidelines, you need to use a different password for every one of your accounts; use an incomprehensible variety of letters, numbers, and symbols; sign up for two-step verification; and change every password every time one of them is compromised.",
+      "zh": "如果你遵守所有规则，就需要为每个账户设置不同的密码；使用由字母、数字和符号组成的难以理解的组合；注册双重验证；并且每当其中一个密码泄露时，就更换所有密码。",
+      "phrase": "sign up for",
+      "meaning": "注册（某项服务）",
+      "grammar": "If 引导条件句，主句用分号和 and 并列四个动作：use…; use…; sign up…; and change…。you need to 后面接并列动词原形。every time 引导时间状语从句。",
+      "listening": "先听 If you follow，知道后面要列举多项要求。用分号和 and 把四个动作分开，逐个确认。"
+    },
+    {
+      "index": 2,
+      "start": 26.64,
+      "end": 38.64,
+      "text": "More often than not, you then have to choose photos that include a street sign, as this apparently provides solid evidence to your computer that you are, in fact, a human being.",
+      "zh": "通常，你还得选择包含路标的照片，因为这显然能向你的电脑提供确凿证据，证明你确实是人类。",
+      "phrase": "More often than not",
+      "meaning": "通常，往往",
+      "grammar": "More often than not 是固定表达，表示“通常”。as 引导原因状语从句，说明为什么要选照片；that you are... 是 evidence 的同位语从句，说明证据的内容。",
+      "listening": "听到 More often than not 表示接下来是常见流程。重点听 as 后面的原因：provides solid evidence 和 human being。"
+    },
+    {
+      "index": 3,
+      "start": 39.84,
+      "end": 44.86,
+      "text": "It's no small wonder most of us forget our passwords more often than our keys.",
+      "zh": "难怪我们大多数人忘记密码的次数比忘记钥匙还多。",
+      "phrase": "no small wonder",
+      "meaning": "不足为奇，难怪",
+      "grammar": "It's no small wonder (that) 后接从句，表示“不足为奇”。more often than 是比较结构，比较忘记密码和忘记钥匙的频率。",
+      "listening": "听清比较对象 passwords 和 keys，确认忘密码更多。"
+    },
+    {
+      "index": 4,
+      "start": 45.98,
+      "end": 59.18,
+      "text": "Now a new peer-reviewed study by researchers at Aalto University in Finland is attempting to figure out why we forget our passwords in order to help put an end to this frustrating phenomenon.",
+      "zh": "现在，芬兰阿尔托大学的研究人员开展了一项新的同行评审研究，试图弄清我们为什么会忘记密码，以帮助终结这一令人沮丧的现象。",
+      "phrase": "figure out",
+      "meaning": "弄清楚，弄明白",
+      "grammar": "主语是 a new peer-reviewed study，by researchers 引出研究执行者。is attempting to figure out 是进行时+不定式，表示研究目的；in order to help put an end to 是另一层目的。this frustrating phenomenon 指上文说的忘密码现象。",
+      "listening": "听到 Aalto University 和 Finland 定位研究来源，接着跟住 figure out why，后面就是研究目标。"
+    },
+    {
+      "index": 5,
+      "start": 60.62,
+      "end": 72.24,
+      "text": "Their findings suggest that how likely you are to remember your password has less to do with the password itself and more to do with how often you anticipate using it.",
+      "zh": "他们的研究结果表明，你记住密码的可能性与密码本身关系较小，而与你预计使用它的频率关系更大。",
+      "phrase": "have less to do with... and more to do with...",
+      "meaning": "与……关系较小，与……关系更大",
+      "grammar": "suggest 后接宾语从句。从句主语是 how likely you are to remember your password；has less to do with A and more to do with B 是比较结构，强调后者。",
+      "listening": "听到 findings suggest 后，抓比较结构 less to do with... more to do with...，确认关键词 password itself 和 how often。"
+    },
+    {
+      "index": 6,
+      "start": 74.86,
+      "end": 87.92,
+      "text": "Which is to say: you are far more likely to remember a complicated password if you know you'll frequently be using it to log into an account than you are to remember a simple password for an account that you don't expect to log into very often.",
+      "zh": "也就是说，如果你知道自己会频繁用某个复杂密码登录账户，那么你记住它的可能性，要远远大于记住一个你不常登录的账户的简单密码。",
+      "phrase": "Which is to say",
+      "meaning": "也就是说",
+      "grammar": "Which 指上一句的发现。主句 you are far more likely to remember A than you are to remember B 是比较结构，比较两种情形：复杂但常用 vs 简单但不常用。if 引导条件从句，for an account that... 修饰 simple password 的用途。",
+      "listening": "听到 Which is to say 预示接下来是对前一句的解释。对比复杂密码和简单密码时，重点听 if you know 和 that you don't expect 这两个条件。"
+    },
+    {
+      "index": 7,
+      "start": 89.28,
+      "end": 99.26,
+      "text": "The researchers advise websites to include more of an incentive for users to log in more often in order to help them remember their secret codes.",
+      "zh": "研究人员建议网站提供更多激励，让用户更频繁地登录，以帮助他们记住自己的密码。",
+      "phrase": "incentive",
+      "meaning": "激励，刺激措施",
+      "grammar": "advise websites to include 是 advise sb to do 结构。more of an incentive 表示增加激励。for users to log in more often 是 incentive 的用途；in order to help them remember... 表目的。",
+      "listening": "听到 advise websites 后，抓 to include 后面的 incentive，并确认激励是针对 users log in more often，而不是修改密码本身。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 9,
+      "prompt": "Why do we often have to choose photos that include a street sign to log into our email accounts?",
+      "answer": "D",
+      "listen": "听完一串账号安全步骤后，重点听选择路标照片的原因。",
+      "evidence": [
+        2
+      ],
+      "clip": [
+        7.78,
+        38.66
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "To prevent hackers from cracking our secret codes.",
+          "zh": "防止黑客破解我们的密码。",
+          "reason": "开头把登录邮箱比作攻击五角大楼，但并没有说选择路标照片是为了防黑客；照片这一步是要向电脑证明用户是人类。",
+          "tag": "无关干扰",
+          "refs": [
+            0,
+            2
+          ]
+        },
+        {
+          "key": "B",
+          "text": "To show that all the guidelines are being followed.",
+          "zh": "表明所有规则都得到了遵守。",
+          "reason": "原文说选择照片是在完成一系列安全步骤之后，通常属于验证身份，而不是为了证明其他所有指引都被执行。录音没有提到这一作用。",
+          "tag": "过度推断",
+          "refs": [
+            1,
+            2
+          ]
+        },
+        {
+          "key": "C",
+          "text": "To provide evidence that passwords are forgotten.",
+          "zh": "提供密码被忘记的证据。",
+          "reason": "忘记密码是接下来才提到的问题，与选择路标照片的直接目的无关。照片的证据指向 human being 而不是忘记密码。",
+          "tag": "对象错误",
+          "refs": [
+            2,
+            3
+          ]
+        },
+        {
+          "key": "D",
+          "text": "To convince our computer that we are human.",
+          "zh": "让我们的电脑相信我们是人类。",
+          "reason": "原文 as this apparently provides solid evidence to your computer that you are, in fact, a human being 中，this 指选择含路标照片。computer、solid evidence、human being 与 D 对应。",
+          "tag": "原文复现",
+          "refs": [
+            2
+          ]
+        }
+      ],
+      "promptZh": "登录邮箱时，为什么我们经常要选择包含路标的照片？",
+      "marks": [
+        {
+          "index": 0,
+          "role": "trap",
+          "option": "A",
+          "quote": "hack into",
+          "reason": "只是开头比喻，说明登录邮箱难，不是说选照片防黑客。"
+        },
+        {
+          "index": 1,
+          "role": "trap",
+          "option": "B",
+          "quote": "follow all of the guidelines",
+          "reason": "指引是前置步骤，选择照片并不是为了证明已执行所有指引。"
+        },
+        {
+          "index": 2,
+          "role": "answer",
+          "option": "D",
+          "quote": "provides solid evidence to your computer that you are, in fact, a human being",
+          "reason": "直接说明选照片的目的是向电脑证明自己是人。"
+        },
+        {
+          "index": 3,
+          "role": "trap",
+          "option": "C",
+          "quote": "forget our passwords",
+          "reason": "忘记密码是随后才提到的问题，与选择照片的直接目的无关。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问为什么要选含路标的照片。听到 choose photos that include a street sign 后，注意 as 给出的原因：this 指选照片，provides solid evidence to your computer that you are, in fact, a human being。这说明照片是用来向电脑证明自己是人，而不是防黑客或证明遵守了全部规则。因此选 D。",
+          "refs": [
+            2
+          ]
+        }
+      ],
+      "strategy": "题干问 choose photos that include a street sign 的目的。as 引导的原因状语是答案所在，听到 solid evidence 和 human being 即可定位 D。干扰项 A、B 都偏离了这一步的直接目的。",
+      "pairs": [
+        {
+          "phrase": "choose photos that include a street sign",
+          "equivalent": "choose photos that include a street sign",
+          "note": "题干复现。",
+          "index": 2
+        },
+        {
+          "phrase": "provides solid evidence",
+          "equivalent": "convince",
+          "note": "提供确凿证据，即让电脑相信。",
+          "index": 2
+        },
+        {
+          "phrase": "to your computer",
+          "equivalent": "our computer",
+          "note": "电脑端一致，人称视角转换。",
+          "index": 2
+        },
+        {
+          "phrase": "you are, in fact, a human being",
+          "equivalent": "we are human",
+          "note": "证明用户是人类。",
+          "index": 2
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "prompt": "What do researchers at a university in Finland aim to do in their new study?",
+      "answer": "B",
+      "listen": "听研究人员做这项研究的目的，留意为什么开始研究和研究最后发现了什么。",
+      "evidence": [
+        4
+      ],
+      "clip": [
+        39.77,
+        72.24
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Put an end to the hacking phenomenon.",
+          "zh": "杜绝黑客入侵现象。",
+          "reason": "原文 frustrating phenomenon 指忘记密码，不是黑客现象。A 把对象换成了 hacking。",
+          "tag": "偷换对象",
+          "refs": [
+            0,
+            4
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Help people remember their passwords.",
+          "zh": "帮助人们记住密码。",
+          "reason": "原文 figure out why we forget our passwords in order to help put an end to this frustrating phenomenon，终结忘密码现象即帮助人们记住密码，与 B 一致。",
+          "tag": "概括改写",
+          "refs": [
+            4
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Reduce the intricacy of the password itself.",
+          "zh": "降低密码本身的复杂程度。",
+          "reason": "研究发现密码本身与能否记住关系不大，但研究目的并不是降低复杂度。C 混淆了发现和目的。",
+          "tag": "目的混淆",
+          "refs": [
+            5
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Explain the need for different email accounts.",
+          "zh": "解释不同邮箱账户的必要性。",
+          "reason": "开头的指引提到每个账户要用不同密码，但研究目的不是解释邮箱账户的必要性，而是弄清忘密码的原因。",
+          "tag": "偷换概念",
+          "refs": [
+            1,
+            4
+          ]
+        }
+      ],
+      "promptZh": "芬兰一所大学的研究人员在新研究中旨在做什么？",
+      "marks": [
+        {
+          "index": 4,
+          "role": "answer",
+          "option": "B",
+          "quote": "figure out why we forget our passwords",
+          "reason": "弄清遗忘原因是研究目标，对应帮助记住密码。"
+        },
+        {
+          "index": 4,
+          "role": "trap",
+          "option": "A",
+          "quote": "frustrating phenomenon",
+          "reason": "这里指忘密码，不是黑客现象。"
+        },
+        {
+          "index": 1,
+          "role": "trap",
+          "option": "D",
+          "quote": "a different password for every one of your accounts",
+          "reason": "这是背景说明，不是研究目的。"
+        },
+        {
+          "index": 5,
+          "role": "trap",
+          "option": "C",
+          "quote": "the password itself",
+          "reason": "研究说的是密码本身与记忆关系较小，不是要降低复杂度。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问芬兰大学的研究人员想做什么。听到 Aalto University 后，跟住 is attempting to 后面的 figure out why we forget our passwords。弄清忘因，是为了 help put an end to this frustrating phenomenon，也就是帮人们记住密码。研究随后指出预期使用频率比密码本身更重要。因此选 B。",
+          "refs": [
+            4,
+            5
+          ]
+        }
+      ],
+      "strategy": "题干问 aim to do。定位到 Aalto University 和 new study，注意 is attempting to figure out why... in order to help put an end to...。研究目的是弄清忘密码原因并终结这一现象，B 的 help people remember their passwords 是目的概括。A 把 frustrating phenomenon 误解成黑客现象。",
+      "pairs": [
+        {
+          "phrase": "researchers at Aalto University in Finland",
+          "equivalent": "researchers at a university in Finland",
+          "note": "题干概括校名。",
+          "index": 4
+        },
+        {
+          "phrase": "figure out why we forget our passwords",
+          "equivalent": "remember their passwords",
+          "note": "弄清忘记原因是为了帮助记住。",
+          "index": 4
+        },
+        {
+          "phrase": "put an end to this frustrating phenomenon",
+          "equivalent": "Help people remember their passwords",
+          "note": "终结忘密码现象等同帮助记住密码。",
+          "index": 4
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "prompt": "What do the researchers advise websites to do at the end of the passage?",
+      "answer": "D",
+      "listen": "区分发现和建议，听到 advise websites 后抓住研究者希望用户增加什么行为。",
+      "evidence": [
+        7
+      ],
+      "clip": [
+        70.74,
+        99.28
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Innovate technologies to ensure the safety of users' accounts.",
+          "zh": "创新技术以确保用户账户安全。",
+          "reason": "结尾只建议用激励鼓励更频繁登录，没有涉及技术创新或账户安全。",
+          "tag": "偷换内容",
+          "refs": [
+            7
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Provide incentives for the application of creative passwords.",
+          "zh": "为使用创意密码提供激励。",
+          "reason": "原文确实是提供更多激励，但激励的目的是让用户更常登录，而不是鼓励设置有创意的密码。B 把 incentive 的对象换掉了。",
+          "tag": "对象偷换",
+          "refs": [
+            7
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Explore the possibility of using simpler secret codes.",
+          "zh": "研究是否可用更简单密码。",
+          "reason": "研究提到简单密码不常登录也容易忘，但并未建议网站探索简化密码，建议只是增加登录频率。",
+          "tag": "无中生有",
+          "refs": [
+            6,
+            7
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Take steps to encourage users to log in more often.",
+          "zh": "采取措施鼓励用户更频繁登录。",
+          "reason": "原文 include more of an incentive for users to log in more often 表示网站应增加激励，让用户更常登录，D 是概括改写。",
+          "tag": "同义改写",
+          "refs": [
+            7
+          ]
+        }
+      ],
+      "promptZh": "在文章结尾，研究者建议网站做什么？",
+      "marks": [
+        {
+          "index": 7,
+          "role": "answer",
+          "option": "D",
+          "quote": "log in more often",
+          "reason": "建议的核心是增加登录频率。"
+        },
+        {
+          "index": 7,
+          "role": "trap",
+          "option": "A",
+          "quote": "secret codes",
+          "reason": "原文只提到密码，未提新技术。"
+        },
+        {
+          "index": 7,
+          "role": "trap",
+          "option": "B",
+          "quote": "incentive",
+          "reason": "激励的对象是登录频率，不是创意密码。"
+        },
+        {
+          "index": 6,
+          "role": "trap",
+          "option": "C",
+          "quote": "simple password",
+          "reason": "研究举了简单密码的例子，但未建议把密码简化。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问结尾研究者给网站的建议。听到 The researchers advise websites 后，直接抓 include more of an incentive 的对象。这里不是鼓励创意密码或简单密码，而是让 users log in more often。D 的 take steps to encourage users to log in more often 是对建议的同义改写。因此选 D。",
+          "refs": [
+            7
+          ]
+        }
+      ],
+      "strategy": "题干问 researchers advise websites 的建议。定位到 The researchers advise websites to include more of an incentive for users to log in more often。建议的落脚点是鼓励用户更频繁登录，D 的 take steps to encourage users to log in more often 是原句改写。B 中 incentive 虽然复现，但后面的对象不是 creative passwords。",
+      "pairs": [
+        {
+          "phrase": "The researchers advise websites",
+          "equivalent": "researchers advise websites",
+          "note": "题干定位。",
+          "index": 7
+        },
+        {
+          "phrase": "include more of an incentive",
+          "equivalent": "Take steps to encourage",
+          "note": "增加激励即采取措施鼓励。",
+          "index": 7
+        },
+        {
+          "phrase": "for users to log in more often",
+          "equivalent": "users to log in more often",
+          "note": "原词复现。",
+          "index": 7
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "这篇短文讲的是密码为什么难记以及一项研究的发现。开头用黑客进五角大楼的比喻，形容登录邮箱很麻烦；接着列举各种安全指引，包括不同账户用不同密码、混合字符、双重验证等。选含路标照片不是防黑客，而是向电脑证明你是人。正因为流程繁琐，我们常忘密码也不奇怪。芬兰阿尔托大学的研究发现，能否记住密码与密码本身关系不大，更取决于你预计会多频繁使用它；复杂密码常用反而好记，简单密码不常用也容易忘。最后研究者建议网站多给用户登录的理由。",
+      "refs": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    }
+  ]
+}

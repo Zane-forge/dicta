@@ -1,0 +1,396 @@
+{
+  "edition": "2025 年 12 月四级 · 第 2 套",
+  "sectionName": "Section A · News Report 2",
+  "titleEn": "A Restaurant Bans Kids Under 10",
+  "titleZh": "一家餐厅禁止10岁以下儿童入内",
+  "summary": "美国餐厅 Nettie's House 在网站宣布不再接待 10 岁以下儿童，引来批评与支持。餐厅给出的理由是噪音、空间不足、清理麻烦和儿童乱跑的安全责任。评论区有人强烈反对，认为这是对家庭的羞辱；也有人支持，认为餐厅有权自定规则。",
+  "structure": [
+    {
+      "label": "新规与反应",
+      "detail": "餐厅宣布不再接待10岁以下儿童并遭批评",
+      "start": 14,
+      "end": 14
+    },
+    {
+      "label": "餐厅给出的理由",
+      "detail": "噪音、空间、清理与安全责任",
+      "start": 15,
+      "end": 17
+    },
+    {
+      "label": "反对声音",
+      "detail": "批评者认为这对家庭不公平",
+      "start": 18,
+      "end": 22
+    },
+    {
+      "label": "支持声音",
+      "detail": "支持者认为餐厅有权自定规则",
+      "start": 23,
+      "end": 24
+    }
+  ],
+  "difficulty": "本篇围绕年龄限制展开，容易把餐厅受到批评误解为餐厅批评年轻顾客，也容易把公布新规的原因当作结果。听时抓住 no longer welcome 和 has the right to implement any rules 两处，区分批评者与支持者。",
+  "id": "cet4y202512-t2s1-q3-4",
+  "groupId": "cet4y202512-t2-p1-q1-7",
+  "section": "t2s1",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/cet4-2025-12-2.json",
+  "title": "News Report 2 · Questions 3–4",
+  "audio": "cet4y202512/audio/cet4y202512-t2-p1.mp3",
+  "passageAudio": {
+    "start": 140.36,
+    "end": 251.95
+  },
+  "sentences": [
+    {
+      "index": 14,
+      "start": 143.21,
+      "end": 152.61,
+      "text": "Nettie's House, a restaurant in America, has been hit with criticism after announcing on the website that children under the age of 10 are no longer welcome.",
+      "zh": "美国一家名为 Nettie's House 的餐厅在网站上宣布不再欢迎 10 岁以下的儿童后，遭到了批评。",
+      "phrase": "no longer welcome",
+      "meaning": "不再受欢迎，这里指不再接待",
+      "grammar": "主语 Nettie's House 后接同位语 a restaurant in America。has been hit with criticism 是现在完成时被动，表示餐厅受到批评；after announcing... 是时间状语，that 从句说明宣布的内容。",
+      "listening": "听到 Nettie's House 后，抓 no longer welcome 和 under the age of 10，确认对象和年龄线。"
+    },
+    {
+      "index": 15,
+      "start": 154.33,
+      "end": 165.35,
+      "text": "Among the reasons given for the decision, the restaurant cited \"noise levels, lack of space for high chairs, cleaning up crazy messes, and the liability of kids running around the restaurant\".",
+      "zh": "餐厅列举的理由包括“噪音水平、没有放高脚椅的空间、清理疯狂的残局，以及儿童在餐厅里乱跑的责任”。",
+      "phrase": "clean up crazy messes",
+      "meaning": "清理疯狂的杂乱",
+      "grammar": "Among the reasons 是介词短语前置，主语 the restaurant，谓语 cited，后面是四个并列名词短语作宾语，用 and 连接最后一个。",
+      "listening": "听到 reasons 和 cited，注意后面列举的 noise、space、cleaning up 和 liability，别把原因当成结果。"
+    },
+    {
+      "index": 16,
+      "start": 166.35,
+      "end": 169.11,
+      "text": "They decided that it was time to take control.",
+      "zh": "他们决定是时候采取控制了。",
+      "phrase": "take control",
+      "meaning": "掌管、控制局面",
+      "grammar": "They 指餐厅经营者。decided 后接 that 从句，it was time to do 表示“是时候做某事”。",
+      "listening": "听到 They decided 和 take control，确认餐厅的态度转变。"
+    },
+    {
+      "index": 17,
+      "start": 169.77,
+      "end": 175.19,
+      "text": "The decision wasn't made lightly, but some recent events pushed them to implement this new policy.",
+      "zh": "这一决定并非草率做出，但最近发生的一些事件促使他们实施这项新政策。",
+      "phrase": "push them to implement",
+      "meaning": "促使他们实施",
+      "grammar": "前一个分句用 wasn't made lightly 说明决定并非轻率；but 转折，some recent events 作主语，pushed them to implement 说明促成因素。",
+      "listening": "听到 wasn't made lightly 后再接 but，分清前半句的否定和后半句的推动力。"
+    },
+    {
+      "index": 18,
+      "start": 176.37,
+      "end": 181.57,
+      "text": "Responding to the post, one person commented that \"It is messed up beyond another level.",
+      "zh": "一位回应帖子的网友评论说：“这简直是乱套到了另一个层次。”",
+      "phrase": "messed up",
+      "meaning": "一团糟、令人无法接受",
+      "grammar": "Responding to the post 是现在分词短语作状语，说明时间；commented 后接 that 引导的宾语从句，引文里的 It 指餐厅的决定。",
+      "listening": "听到 Responding to the post 后转到评论区，抓 one person commented 和 messed up，确认这是反对声音。"
+    },
+    {
+      "index": 19,
+      "start": 182.27,
+      "end": 183.33,
+      "text": "Children are children.",
+      "zh": "孩子就是孩子。",
+      "phrase": "Children are children",
+      "meaning": "孩子就是孩子，天性难改",
+      "grammar": "同义反复句式，强调儿童天性。表达评论者的宽容态度，作为反对禁令的论据。",
+      "listening": "抓住这一句，确认反对者认为孩子行为正常。"
+    },
+    {
+      "index": 20,
+      "start": 184.31,
+      "end": 186.53,
+      "text": "Mums are tired and don't have time to cook.",
+      "zh": "妈妈们很累，没有时间做饭。",
+      "phrase": "don't have time to cook",
+      "meaning": "没有时间做饭",
+      "grammar": "两个并列谓语 are tired 和 don't have time，主语 Mums。说明家庭外出就餐的需求。",
+      "listening": "听到 Mums are tired，注意 don't have time to cook，理解为什么家庭需要餐厅。"
+    },
+    {
+      "index": 21,
+      "start": 187.31,
+      "end": 191.75,
+      "text": "Not welcoming children under 10 is a complete slap in the face to families.",
+      "zh": "不欢迎 10 岁以下儿童完全是给所有家庭的一记响亮耳光。",
+      "phrase": "a complete slap in the face",
+      "meaning": "一记响亮的耳光，指侮辱或打击",
+      "grammar": "动名词短语 Not welcoming children under 10 作主语，is 系动词，表语 a complete slap in the face 后接 to families 补充对象。",
+      "listening": "听到 slap in the face，确认评论者的强烈不满，对象是 families。"
+    },
+    {
+      "index": 22,
+      "start": 192.49,
+      "end": 194.77,
+      "text": "He felt so disappointed in the establishment.",
+      "zh": "他对这家餐厅感到非常失望。",
+      "phrase": "the establishment",
+      "meaning": "这家机构，这里指餐厅",
+      "grammar": "He 指上一句的评论者。felt 是系动词，so disappointed in... 表示对餐厅非常失望。注意 establishment 此处指餐厅。",
+      "listening": "听到 so disappointed 和 establishment，确认评论者的负面态度收尾。"
+    },
+    {
+      "index": 23,
+      "start": 195.65,
+      "end": 198.03,
+      "text": "There are others, however, who showed support for the restaurant's decision.",
+      "zh": "然而，也有其他人表示支持餐厅的决定。",
+      "phrase": "showed support for",
+      "meaning": "对……表示支持",
+      "grammar": "There are others 是存在句，however 表示转折，who 引导定语从句修饰 others，谓语是 showed support for。",
+      "listening": "听到 however 后转向，再听 others 和 showed support，知道视角切换为支持方。"
+    },
+    {
+      "index": 24,
+      "start": 199.45,
+      "end": 202.51,
+      "text": "They said it has the right to implement any rules it wants.",
+      "zh": "他们说餐厅有权实施任何它想要的规则。",
+      "phrase": "has the right to",
+      "meaning": "有权做某事",
+      "grammar": "They 指支持者。said 后接宾语从句，it 指餐厅。has the right to implement 表示有权利实施，any rules it wants 作宾语，其中 it wants 是定语从句修饰 rules。",
+      "listening": "听到 has the right 和 any rules，确认支持者的理由是有权自定规则。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 3,
+      "prompt": "What do we learn from the news report about the restaurant Nettie's House?",
+      "answer": "B",
+      "listen": "开头找餐厅公布的规则，听准年龄界线，再区分宣布了什么和为什么宣布。",
+      "evidence": [
+        14
+      ],
+      "clip": [
+        143.14,
+        152.71
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "It is no longer critical of younger customers.",
+          "zh": "它不再对年轻顾客持批评态度。",
+          "reason": "原文中受批评的是餐厅，而不是餐厅批评年轻顾客。A 把批评者和被批评者弄反了。",
+          "tag": "主被动颠倒",
+          "refs": [
+            14
+          ]
+        },
+        {
+          "key": "B",
+          "text": "It has banned kids under 10 from dining there.",
+          "zh": "它已禁止 10 岁以下儿童在那里就餐。",
+          "reason": "餐厅在网站宣布 no longer welcome children under the age of 10，也就是禁止 10 岁以下儿童就餐。",
+          "tag": "同义改写",
+          "refs": [
+            14
+          ]
+        },
+        {
+          "key": "C",
+          "text": "It is no longer as noisy and crowded as before.",
+          "zh": "它不再像以前那样嘈杂和拥挤。",
+          "reason": "噪音和空间不足是餐厅给出新规的原因，报道没有给出实施后的客流或噪声数据。",
+          "tag": "原因误为结果",
+          "refs": [
+            15
+          ]
+        },
+        {
+          "key": "D",
+          "text": "It has implemented a decision to expand business.",
+          "zh": "它已实施了一项扩大业务的决定。",
+          "reason": "原文只说餐厅决定实施新政策，没有提到扩张生意。D 改变了决定的内容。",
+          "tag": "原文未提",
+          "refs": [
+            16,
+            17
+          ]
+        }
+      ],
+      "promptZh": "我们从新闻报道中了解到 Nettie's House 餐厅的什么信息？",
+      "marks": [
+        {
+          "index": 14,
+          "role": "answer",
+          "option": "B",
+          "quote": "children under the age of 10",
+          "reason": "直接给出年龄限制，对应 10 岁以下儿童。"
+        },
+        {
+          "index": 14,
+          "role": "answer",
+          "option": "B",
+          "quote": "are no longer welcome",
+          "reason": "表明不再接待，对应禁止就餐。"
+        },
+        {
+          "index": 14,
+          "role": "trap",
+          "option": "A",
+          "quote": "has been hit with criticism",
+          "reason": "餐厅是受到批评的一方，不是批评年轻顾客的一方。"
+        },
+        {
+          "index": 15,
+          "role": "trap",
+          "option": "C",
+          "quote": "noise levels, lack of space",
+          "reason": "这些是餐厅给出的原因，不能推出餐厅现在不嘈杂拥挤。"
+        },
+        {
+          "index": 17,
+          "role": "trap",
+          "option": "D",
+          "quote": "implement this new policy",
+          "reason": "指的是实施新政策，不是扩大业务。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问从新闻中了解到 Nettie's House 的什么。开头听到餐厅名后，先跟住 announcing on the website 后面的 children under the age of 10 are no longer welcome。年龄线和否定式一起说明 10 岁以下孩子不再被接待，对应 B。听到 has been hit with criticism 时别误以为餐厅在批评年轻顾客，A 把方向弄反了。C 提到的 noise 和 space 只是餐厅给出的原因，不是实施后的结果。",
+          "refs": [
+            14,
+            15
+          ]
+        }
+      ],
+      "strategy": "题干问从报道了解到餐厅的什么。用餐厅名定位开头，重点听 announcing on the website 后面的年龄限制 no longer welcome。B 是对这一限制的同义概括。A 把受批评者与批评者颠倒，C 把原因当结果，D 把新政策误解为扩张。",
+      "pairs": [
+        {
+          "phrase": "children under the age of 10",
+          "equivalent": "kids under 10",
+          "note": "年龄线同义，children 换成 kids。",
+          "index": 14
+        },
+        {
+          "phrase": "are no longer welcome",
+          "equivalent": "has banned",
+          "note": "不再欢迎转变为禁止入内。",
+          "index": 14
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "prompt": "What do supporters say in response to the restaurant's new policy?",
+      "answer": "C",
+      "listen": "报道先引批评者，再转到支持者，留心后一方用什么理由支持餐厅。",
+      "evidence": [
+        24
+      ],
+      "clip": [
+        192.42,
+        202.61
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "It is fully aware of frequent customers' feelings.",
+          "zh": "它充分了解常客的感受。",
+          "reason": "原文没有提到常客的感受，支持者也没有从顾客情感角度论证。",
+          "tag": "原文未提",
+          "refs": []
+        },
+        {
+          "key": "B",
+          "text": "It caters to the tastes of different customers.",
+          "zh": "它迎合不同顾客的口味。",
+          "reason": "支持者只谈餐厅制定政策的权利，没有评价菜品或顾客口味。",
+          "tag": "原文未提",
+          "refs": []
+        },
+        {
+          "key": "C",
+          "text": "It is entitled to adopt any rules it wants.",
+          "zh": "它有权采用任何它想要的规则。",
+          "reason": "支持者说餐厅 has the right to implement any rules it wants，选项中的 entitled 对应这种权利。",
+          "tag": "同义改写",
+          "refs": [
+            24
+          ]
+        },
+        {
+          "key": "D",
+          "text": "It should announce its decisions online.",
+          "zh": "它应该在网上公布其决定。",
+          "reason": "在网站上宣布是餐厅已经做过的事，不是支持者提出的建议。D 把事实误当成支持者的立场。",
+          "tag": "时态与动作",
+          "refs": [
+            14
+          ]
+        }
+      ],
+      "promptZh": "支持者如何回应餐厅的新政策？",
+      "marks": [
+        {
+          "index": 24,
+          "role": "answer",
+          "option": "C",
+          "quote": "has the right to implement any rules it wants",
+          "reason": "直接说明餐厅有权自定规则，对应 be entitled to adopt any rules。"
+        },
+        {
+          "index": 14,
+          "role": "trap",
+          "option": "D",
+          "quote": "announcing on the website",
+          "reason": "这是餐厅已经做的事，不是支持者应提出的建议。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问支持者对新政策的回应。先听到 one person commented 和 messed up，接着是 children are children、slap in the face，这些是反对一方。听到 however 后转到 others who showed support。支持者的关键句是 They said it has the right to implement any rules it wants，正确选项 C 的 entitled 对应 has the right。D 的 online 来自开头餐厅已经在网站上宣布，不是支持者提出的要求。",
+          "refs": [
+            23,
+            24
+          ]
+        }
+      ],
+      "strategy": "题干问支持者的回应。先听到反对评论，转折词 however 后出现支持者。答案在结尾 They said it has the right to implement any rules it wants，对应 C。D 把餐厅已在网站公布的事实当成支持者的建议。",
+      "pairs": [
+        {
+          "phrase": "has the right",
+          "equivalent": "is entitled",
+          "note": "有权 的同义表达。",
+          "index": 24
+        },
+        {
+          "phrase": "implement any rules it wants",
+          "equivalent": "adopt any rules it wants",
+          "note": "实施 与 采用 可替换，规则内容相同。",
+          "index": 24
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "这条新闻讲的是一家美国餐厅 Nettie's House 在网站上宣布不再接待 10 岁以下儿童，引发争论。餐厅给出的理由是噪音大、没地方放高脚椅、清理麻烦，以及孩子乱跑带来的安全责任。新闻先引反对者，他们说孩子就是孩子、妈妈们很累，认为这是对家庭的羞辱。however 之后又引支持者，认为餐厅有权自定规则。听时注意被 hit with criticism 的是餐厅，不是餐厅批评顾客。",
+      "refs": [
+        14,
+        15,
+        19,
+        20,
+        21,
+        23,
+        24
+      ]
+    }
+  ]
+}

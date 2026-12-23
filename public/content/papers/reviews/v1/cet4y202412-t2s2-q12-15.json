@@ -1,0 +1,721 @@
+{
+  "edition": "2024 年 12 月四级 · 第 2 套",
+  "sectionName": "Section B · Conversation 2",
+  "titleEn": "Choosing a Sport for Their Son",
+  "titleZh": "为儿子选择运动",
+  "summary": "父母在讨论给儿子选哪一种课后运动。一方希望孩子不要做讨厌的事情，另一方提议足球却因呼吸问题被否决；随后建议室内羽毛球，但最终男士认为团队运动才是方向，推荐篮球来培养团队精神。女士接着提出排球，并提到混合队伍和奖学金机会，最后男士强调沙滩排球与室内排球完全不同。",
+  "structure": [
+    {
+      "label": "开场与顾虑",
+      "detail": "一方请求听自己说完，不希望孩子做讨厌的事",
+      "start": 19,
+      "end": 20
+    },
+    {
+      "label": "足球提议与拒绝",
+      "detail": "建议足球，但被呼吸问题否决",
+      "start": 21,
+      "end": 24
+    },
+    {
+      "label": "室内羽毛球提议",
+      "detail": "建议室内羽毛球并列举好处",
+      "start": 25,
+      "end": 27
+    },
+    {
+      "label": "团队运动与篮球",
+      "detail": "转向团队运动并推荐篮球",
+      "start": 28,
+      "end": 31
+    },
+    {
+      "label": "排球提议与沙滩排球澄清",
+      "detail": "女方提出排球，男方澄清两种排球不同",
+      "start": 32,
+      "end": 36
+    }
+  ],
+  "difficulty": "多种运动名称和理由交替出现，容易混淆。需要抓住每项运动是谁提议、关键考虑是什么（呼吸问题、室内环境、团队协作、奖学金），并留意最后沙滩排球与室内排球的比较。",
+  "id": "cet4y202412-t2s2-q12-15",
+  "groupId": "cet4y202412-t2-p2-q8-15",
+  "section": "t2s2",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/cet4-2024-12-2.json",
+  "title": "Conversation 2 · Questions 12–15",
+  "audio": "cet4y202412/audio/cet4y202412-t2-p2.mp3",
+  "passageAudio": {
+    "start": 183.74,
+    "end": 377.15
+  },
+  "sentences": [
+    {
+      "index": 19,
+      "start": 185.75,
+      "end": 187.03,
+      "text": "Please hear me out.",
+      "zh": "请听我把话说完。",
+      "phrase": "hear me out",
+      "meaning": "听我把话说完",
+      "grammar": "祈使句，please 后接动词原形 hear。out 表示完整地听完，不等同于单纯听见。",
+      "listening": "听到 hear me out，留意说话人准备陈述理由。"
+    },
+    {
+      "index": 20,
+      "start": 187.47,
+      "end": 194.25,
+      "text": "I don't want our son to spend his afternoons doing something he hates, even if it might prepare him for the future.",
+      "zh": "我不想让儿子下午都花在他讨厌的事情上，即使这件事可能为他的未来做准备。",
+      "phrase": "spend ... doing",
+      "meaning": "花费时间做某事",
+      "grammar": "主句 I don't want 后接宾语 our son 和不定式 to spend，doing something he hates 是 spend time doing 结构。even if 引导让步状语从句，表示即便可能有益也不愿勉强。",
+      "listening": "先抓 don't want 后面的 our son，再听 doing something he hates。even if 后的内容只是让步。"
+    },
+    {
+      "index": 21,
+      "start": 194.93,
+      "end": 197.81,
+      "text": "What about getting him to join a sport, like soccer?",
+      "zh": "让他参加一项运动怎么样，比如足球？",
+      "phrase": "What about doing",
+      "meaning": "做某事怎么样（用来提建议）",
+      "grammar": "What about 后接动名词 getting，get him to join 表示让他参加。like soccer 举例，并非确定选择。",
+      "listening": "听到 What about 后，等 getting him to join a sport，再用 like 确认建议的是足球。"
+    },
+    {
+      "index": 22,
+      "start": 198.49,
+      "end": 201.55,
+      "text": "From all the running and training, he could become quite athletic.",
+      "zh": "通过大量的跑动和训练，他可能会变得相当健壮。",
+      "phrase": "become quite athletic",
+      "meaning": "变得相当健壮/有运动能力",
+      "grammar": "From 表示通过某种方式，all the running and training 是例举。could become 表示可能性，并非保证。",
+      "listening": "先抓 running 和 training，再注意 could become 表达的是一种可能结果。"
+    },
+    {
+      "index": 23,
+      "start": 201.99,
+      "end": 206.85,
+      "text": "Not to mention the great physical benefits from exercising outside every day.",
+      "zh": "更不用说每天在户外锻炼对身体的巨大好处。",
+      "phrase": "not to mention",
+      "meaning": "更不用说，且不说",
+      "grammar": "Not to mention 是递进表达，用来补充更有利的一点。physical benefits 后面用 from 引出好处来源。",
+      "listening": "听到 Not to mention，知道这是在补充前一句，继续听 outside every day 对应的好处。"
+    },
+    {
+      "index": 24,
+      "start": 208.17,
+      "end": 212.85,
+      "text": "Um, I don't think he should be doing something so challenging with all his breathing issues.",
+      "zh": "嗯，我觉得以他所有的呼吸问题，不应该做这么有挑战性的事情。",
+      "phrase": "breathing issues",
+      "meaning": "呼吸问题",
+      "grammar": "I don't think 后的从句虽然是否定主句，实际语义否定在从句。with all his breathing issues 作原因状语，解释反对的理由。",
+      "listening": "先听 I don't think he should，再抓住 breathing issues，这是拒绝足球的关键原因。"
+    },
+    {
+      "index": 25,
+      "start": 213.89,
+      "end": 216.57,
+      "text": "What about playing an indoor sport, like badminton?",
+      "zh": "那玩一项室内运动怎么样，比如羽毛球？",
+      "phrase": "indoor sport",
+      "meaning": "室内运动",
+      "grammar": "playing an indoor sport 是 What about 的动名词结构，like badminton 举例，室内是对呼吸问题的回应。",
+      "listening": "听到 indoor 一词，注意它与之前室外运动形成对比。"
+    },
+    {
+      "index": 26,
+      "start": 217.25,
+      "end": 224.45,
+      "text": "The environment is easier to control, and he can still get a good workout, in addition to improving his hand-eye coordination.",
+      "zh": "室内环境更容易控制，而且他仍然能得到很好的锻炼，同时还能提高手眼协调能力。",
+      "phrase": "hand-eye coordination",
+      "meaning": "手眼协调",
+      "grammar": "主语 The environment 指室内环境。and 连接两项好处，in addition to 后再补充第三个好处，improving 是动名词。",
+      "listening": "先抓 easier to control，再听 get a good workout，最后注意 in addition to 后的 hand-eye coordination。"
+    },
+    {
+      "index": 27,
+      "start": 225.33,
+      "end": 229.95,
+      "text": "Besides, I could teach him some of the basics from my time as a badminton player.",
+      "zh": "此外，我还可以教他一些我当羽毛球运动员时学到的基本功。",
+      "phrase": "from my time as",
+      "meaning": "从我担任……的那段时间",
+      "grammar": "Besides 补充理由，I could teach 表示能力或可能性。from my time as a badminton player 提供经验的来源。",
+      "listening": "听到 Besides 后，留意说话人 own experience，as a badminton player 说明他/她曾打过羽毛球。"
+    },
+    {
+      "index": 28,
+      "start": 231.65,
+      "end": 234.61,
+      "text": "Um, I'm thinking team sports should be the way to go.",
+      "zh": "嗯，我觉得团队运动才是正确的方向。",
+      "phrase": "the way to go",
+      "meaning": "正确的做法/方向",
+      "grammar": "I'm thinking 后面的宾语从句说明当前看法，should 表明主观判断。team sports 是复数类别，与室内运动不同。",
+      "listening": "听到 I'm thinking，注意说话人转向 team sports，与前面的个人项目区分。"
+    },
+    {
+      "index": 29,
+      "start": 236.85,
+      "end": 241.03,
+      "text": "There's nothing like playing as part of a unit to accomplish a goal like winning a game or even a championship.",
+      "zh": "没有什么比作为集体的一员去实现目标更棒的了，比如赢得一场比赛甚至冠军。",
+      "phrase": "as part of a unit",
+      "meaning": "作为集体的一员",
+      "grammar": "There's nothing like 表示最高级比较，playing as part of a unit 是动名词短语作主语，to accomplish a goal 表示目的。",
+      "listening": "听到 There's nothing like，注意后面 playing as part of a unit 和最终目标 championship。"
+    },
+    {
+      "index": 30,
+      "start": 241.89,
+      "end": 250.91,
+      "text": "He could try basketball since many of the courts are indoors now and it's a sport that could help him understand team spirit while cooperating with others.",
+      "zh": "他可以试试篮球，因为现在许多球场都在室内，而且这项运动能帮助他在与他人合作的过程中理解团队精神。",
+      "phrase": "team spirit",
+      "meaning": "团队精神",
+      "grammar": "主句 He could try basketball，since 引导原因状语从句，说明可行性。it's a sport 后接 that 从句，说明篮球的功能。",
+      "listening": "先抓 basketball，再听 since 后解释室内场地，最后注意 team spirit while cooperating with others。"
+    },
+    {
+      "index": 31,
+      "start": 251.77,
+      "end": 255.21,
+      "text": "Maybe he could even join the school basketball team when he's ready.",
+      "zh": "等他准备好了，甚至可能加入校篮球队。",
+      "phrase": "join the school basketball team",
+      "meaning": "加入校篮球队",
+      "grammar": "Maybe 和 could 表示较弱的可能性，even 强调进一步的好处。when he's ready 是时间条件。",
+      "listening": "听到 Maybe 和 even，注意这是补充的远期可能，不是当前决定。"
+    },
+    {
+      "index": 32,
+      "start": 255.89,
+      "end": 257.79,
+      "text": "Oh, oh, what about volleyball?",
+      "zh": "哦，哦，那排球怎么样？",
+      "phrase": "what about",
+      "meaning": "……怎么样（用于提议）",
+      "grammar": "Oh, oh 是感叹，What about 后直接接名词 volleyball，是提议的一种方式。",
+      "listening": "两声 Oh, oh 后，留意新的运动名称 volleyball，表明转换讨论对象。"
+    },
+    {
+      "index": 33,
+      "start": 258.55,
+      "end": 264.89,
+      "text": "It's a team sport and they often have mixed-gender teams so he could socialize with both girls and boys.",
+      "zh": "这是一项团队运动，而且经常有男女混合的队伍，这样他就能和男生女生都交往。",
+      "phrase": "mixed-gender teams",
+      "meaning": "男女混合的队伍",
+      "grammar": "and 连接两个并列分句，so 引出结果。they 指 volleyball 的团队，socialize with both girls and boys 是社交好处。",
+      "listening": "先抓 team sport 和 mixed-gender teams，再听 so he could socialize 强调社交优势。"
+    },
+    {
+      "index": 34,
+      "start": 265.63,
+      "end": 272.59,
+      "text": "It's not as popular as some sports, which means he has better odds of possibly getting an athletic scholarship in the future.",
+      "zh": "它不像某些运动那么热门，这意味着他将来获得体育奖学金的机会可能更大。",
+      "phrase": "athletic scholarship",
+      "meaning": "体育奖学金",
+      "grammar": "which 引导非限制性定语从句，解释前面冷门带来的结果。better odds 表示更大几率，possibly 和 in the future 限定不确定性。",
+      "listening": "听到 not as popular 后，注意 which means 引出的奖学金机会，possibly 表明可能性。"
+    },
+    {
+      "index": 35,
+      "start": 273.47,
+      "end": 277.71,
+      "text": "I also believe you were a beach volleyball athlete yourself not so long ago.",
+      "zh": "我还记得你不久前自己就是沙滩排球运动员。",
+      "phrase": "not so long ago",
+      "meaning": "不久前",
+      "grammar": "I believe 后面的宾语从句说明说话人认为的事实。you were 是过去时，指对方曾有的身份。",
+      "listening": "听到 beach volleyball athlete，注意这是在说另一方的过去经历，不是对孩子的提议。"
+    },
+    {
+      "index": 36,
+      "start": 278.45,
+      "end": 285.27,
+      "text": "As I've said many times before, beach volleyball and indoor volleyball are completely different.",
+      "zh": "正如我之前说过很多次，沙滩排球和室内排球完全不同。",
+      "phrase": "completely different",
+      "meaning": "完全不同",
+      "grammar": "As 引导方式状语从句，主句主干是两个主语并列加 be 动词。are 表示当前判断，completely 加强程度。",
+      "listening": "先听 As I've said many times before，再抓 beach volleyball and indoor volleyball，最后听 are completely different。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 12,
+      "prompt": "Why is the woman opposed to their son joining a sport like soccer?",
+      "answer": "C",
+      "listen": "听正文时先留意女士对足球提出的顾虑。",
+      "evidence": [
+        24
+      ],
+      "clip": [
+        201.92,
+        212.95
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "He does not enjoy any ball games.",
+          "zh": "他不喜欢任何球类运动。",
+          "reason": "开头只是说不想让孩子花下午做自己讨厌的事。接下来女士还提议打羽毛球和排球，可见她反对足球有更具体的原因。",
+          "tag": "过度推断",
+          "refs": [
+            20
+          ]
+        },
+        {
+          "key": "B",
+          "text": "He has to prepare for the future.",
+          "zh": "他必须为未来做准备。",
+          "reason": "prepare him for the future 出现在 even if 后面，意思是哪怕这件事将来有帮助，也得考虑孩子眼下的情况。",
+          "tag": "曲解文意",
+          "refs": [
+            20
+          ]
+        },
+        {
+          "key": "C",
+          "text": "He has breathing problems.",
+          "zh": "他有呼吸问题。",
+          "reason": "breathing issues 是呼吸方面的问题。她担心孩子的身体状况承受不了足球这类运动的强度。",
+          "tag": "同义改写",
+          "refs": [
+            24
+          ]
+        },
+        {
+          "key": "D",
+          "text": "He is not up to anything challenging.",
+          "zh": "他无法胜任任何有挑战性的事情。",
+          "reason": "女士嫌足球对有呼吸问题的儿子太吃力，随后提议打室内羽毛球。选项把对一项运动的顾虑扩大到了所有有挑战的活动。",
+          "tag": "过度推断",
+          "refs": [
+            24
+          ]
+        }
+      ],
+      "promptZh": "为什么女士反对他们的儿子参加像足球这样的运动？",
+      "marks": [
+        {
+          "index": 24,
+          "role": "answer",
+          "option": "C",
+          "quote": "breathing issues",
+          "reason": "直接对应选项中的呼吸问题。"
+        },
+        {
+          "index": 24,
+          "role": "trap",
+          "option": "D",
+          "quote": "something so challenging",
+          "reason": "女士只担心对呼吸有问题的儿子太吃力，选项却扩大到任何有挑战性的事。"
+        },
+        {
+          "index": 20,
+          "role": "trap",
+          "option": "B",
+          "quote": "prepare him for the future",
+          "reason": "这里只是让步假设，并非反对足球的理由。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题目问女士为什么反对足球。听到男士提议 soccer 后，女士先回应 I don't think he should be doing something so challenging，接着听到 with all his breathing issues，说明她担心儿子的呼吸问题，选 C。选项 D 把对一项运动的担心扩大到任何事情，B 只抓住了 prepare him for the future 的让步，都不是女士反对的真正原因。",
+          "refs": [
+            20,
+            24
+          ]
+        }
+      ],
+      "strategy": "题干问女士反对足球的原因。定位女士否定句中的 with 短语，breathing issues 是关键，再排除扩大化和让步关系的干扰项。",
+      "pairs": [
+        {
+          "index": 24,
+          "phrase": "breathing issues",
+          "equivalent": "breathing problems",
+          "note": "同义改写，呼吸问题即选项中的病情。"
+        }
+      ]
+    },
+    {
+      "number": 13,
+      "prompt": "What does the man suggest their son try in order to understand team spirit?",
+      "answer": "D",
+      "listen": "听正文时先留意男士把团队精神与哪项运动联系起来。",
+      "evidence": [
+        30
+      ],
+      "clip": [
+        236.78,
+        251.01
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Soccer.",
+          "zh": "足球。",
+          "reason": "聊足球时，男士看中的是跑动训练和户外活动的好处。题目问团队精神，要听到他说 team spirit 的那段。",
+          "tag": "题干不符",
+          "refs": [
+            21,
+            30
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Badminton.",
+          "zh": "羽毛球。",
+          "reason": "羽毛球是女士提出的。她考虑的是室内环境容易控制，还能锻炼手眼协调。",
+          "tag": "主体不符",
+          "refs": [
+            25
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Volleyball.",
+          "zh": "排球。",
+          "reason": "排球出现在男士说完建议之后，是女士接着想到的。她看中男女可以同队以及以后争取奖学金的机会。",
+          "tag": "主体不符",
+          "refs": [
+            32
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Basketball.",
+          "zh": "篮球。",
+          "reason": "basketball 后面接 understand team spirit，意思是可以靠配合打篮球来体会团队合作。",
+          "tag": "原词复现",
+          "refs": [
+            30
+          ]
+        }
+      ],
+      "promptZh": "男士建议儿子尝试什么运动来理解团队精神？",
+      "marks": [
+        {
+          "index": 30,
+          "role": "answer",
+          "option": "D",
+          "quote": "basketball",
+          "reason": "男士直接建议的运动，对应正确选项。"
+        },
+        {
+          "index": 30,
+          "role": "answer",
+          "option": "D",
+          "quote": "understand team spirit while cooperating with others",
+          "reason": "说明打篮球可以培养题干问的团队精神。"
+        },
+        {
+          "index": 21,
+          "role": "trap",
+          "option": "A",
+          "quote": "soccer",
+          "reason": "这是之前提议的足球，与团队精神问题无关。"
+        },
+        {
+          "index": 25,
+          "role": "trap",
+          "option": "B",
+          "quote": "badminton",
+          "reason": "羽毛球是女士后来提的室内运动。"
+        },
+        {
+          "index": 32,
+          "role": "trap",
+          "option": "C",
+          "quote": "volleyball",
+          "reason": "排球由女士提出，不是男士建议。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题目问男士建议哪项运动来理解团队精神。男士先说团队运动才是方向，然后提到 He could try basketball，后面紧接 since many of the courts are indoors now 和 that could help him understand team spirit，所以选 D。足球、羽毛球、排球分别是不同轮次提到的选项，有的说话人不一致或没有提到团队精神。",
+          "refs": [
+            21,
+            25,
+            30,
+            32
+          ]
+        }
+      ],
+      "strategy": "题干问男士建议哪项运动并关注团队精神。在听到 team spirit 后，需回到前文或紧跟前文确认运动名称，注意说话人是否男士。",
+      "pairs": [
+        {
+          "index": 30,
+          "phrase": "basketball",
+          "equivalent": "Basketball",
+          "note": "原词复现，男士建议的运动。"
+        },
+        {
+          "index": 30,
+          "phrase": "team spirit",
+          "equivalent": "team spirit",
+          "note": "题干关键词原词复现。"
+        }
+      ]
+    },
+    {
+      "number": 14,
+      "prompt": "What is one of the woman's considerations in choosing a sport for her son?",
+      "answer": "C",
+      "listen": "听正文时先留意女士谈到排球时提及的未来机会。",
+      "evidence": [
+        34
+      ],
+      "clip": [
+        258.48,
+        272.69
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "The possibilities of joining the school sports team.",
+          "zh": "加入学校运动队的可能性。",
+          "reason": "加入校队是男士讲篮球时想到的下一步。题目对准女士选项目时考虑的好处。",
+          "tag": "主体不符",
+          "refs": [
+            31
+          ]
+        },
+        {
+          "key": "B",
+          "text": "The opportunities of winning some championships.",
+          "zh": "赢得一些冠军的机会。",
+          "reason": "winning a game or even a championship 是男士举的团队协作目标。女士后来讨论排球时说的是奖学金机会。",
+          "tag": "主体不符",
+          "refs": [
+            29
+          ]
+        },
+        {
+          "key": "C",
+          "text": "The chances of getting an athletic scholarship later on.",
+          "zh": "日后获得体育奖学金的机会。",
+          "reason": "better odds of getting an athletic scholarship 指获得体育奖学金的机会更大。运动的流行程度是她衡量机会的依据。",
+          "tag": "同义改写",
+          "refs": [
+            34
+          ]
+        },
+        {
+          "key": "D",
+          "text": "The odds of becoming a professional sportsman someday.",
+          "zh": "有朝一日成为职业运动员的可能性。",
+          "reason": "女士说的是以后可能争取到体育奖学金。选项沿用 odds 的概率表达，却把目标往后推成了做职业运动员。",
+          "tag": "偷换概念",
+          "refs": [
+            34
+          ]
+        }
+      ],
+      "promptZh": "女士在为儿子选择运动时考虑的因素之一是什么？",
+      "marks": [
+        {
+          "index": 34,
+          "role": "answer",
+          "option": "C",
+          "quote": "better odds",
+          "reason": "对应选项中的 chances，表示机会。"
+        },
+        {
+          "index": 34,
+          "role": "answer",
+          "option": "C",
+          "quote": "getting an athletic scholarship",
+          "reason": "直接对应体育奖学金。"
+        },
+        {
+          "index": 31,
+          "role": "trap",
+          "option": "A",
+          "quote": "join the school basketball team",
+          "reason": "加入校队是男士对篮球的补充，不是女士的考虑。"
+        },
+        {
+          "index": 29,
+          "role": "trap",
+          "option": "B",
+          "quote": "winning a game or even a championship",
+          "reason": "夺冠目标是男士描述团队协作时说的。"
+        },
+        {
+          "index": 34,
+          "role": "trap",
+          "option": "D",
+          "quote": "in the future",
+          "reason": "时间短语只修饰奖学金，不能推出职业运动员。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题目问女士选运动时考虑的因素。女士谈到排球时说 It's not as popular as some sports，然后 which means 引出 better odds of possibly getting an athletic scholarship in the future，说明她看重冷门项目带来的奖学金机会，选 C。A、B 是男士前面提过的内容，D 把奖学金换成了职业运动员。",
+          "refs": [
+            29,
+            31,
+            34
+          ]
+        }
+      ],
+      "strategy": "题干问女士的考虑。定位女士谈论排球优势的部分，注意 not as popular 后 which means 引出的结果，即获得奖学金的机会。",
+      "pairs": [
+        {
+          "index": 34,
+          "phrase": "better odds",
+          "equivalent": "chances",
+          "note": "better odds 与 chances 同义，都表示机会。"
+        },
+        {
+          "index": 34,
+          "phrase": "getting an athletic scholarship",
+          "equivalent": "getting an athletic scholarship",
+          "note": "原词复现，体育奖学金。"
+        }
+      ]
+    },
+    {
+      "number": 15,
+      "prompt": "What does the man say about beach volleyball?",
+      "answer": "A",
+      "listen": "听正文时先留意男士对沙滩排球和室内排球的比较。",
+      "evidence": [
+        36
+      ],
+      "clip": [
+        273.4,
+        285.37
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "It differs entirely from indoor volleyball.",
+          "zh": "它与室内排球完全不同。",
+          "reason": "completely different 是两种运动完全不一样，拿来比较的是沙滩排球和室内排球。",
+          "tag": "同义改写",
+          "refs": [
+            36
+          ]
+        },
+        {
+          "key": "B",
+          "text": "It appeals to both schoolgirls and schoolboys.",
+          "zh": "它对女学生和男学生都有吸引力。",
+          "reason": "男孩可以和女生、男生交朋友，是女士谈排球混合组队时说的。男士最后谈沙滩排球，回应的是他自己的运动经历。",
+          "tag": "对象错误",
+          "refs": [
+            33
+          ]
+        },
+        {
+          "key": "C",
+          "text": "It is less popular than indoor sports in the country.",
+          "zh": "它在这个国家不如室内运动受欢迎。",
+          "reason": "not as popular as some sports 是女士用来说明排球奖学金竞争的。选项改成沙滩排球比室内运动冷门，还额外加了全国范围。",
+          "tag": "对象错误",
+          "refs": [
+            34
+          ]
+        },
+        {
+          "key": "D",
+          "text": "It is completely different from other outdoor games.",
+          "zh": "它与其他户外运动完全不同。",
+          "reason": "completely different 听对了，接着听清比较的另一端。男士比的是沙滩排球和室内排球两种玩法。",
+          "tag": "偷换概念",
+          "refs": [
+            36
+          ]
+        }
+      ],
+      "promptZh": "关于沙滩排球，男士说了什么？",
+      "marks": [
+        {
+          "index": 36,
+          "role": "answer",
+          "option": "A",
+          "quote": "beach volleyball and indoor volleyball",
+          "reason": "明确比较对象。"
+        },
+        {
+          "index": 36,
+          "role": "answer",
+          "option": "A",
+          "quote": "completely different",
+          "reason": "直接对应完全不同。"
+        },
+        {
+          "index": 33,
+          "role": "trap",
+          "option": "B",
+          "quote": "socialize with both girls and boys",
+          "reason": "女士谈的是排球的社交好处，不是说沙滩排球。"
+        },
+        {
+          "index": 34,
+          "role": "trap",
+          "option": "C",
+          "quote": "not as popular as some sports",
+          "reason": "女士说的是排球的冷门程度，且比较对象不是沙滩排球。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题目问男士对沙滩排球的看法。最后女士提到男士曾是沙滩排球运动员，男士回应 As I've said many times before, beach volleyball and indoor volleyball are completely different，强调两种排球完全不同，选 A。B 和 C 是之前女士介绍排球时的好处，D 把比较对象换成了其他户外运动。",
+          "refs": [
+            33,
+            34,
+            36
+          ]
+        }
+      ],
+      "strategy": "题干问男士对沙滩排球的说法。定位男士最后一句回应，注意他提及两种排球的比较，completely different 是关键。",
+      "pairs": [
+        {
+          "index": 36,
+          "phrase": "beach volleyball and indoor volleyball",
+          "equivalent": "indoor volleyball",
+          "note": "提及比较对象，正确选项保留 indoor volleyball。"
+        },
+        {
+          "index": 36,
+          "phrase": "completely different",
+          "equivalent": "differs entirely",
+          "note": "同义改写：完全不同。"
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "这对父母在为儿子挑选一项课后运动。对话先由一方表达不希望孩子做讨厌的事情，另一方提议足球，却被有呼吸问题为由拒绝；接着建议室内羽毛球，举出易控制环境和手眼协调等好处。随后男士坚持团队运动才是方向，推荐篮球来培养团队精神，并提到将来可能加入校队。女士又提出排球，说混合队伍有社交便利，冷门项目还可能带来体育奖学金。最后男士强调沙滩排球和室内排球完全不同。",
+      "refs": [
+        19,
+        20,
+        21,
+        24,
+        25,
+        26,
+        28,
+        30,
+        33,
+        34,
+        36
+      ]
+    }
+  ]
+}

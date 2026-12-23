@@ -1,0 +1,400 @@
+{
+  "edition": "2025 年 6 月四级 · 第 2 套",
+  "sectionName": "Section A · News Report 2",
+  "titleEn": "Tim Peake Steps Down as Astronaut",
+  "titleZh": "蒂姆·皮克卸任宇航员转任大使",
+  "summary": "英国宇航员蒂姆·皮克宣布永久卸任欧洲航天局宇航员，转而担任科学与太空大使。他曾任陆军直升机飞行员，2009 年入选欧空局宇航员，2015 年完成空间站任务。他回顾这段经历时表示激动且收获颇丰，未来将继续支持欧洲和英国航天机构。",
+  "structure": [
+    {
+      "label": "卸任与转任",
+      "detail": "永久卸任宇航员，转任科学与太空大使",
+      "start": 12,
+      "end": 13
+    },
+    {
+      "label": "职业经历",
+      "detail": "早年飞行身份和主要太空任务",
+      "start": 14,
+      "end": 17
+    },
+    {
+      "label": "本人评价与未来计划",
+      "detail": "回顾 13 年机构工作，表达支持",
+      "start": 18,
+      "end": 21
+    }
+  ],
+  "difficulty": "人物身份与时间点密集，容易把当选年份 2009 与飞行年份 2015、卸任后的新角色相混淆。听时重点区分不同阶段的动作和评价对象。",
+  "id": "cet4y202506-t2s1-q3-4",
+  "groupId": "cet4y202506-t2-p1-q1-7",
+  "section": "t2s1",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/cet4-2025-06-2.json",
+  "title": "News Report 2 · Questions 3–4",
+  "audio": "cet4y202506/audio/cet4y202506-t2-p1.mp3",
+  "passageAudio": {
+    "start": 126.55,
+    "end": 242.45
+  },
+  "sentences": [
+    {
+      "index": 12,
+      "start": 129.04,
+      "end": 135.42,
+      "text": "British astronaut Tim Peake is stepping down permanently from his role as a European astronaut.",
+      "zh": "英国宇航员蒂姆·皮克将永久卸任欧洲航天局宇航员一职。",
+      "phrase": "step down",
+      "meaning": "卸任，离职",
+      "grammar": "is stepping down 用现在进行时表示即将发生的计划性动作，permanently 强调彻底离开。",
+      "listening": "听到 stepping down 和 permanently 时，确认他要离开宇航员岗位。"
+    },
+    {
+      "index": 13,
+      "start": 136.38,
+      "end": 144.92,
+      "text": "He's going to take up a full-time position as ambassador for science and space instead—work he's been doing since 2019.",
+      "zh": "他将转而担任科学和太空大使的全职职位，这项工作他从 2019 年起就一直在做。",
+      "phrase": "take up",
+      "meaning": "开始担任，接受（工作）",
+      "grammar": "instead 表示替代前面的宇航员工作。破折号后 work 是同位语，省略了 that/which，补充说明他自 2019 年以来一直在做相关工作。",
+      "listening": "听到 instead 后，注意新职位是 full-time，且自 2019 就在做相关工作。"
+    },
+    {
+      "index": 14,
+      "start": 144.92,
+      "end": 154.38,
+      "text": "The former British Army Air Corps helicopter pilot was selected as a European Space Agency astronaut in 2009.",
+      "zh": "这位前英国陆军航空兵直升机飞行员于 2009 年入选欧洲航天局宇航员。",
+      "phrase": "be selected as",
+      "meaning": "被选为",
+      "grammar": "former ... pilot 是主语，was 是系动词。be selected as 为被动语态，in 2009 是时间状语。",
+      "listening": "先抓 former 和 helicopter pilot，说明他的过往身份；再听 selected 和 2009 确定时间点。"
+    },
+    {
+      "index": 15,
+      "start": 155.32,
+      "end": 159.64,
+      "text": "He flew to the space station for a 6-month tour in 2015.",
+      "zh": "2015 年，他飞往空间站执行了为期 6 个月的任务。",
+      "phrase": "fly to",
+      "meaning": "飞往",
+      "grammar": "flew 是 fly 的过去式。for a 6-month tour 表示持续时长，in 2015 是执行任务的年份。",
+      "listening": "注意时间 2015 和 6-month，区分这是执行任务的年份，而不是入选年份。"
+    },
+    {
+      "index": 16,
+      "start": 160.72,
+      "end": 165.38,
+      "text": "The tour saw him control a robot on earth remotely from orbit.",
+      "zh": "那次任务中，他在轨道上远程操控了地球上的一台机器人。",
+      "phrase": "remotely from orbit",
+      "meaning": "在轨道上远程地",
+      "grammar": "The tour saw him control... 中 saw 后接不带 to 的不定式，表示他在任务期间做到的事。on earth 和 from orbit 对比地点。",
+      "listening": "听到 control a robot 后，区分 on earth 和 from orbit，确认地点关系。"
+    },
+    {
+      "index": 17,
+      "start": 166.36,
+      "end": 168.58,
+      "text": "He also helped dock two spacecraft.",
+      "zh": "他还协助完成了两艘航天器的对接。",
+      "phrase": "dock",
+      "meaning": "（航天器）对接",
+      "grammar": "helped 后接省略 to 的不定式 dock，表示协助做的动作。also 表明这是又一项任务。",
+      "listening": "听到 also 和 helped，后面动词 dock 说明另一项任务内容。"
+    },
+    {
+      "index": 18,
+      "start": 169.54,
+      "end": 173.84,
+      "text": "Tim said, \"Being an astronaut has been the most extraordinary experience.",
+      "zh": "蒂姆说：“作为一名宇航员是最非凡的经历。",
+      "phrase": "extraordinary experience",
+      "meaning": "非凡的经历",
+      "grammar": "Being an astronaut 动名词短语作主语，has been 是现在完成时。most 与 the 构成最高级。",
+      "listening": "听清 has been 和 the most，注意是他对身份的总体评价。"
+    },
+    {
+      "index": 19,
+      "start": 174.84,
+      "end": 181.46,
+      "text": "I've had the privilege of working with an exceptional team of individuals during the past 13 years with the agency.",
+      "zh": "在过去的 13 年里，我有幸与机构中一个出色的团队共事。",
+      "phrase": "have the privilege of",
+      "meaning": "有幸做……",
+      "grammar": "现在完成时 have had 表示持续到现在的经历。with the agency 说明团队属于欧空局。",
+      "listening": "抓住 past 13 years 和 exceptional team，理解他对团队的评价。"
+    },
+    {
+      "index": 20,
+      "start": 182.24,
+      "end": 185.2,
+      "text": "It has been incredibly exciting and rewarding.",
+      "zh": "这段经历极其令人兴奋且收获颇丰。",
+      "phrase": "incredibly exciting and rewarding",
+      "meaning": "非常令人兴奋且有益",
+      "grammar": "It 指代前文的 Being an astronaut / working with the agency。has been 延续到现在，两个形容词并列。",
+      "listening": "听到 incredibly 时注意它修饰后面两个褒义形容词，是正面评价。"
+    },
+    {
+      "index": 21,
+      "start": 185.86,
+      "end": 194.88,
+      "text": "By assuming the role of an ambassador for human flights to space, I'll continue to support the European and the UK space agencies.\"",
+      "zh": "通过担任载人航天大使，我将继续支持欧洲和英国航天机构。”",
+      "phrase": "assume the role",
+      "meaning": "承担，开始担任角色",
+      "grammar": "By assuming... 介词短语表方式。I'll continue to support 表示未来继续。the European and the UK space agencies 两个机构并列。",
+      "listening": "听到 By assuming 和 I'll continue 时，明白他先上任再继续支持机构。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 3,
+      "prompt": "What do we learn from the news report about Tim Peake?",
+      "answer": "D",
+      "listen": "把皮克先前的军中职业、入选航天员的年份和后来的任务分开。",
+      "evidence": [
+        14
+      ],
+      "clip": [
+        136.31,
+        154.48
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "He was once a full-time ambassador.",
+          "zh": "他曾经是一名全职大使。",
+          "reason": "原文说的是他今后将担任全职大使，而不是过去曾任全职大使。",
+          "tag": "时态混淆",
+          "refs": [
+            13
+          ]
+        },
+        {
+          "key": "B",
+          "text": "He was soon to retire from the army.",
+          "zh": "他即将从军队退役。",
+          "reason": "former 表明他早已离开军队，不是即将退役。",
+          "tag": "时态混淆",
+          "refs": [
+            14
+          ]
+        },
+        {
+          "key": "C",
+          "text": "He became an astronaut in 2015.",
+          "zh": "他在 2015 年成为一名宇航员。",
+          "reason": "入选欧洲航天局航天员的年份是 2009 年，2015 是执行太空任务的时间。",
+          "tag": "细节错位",
+          "refs": [
+            14,
+            15
+          ]
+        },
+        {
+          "key": "D",
+          "text": "He used to be a helicopter pilot.",
+          "zh": "他曾经是一名直升机飞行员。",
+          "reason": "入选时用了“前陆军直升机飞行员”的身份说明，因此可确定他以前开过直升机。",
+          "tag": "原文概括",
+          "refs": [
+            14
+          ]
+        }
+      ],
+      "promptZh": "关于蒂姆·皮克，我们从新闻中了解到什么？",
+      "marks": [
+        {
+          "index": 14,
+          "role": "answer",
+          "option": "D",
+          "quote": "helicopter pilot",
+          "reason": "直接说明他过去的职业是直升机飞行员。"
+        },
+        {
+          "index": 13,
+          "role": "trap",
+          "option": "A",
+          "quote": "He's going to take up a full-time position as ambassador",
+          "reason": "这里说的是将来的全职大使，不是过去。"
+        },
+        {
+          "index": 14,
+          "role": "trap",
+          "option": "B",
+          "quote": "former",
+          "reason": "former 表示过去离开军队，不是即将退役。"
+        },
+        {
+          "index": 14,
+          "role": "trap",
+          "option": "C",
+          "quote": "in 2009",
+          "reason": "2009 是入选航天员的年份，不是 2015。"
+        },
+        {
+          "index": 15,
+          "role": "trap",
+          "option": "C",
+          "quote": "in 2015",
+          "reason": "2015 是飞行任务年份，不是成为航天员的年份。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问关于皮克我们能了解到什么，是一道人物信息筛选题。开头宣布卸任，接着说他将担任全职大使，所以 A 把将来的角色说成过去，排除。后面听到 The former British Army Air Corps helicopter pilot，former 和 helicopter pilot 直接表明他曾经是直升机飞行员，D 正确。同时听到 2009 年入选，2015 年才是飞往空间站，所以 C 年份错；former 也说明军队经历早已结束，B 的 soon to retire 不对。",
+          "refs": [
+            13,
+            14,
+            15
+          ]
+        }
+      ],
+      "strategy": "题干问我们能从报道中了解到什么，需要从多个年份和身份中筛选。听到 The former British Army Air Corps helicopter pilot 直接对应过去的职业。其他选项分别把时间、身份错位，要抓到关键年份和 former 的含义。",
+      "pairs": [
+        {
+          "phrase": "helicopter pilot",
+          "equivalent": "helicopter pilot",
+          "note": "选项用 used to be 概括过去职业，核心名词原词复现。",
+          "index": 14
+        },
+        {
+          "phrase": "former",
+          "equivalent": "used to be",
+          "note": "former 表示过去身份，与 used to be 同义转换。",
+          "index": 14
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "prompt": "What does Tim Peake say about his work with the European Space Agency?",
+      "answer": "A",
+      "listen": "问题问本人怎样评价工作，留心他说出的两个感受。",
+      "evidence": [
+        20
+      ],
+      "clip": [
+        174.77,
+        185.3
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "It has been unbelievably exciting and rewarding.",
+          "zh": "令人难以置信地激动人心且有意义。",
+          "reason": "他把这段工作形容为非常令人兴奋、很有收获，选项只换了表示程度的副词。",
+          "tag": "同义替换",
+          "refs": [
+            20
+          ]
+        },
+        {
+          "key": "B",
+          "text": "It has been extraordinarily tough and demanding.",
+          "zh": "异常艰苦且要求严格。",
+          "reason": "原文的两个正面形容词与 tough 和 demanding 含义相反。",
+          "tag": "褒贬相反",
+          "refs": [
+            18,
+            20
+          ]
+        },
+        {
+          "key": "C",
+          "text": "It has contributed a great deal to human flights to space.",
+          "zh": "对人类太空飞行做出了巨大贡献。",
+          "reason": "原句谈个人感受，选项改成了对航天事业的贡献。",
+          "tag": "主体偷换",
+          "refs": [
+            21
+          ]
+        },
+        {
+          "key": "D",
+          "text": "It has given him exceptional privilege as an ambassador.",
+          "zh": "作为大使赋予了他特殊的荣誉。",
+          "reason": "这里评价的是航天局工作经历，选项把评价对象换成大使身份。",
+          "tag": "主体偷换",
+          "refs": [
+            19
+          ]
+        }
+      ],
+      "promptZh": "蒂姆·皮克如何评价他在欧洲航天局的工作？",
+      "marks": [
+        {
+          "index": 20,
+          "role": "answer",
+          "option": "A",
+          "quote": "incredibly exciting and rewarding",
+          "reason": "程度副词不同，核心形容词相同。"
+        },
+        {
+          "index": 18,
+          "role": "trap",
+          "option": "B",
+          "quote": "extraordinary experience",
+          "reason": "原文是正面最高级评价，B 的负面形容词不成立。"
+        },
+        {
+          "index": 21,
+          "role": "trap",
+          "option": "C",
+          "quote": "continue to support",
+          "reason": "将来继续支持，不是已做出巨大贡献。"
+        },
+        {
+          "index": 19,
+          "role": "trap",
+          "option": "D",
+          "quote": "privilege of working",
+          "reason": "privilege 是作为团队成员，不是大使身份。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问他怎么评价在欧空局的工作。定位到引语中谈到 agency 的部分，先听到 privilege of working with an exceptional team，是在说团队出色；继续听到 It has been incredibly exciting and rewarding，这是他对工作的总评。选项 A 只是把 incredibly 换成 unbelievably，核心形容词不变。B 说负面评价，方向相反；C 把个人感受说成事业贡献，D 把评价对象换成大使身份。听完最后两个形容词就选 A。",
+          "refs": [
+            19,
+            20,
+            21
+          ]
+        }
+      ],
+      "strategy": "题干锁定 Tim Peake 本人说的内容。听到表示感受的形容词时，确认是在评价什么。It 指代前面与机构共事的经历，incredibly 与 unbelievably 同义替换，exciting and rewarding 原词复现。需要把个人评价与对未来工作的支持区分开。",
+      "pairs": [
+        {
+          "phrase": "incredibly",
+          "equivalent": "unbelievably",
+          "note": "程度副词同义替换。",
+          "index": 20
+        },
+        {
+          "phrase": "exciting and rewarding",
+          "equivalent": "exciting and rewarding",
+          "note": "核心形容词原词复现。",
+          "index": 20
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "这篇新闻讲英国宇航员蒂姆·皮克宣布永久卸任欧洲航天局宇航员，转而担任科学和太空大使。他早年是陆军直升机飞行员，2009 年入选欧空局，2015 年执行空间站任务，期间远程控制地球上的机器人并参与飞船对接。他回顾 13 年经历非常激动且有收获，未来将以载人航天大使身份继续支持欧洲和英国航天机构。",
+      "refs": [
+        12,
+        13,
+        14,
+        15,
+        19,
+        20,
+        21
+      ]
+    }
+  ]
+}

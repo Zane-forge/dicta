@@ -1,0 +1,621 @@
+{
+  "edition": "2026 年 6 月四级 · 第 2 套",
+  "sectionName": "Section C · Passage 3",
+  "titleEn": "Gender Differences in Household Tasks",
+  "titleZh": "家务分工中的性别差异",
+  "summary": "这篇短文讨论家庭分工中的性别差异。通常人们归因于保守观念，新研究则认为是男女对不同家务和育儿活动的偏好不同。研究也提醒组内差异很大，并指出相关态度差异早在六岁时就出现。",
+  "structure": [
+    {
+      "label": "现象与两种解释",
+      "detail": "常见家庭分工差异及传统归因，再引出偏好解释",
+      "start": 26,
+      "end": 28
+    },
+    {
+      "label": "新研究的发现",
+      "detail": "人更愿承担喜欢的工作，男性偏好具体家务，且无一项育儿任务更受男性喜欢",
+      "start": 29,
+      "end": 34
+    },
+    {
+      "label": "研究提醒与结论",
+      "detail": "注意组内差异，并强调差异不等于不满",
+      "start": 35,
+      "end": 36
+    },
+    {
+      "label": "早期态度差异",
+      "detail": "以往研究发现家庭与职业态度的性别差异六岁即出现",
+      "start": 37,
+      "end": 39
+    }
+  ],
+  "difficulty": "本文先给出常见解释，再用 But 转入新研究，容易把“一般归因”和“新研究解释”混在一起。文中 within-group、attitudes towards family and career 等抽象表达需要结合上下文判断指代；听时要用转折、比较和限定词区分范围。",
+  "id": "cet4y202606-t2s3-q22-25",
+  "groupId": "cet4y202606-t2-p3-q16-25",
+  "section": "t2s3",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/cet4-2026-06-2.json",
+  "title": "Passage 3 · Questions 22–25",
+  "audio": "cet4y202606/audio/cet4y202606-t2-p3.mp3",
+  "passageAudio": {
+    "start": 361.3,
+    "end": 569.69
+  },
+  "sentences": [
+    {
+      "index": 26,
+      "start": 363.82,
+      "end": 369.7,
+      "text": "Women continue to spend more time than men taking care of children and doing chores around the house.",
+      "zh": "女性仍然比男性花更多时间照顾孩子以及在家做家务。",
+      "phrase": "take care of",
+      "meaning": "照顾",
+      "grammar": "主句是 Women continue to spend more time than men，taking care of children 和 doing chores 说明时间花在哪些事上。",
+      "listening": "先听 Women 作为主语，再抓 continue to spend more time，最后确认 taking care of children 和 doing chores 两项内容。"
+    },
+    {
+      "index": 27,
+      "start": 370.78,
+      "end": 375.28,
+      "text": "This is generally attributed to backward thinking and conservative values.",
+      "zh": "这通常被归因于落后的思想和保守的价值观。",
+      "phrase": "be attributed to",
+      "meaning": "被归因于",
+      "grammar": "This 指上一句女性承担更多家务的现象，谓语是被动语态 is generally attributed to，后面接两个名词并列作补语。",
+      "listening": "听到 is generally attributed to，重点往后抓 backward thinking 和 conservative values 两个并列内容。"
+    },
+    {
+      "index": 28,
+      "start": 376.38,
+      "end": 383.46,
+      "text": "But new research shows that such differences could be linked to differences in the preferences of males and females.",
+      "zh": "但新研究表明，这种差异可能与男性和女性偏好的差异有关。",
+      "phrase": "be linked to",
+      "meaning": "与……有关",
+      "grammar": "But 转折；主句 new research shows 后接 that 从句。such differences 指上一句提到的时间差异，differences in the preferences 中 in 引出差异所在。",
+      "listening": "听到 But 和 new research，注意这是换一种解释。跟住 such differences could be linked to 后面的 preferences。"
+    },
+    {
+      "index": 29,
+      "start": 386.4,
+      "end": 390.98,
+      "text": "The new study looked at how men and women were dividing work at home and why they divided it that way.",
+      "zh": "这项新研究考察了男性和女性如何分配家务，以及他们为什么这样分配。",
+      "phrase": "look at",
+      "meaning": "考察，研究",
+      "grammar": "looked at 后接 how 和 why 两个宾语从句，说明研究同时关注分配方式和原因。were dividing 是过去进行时。",
+      "listening": "听到 The new study looked at，准备接两个问题：how 和 why。分别对应分配方式和分配原因。"
+    },
+    {
+      "index": 30,
+      "start": 391.62,
+      "end": 397.12,
+      "text": "In general, both men and women took more responsibility for tasks they liked.",
+      "zh": "总的来说，男性和女性都更愿意承担他们喜欢的任务。",
+      "phrase": "take responsibility for",
+      "meaning": "承担责任",
+      "grammar": "In general 为总结性状语；both men and women 是并列主语；they liked 是定语从句修饰 tasks，省略了关系代词 that。",
+      "listening": "抓住 In general 后的总体结论：both men and women took more responsibility。听到 tasks they liked 时确认说的是喜欢的任务。"
+    },
+    {
+      "index": 31,
+      "start": 398.1,
+      "end": 402.92,
+      "text": "For example, men liked yard care and home maintenance more than women.",
+      "zh": "例如，男性比女性更喜欢庭院护理和房屋维护。",
+      "phrase": "yard care",
+      "meaning": "庭院护理",
+      "grammar": "For example 引出例子；men liked...more than women 是明确的比较结构。",
+      "listening": "听到 For example，快速抓住 liked 后的 yard care 和 home maintenance，再听 more than women 明确比较对象。"
+    },
+    {
+      "index": 32,
+      "start": 403.8,
+      "end": 407.8,
+      "text": "They leaned toward wanting primary responsibility for such tasks.",
+      "zh": "他们倾向于希望对这些任务承担主要责任。",
+      "phrase": "lean toward",
+      "meaning": "倾向于",
+      "grammar": "They 指上一句的 men；lean toward 后接动名词 wanting，表示倾向；such tasks 指上文的 yard care and home maintenance。",
+      "listening": "注意 They 指代上一句中的男性，跟住 lean toward 后面的 wanting primary responsibility 以及 such tasks。"
+    },
+    {
+      "index": 33,
+      "start": 408.42,
+      "end": 417.92,
+      "text": "The researchers stated that differences in enjoyment of household and childcare tasks matched how men and women chose to split tasks.",
+      "zh": "研究人员表示，对家务和育儿任务的喜好差异与男性和女性选择如何分工的情况是一致的。",
+      "phrase": "match",
+      "meaning": "与……一致",
+      "grammar": "stated 后接 that 宾语从句；从句主语是 differences in enjoyment of household and childcare tasks，matched 是谓语，后接 how 引导的从句作宾语。",
+      "listening": "先听 The researchers stated，再抓 differences in enjoyment 与 matched how men and women chose to split tasks 两组信息相互对应。"
+    },
+    {
+      "index": 34,
+      "start": 418.84,
+      "end": 424.8,
+      "text": "The researchers added that there was not a single childcare task that men liked more than women.",
+      "zh": "研究人员补充说，没有任何一项育儿任务是男性比女性更喜欢的。",
+      "phrase": "not a single",
+      "meaning": "连一个也没有，没有任何",
+      "grammar": "added 后接 that 从句；there was not a single childcare task 为完全否定，that men liked more than women 是定语从句修饰 task。",
+      "listening": "听到 not a single childcare task 时注意绝对否定，后半句 that men liked more than women 只是对喜欢程度做比较。"
+    },
+    {
+      "index": 35,
+      "start": 425.66,
+      "end": 432.52,
+      "text": "Keep in mind, however, that, as with any research on group differences, there were large within-group differences.",
+      "zh": "不过要记住，与所有关于群体差异的研究一样，群体内部也存在很大差异。",
+      "phrase": "keep in mind",
+      "meaning": "记住，牢记",
+      "grammar": "祈使句 Keep in mind 后接 that 宾语从句；however 表示转折；as with any research on group differences 是插入状；within-group differences 指群体内的个体差异。",
+      "listening": "听到 Keep in mind 和 however，准备接受提醒。重点抓住 within-group differences，确认差异在同一个群体内部。"
+    },
+    {
+      "index": 36,
+      "start": 433.68,
+      "end": 443.58,
+      "text": "The study's authors concluded that differences in men's and women's time spent on childcare and household tasks do not mean dissatisfaction.",
+      "zh": "研究作者总结说，男女在育儿和家务上花费时间的差异并不意味着不满。",
+      "phrase": "mean dissatisfaction",
+      "meaning": "意味着不满",
+      "grammar": "concluded 后接 that 宾语从句；从句主语是 differences in men's and women's time spent...，谓语 do not mean dissatisfaction。",
+      "listening": "先听 The study's authors concluded，再留意后面的 do not mean，确认结论是否定性的，不把差异等同于不满。"
+    },
+    {
+      "index": 37,
+      "start": 444.88,
+      "end": 452.1,
+      "text": "The authors noted that previous research revealed gender differences in attitudes towards family and career.",
+      "zh": "作者指出，以往研究揭示了在家庭和职业态度上的性别差异。",
+      "phrase": "previous research",
+      "meaning": "以往的研究",
+      "grammar": "noted 后接 that 宾语从句；从句主语是 previous research，谓语 revealed，宾语是 gender differences，介词短语 in attitudes towards family and career 修饰 differences。",
+      "listening": "听到 previous research 和 revealed 后，准备抓 gender differences in attitudes 后面的 towards family and career。"
+    },
+    {
+      "index": 38,
+      "start": 452.9,
+      "end": 456.1,
+      "text": "These differences appear as early as six years old.",
+      "zh": "这些差异早在六岁时就出现了。",
+      "phrase": "as early as",
+      "meaning": "早在……就",
+      "grammar": "These differences 指上一句的态度性别差异；appear 表示出现；as early as six years old 强调年龄很早。",
+      "listening": "抓住 as early as 后面的 six years old，明确差异出现的时间。"
+    },
+    {
+      "index": 39,
+      "start": 457.4,
+      "end": 468.6,
+      "text": "Girls that age already show more interest in helping and caring for others than boys do, and they already exhibit a greater orientation toward family versus career.",
+      "zh": "那个年龄的女孩已经比男孩表现出更多帮助和照顾他人的兴趣，而且她们已经表现出更偏向家庭而非职业的取向。",
+      "phrase": "orientation toward",
+      "meaning": "对……的取向",
+      "grammar": "Girls that age 是主语，show more interest in...than boys do 是第一个并列分句；and they already exhibit a greater orientation toward family versus career 是第二个，they 指女孩，versus 表示对比。",
+      "listening": "先抓 Girls that age 和 show more interest in，后面 helping and caring for others 与 boys do 作比较；再听 greater orientation toward family versus career。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 22,
+      "prompt": "How do people generally account for differences between men and women in the amount of time spent on housework?",
+      "answer": "B",
+      "listen": "用 generally 和 but 分开两种解释，题目问的是通常的归因。",
+      "evidence": [
+        27
+      ],
+      "clip": [
+        363.75,
+        383.56
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "By attributing them to current cultural influences.",
+          "zh": "将其归因于当今的文化影响。",
+          "reason": "原文说的是落后的思想和保守的价值观，范围比“当今的文化影响”更具体，不能简单替换。",
+          "tag": "概念不当",
+          "refs": [
+            27
+          ]
+        },
+        {
+          "key": "B",
+          "text": "By attributing them to conservative thinking.",
+          "zh": "将其归因于保守思想。",
+          "reason": "generally attributed to...conservative values 说明通常归因于保守价值观，选项用 conservative thinking 概括。",
+          "tag": "同义改写",
+          "refs": [
+            27
+          ]
+        },
+        {
+          "key": "C",
+          "text": "In terms of new genetic findings.",
+          "zh": "从新的遗传学发现的角度解释。",
+          "reason": "文中只提到偏好差异，没有出现遗传学或基因相关说法。",
+          "tag": "无中生有",
+          "refs": []
+        },
+        {
+          "key": "D",
+          "text": "In terms of personal preferences.",
+          "zh": "从个人偏好的角度解释。",
+          "reason": "偏好差异是 But 后新研究的解释，题干问的是通常的归因。",
+          "tag": "解释错位",
+          "refs": [
+            28
+          ]
+        }
+      ],
+      "promptZh": "人们通常如何解释男性和女性花在家务上的时间差异？",
+      "marks": [
+        {
+          "index": 27,
+          "role": "answer",
+          "option": "B",
+          "quote": "backward thinking and conservative values",
+          "reason": "通常归因的两个并列表述，正确项取其保守价值观侧。"
+        },
+        {
+          "index": 28,
+          "role": "turn",
+          "option": "D",
+          "quote": "But",
+          "reason": "转折提示后半句的新研究解释与通常归因不同。"
+        },
+        {
+          "index": 28,
+          "role": "trap",
+          "option": "D",
+          "quote": "preferences of males and females",
+          "reason": "D 的偏好对应新研究解释，不能回答题干所问的 generally。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题目问一般人通常怎么解释家务时间上的男女差异。开头先听到 Women continue to spend more time，接着 This is generally attributed to。跟住 attributed to 后面的 backward thinking 和 conservative values，就能确定答案选 B。后面有 But new research，说明偏好差异是另一种新解释，不要把它当成通常归因。",
+          "refs": [
+            26,
+            27,
+            28
+          ]
+        }
+      ],
+      "strategy": "题干问通常归因。先用 generally 定位到通常解释，注意它出现在 But 之前。听到 attributed to 后接 backward thinking and conservative values，再与选项中的 conservative thinking 对应。偏好是新研究的解释，不能套在 generally 上。",
+      "pairs": [
+        {
+          "index": 27,
+          "phrase": "attributed to",
+          "equivalent": "attributing",
+          "note": "题干用 account for，原文用 attributed to，选项 B 用 attributing 对应同一动作。"
+        },
+        {
+          "index": 27,
+          "phrase": "conservative values",
+          "equivalent": "conservative thinking",
+          "note": "选项将原文的保守价值观概括为保守思想。"
+        }
+      ]
+    },
+    {
+      "number": 23,
+      "prompt": "What did men lean toward doing according to the new study?",
+      "answer": "C",
+      "listen": "从庭院整理和房屋维护两个例子里，听出男性更愿意承担哪类家务。",
+      "evidence": [
+        32
+      ],
+      "clip": [
+        386.33,
+        407.9
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Sharing with women the chores they see necessary.",
+          "zh": "与女性分担他们认为必要的家务。",
+          "reason": "研究说的是人更愿承担喜欢的任务，没有提到男性认为某些家务必要才和女性分担。",
+          "tag": "原文未提",
+          "refs": []
+        },
+        {
+          "key": "B",
+          "text": "Dividing housework that is demanding for women.",
+          "zh": "分担对女性来说要求较高的家务。",
+          "reason": "例子比较的是喜欢程度，没有用“对女性困难”作为分工依据。",
+          "tag": "原文未提",
+          "refs": []
+        },
+        {
+          "key": "C",
+          "text": "Performing household tasks that they enjoy.",
+          "zh": "做他们喜欢的家务。",
+          "reason": "男性更喜欢庭院护理和房屋维护，并倾向于承担这些任务的主要责任，也就是做他们喜欢的家务。",
+          "tag": "同义概括",
+          "refs": [
+            30,
+            31,
+            32
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Doing tasks that are physically challenging.",
+          "zh": "做体力上具有挑战性的家务。",
+          "reason": "庭院和房屋维护可能涉及体力，但原文用喜欢而非体力挑战来解释男性的选择。",
+          "tag": "过度推断",
+          "refs": [
+            31
+          ]
+        }
+      ],
+      "promptZh": "根据这项新研究，男性倾向于做什么？",
+      "marks": [
+        {
+          "index": 31,
+          "role": "support",
+          "option": "C",
+          "quote": "men liked yard care and home maintenance",
+          "reason": "男性更喜欢的具体任务，成为正确项中 they enjoy 的依据。"
+        },
+        {
+          "index": 32,
+          "role": "answer",
+          "option": "C",
+          "quote": "primary responsibility for such tasks",
+          "reason": "结论说他们倾向于承担主要责任，such tasks 指前述他们喜欢的家务。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问男性根据研究倾向于做什么。先听到 In general，总的规律是 everyone takes more responsibility for tasks they liked。接着 For example 引出男性更喜欢 yard care 和 home maintenance。之后 They leaned toward 后面的 primary responsibility for such tasks。把喜欢和主动承担连起来，就是 C：做他们喜欢的家务。A、B 里的必要和难度都没有在原文出现。",
+          "refs": [
+            30,
+            31,
+            32
+          ]
+        }
+      ],
+      "strategy": "题干问男性 lean toward 做什么。先用 lean toward 定位到结论句，同时向前找例子。例子把男性更喜欢庭院护理和房屋维护说清后，结论中的 such tasks 就指向这些他们喜欢的家务。",
+      "pairs": [
+        {
+          "index": 31,
+          "phrase": "men liked",
+          "equivalent": "they enjoy",
+          "note": "like 与 enjoy 同义，说明选择的缘由是喜欢。"
+        },
+        {
+          "index": 31,
+          "phrase": "yard care and home maintenance",
+          "equivalent": "household tasks",
+          "note": "把具体家务概括为 household tasks。"
+        },
+        {
+          "index": 32,
+          "phrase": "such tasks",
+          "equivalent": "household tasks",
+          "note": "such tasks 指代前面喜欢的具体家务，选项概括为 household tasks。"
+        }
+      ]
+    },
+    {
+      "number": 24,
+      "prompt": "What should we keep in mind as regards any research on group differences?",
+      "answer": "A",
+      "listen": "留心 within 和 across 的范围，判断研究提醒我们在哪一层看差异。",
+      "evidence": [
+        35
+      ],
+      "clip": [
+        418.77,
+        432.62
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "The large within-group differences.",
+          "zh": "群体内部存在的巨大差异。",
+          "reason": "within-group differences 直接对应选项 A。",
+          "tag": "原词复现",
+          "refs": [
+            35
+          ]
+        },
+        {
+          "key": "B",
+          "text": "The great similarities across groups.",
+          "zh": "不同群体之间存在的巨大相似性。",
+          "reason": "原文说组内差异很大，选项却变成了不同群体之间的相似。",
+          "tag": "方向混淆",
+          "refs": [
+            35
+          ]
+        },
+        {
+          "key": "C",
+          "text": "The researchers' subjective biases.",
+          "zh": "研究人员的主观偏见。",
+          "reason": "作者提到的是组内差异，并没有提及研究人员的主观偏见。",
+          "tag": "无中生有",
+          "refs": []
+        },
+        {
+          "key": "D",
+          "text": "The noticeable overgeneralizations.",
+          "zh": "明显的过度概括。",
+          "reason": "组内差异大可以提醒人们避免过度概括，但原文直接指出的是 large within-group differences。",
+          "tag": "过度推断",
+          "refs": [
+            35
+          ]
+        }
+      ],
+      "promptZh": "关于任何群体差异研究，我们应该记住什么？",
+      "marks": [
+        {
+          "index": 35,
+          "role": "turn",
+          "option": "A",
+          "quote": "however",
+          "reason": "提示研究有重要提醒，答案在这之后。"
+        },
+        {
+          "index": 35,
+          "role": "answer",
+          "option": "A",
+          "quote": "large within-group differences",
+          "reason": "直接对应 A，within-group 限定为群体内部。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题目问关于群体差异研究该记住什么。听到 Keep in mind 和 however，就知道要出现提醒。后面 as with any research on group differences 说明适用条件，核心信息是 there were large within-group differences。重点在 within-group，也就是同一个群体内部差异大，不是在群体之间找相似。因此选 A。",
+          "refs": [
+            35
+          ]
+        }
+      ],
+      "strategy": "题干问研究提醒注意什么。听到 Keep in mind 后出现 however，说明这是与研究结论并列的提醒。后面的 as with any research on group differences 引出条件，核心在 there were large within-group differences。within 明确差异是在组内，不在组间。",
+      "pairs": [
+        {
+          "index": 35,
+          "phrase": "as with any research on group differences",
+          "equivalent": "any research on group differences",
+          "note": "题干问 any research on group differences，原文用相同条件引出提醒。"
+        },
+        {
+          "index": 35,
+          "phrase": "large within-group differences",
+          "equivalent": "The large within-group differences",
+          "note": "原文核心信息与正确项一致，within-group 强调组内。"
+        }
+      ]
+    },
+    {
+      "number": 25,
+      "prompt": "What did previous research reveal about gender differences in attitudes toward family and career?",
+      "answer": "D",
+      "listen": "听到具体年龄，分清研究观察的是家庭和职业态度差异何时出现，还是之后会产生什么影响。",
+      "evidence": [
+        38
+      ],
+      "clip": [
+        433.61,
+        456.2
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "They seem to be universal.",
+          "zh": "这种差异似乎是普遍存在的。",
+          "reason": "文中只说差异出现得早，不能推出所有文化背景下都普遍存在。",
+          "tag": "过度推断",
+          "refs": [
+            38,
+            39
+          ]
+        },
+        {
+          "key": "B",
+          "text": "They impact people's whole life.",
+          "zh": "这种差异影响人们的一生。",
+          "reason": "原文没有追踪这些差异对整个人生的影响。",
+          "tag": "无中生有",
+          "refs": []
+        },
+        {
+          "key": "C",
+          "text": "They shape one's role in society.",
+          "zh": "这种差异塑造了一个人在社会中的角色。",
+          "reason": "原文只描述态度和兴趣差异，没有讨论其如何决定社会角色。",
+          "tag": "无中生有",
+          "refs": []
+        },
+        {
+          "key": "D",
+          "text": "They appear at an early age.",
+          "zh": "这种差异在很小的年龄就会出现。",
+          "reason": "as early as six years old 对应 at an early age。",
+          "tag": "同义改写",
+          "refs": [
+            37,
+            38,
+            39
+          ]
+        }
+      ],
+      "promptZh": "以往研究揭示了家庭和职业态度上的性别差异有什么特点？",
+      "marks": [
+        {
+          "index": 37,
+          "role": "support",
+          "option": "D",
+          "quote": "gender differences in attitudes towards family and career",
+          "reason": "题干和选项中的 They 都指这些态度差异。"
+        },
+        {
+          "index": 38,
+          "role": "answer",
+          "option": "D",
+          "quote": "appear as early as six years old",
+          "reason": "直接说明差异出现得早，对应 D。"
+        },
+        {
+          "index": 39,
+          "role": "support",
+          "option": "D",
+          "quote": "Girls that age already show more interest in helping and caring for others",
+          "reason": "六岁女孩的具体表现支撑早期差异。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问 previous research 关于态度的性别差异有什么发现。先听到 previous research revealed gender differences in attitudes towards family and career。随后 These differences appear as early as six years old，直接说明差异出现得很早。再往后 Girls that age already show... 是补充例子，帮助确认。选 D。",
+          "refs": [
+            37,
+            38,
+            39
+          ]
+        }
+      ],
+      "strategy": "题干问 previous research 揭示了什么。先用 previous research 定位到上一句，听到态度差异后继续往下听。随后的 These differences 指这些态度差异，appear as early as six years old 直接说明出现得很早，可对应 D。",
+      "pairs": [
+        {
+          "index": 37,
+          "phrase": "previous research",
+          "equivalent": "previous research",
+          "note": "题干和原文都提到 previous research。"
+        },
+        {
+          "index": 38,
+          "phrase": "These differences appear as early as six years old",
+          "equivalent": "They appear at an early age.",
+          "note": "These differences 对应选项中的 They，six years old 概括为 early age。"
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "这段短文先提出一个常见现象：女性比男性花更多时间照顾孩子和做家务。一般人都把这归因于落后观念和保守价值观，但新研究把它和男女的偏好差异联系起来。研究发现人都会对自己喜欢的任务承担更多责任，男性更喜欢庭院护理和房屋维护，所以在这些任务上更主动。不过研究者提醒，群体内部差异也很大，这种分工差异并不意味着不满。最后讲到对家庭和职业的态度差异早在六岁就出现。",
+      "refs": [
+        26,
+        27,
+        28,
+        30,
+        31,
+        35,
+        36,
+        38
+      ]
+    }
+  ]
+}

@@ -1,0 +1,516 @@
+{
+  "edition": "2024 年 12 月四级 · 第 2 套",
+  "sectionName": "Section A · News Report 3",
+  "titleEn": "Indian Rescuers Save Elephant Trapped in Well",
+  "titleZh": "印度救援人员救助坠井大象",
+  "summary": "印度救援人员齐心协力，用起重机将一头掉入 20 英尺深井的大象救出。军官发现后先喂食并联系林业部门，救援队把大象吊上卡车，送去检查。大象经过几天观察后被成功放归野外。",
+  "structure": [
+    {
+      "label": "事件概述",
+      "detail": "暖心的救援行动及发生地点",
+      "start": 21,
+      "end": 22
+    },
+    {
+      "label": "大象被困",
+      "detail": "大象从丛林走入井中并被军官发现",
+      "start": 23,
+      "end": 24
+    },
+    {
+      "label": "求援与营救",
+      "detail": "军官喂食并求援，团队用起重机吊出大象",
+      "start": 25,
+      "end": 26
+    },
+    {
+      "label": "检查与放归",
+      "detail": "大象接受伤情评估，观察后放归野外",
+      "start": 27,
+      "end": 28
+    }
+  ],
+  "difficulty": "heartwarming 与 heartbreaking 发音接近但意义相反，容易听偏；开头几十名救援人员的行动和后面军官发现大象的情节容易混淆；结尾需要把 close supervision 和 released back into the wild 区分清楚，不能把观察阶段当成最终结果。",
+  "id": "cet4y202412-t2s1-q5-7",
+  "groupId": "cet4y202412-t2-p1-q1-7",
+  "section": "t2s1",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/cet4-2024-12-2.json",
+  "title": "News Report 3 · Questions 5–7",
+  "audio": "cet4y202412/audio/cet4y202412-t2-p1.mp3",
+  "passageAudio": {
+    "start": 248.33,
+    "end": 377.9
+  },
+  "sentences": [
+    {
+      "index": 21,
+      "start": 250.17,
+      "end": 261.53,
+      "text": "It was a heartwarming moment that dozens of Indian rescuers rallied together to use a crane in order to save an elephant trapped at the bottom of a 20-foot well.",
+      "zh": "这是一个暖心的时刻：数十名印度救援人员齐心协力，用起重机营救一头被困在 20 英尺深井底的大象。",
+      "phrase": "rallied together",
+      "meaning": "齐心协力，聚集在一起",
+      "grammar": "It 是形式主语，真正主语是 that 从句；dozens of Indian rescuers 是从句主语，in order to save 引出目的。",
+      "listening": "先抓 heartwarming moment，再听 that 从句；重点确认 rescuers 的动作和 in order to 后的目的。"
+    },
+    {
+      "index": 22,
+      "start": 262.31,
+      "end": 266.95,
+      "text": "The massive rescue effort took place last week close to an army camp.",
+      "zh": "这场大规模救援行动上周发生在一处军营附近。",
+      "phrase": "took place",
+      "meaning": "发生",
+      "grammar": "The massive rescue effort 指上一句的救援行动，close to an army camp 是地点状语，last week 给出时间。",
+      "listening": "留意 last week 和 close to，确认救援行动发生的时间和地点。"
+    },
+    {
+      "index": 23,
+      "start": 267.59,
+      "end": 271.13,
+      "text": "The elephant wandered out of the jungle and fell into the well.",
+      "zh": "大象从丛林里走出来，掉进了井里。",
+      "phrase": "wandered out of",
+      "meaning": "从……游荡出来",
+      "grammar": "and 连接 wandered 和 fell 两个并列动作，先走出丛林，再掉入井中。",
+      "listening": "分别抓住 wandered out of 和 fell into，弄清大象的行踪。"
+    },
+    {
+      "index": 24,
+      "start": 271.91,
+      "end": 278.23,
+      "text": "The army officers heard a noise coming from the well and realized an elephant was trapped deep inside.",
+      "zh": "军官们听到井里传来声响，意识到一头大象被困在深处。",
+      "phrase": "realized",
+      "meaning": "意识到",
+      "grammar": "heard 和 realized 是军官先后两个动作；coming from the well 修饰 noise，说明声音来源。",
+      "listening": "听到 army officers 后，确认这是谁；再听 heard 和 realized，军人是发现者。"
+    },
+    {
+      "index": 25,
+      "start": 279.15,
+      "end": 285.31,
+      "text": "The officers then threw in some food for the creature and called the local forest department for help.",
+      "zh": "军官们随后往井里扔了些食物给这头大象，并打电话向当地林业部门求助。",
+      "phrase": "for help",
+      "meaning": "寻求帮助",
+      "grammar": "then 表示时间先后；threw in 和 called 是并列动作，for help 说明打电话的目的。",
+      "listening": "先听 threw in some food，别和求助混淆；再听 called ... for help，抓住打电话对象和目的。"
+    },
+    {
+      "index": 26,
+      "start": 286.25,
+      "end": 295.13,
+      "text": "Video of the rescue operation shows how the team used a crane to lift up the huge animal out of the well and onto the back of a truck.",
+      "zh": "救援行动的视频显示，团队如何用起重机把这只巨大的动物从井里吊出来，放到卡车后部。",
+      "phrase": "lift up",
+      "meaning": "吊起",
+      "grammar": "shows how 引出展示的内容；used a crane 是手段，to lift up... and onto... 表示连续动作。",
+      "listening": "听到 video 和 crane 后，注意听 lift up 和 onto，确认大象被转移到哪里。"
+    },
+    {
+      "index": 27,
+      "start": 295.91,
+      "end": 300.61,
+      "text": "It was then taken to an examining room for evaluation of any injuries.",
+      "zh": "随后它被带到一个检查室，检查是否有伤。",
+      "phrase": "for evaluation of",
+      "meaning": "为了评估",
+      "grammar": "It 指上一句的大象；was taken 是被动语态，for evaluation of any injuries 说明带去检查的目的。",
+      "listening": "听清 It 指大象；再听 examining room 和 injuries，区分是谁接受检查。"
+    },
+    {
+      "index": 28,
+      "start": 301.49,
+      "end": 309.13,
+      "text": "The elephant was kept under close supervision for a few days before it was successfully released back into the wild.",
+      "zh": "大象被密切照看几天后，成功放归野外。",
+      "phrase": "released back into",
+      "meaning": "放回，放归",
+      "grammar": "before 连接两个阶段：先 close supervision 几天，再 released back；successfully 修饰放归这一结果。",
+      "listening": "先抓住 released back into the wild，这是最终结果；再回听 a few days 和 supervision，观察发生在放归前。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 5,
+      "prompt": "What does the report say dozens of Indians did last week?",
+      "answer": "B",
+      "listen": "听开头时先抓住群体动作，再听他们动用起重机要救什么，把军人的发现与救援队区分开。",
+      "evidence": [
+        21
+      ],
+      "clip": [
+        250.1,
+        261.63
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "They experienced a heartbreaking moment.",
+          "zh": "他们经历了一个令人心碎的时刻。",
+          "reason": "heartwarming 是暖心，heartbreaking 是令人心碎。开头用前一个词给场面定调。",
+          "tag": "反义混淆",
+          "refs": [
+            21
+          ]
+        },
+        {
+          "key": "B",
+          "text": "They gathered together to rescue an elephant.",
+          "zh": "他们聚集在一起营救一头大象。",
+          "reason": "第一句说数十名救援人员齐心协力用起重机救大象，B 中 gathered together 对应 rallied together，rescue 对应 save。",
+          "tag": "同义改写",
+          "refs": [
+            21,
+            22
+          ]
+        },
+        {
+          "key": "C",
+          "text": "They heard a noise from the bottom of a well.",
+          "zh": "他们听到井底传来噪音。",
+          "reason": "最先听见井里有动静的是附近军营的军官，不是题干里的几十名救援人员。",
+          "tag": "主体偷换",
+          "refs": [
+            24
+          ]
+        },
+        {
+          "key": "D",
+          "text": "They found an elephant wandering around a well.",
+          "zh": "他们发现一头大象在井边徘徊。",
+          "reason": "wandering 来自大象从丛林走出来，但它已掉进井里，并非被人发现时还在井边徘徊。",
+          "tag": "原词干扰",
+          "refs": [
+            23,
+            24
+          ]
+        }
+      ],
+      "promptZh": "报道说数十名印度人上周做了什么？",
+      "marks": [
+        {
+          "index": 21,
+          "role": "trap",
+          "option": "A",
+          "quote": "heartwarming",
+          "reason": "暖心与 heartbreaking 含义相反。"
+        },
+        {
+          "index": 21,
+          "role": "answer",
+          "option": "B",
+          "quote": "dozens of Indian rescuers",
+          "reason": "说明行动主体。"
+        },
+        {
+          "index": 21,
+          "role": "answer",
+          "option": "B",
+          "quote": "rallied together",
+          "reason": "对应 gathered together。"
+        },
+        {
+          "index": 21,
+          "role": "answer",
+          "option": "B",
+          "quote": "use a crane in order to save",
+          "reason": "点出营救方式和目的。"
+        },
+        {
+          "index": 23,
+          "role": "trap",
+          "option": "D",
+          "quote": "wandered out of the jungle",
+          "reason": "大象是走出丛林，不是围着井徘徊。"
+        },
+        {
+          "index": 23,
+          "role": "support",
+          "option": "D",
+          "quote": "fell into the well",
+          "reason": "说明大象已经掉进井里。"
+        },
+        {
+          "index": 24,
+          "role": "trap",
+          "option": "C",
+          "quote": "heard a noise coming from the well",
+          "reason": "听井里声音的是军官。"
+        },
+        {
+          "index": 24,
+          "role": "support",
+          "option": "D",
+          "quote": "realized an elephant was trapped deep inside",
+          "reason": "军官发现时大象已被困井底，并非在井边徘徊。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问几十名印度人上周做的事。开头听到 heartwarming moment 后，紧跟的 that 从句才是主体动作：dozens of Indian rescuers rallied together，说明他们聚到一起；接着 use a crane in order to save an elephant 点出救助方式。不要听到 heartwarming 就选 heartbreaking，含义相反；也不要听到 noise 就选听到声音，那是军官做的事。",
+          "refs": [
+            21,
+            22,
+            23,
+            24
+          ]
+        }
+      ],
+      "strategy": "题干锁定 dozens of Indians 和 last week。开头 heartwarming moment 后紧跟 that 从句，先抓 rallied together，再核对是救大象，避免把军官听到噪音误当答案。",
+      "pairs": [
+        {
+          "phrase": "dozens of Indian rescuers",
+          "equivalent": "dozens of Indians",
+          "note": "题干删去名词，主体一致。",
+          "index": 21
+        },
+        {
+          "phrase": "rallied together",
+          "equivalent": "gathered together",
+          "note": "同义改写，表示齐心协力。",
+          "index": 21
+        },
+        {
+          "phrase": "save an elephant",
+          "equivalent": "rescue an elephant",
+          "note": "动词同义，营救对象一致。",
+          "index": 21
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "prompt": "Why did the army officers call the local forest department?",
+      "answer": "B",
+      "listen": "先留意打电话的目的，把通话前后的动作分开。",
+      "evidence": [
+        25
+      ],
+      "clip": [
+        271.84,
+        285.41
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "To borrow their crane.",
+          "zh": "借用他们的起重机。",
+          "reason": "救援队后来确实用上了起重机。电话句只说军官打给林业部门求助，具体借什么设备没有说。",
+          "tag": "过度推断",
+          "refs": [
+            25,
+            26
+          ]
+        },
+        {
+          "key": "B",
+          "text": "To ask them for help.",
+          "zh": "向他们寻求帮助。",
+          "reason": "called the local forest department for help 中 for help 是打电话的目的，即向林业部门求援。喂食是之前做的事。",
+          "tag": "原词复现",
+          "refs": [
+            25
+          ]
+        },
+        {
+          "key": "C",
+          "text": "To report the strange noise.",
+          "zh": "报告奇怪的噪音。",
+          "reason": "井里的声响让军官发现了被困的大象。等他们打电话时，已经知道声响来源，并开始联系救援。",
+          "tag": "时序混淆",
+          "refs": [
+            24,
+            25
+          ]
+        },
+        {
+          "key": "D",
+          "text": "To get food for the elephant.",
+          "zh": "为大象获取食物。",
+          "reason": "军官先把食物扔给井里的大象，随后才打电话。threw in some food 和 called 各交代了一件事。",
+          "tag": "动作混淆",
+          "refs": [
+            25
+          ]
+        }
+      ],
+      "promptZh": "军官们为什么给当地林业部门打电话？",
+      "marks": [
+        {
+          "index": 25,
+          "role": "trap",
+          "option": "D",
+          "quote": "threw in some food",
+          "reason": "喂食是打电话前的动作，不是求助目的。"
+        },
+        {
+          "index": 25,
+          "role": "answer",
+          "option": "B",
+          "quote": "called the local forest department for help",
+          "reason": "直接说明电话对象和目的。"
+        },
+        {
+          "index": 24,
+          "role": "trap",
+          "option": "C",
+          "quote": "heard a noise coming from the well",
+          "reason": "军官先听到噪音，但电话目的不是报告噪音。"
+        },
+        {
+          "index": 26,
+          "role": "trap",
+          "option": "A",
+          "quote": "used a crane",
+          "reason": "起重机在后来的救援中使用，电话句没提借设备。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问军官打电话的目的。听到 called the local forest department 时，重点等后面的 for help，它直接说明是为了求助，选 B。注意 threw in some food 发生在前面，是喂食动作，D 把它当成打电话目的。C 里的 noise 只在发现时出现，打电话时军官已经清楚是大象。crane 是后文救援工具，电话里没提借设备。",
+          "refs": [
+            24,
+            25,
+            26
+          ]
+        }
+      ],
+      "strategy": "题干 Why 问原因，定位到打电话这个动作。听到 called 后紧跟 for help，就是目的；不要被前面 threw in some food 干扰，那只是前一个动作。起重机在后文才出现，不能推出借用设备。",
+      "pairs": [
+        {
+          "phrase": "called the local forest department",
+          "equivalent": "call the local forest department",
+          "note": "题干几乎原词出现。",
+          "index": 25
+        },
+        {
+          "phrase": "for help",
+          "equivalent": "ask them for help",
+          "note": "求助目的与选项同义。",
+          "index": 25
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "prompt": "What does the news report say happened finally?",
+      "answer": "A",
+      "listen": "听结尾时跟住大象的最终去向，把检查、观察和放归分开。",
+      "evidence": [
+        28
+      ],
+      "clip": [
+        295.84,
+        309.23
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "The elephant was able to return to the jungle.",
+          "zh": "大象能够返回丛林。",
+          "reason": "最后的 released back into the wild 表示放归野外，与 return to the jungle 同义。观察只是放归前的阶段。",
+          "tag": "同义改写",
+          "refs": [
+            28
+          ]
+        },
+        {
+          "key": "B",
+          "text": "The army officers were examined for injuries.",
+          "zh": "军官们接受了伤情检查。",
+          "reason": "接受伤情检查的是刚被吊出井的大象。上一句的 It 指大象，不是军官。",
+          "tag": "主体偷换",
+          "refs": [
+            27,
+            28
+          ]
+        },
+        {
+          "key": "C",
+          "text": "The army officers were rewarded for their rescue efforts.",
+          "zh": "军官们因救援努力获得了奖励。",
+          "reason": "后续只交代大象接受检查、观察和放归，没有说军官获得奖励。",
+          "tag": "无中生有",
+          "refs": [
+            27,
+            28
+          ]
+        },
+        {
+          "key": "D",
+          "text": "The elephant was given medical treatment for many days.",
+          "zh": "大象接受了多日的医疗治疗。",
+          "reason": "close supervision 是密切观察，不是连续多日的医疗治疗。检查在前，观察几天后放归。",
+          "tag": "概念偷换",
+          "refs": [
+            27,
+            28
+          ]
+        }
+      ],
+      "promptZh": "新闻报道说最终发生了什么？",
+      "marks": [
+        {
+          "index": 28,
+          "role": "answer",
+          "option": "A",
+          "quote": "released back into the wild",
+          "reason": "直接说明最终放归野外。"
+        },
+        {
+          "index": 28,
+          "role": "trap",
+          "option": "D",
+          "quote": "close supervision",
+          "reason": "密切观察被误读为多日医疗治疗。"
+        },
+        {
+          "index": 27,
+          "role": "trap",
+          "option": "B",
+          "quote": "examining room",
+          "reason": "接受检查的是大象，不是军官。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问最终发生的事。听结尾时先抓住 The elephant 和 kept under close supervision，这是放归前的观察阶段；接着注意 before 后面的 successfully released back into the wild，这才是最终结果，选 A。听到 examining room 时注意对象是大象。close supervision 是密切观察，不等于 many days 的医疗治疗。",
+          "refs": [
+            27,
+            28
+          ]
+        }
+      ],
+      "strategy": "题干 finally 指向结尾。最后一句的主语是 The elephant，先 close supervision，再 released back into the wild。放归野外才是最终结果，观察只是中间阶段。",
+      "pairs": [
+        {
+          "phrase": "released back into the wild",
+          "equivalent": "return to the jungle",
+          "note": "放归野外与返回丛林同义。",
+          "index": 28
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "这篇新闻按救援经过展开。开头说这是暖心时刻，几十名救援人员用起重机营救掉进 20 英尺井里的大象。接下来交代大象从丛林走进井里，军官听到声音才发现，先喂食再向林业部门求助。后文说团队用起重机把大象吊上卡车，送去检查，观察几天后放归野外。要特别注意 heartwarming 不是 heartbreaking，救援队和军官不是同一拨人，最后 released back into the wild 才是最终结果。",
+      "refs": [
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28
+      ]
+    }
+  ]
+}

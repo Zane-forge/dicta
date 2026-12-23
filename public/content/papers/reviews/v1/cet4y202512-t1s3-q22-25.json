@@ -1,0 +1,597 @@
+{
+  "edition": "2025 年 12 月四级 · 第 1 套",
+  "sectionName": "Section C · Passage 3",
+  "titleEn": "School Shoes Policy Sends Students Home",
+  "titleZh": "英国学生因校服鞋新规被送回家",
+  "summary": "英国塔弗汉姆高中开学首日，数十名学生因鞋子不符合新校服政策被劝返。校长称已提前邮件通知家长，并认为严格校服规定能改善学生表现。但部分家长抱怨校服费用加重生活负担，一位母亲不得不向自己的父母要钱买鞋。",
+  "structure": [
+    {
+      "label": "被劝返事件",
+      "detail": "学生因鞋子被送回家，系校服政策变化所致",
+      "start": 25,
+      "end": 27
+    },
+    {
+      "label": "政策通知与校服成本",
+      "detail": "校长提前邮件通知，校服价格对家庭造成压力",
+      "start": 28,
+      "end": 31
+    },
+    {
+      "label": "新规要求与不同态度",
+      "detail": "学校要求正式黑鞋，校长认可，家长视为负担",
+      "start": 32,
+      "end": 33
+    },
+    {
+      "label": "经济压力与家长案例",
+      "detail": "高通胀和能源账单加重负担，一位母亲为买鞋向自己父母求助",
+      "start": 34,
+      "end": 38
+    }
+  ],
+  "difficulty": "人名、数字和观点态度交替出现，容易混淆校长与家长的立场。注意抓住 said/held 的主语，区分政策制定者和受影响家庭；听到金额时核对对象是父母还是朋友。",
+  "id": "cet4y202512-t1s3-q22-25",
+  "groupId": "cet4y202512-t1-p3-q16-25",
+  "section": "t1s3",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/cet4-2025-12-1.json",
+  "title": "Passage 3 · Questions 22–25",
+  "audio": "cet4y202512/audio/cet4y202512-t1-p3.mp3",
+  "passageAudio": {
+    "start": 351.91,
+    "end": 551.56
+  },
+  "sentences": [
+    {
+      "index": 25,
+      "start": 353.95,
+      "end": 360.15,
+      "text": "Dozens of British students arriving for their first day of school on Tuesday were sent home over their shoes.",
+      "zh": "周二，几十名英国学生第一天上学就因鞋子问题被送回家。",
+      "phrase": "be sent home",
+      "meaning": "被要求回家",
+      "grammar": "主语是 Dozens of British students，arriving for their first day of school on Tuesday 是现在分词短语作定语，相当于 who were arriving。over their shoes 表示原因。",
+      "listening": "先听人数 Dozens of，再听 sent home，最后留意 over their shoes 明确原因。"
+    },
+    {
+      "index": 26,
+      "start": 361.99,
+      "end": 365.71,
+      "text": "About 30 students were turned away from Taverham High School in Norfolk, England.",
+      "zh": "大约30名学生在英格兰诺福克的塔弗汉姆高中被劝返。",
+      "phrase": "turn away",
+      "meaning": "拒绝进入，劝返",
+      "grammar": "被动语态 were turned away，from 后接学校名称和地点。",
+      "listening": "听到 turned away 时，确认学生没有被允许入校。"
+    },
+    {
+      "index": 27,
+      "start": 367.45,
+      "end": 373.19,
+      "text": "Headteacher, Dr Roger Harris, confirmed that this was due to a change in the school's uniform policy.",
+      "zh": "校长罗杰·哈里斯博士确认，这是因为学校的校服政策发生了变化。",
+      "phrase": "due to",
+      "meaning": "由于",
+      "grammar": "Headteacher 与 Dr Roger Harris 是同位语。confirmed 后接 that 宾语从句，this 指上一句学生被劝返一事。",
+      "listening": "听完 this was 后，重点听 due to 后面的 change in the school's uniform policy。"
+    },
+    {
+      "index": 28,
+      "start": 374.43,
+      "end": 381.31,
+      "text": "Harris, who became headteacher this year, said he notified parents of the updated rules in an email in June.",
+      "zh": "今年出任校长的哈里斯说，他六月份已通过电子邮件将更新后的规定通知了家长。",
+      "phrase": "notify sb of sth",
+      "meaning": "通知某人某事",
+      "grammar": "who 引导非限制性定语从句补充信息。he 指 Harris，notified 后接 parents，of the updated rules 说明内容，in an email in June 交代方式和时间。",
+      "listening": "先听 who became headteacher this year 判断校长是今年上任，再听 notified parents 和 in June，说明已提前通知。"
+    },
+    {
+      "index": 29,
+      "start": 382.39,
+      "end": 387.39,
+      "text": "The price of school uniforms can spark panic among families struggling with the high cost of living.",
+      "zh": "校服的价格会在因高生活成本而苦苦挣扎的家庭中引发恐慌。",
+      "phrase": "spark",
+      "meaning": "激起，触发",
+      "grammar": "主语是 The price，谓语 can spark，宾语是 panic，among families 表示范围，struggling with... 是现在分词作后置定语。",
+      "listening": "重点听 spark 后的情绪词 panic，同时关注 struggling with 修饰的是 families。"
+    },
+    {
+      "index": 30,
+      "start": 388.65,
+      "end": 390.61,
+      "text": "Nearly all British schools have uniforms.",
+      "zh": "几乎所有的英国学校都要求学生穿校服。",
+      "phrase": "Nearly all",
+      "meaning": "几乎所有",
+      "grammar": "简单句，have 表示“有（穿校服的规定）”，主语是 Nearly all British schools。",
+      "listening": "注意 nearly 不是 all，是“几乎全部”。"
+    },
+    {
+      "index": 31,
+      "start": 391.99,
+      "end": 398.31,
+      "text": "They cost parents an average of £337 per year for each secondary school child.",
+      "zh": "每个中学生每年的校服平均要花家长337英镑。",
+      "phrase": "an average of",
+      "meaning": "平均数",
+      "grammar": "主语 They 指校服，cost 后接双宾语 parents 和 an average of £337，per year for each secondary school child 作状语。",
+      "listening": "先听 They 指校服，再听 cost parents 后面的金额 £337。"
+    },
+    {
+      "index": 32,
+      "start": 399.65,
+      "end": 413.51,
+      "text": "According to the new rules, students of Taverham are required to wear smart black shoes appropriate for the workplace, Harris held that strengthened rules around school uniforms improved student outcomes and behavior.",
+      "zh": "根据新规定，塔弗汉姆的学生必须穿适合职场的黑色正装皮鞋；哈里斯认为，加强校服方面的规定改善了学生的表现和行为。",
+      "phrase": "be required to",
+      "meaning": "被要求，必须做某事",
+      "grammar": "句首 According to the new rules 作状语。主句 students of Taverham are required to wear smart black shoes，形容词短语 appropriate for the workplace 修饰 shoes。逗号后 Harris held that 引出观点，improved 后接两个并列宾语 student outcomes and behavior。",
+      "listening": "先听到 are required to wear 后接 smart black shoes，确认新规对鞋的要求。接着听 Harris held 后面的 improved student outcomes and behavior。"
+    },
+    {
+      "index": 33,
+      "start": 414.99,
+      "end": 419.35,
+      "text": "But for some parents, the school's restrictions are an unnecessary burden.",
+      "zh": "但对一些家长来说，学校的这些限制是不必要的负担。",
+      "phrase": "unnecessary burden",
+      "meaning": "不必要的负担",
+      "grammar": "But 表示转折，for some parents 是评价对象，the school's restrictions 指上文的新规定。",
+      "listening": "听到 But for some parents，注意态度转向负面，再听 unnecessary burden。"
+    },
+    {
+      "index": 34,
+      "start": 422.17,
+      "end": 425.83,
+      "text": "As annual inflation climbs over 10%, many households are on tight budgets.",
+      "zh": "随着年通胀率攀升至10%以上，许多家庭的预算都很紧张。",
+      "phrase": "tight budgets",
+      "meaning": "紧张的预算",
+      "grammar": "As 引导时间/原因状语从句，climbs over 10%，主句 many households are on tight budgets。",
+      "listening": "听到 As 和 climbs over 10% 抓住通胀背景，后面 on tight budgets 表示家庭经济压力。"
+    },
+    {
+      "index": 35,
+      "start": 426.95,
+      "end": 437.19,
+      "text": "Private rental prices in Britain rose 3.2% over the 12 months to July 2022, the largest jump since 2016.",
+      "zh": "英国的私人房租在截至2022年7月的12个月里上涨了3.2%，这是自2016年以来的最大涨幅。",
+      "phrase": "the largest jump",
+      "meaning": "最大涨幅",
+      "grammar": "主语 Private rental prices，谓语 rose，后面 3.2% 是幅度，over the 12 months to July 2022 是时间。逗号后 the largest jump since 2016 是同位语或独立结构，进一步说明涨幅。",
+      "listening": "先听 Private rental prices，再听 rose 3.2%，最后注意 the largest jump since 2016。"
+    },
+    {
+      "index": 36,
+      "start": 438.67,
+      "end": 440.97,
+      "text": "Soaring energy bills have made things worse.",
+      "zh": "飙升的能源账单让情况变得更糟。",
+      "phrase": "soaring",
+      "meaning": "迅速上涨的",
+      "grammar": "主语是 Soaring energy bills，have made 是现在完成时，things 指家庭经济状况，worse 是宾语补足语。",
+      "listening": "听到 Soaring energy bills 后，留意 have made things worse。"
+    },
+    {
+      "index": 37,
+      "start": 442.29,
+      "end": 451.35,
+      "text": "Lucinda May, mum of a Taverham student, said that she had to ask her parents for £65 to buy her child the correct pair of shoes.",
+      "zh": "塔弗汉姆一名学生的母亲露辛达·梅说，她不得不向自己的父母要65英镑，给孩子买一双合规的鞋子。",
+      "phrase": "ask sb for sth",
+      "meaning": "向某人要某物",
+      "grammar": "Lucinda May 后面的 mum of a Taverham student 是同位语。said 后接 that 宾语从句，从句中 she 指 Lucinda May，had to ask 表示不得不，her parents 指她的父母，for £65 是所求之物，to buy her child the correct pair of shoes 表目的。",
+      "listening": "先定位人名 Lucinda May，再听 had to ask her parents，金额 £65 和后面的目的 to buy shoes。"
+    },
+    {
+      "index": 38,
+      "start": 452.75,
+      "end": 458.75,
+      "text": "May said that the school's uniform policy showed the lack of regard for parents dealing with the high cost of living.",
+      "zh": "梅说，学校的校服政策表现出对应对高生活成本的家长缺乏体谅。",
+      "phrase": "lack of regard",
+      "meaning": "缺乏体谅，不关心",
+      "grammar": "May 是 Lucinda May 的简称。said 后接 that 从句，从句主语 the school's uniform policy，谓语 showed，宾语 lack of regard，for parents 引出对象，dealing with the high cost of living 为现在分词作定语。",
+      "listening": "听到 lack of regard，重点听 for parents，确认抱怨针对谁。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 22,
+      "prompt": "Why were dozens of British students sent home on Tuesday?",
+      "answer": "D",
+      "listen": "先听开头提到学生被送回家时身上哪样东西，再听校长确认的原因。",
+      "evidence": [
+        27
+      ],
+      "clip": [
+        353.88,
+        373.29
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "They weren't informed of the school's updated rules.",
+          "zh": "他们没有被告知学校更新的规定。",
+          "tag": "与原文相反",
+          "reason": "校长说六月已给家长发邮件通知，报道没把未获通知列作劝返原因。",
+          "refs": [
+            28
+          ]
+        },
+        {
+          "key": "B",
+          "text": "They arrived late for their first day of school.",
+          "zh": "他们在开学第一天迟到了。",
+          "tag": "无中生有",
+          "reason": "开学首日是时间，报道未说这些学生迟到。",
+          "refs": []
+        },
+        {
+          "key": "C",
+          "text": "They answered their headteacher's email in an impolite way.",
+          "zh": "他们以不礼貌的方式回复了校长的电子邮件。",
+          "tag": "无中生有",
+          "reason": "邮件是校长发给家长的，没有学生无礼回复的情节。",
+          "refs": []
+        },
+        {
+          "key": "D",
+          "text": "They didn't wear the shoes required by the school's new policy.",
+          "zh": "他们没有穿学校新政策要求的鞋子。",
+          "tag": "原文概括",
+          "reason": "开头交代学生因鞋子被劝返，后文补充新规要求穿正式黑鞋，由此可知他们穿的鞋不合要求。",
+          "refs": [
+            25,
+            27,
+            32
+          ]
+        }
+      ],
+      "promptZh": "为什么几十名英国学生周二被送回家？",
+      "marks": [
+        {
+          "index": 25,
+          "role": "support",
+          "option": "D",
+          "quote": "sent home over their shoes",
+          "reason": "指出劝返原因与鞋子有关。"
+        },
+        {
+          "index": 27,
+          "role": "answer",
+          "option": "D",
+          "quote": "a change in the school's uniform policy",
+          "reason": "对应题干问的原因：政策改变导致学生不符合要求。"
+        },
+        {
+          "index": 28,
+          "role": "trap",
+          "option": "A",
+          "quote": "notified parents of the updated rules",
+          "reason": "说明家长已知晓规定，排除未告知的说法。"
+        },
+        {
+          "index": 32,
+          "role": "support",
+          "option": "D",
+          "quote": "smart black shoes",
+          "reason": "具体说明新政策对鞋子的要求。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题目问学生为什么被送回家。开头先听到 dozens of British students 和 sent home over their shoes，说明和鞋子有关。接着校长确认 this was due to a change in the school's uniform policy，因果关系明确；干扰项 A 把重点放在未告知，但后文说六月已发邮件通知家长。听到 smart black shoes 后可以确认，他们没穿新政策要求的鞋，选 D。",
+          "refs": [
+            25,
+            27,
+            28,
+            32
+          ]
+        }
+      ],
+      "strategy": "题干问学生被送回家的原因。开头先出现 sent home over their shoes，说明与鞋子有关；随后校长的确认句用 this was due to 点明是校服政策变化。结合后文新规对鞋子的具体描述，可确定他们穿了不合规的鞋。",
+      "pairs": [
+        {
+          "index": 25,
+          "phrase": "sent home",
+          "equivalent": "sent home",
+          "note": "题干原词复现，定位被送回家的事件。"
+        },
+        {
+          "index": 27,
+          "phrase": "a change in the school's uniform policy",
+          "equivalent": "the school's new policy",
+          "note": "政策变化与选项中的新政策对应。"
+        },
+        {
+          "index": 32,
+          "phrase": "smart black shoes",
+          "equivalent": "the shoes required by the school's new policy",
+          "note": "新规要求的鞋子与选项中的鞋类要求对应。"
+        }
+      ]
+    },
+    {
+      "number": 23,
+      "prompt": "What can the price of school uniforms spark among families in financial difficulty?",
+      "answer": "D",
+      "listen": "先听到 price of school uniforms，再紧接 spark 后面的情绪词。",
+      "evidence": [
+        29
+      ],
+      "clip": [
+        374.36,
+        387.49
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Riots.",
+          "zh": "骚乱。",
+          "tag": "无中生有",
+          "reason": "报道谈家庭的情绪反应，未提骚乱。",
+          "refs": []
+        },
+        {
+          "key": "B",
+          "text": "Anger.",
+          "zh": "愤怒。",
+          "tag": "情绪混淆",
+          "reason": "这里强调因负担不起而慌张，和愤怒的含义不同。",
+          "refs": [
+            29
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Disputes.",
+          "zh": "争议。",
+          "tag": "无中生有",
+          "reason": "原句讲情绪，没有说家庭成员发生争执。",
+          "refs": []
+        },
+        {
+          "key": "D",
+          "text": "Panic.",
+          "zh": "恐慌。",
+          "tag": "原词复现",
+          "reason": "讲者把校服价格同困难家庭的恐慌直接连在一起，panic 就是他们可能产生的反应。",
+          "refs": [
+            29
+          ]
+        }
+      ],
+      "promptZh": "校服价格会在经济困难的家庭中引发什么？",
+      "marks": [
+        {
+          "index": 29,
+          "role": "answer",
+          "option": "D",
+          "quote": "panic",
+          "reason": "对应题干问引发的情绪。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题目问校服价格会引发什么。听到 the price of school uniforms 后，重点抓动词 can spark 后面的名词 panic。题干里 families in financial difficulty 和原文 families struggling with the high cost of living 是同义改写，所以这里说的就是经济困难家庭的恐慌反应，选 D。",
+          "refs": [
+            29
+          ]
+        }
+      ],
+      "strategy": "题干问校服价格对困难家庭的影响。定位句 29 中 the price of school uniforms can spark panic，题目里的 financial difficulty 对应 struggling with the high cost of living。听懂 spark 后接的名词即可。",
+      "pairs": [
+        {
+          "index": 29,
+          "phrase": "The price of school uniforms",
+          "equivalent": "the price of school uniforms",
+          "note": "题干原词复现，定位主语。"
+        },
+        {
+          "index": 29,
+          "phrase": "spark",
+          "equivalent": "spark",
+          "note": "动词原词复现，注意后面的结果。"
+        },
+        {
+          "index": 29,
+          "phrase": "panic",
+          "equivalent": "Panic",
+          "note": "答案词原词复现。"
+        }
+      ]
+    },
+    {
+      "number": 24,
+      "prompt": "What did the headteacher think of the school's new uniform rules?",
+      "answer": "B",
+      "listen": "校长和家长对新规态度不同，听清校长认为学生哪两方面能改善。",
+      "evidence": [
+        32
+      ],
+      "clip": [
+        391.92,
+        413.61
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "They strengthened the school's discipline and order.",
+          "zh": "它们加强了学校的纪律和秩序。",
+          "tag": "偷换概念",
+          "reason": "校长点名的是学生的表现，选项扩大为全校纪律和秩序。",
+          "refs": [
+            32
+          ]
+        },
+        {
+          "key": "B",
+          "text": "They improved student behavior and performance.",
+          "zh": "它们改善了学生的行为和表现。",
+          "tag": "同义改写",
+          "reason": "校长认为更严格的校服要求能改善学生的行为和学习表现，两项效果均对应。",
+          "refs": [
+            32
+          ]
+        },
+        {
+          "key": "C",
+          "text": "They enhanced the positive image of the school.",
+          "zh": "它们提升了学校的正面形象。",
+          "tag": "原文未提",
+          "reason": "他没有以提升学校形象作论据。",
+          "refs": []
+        },
+        {
+          "key": "D",
+          "text": "They rendered the school unique in the district.",
+          "zh": "它们使学校在该地区独树一帜。",
+          "tag": "原文未提",
+          "reason": "文中没有拿该校与同地区其他学校比较。",
+          "refs": []
+        }
+      ],
+      "promptZh": "校长如何看待学校新的校服规定？",
+      "marks": [
+        {
+          "index": 32,
+          "role": "answer",
+          "option": "B",
+          "quote": "improved student outcomes and behavior",
+          "reason": "对应选项中的 improved student behavior and performance，outcomes 与 performance 同义。"
+        },
+        {
+          "index": 32,
+          "role": "trap",
+          "option": "A",
+          "quote": "strengthened rules around school uniforms",
+          "reason": "该句只说加强了关于校服的规定，不是全校纪律。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题目问校长的看法。听的时候先出现新的着装规则，接着出现 Harris held that，后面的 improved student outcomes and behavior 才是校长的评价。选项 B 把 outcomes 换成 performance，意思相同；A 扩大到学校纪律，C 和 D 原文没有提及。所以选 B。",
+          "refs": [
+            32
+          ]
+        }
+      ],
+      "strategy": "题干锁定校长的看法。听力中听到 Harris held that 后，注意两个名词 outcomes and behavior，对应学生表现和行为。要注意逗号前是对学生的穿衣要求，不是校长的评价。",
+      "pairs": [
+        {
+          "index": 32,
+          "phrase": "improved student outcomes and behavior",
+          "equivalent": "improved student behavior and performance",
+          "note": "outcomes 与 performance 同义，语序调整。"
+        }
+      ]
+    },
+    {
+      "number": 25,
+      "prompt": "What did Lucinda May have to do to buy her child the correct pair of shoes?",
+      "answer": "A",
+      "listen": "同时记录母亲为了买鞋向谁求助、所求金额，金额相同也要核对人物。",
+      "evidence": [
+        37
+      ],
+      "clip": [
+        438.6,
+        451.45
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Turn to her parents for help.",
+          "zh": "向她的父母求助。",
+          "tag": "原文概括",
+          "reason": "为了给孩子买合规的鞋，May 向自己的父母开口要65英镑，所以是找父母帮忙。",
+          "refs": [
+            37
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Tighten her monthly budget.",
+          "zh": "压缩她的月度预算。",
+          "tag": "背景混淆",
+          "reason": "预算紧是许多家庭的背景，May 讲的具体动作是求助父母。",
+          "refs": [
+            34
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Borrow £65 from her friend.",
+          "zh": "向她的朋友借65英镑。",
+          "tag": "主体偷换",
+          "reason": "65英镑吻合，出钱的人却由父母换成了朋友。",
+          "refs": [
+            37
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Postpone paying her other bills.",
+          "zh": "推迟支付她的其他账单。",
+          "tag": "原文未提",
+          "reason": "文章提到能源账单上涨，但没说 May 为买鞋延后付账。",
+          "refs": []
+        }
+      ],
+      "promptZh": "露辛达·梅为了给孩子买一双合规的鞋子不得不做什么？",
+      "marks": [
+        {
+          "index": 37,
+          "role": "answer",
+          "option": "A",
+          "quote": "ask her parents for £65",
+          "reason": "直接对应向父母求助并说明金额。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题目问 Lucinda May 为了给孩子买鞋做了什么。听到 Lucinda May 后，跟着 had to ask，接下来 her parents 是要点，并且要听清金额 £65。选项 C 也提到 £65，但对象是 friend；原文明确是 her parents，所以选 A。",
+          "refs": [
+            37
+          ]
+        }
+      ],
+      "strategy": "题干锁定 Lucinda May 的具体做法。听到名字后，重点抓 had to ask her parents for £65，其中 her parents 指她自己的父母。干扰项 C 保留 65 英镑但把对象换成朋友，注意区分。",
+      "pairs": [
+        {
+          "index": 37,
+          "phrase": "ask her parents for £65",
+          "equivalent": "Turn to her parents for help",
+          "note": "向父母求助的同义改写，金额补充细节。"
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "这篇短文围绕英国学校严格校服政策引发的家庭负担展开。开头说塔弗汉姆高中开学第一天，几十名学生因鞋子问题被送回家。校长确认原因出在校服政策变化上，他早在六月就发邮件通知过家长。接着文章转向校服价格：它会让已经在高生活成本中挣扎的家庭感到恐慌，而英国中学生每年校服平均花费 337 英镑。新规要求学生穿适合职场的黑色皮鞋，校长认为这能改善学生表现和行为，但转折词 But 引出部分家长的不满，他们认为这是不必要的负担。通胀超 10%、房租和能源账单上涨让家庭预算更紧。最后用一位母亲 Lucinda May 的例子收尾：她不得不向自己的父母要 65 英镑才给孩子买到合规的鞋，并批评学校不体谅家长。",
+      "refs": [
+        25,
+        27,
+        28,
+        29,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38
+      ]
+    }
+  ]
+}

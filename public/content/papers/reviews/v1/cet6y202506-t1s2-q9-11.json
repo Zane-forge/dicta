@@ -1,0 +1,466 @@
+{
+  "edition": "2025 年 6 月六级 · 第 1 套",
+  "sectionName": "Section B · Passage 1",
+  "titleEn": "Why Memory Retrieval Gets Harder with Age",
+  "titleZh": "为何年龄增长会让记忆提取变难",
+  "summary": "这篇短文介绍了一项关于年龄与记忆提取的综述。研究人员提出，老年人大脑中被旧知识占据更多空间，提取特定记忆时需要翻查更多材料；这一负担也带来创造力、决策等方面的潜在益处。行为与脑成像研究显示，老年人会连带提取无关记忆，并更依赖已有知识。",
+  "structure": [
+    {
+      "label": "现象与解释",
+      "detail": "老年人记忆提取困难及研究综述的成因解释",
+      "start": 0,
+      "end": 2
+    },
+    {
+      "label": "困难中的益处",
+      "detail": "旧知识虽然造成负担，但可能有助于创造力和决策",
+      "start": 3,
+      "end": 3
+    },
+    {
+      "label": "行为与脑成像证据",
+      "detail": "老年人难以抑制无关信息，并更依赖已有知识",
+      "start": 4,
+      "end": 5
+    },
+    {
+      "label": "潜在益处与推测",
+      "detail": "同样的记忆模式可能有用，证据支持创造力，研究者推测决策帮助",
+      "start": 6,
+      "end": 8
+    }
+  ],
+  "difficulty": "学术词汇和长句较多，需要分辨“综述提出的解释”“多项研究显示的结果”以及“证据/推测的益处”三层信息。听时要抓住 while 让步后的主句重点，以及 as a function of、pull on 等短语的逻辑。",
+  "id": "cet6y202506-t1s2-q9-11",
+  "groupId": "cet6y202506-t1-p2-q9-15",
+  "section": "t1s2",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/2025-06-1.json",
+  "title": "Passage 1 · Questions 9–11",
+  "audio": "cet6y202506/audio/cet6y202506-t1-p2.mp3",
+  "passageAudio": {
+    "start": 0,
+    "end": 178.62
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "start": 0.89,
+      "end": 9.49,
+      "text": "When a person tries to access a memory, their brains quickly examine everything stored in it to find the relevant information.",
+      "zh": "当一个人试图调取一段记忆时，大脑会快速检视其中存储的所有内容，以找到相关信息。",
+      "phrase": "access a memory",
+      "meaning": "调取、提取一段记忆",
+      "grammar": "When 引导时间状语从句，their 指 a person。主句主语 brains，examine everything stored in it 中的 it 指 memory。",
+      "listening": "先抓住 access 和 examine，确认大脑提取记忆时的动作。"
+    },
+    {
+      "index": 1,
+      "start": 11.05,
+      "end": 14.25,
+      "text": "But as we age, many of us have difficulty retrieving memories.",
+      "zh": "但随着年龄增长，我们许多人会难以提取记忆。",
+      "phrase": "have difficulty doing",
+      "meaning": "做某事有困难",
+      "grammar": "But 转折，as we age 是时间状语从句。many of us 表示部分人，不是所有人。",
+      "listening": "听到 But 后关注 as we age，再抓 difficulty retrieving memories。"
+    },
+    {
+      "index": 2,
+      "start": 15.37,
+      "end": 35.19,
+      "text": "In a review published in the journal *Trends in Cognitive Sciences* on February 11th, researchers propose an explanation for why this might be happening: the brains of older adults allocate more space to accumulated knowledge and have more material to navigate when attempting to access memories.",
+      "zh": "在 2 月 11 日发表于《认知科学趋势》期刊的一篇综述中，研究人员提出了一个解释来说明为什么会出现这种情况：老年人的大脑把更多空间分配给长期积累的知识，在试图调取记忆时需要翻查更多材料。",
+      "phrase": "allocate more space to",
+      "meaning": "把更多空间分配给",
+      "grammar": "介词短语开头，主干 researchers propose an explanation。冒号后解释具体内容：brains allocate more space and have more material。when attempting 分词作时间状语。",
+      "listening": "听到 review 和 researchers propose an explanation，跟住冒号后的 more space 和 more material。"
+    },
+    {
+      "index": 3,
+      "start": 36.07,
+      "end": 47.37,
+      "text": "While this wealth of prior knowledge can make memory retrieval challenging, the researchers say it has its upsides—this life experience can aid with creativity and decision-making.",
+      "zh": "尽管丰富的既有知识会让记忆提取变得困难，研究人员表示它也有好处——这些生活经验有助于创造力和决策。",
+      "phrase": "wealth of",
+      "meaning": "大量、丰富",
+      "grammar": "While 引导让步，表示“尽管”。this wealth of prior knowledge 指上文积累的知识。破折号后的内容解释 upsides。",
+      "listening": "先听 while 后的 challenging，再等 has its upsides，接着 creativity 和 decision-making。"
+    },
+    {
+      "index": 4,
+      "start": 48.59,
+      "end": 70.83,
+      "text": "Researchers Tarek Amer, Jordana Wynn and Lynn Hasher looked at several behavioral and brain imaging studies, which show that older adults have difficulty suppressing information that is no longer relevant and that when searching for a specific memory, they often retrieve other, irrelevant memories along with it.",
+      "zh": "研究人员塔里克·阿梅尔、乔达娜·温恩和林恩·哈什尔回顾了多项行为和脑成像研究，这些研究表明，老年人难以抑制不再相关的信息，并且在寻找某段特定记忆时，往往会连带想起其他无关记忆。",
+      "phrase": "suppress information",
+      "meaning": "抑制信息",
+      "grammar": "主干 Researchers looked at studies。which 引导定语从句，show 后接两个 that 宾语从句：have difficulty suppressing 和 they often retrieve。when searching 是时间状语。",
+      "listening": "听几位研究者后跟住 looked at several behavioral and brain imaging studies，再抓 suppressing information 和 irrelevant memories along with。"
+    },
+    {
+      "index": 5,
+      "start": 71.75,
+      "end": 80.03,
+      "text": "The studies also showed that when given a cognitive task, older adults rely more heavily on previous knowledge than younger adults do.",
+      "zh": "这些研究还表明，在完成认知任务时，老年人比年轻人更依赖先前的知识。",
+      "phrase": "rely on",
+      "meaning": "依赖、依靠",
+      "grammar": "when given 省略主语，相当于 when they are given。比较结构 more heavily than younger adults do；do 替代 rely on previous knowledge。",
+      "listening": "听 The studies also showed，然后 when given a cognitive task，比较 older adults 和 younger adults。"
+    },
+    {
+      "index": 6,
+      "start": 81.27,
+      "end": 93.97,
+      "text": "While the researchers focus primarily on the difficulties that these disorderly, crowded memories may pose, they also highlight a few situations in which these same memory patterns may be useful.",
+      "zh": "尽管研究人员主要关注这些杂乱、拥挤的记忆可能带来的困难，但他们也指出了一些可能让这些相同记忆模式派上用场的情况。",
+      "phrase": "pose difficulties",
+      "meaning": "造成困难",
+      "grammar": "While 引导让步，主干 they also highlight a few situations。that 定语从句修饰 difficulties。in which 定语从句修饰 situations。",
+      "listening": "听 While 后的 difficulties，再等 they also highlight 后面的 useful。"
+    },
+    {
+      "index": 7,
+      "start": 95.25,
+      "end": 105.09,
+      "text": "\"Evidence suggests that older adults show preserved, and at times enhanced, creativity as a function of enriched memories,\" the researchers write.",
+      "zh": "研究人员写道：“证据表明，老年人表现出保持、有时甚至增强的创造力，这是丰富记忆带来的结果。”",
+      "phrase": "as a function of",
+      "meaning": "作为……的结果、由于",
+      "grammar": "引语中的主干 Evidence suggests that older adults show preserved creativity。at times enhanced 是插入补充。as a function of enriched memories 表示原因或来源。",
+      "listening": "听 Evidence suggests that，再抓 preserved 和 enhanced creativity，最后 as a function of。"
+    },
+    {
+      "index": 8,
+      "start": 105.79,
+      "end": 116.11,
+      "text": "They further hypothesize that older adults may be well served by their prior knowledge when it comes to decision-making, where they can pull on their accumulated wisdom.",
+      "zh": "他们进一步推测，在做决策时，老年人可能会得益于他们的既有知识，可以调用长期积累的智慧。",
+      "phrase": "be well served by",
+      "meaning": "得益于、得到好处",
+      "grammar": "They further hypothesize 后接 that 宾语从句。when it comes to decision-making 是固定表述；where 引导非限制定语从句修饰 decision-making。may 表推测。",
+      "listening": "听进一步 hypothesize，再抓 decision-making 和 accumulated wisdom。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 9,
+      "prompt": "What did the researchers do in their review in the journal Trends in Cognitive Sciences?",
+      "answer": "C",
+      "listen": "听论文介绍里研究人员实际做了什么，区分解释现象、给方法、提模型，以及后面提到的好处。",
+      "evidence": [
+        2
+      ],
+      "clip": [
+        10.45,
+        35.31
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "They looked into the relationship between one's prior knowledge and creativity.",
+          "zh": "研究旧知识与创造力之间的关系。",
+          "reason": "原文提到既有知识能帮助创造力，但这是研究人员解释困难后补充的好处，并非该综述的动作。",
+          "tag": "答非所问",
+          "refs": [
+            2,
+            3
+          ]
+        },
+        {
+          "key": "B",
+          "text": "They offered novel ways to help older adults to keep their memories from aging.",
+          "zh": "提出延缓记忆老化的新方法。",
+          "reason": "原文只提出 explanation，没有给出 novel ways 或延缓记忆老化的方法。",
+          "tag": "原文未提",
+          "refs": []
+        },
+        {
+          "key": "C",
+          "text": "They proposed an explanation for old people's difficulty in retrieving memories.",
+          "zh": "解释老人为何难以提取记忆。",
+          "reason": "综述提出了解释：老人积累的信息更多，找出某条记忆需要翻查更多内容。",
+          "tag": "同义改写",
+          "refs": [
+            2
+          ]
+        },
+        {
+          "key": "D",
+          "text": "They advanced a new model concerning human information storage and retrieval.",
+          "zh": "提出新的信息存取模型。",
+          "reason": "原文说的是 explanation，不是 new model；且范围限于老年人记忆提取困难，而非整个人类信息存取。",
+          "tag": "概念替换",
+          "refs": [
+            2
+          ]
+        }
+      ],
+      "promptZh": "研究人员在《认知科学趋势》期刊的综述中做了什么？",
+      "marks": [
+        {
+          "index": 2,
+          "role": "answer",
+          "option": "C",
+          "quote": "researchers propose an explanation for why this might be happening",
+          "reason": "直接对应题干中的提出解释动作。"
+        },
+        {
+          "index": 2,
+          "role": "answer",
+          "option": "C",
+          "quote": "the brains of older adults allocate more space to accumulated knowledge and have more material to navigate when attempting to access memories",
+          "reason": "解释老人为何难提取记忆：储存了更多知识，翻查量更大。"
+        },
+        {
+          "index": 3,
+          "role": "trap",
+          "option": "A",
+          "quote": "can aid with creativity and decision-making",
+          "reason": "这里说的是知识积累带来的好处，不是综述研究人员所做的动作。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问研究人员在综述里做了什么动作。听到 review 和期刊名后，跟住 researchers propose an explanation，而不是什么方法或模型。冒号后是对解释的具体展开：年龄增长让大脑里积累的知识占用更多空间，提取记忆时要翻查的内容更多。听完用“提出解释”对应 C，不要被后面 creativity 的好处带偏。",
+          "refs": [
+            2,
+            3
+          ]
+        }
+      ],
+      "strategy": "题干问研究人员在综述中做的动作。用期刊名和 review 定位后，直接跟住 propose an explanation，再听冒号后“更多空间、更多内容”的解释。后面提到的创造力只是附带好处，不是综述的动作。",
+      "pairs": [
+        {
+          "phrase": "researchers propose an explanation",
+          "equivalent": "They proposed an explanation",
+          "note": "动词时态按选项改写，动作一致。",
+          "index": 2
+        },
+        {
+          "phrase": "why this might be happening",
+          "equivalent": "for old people's difficulty in retrieving memories",
+          "note": "this might be happening 指上文老年人记忆提取困难。",
+          "index": 2
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "prompt": "What do several behavioral and brain imaging studies show?",
+      "answer": "B",
+      "listen": "听到研究团队介绍行为和脑成像研究时，留意老人想找某条记忆的同时，还会想起什么。",
+      "evidence": [
+        4
+      ],
+      "clip": [
+        36.23,
+        70.95
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Young adults rely on memory while older adults keep notes as a reminder.",
+          "zh": "年轻人靠记忆，老人靠笔记提醒。",
+          "reason": "研究只比较两类人在认知任务中依赖已有知识的程度，没有提到记笔记。",
+          "tag": "原文未提",
+          "refs": [
+            5
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Older adults often retrieve irrelevant memories along with what they want.",
+          "zh": "老人会连带想起无关记忆。",
+          "reason": "实验发现老人更难抑制无关信息，检索时会顺带想起别的内容。",
+          "tag": "同义改写",
+          "refs": [
+            4
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Young adults accumulate knowledge much more quickly than older adults.",
+          "zh": "年轻人积累知识更快。",
+          "reason": "原文说老人此前累积的信息更多，没有比较积累速度。",
+          "tag": "原文未提",
+          "refs": []
+        },
+        {
+          "key": "D",
+          "text": "Older adults generally perform cognitive tasks much slower than young adults.",
+          "zh": "老人做认知任务普遍更慢。",
+          "reason": "认知任务的对照结果是老人更依赖已有知识，没比较完成速度。",
+          "tag": "偷换比较内容",
+          "refs": [
+            5
+          ]
+        }
+      ],
+      "promptZh": "几项行为和脑成像研究显示了什么？",
+      "marks": [
+        {
+          "index": 4,
+          "role": "answer",
+          "option": "B",
+          "quote": "have difficulty suppressing information that is no longer relevant",
+          "reason": "提取记忆时更难阻断无关信息，呼应 B 的无关记忆干扰。"
+        },
+        {
+          "index": 4,
+          "role": "answer",
+          "option": "B",
+          "quote": "when searching for a specific memory, they often retrieve other, irrelevant memories along with it",
+          "reason": "直接复现选项 B 的含义。"
+        },
+        {
+          "index": 5,
+          "role": "trap",
+          "option": "D",
+          "quote": "rely more heavily on previous knowledge than younger adults do",
+          "reason": "认知任务比较的是依赖旧知识的程度，不是速度。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问那几项行为和脑成像研究显示了什么。听到研究团队名字和 behavioral and brain imaging studies 后，注意两个 that：一是老年人难以抑制不再相关的信息；二是他们在找某段特定记忆时，会连带想起其他无关记忆。B 正是第二个发现的概括，听的时候不要只盯住认知任务速度或记笔记。",
+          "refs": [
+            4,
+            5
+          ]
+        }
+      ],
+      "strategy": "题干锁定 behavioral and brain imaging studies。听 show 后的两个 that 从句，尤其第二个“检索特定记忆时带出无关记忆”。B 与该结果几乎同义；A、C、D 分别加入笔记、速度等原文没有的比较。",
+      "pairs": [
+        {
+          "phrase": "when searching for a specific memory",
+          "equivalent": "what they want",
+          "note": "选项将具体记忆概括为想要的内容。",
+          "index": 4
+        },
+        {
+          "phrase": "they often retrieve other, irrelevant memories along with it",
+          "equivalent": "Older adults often retrieve irrelevant memories along with what they want",
+          "note": "主语换成老年人，动作和宾语一致。",
+          "index": 4
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "prompt": "What does evidence suggest regarding older adults?",
+      "answer": "A",
+      "listen": "困难和好处都会提到。听到转向好处时，分清已有证据和研究者进一步的推测。",
+      "evidence": [
+        7
+      ],
+      "clip": [
+        81.2,
+        105.11
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "They show preserved, and sometimes enhanced, creativity.",
+          "zh": "创造力保持甚至增强。",
+          "reason": "研究证据支持丰富的记忆能维持创造力，有时还能提升创造力。",
+          "tag": "原词复现",
+          "refs": [
+            7
+          ]
+        },
+        {
+          "key": "B",
+          "text": "They frequently suffer from disorderly crowded memories.",
+          "zh": "常受杂乱拥挤的记忆困扰。",
+          "reason": "杂乱拥挤是前面讲的困难，这一处 evidence suggests 接的是创造力。",
+          "tag": "答非所问",
+          "refs": [
+            6
+          ]
+        },
+        {
+          "key": "C",
+          "text": "They can rely on their accumulated wisdom in an emergency.",
+          "zh": "紧急时靠积累的智慧。",
+          "reason": "研究者推测已有智慧也可能帮助决策，没有紧急情况这个场景。",
+          "tag": "偷换场景",
+          "refs": [
+            8
+          ]
+        },
+        {
+          "key": "D",
+          "text": "They may well be served by forgetting their prior knowledge.",
+          "zh": "忘掉旧知识反而有益。",
+          "reason": "推测的益处来自调用已有知识，原文没有建议忘掉它。",
+          "tag": "反向偷换",
+          "refs": [
+            8
+          ]
+        }
+      ],
+      "promptZh": "证据表明老年人有什么表现？",
+      "marks": [
+        {
+          "index": 7,
+          "role": "answer",
+          "option": "A",
+          "quote": "Evidence suggests that older adults show preserved, and at times enhanced, creativity",
+          "reason": "直接对应选项 A。"
+        },
+        {
+          "index": 6,
+          "role": "trap",
+          "option": "B",
+          "quote": "these disorderly, crowded memories may pose",
+          "reason": "此处的困难不是 evidence suggests 所说明的创造力。"
+        },
+        {
+          "index": 8,
+          "role": "trap",
+          "option": "C",
+          "quote": "may be well served by their prior knowledge",
+          "reason": "这是研究者的推测，并非 evidence suggests；且原文只说决策，没有提及紧急情况。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问 evidence suggests 关于老年人什么。先听到 while 部分那些杂乱、拥挤的记忆造成困难，但后面转到好处时出现 Evidence suggests that，紧跟的是 preserved，and at times enhanced creativity，对应 A。接着听到 further hypothesize 后面说的是推测，不是 evidence，所以 C、D 不能选。",
+          "refs": [
+            6,
+            7,
+            8
+          ]
+        }
+      ],
+      "strategy": "题干锁定 Evidence suggests。听到这个信号后只跟后面的 preserved 和 enhanced creativity，可以选 A。后面的 hypothesize 是推测，不是 evidence；前文 disorderly crowded memories 属于困难，不能对应 evidence。",
+      "pairs": [
+        {
+          "phrase": "older adults show preserved, and at times enhanced, creativity",
+          "equivalent": "They show preserved, and sometimes enhanced, creativity.",
+          "note": "主语从 older adults 换成 They，at times 换成 sometimes。",
+          "index": 7
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "这篇短文先提出一个常见现象：年纪越大，回忆越困难。随后介绍《认知科学趋势》上的一篇综述，研究者给出的解释是老年人大脑把更多空间留给了已积累的知识，要调取某段记忆时，需要翻查的材料更多。接着补充这类知识也有好处，比如可能提升创造力和辅助决策。行为和脑成像研究进一步显示，老年人找特定记忆时还会带出无关内容。",
+      "refs": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        7,
+        8
+      ]
+    }
+  ]
+}

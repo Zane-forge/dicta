@@ -1,0 +1,476 @@
+{
+  "edition": "2026 年 6 月四级 · 第 2 套",
+  "sectionName": "Section A · News Report 3",
+  "titleEn": "Denver Schools to Close Amid Declining Enrollment",
+  "titleZh": "丹佛因入学减少将关闭部分学校",
+  "summary": "丹佛公立学校董事会因入学人数下降导致预算减少，计划关闭部分小学和初中。董事会批准了按学生人数和入学趋势设定的关闭标准，学区预计未来三年学生将再减3000人。发言人表示关闭学校虽艰难，但为避免学区负债必须采取这一措施，预算减少也使学区无法继续提供同等服务。",
+  "structure": [
+    {
+      "label": "关停决定",
+      "detail": "学区计划关闭部分小学和初中并将公布名单",
+      "start": 19,
+      "end": 20
+    },
+    {
+      "label": "关停标准",
+      "detail": "依据学生人数和入学趋势",
+      "start": 21,
+      "end": 21
+    },
+    {
+      "label": "学生减少与预算影响",
+      "detail": "未来三年预计少三千名学生及对应经费",
+      "start": 22,
+      "end": 23
+    },
+    {
+      "label": "发言人解释",
+      "detail": "关停虽难但为避免负债",
+      "start": 24,
+      "end": 25
+    },
+    {
+      "label": "服务削减",
+      "detail": "预算减少影响心理健康和社会情感服务",
+      "start": 26,
+      "end": 26
+    }
+  ],
+  "difficulty": "这篇新闻数字和条件较多：215、275、3,000、36 million 等，容易听混。需区分已批准的标准、即将公布的名单、未来三年的预测和发言人的目的。",
+  "id": "cet4y202606-t2s1-q5-7",
+  "groupId": "cet4y202606-t2-p1-q1-7",
+  "section": "t2s1",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/cet4-2026-06-2.json",
+  "title": "News Report 3 · Questions 5–7",
+  "audio": "cet4y202606/audio/cet4y202606-t2-p1.mp3",
+  "passageAudio": {
+    "start": 225.28,
+    "end": 375.32
+  },
+  "sentences": [
+    {
+      "index": 19,
+      "start": 226.58,
+      "end": 236.86,
+      "text": "The board of Denver public schools is set to close several elementary and middle schools to make up for a decreased budget caused by declining enrollment.",
+      "zh": "丹佛公立学校董事会计划关闭若干所小学和初中，以弥补因入学人数下降而减少的预算。",
+      "phrase": "be set to",
+      "meaning": "计划 / 即将",
+      "grammar": "主句是 The board ... is set to close ...。to make up for... 表示目的；caused by declining enrollment 修饰 budget，说明预算减少的原因。",
+      "listening": "听到 be set to 后注意 close 的对象；再听 to make up for 后接 a decreased budget，并抓住 caused by declining enrollment。"
+    },
+    {
+      "index": 20,
+      "start": 237.84,
+      "end": 242.8,
+      "text": "The specific schools will be announced in the coming days, a district spokesperson said.",
+      "zh": "学区发言人表示，具体学校名单将在未来几天内公布。",
+      "phrase": "in the coming days",
+      "meaning": "未来几天",
+      "grammar": "主句是被动语态 will be announced。a district spokesperson said 是说话来源。",
+      "listening": "抓住 specific schools 和 will be announced，听清时间 in the coming days，并注意不是已经关闭。"
+    },
+    {
+      "index": 21,
+      "start": 242.8,
+      "end": 256.24,
+      "text": "The school board approved criteria to close schools with fewer than 215 students, as well as schools with fewer than 275 students and a projected decline in enrollment.",
+      "zh": "学校董事会批准了关闭标准：人数少于215人的学校，以及人数少于275人且预计入学人数会下降的学校。",
+      "phrase": "criteria",
+      "meaning": "标准",
+      "grammar": "approved 后接 criteria；to close schools with... 说明标准内容。as well as 连接另一类学校；第二个 with fewer than 275 students and a projected decline... 表示两个条件同时满足。",
+      "listening": "注意数字 215 和 275，听清 fewer than 后接的学生人数，以及 and 连接的 projected decline in enrollment。"
+    },
+    {
+      "index": 22,
+      "start": 257.3,
+      "end": 265.46,
+      "text": "In the next three years, the district expects to enroll 3,000 fewer elementary and middle school students, it said.",
+      "zh": "该学区表示，未来三年预计小学和初中入学人数将减少 3000 人。",
+      "phrase": "expect to do",
+      "meaning": "预计做某事",
+      "grammar": "时间状语 In the next three years；主语 the district 后接 expects to enroll；3,000 fewer 修饰 students，表示减少。it said 表示来源。",
+      "listening": "抓住 In the next three years，听清 expects to enroll 后的 3,000 fewer，注意 fewer 表示减少。"
+    },
+    {
+      "index": 23,
+      "start": 267.34,
+      "end": 280.16,
+      "text": "\"3,000 students may not seem like that many students, but to a budget where you're receiving per-pupil funding, that's about 36 million dollars,\" district spokesperson Scott Pribble said.",
+      "zh": "“3000 名学生也许看起来不算很多，但对于一个按学生人数获得拨款的预算来说，那大约是 3600 万美元。”学区发言人斯科特·普里布尔说。",
+      "phrase": "per-pupil funding",
+      "meaning": "按学生人数拨款",
+      "grammar": "直接引语。前半句 may not seem like... 表让步；but 后引出真正影响。where you're receiving per-pupil funding 是修饰 budget 的定语从句。that 指代前面 3000 名学生减少对应的经费。",
+      "listening": "先抓 3,000 students may not seem like that many；听到 but 后注意 per-pupil funding 和 36 million dollars。"
+    },
+    {
+      "index": 24,
+      "start": 280.68,
+      "end": 285.26,
+      "text": "\"We know that there are impacts and it's heartbreaking and difficult work.",
+      "zh": "“我们知道这会带来影响，这是令人心碎且艰难的工作。",
+      "phrase": "heartbreaking",
+      "meaning": "令人心碎的",
+      "grammar": "说话人用 we 指代学区。there are impacts 表示有冲击；it 指代关闭学校这项工作。and 连接两个形容词。",
+      "listening": "抓住 impacts、heartbreaking、difficult work，注意听后面的转折词 But。"
+    },
+    {
+      "index": 25,
+      "start": 285.74,
+      "end": 291.06,
+      "text": "But in order for the district to stay out of debt, it's a step that needs to be taken,\" he said.",
+      "zh": "“但为了让学区不陷入债务，这是必须采取的一步。”他说。",
+      "phrase": "stay out of debt",
+      "meaning": "不负债",
+      "grammar": "But 转折承接上一句。in order for... 表示目的；it 指代关闭学校这件事；a step that needs to be taken 说明必要性。",
+      "listening": "听到 But 后，注意 in order for the district to stay out of debt；抓住 stay out of debt 这个目的。"
+    },
+    {
+      "index": 26,
+      "start": 291.06,
+      "end": 302.62,
+      "text": "The district said the decreased budget means it cannot provide the same mental health supports, social and emotional services or specialized programming to schools with lower enrollment.",
+      "zh": "该学区表示，预算减少意味着它无法再为入学人数较少的学校提供同等水平的心理健康支持、社会与情感服务或专门项目。",
+      "phrase": "means",
+      "meaning": "意味着",
+      "grammar": "said 后接宾语从句。从句主语 the decreased budget，谓语 means，后面 it cannot provide... 是宾语。or 连接多项服务。",
+      "listening": "先听 decreased budget means，再抓住 cannot provide，注意后面列举的 mental health supports、social and emotional services 和 specialized programming。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 5,
+      "prompt": "What do we learn about the elementary and middle schools to be closed in Denver?",
+      "answer": "D",
+      "listen": "听新闻开头的因果链，分清学校先发生什么变化，学区随后怎样应对。",
+      "evidence": [
+        19
+      ],
+      "clip": [
+        226.51,
+        236.96
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Their efforts to provide social services have been ignored.",
+          "zh": "它们为提供社会服务所作的努力一直被忽视。",
+          "reason": "原文说预算减少使学区难以继续提供同等水平的社会及情感支持；选项换成学校做了努力却遭忽视。",
+          "tag": "无中生有",
+          "refs": [
+            26
+          ]
+        },
+        {
+          "key": "B",
+          "text": "They have been criticized by the Denver school board.",
+          "zh": "它们一直受到丹佛教育委员会的批评。",
+          "reason": "教育委员会批准了关停标准，文中没有说它批评这些学校。",
+          "tag": "原文未提",
+          "refs": [
+            19,
+            21
+          ]
+        },
+        {
+          "key": "C",
+          "text": "They have taken various steps to get more funding.",
+          "zh": "它们采取了各种措施来获得更多资金。",
+          "reason": "经费会随学生人数变化。关停决定由学区层面作出，报道没说这些学校各自采取措施争取拨款。",
+          "tag": "过度推断",
+          "refs": []
+        },
+        {
+          "key": "D",
+          "text": "Their enrollment has been on a noticeable decline.",
+          "zh": "它们的入学人数一直在明显减少。",
+          "reason": "开头交代入学人数下降使预算减少，学区因此计划关闭部分小学和初中。enrollment 指在校或入学人数。",
+          "tag": "同义改写",
+          "refs": [
+            19
+          ]
+        }
+      ],
+      "promptZh": "关于丹佛将要关闭的这些小学和初中，我们了解到什么？",
+      "marks": [
+        {
+          "index": 19,
+          "role": "answer",
+          "option": "D",
+          "quote": "declining enrollment",
+          "reason": "直接说明入学人数下降，对应选项 D。"
+        },
+        {
+          "index": 26,
+          "role": "trap",
+          "option": "A",
+          "quote": "cannot provide the same mental health supports, social and emotional services",
+          "reason": "说的是学区因预算减少无法提供同等服务，而不是学校的努力被忽视。"
+        },
+        {
+          "index": 21,
+          "role": "trap",
+          "option": "B",
+          "quote": "The school board approved criteria",
+          "reason": "董事会批准的是关停标准，并没有批评这些学校。"
+        },
+        {
+          "index": 25,
+          "role": "trap",
+          "option": "C",
+          "quote": "a step that needs to be taken",
+          "reason": "这一步是学区为避免负债而关校，不是学校自己争取资金。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问这些准备被关闭的中小学有什么情况。开头先听到 board 和 is set to close several elementary and middle schools，说的是学区准备关校；继续听 to make up for a decreased budget caused by declining enrollment，重点落在 declining enrollment，说明入学人数下降。因此选 D，注意 A 的 social services 出现在结尾，是预算减少后学区无法继续提供同等服务，不是学校努力被忽视。",
+          "refs": [
+            19,
+            26
+          ]
+        }
+      ],
+      "strategy": "题干问这些学校的现状。用关校和入学人数定位开头原因，decreased budget caused by declining enrollment 说明经费减少源于入学人数下降，对应 D。听到 social services 时注意那是预算减少后的结果，不是学校努力被忽视。",
+      "pairs": [
+        {
+          "index": 19,
+          "phrase": "close several elementary and middle schools",
+          "equivalent": "elementary and middle schools to be closed",
+          "note": "原文的关闭对象对应题干中的学校。"
+        },
+        {
+          "index": 19,
+          "phrase": "declining enrollment",
+          "equivalent": "enrollment has been on a noticeable decline",
+          "note": "原文中的 declining enrollment 与选项 D 的 noticeable decline 同义改写。"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "prompt": "What does the Denver district expect to do in the next three years?",
+      "answer": "B",
+      "listen": "听清未来三年对应的是哪组预测，别混进已经批准或即将公布的事项。",
+      "evidence": [
+        22
+      ],
+      "clip": [
+        242.73,
+        265.56
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Approve criteria for closing schools with decreased funding.",
+          "zh": "批准在资金减少的情况下关闭学校的标准。",
+          "reason": "关停标准已经批准，涉及学生人数及未来入学趋势。它不是三年预测。",
+          "tag": "时态混淆",
+          "refs": [
+            21
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Enroll 3,000 fewer elementary and middle school students.",
+          "zh": "小学和初中的入学人数减少三千名。",
+          "reason": "听到三年这个时间范围，随后是学生人数少 3,000。fewer 表示比原来少，范围为小学和初中。",
+          "tag": "原词复现",
+          "refs": [
+            22
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Decide which elementary and middle schools to close.",
+          "zh": "决定关闭哪些小学和初中。",
+          "reason": "哪些学校要关闭，发言人说未来几天就会公布。",
+          "tag": "时态混淆",
+          "refs": [
+            20
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Alter its per-pupil funding policy on a rational basis.",
+          "zh": "根据合理原则调整其按学生人数拨款的政策。",
+          "reason": "按学生人数拨款是解释预算怎么算的现有做法，报道没说三年内要调整它。",
+          "tag": "原文未提",
+          "refs": [
+            23
+          ]
+        }
+      ],
+      "promptZh": "丹佛学区预计未来三年会做什么？",
+      "marks": [
+        {
+          "index": 22,
+          "role": "answer",
+          "option": "B",
+          "quote": "In the next three years, the district expects to enroll 3,000 fewer elementary and middle school students",
+          "reason": "题干的时间范围和预计人数对应选项 B。"
+        },
+        {
+          "index": 21,
+          "role": "trap",
+          "option": "A",
+          "quote": "approved criteria",
+          "reason": "标准已经批准，不是未来三年的预测。"
+        },
+        {
+          "index": 20,
+          "role": "trap",
+          "option": "C",
+          "quote": "specific schools will be announced",
+          "reason": "具体学校将在未来几天公布，不是三年内决定。"
+        },
+        {
+          "index": 23,
+          "role": "trap",
+          "option": "D",
+          "quote": "per-pupil funding",
+          "reason": "按人头拨款只是预算计算方式，报道没说调整政策。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问学区未来三年预计会做什么。听到 In the next three years 后，定位到 district expects to enroll 3,000 fewer elementary and middle school students。fewer 表示减少，数字和学段都与选项 B 一致。A 里 approve criteria 是已经批准的标准，C 里 specific schools will be announced 是未来几天要公布名单，都不是三年的预期。",
+          "refs": [
+            20,
+            21,
+            22
+          ]
+        }
+      ],
+      "strategy": "题干锁定 In the next three years 和 expects to。原文中与此时间对应的只有 3,000 fewer enrollments，其他选项分别对应已经批准的标准和即将公布的名单。",
+      "pairs": [
+        {
+          "index": 22,
+          "phrase": "In the next three years",
+          "equivalent": "in the next three years",
+          "note": "题干中的时间范围完全对应。"
+        },
+        {
+          "index": 22,
+          "phrase": "the district expects to enroll 3,000 fewer elementary and middle school students",
+          "equivalent": "Enroll 3,000 fewer elementary and middle school students",
+          "note": "主语简化，动作和减少人数与选项一致。"
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "prompt": "Why are some schools in Denver to be closed according to the district spokesperson?",
+      "answer": "C",
+      "listen": "发言人先说关停很难，再用目的表达给出为什么还要关。",
+      "evidence": [
+        25
+      ],
+      "clip": [
+        267.27,
+        291.16
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "To enable the district to remain competitive.",
+          "zh": "使该学区能够保持竞争力。",
+          "reason": "发言人关心的是学区的财务压力，没有提保持竞争力。",
+          "tag": "原文未提",
+          "refs": []
+        },
+        {
+          "key": "B",
+          "text": "To avoid a negative impact on its economy.",
+          "zh": "避免对其经济造成负面影响。",
+          "reason": "他说关停确有影响，也谈到学区预算；原文没有把目的扩大为避免冲击当地经济。",
+          "tag": "偷换概念",
+          "refs": [
+            24
+          ]
+        },
+        {
+          "key": "C",
+          "text": "To keep the district free of debt.",
+          "zh": "使该学区不负债。",
+          "reason": "发言人说这一步有必要，目的是让学区避免陷入债务。听到 debt，回看避免负债的方向。",
+          "tag": "同义改写",
+          "refs": [
+            25
+          ]
+        },
+        {
+          "key": "D",
+          "text": "To obtain the expected funding.",
+          "zh": "获得预期的资金。",
+          "reason": "按人头拨款是解释少 3,000 名学生会少多少经费；关闭学校是为了应对预算下降。",
+          "tag": "目的混淆",
+          "refs": [
+            23
+          ]
+        }
+      ],
+      "promptZh": "根据学区发言人的说法，丹佛的一些学校为什么会被关闭？",
+      "marks": [
+        {
+          "index": 25,
+          "role": "answer",
+          "option": "C",
+          "quote": "stay out of debt",
+          "reason": "直接对应选项 C 的 free of debt。"
+        },
+        {
+          "index": 24,
+          "role": "trap",
+          "option": "B",
+          "quote": "there are impacts",
+          "reason": "原句只是承认关闭会带来影响，目的是避免负债，不是避免经济影响。"
+        },
+        {
+          "index": 23,
+          "role": "trap",
+          "option": "D",
+          "quote": "per-pupil funding",
+          "reason": "按人头拨款是预算计算方式，不是获得预期资金的目的。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问发言人解释为什么一些学校要关闭。先听到 impacts 和 heartbreaking difficult work，说关校有影响且很难。接着 But 转折，听到 in order for the district to stay out of debt，目的就是不让学区负债，对应选项 C。听到 debt 时注意前面 stay out of，不要选成 B 的 negative impact on economy。",
+          "refs": [
+            24,
+            25
+          ]
+        }
+      ],
+      "strategy": "题干问发言人给出的关校原因。先听 But 后的 in order for the district to stay out of debt，这是目的；前面 impacts 和 heartbreaking 只是承认困难，不是原因。",
+      "pairs": [
+        {
+          "index": 25,
+          "phrase": "stay out of debt",
+          "equivalent": "free of debt",
+          "note": "stay out of debt 与 free of debt 同义，表示不负债。"
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "这条新闻讲丹佛学区因学生人数持续下降导致预算减少，计划关闭部分中小学。董事会已经批准关闭标准：学生数少于215人，或少于275人且预计下降。学区预计未来三年小学和初中将再少3000名学生，相当于约3600万美元经费。发言人承认关校令人痛心且艰难，但为避免学区负债，这一步必须走。预算下降也使学区无法为低入学学校提供同等支持。",
+      "refs": [
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26
+      ]
+    }
+  ]
+}

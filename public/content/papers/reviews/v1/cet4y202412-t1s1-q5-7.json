@@ -1,0 +1,564 @@
+{
+  "edition": "2024 年 12 月四级 · 第 1 套",
+  "sectionName": "Section A · News Report 3",
+  "titleEn": "Rare Thundersnow in Scotland",
+  "titleZh": "苏格兰罕见雷雪",
+  "summary": "苏格兰出现了一次罕见的雷雪天气，巨响让居民误以为发生爆炸并纷纷报警。警方发消息安抚民众，澄清这只是雷电而非军事演习。同时，严寒天气导致部分道路和铁路运输受到影响。",
+  "structure": [
+    {
+      "label": "罕见雷雪引发惊慌",
+      "detail": "雷雪出现、居民误以为爆炸及现象解释",
+      "start": 21,
+      "end": 23
+    },
+    {
+      "label": "居民描述与影响",
+      "detail": "巨响被比作坠机和施工，并震动建筑",
+      "start": 24,
+      "end": 26
+    },
+    {
+      "label": "警方回应与澄清",
+      "detail": "接警后发消息安抚并排除军演",
+      "start": 27,
+      "end": 29
+    },
+    {
+      "label": "严寒天气与出行提醒",
+      "detail": "最冷天气、出行谨慎及交通影响",
+      "start": 30,
+      "end": 33
+    }
+  ],
+  "difficulty": "雷雪（thundersnow）一词较少见，且巨响容易与爆炸混淆。前半篇需要分清声音相似与真实损害的区别；后半篇要抓住警方的具体行动和给出行人的建议，避免把对司机、铁路的影响误当成给普通人的外出建议。",
+  "id": "cet4y202412-t1s1-q5-7",
+  "groupId": "cet4y202412-t1-p1-q1-7",
+  "section": "t1s1",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/cet4-2024-12-1.json",
+  "title": "News Report 3 · Questions 5–7",
+  "audio": "cet4y202412/audio/cet4y202412-t1-p1.mp3",
+  "passageAudio": {
+    "start": 238.39,
+    "end": 386.64
+  },
+  "sentences": [
+    {
+      "index": 21,
+      "start": 239.47,
+      "end": 244.23,
+      "text": "A rare thundersnow event has taken place in Scotland.",
+      "zh": "苏格兰出现了一次罕见的雷雪天气。",
+      "phrase": "rare thundersnow",
+      "meaning": "罕见的雷雪现象",
+      "grammar": "现在完成时 has taken place 表示已经发生；rare 修饰 thundersnow event，强调少见。",
+      "listening": "先抓住 rare 和 thundersnow，确认天气现象的名称和发生地。"
+    },
+    {
+      "index": 22,
+      "start": 244.23,
+      "end": 250.21,
+      "text": "And alarmed locals contacted police, thinking they had heard bombs going off.",
+      "zh": "受惊的当地人联系了警方，以为自己听到了炸弹爆炸。",
+      "phrase": "going off",
+      "meaning": "爆炸；发出巨响",
+      "grammar": "thinking 引导的现在分词短语说明原因，they had heard bombs going off 是他们的误判内容。",
+      "listening": "听清 alarmed locals 和 thought they had heard bombs going off，了解居民误判。"
+    },
+    {
+      "index": 23,
+      "start": 251.11,
+      "end": 261.31,
+      "text": "The phenomenon happens when thunder and lightning mix with a heavy snowstorm—sometimes causing loud claps that can be confused with explosions.",
+      "zh": "这种现象发生在雷电与暴雪同时出现的时候，有时会产生可能被误认为爆炸声的巨响。",
+      "phrase": "mix with",
+      "meaning": "与……同时出现；混合",
+      "grammar": "when 引导时间状语从句，破折号后 causing loud claps that can be confused with explosions 补充结果。",
+      "listening": "跟住 when 后的 thunder and lightning，再听 loud claps 和 confused with explosions。"
+    },
+    {
+      "index": 24,
+      "start": 262.27,
+      "end": 267.03,
+      "text": "One person described it as a loud boom, similar to a plane crash.",
+      "zh": "有人形容那声音是一声巨响，类似飞机坠毁。",
+      "phrase": "similar to",
+      "meaning": "与……相似",
+      "grammar": "it 指巨响，similar to a plane crash 修饰 boom，说明是比喻而非真实事故。",
+      "listening": "听到 similar to 后，分辨这是比喻，不是真实坠机。"
+    },
+    {
+      "index": 25,
+      "start": 267.81,
+      "end": 273.79,
+      "text": "Another person was woken up in the middle of the night by what he thought was early construction work starting.",
+      "zh": "另一个人在半夜被吵醒，他以为那是清晨的施工开始了。",
+      "phrase": "what he thought was",
+      "meaning": "他以为是……的东西",
+      "grammar": "by 后接名词性从句 what he thought was early construction work starting，表示声音来源。",
+      "listening": "听清 was woken up 和 what he thought，明白这是个人猜测。"
+    },
+    {
+      "index": 26,
+      "start": 274.45,
+      "end": 279.09,
+      "text": "The noise was powerful enough to shake buildings and set off car alarms.",
+      "zh": "响声大到足以震动建筑物，并触发汽车警报器。",
+      "phrase": "set off",
+      "meaning": "触发；使响起",
+      "grammar": "enough to 表示程度达到足以做某事；shake 和 set off 并列结果。",
+      "listening": "听清 powerful enough to 后两个结果 shake buildings 和 set off car alarms。"
+    },
+    {
+      "index": 27,
+      "start": 280.37,
+      "end": 283.09,
+      "text": "The police were flooded with many calls from the public.",
+      "zh": "警方接到了大量公众打来的电话。",
+      "phrase": "be flooded with",
+      "meaning": "被大量涌入；应接不暇",
+      "grammar": "被动语态，many calls from the public 交代来源。",
+      "listening": "抓 flooded with many calls，确认报警数量很大。"
+    },
+    {
+      "index": 28,
+      "start": 283.61,
+      "end": 286.97,
+      "text": "And they sent out a message asking people to remain calm.",
+      "zh": "他们发了一条消息，请大家保持冷静。",
+      "phrase": "remain calm",
+      "meaning": "保持冷静",
+      "grammar": "and 连接警方动作 sent out 和 asking people to remain calm 作为 message 的后置定语。",
+      "listening": "听 sent out a message 后面 asking people to remain calm 的消息内容。"
+    },
+    {
+      "index": 29,
+      "start": 286.97,
+      "end": 293.93,
+      "text": "The police assured everyone that it was just thunder and lightning rather than some military exercise.",
+      "zh": "警方让大家放心，说那只是雷电，而不是什么军事演习。",
+      "phrase": "rather than",
+      "meaning": "而不是",
+      "grammar": "it was just thunder and lightning rather than some military exercise, rather than 引出被否定的对象。",
+      "listening": "听到 rather than 后，区分是 thunder and lightning 而不是 military exercise。"
+    },
+    {
+      "index": 30,
+      "start": 295.23,
+      "end": 301.33,
+      "text": "The weather was the coldest it had been for the season, so people were warned to be careful when traveling outside.",
+      "zh": "天气是这个季节以来最冷的，因此人们被提醒外出时要小心。",
+      "phrase": "be warned to do",
+      "meaning": "被提醒/警告要做某事",
+      "grammar": "so 引出结果，people were warned to be careful; when traveling outside 作时间状语。",
+      "listening": "抓 so 后的 were warned to be careful，以及 traveling outside。"
+    },
+    {
+      "index": 31,
+      "start": 302.13,
+      "end": 309.23,
+      "text": "In particular, dangerous conditions such as icy roads or wet ground could cause difficulty for drivers.",
+      "zh": "特别是结冰路面或湿滑地面等危险状况，可能给司机带来麻烦。",
+      "phrase": "in particular",
+      "meaning": "尤其是，特别是",
+      "grammar": "In particular 引出具体例子，such as 列举危险路况；could cause difficulty 表示可能性。",
+      "listening": "听到 In particular 后，注意具体危险条件和对象 drivers。"
+    },
+    {
+      "index": 32,
+      "start": 309.99,
+      "end": 315.69,
+      "text": "The rail service also announced potential disruptions to trains due to the deep snow.",
+      "zh": "铁路部门还宣布，由于大雪，列车可能会有中断。",
+      "phrase": "potential disruptions",
+      "meaning": "可能的中断",
+      "grammar": "announced 后接名词短语潜在中断，due to the deep snow 说明原因。",
+      "listening": "抓 announced potential disruptions，以及 due to 原因。"
+    },
+    {
+      "index": 33,
+      "start": 316.97,
+      "end": 319.97,
+      "text": "Some roads were also closed because of the severe weather.",
+      "zh": "由于恶劣天气，一些道路也已封闭。",
+      "phrase": "because of",
+      "meaning": "因为，由于",
+      "grammar": "被动语态 were closed；because of the severe weather 说明原因。",
+      "listening": "听 Some roads were also closed 和 because of，强化因果联系。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 5,
+      "prompt": "What do we learn about thundersnows from the report?",
+      "answer": "D",
+      "listen": "听正文时先留意雷雪产生的声音特征，而不是破坏程度。",
+      "evidence": [
+        23
+      ],
+      "clip": [
+        244.16,
+        261.41
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "They often take place in the Scottish highlands.",
+          "zh": "它们经常发生在苏格兰高地。",
+          "reason": "开头说这一次发生在苏格兰，还形容它少见；具体地点没写到高地，更没有说那里经常发生。",
+          "tag": "地点与频率混淆",
+          "refs": [
+            21
+          ]
+        },
+        {
+          "key": "B",
+          "text": "They usually happen in the middle of the night.",
+          "zh": "它们通常发生在午夜时分。",
+          "reason": "半夜是其中一位居民这次被惊醒的时间。usually 把一次经历变成了雷雪的一般规律。",
+          "tag": "以偏概全",
+          "refs": [
+            25
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Their damage can be as serious as that of bombs.",
+          "zh": "它们造成的破坏可能与炸弹一样严重。",
+          "reason": "居民听到巨响，以为有炸弹爆炸；比较的是声音。即使巨响震动了建筑，也没比较两者造成的损害。",
+          "tag": "偷换比较对象",
+          "refs": [
+            22,
+            23
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Their loud claps can be confused with explosions.",
+          "zh": "它们的巨大响声可能会与爆炸声混淆。",
+          "reason": "loud claps 是很响的雷声，confused with explosions 指这声音会被误听成爆炸。讲的是声音相似。",
+          "tag": "原词复现",
+          "refs": [
+            23
+          ]
+        }
+      ],
+      "promptZh": "从报道中我们能了解到雷雪的什么？",
+      "marks": [
+        {
+          "index": 21,
+          "role": "trap",
+          "option": "A",
+          "quote": "Scotland",
+          "reason": "原文只说这次发生在苏格兰，还用 rare 表示少见；A 添加 highlands 和 often。"
+        },
+        {
+          "index": 22,
+          "role": "trap",
+          "option": "C",
+          "quote": "bombs going off",
+          "reason": "居民误以为炸弹爆炸，比较的是声音，不是损害。"
+        },
+        {
+          "index": 23,
+          "role": "answer",
+          "option": "D",
+          "quote": "loud claps",
+          "reason": "雷雪会产生很响的雷声。"
+        },
+        {
+          "index": 23,
+          "role": "answer",
+          "option": "D",
+          "quote": "confused with explosions",
+          "reason": "原文直接说明可能被误认为爆炸，对应选项表达。"
+        },
+        {
+          "index": 25,
+          "role": "trap",
+          "option": "B",
+          "quote": "in the middle of the night",
+          "reason": "这只是某位居民被吵醒的时间，不是雷雪通常发生的时间。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问我们从报道中了解到雷雪的什么。先听到 rare thundersnow，再听到 locals thought bombs going off，这还不是定义。接着听到 The phenomenon happens when thunder and lightning mix with a heavy snowstorm，破折号后是 loud claps that can be confused with explosions。这里直接说明雷雪的巨响会与爆炸声混淆，对应 D。B 用半夜的经历误当规律；C 把声音相似说成损害相当，都要排除。",
+          "refs": [
+            22,
+            23,
+            25
+          ]
+        }
+      ],
+      "strategy": "题干预问雷雪的信息。首句引入罕见事件后，先听到居民误以为炸弹，再听 The phenomenon happens 后面的解释。重点在于 loud claps 和 explosions 之间的混淆，而不是比较损害或发生时间。",
+      "pairs": [
+        {
+          "phrase": "loud claps",
+          "equivalent": "Their loud claps",
+          "note": "选项保留同一词组，指雷雪产生的巨响。",
+          "index": 23
+        },
+        {
+          "phrase": "confused with explosions",
+          "equivalent": "can be confused with explosions",
+          "note": "原文与选项表达一致，只是主语换成 These。",
+          "index": 23
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "prompt": "What did the police do when they received the local residents' phone calls?",
+      "answer": "A",
+      "listen": "听正文时先留意警方接到大量来电后的第一个动作。",
+      "evidence": [
+        28
+      ],
+      "clip": [
+        274.38,
+        287.07
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "They sent out a message to calm them down.",
+          "zh": "他们发出了一条消息让居民冷静下来。",
+          "reason": "sent out a message 是警方发出消息，remain calm 是向居民传达的内容，即请大家保持冷静。",
+          "tag": "原词复现",
+          "refs": [
+            27,
+            28
+          ]
+        },
+        {
+          "key": "B",
+          "text": "They promised to stop the construction work.",
+          "zh": "他们承诺停止施工作业。",
+          "reason": "施工是居民被吵醒时对声音来源的猜测。警方发消息安抚大家，没承诺叫停施工。",
+          "tag": "偷换内容",
+          "refs": [
+            25
+          ]
+        },
+        {
+          "key": "C",
+          "text": "They told them the military exercise was over.",
+          "zh": "他们告诉居民军事演习已经结束。",
+          "reason": "警方提到军演，是为了解释声音来自雷电、排除军演。没有一场正在举行的演习需要宣布结束。",
+          "tag": "混淆否定对象",
+          "refs": [
+            29
+          ]
+        },
+        {
+          "key": "D",
+          "text": "They set off to inspect the site of the plane crash.",
+          "zh": "他们出发前往检查飞机坠毁现场。",
+          "reason": "飞机失事是一位居民形容巨响时用的比喻，报道中没有真实坠机现场可供警方勘查。",
+          "tag": "比喻误读",
+          "refs": [
+            24
+          ]
+        }
+      ],
+      "promptZh": "警方接到当地居民电话后做了什么？",
+      "marks": [
+        {
+          "index": 25,
+          "role": "trap",
+          "option": "B",
+          "quote": "early construction work",
+          "reason": "这是居民对声音来源的猜测，警方没有承诺停止施工。"
+        },
+        {
+          "index": 28,
+          "role": "answer",
+          "option": "A",
+          "quote": "sent out a message",
+          "reason": "警方的直接行动。"
+        },
+        {
+          "index": 28,
+          "role": "answer",
+          "option": "A",
+          "quote": "remain calm",
+          "reason": "消息内容是请大家保持冷静，对应 calm them down。"
+        },
+        {
+          "index": 24,
+          "role": "trap",
+          "option": "D",
+          "quote": "plane crash",
+          "reason": "飞机失事只是居民比喻巨响，不是真实事故。"
+        },
+        {
+          "index": 29,
+          "role": "trap",
+          "option": "C",
+          "quote": "rather than some military exercise",
+          "reason": "警方用排除法说明不是军演，选项却把军演说成已经结束。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问警方接到居民电话后做了什么。先听到 The police were flooded with many calls，说明电话很多。接着听到 And they sent out a message asking people to remain calm。sent out a message 是警方的行动，remain calm 与 A 的 calm them down 对应。C 提到军事演习，但警方说的是 rather than some military exercise，用来排除军演，不是说军演结束。B 的施工和 D 的坠机都是居民对声音的误判。",
+          "refs": [
+            27,
+            28,
+            29
+          ]
+        }
+      ],
+      "strategy": "题干问警方接到电话后的行动。先抓 flooded with many calls 表示报警集中，再听 And they sent out a message 后面的内容。提醒居民冷静是警方行动，后续军事演习是澄清原因，不是行动本身。",
+      "pairs": [
+        {
+          "phrase": "sent out a message",
+          "equivalent": "sent out a message",
+          "note": "动作原词复现。",
+          "index": 28
+        },
+        {
+          "phrase": "remain calm",
+          "equivalent": "calm them down",
+          "note": "原文的保持冷静在选项中转述为让他们冷静下来。",
+          "index": 28
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "prompt": "What were people advised to do when traveling outside?",
+      "answer": "B",
+      "listen": "听正文时先留意天气最冷之后给出行人的建议。",
+      "evidence": [
+        30
+      ],
+      "clip": [
+        286.9,
+        301.43
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Keep warm.",
+          "zh": "保持温暖。",
+          "reason": "天气是入季以来最冷，是发布提醒的背景。提醒紧接着谈出行时当心，没提衣物或保暖措施。",
+          "tag": "无关推断",
+          "refs": [
+            30
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Take caution.",
+          "zh": "小心谨慎。",
+          "reason": "were warned to be careful 表示被提醒小心，traveling outside 说明建议是在外出时用的。",
+          "tag": "同义改写",
+          "refs": [
+            30
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Avoid driving.",
+          "zh": "避免驾车。",
+          "reason": "结冰、湿滑说的是司机会遇到的困难，部分道路也已封闭。提醒针对出行安全，没有要求所有人放弃开车。",
+          "tag": "过度推断",
+          "refs": [
+            31
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Use rail service.",
+          "zh": "使用铁路服务。",
+          "reason": "铁路部门提醒积雪可能影响列车运行。听到 rail 时要跟住后面的中断风险，文中没推荐改乘火车。",
+          "tag": "反向曲解",
+          "refs": [
+            32
+          ]
+        }
+      ],
+      "promptZh": "人们被建议外出时要做什么？",
+      "marks": [
+        {
+          "index": 30,
+          "role": "answer",
+          "option": "B",
+          "quote": "be careful when traveling outside",
+          "reason": "题干问外出建议，这句直接给出答案。"
+        },
+        {
+          "index": 30,
+          "role": "trap",
+          "option": "A",
+          "quote": "the coldest it had been for the season",
+          "reason": "最冷是背景，不是建议保暖。"
+        },
+        {
+          "index": 31,
+          "role": "trap",
+          "option": "C",
+          "quote": "icy roads or wet ground",
+          "reason": "提到危险条件给司机带来困难，不是要求避免开车。"
+        },
+        {
+          "index": 32,
+          "role": "trap",
+          "option": "D",
+          "quote": "potential disruptions to trains",
+          "reason": "铁路服务可能中断，不是建议使用铁路。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问人们外出时被提醒做什么。听到 The weather was the coldest，接着 so people were warned to be careful when traveling outside。be careful 对应 B 的 Take caution。后面 icy roads 和 wet ground 是给司机带来的困难，不是要求所有人避免驾车；铁路和道路封闭是后续交通影响，不是外出建议。",
+          "refs": [
+            30,
+            31,
+            32
+          ]
+        }
+      ],
+      "strategy": "题干问外出时的建议。听 coldest 后 so 引出的结果，关注 people were warned to be careful。后面 icy roads 等信息是针对司机或交通，不是给行人的建议。",
+      "pairs": [
+        {
+          "phrase": "be careful",
+          "equivalent": "Take caution",
+          "note": "同义改写。",
+          "index": 30
+        },
+        {
+          "phrase": "traveling outside",
+          "equivalent": "traveling outside",
+          "note": "题干复现建议场景。",
+          "index": 30
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "这条新闻讲的是一次罕见的雷雪天气在苏格兰引发虚惊。当地人听到巨响后以为有炸弹爆炸，纷纷报警。报道解释雷雪是雷电和暴雪同时出现，响亮的雷声可能被误认为爆炸。有人把它比作飞机坠毁，还有人以为是施工。警方接到大量电话后发消息请大家冷静，并澄清这是雷电而非军演。最后提到天气是入季以来最冷，提醒人们外出小心，道路和铁路也受到影响。",
+      "refs": [
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33
+      ]
+    }
+  ]
+}

@@ -1,0 +1,916 @@
+{
+  "edition": "2025 年 6 月六级 · 第 2 套",
+  "sectionName": "Section A · Conversation 1",
+  "titleEn": "Choosing Between Two Candidates",
+  "titleZh": "在两名候选人中做选择",
+  "summary": "两名面试官需要在 Rachel 和 Peter 之间选出一人。两人学业背景相近，Rachel 成绩略高；面试表现也各有所长，但 Peter 显得更成熟、更自信。双方各有偏好，无法达成一致时就把决定权交给 John。",
+  "structure": [
+    {
+      "label": "任务背景",
+      "detail": "两个候选人，难以取舍",
+      "start": 0,
+      "end": 2
+    },
+    {
+      "label": "学业与成绩",
+      "detail": "背景相近，Rachel 成绩略高",
+      "start": 3,
+      "end": 11
+    },
+    {
+      "label": "面试表现",
+      "detail": "双方各有所长，Peter 显成熟",
+      "start": 12,
+      "end": 24
+    },
+    {
+      "label": "自信差异的原因",
+      "detail": "两人用 maybe 猜测，未确定",
+      "start": 25,
+      "end": 32
+    },
+    {
+      "label": "分歧与决策机制",
+      "detail": "各自偏好不同，僵局交给 John",
+      "start": 33,
+      "end": 38
+    }
+  ],
+  "difficulty": "这段对话人物多、观点交替快，Rachel 和 Peter 的学业、面试表现与印象评价交织在一起。关键是分清哪些是事实，哪些只是 maybe 猜测；最后还要听清 if 条件与交给谁决定。",
+  "id": "cet6y202506-t2s1-q1-4",
+  "groupId": "cet6y202506-t2-p1-q1-8",
+  "section": "t2s1",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/2025-06-2.json",
+  "title": "Conversation 1 · Questions 1–4",
+  "audio": "cet6y202506/audio/cet6y202506-t2-p1.mp3",
+  "passageAudio": {
+    "start": 0,
+    "end": 197.87
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "start": 1.21,
+      "end": 9.91,
+      "text": "We are down to two candidates for one position, and we need to decide by the end of the day in order to finalize this whole procedure.",
+      "zh": "我们现在只剩两个候选人竞争一个职位，而且必须在今天结束前做出决定，才能完成整个招聘流程。",
+      "phrase": "be down to",
+      "meaning": "只剩下",
+      "grammar": "We are down to 表示经过筛选后剩下；for one position 限定职位；and 连接两个动作；in order to 引出目的。",
+      "listening": "先抓 two candidates 和 one position。听到 by the end of the day 时留意这是时间限制。"
+    },
+    {
+      "index": 1,
+      "start": 11.15,
+      "end": 13.57,
+      "text": "Yes, but it isn't an easy choice to make.",
+      "zh": "是啊，但这个决定可不好做。",
+      "phrase": "an easy choice to make",
+      "meaning": "容易做出的选择",
+      "grammar": "it 指代上文的 decide between two candidates；isn't an easy choice 是否定。but 转折说明虽然只剩两个，却不好选。",
+      "listening": "抓住 isn't an easy choice，把“难做”先记住。"
+    },
+    {
+      "index": 2,
+      "start": 13.75,
+      "end": 15.77,
+      "text": "Both applicants are quite strong.",
+      "zh": "两位申请人都很强。",
+      "phrase": "quite strong",
+      "meaning": "相当强，很有竞争力",
+      "grammar": "Both applicants 是复数主语；are quite strong 是表语。这一句解释为什么难选。",
+      "listening": "听到 Both 和 quite strong，确认难选的原因是两人实力相当。"
+    },
+    {
+      "index": 3,
+      "start": 16.33,
+      "end": 17.47,
+      "text": "Let's get to it, then.",
+      "zh": "那咱们开始吧。",
+      "phrase": "get to it",
+      "meaning": "开始做正事",
+      "grammar": "let's 表示提议；then 承接上文的决定，表示既然难选就开始讨论。",
+      "listening": "把 get to it 理解成开始比较，不要误听成具体行动。"
+    },
+    {
+      "index": 4,
+      "start": 18.07,
+      "end": 22.71,
+      "text": "Both of them went to good universities, and both of them studied business-related subjects.",
+      "zh": "他们俩都上过好大学，学的也都和商科相关。",
+      "phrase": "business-related subjects",
+      "meaning": "与商业相关的学科",
+      "grammar": "Both of them 作主语，两个并列句分别讲大学和科目；went to 过去式说明已经完成。",
+      "listening": "听到 both 时稍停，先听大学，再听 subjects 前的 business-related。"
+    },
+    {
+      "index": 5,
+      "start": 23.33,
+      "end": 26.67,
+      "text": "So academically, I'd say they're pretty much the same.",
+      "zh": "所以从学业上看，我觉得他们俩基本没差别。",
+      "phrase": "pretty much the same",
+      "meaning": "几乎一样",
+      "grammar": "So 承接判断；academically 是范围；I'd say 委婉表达看法；the same 指两人水平相当。",
+      "listening": "抓住 academically 和 the same，把范围限定在学业。"
+    },
+    {
+      "index": 6,
+      "start": 27.05,
+      "end": 27.65,
+      "text": "What do you think?",
+      "zh": "你觉得呢？",
+      "phrase": "What do you think?",
+      "meaning": "你怎么看",
+      "grammar": "直接征询对方意见。think 后省略了 about them。",
+      "listening": "听到 what do you think，表示对方要接话了。"
+    },
+    {
+      "index": 7,
+      "start": 28.49,
+      "end": 29.43,
+      "text": "I would agree, yes.",
+      "zh": "我同意，是的。",
+      "phrase": "would agree",
+      "meaning": "愿意同意，语气委婉",
+      "grammar": "I would agree 比 I agree 更缓和，yes 再次确认。",
+      "listening": "重点确认对方点头同意，无新信息。"
+    },
+    {
+      "index": 8,
+      "start": 29.61,
+      "end": 37.07,
+      "text": "The only difference worth noting, perhaps, is that it looks like Rachel scored moderately stronger grades throughout high school and university.",
+      "zh": "唯一也许值得注意的差别是，瑞秋在高中和大学期间成绩似乎要稍高一些。",
+      "phrase": "worth noting",
+      "meaning": "值得注意",
+      "grammar": "The only difference worth noting 是主语；is that 引出表语从句；it looks like 表示推测；scored stronger grades 是成绩更高。perhaps 插入表不确定。",
+      "listening": "先听 The only difference worth noting，再等 Rachel 和 stronger grades。"
+    },
+    {
+      "index": 9,
+      "start": 37.73,
+      "end": 40.69,
+      "text": "But as I said, only a tiny bit higher than Peter.",
+      "zh": "但就像我说的，只比彼得高一点点。",
+      "phrase": "a tiny bit higher",
+      "meaning": "高一点点",
+      "grammar": "as I said 回指前面提到；only 强调差距小；than Peter 表明比较对象。",
+      "listening": "抓住 only a tiny bit higher，确认差距很小。"
+    },
+    {
+      "index": 10,
+      "start": 41.17,
+      "end": 42.87,
+      "text": "That's true, and worth noting.",
+      "zh": "没错，这确实值得注意。",
+      "phrase": "worth noting",
+      "meaning": "值得注意",
+      "grammar": "That's true 同意对方；and worth noting 又重复了前面的评价。",
+      "listening": "听到 worth noting，说明第一个人说的差别得到认可。"
+    },
+    {
+      "index": 11,
+      "start": 43.13,
+      "end": 43.59,
+      "text": "Thank you.",
+      "zh": "谢谢。",
+      "phrase": "Thank you.",
+      "meaning": "谢谢",
+      "grammar": "对话礼貌回应。省略主语。",
+      "listening": "表示前面话题告一段落。注意接下来开始新话题。"
+    },
+    {
+      "index": 12,
+      "start": 44.05,
+      "end": 46.45,
+      "text": "In addition, Rachel interviewed very well.",
+      "zh": "另外，瑞秋面试表现得非常好。",
+      "phrase": "In addition",
+      "meaning": "此外",
+      "grammar": "In addition 引出新要点；interviewed 作动词，主语 Rachel。",
+      "listening": "听到 In addition，准备从学业转向面试。"
+    },
+    {
+      "index": 13,
+      "start": 46.77,
+      "end": 49.21,
+      "text": "I thought she came across as bright and alert.",
+      "zh": "我觉得她给人的印象是聪明又机敏。",
+      "phrase": "come across as",
+      "meaning": "留下……的印象",
+      "grammar": "thought 后省略 that；came across as 后接形容词 bright and alert，描述别人眼中的感觉。",
+      "listening": "重点听 came across as 后面的 bright and alert，别漏了 as。"
+    },
+    {
+      "index": 14,
+      "start": 49.67,
+      "end": 49.97,
+      "text": "Yes.",
+      "zh": "是的。",
+      "phrase": "Yes.",
+      "meaning": "是的",
+      "grammar": "简单认可。",
+      "listening": "表示对方同意。"
+    },
+    {
+      "index": 15,
+      "start": 50.65,
+      "end": 56.23,
+      "text": "She asked some very good questions about the position and the company, which made me think she is very keen about the job.",
+      "zh": "她问了一些关于职位和公司的很好的问题，这让我觉得她对这份工作很上心。",
+      "phrase": "keen about",
+      "meaning": "对……很感兴趣、很热衷",
+      "grammar": "which 指代前面整件事；made me think 后接从句；is very keen about 是现在时，因为仍觉得她有兴趣。",
+      "listening": "先听 about the position and the company，再听 which made me think 后 she is very keen。"
+    },
+    {
+      "index": 16,
+      "start": 57.27,
+      "end": 58.71,
+      "text": "I thought so, too.",
+      "zh": "我也这么觉得。",
+      "phrase": "think so",
+      "meaning": "这样认为",
+      "grammar": "so 指代前面提到的 she is very keen；too 表示与对方一致。",
+      "listening": "抓住 I thought so, too，表示双方再次一致。"
+    },
+    {
+      "index": 17,
+      "start": 58.71,
+      "end": 60.47,
+      "text": "Now, let's look at Peter's interview performance.",
+      "zh": "现在，我们来看看彼得的面试表现。",
+      "phrase": "let's look at",
+      "meaning": "让我们看看",
+      "grammar": "Now 转话题；let's look at 表示共同关注；Peter's interview performance 是宾语。",
+      "listening": "听到 Now，注意话题转向 Peter。"
+    },
+    {
+      "index": 18,
+      "start": 60.99,
+      "end": 62.71,
+      "text": "I thought he also did very well.",
+      "zh": "我觉得他也表现得很好。",
+      "phrase": "did very well",
+      "meaning": "表现很好",
+      "grammar": "also 把 Peter 和 Rachel 并列；did well 指面试表现好。",
+      "listening": "抓住 also，知道 Peter 同样不错。"
+    },
+    {
+      "index": 19,
+      "start": 63.15,
+      "end": 66.79,
+      "text": "He came across as respectful and professional, wouldn't you say?",
+      "zh": "他给人的印象是有礼貌又专业，你不觉得吗？",
+      "phrase": "wouldn't you say?",
+      "meaning": "你不觉得吗？用于求认同",
+      "grammar": "came across as 后接 respectful and professional；反意疑问部分用逗号分隔，寻求对方确认。",
+      "listening": "听 came across as 后的 respectful and professional，再听 wouldn't you say 表示求认同。"
+    },
+    {
+      "index": 20,
+      "start": 67.55,
+      "end": 68.37,
+      "text": "Calm and poised.",
+      "zh": "冷静又沉稳。",
+      "phrase": "calm and poised",
+      "meaning": "冷静而从容",
+      "grammar": "省略主语和系动词的补充描述，承接描述 Peter 的 impression。",
+      "listening": "抓住两个并列形容词，这是对前一句的补充。"
+    },
+    {
+      "index": 21,
+      "start": 68.79,
+      "end": 70.15,
+      "text": "Very mature for his age.",
+      "zh": "以他的年龄来说非常成熟。",
+      "phrase": "for his age",
+      "meaning": "就他的年龄而言",
+      "grammar": "very mature 是评价；for his age 是比较标准，强调他看起来比实际年龄成熟。",
+      "listening": "先听 very mature，再听 for his age，特别注意比较范围。"
+    },
+    {
+      "index": 22,
+      "start": 71.03,
+      "end": 71.11,
+      "text": "Exactly.",
+      "zh": "正是。",
+      "phrase": "Exactly.",
+      "meaning": "完全同意",
+      "grammar": "表达完全认同对方评价。",
+      "listening": "表示强烈同意，无新信息。"
+    },
+    {
+      "index": 23,
+      "start": 71.71,
+      "end": 75.93,
+      "text": "In my notes, I wrote that he seemed composed and in control of his emotions.",
+      "zh": "我的笔记里写的是，他显得很镇定，情绪控制得很好。",
+      "phrase": "composed",
+      "meaning": "镇定的、冷静的",
+      "grammar": "In my notes 是状语；wrote that 引出宾语从句；seemed 表示看起来；in control of his emotions 补充镇定。",
+      "listening": "听到 In my notes 时，注意后面 composed 和 in control of his emotions。"
+    },
+    {
+      "index": 24,
+      "start": 76.59,
+      "end": 78.97,
+      "text": "I think he definitely looked more mature than Rachel.",
+      "zh": "我觉得他看起来明显比瑞秋更成熟。",
+      "phrase": "more mature than",
+      "meaning": "比……更成熟",
+      "grammar": "looked 是系动词，more mature than Rachel 是比较结构；definitely 加强语气。",
+      "listening": "重点抓 more mature than Rachel，注意比较方向。"
+    },
+    {
+      "index": 25,
+      "start": 79.49,
+      "end": 80.37,
+      "text": "Interesting.",
+      "zh": "有意思。",
+      "phrase": "Interesting.",
+      "meaning": "有意思，表示引起兴趣",
+      "grammar": "对观点回应。单数形容词句式。",
+      "listening": "表示对方注意到差异，无新信息。"
+    },
+    {
+      "index": 26,
+      "start": 80.87,
+      "end": 91.19,
+      "text": "So, we agree that Rachel appeared inexperienced and less mature than Peter, even though both candidates are the same age and have practically no work experience.",
+      "zh": "所以我们都同意，瑞秋显得经验不足、不如彼得成熟，尽管两人同岁，而且实际上都没有工作经验。",
+      "phrase": "appeared",
+      "meaning": "看起来，显得",
+      "grammar": "So 引出总结；agree that 后接宾语从句；even though 引导让步，强调整体印象和实际条件有差距。",
+      "listening": "先抓 we agree that 后的 Rachel appeared inexperienced and less mature；再听 even though 后的相同年龄和无经验。"
+    },
+    {
+      "index": 27,
+      "start": 92.37,
+      "end": 97.03,
+      "text": "When comparing them side by side, yes, Peter seemed more self-assured somehow.",
+      "zh": "把他们并排比较时，是的，彼得似乎在某种程度上更自信。",
+      "phrase": "side by side",
+      "meaning": "并排，放在一起比较",
+      "grammar": "When comparing 是分词作状语，相当于 when we compare；yes 表示同意；seemed more self-assured 是比较。",
+      "listening": "听到 side by side 时，知道是比较方式；再听 more self-assured。"
+    },
+    {
+      "index": 28,
+      "start": 97.39,
+      "end": 99.47,
+      "text": "Maybe it was something about their body language.",
+      "zh": "也许和他们的肢体语言有关。",
+      "phrase": "body language",
+      "meaning": "肢体语言",
+      "grammar": "Maybe 表示猜测；it was something about... 说明可能的原因。",
+      "listening": "听到 Maybe 先意识到是猜测，再抓 body language。"
+    },
+    {
+      "index": 29,
+      "start": 100.11,
+      "end": 100.37,
+      "text": "Sure.",
+      "zh": "当然。",
+      "phrase": "Sure.",
+      "meaning": "当然，表示同意",
+      "grammar": "简单应允。",
+      "listening": "表示同意，但未必是最终结论。"
+    },
+    {
+      "index": 30,
+      "start": 100.63,
+      "end": 102.49,
+      "text": "Maybe he was simply less nervous.",
+      "zh": "也许他只是没那么紧张。",
+      "phrase": "less nervous",
+      "meaning": "不那么紧张",
+      "grammar": "Maybe 又表猜测；simply 强调原因可能很简单；was less nervous 是过去时。",
+      "listening": "重点抓 simply 和 less nervous，这是另一种猜测。"
+    },
+    {
+      "index": 31,
+      "start": 103.25,
+      "end": 103.39,
+      "text": "Maybe.",
+      "zh": "也许吧。",
+      "phrase": "Maybe.",
+      "meaning": "也许，没有完全肯定",
+      "grammar": "单副词回应，保持不确定。",
+      "listening": "说明对方并未完全确认。"
+    },
+    {
+      "index": 32,
+      "start": 103.99,
+      "end": 104.33,
+      "text": "Who knows?",
+      "zh": "谁知道呢？",
+      "phrase": "Who knows?",
+      "meaning": "谁知道呢，表示不确定",
+      "grammar": "反问句，表示谁也说不准。",
+      "listening": "听到 Who knows，强调前面都是猜测。"
+    },
+    {
+      "index": 33,
+      "start": 104.95,
+      "end": 107.37,
+      "text": "To be honest, I think I like Rachel better.",
+      "zh": "说实话，我更喜欢瑞秋。",
+      "phrase": "To be honest",
+      "meaning": "老实说",
+      "grammar": "To be honest 是插入语；I think 后接 I like Rachel better，表示个人偏好。",
+      "listening": "听到 To be honest，注意接下来是明确个人选择。"
+    },
+    {
+      "index": 34,
+      "start": 107.91,
+      "end": 108.29,
+      "text": "Hmm.",
+      "zh": "嗯。",
+      "phrase": "Hmm.",
+      "meaning": "思考或犹豫",
+      "grammar": "语气词。无完整句式。",
+      "listening": "表示对方在思考，可能不赞同。"
+    },
+    {
+      "index": 35,
+      "start": 108.65,
+      "end": 108.89,
+      "text": "Really?",
+      "zh": "真的吗？",
+      "phrase": "Really?",
+      "meaning": "真的吗，表示惊讶或询问",
+      "grammar": "反问。",
+      "listening": "表示对上一句偏好有反应。"
+    },
+    {
+      "index": 36,
+      "start": 109.31,
+      "end": 110.39,
+      "text": "I think I like Peter.",
+      "zh": "我想我喜欢彼得。",
+      "phrase": "I think I like",
+      "meaning": "我想我喜欢",
+      "grammar": "I think 缓和个人偏好，后接 like Peter。",
+      "listening": "抓住 I like Peter，与上一人形成分歧。"
+    },
+    {
+      "index": 37,
+      "start": 111.19,
+      "end": 111.53,
+      "text": "Ah, well.",
+      "zh": "啊，好吧。",
+      "phrase": "Ah, well.",
+      "meaning": "接受或准备转折",
+      "grammar": "语气词开头，well 常用于引出新的解决方案。",
+      "listening": "听到 well 时，预感后面要提出解决办法。"
+    },
+    {
+      "index": 38,
+      "start": 111.99,
+      "end": 121.55,
+      "text": "If there's a tie, and we can't come to an agreement, then we'll take it to John and let him cast the deciding vote.",
+      "zh": "如果出现平局，我们无法达成一致，那就把这事交给约翰，让他投决定票。",
+      "phrase": "cast the deciding vote",
+      "meaning": "投下决定票",
+      "grammar": "If 引导两个条件；then 表示结果；and 连接 take it to John 和 let him cast。注意主语 we。",
+      "listening": "先抓 if there's a tie 和 can't come to an agreement；再听 then 后的 take it to John 和 cast the deciding vote。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 1,
+      "prompt": "Why does the man think it is difficult to make the decision?",
+      "answer": "D",
+      "listen": "留意四项里的「为什么难选」。听到截止时间时先记设定，再听对候选人的总体评价。",
+      "evidence": [
+        2
+      ],
+      "clip": [
+        1.14,
+        15.79
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "They have to make a choice by the end of the day.",
+          "zh": "要在今天结束前决定",
+          "reason": "当天要决定是给定的时间限制，两个人选都强才让决定难做。",
+          "tag": "时间干扰",
+          "refs": [
+            0
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Both candidates are very keen on getting the job.",
+          "zh": "两人都很想得到工作",
+          "reason": "后文说瑞秋对工作很上心，没把这点同时套给两人。",
+          "tag": "以偏概全",
+          "refs": [
+            15
+          ]
+        },
+        {
+          "key": "C",
+          "text": "They hold different views on the procedure.",
+          "zh": "对招聘流程有分歧",
+          "reason": "两人后来偏好不同候选人，但同意采用既定的决策流程。",
+          "tag": "无中生有",
+          "refs": []
+        },
+        {
+          "key": "D",
+          "text": "Both candidates are quite competitive.",
+          "zh": "两名候选人都很强",
+          "reason": "quite strong 与 quite competitive 对应，两位实力都不错，难分高下。",
+          "tag": "同义改写",
+          "refs": [
+            2
+          ]
+        }
+      ],
+      "promptZh": "男士为什么觉得这个决定很难做？",
+      "marks": [
+        {
+          "index": 0,
+          "role": "trap",
+          "option": "A",
+          "quote": "by the end of the day",
+          "reason": "这只是时间限制，不是难选的原因。"
+        },
+        {
+          "index": 2,
+          "role": "answer",
+          "option": "D",
+          "quote": "quite strong",
+          "reason": "两位申请人实力相当，对应 competitive。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问男士为什么觉得难决定。开头先听到要当天决定，但这只是任务要求；紧接说 it isn’t an easy choice，然后解释 Both applicants are quite strong。听到 quite strong 时就能对应 D 的 quite competitive。A 的 by the end of the day 只是时间背景，不是难选的理由；B 的 keen 是后面对 Rachel 一个人的评价；C 的 procedure 只是流程，双方并未在流程上有分歧。",
+          "refs": [
+            0,
+            1,
+            2,
+            15
+          ]
+        }
+      ],
+      "strategy": "先听题干问 difficult。开头时间限制只是一个背景，真正解释难选的是两位申请人都很强，对应 D 的 competitive。A 只重复时间要求，不是原因；B 把后面对 Rachel 的评价扩大到两人；C 把对候选人的不同偏好误当成流程分歧。",
+      "pairs": [
+        {
+          "phrase": "Both applicants are quite strong",
+          "equivalent": "quite competitive",
+          "note": "把 applicants 换成 candidates，把 strong 换成 competitive；两句都强调两人实力不相上下。",
+          "index": 2
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "prompt": "What do the speakers say may be worth noting?",
+      "answer": "B",
+      "listen": "听到对比两位候选人时，先分出学业和面试两个维度，留意他们说哪一点值得单独记。",
+      "evidence": [
+        8
+      ],
+      "clip": [
+        26.95,
+        40.79
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Both Rachel and Peter came across as respectful and professional.",
+          "zh": "两个人都得体且专业",
+          "reason": "respectful and professional 是后面形容彼得的面试表现。",
+          "tag": "信息错位",
+          "refs": [
+            19
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Rachel scored moderately higher grades than Peter at school.",
+          "zh": "瑞秋在校成绩略高于彼得",
+          "reason": "瑞秋高中和大学的成绩略高于彼得，这是两人特地点出的微小差别。",
+          "tag": "同义改写",
+          "refs": [
+            8,
+            9
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Both Rachel and Peter excelled in their academic pursuit.",
+          "zh": "两人的学业都很出色",
+          "reason": "原声说两人学校不错、背景相近，重点落在成绩的小差异。",
+          "tag": "过度推断",
+          "refs": [
+            4,
+            5
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Peter appeared slightly stronger than Rachel physically.",
+          "zh": "彼得体格略强",
+          "reason": "stronger grades 指的是成绩更强，录音没有比较体格。",
+          "tag": "偷换概念",
+          "refs": [
+            8
+          ]
+        }
+      ],
+      "promptZh": "说话者认为什么可能值得注意？",
+      "marks": [
+        {
+          "index": 8,
+          "role": "answer",
+          "option": "B",
+          "quote": "scored moderately stronger grades",
+          "reason": "对应选项中的 moderately higher grades，说明双方特地点出的差别。"
+        },
+        {
+          "index": 8,
+          "role": "support",
+          "option": "B",
+          "quote": "throughout high school and university",
+          "reason": "对应 at school。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问什么可能值得注意。前半段两人都说上学和学科背景差不多，接着出现 The only difference worth noting，这提示后面就是重点。跟住 Rachel scored moderately stronger grades，再听到只比 Peter 高一点点。这里 stronger grades 对应选项的 higher grades；throughout high school and university 对应 at school。A 的 respectful and professional 是彼得的面试表现，不能放到两人身上；C 的 excelled 过度夸大了背景相近；D 把成绩 stronger 偷换成体格。",
+          "refs": [
+            4,
+            5,
+            8,
+            9,
+            19
+          ]
+        }
+      ],
+      "strategy": "题干问 may be worth noting。听力要抓 The only difference worth noting 的后半段。前面都在说两人学业背景相似，直到这句才出现唯一值得注意的差别：Rachel 的成绩略高于 Peter。D 把 stronger grades 误听成体格。",
+      "pairs": [
+        {
+          "phrase": "scored moderately stronger grades",
+          "equivalent": "Rachel scored moderately higher grades",
+          "note": "stronger 改为 higher，同义替换。",
+          "index": 8
+        },
+        {
+          "phrase": "throughout high school and university",
+          "equivalent": "at school",
+          "note": "把高中和大学概括为在校期间。",
+          "index": 8
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "prompt": "According to the man, what might account for Peter appearing somewhat more self- assured than Rachel?",
+      "answer": "A",
+      "listen": "先听彼得给人什么印象，再听两人用 maybe 猜的原因，区别评价和原因。",
+      "evidence": [
+        28
+      ],
+      "clip": [
+        80.81,
+        99.49
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "His use of body language.",
+          "zh": "肢体语言",
+          "reason": "两人直接猜测，更自信的印象可能与肢体语言有关。",
+          "tag": "原词复现",
+          "refs": [
+            28
+          ]
+        },
+        {
+          "key": "B",
+          "text": "His accumulation of experience.",
+          "zh": "更多经验",
+          "reason": "对话说两人实际上都几乎没有工作经验。",
+          "tag": "原文相反",
+          "refs": [
+            26
+          ]
+        },
+        {
+          "key": "C",
+          "text": "His unusual state of mind.",
+          "zh": "异乎寻常的心理状态",
+          "reason": "后面另一种猜测是彼得可能没那么紧张，选项的「异乎寻常的状态」没有依据。",
+          "tag": "无中生有",
+          "refs": []
+        },
+        {
+          "key": "D",
+          "text": "His knowledge about the company.",
+          "zh": "对公司更了解",
+          "reason": "瑞秋在面试里问过公司情况，彼得显得自信并未归因于了解公司。",
+          "tag": "信息错位",
+          "refs": [
+            15
+          ]
+        }
+      ],
+      "promptZh": "根据男士的说法，什么可能让彼得显得比瑞秋更自信？",
+      "marks": [
+        {
+          "index": 28,
+          "role": "answer",
+          "option": "A",
+          "quote": "body language",
+          "reason": "原文直接猜测与肢体语言有关。"
+        },
+        {
+          "index": 26,
+          "role": "trap",
+          "option": "B",
+          "quote": "practically no work experience",
+          "reason": "两人都几乎没有工作经验，与 B 的积累经验相反。"
+        },
+        {
+          "index": 30,
+          "role": "trap",
+          "option": "C",
+          "quote": "less nervous",
+          "reason": "这只是另一种猜测，不是说心理状态异乎寻常。"
+        },
+        {
+          "index": 15,
+          "role": "trap",
+          "option": "D",
+          "quote": "about the position and the company",
+          "reason": "这是 Rachel 的提问，不是 Peter 显得自信的原因。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问彼得看上去更自信可能因为什么。先听到两人并排比较时，Peter seemed more self-assured，然后一个人用 Maybe 提出 it was something about their body language。听到 body language 就能对应 A。后面虽然又猜 less nervous，但 less nervous 不是 unusual state of mind，也不能选 C；B 的经验更说反了，原文强调两人 practically no work experience；D 的公司了解是 Rachel 面试时问问题，不是彼得自信的原因。",
+          "refs": [
+            15,
+            26,
+            27,
+            28,
+            30
+          ]
+        }
+      ],
+      "strategy": "题干问彼得显得更自信的可能原因。先听到 comparing side by side 后说 Peter seemed more self-assured。然后两人用 Maybe 猜测，第一个就是 body language。B 说经验，但前面明确说明两人 practically no work experience，方向相反；C 的 unusual state of mind 没有依据，less nervous 不等于异常；D 关于公司的问题是 Rachel 提出的。",
+      "pairs": [
+        {
+          "phrase": "Maybe it was something about",
+          "equivalent": "might account for",
+          "note": "原文用 maybe 表猜测，题干问可能的原因。",
+          "index": 28
+        },
+        {
+          "phrase": "body language",
+          "equivalent": "body language",
+          "note": "直接原词复现，猜测更自信与肢体语言有关。",
+          "index": 28
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "prompt": "What does the man say they will do if they can't reach an agreement?",
+      "answer": "D",
+      "listen": "听两人各自偏好出来后，留意 if 引出的条件和随后具体找谁决定。",
+      "evidence": [
+        38
+      ],
+      "clip": [
+        109.25,
+        121.55
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Compare the candidates side by side again.",
+          "zh": "再把两人放一起比",
+          "reason": "前面已经并排比较过，遇到僵局时提出的是交给约翰。",
+          "tag": "动作偏离",
+          "refs": [
+            27
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Ask the board to cast the deciding vote.",
+          "zh": "让董事会投决定票",
+          "reason": "cast the deciding vote 确实出现了，投票者说的是约翰。",
+          "tag": "主体偷换",
+          "refs": [
+            38
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Find a way to break the tie next time.",
+          "zh": "下次另想办法打破平局",
+          "reason": "他们当场定了交给约翰的办法，没有说留到下次。",
+          "tag": "无中生有",
+          "refs": []
+        },
+        {
+          "key": "D",
+          "text": "Let John make the final decision.",
+          "zh": "让约翰拍板",
+          "reason": "男士说达不成一致就去找约翰，由他的那一票定结果。",
+          "tag": "原词复现",
+          "refs": [
+            38
+          ]
+        }
+      ],
+      "promptZh": "男士说如果他们无法达成一致会怎么做？",
+      "marks": [
+        {
+          "index": 38,
+          "role": "answer",
+          "option": "D",
+          "quote": "take it to John",
+          "reason": "交给 John 对应 Let John 做决定。"
+        },
+        {
+          "index": 38,
+          "role": "support",
+          "option": "D",
+          "quote": "cast the deciding vote",
+          "reason": "决定性一票即最终决定。"
+        },
+        {
+          "index": 27,
+          "role": "trap",
+          "option": "A",
+          "quote": "comparing them side by side",
+          "reason": "这是之前比较的方式，不是无法达成一致后的方案。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问达不成一致怎么办。结尾先听到 If there's a tie and we can't come to an agreement，这是条件；接着 then we'll take it to John and let him cast the deciding vote。take it to John 对应 D 的 Let John，cast the deciding vote 就是 final decision。B 里 cast the deciding vote 虽然出现，但投票的主体是 John，不是 board；A 的 side by side 是前面已经做过的比较；C 的 next time 没有出现。",
+          "refs": [
+            27,
+            38
+          ]
+        }
+      ],
+      "strategy": "题干问无法达成一致时会做什么。听到 if there's a tie 和 can't come to an agreement，就知道条件来了；then 后面 take it to John and let him cast the deciding vote 是解决方式。B 说 board 投票，但 voting 的主体是 John；A 是之前已经做过的比较。",
+      "pairs": [
+        {
+          "phrase": "take it to John",
+          "equivalent": "Let John",
+          "note": "把决定交到 John 那里，即让 John 参与。",
+          "index": 38
+        },
+        {
+          "phrase": "cast the deciding vote",
+          "equivalent": "make the final decision",
+          "note": "决定性一票就是最终决定。",
+          "index": 38
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "这段对话是两位面试官在讨论招聘。开头先给任务：只剩两个候选人，必须当天决定，而且两人都很强，所以难选。接着先从学业比较，两人背景相近，只有 Rachel 的成绩略高一点。然后转到面试：Rachel 表现机敏、问题问得好；Peter 则显得冷静、成熟、更自信，虽然两人同岁且都没有工作经验。两人对更自信的原因只是猜测，可能是肢体语言，也可能只是没那紧张。最后各自坦白偏好，一个喜欢 Rachel，一个喜欢 Peter；如果无法达成一致，就交给 John 投决定票。",
+      "refs": [
+        0,
+        2,
+        4,
+        8,
+        12,
+        13,
+        15,
+        19,
+        20,
+        23,
+        24,
+        26,
+        27,
+        28,
+        30,
+        33,
+        36,
+        38
+      ]
+    }
+  ]
+}

@@ -10,6 +10,7 @@ export interface PaperRowNotebookState {
   onToggleSentence?: () => void;
   onPracticeWord?: () => void;
   onGoIntensive?: () => void;
+  onOpenDetailReview?: () => void;
 }
 
 export function PaperReviewActions({ state }: { state?: PaperRowNotebookState }) {
@@ -23,6 +24,16 @@ export function PaperReviewActions({ state }: { state?: PaperRowNotebookState })
 
   return (
     <div className={styles.bar}>
+      {state.onOpenDetailReview ? (
+        <Button
+          variant="text"
+          size="compact"
+          className={styles.active}
+          onClick={state.onOpenDetailReview}
+        >
+          逐题精讲 ›
+        </Button>
+      ) : null}
       <Button
         variant="text"
         size="compact"

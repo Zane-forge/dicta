@@ -1,0 +1,463 @@
+{
+  "edition": "2025 年 12 月四级 · 第 2 套",
+  "sectionName": "Section A · News Report 3",
+  "titleEn": "Searching for an Adult Snake in Australia",
+  "titleZh": "澳大利亚搜寻成年蛇",
+  "summary": "澳大利亚一处郊区发现巨大新蜕蛇皮后，安保人员搜寻一条成年蛇。政府提醒居民观察、拍照但不要接触，并介绍这种蛇体型巨大、无毒但具攻击性，对人和宠物构成威胁。政府表示若捕获将送医检查来源、停留时间、饮食、疾病和繁殖情况。",
+  "structure": [
+    {
+      "label": "搜寻与蛇皮发现",
+      "detail": "安保人员搜寻成年蛇，蛇皮为线索",
+      "start": 25,
+      "end": 25
+    },
+    {
+      "label": "发现地点与居民提醒",
+      "detail": "蛇皮在工地被发现，政府建议观察拍照但勿接触",
+      "start": 26,
+      "end": 29
+    },
+    {
+      "label": "蛇类特征与风险",
+      "detail": "体型最大之一、无毒但会攻击，威胁人类和本地蛇",
+      "start": 30,
+      "end": 33
+    },
+    {
+      "label": "捕获与检查计划",
+      "detail": "政府说明捕捉送医以及后续检查项目",
+      "start": 34,
+      "end": 35
+    }
+  ],
+  "difficulty": "本文生词较多，尤其是蛇类特征和检查项目连续出现，容易把 snake skin 和 snake、catch 和 examine、diseases 和 cure 混淆。听时要抓住每个动作的执行对象，结尾一连串确定事项中优先听第一项。",
+  "id": "cet4y202512-t2s1-q5-7",
+  "groupId": "cet4y202512-t2-p1-q1-7",
+  "section": "t2s1",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/cet4-2025-12-2.json",
+  "title": "News Report 3 · Questions 5–7",
+  "audio": "cet4y202512/audio/cet4y202512-t2-p1.mp3",
+  "passageAudio": {
+    "start": 251.95,
+    "end": 401.95
+  },
+  "sentences": [
+    {
+      "index": 25,
+      "start": 254.41,
+      "end": 265.07,
+      "text": "Security officers were searching a suburb in Australia where an adult snake was believed to be wandering after the discovery of a huge, \"freshly shed\" snake skin.",
+      "zh": "安保人员正在澳大利亚一处郊区搜索，据信一条成年蛇在那里游荡，此前人们发现了一张巨大的、刚蜕下的蛇皮。",
+      "phrase": "be believed to",
+      "meaning": "据信；被认为",
+      "grammar": "主句交代安保人员在搜索，where 引导的定语从句说明地点，after the discovery of... 指出搜索原因。adult snake 是 wandering 的主语。",
+      "listening": "先听 searching for 的对象，再听到 after the discovery 时，注意 snake skin 是线索，不是搜寻目标。"
+    },
+    {
+      "index": 26,
+      "start": 266.03,
+      "end": 271.57,
+      "text": "The skin was found at a construction site, and the government wrote to residents to warn them.",
+      "zh": "这张蛇皮是在一个建筑工地发现的，政府写信提醒居民。",
+      "phrase": "write to",
+      "meaning": "写信给（某人）",
+      "grammar": "and 连接两个并列句。第二句主语 the government 发出 wrote to residents 的动作，to warn them 表示目的。",
+      "listening": "听到 the skin was found 后紧跟 at a construction site，确认发现地点；不要被后面的 government 带偏。"
+    },
+    {
+      "index": 27,
+      "start": 272.35,
+      "end": 276.17,
+      "text": "They were told to observe and, if possible, photograph the animal.",
+      "zh": "居民们被告知要观察，如果可能的话，拍摄这条动物。",
+      "phrase": "if possible",
+      "meaning": "如果可能的话",
+      "grammar": "They 指代上文居民。were told 后接两个并列不定式 observe 和 photograph，if possible 作插入语修饰后者。",
+      "listening": "先抓 observe，再听 if possible 后的 photograph，注意这是给居民的两个建议。"
+    },
+    {
+      "index": 28,
+      "start": 276.81,
+      "end": 278.91,
+      "text": "If it was moving, watch where it went.",
+      "zh": "如果它在移动，要注意它去了哪里。",
+      "phrase": "watch where it went",
+      "meaning": "留意它去了哪里",
+      "grammar": "If 条件状语从句说明情况，主句是祈使句 watch，where 引导的从句作 watch 的宾语。",
+      "listening": "听到 If it was moving，先判断是条件；再听 watch where it went，注意方向。"
+    },
+    {
+      "index": 29,
+      "start": 279.59,
+      "end": 282.85,
+      "text": "It was recommended not to make contact with the animal.",
+      "zh": "建议不要与这条动物接触。",
+      "phrase": "make contact with",
+      "meaning": "与……接触",
+      "grammar": "It 是形式主语，真正主语是不定式短语 not to make contact with the animal，表示建议的内容。",
+      "listening": "听到 was recommended not to 时，抓住否定，后面 make contact 就是不要做的事。"
+    },
+    {
+      "index": 30,
+      "start": 283.79,
+      "end": 288.87,
+      "text": "The type of snake was determined to be one of the world's largest snake species.",
+      "zh": "这种蛇被确定为世界上体型最大的蛇类之一。",
+      "phrase": "be determined to be",
+      "meaning": "被确定为",
+      "grammar": "主语 The type of snake 后接 was determined to be，表语是 one of the world's largest snake species，表示之一而非唯一最大。",
+      "listening": "听到 was determined to be 后，注意 one of the world's largest 表示之一，不是唯一最大。"
+    },
+    {
+      "index": 31,
+      "start": 289.79,
+      "end": 293.55,
+      "text": "It is not poisonous, but can still attack and kill its victims.",
+      "zh": "它没有毒，但仍然可能攻击并杀死猎物。",
+      "phrase": "not poisonous",
+      "meaning": "无毒",
+      "grammar": "but 表示转折，前句说明无毒，后句 can still attack and kill 指出仍具攻击性。",
+      "listening": "先听 not poisonous，再听 but can still attack，避免把无毒理解成完全无害。"
+    },
+    {
+      "index": 32,
+      "start": 294.89,
+      "end": 301.27,
+      "text": "This type of snake is classified as a threat to humans, especially small children, as well as pets.",
+      "zh": "这种蛇被归类为对人类的威胁，尤其是幼儿，以及宠物。",
+      "phrase": "be classified as",
+      "meaning": "被归类为",
+      "grammar": "as 后接名词短语 a threat to humans，especially small children 和 as well as pets 补充说明威胁对象。",
+      "listening": "听到 threat to humans 后，注意 especially small children 和 pets 是威胁对象。"
+    },
+    {
+      "index": 33,
+      "start": 302.25,
+      "end": 307.05,
+      "text": "They may carry viruses that are fatal to native snakes, which do not have resistance.",
+      "zh": "它们可能携带对本地蛇致命的病毒，本地蛇没有抵抗力。",
+      "phrase": "be fatal to",
+      "meaning": "对……致命",
+      "grammar": "that 引导的定语从句修饰 viruses，which 指代 native snakes，说明本地蛇没有抵抗力。",
+      "listening": "听到 may carry viruses 时，注意 may 表示可能；再听 fatal to native snakes，理解对本地蛇的威胁。"
+    },
+    {
+      "index": 34,
+      "start": 307.69,
+      "end": 317.29,
+      "text": "If officers found the snake, they would employ a licensed snake catcher to catch it and transport it to a specialist animal doctor, the government said.",
+      "zh": "政府说，如果官员找到这条蛇，他们会雇用一名持证捕蛇人来捕捉它，并把它送到专业兽医那里。",
+      "phrase": "employ a licensed snake catcher",
+      "meaning": "雇用一名持证捕蛇人",
+      "grammar": "If 引导的条件句使用虚拟语气，主句 they would employ，to catch 和 transport 表示两个连续动作，the government said 作为插入语表示消息来源。",
+      "listening": "听到 If officers found，先听 would employ a licensed snake catcher，注意捕捉和运输是计划中的步骤。"
+    },
+    {
+      "index": 35,
+      "start": 318.21,
+      "end": 332.45,
+      "text": "If caught, the snake would be examined to determine where it came from, how long it had been in the area, what it had been eating, whether it was carrying any diseases of concern and whether it had produced babies.",
+      "zh": "如果被捕获，这条蛇将接受检查，以确定它来自哪里、在这个地区待了多久、吃了什么、是否携带令人担忧的疾病，以及是否繁殖过。",
+      "phrase": "be examined to determine",
+      "meaning": "接受检查以查明",
+      "grammar": "If caught 是省略主语和 be 动词的条件状语，主句 would be examined，后接多个并列的疑问从句作 determine 的宾语。",
+      "listening": "听到 If caught，后面 would be examined to determine 引出多项检查；重点听第一项 where it came from。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 5,
+      "prompt": "What does the report say security officers were searching for?",
+      "answer": "B",
+      "listen": "区分已发现的东西和安保人员仍在寻找的东西。",
+      "evidence": [
+        25
+      ],
+      "clip": [
+        254.34,
+        265.17
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "A missing pet.",
+          "zh": "一只走失的宠物。",
+          "reason": "报道没有确认搜寻对象是谁家走失的宠物，也没有提到宠物走失。",
+          "tag": "无中生有",
+          "refs": []
+        },
+        {
+          "key": "B",
+          "text": "A grown-up snake.",
+          "zh": "一条成年蛇。",
+          "reason": "发现刚蜕下的巨大蛇皮后，安保人员在附近搜索，目标是可能仍在活动的成年蛇。",
+          "tag": "同义替换",
+          "refs": [
+            25
+          ]
+        },
+        {
+          "key": "C",
+          "text": "A huge animal skin.",
+          "zh": "一张巨大的动物皮。",
+          "reason": "蛇皮已被找到，是开展搜索的线索，不是正在搜寻的对象。",
+          "tag": "对象混淆",
+          "refs": [
+            25
+          ]
+        },
+        {
+          "key": "D",
+          "text": "A snake specialist.",
+          "zh": "一位蛇类专家。",
+          "reason": "持证捕蛇人和兽医是抓到蛇后才会出现的人员，不是安保人员当前的搜寻目标。",
+          "tag": "偷换对象",
+          "refs": [
+            34
+          ]
+        }
+      ],
+      "promptZh": "报道说安保人员正在搜寻什么？",
+      "marks": [
+        {
+          "index": 25,
+          "role": "answer",
+          "option": "B",
+          "quote": "an adult snake",
+          "reason": "直接点明搜索目标是一条成年蛇。"
+        },
+        {
+          "index": 25,
+          "role": "trap",
+          "option": "C",
+          "quote": "snake skin",
+          "reason": "这是已发现的蛇皮，不是搜索对象。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问安保人员在找什么。开头先听到 searching a suburb，后面 where an adult snake was believed to be wandering 里的 adult 是关键，说明目标是成年蛇，对应 B。蛇皮已经在前面提到被发现，所以 C 的 skin 是线索而不是目标。选项 D 的 specialist 是抓到后才出现的人员，也不是正在找的对象。",
+          "refs": [
+            25
+          ]
+        }
+      ],
+      "strategy": "题干问搜寻目标，答案在同句 where 从句中。要用 snake 和 skin 的先后顺序区分：skin 是已发现物，adult snake 才是搜索对象。",
+      "pairs": [
+        {
+          "index": 25,
+          "phrase": "an adult snake",
+          "equivalent": "grown-up snake",
+          "note": "adult 与 grown-up 同义，均指成年蛇。"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "prompt": "Where does the report say the discovery was made?",
+      "answer": "D",
+      "listen": "问题中的“发现”承接上文已找到的蛇皮，留心它出现在哪里。",
+      "evidence": [
+        26
+      ],
+      "clip": [
+        254.34,
+        271.67
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "In a government office.",
+          "zh": "在一个政府办公室。",
+          "reason": "政府负责通知居民，但 government 不是地点，原文也没有 office。",
+          "tag": "原词干扰",
+          "refs": [
+            26
+          ]
+        },
+        {
+          "key": "B",
+          "text": "In a deserted house.",
+          "zh": "在一座废弃的房子里。",
+          "reason": "报道只提到郊区和建筑工地，没有提到废弃房屋。",
+          "tag": "无中生有",
+          "refs": [
+            25,
+            26
+          ]
+        },
+        {
+          "key": "C",
+          "text": "At a local zoo.",
+          "zh": "在当地一家动物园。",
+          "reason": "文中没有说是在动物园发现蛇皮。",
+          "tag": "无中生有",
+          "refs": []
+        },
+        {
+          "key": "D",
+          "text": "At a construction site.",
+          "zh": "在一处建筑工地。",
+          "reason": "报道在介绍蛇皮后紧接着交代，它是在一处建筑工地被找到的。",
+          "tag": "原词复现",
+          "refs": [
+            26
+          ]
+        }
+      ],
+      "promptZh": "报道说发现是在哪里发生的？",
+      "marks": [
+        {
+          "index": 26,
+          "role": "answer",
+          "option": "D",
+          "quote": "at a construction site",
+          "reason": "发现蛇皮的地点就是选项 D。"
+        },
+        {
+          "index": 26,
+          "role": "trap",
+          "option": "A",
+          "quote": "the government",
+          "reason": "政府是通知方，不能推出政府办公室。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问发现蛇皮的地点。听到 the skin was found 后，直接跟出 at a construction site，就是 D。后面出现的 government 只是写信提醒居民，并不代表地点在政府办公室，A 是干扰。",
+          "refs": [
+            26
+          ]
+        }
+      ],
+      "strategy": "定位 the skin was found，介词 at 之后的地点名词直接对应选项。government 是后面的新主语，不能当作地点。",
+      "pairs": [
+        {
+          "index": 26,
+          "phrase": "construction site",
+          "equivalent": "construction site",
+          "note": "发现地点原词复现，句中介词 at 与选项中的 At 仅为大小写差异。"
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "prompt": "What did the government say would be done if security officers found what they were searching for?",
+      "answer": "A",
+      "listen": "抓住“如果捉到”后的检查项目，区分查清某件事和进行治疗或保护。",
+      "evidence": [
+        35
+      ],
+      "clip": [
+        307.62,
+        332.55
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Figuring out where it came from.",
+          "zh": "查明它来自哪里。",
+          "reason": "捉到后会检查这条蛇，首先列出的调查问题就是它来自哪里。",
+          "tag": "原词复现",
+          "refs": [
+            35
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Curing it of any possible diseases.",
+          "zh": "治疗它可能患有的疾病。",
+          "reason": "原文是检查是否携带令人担忧的疾病，而不是治疗疾病。",
+          "tag": "动作混淆",
+          "refs": [
+            35
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Protecting its babies against harm.",
+          "zh": "保护它的幼崽免受伤害。",
+          "reason": "检查的是它有没有繁殖，文中没有安排保护幼蛇。",
+          "tag": "内容篡改",
+          "refs": [
+            35
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Determining how to catch it safely.",
+          "zh": "确定如何安全地捕捉它。",
+          "reason": "捕捉工作会交给持证人员，检查是在捉到之后进行，不涉及确定捕捉方式。",
+          "tag": "阶段混淆",
+          "refs": [
+            34
+          ]
+        }
+      ],
+      "promptZh": "政府说如果安保人员找到了他们搜寻的东西，将会做什么？",
+      "marks": [
+        {
+          "index": 35,
+          "role": "answer",
+          "option": "A",
+          "quote": "where it came from",
+          "reason": "检查的第一项，对应 A 查明来源。"
+        },
+        {
+          "index": 35,
+          "role": "trap",
+          "option": "B",
+          "quote": "whether it was carrying any diseases of concern",
+          "reason": "原文只检查是否携带疾病，不是治疗。"
+        },
+        {
+          "index": 35,
+          "role": "trap",
+          "option": "C",
+          "quote": "whether it had produced babies",
+          "reason": "原文检查是否繁殖，不是保护幼蛇。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问政府说找到蛇后会做什么。先听到 If officers found the snake，他们计划雇 licensed snake catcher 捕捉并送医，但这只是前置步骤。继续听到 If caught, the snake would be examined，后面首先 determine where it came from，对应 A。后面也可能听到 diseases 和 babies，但那是检查是否携带疾病、是否繁殖，不是治疗或保护。",
+          "refs": [
+            34,
+            35
+          ]
+        }
+      ],
+      "strategy": "题目要找检查阶段的动作。先听 If caught 引出检查，再在 determine 后连续列举的项目中抓第一项。要注意 diseases、babies 等词只是检查对象，不是治疗或保护。",
+      "pairs": [
+        {
+          "index": 35,
+          "phrase": "where it came from",
+          "equivalent": "where it came from",
+          "note": "原词复现，Figuring out 对应 determine。"
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "这篇新闻讲澳大利亚一处郊区因发现巨大新蜕蛇皮而搜寻一条成年蛇。先交代安保人员正在搜索，后说蛇皮在工地被发现，政府提醒居民观察、拍照但不要接触。接着介绍这是世界上最大的蛇类之一，虽无毒却会攻击人，对小孩和宠物构成威胁，还可能携带对本地蛇致命的病毒。最后政府表示若找到蛇会请持证捕蛇人捕捉并送医，之后检查其来源、停留时间、饮食、疾病和繁殖情况。",
+      "refs": [
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+      ]
+    }
+  ]
+}

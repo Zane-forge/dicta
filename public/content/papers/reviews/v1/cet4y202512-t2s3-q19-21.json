@@ -1,0 +1,635 @@
+{
+  "edition": "2025 年 12 月四级 · 第 2 套",
+  "sectionName": "Section C · Passage 2",
+  "titleEn": "Secrets to Living Past 100",
+  "titleZh": "活过百岁的秘诀",
+  "summary": "这篇短文介绍世界最长寿者布兰亚斯·莫雷拉的基本信息和她分享的长寿秘诀。她现年 115 岁零 320 天，出生在美国，幼年随家人迁居西班牙，之后一直住在那里。她的秘诀包括从小弹钢琴、保持活跃生活但不特定饮食、每天吃酸奶，以及懂得选择忘记什么。",
+  "structure": [
+    {
+      "label": "开头点题与人物身份",
+      "detail": "问题引入，并介绍布兰亚斯·莫雷拉是在世最长寿者",
+      "start": 16,
+      "end": 19
+    },
+    {
+      "label": "出生与迁居",
+      "detail": "她出生在美国，幼年随家人搬到西班牙，此后一直住在那里",
+      "start": 20,
+      "end": 22
+    },
+    {
+      "label": "社交媒体与长寿秘诀之一",
+      "detail": "她活跃在社交媒体分享生活，并提到从小弹钢琴直到 108 岁",
+      "start": 23,
+      "end": 26
+    },
+    {
+      "label": "其他长寿秘诀",
+      "detail": "积极生活方式、不特定饮食、每天酸奶和选择性遗忘",
+      "start": 27,
+      "end": 33
+    }
+  ],
+  "difficulty": "年龄数字和出生地与迁居方向容易混淆，多个长寿秘诀并列时需分清哪一条对应哪个问题。听时要抓比较级 longer than any other、转折 but 后的否定 never followed a specific diet，以及结尾 knowing how to choose 后的 what to forget。",
+  "id": "cet4y202512-t2s3-q19-21",
+  "groupId": "cet4y202512-t2-p3-q16-25",
+  "section": "t2s3",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/cet4-2025-12-2.json",
+  "title": "Passage 2 · Questions 19–21",
+  "audio": "cet4y202512/audio/cet4y202512-t2-p3.mp3",
+  "passageAudio": {
+    "start": 181.15,
+    "end": 350.41
+  },
+  "sentences": [
+    {
+      "index": 16,
+      "start": 181.77,
+      "end": 185.67,
+      "text": "What is the secret to living past 100?",
+      "zh": "活过百岁的秘诀是什么？",
+      "phrase": "the secret to",
+      "meaning": "……的秘诀",
+      "grammar": "特殊疑问句，what 作表语；to 后接动名词 living，表示“活过百岁”。",
+      "listening": "注意听这个问句，它引出后文长寿者给出的答案。"
+    },
+    {
+      "index": 17,
+      "start": 186.47,
+      "end": 193.13,
+      "text": "Playing the piano is among the things the world's oldest person believes has contributed to her long life.",
+      "zh": "弹钢琴是世界上最长寿的人认为促进她长寿的事情之一。",
+      "phrase": "be among",
+      "meaning": "是……之一",
+      "grammar": "句子主干为 Playing the piano is among the things；the world's oldest person believes 是插入的看法，后面 has contributed 说明弹钢琴促进长寿。",
+      "listening": "先抓住 Playing the piano 和 world's oldest person，理解弹钢琴与长寿的关联。"
+    },
+    {
+      "index": 18,
+      "start": 195.17,
+      "end": 199.95,
+      "text": "Branyas Morera is now 115 years and 320 days old.",
+      "zh": "布兰亚斯·莫雷拉现年 115 岁零 320 天。",
+      "phrase": "years and ... days old",
+      "meaning": "……岁零……天",
+      "grammar": "年龄表达，注意 years 用复数；320 days 补充精确零头。",
+      "listening": "听清复合年龄数字，重点抓 115 和 320 days。"
+    },
+    {
+      "index": 19,
+      "start": 200.65,
+      "end": 204.49,
+      "text": "That means she's been alive longer than any other living individual.",
+      "zh": "这意味着她比任何其他在世的人活得都久。",
+      "phrase": "longer than any other",
+      "meaning": "比任何其他……都长",
+      "grammar": "That 指上句提到的年龄；现在完成时 has been alive 表示从过去持续到现在；比较级 longer than any other 表达最高级含义。",
+      "listening": "注意听 longer than any other，确认她是在世最长寿者。"
+    },
+    {
+      "index": 20,
+      "start": 206.03,
+      "end": 210.39,
+      "text": "Branyas was born in the United States on April 4th, 1907.",
+      "zh": "布兰亚斯于 1907 年 4 月 4 日出生在美国。",
+      "phrase": "be born in",
+      "meaning": "出生在",
+      "grammar": "一般过去时被动语态 be born，后接地点和时间；on 接具体日期。",
+      "listening": "听清出生地点 United States 和日期 April 4th, 1907，别和后来搬家混淆。"
+    },
+    {
+      "index": 21,
+      "start": 211.43,
+      "end": 216.63,
+      "text": "But her family moved to Spain, where they were originally from, when she was a young child.",
+      "zh": "但她年幼时，全家搬到了他们原本来自的西班牙。",
+      "phrase": "move to",
+      "meaning": "搬到",
+      "grammar": "but 转折，主句 moved to Spain；where 引导非限制性定语从句修饰 Spain，说明西班牙是原籍；when 引导时间状语从句。",
+      "listening": "注意 but 后的 moved to，听清搬去的是 Spain，别和出生地 United States 颠倒。"
+    },
+    {
+      "index": 22,
+      "start": 217.61,
+      "end": 219.11,
+      "text": "She has lived there ever since.",
+      "zh": "从那以后她一直住在那里。",
+      "phrase": "ever since",
+      "meaning": "从那以后一直",
+      "grammar": "现在完成时 has lived 表示从过去持续到现在；there 指上文的 Spain。",
+      "listening": "留意 ever since，确认 there 指代西班牙。"
+    },
+    {
+      "index": 23,
+      "start": 219.11,
+      "end": 226.59,
+      "text": "The 115-year-old is active on social media, regularly sharing aspects of her life.",
+      "zh": "这位 115 岁的老人活跃在社交媒体上，定期分享她的生活点滴。",
+      "phrase": "be active on",
+      "meaning": "活跃于",
+      "grammar": "The 115-year-old 是名词化形容词短语，指代她；现在分词 regularly sharing... 作伴随状语，说明活跃方式。",
+      "listening": "先抓 active on social media，再听 sharing aspects，区分这是展示生活而不是长寿秘诀本身。"
+    },
+    {
+      "index": 24,
+      "start": 227.69,
+      "end": 230.83,
+      "text": "She also shares some of her secrets to living so long.",
+      "zh": "她还分享了自己长寿的一些秘诀。",
+      "phrase": "secrets to",
+      "meaning": "……的秘诀",
+      "grammar": "also 表示递进；to living so long 作 secrets 的定语，living 为动名词。",
+      "listening": "听到 also shares 和 secrets to living so long，预示后面会列举具体内容。"
+    },
+    {
+      "index": 25,
+      "start": 231.89,
+      "end": 234.45,
+      "text": "These include playing the piano from a young age.",
+      "zh": "这些秘诀包括从小弹钢琴。",
+      "phrase": "include doing",
+      "meaning": "包括做某事",
+      "grammar": "These 指代上句 secrets；include 后接动名词 playing 作宾语；from a young age 表示时间起点。",
+      "listening": "先听 These include，随后关注 playing the piano 和 from a young age，这是第一个明确秘诀。"
+    },
+    {
+      "index": 26,
+      "start": 235.21,
+      "end": 240.09,
+      "text": "Unfortunately, she had to give up the practice seven years ago at 108.",
+      "zh": "遗憾的是，她在七年前 108 岁时不得不放弃这项练习。",
+      "phrase": "give up",
+      "meaning": "放弃",
+      "grammar": "Unfortunately 表转折；had to 表示不得不；the practice 指上文的弹钢琴；seven years ago 和 at 108 两个时间点。",
+      "listening": "听清 give up 和两个时间，确认 practice 指弹钢琴。"
+    },
+    {
+      "index": 27,
+      "start": 241.51,
+      "end": 243.83,
+      "text": "Her other secrets for living a long life?",
+      "zh": "她长寿的其他秘诀是什么？",
+      "phrase": "other secrets",
+      "meaning": "其他秘诀",
+      "grammar": "这是一个省略问句，承上启下，预告接下来要讲其他秘诀。",
+      "listening": "听到 other secrets 的问句，准备听下文列举的细节。"
+    },
+    {
+      "index": 28,
+      "start": 243.83,
+      "end": 250.19,
+      "text": "She led an active lifestyle until her later years, but has never followed a specific diet.",
+      "zh": "她一直过着积极活跃的生活直到晚年，但从未遵循过特定饮食。",
+      "phrase": "lead an active lifestyle",
+      "meaning": "过着积极活跃的生活",
+      "grammar": "led 是过去式，until her later years 限定时间；but 后现在完成时 has never followed 表示从过去到现在从未遵循。",
+      "listening": "重点听 but 后的否定 has never followed a specific diet，与后文饮食描述形成对照。"
+    },
+    {
+      "index": 29,
+      "start": 251.35,
+      "end": 256.35,
+      "text": "\"Many people ask me what diet I follow to live so many years,\" Branyas wrote.",
+      "zh": "“很多人问我遵循什么饮食才能活这么久，”布兰亚斯写道。",
+      "phrase": "what diet I follow",
+      "meaning": "我遵循什么饮食",
+      "grammar": "直接引语中 what 引导宾语从句作 ask 的宾语，使用陈述语序。",
+      "listening": "听清引语中的 what diet 和 follow，注意这是别人问她的问题，不是她的回答。"
+    },
+    {
+      "index": 30,
+      "start": 257.21,
+      "end": 262.21,
+      "text": "\"I have always eaten little, but everything, and I have never followed any plan.",
+      "zh": "“我一直吃得很少，但什么都吃，而且我从未遵循过任何计划。”",
+      "phrase": "eaten little, but everything",
+      "meaning": "吃得少但什么都吃",
+      "grammar": "little 表示量少，everything 指种类多；and 连接并列谓语句，never followed any plan 强调没有固定方案。",
+      "listening": "注意听 little 和 everything 的对比，以及 never 后的否定。"
+    },
+    {
+      "index": 31,
+      "start": 263.25,
+      "end": 269.79,
+      "text": "But she does eat yogurt every day, which she said has \"an infinite number of positive properties\" for the body.",
+      "zh": "但她确实每天都喝酸奶，她说这对身体有“数不清的好处”。",
+      "phrase": "positive properties",
+      "meaning": "有益特性",
+      "grammar": "But 转折；does 加强语气，突出每天吃酸奶；which 引导非限制性定语从句，指代前面吃酸奶这件事，she said 是插入语。",
+      "listening": "先听 But 后的 does eat yogurt every day，再听 positive properties 对酸奶的补充。"
+    },
+    {
+      "index": 32,
+      "start": 269.79,
+      "end": 275.91,
+      "text": "She has also said that the secret to a long life is \"knowing how to choose\" what to forget.",
+      "zh": "她还说过，长寿的秘诀在于“懂得选择”忘记什么。",
+      "phrase": "knowing how to choose",
+      "meaning": "懂得如何选择",
+      "grammar": "has said 后接 that 宾语从句；从句主语 the secret，is 后接动名词 knowing 作表语；what to forget 是 choose 的宾语。",
+      "listening": "注意听 knowing how to choose 后面的 what to forget，这是选择性遗忘的关键。"
+    },
+    {
+      "index": 33,
+      "start": 277.05,
+      "end": 280.67,
+      "text": "\"Life would be impossible if we remembered everything,\" she said.",
+      "zh": "“如果我们记住所有事情，生活将无法继续，”她说。",
+      "phrase": "if we remembered everything",
+      "meaning": "如果我们什么都记得",
+      "grammar": "虚拟条件句，if 从句用过去式 remembered，主句用 would be，表示与事实相反的假设。",
+      "listening": "听清 impossible 和 remembered everything，理解遗忘对生活的意义。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 19,
+      "prompt": "What do we learn about Branyas Morera?",
+      "answer": "D",
+      "listen": "留意寿星在报道当时同谁比较，分清出生地与后来搬去的国家。",
+      "evidence": [
+        19
+      ],
+      "clip": [
+        186.4,
+        204.59
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "She is one of the world's best-known pianists.",
+          "zh": "她是世界上最著名的钢琴家之一。",
+          "reason": "弹钢琴是她的个人爱好，报道没有声称她是著名钢琴家。",
+          "tag": "过度推断",
+          "refs": [
+            17,
+            25
+          ]
+        },
+        {
+          "key": "B",
+          "text": "She celebrated her 110th birthday this April.",
+          "zh": "她在今年四月庆祝了她的110岁生日。",
+          "reason": "报道说她已有115岁零320天。",
+          "tag": "年龄错误",
+          "refs": [
+            18
+          ]
+        },
+        {
+          "key": "C",
+          "text": "She moved to the U.S. at a young age.",
+          "zh": "她在年轻时移居美国。",
+          "reason": "她出生在美国，小时候随家人搬往西班牙，方向相反。",
+          "tag": "方向颠倒",
+          "refs": [
+            20,
+            21
+          ]
+        },
+        {
+          "key": "D",
+          "text": "She is the world's oldest individual.",
+          "zh": "她是世界上最年长的个人。",
+          "reason": "录音说报道当时她活得比其他任何在世的人都久，指她当时是在世最长寿者。",
+          "tag": "原文概括",
+          "refs": [
+            17,
+            19
+          ]
+        }
+      ],
+      "promptZh": "关于布兰亚斯·莫雷拉，我们了解到什么？",
+      "marks": [
+        {
+          "index": 19,
+          "role": "answer",
+          "option": "D",
+          "quote": "longer than any other living individual",
+          "reason": "说明她比任何在世者都长寿，即世界最长寿个人。"
+        },
+        {
+          "index": 17,
+          "role": "support",
+          "option": "D",
+          "quote": "the world's oldest person",
+          "reason": "呼应前面提到的世界最长寿者身份。"
+        },
+        {
+          "index": 18,
+          "role": "trap",
+          "option": "B",
+          "quote": "115 years and 320 days old",
+          "reason": "她的实际年龄是 115 岁零 320 天，不是 110 岁。"
+        },
+        {
+          "index": 20,
+          "role": "trap",
+          "option": "C",
+          "quote": "born in the United States",
+          "reason": "她出生在美国，并非幼年移居美国。"
+        },
+        {
+          "index": 21,
+          "role": "trap",
+          "option": "C",
+          "quote": "moved to Spain",
+          "reason": "幼年搬去的是西班牙，方向与 C 相反。"
+        },
+        {
+          "index": 17,
+          "role": "trap",
+          "option": "A",
+          "quote": "Playing the piano",
+          "reason": "原文只说她弹钢琴，没有说是著名钢琴家。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问关于布兰亚斯·莫雷拉我们能知道什么。开头听到 world's oldest person，接着听到她现年 115 岁 320 天，that means 后说她比任何其他在世的人都活得久，这直接对应 D 世界最长寿者。听到 born in the United States 和 moved to Spain 时注意方向，她出生在美国、幼年搬去西班牙，C 把移居方向弄反了。弹钢琴只是爱好，不是著名钢琴家。",
+          "refs": [
+            17,
+            18,
+            19,
+            20,
+            21
+          ]
+        }
+      ],
+      "strategy": "题干问对人物的概括信息。定位到年龄和比较句，听清“比任何其他在世者都活得久”，即可对应世界最长寿者。随后用出生美国、幼年搬西班牙排除移居方向干扰，用弹钢琴只是爱好排除著名钢琴家。",
+      "pairs": [
+        {
+          "phrase": "longer than any other living individual",
+          "equivalent": "the world's oldest individual",
+          "note": "比较级表达最高级含义，选项概括为世界最长寿者。",
+          "index": 19
+        },
+        {
+          "phrase": "the world's oldest person",
+          "equivalent": "the world's oldest individual",
+          "note": "person 与 individual 同义替换。",
+          "index": 17
+        }
+      ]
+    },
+    {
+      "number": 20,
+      "prompt": "What is one of Branyas Morera's secrets to living a long life?",
+      "answer": "C",
+      "listen": "区别报道介绍的日常活动与她本人明确列出的长寿秘诀。",
+      "evidence": [
+        25
+      ],
+      "clip": [
+        219.04,
+        234.55
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Being always active on social media.",
+          "zh": "在社交媒体上始终保持活跃。",
+          "reason": "她活跃在社交媒体上，并通过那里分享秘诀，二者作用不同。",
+          "tag": "作用混淆",
+          "refs": [
+            23,
+            24
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Doing regular and vigorous exercise.",
+          "zh": "进行规律且高强度的运动。",
+          "reason": "她曾过着活跃的生活，但原文没有说定期剧烈锻炼。",
+          "tag": "过度推断",
+          "refs": [
+            28
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Playing the piano from a young age.",
+          "zh": "从小弹钢琴。",
+          "reason": "她把从小弹钢琴列为长寿秘诀之一，后文说直到108岁才放弃这个爱好。",
+          "tag": "原文复现",
+          "refs": [
+            25,
+            26
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Following a specific diet every day.",
+          "zh": "每天遵循特定的饮食。",
+          "reason": "她说自己吃得少、种类多，从未遵循特定食谱。",
+          "tag": "与原文相反",
+          "refs": [
+            28,
+            30
+          ]
+        }
+      ],
+      "promptZh": "布兰亚斯·莫雷拉的长寿秘诀之一是什么？",
+      "marks": [
+        {
+          "index": 25,
+          "role": "answer",
+          "option": "C",
+          "quote": "playing the piano from a young age",
+          "reason": "直接点出长寿秘诀之一，与选项 C 完全对应。"
+        },
+        {
+          "index": 26,
+          "role": "support",
+          "option": "C",
+          "quote": "give up the practice seven years ago at 108",
+          "reason": "补充她坚持弹钢琴到 108 岁，说明这是长期习惯。"
+        },
+        {
+          "index": 23,
+          "role": "trap",
+          "option": "A",
+          "quote": "active on social media",
+          "reason": "她是社交媒体活跃，但这是分享方式，不是长寿秘诀本身。"
+        },
+        {
+          "index": 28,
+          "role": "trap",
+          "option": "B",
+          "quote": "active lifestyle",
+          "reason": "原文只说生活方式活跃，未说规律剧烈运动。"
+        },
+        {
+          "index": 28,
+          "role": "trap",
+          "option": "D",
+          "quote": "never followed a specific diet",
+          "reason": "原文明确否定了遵循特定饮食，与 D 相反。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问长寿秘诀之一。听到 also shares some secrets 后，注意 These include，后面 playing the piano from a young age 直接对应 C。别把 active on social media 当秘诀，那是她分享生活的方式；后面说到 active lifestyle 和 never followed a specific diet，说明她生活积极但从不遵循特定饮食，D 方向相反。",
+          "refs": [
+            23,
+            24,
+            25,
+            28
+          ]
+        }
+      ],
+      "strategy": "题干锁定 one of secrets，先定位 also shares 和 These include，听清列举的具体内容。对比社交媒体活跃、积极生活方式和否定特定饮食，排除干扰。",
+      "pairs": [
+        {
+          "phrase": "playing the piano from a young age",
+          "equivalent": "Playing the piano from a young age.",
+          "note": "原文与正确选项几乎原词复现，选项首字母大写并加句点。",
+          "index": 25
+        }
+      ]
+    },
+    {
+      "number": 21,
+      "prompt": "What does Branyas Morera think also contributes to a long life?",
+      "answer": "B",
+      "listen": "听寿星说要“懂得选择”时，选择的对象是什么，尤其留意记住和忘掉的区别。",
+      "evidence": [
+        32
+      ],
+      "clip": [
+        263.18,
+        276.01
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Eating as little as one can possibly manage.",
+          "zh": "尽可能少吃。",
+          "reason": "她谈到自己吃得少，但没有建议把饭量减到最低。",
+          "tag": "过度推断",
+          "refs": [
+            30
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Having the ability to forget things selectively.",
+          "zh": "有选择性地忘记事情的能力。",
+          "reason": "她说人要懂得选择忘记哪些事，长寿秘诀指有选择地放下记忆。",
+          "tag": "原文概括",
+          "refs": [
+            32,
+            33
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Figuring out the positive properties of each food item.",
+          "zh": "弄清每种食物的有益特性。",
+          "reason": "她称赞过酸奶的好处，没提出要研究每种食物的益处。",
+          "tag": "以偏概全",
+          "refs": [
+            31
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Knowing how to remember major events in one's life.",
+          "zh": "知道如何记住人生中的重大事件。",
+          "reason": "引语强调有选择地忘记，选项换成记住大事。",
+          "tag": "词义反了",
+          "refs": [
+            32,
+            33
+          ]
+        }
+      ],
+      "promptZh": "布兰亚斯·莫雷拉认为还有什么有助于长寿？",
+      "marks": [
+        {
+          "index": 32,
+          "role": "answer",
+          "option": "B",
+          "quote": "knowing how to choose",
+          "reason": "她认为长寿秘诀在于懂得选择，指向选择性遗忘。"
+        },
+        {
+          "index": 32,
+          "role": "answer",
+          "option": "B",
+          "quote": "what to forget",
+          "reason": "选择的对象是忘记什么，直接对应 B 项的 forget things selectively。"
+        },
+        {
+          "index": 30,
+          "role": "trap",
+          "option": "A",
+          "quote": "eaten little, but everything",
+          "reason": "原文说她平时吃得少但什么都吃，不是建议尽可能少吃。"
+        },
+        {
+          "index": 31,
+          "role": "trap",
+          "option": "C",
+          "quote": "positive properties",
+          "reason": "她只提到酸奶的好处，并非研究每种食物。"
+        },
+        {
+          "index": 33,
+          "role": "trap",
+          "option": "D",
+          "quote": "remembered everything",
+          "reason": "原文强调遗忘，D 却换成记住所有事。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "结尾听到 she has also said，后面 the secret to a long life is \"knowing how to choose\" what to forget，这就是选择性遗忘，对应 B。接着听到 Life would be impossible if we remembered everything，从反面说明不能什么都记住，D 把 forget 换成了 remember。前面提到她吃酸奶有好处，但那是酸奶，不是每种食物。",
+          "refs": [
+            30,
+            31,
+            32,
+            33
+          ]
+        }
+      ],
+      "strategy": "题干问她还认为什么有助于长寿。定位到最后 she has also said，抓住“懂得选择”和“忘记什么”，对应选择性遗忘。听到虚拟句“如果什么都记得生活就不可能”，进一步确认重点在 forget 而不是 remember。",
+      "pairs": [
+        {
+          "phrase": "what to forget",
+          "equivalent": "forget things selectively",
+          "note": "原文的“忘记什么”即选项中的“有选择地忘记事情”。",
+          "index": 32
+        },
+        {
+          "phrase": "knowing how to choose",
+          "equivalent": "Having the ability",
+          "note": "懂得选择对应有能力去做。",
+          "index": 32
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "这篇短文围绕世界最长寿者布兰亚斯·莫雷拉展开。开篇用问题引入，随后说明她已 115 岁 320 天，比任何在世者都长寿。她出生在美国，幼年随家人迁居西班牙并一直住到现在。她常在社交媒体分享生活，也分享长寿秘诀：从小弹钢琴，直到 108 岁才放弃；生活积极但从不遵循特定饮食；每天吃酸奶；尤其懂得选择忘记什么。听的时候要注意年龄和比较、出生地与移居方向，以及多个秘诀分别对应什么内容。",
+      "refs": [
+        16,
+        18,
+        19,
+        20,
+        21,
+        23,
+        24,
+        25,
+        28,
+        31,
+        32
+      ]
+    }
+  ]
+}

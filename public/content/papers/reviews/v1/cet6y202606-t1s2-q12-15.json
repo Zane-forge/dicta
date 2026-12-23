@@ -1,0 +1,688 @@
+{
+  "edition": "2026 年 6 月六级 · 第 1 套",
+  "sectionName": "Section B · Passage 2",
+  "titleEn": "Willpower Begins with a Bright Idea",
+  "titleZh": "意志力始于一个好念头",
+  "summary": "说话者先质疑那些声称改变习惯无需意志力的广告，然后给出自己的定义：用激励自己的念头来控制行动。他强调意志力始于一个好点子，这个点子就是动机或炽热目标，是意志力背后的力量。结尾指出，任何珍视的目标都能带来有效的意志力。",
+  "structure": [
+    {
+      "label": "开篇质疑与大众误解",
+      "detail": "广告宣传无需意志力，以及多数人对意志力的看法",
+      "start": 9,
+      "end": 13
+    },
+    {
+      "label": "定义与例子",
+      "detail": "说话者给意志力下的定义和自助餐例子",
+      "start": 14,
+      "end": 15
+    },
+    {
+      "label": "意志力的来源",
+      "detail": "意志力始于好点子，这个点子就是背后的力量",
+      "start": 16,
+      "end": 19
+    },
+    {
+      "label": "有效的动机",
+      "detail": "珍视的目标及其具体类型",
+      "start": 20,
+      "end": 23
+    }
+  ],
+  "difficulty": "定义、例子和大众观点交替出现，容易把广告宣称的内容和多数人的看法混在一起。听到 I define、begins with、make for effective willpower 等信号词时，要快速判断当前讨论的层次，并区分动机本身和它带来的结果。",
+  "id": "cet6y202606-t1s2-q12-15",
+  "groupId": "cet6y202606-t1-p2-q9-15",
+  "section": "t1s2",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/2026-06-1.json",
+  "title": "Passage 2 · Questions 12–15",
+  "audio": "cet6y202606/audio/cet6y202606-t1-p2.mp3",
+  "passageAudio": {
+    "start": 175.32,
+    "end": 360.59
+  },
+  "sentences": [
+    {
+      "index": 9,
+      "start": 176.87,
+      "end": 184.41,
+      "text": "You may have seen advertisements trumpeting methods of changing a habit that require absolutely no willpower whatsoever.",
+      "zh": "你也许见过一些广告，它们大力宣传改变习惯的方法，声称完全不需要任何意志力。",
+      "phrase": "trumpeting",
+      "meaning": "大力宣传，鼓吹",
+      "grammar": "advertisements trumpeting methods 中，trumpeting 是现在分词作后置定语。that require absolutely no willpower whatsoever 修饰 methods，说明这些方法的特点。",
+      "listening": "听到 advertisements 后跟 trumpeting methods，接着听 require no willpower whatsoever，确认广告宣传的特点。"
+    },
+    {
+      "index": 10,
+      "start": 185.19,
+      "end": 189.31,
+      "text": "But can you really change a bad habit or create a good one without willpower?",
+      "zh": "但是，没有意志力，你真的能改掉坏习惯或养成好习惯吗？",
+      "phrase": "without willpower",
+      "meaning": "不靠意志力",
+      "grammar": "But 引出转折疑问。change a bad habit or create a good one 并列，without willpower 是条件。",
+      "listening": "听到 But 后，抓住 without willpower，留意这是作者提出的质疑。"
+    },
+    {
+      "index": 11,
+      "start": 190.39,
+      "end": 200.99,
+      "text": "To answer this question, we first have to ask: \"What is willpower?\" Most people, sadly, think of it only as the ability to clench their teeth and resist attractive temptations.",
+      "zh": "要回答这个问题，我们得先问：“什么是意志力？”遗憾的是，大多数人只把它看作咬紧牙关、抵抗诱人诱惑的能力。",
+      "phrase": "clench their teeth",
+      "meaning": "咬紧牙关，硬撑",
+      "grammar": "To answer this question 是目的状语。ask 后接引语。Most people think of it as the ability to clench ... and resist ...，it 指 willpower。",
+      "listening": "听完 What is willpower 后，注意 most people 后面的 think of it only as，判断这只是大众看法。"
+    },
+    {
+      "index": 12,
+      "start": 201.89,
+      "end": 205.73,
+      "text": "In this view, willpower means self-denial and no fun.",
+      "zh": "在这种观点里，意志力意味着自我克制，毫无乐趣。",
+      "phrase": "self-denial",
+      "meaning": "自我克制，自我否定",
+      "grammar": "In this view 指上一句大多数人的看法。means 后接两个并列表语。",
+      "listening": "听到 In this view，回想它指的是前面 most people 的观点。"
+    },
+    {
+      "index": 13,
+      "start": 206.59,
+      "end": 209.37,
+      "text": "No wonder people hope to make changes without it.",
+      "zh": "难怪人们希望不靠意志力也能做出改变。",
+      "phrase": "No wonder",
+      "meaning": "难怪",
+      "grammar": "No wonder 后接从句，it 指 willpower。hope to make changes 表示人们的愿望。",
+      "listening": "听到 No wonder 后跟 people hope to，确认这是对上文观点的自然反应。"
+    },
+    {
+      "index": 14,
+      "start": 210.01,
+      "end": 221.27,
+      "text": "I define willpower as \"using only the thought of your motivators to control your actions.\" Let's say your motivators are \"prevent diabetes\" and \"reach a healthy weight\".",
+      "zh": "我把意志力定义为：“只运用激励自己的念头来控制行为。”比如，你的动机是“预防糖尿病”和“达到健康体重”。",
+      "phrase": "motivators",
+      "meaning": "激励因素，动机",
+      "grammar": "define A as B 结构。引号内是定义内容，动名词短语 using only the thought... 作 as 的宾语。Let's say 引出例子。",
+      "listening": "听到 I define willpower as 后，注意引号里的 thought of your motivators 和 to control your actions。"
+    },
+    {
+      "index": 15,
+      "start": 221.71,
+      "end": 232.31,
+      "text": "So if you are at the all-you-can-eat buffet, you think about your motivator—avoid diabetes through weight loss—and you take small portions and avoid the dessert table.",
+      "zh": "所以，如果你在自助餐厅，想到你的动机——通过减重来避免糖尿病——你就会取小份食物，并避开甜点区。",
+      "phrase": "all-you-can-eat buffet",
+      "meaning": "不限量自助餐",
+      "grammar": "if 条件句。you think about... and you take... and avoid... 三个并列谓语。破折号内容解释 motivator。",
+      "listening": "听到 if you are at the all-you-can-eat buffet，跟上 think about your motivator，再听 and 后接的动作。"
+    },
+    {
+      "index": 16,
+      "start": 233.23,
+      "end": 241.55,
+      "text": "So, amazingly enough, willpower begins with a thought—a bright idea—some way to improve your life or contribute to others.",
+      "zh": "所以，令人惊讶的是，意志力源于一个念头——一个好点子——某种改善生活或帮助他人的方式。",
+      "phrase": "amazingly enough",
+      "meaning": "令人惊讶的是",
+      "grammar": "amazingly enough 是评注性状语。begins with a thought，破折号解释 thought。some way to improve... 是同位语。",
+      "listening": "听到 amazingly enough 后，抓 begins with，后面 a thought 和 a bright idea 是同义说明。"
+    },
+    {
+      "index": 17,
+      "start": 242.07,
+      "end": 244.21,
+      "text": "This bright idea is your motivator.",
+      "zh": "这个好点子就是你的动机。",
+      "phrase": "bright idea",
+      "meaning": "好点子，聪明的想法",
+      "grammar": "This bright idea 指上一句中的 a bright idea。is 连接主表。",
+      "listening": "听到 This bright idea，注意 is 后面的 your motivator，确认等同关系。"
+    },
+    {
+      "index": 18,
+      "start": 245.51,
+      "end": 251.73,
+      "text": "Doctor Walter Mischel, an expert on willpower skills, uses the expressive term \"a burning goal\".",
+      "zh": "研究意志力技能的专家沃尔特·米歇尔博士使用了一个生动的说法：“一个炽热的目标”。",
+      "phrase": "a burning goal",
+      "meaning": "一个炽热的目标，强烈目标",
+      "grammar": "Doctor Walter Mischel 后接同位语 an expert...。uses the expressive term 后接引号。",
+      "listening": "听到 Doctor Walter Mischel 和 expert，注意后面的术语 burning goal。"
+    },
+    {
+      "index": 19,
+      "start": 252.37,
+      "end": 259.13,
+      "text": "Whether you call it a motivator, a burning goal, or a bright idea, this idea is the force behind your willpower.",
+      "zh": "无论你称它为动机、炽热的目标，还是好点子，这个想法都是你意志力背后的力量。",
+      "phrase": "the force behind",
+      "meaning": "背后的推动力量",
+      "grammar": "Whether... or... 让步状语从句，it 指 idea。主句 this idea is the force behind your willpower。",
+      "listening": "听到 Whether you call it，连续出现三个称呼，最后注意 the force behind your willpower。"
+    },
+    {
+      "index": 20,
+      "start": 260.65,
+      "end": 264.95,
+      "text": "What sort of bright ideas—motivators—make for effective willpower?",
+      "zh": "什么样的好点子——即动机——能带来有效的意志力呢？",
+      "phrase": "make for",
+      "meaning": "促成，造就",
+      "grammar": "What sort of bright ideas 作主语，破折号内 motivators 解释。make for 后接 effective willpower。",
+      "listening": "听到 What sort of bright ideas，注意后面的 make for effective willpower，等待下文回答。"
+    },
+    {
+      "index": 21,
+      "start": 265.57,
+      "end": 268.93,
+      "text": "In fact, any goal that you value strongly counts.",
+      "zh": "事实上，任何你非常看重的目标都算数。",
+      "phrase": "value strongly",
+      "meaning": "非常看重，珍视",
+      "grammar": "In fact 引出回答。any goal 后接 that 定语从句 you value strongly。counts 表示算数、有效。",
+      "listening": "听到 In fact 后抓 any goal，后面 that you value strongly counts。"
+    },
+    {
+      "index": 22,
+      "start": 269.51,
+      "end": 277.59,
+      "text": "The list may include good health, self-respect, a better future for your family, a personal mission and being a role model for your child.",
+      "zh": "这份清单可能包括：健康、自尊、给家人更好的未来、个人使命，以及成为孩子的榜样。",
+      "phrase": "a role model",
+      "meaning": "榜样",
+      "grammar": "The list may include 后接五个并列名词短语。最后一项 being a role model... 动名词结构。",
+      "listening": "听到 may include 后，跟进列举的五项，最后注意 being a role model for your child。"
+    },
+    {
+      "index": 23,
+      "start": 278.21,
+      "end": 281.15,
+      "text": "All these can certainly drive a positive change.",
+      "zh": "所有这些肯定能推动积极的改变。",
+      "phrase": "drive a positive change",
+      "meaning": "推动积极的改变",
+      "grammar": "All these 指上一句列举的目标。can certainly drive 表示肯定。",
+      "listening": "听到 All these，回想上一句的列举，再听 drive a positive change。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 12,
+      "prompt": "What methods do some advertisements trumpet about changing a habit?",
+      "answer": "D",
+      "listen": "开头出现几种说法。这里要听清楚 advertisement 认为改变习惯是否需要 willpower。",
+      "evidence": [
+        9
+      ],
+      "clip": [
+        176.86,
+        184.43
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Those involving no self-recognition.",
+          "zh": "那些不需要自我认知的方法",
+          "reason": "原文只提到不需要意志力，没有提到自我认知或自我了解。A 改变了关键词。",
+          "tag": "原文未提",
+          "refs": []
+        },
+        {
+          "key": "B",
+          "text": "Those forcing us to clench our teeth.",
+          "zh": "那些迫使我们咬紧牙关的方法",
+          "reason": "clench their teeth 出现在多数人对意志力的理解中，不是广告宣传的方法。B 主体错位。",
+          "tag": "主体偷换",
+          "refs": [
+            11
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Those resisting various temptations.",
+          "zh": "那些抵抗各种诱惑的方法",
+          "reason": "resist attractive temptations 也是大众看法，广告并没有这么说。C 张冠李戴。",
+          "tag": "主体偷换",
+          "refs": [
+            11
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Those requiring no willpower at all.",
+          "zh": "那些完全不需要意志力的方法",
+          "reason": "原文 require absolutely no willpower whatsoever 与 no willpower at all 同义，直接对应广告宣传的方法。",
+          "tag": "同义改写",
+          "refs": [
+            9
+          ]
+        }
+      ],
+      "promptZh": "广告宣传的改变习惯的方法是什么？",
+      "marks": [
+        {
+          "index": 9,
+          "role": "answer",
+          "option": "D",
+          "quote": "advertisements trumpeting methods",
+          "reason": "定位广告及其宣传的方法。"
+        },
+        {
+          "index": 9,
+          "role": "answer",
+          "option": "D",
+          "quote": "require absolutely no willpower whatsoever",
+          "reason": "广告宣传的方法特点，直接对应 D 的 no willpower at all。"
+        },
+        {
+          "index": 11,
+          "role": "trap",
+          "option": "B",
+          "quote": "clench their teeth",
+          "reason": "这是大众看法，不是广告说法。"
+        },
+        {
+          "index": 11,
+          "role": "trap",
+          "option": "C",
+          "quote": "resist attractive temptations",
+          "reason": "这也是大众看法，不是广告说法。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题目问广告宣传什么方法。开头听到 advertisements trumpeting methods，先定位到广告，接着听 that 后面的定语从句。只要抓住 require 和 absolutely no willpower whatsoever，就能对应 D 的 no willpower at all。后面 Most people 提到的 clench their teeth 和 resist temptations 是大众看法，不是广告说法，不能选 B 或 C。",
+          "refs": [
+            9,
+            11
+          ]
+        }
+      ],
+      "strategy": "题干问广告宣传的方法。定位开头的 advertisements trumpeting methods，修饰这些方法的 that 从句给出了特征：require absolutely no willpower。后面的 Most people 观点属于大众，不能与广告混淆。",
+      "pairs": [
+        {
+          "phrase": "require absolutely no willpower whatsoever",
+          "equivalent": "requiring no willpower at all",
+          "note": "原文定语从句对应选项后置定语，语序调整但含义相同。",
+          "index": 9
+        },
+        {
+          "phrase": "advertisements trumpeting methods",
+          "equivalent": "advertisements trumpet",
+          "note": "宣传方法的主体是广告。",
+          "index": 9
+        },
+        {
+          "phrase": "changing a habit",
+          "equivalent": "changing a habit",
+          "note": "题干和原文用词一致。",
+          "index": 9
+        }
+      ]
+    },
+    {
+      "number": 13,
+      "prompt": "What does the speaker define willpower as?",
+      "answer": "B",
+      "listen": "听到 I define 后，重点关注定义里的动作和工具；后面的血糖、体重只是例子。",
+      "evidence": [
+        14
+      ],
+      "clip": [
+        206.52,
+        221.27
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Regulating one's actions for the sake of good health.",
+          "zh": "为了健康而调节行为",
+          "reason": "健康只是定义后举例中的动机之一，不是定义的全部。A 把例子当成了定义本身。",
+          "tag": "以偏概全",
+          "refs": [
+            14
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Controlling one's actions with a motivating thought.",
+          "zh": "用激励自己的想法控制行动",
+          "reason": "原文 define willpower as using only the thought of your motivators to control your actions，对应 B 中 controlling one's actions with a motivating thought，主体、动作一致。",
+          "tag": "同义改写",
+          "refs": [
+            14
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Using practical examples to guide one's behavior.",
+          "zh": "用实际例子指导行为",
+          "reason": "定义中的工具是 the thought of your motivators，不是实际的例子。文章用例子说明，但定义没有提 examples。",
+          "tag": "偏离定义",
+          "refs": []
+        },
+        {
+          "key": "D",
+          "text": "Denying oneself any comfort to prevent diseases.",
+          "zh": "为防病而否定自己一切舒适",
+          "reason": "自我克制是大众观点，避免甜点只是例子中的一项，不是定义。",
+          "tag": "混淆观点",
+          "refs": [
+            12,
+            15
+          ]
+        }
+      ],
+      "promptZh": "说话者把意志力定义为什么？",
+      "marks": [
+        {
+          "index": 14,
+          "role": "answer",
+          "option": "B",
+          "quote": "I define willpower as",
+          "reason": "定位说话者给出的定义。"
+        },
+        {
+          "index": 14,
+          "role": "answer",
+          "option": "B",
+          "quote": "using only the thought of your motivators to control your actions",
+          "reason": "定义核心，对应 B 的 motivating thought 和 controlling actions。"
+        },
+        {
+          "index": 14,
+          "role": "trap",
+          "option": "A",
+          "quote": "prevent diabetes",
+          "reason": "这只是例子中的动机之一，不是完整定义。"
+        },
+        {
+          "index": 12,
+          "role": "trap",
+          "option": "D",
+          "quote": "self-denial",
+          "reason": "那是大众观点，不是说话者定义。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题目问定义。听到 I define willpower as，后面引号里的 using only the thought of your motivators to control your actions 就是答案。关键是 thought of your motivators 对应 motivating thought，control your actions 对应 Controlling one's actions。后面 prevent diabetes 和 healthy weight 只是例子，别把例子当定义。A 把健康动机当定义，D 把大众的 self-denial 当定义，都不能选。",
+          "refs": [
+            12,
+            14,
+            15
+          ]
+        }
+      ],
+      "strategy": "题干问定义。听到 I define willpower as 后，引号内是先行动词短语：用激励自己的念头控制行动。选项 B 将 motivators 改写为 motivating thought，actions 对应 controlling one's actions。其他选项把例子、目的或大众观点混入定义。",
+      "pairs": [
+        {
+          "phrase": "define willpower as",
+          "equivalent": "define willpower as",
+          "note": "题干直接复现定义提示词。",
+          "index": 14
+        },
+        {
+          "phrase": "using only the thought of your motivators to control your actions",
+          "equivalent": "Controlling one's actions with a motivating thought",
+          "note": "原文较长定义浓缩为选项，motivators 改写为 motivating thought。",
+          "index": 14
+        }
+      ]
+    },
+    {
+      "number": 14,
+      "prompt": "What may sound amazing enough as regards willpower?",
+      "answer": "D",
+      "listen": "听到 amazingly enough 后，看后面说的起点是什么；注意 burning goal 出现的位置。",
+      "evidence": [
+        16
+      ],
+      "clip": [
+        221.64,
+        241.57
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "It equips us with an expert skill.",
+          "zh": "它给我们带来一项专业技能",
+          "reason": "原文提到 expert on willpower skills，是说 Walter Mischel 是这方面的专家，不是说意志力让人获得技能。",
+          "tag": "曲解原文",
+          "refs": [
+            18
+          ]
+        },
+        {
+          "key": "B",
+          "text": "It exerts an enduring force on us.",
+          "zh": "它对我们施加持久的力量",
+          "reason": "原文说 this idea is the force behind your willpower，但没有说力量是持久的。",
+          "tag": "过度推断",
+          "refs": [
+            19
+          ]
+        },
+        {
+          "key": "C",
+          "text": "It leads to a burning goal.",
+          "zh": "它导向一个炽热的目标",
+          "reason": "原文用 burning goal 指代动机/想法，是意志力的来源，不是结果。C 关系颠倒。",
+          "tag": "因果颠倒",
+          "refs": [
+            18,
+            19
+          ]
+        },
+        {
+          "key": "D",
+          "text": "It begins with a bright idea.",
+          "zh": "它从一个好点子开始",
+          "reason": "so, amazingly enough 后面直接说 willpower begins with a thought—a bright idea，D 同义改写。",
+          "tag": "原文复现",
+          "refs": [
+            16
+          ]
+        }
+      ],
+      "promptZh": "关于意志力，什么可能听起来很惊人？",
+      "marks": [
+        {
+          "index": 16,
+          "role": "answer",
+          "option": "D",
+          "quote": "begins with a thought—a bright idea",
+          "reason": "直接说明惊人之处：意志力始于一个好点子。"
+        },
+        {
+          "index": 18,
+          "role": "trap",
+          "option": "A",
+          "quote": "an expert on willpower skills",
+          "reason": "职业背景被曲解为意志力带来的技能。"
+        },
+        {
+          "index": 18,
+          "role": "trap",
+          "option": "C",
+          "quote": "a burning goal",
+          "reason": "这是意志力专家的术语，用来指代动机，不是意志力产生的结果。"
+        },
+        {
+          "index": 19,
+          "role": "trap",
+          "option": "B",
+          "quote": "the force behind your willpower",
+          "reason": "原文只说背后的力量，没有 enduring 的限定。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问什么是令人惊讶的。听到 amazingly enough 后，紧跟 willpower begins with a thought，再听破折号后 a bright idea，就能确定 D：意志力始于一个好点子。后面 Doctor Walter Mischel 提出 a burning goal，这和 bright idea、motivator 是一回事，用来解释意志力的来源，不是意志力带来的结果。C 把顺序反了。B 的 enduring force 在原文没有依据。",
+          "refs": [
+            16,
+            18,
+            19
+          ]
+        }
+      ],
+      "strategy": "题干问 amazing 之处。听到 amazingly enough 定位到句子，后面 directly 说 willpower begins with a thought—a bright idea。答案是 D。burning goal 是同一概念的别称，不是结果，所以 C 搞反了。",
+      "pairs": [
+        {
+          "phrase": "amazingly enough, willpower begins with a thought—a bright idea",
+          "equivalent": "begins with a bright idea",
+          "note": "题干 amazing 对应 amazingly enough，选项浓缩原文起点。",
+          "index": 16
+        },
+        {
+          "phrase": "begins with a thought—a bright idea",
+          "equivalent": "begins with a bright idea",
+          "note": "省略中间插入的 a thought，简洁表达。",
+          "index": 16
+        }
+      ]
+    },
+    {
+      "number": 15,
+      "prompt": "What does the speaker say may make for effective willpower?",
+      "answer": "A",
+      "listen": "听到 What sort of bright ideas 后，注意紧接着的回答；再听后面列举哪些目标。",
+      "evidence": [
+        21
+      ],
+      "clip": [
+        252.3,
+        268.95
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Any cherished goal.",
+          "zh": "任何珍视的目标",
+          "reason": "原文 any goal that you value strongly counts，value strongly 与 cherished 同义，选项全面覆盖答案。",
+          "tag": "同义改写",
+          "refs": [
+            21
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Any positive mindset.",
+          "zh": "任何积极心态",
+          "reason": "positive change 出现在结尾，是目标带来的结果，不是条件。原文没有提到 positive mindset。",
+          "tag": "无中生有",
+          "refs": [
+            23
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Any personal instinct.",
+          "zh": "任何个人本能",
+          "reason": "原文讲的是主动想起并看重目标，和本能无关，C 把机制换成 instinct。",
+          "tag": "原文未提",
+          "refs": []
+        },
+        {
+          "key": "D",
+          "text": "Any valued role model.",
+          "zh": "任何受重视的榜样",
+          "reason": "being a role model for your child 只是列举中的一项，不是所有有效意志力的必要条件。D 以偏概全且改变了范围。",
+          "tag": "以偏概全",
+          "refs": [
+            22
+          ]
+        }
+      ],
+      "promptZh": "说话者说，什么可能带来有效的意志力？",
+      "marks": [
+        {
+          "index": 21,
+          "role": "answer",
+          "option": "A",
+          "quote": "any goal that you value strongly",
+          "reason": "直接对应任何珍视的目标。"
+        },
+        {
+          "index": 21,
+          "role": "answer",
+          "option": "A",
+          "quote": "counts",
+          "reason": "表示算数、有效。"
+        },
+        {
+          "index": 22,
+          "role": "trap",
+          "option": "D",
+          "quote": "being a role model for your child",
+          "reason": "这只是列举的目标之一，不是所有有效意志力的概括。"
+        },
+        {
+          "index": 23,
+          "role": "trap",
+          "option": "B",
+          "quote": "a positive change",
+          "reason": "这是结果，不是有效意志力的条件。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问什么带来有效意志力。听到 What sort of bright ideas 后，下一句 In fact, any goal that you value strongly counts 就是回答。value strongly 对应 A 的 cherished，any goal 对应 Any cherished goal。后面列举健康、自尊、家庭未来、成为孩子的榜样，是 examples，不是额外条件。D 只抓住 role model 一个例子，扩大成答案，不能选。",
+          "refs": [
+            20,
+            21,
+            22
+          ]
+        }
+      ],
+      "strategy": "题干问有效的意志力来源。听到 make for effective willpower 后，下一句 In fact, any goal that you value strongly counts 直接回答。A 用 cherished 概括 value strongly。后面的 list 是举例，不是限定条件。",
+      "pairs": [
+        {
+          "phrase": "any goal that you value strongly",
+          "equivalent": "Any cherished goal",
+          "note": "value strongly 改写为 cherished。",
+          "index": 21
+        },
+        {
+          "phrase": "In fact",
+          "equivalent": "may make for effective willpower",
+          "note": "In fact 引出对上一句问题的直接回答。",
+          "index": 21
+        },
+        {
+          "phrase": "counts",
+          "equivalent": "may make for effective willpower",
+          "note": "counts 表示有效。",
+          "index": 21
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "这段短文围绕意志力展开。说话者先指出广告宣称改变习惯可以完全不靠意志力，接着先厘清大众误解，再给出自己的定义：只运用激励自己的念头来控制行为。后文反复强调，意志力始于一个好点子，这个点子就是动机或炽热目标，是意志力背后的力量。结尾回答什么样的动机有效：任何你珍视的目标都算数，比如健康、自尊、家庭未来或成为孩子的榜样。",
+      "refs": [
+        9,
+        10,
+        11,
+        14,
+        15,
+        16,
+        17,
+        19,
+        20,
+        21,
+        22,
+        23
+      ]
+    }
+  ]
+}

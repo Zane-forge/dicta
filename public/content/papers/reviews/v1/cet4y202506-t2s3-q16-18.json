@@ -1,0 +1,517 @@
+{
+  "edition": "2025 年 6 月四级 · 第 2 套",
+  "sectionName": "Section C · Passage 1",
+  "titleEn": "The Paradox of Choice",
+  "titleZh": "选择的悖论",
+  "summary": "文章指出选择悖论：选项过多反而降低购买意愿。2012 年果酱实验显示，大展示桌虽更吸引人，但购买率和满意度均低于小展示桌。2015 年的综合研究进一步归纳出四种减少选项能促进购买的情形，并以“少即是多”收束。",
+  "structure": [
+    {
+      "label": "引入悖论",
+      "detail": "常见假设与选择的悖论",
+      "start": 0,
+      "end": 1
+    },
+    {
+      "label": "果酱实验背景",
+      "detail": "2012 年研究设置",
+      "start": 2,
+      "end": 4
+    },
+    {
+      "label": "果酱实验结果",
+      "detail": "问题与购买、满意度发现",
+      "start": 5,
+      "end": 8
+    },
+    {
+      "label": "2015 年综合研究",
+      "detail": "分析 99 项研究并总结四条规则",
+      "start": 9,
+      "end": 10
+    },
+    {
+      "label": "结论",
+      "detail": "少即是多",
+      "start": 11,
+      "end": 11
+    }
+  ],
+  "difficulty": "本文多处可比性表达：more choices 与 less likely、更大 display 与 more interest、更高 interest 与 lower sales 等，容易张冠李戴。听时需抓住对比双方和最终结论，尤其注意 while 引导的转折，以及 2015 年研究列举的四个并列条件。",
+  "id": "cet4y202506-t2s3-q16-18",
+  "groupId": "cet4y202506-t2-p3-q16-25",
+  "section": "t2s3",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/cet4-2025-06-2.json",
+  "title": "Passage 1 · Questions 16–18",
+  "audio": "cet4y202506/audio/cet4y202506-t2-p3.mp3",
+  "passageAudio": {
+    "start": 0,
+    "end": 170.3
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "start": 2.29,
+      "end": 8.73,
+      "text": "We assume that if we offer our customers more choices, then they'll be more likely to buy our products.",
+      "zh": "我们想当然地认为，如果给顾客更多选择，他们就更可能购买我们的产品。",
+      "phrase": "be more likely to",
+      "meaning": "更有可能做某事",
+      "grammar": "主句 We assume 后接 that 宾语从句，从句中 if 引条件，then 引出主句 they'll be more likely to buy。主句是一般现在，从句用将来时。",
+      "listening": "听到 if 引出的条件，注意 more choices 与 more likely to buy 的对应。"
+    },
+    {
+      "index": 1,
+      "start": 9.55,
+      "end": 17.61,
+      "text": "But here's the paradox of choice: if a person is presented with too many choices, they are actually less likely to buy.",
+      "zh": "但这正是选择的悖论：一个人面对过多选择时，实际上购买的可能性反而更低。",
+      "phrase": "be presented with",
+      "meaning": "被给予、面对",
+      "grammar": "here's 引出悖论同谓语，冒号后条件句。if 从句被动语态，主句是 are less likely to buy。actually 强调与常识相反。",
+      "listening": "听到 paradox of choice 后，注意后面条件句里的 too many choices，然后抓住 less likely 与前面 more likely 的对比。"
+    },
+    {
+      "index": 2,
+      "start": 18.39,
+      "end": 22.45,
+      "text": "In 2012, psychologists published a study about jams.",
+      "zh": "2012 年，心理学家发表了一项关于果酱的研究。",
+      "phrase": "published a study",
+      "meaning": "发表了一项研究",
+      "grammar": "In 2012 时间状语，主语 psychologists，谓语 published，宾语 a study，about jams 后置定语说明研究内容。",
+      "listening": "抓住年份 2012 和 jams，这是研究开始的信号。"
+    },
+    {
+      "index": 3,
+      "start": 22.45,
+      "end": 30.79,
+      "text": "On a regular day at a local food market, people would find a display table with 24 different kinds of jams.",
+      "zh": "在当地食品市场的一个普通日子里，人们会看到一张摆放着 24 种不同果酱的展示桌。",
+      "phrase": "a display table",
+      "meaning": "展示桌",
+      "grammar": "On a regular day at a local food market 整个是时间/地点状语。people would find 后面跟宾语 a display table，with 短语说明桌上有什么。",
+      "listening": "注意数字 24 和 jams 的搭配，确认第一种条件。"
+    },
+    {
+      "index": 4,
+      "start": 31.43,
+      "end": 39.01,
+      "text": "Then on another day, at that same food market, people were given only 6 different types of jam choices.",
+      "zh": "然后另一天，在同一个食品市场，人们只得到了 6 种不同的果酱选择。",
+      "phrase": "only",
+      "meaning": "只有，仅",
+      "grammar": "Then on another day 时间状语，at that same food market 地点，people were given 被动语态，only 修饰 6 different types 强调数量少。",
+      "listening": "听到 another day，与前面的一天形成对比，抓住 only 和数字 6。"
+    },
+    {
+      "index": 5,
+      "start": 40.07,
+      "end": 42.79,
+      "text": "Guess which display table led to more sales?",
+      "zh": "猜猜哪张展示桌带来了更多销量？",
+      "phrase": "led to",
+      "meaning": "导致，带来",
+      "grammar": "祈使句 Guess 后接 which 引导的宾语从句，从句主语 which display table，谓语 led to，宾语 more sales。问的是销售结果。",
+      "listening": "听到 Guess 时知道问题来了，重点关注 which display table 和 more sales。"
+    },
+    {
+      "index": 6,
+      "start": 43.55,
+      "end": 55.09,
+      "text": "The study found that while the bigger display table created more interest, people were almost 10 times less likely to purchase a jar of jam than in the case of the smaller display.",
+      "zh": "研究发现，尽管较大的展示桌引起了更多兴趣，但人们购买一罐果酱的可能性却比小展示桌低了将近 10 倍。",
+      "phrase": "10 times less likely",
+      "meaning": "可能性低 10 倍",
+      "grammar": "主句 The study found 接 that 宾语从句。从句中 while 引导对比/让步，bigger display table created more interest 与后半句形成对照。后半句 people were almost 10 times less likely to purchase... than in the case of smaller display 是比较结构。",
+      "listening": "先听到 bigger display created more interest，再听到 while 后的 people were almost 10 times less likely to purchase，注意转折和倍数。"
+    },
+    {
+      "index": 7,
+      "start": 56.45,
+      "end": 58.37,
+      "text": "Customer satisfaction takes a hit as well.",
+      "zh": "顾客满意度也受到了打击。",
+      "phrase": "takes a hit",
+      "meaning": "受到损害、下降",
+      "grammar": "takes a hit 是习语，表示遭受损失。as well 指除了购买减少之外，满意度也下降。",
+      "listening": "听到 takes a hit，理解它表示负面结果，并注意 as well 承接上句。"
+    },
+    {
+      "index": 8,
+      "start": 59.07,
+      "end": 65.47,
+      "text": "In the study, the bigger display of jams leads to lower customer satisfaction than the smaller display.",
+      "zh": "在这项研究中，较大的果酱展示导致了比小展示更低的顾客满意度。",
+      "phrase": "leads to",
+      "meaning": "导致",
+      "grammar": "句子用一般现在时叙述研究结论。主语 the bigger display of jams，谓语 leads to，宾语 lower customer satisfaction，than the smaller display 比较对象。",
+      "listening": "抓住 leads to 后面的 lower satisfaction，确认比较结果。"
+    },
+    {
+      "index": 9,
+      "start": 66.35,
+      "end": 80.05,
+      "text": "In an extensive study published in 2015, researchers analyzed a total of 99 choice studies and specifically looked at those cases in which reducing choices helped to boost sales.",
+      "zh": "在 2015 年发表的一项大规模研究中，研究人员分析了总共 99 项关于选择的研究，并特别关注那些减少选择有助于促进销售的案例。",
+      "phrase": "extensive study",
+      "meaning": "大规模研究",
+      "grammar": "In an extensive study published in 2015 是状语，published 过去分词作定语。主句 researchers analyzed... and looked at... 并列谓语。in which 引导定语从句修饰 cases。",
+      "listening": "听到 2015 和 researchers analyzed，注意后面 specifically looked at 的目的，以及 reducing choices 和 boost sales 的关系。"
+    },
+    {
+      "index": 10,
+      "start": 81.25,
+      "end": 96.25,
+      "text": "They found four rules that motivate consumers to buy: when people want to make a quick and easy choice, when the product is complex, when it's difficult to compare alternatives, and when consumers don't have clear preferences.",
+      "zh": "他们发现了四条促使消费者购买的规则：当人们想要快速轻松地做出选择时；当产品复杂时；当难以比较各种选项时；以及当消费者没有明确偏好时。",
+      "phrase": "motivate consumers to buy",
+      "meaning": "促使消费者购买",
+      "grammar": "They found four rules，后接 that 引导定语从句。冒号后四个并列的 when 时间状语从句，分别列举四条规则。",
+      "listening": "听到 four rules that motivate consumers to buy 后，预测后面的四个 when 条件，逐条记下关键词 quick, complex, difficult, no clear preferences。"
+    },
+    {
+      "index": 11,
+      "start": 97.09,
+      "end": 101.51,
+      "text": "So as you can see, when it comes to choices, less is more.",
+      "zh": "所以如你所见，说到选择，少即是多。",
+      "phrase": "less is more",
+      "meaning": "少即是多",
+      "grammar": "So 引导结论。as you can see 插入语。when it comes to choices 是话题引导，less is more 是省略比较，意为更少的选择反而更好。",
+      "listening": "听到 So as you can see 表示总结，抓住 less is more 的结论。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 16,
+      "prompt": "What do we learn from the passage about the paradox of choice?",
+      "answer": "B",
+      "listen": "分清顾客感兴趣、围观和真正付钱购买，听选择过多究竟改变哪一步。",
+      "evidence": [
+        1
+      ],
+      "clip": [
+        2.22,
+        17.71
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "A display of a variety of products increases consumers' interest.",
+          "zh": "多种产品的陈列会增加消费者的兴趣。",
+          "reason": "后文提到较大的展示桌引起更多兴趣，但这是实验中的表现，不是选择的悖论本身。",
+          "tag": "偏离题干",
+          "refs": [
+            6
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Too many choices decrease one's desire to buy.",
+          "zh": "过多的选择会降低购买欲望。",
+          "reason": "原文明确说面对太多选择时人们实际上更不可能购买，与本项一致。",
+          "tag": "原文概括",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Fewer choices lead to lower customer satisfaction.",
+          "zh": "较少的选择会导致较低的顾客满意度。",
+          "reason": "实验里满意度更低的是种类多的陈列，本项把方向和主体都搞反了。",
+          "tag": "反向干扰",
+          "refs": [
+            8
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Customers given more choices are more likely to get confused.",
+          "zh": "给予顾客更多选择更有可能使其感到困惑。",
+          "reason": "原文只说购买可能性下降，没有提到顾客感到困惑。",
+          "tag": "无中生有",
+          "refs": []
+        }
+      ],
+      "promptZh": "关于选择的悖论，我们从文章中可以得知什么？",
+      "marks": [
+        {
+          "index": 1,
+          "role": "answer",
+          "option": "B",
+          "quote": "too many choices",
+          "reason": "与选项中的 too many choices 直接对应。"
+        },
+        {
+          "index": 1,
+          "role": "answer",
+          "option": "B",
+          "quote": "less likely to buy",
+          "reason": "与选项 decrease one's desire to buy 同义，说明购买欲下降。"
+        },
+        {
+          "index": 6,
+          "role": "trap",
+          "option": "A",
+          "quote": "created more interest",
+          "reason": "兴趣增加是实验中的伴随现象，不代表购买增加，也不是悖论本身。"
+        },
+        {
+          "index": 8,
+          "role": "trap",
+          "option": "C",
+          "quote": "lower customer satisfaction",
+          "reason": "满意度下降源于更多选择，选项却说更少选择导致，方向和主体均错。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问选择的悖论是什么。开头先听到我们的假设：选择越多，越可能购买。紧接着 But here's the paradox of choice，转折后提出真正的悖论：too many choices 导致 actually less likely to buy。抓住这个转折和对比，就能确定选 B。后文果酱实验里 more interest 只是吸引眼球，满意度下降也是多选择的结果，别因此选 A 或 C。",
+          "refs": [
+            0,
+            1,
+            6,
+            8
+          ]
+        }
+      ],
+      "strategy": "题干的 paradox of choice 是定位词。先听到常识假设 more choices more likely，接着 But here's the paradox of choice 引出真正定义，核心是 less likely to buy。注意 interest、satisfaction 等后续现象都不是悖论定义。",
+      "pairs": [
+        {
+          "phrase": "too many choices",
+          "equivalent": "Too many choices",
+          "note": "原文首字母小写，选项首字母大写，均指过多选择。",
+          "index": 1
+        },
+        {
+          "phrase": "less likely to buy",
+          "equivalent": "decrease one's desire to buy",
+          "note": "原文说 less likely to buy，选项用 decrease one's desire to buy 转述购买意愿下降。",
+          "index": 1
+        }
+      ]
+    },
+    {
+      "number": 17,
+      "prompt": "What did the psychologists want to find out in their 2012 study about jams?",
+      "answer": "A",
+      "listen": "比较 24 种和 6 种果酱的两张桌子，听研究要用哪个结果衡量效果。",
+      "evidence": [
+        5
+      ],
+      "clip": [
+        31.36,
+        42.89
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "What kind of display results in more sales.",
+          "zh": "什么样的陈列方式会带来更多销售额。",
+          "reason": "讲者问哪张陈列桌带来的销量更高，这个问题点明实验要比较的是实际购买。",
+          "tag": "原文概括",
+          "refs": [
+            5
+          ]
+        },
+        {
+          "key": "B",
+          "text": "What kind of display creates more interest.",
+          "zh": "什么样的陈列方式会产生更多兴趣。",
+          "reason": "兴趣是后来与购买作对照的现象，不是研究者最初想探究的问题。",
+          "tag": "张冠李戴",
+          "refs": [
+            6
+          ]
+        },
+        {
+          "key": "C",
+          "text": "What kind of display attracts a greater crowd of customers.",
+          "zh": "什么样的陈列方式会吸引更多顾客。",
+          "reason": "原文说 larger display 引起更多兴趣，但未提及更大客流量。",
+          "tag": "过度推断",
+          "refs": [
+            6
+          ]
+        },
+        {
+          "key": "D",
+          "text": "What kind of display leads to greater customer satisfaction.",
+          "zh": "什么样的陈列方式会带来更高的顾客满意度。",
+          "reason": "文中另谈满意度，介绍实验时抛出的问题明确指向销量。",
+          "tag": "偏离核心",
+          "refs": [
+            8
+          ]
+        }
+      ],
+      "promptZh": "心理学家在 2012 年的果酱研究中想要弄清什么？",
+      "marks": [
+        {
+          "index": 5,
+          "role": "answer",
+          "option": "A",
+          "quote": "which display table led to more sales",
+          "reason": "这是研究者直接提出的问题，问的是哪一种陈列带来更多销量。"
+        },
+        {
+          "index": 6,
+          "role": "trap",
+          "option": "B",
+          "quote": "created more interest",
+          "reason": "兴趣更多是实验观察到的现象，不是研究者最初要探究的核心问题。"
+        },
+        {
+          "index": 8,
+          "role": "trap",
+          "option": "D",
+          "quote": "lower customer satisfaction",
+          "reason": "满意度是后来补充发现的指标，且与选项的 greater 方向相反。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问 2012 年果酱研究想弄清什么。听到研究者先后设置 24 种和 6 种果酱桌后，讲者用 Guess 发问：which display table led to more sales? 这个问题直接指向销售结果，所以选 A。后面听到 bigger display created more interest 别急着选 B，那是实验中的副作用；满意度是另一个补充结果，也不是研究者最初的问题。",
+          "refs": [
+            3,
+            4,
+            5,
+            6,
+            8
+          ]
+        }
+      ],
+      "strategy": "题干问心理学家想要研究什么，需抓住研究设计后的问题句。听到 Guess which display table led to more sales 就是研究目标。不要被后文的 interest 和 satisfaction 带偏。",
+      "pairs": [
+        {
+          "phrase": "which display table",
+          "equivalent": "What kind of display",
+          "note": "问题从 which display table 改写为 What kind of display。",
+          "index": 5
+        },
+        {
+          "phrase": "more sales",
+          "equivalent": "more sales",
+          "note": "原文与选项一致，都关注销售额。",
+          "index": 5
+        }
+      ]
+    },
+    {
+      "number": 18,
+      "prompt": "What is the finding of an extensive study published in 2015?",
+      "answer": "D",
+      "listen": "辨清 2015 年的综合研究，把列举的四种情形概括为一个共同发现。",
+      "evidence": [
+        10
+      ],
+      "clip": [
+        66.28,
+        96.35
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "There are situations where customers buy nothing.",
+          "zh": "存在顾客什么都不买的情况。",
+          "reason": "研究找的是在哪些条件下缩小选择范围有助销售，而不是记录不购买的情况。",
+          "tag": "无中生有",
+          "refs": []
+        },
+        {
+          "key": "B",
+          "text": "There are tricks to increase customer satisfaction.",
+          "zh": "存在提高顾客满意度的技巧。",
+          "reason": "满意度出现在前一个果酱实验里，不是 2015 年综合研究的发现。",
+          "tag": "信息错位",
+          "refs": [
+            8
+          ]
+        },
+        {
+          "key": "C",
+          "text": "There are ways to predict customer preferences.",
+          "zh": "存在预测顾客偏好的方法。",
+          "reason": "顾客没有明确偏好只是其中一种情形，研究并未声称能预测偏好。",
+          "tag": "过度推断",
+          "refs": [
+            10
+          ]
+        },
+        {
+          "key": "D",
+          "text": "There are rules that motivate customers to buy.",
+          "zh": "存在激励顾客购买的规律。",
+          "reason": "研究归纳出四种条件，说明在什么情形下减少选项能促成购买。",
+          "tag": "原文概括",
+          "refs": [
+            10
+          ]
+        }
+      ],
+      "promptZh": "一项 2015 年发表的大规模研究有什么发现？",
+      "marks": [
+        {
+          "index": 10,
+          "role": "answer",
+          "option": "D",
+          "quote": "four rules that motivate consumers to buy",
+          "reason": "四个规则对应选项中的 rules，激励购买是发现的核心。"
+        },
+        {
+          "index": 10,
+          "role": "trap",
+          "option": "C",
+          "quote": "don't have clear preferences",
+          "reason": "没有明确偏好只是四种适用条件之一，不等于研究提出预测偏好的方法。"
+        },
+        {
+          "index": 8,
+          "role": "trap",
+          "option": "B",
+          "quote": "lower customer satisfaction",
+          "reason": "满意度来自 2012 年果酱实验，不是 2015 年综合研究的发现，且选项说 increase 与之相反。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问 2015 年综合研究的发现。先定位 extensive study published in 2015，听到研究人员分析了 99 项研究，接着 They found four rules that motivate consumers to buy，后面列举四个 when 条件。这四条规则就是研究发现，因此选 D。听到 clear preferences 别误选 C，那只是规则之一；满意度属于之前的果酱实验，与 2015 年研究无关。",
+          "refs": [
+            9,
+            10
+          ]
+        }
+      ],
+      "strategy": "题干锁定 extensive study published in 2015。听到 They found four rules 后，注意四个 when 条件，概括为规则。干扰项中 satisfaction 来自 2012 年实验，preferences 只是条件之一。",
+      "pairs": [
+        {
+          "phrase": "rules that motivate consumers to buy",
+          "equivalent": "rules that motivate customers to buy",
+          "note": "原文用 consumers，选项换为 customers，规则和促进购买的动作一致。",
+          "index": 10
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "这篇短文围绕选择的悖论展开。作者先反驳常见假设——选择越多未必越好，指出面对太多选择时人们反而更不愿购买。接着用 2012 年果酱实验说明：24 种果酱比 6 种更吸引人，但购买率几乎低 10 倍，满意度也更低。2015 年综合研究进一步归纳出四条规律，说明在快速选择、产品复杂、难以比较、偏好不明等情况下，减少选择能促进购买。最后用 less is more 总结。",
+      "refs": [
+        0,
+        1,
+        2,
+        5,
+        6,
+        8,
+        9,
+        10,
+        11
+      ]
+    }
+  ]
+}

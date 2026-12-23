@@ -1,0 +1,493 @@
+{
+  "edition": "2026 年 6 月六级 · 第 1 套",
+  "sectionName": "Section B · Passage 1",
+  "titleEn": "How Makeup Alters Perceptions",
+  "titleZh": "化妆如何改变他人看法",
+  "summary": "短文介绍斯特灵大学关于化妆影响他人看法的新研究。男女都认为化妆女性地位更高、更有吸引力，但男性联想到声望，女性则视之为更强势和潜在威胁；后续研究发现女性嫉妒是关键。化妆在求职面试等需要获得信任和赞赏的场合有实用价值，女候选人是否化妆可能因面试官性别而变。",
+  "structure": [
+    {
+      "label": "研究主要发现",
+      "detail": "化妆改变他人看法，男女评价有差异",
+      "start": 0,
+      "end": 2
+    },
+    {
+      "label": "后续研究解释",
+      "detail": "差异主要来自女性之间的嫉妒",
+      "start": 3,
+      "end": 4
+    },
+    {
+      "label": "实用与面试应用",
+      "detail": "化妆在获取信任和面试中的作用",
+      "start": 5,
+      "end": 8
+    }
+  ],
+  "difficulty": "both、only women、only men 连用，容易把 attractive、dominant、prestigious 三种评价错配。后半段的 women rating women 中代词 they 和 them 指代不同对象，需要跟着前文判断。面试场景要把 decision about wearing makeup 与 interviewers' actions 区分开。",
+  "id": "cet6y202606-t1s2-q9-11",
+  "groupId": "cet6y202606-t1-p2-q9-15",
+  "section": "t1s2",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/2026-06-1.json",
+  "title": "Passage 1 · Questions 9–11",
+  "audio": "cet6y202606/audio/cet6y202606-t1-p2.mp3",
+  "passageAudio": {
+    "start": 0,
+    "end": 175.32
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "start": 1.47,
+      "end": 9.41,
+      "text": "Makeup can do more than just change your appearance—it can also alter others' perceptions of you, for better or for worse.",
+      "zh": "化妆不仅能改变你的外貌，还会改变别人对你的看法，可能更好，也可能更糟。",
+      "phrase": "more than just",
+      "meaning": "不仅仅；不只是",
+      "grammar": "makeup 作主语，can do 和 can alter 并列。破折号后的 it 指 makeup。for better or for worse 表示结果可能好也可能坏。",
+      "listening": "抓住 more than just 后的对比，重点听 alter 后面的内容。"
+    },
+    {
+      "index": 1,
+      "start": 10.61,
+      "end": 30.33,
+      "text": "According to new research from the University of Stirling in Scotland, although both men and women perceive women who wear makeup as being of a higher status, men associate makeup with prestigious, positive qualities, while women view other women wearing makeup as being dominant and a potential threat.",
+      "zh": "苏格兰斯特灵大学的新研究显示，虽然男性和女性都认为化妆的女性地位更高，但男性会将化妆与有声望、积极的品质联系起来，而女性则把化妆的其他女性视为强势且具有潜在威胁。",
+      "phrase": "associate ... with",
+      "meaning": "把……和……联系起来",
+      "grammar": "although 引导让步从句。while 连接两个分句，对比男性和女性的不同联想。who wear makeup 是定语从句修饰 women。",
+      "listening": "先抓住 although 后的共同点，再重点分辨 while 两侧男女各怎么看待化妆。"
+    },
+    {
+      "index": 2,
+      "start": 31.07,
+      "end": 47.71,
+      "text": "The research showed that men and women both rated the faces with cosmetics as being more attractive, but only women rated made-up faces as being more dominant, while only men rated made-up faces as being higher in prestige.",
+      "zh": "研究表明，男性和女性都认为化妆的面孔更有吸引力，但只有女性认为化妆的面孔更强势，而只有男性认为化妆的面孔声望更高。",
+      "phrase": "rate ... as",
+      "meaning": "把……评为；视为",
+      "grammar": "主句用 that 引导。but 和 while 连接三组评价，only women 和 only men 限定各自评价。",
+      "listening": "先听 both 后的 attractive，再注意 only women 接 dominant，only men 接 prestige。"
+    },
+    {
+      "index": 3,
+      "start": 48.47,
+      "end": 60.87,
+      "text": "A follow-up study investigated the root cause behind these differences in perception, and found that female-on-female jealousy seemed to be the main cause of the differences in perception.",
+      "zh": "后续研究探讨了这些认知差异的根本原因，发现女性之间的嫉妒似乎是造成这些认知差异的主要原因。",
+      "phrase": "root cause",
+      "meaning": "根本原因",
+      "grammar": "A follow-up study 是主语，and found that 后是宾语从句。female-on-female jealousy 作从句主语。seemed to be 表示似乎，语气较缓和。",
+      "listening": "听 follow-up study 后跟的 root cause，重点抓 jealousy 这一原因词。"
+    },
+    {
+      "index": 4,
+      "start": 62.09,
+      "end": 71.65,
+      "text": "Women rating women with makeup said they would be more jealous of them and thought they would be more attractive to men than their non-makeup wearing counterparts.",
+      "zh": "评价化妆女性的女性说，她们会对化妆女性更嫉妒，并认为她们比不化妆的女性对男性更有吸引力。",
+      "phrase": "non-makeup wearing counterparts",
+      "meaning": "不化妆的同类女性",
+      "grammar": "Women rating women with makeup 中 rating 是现在分词作定语。前面 they 指评价者，them 指被评价的化妆女性。后半句 they 也指化妆女性。",
+      "listening": "听清代词 they 和 them 的指代对象。句末 counterparts 提示与不化妆者比较。"
+    },
+    {
+      "index": 5,
+      "start": 72.85,
+      "end": 76.39,
+      "text": "Cosmetic products are good for more than just giving you a pretty face.",
+      "zh": "化妆品的好处不只是给你一张漂亮脸蛋。",
+      "phrase": "Cosmetic products",
+      "meaning": "化妆品",
+      "grammar": "more than just 后接 giving you a pretty face，说明化妆品用途不限于外貌。",
+      "listening": "听到 more than just，注意后文补充的实用价值。"
+    },
+    {
+      "index": 6,
+      "start": 77.05,
+      "end": 88.73,
+      "text": "It can be particularly useful for women to understand how wearing makeup alters others' perceptions of them in situations where they are trying to gain others' trust and admiration.",
+      "zh": "对女性来说，在想要获得他人信任和赞赏的情况下，了解化妆如何改变他人对她们的看法尤其有用。",
+      "phrase": "gain others' trust and admiration",
+      "meaning": "获得他人的信任和赞赏",
+      "grammar": "It 是形式主语，真正主语是 to understand...。where 引导定语从句修饰 situations。",
+      "listening": "先抓 It can be useful for women to understand，再听 situations where 后的具体场景。"
+    },
+    {
+      "index": 7,
+      "start": 89.81,
+      "end": 99.23,
+      "text": "At a job interview, knowing whether the hiring committee will consist of men or women might influence a female candidate's decision about wearing makeup.",
+      "zh": "在求职面试中，知道面试委员会由男性还是女性组成，可能会影响女性求职者是否化妆的决定。",
+      "phrase": "hiring committee",
+      "meaning": "招聘委员会；面试委员会",
+      "grammar": "动名词短语 knowing whether... 作主语。might influence 后接 decision about wearing makeup。",
+      "listening": "听到 job interview，先看 whether 后的 men or women，再听 influence 后的 decision about wearing makeup。"
+    },
+    {
+      "index": 8,
+      "start": 100.21,
+      "end": 110.17,
+      "text": "Whether the interviewers will view her as attractive, dominant and prestigious can affect the interviewers' actions and perhaps the outcome of the interview itself.",
+      "zh": "面试官是否会认为她有吸引力、强势、有声望，会影响面试官的举动，甚至可能影响面试结果。",
+      "phrase": "view ... as",
+      "meaning": "把……视为",
+      "grammar": "Whether 引导主语从句。can affect 后有两个宾语 actions 和 outcome，perhaps 表示第二项不确定。",
+      "listening": "听 Whether the interviewers will view her as 后的三个形容词，再抓影响的是 interviewers' actions 和 outcome。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 9,
+      "prompt": "What can makeup do according to new research from the University of Stirling in Scotland?",
+      "answer": "A",
+      "listen": "四项都在讲化妆的作用。开头听到熟词先等等，留意 more than just 后面补了什么。",
+      "evidence": [
+        1
+      ],
+      "clip": [
+        1.46,
+        30.35
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Alter others' perceptions of the wearer.",
+          "zh": "改变他人对化妆者的看法。",
+          "reason": "原文开头说化妆会 alter others' perceptions of you，新研究又具体展示男女对化妆女性有不同感知，A 是对这一核心作用的概括。",
+          "tag": "原文概括",
+          "refs": [
+            0,
+            1
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Win others' admiration for the wearer.",
+          "zh": "为化妆者赢得他人的赞赏。",
+          "reason": "原文在应用部分说到需要获得他人信任和赞赏的场合，但这并不是新研究对化妆作用的回答，且 win 也遗漏了 trust。",
+          "tag": "范围错位",
+          "refs": [
+            6
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Enhance the wearer's confidence.",
+          "zh": "增强化妆者的自信。",
+          "reason": "这段研究测量的是观察者如何评价化妆者，没有测量化妆者自身的信心。",
+          "tag": "原文未提",
+          "refs": []
+        },
+        {
+          "key": "D",
+          "text": "Change the wearer's appearance.",
+          "zh": "改变化妆者的外貌。",
+          "reason": "外貌变化出现在 more than just 之前，是引出后面研究结果的铺垫，不是题干限定的新研究结论。",
+          "tag": "范围错位",
+          "refs": [
+            0
+          ]
+        }
+      ],
+      "promptZh": "根据苏格兰斯特灵大学的新研究，化妆能做什么？",
+      "marks": [
+        {
+          "index": 0,
+          "role": "trap",
+          "option": "D",
+          "quote": "change your appearance",
+          "reason": "这是 more than just 之前的外貌改变，不是新研究要回答的重点。"
+        },
+        {
+          "index": 1,
+          "role": "answer",
+          "option": "A",
+          "quote": "perceive women who wear makeup as being of a higher status",
+          "reason": "男女都认为化妆女性地位更高，说明化妆改变他人看法。"
+        },
+        {
+          "index": 6,
+          "role": "trap",
+          "option": "B",
+          "quote": "gain others' trust and admiration",
+          "reason": "这是化妆在应用场景可帮助获得的内容，不是新研究对化妆作用的回答。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问斯特灵大学的新研究说化妆能做什么。听到开头 more than just change your appearance，先别急着选 D，因为题干限定 according to new research。接着听到 both men and women perceive women who wear makeup，后面还有男性与女性各自的联想，说明观察者对化妆者的判断会改变。概括起来就是化妆会改变他人对你的看法，选 A。B 的 admiration 是后面应用场景里的内容，不是在回答研究本身。",
+          "refs": [
+            0,
+            1,
+            6
+          ]
+        }
+      ],
+      "strategy": "题干限定新研究的结论。先定位 University of Stirling，再听 both men and women perceive 等线索，概括为改变他人看法。D 的外观变化是铺垫，不是题干要的研究发现。",
+      "pairs": [
+        {
+          "phrase": "alter others' perceptions of you",
+          "equivalent": "Alter others' perceptions of the wearer",
+          "note": "第二人称 you 改写为 the wearer，核心动宾结构一致。",
+          "index": 0
+        },
+        {
+          "phrase": "both men and women perceive women who wear makeup",
+          "equivalent": "perceptions of the wearer",
+          "note": "研究具体展示化妆改变他人的感知。",
+          "index": 1
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "prompt": "How did both men and women rate the faces with cosmetics in the new research?",
+      "answer": "D",
+      "listen": "四项都是评价。听到某个形容词时同时记评价者，尤其分清 both、only women 和 only men。",
+      "evidence": [
+        1,
+        2
+      ],
+      "clip": [
+        10.57,
+        47.73
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "As being a greater threat.",
+          "zh": "视为更大的威胁。",
+          "reason": "威胁只出现在女性视角，原文是 potential threat，不是双方共同评价，也没有 greater 这一比较。",
+          "tag": "主体偷换",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "key": "B",
+          "text": "As being of higher prestige.",
+          "zh": "视为更有声望。",
+          "reason": "higher in prestige 紧跟在 only men 后面，是男性的单独评价，题干问的是 both men and women。",
+          "tag": "主体偷换",
+          "refs": [
+            2
+          ]
+        },
+        {
+          "key": "C",
+          "text": "As being more dominant.",
+          "zh": "视为更强势。",
+          "reason": "more dominant 紧跟在 only women 后面，是女性的单独评价，题干问的是 both men and women。",
+          "tag": "主体偷换",
+          "refs": [
+            2
+          ]
+        },
+        {
+          "key": "D",
+          "text": "As being more attractive.",
+          "zh": "视为更有吸引力。",
+          "reason": "第二句明确说 men and women both rated the faces with cosmetics as being more attractive，男女双方共同给出这一评价。",
+          "tag": "原词复现",
+          "refs": [
+            1,
+            2
+          ]
+        }
+      ],
+      "promptZh": "在新研究中，男性和女性双方都如何评价化过妆的面孔？",
+      "marks": [
+        {
+          "index": 1,
+          "role": "trap",
+          "option": "A",
+          "quote": "a potential threat",
+          "reason": "威胁只是女性一侧的看法，且是 potential threat，不是双方共同评价。"
+        },
+        {
+          "index": 1,
+          "role": "support",
+          "option": "D",
+          "quote": "both men and women perceive women who wear makeup",
+          "reason": "男女对化妆女性有共同感知，为双方评价提供背景。"
+        },
+        {
+          "index": 2,
+          "role": "answer",
+          "option": "D",
+          "quote": "men and women both rated the faces with cosmetics as being more attractive",
+          "reason": "男女双方共同评价为 more attractive，直接对应 D。"
+        },
+        {
+          "index": 2,
+          "role": "trap",
+          "option": "C",
+          "quote": "only women rated made-up faces as being more dominant",
+          "reason": "dominant 只是女性评价，题干问 both men and women。"
+        },
+        {
+          "index": 2,
+          "role": "trap",
+          "option": "B",
+          "quote": "only men rated made-up faces as being higher in prestige",
+          "reason": "prestige 只是男性评价，题干问 both men and women。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问男女双方如何评价带妆面孔。听到第二句时，先抓到 both men and women 和 more attractive，这是双方共同评价，选 D。接下来会出现 but only women rated more dominant，女性才是 dominant；while only men rated higher in prestige，男性才是 prestige。A 的 threat 只在前面女性视角里，是 potential threat，不能归给双方，也没有 greater 这一比较。",
+          "refs": [
+            1,
+            2
+          ]
+        }
+      ],
+      "strategy": "题干问双方共同评价。听到 both 直接对应男女，随后出现 more attractive，就是双方唯一重合点。后面 only women/only men 分别对应 dominant/prestige，可用于排错。",
+      "pairs": [
+        {
+          "phrase": "both men and women perceive women who wear makeup",
+          "equivalent": "both men and women rate the faces with cosmetics",
+          "note": "题干将评价对象由女性改为化妆面孔，评价主体一致。",
+          "index": 1
+        },
+        {
+          "phrase": "men and women both rated the faces with cosmetics",
+          "equivalent": "both men and women rate the faces with cosmetics",
+          "note": "语序和时态微调，主体与对象一致。",
+          "index": 2
+        },
+        {
+          "phrase": "as being more attractive",
+          "equivalent": "As being more attractive",
+          "note": "评价词原样对应，直接得出正确项。",
+          "index": 2
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "prompt": "Why does a female candidate need to know the gender of the hiring committee members?",
+      "answer": "C",
+      "listen": "四项都像面试时会考虑的事。听到 job interview 后，找 influence 接的具体决定。",
+      "evidence": [
+        7
+      ],
+      "clip": [
+        76.98,
+        99.25
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "It might influence her way of introducing herself.",
+          "zh": "可能会影响她自我介绍的方式。",
+          "reason": "面试例子没有提到自我介绍，无法推出这一影响。",
+          "tag": "原文未提",
+          "refs": []
+        },
+        {
+          "key": "B",
+          "text": "It might impact her dressing style for the occasion.",
+          "zh": "可能会影响她为面试选择的着装风格。",
+          "reason": "整段例子围绕 makeup 展开，原文没有涉及着装风格。",
+          "tag": "原文未提",
+          "refs": []
+        },
+        {
+          "key": "C",
+          "text": "It might affect her decision on applying cosmetics.",
+          "zh": "可能会影响她是否使用化妆品的决定。",
+          "reason": "decision about wearing makeup 与 applying cosmetics 同义改写，知道面试官性别会影响这一决定。",
+          "tag": "同义改写",
+          "refs": [
+            7
+          ]
+        },
+        {
+          "key": "D",
+          "text": "It might sway her view on the interviewers' questions.",
+          "zh": "可能会改变她对面试官问题的看法。",
+          "reason": "后一句讲面试官如何看待她、如何影响面试官行动及面试结果，不是她怎么看面试官的问题。",
+          "tag": "主体偷换",
+          "refs": [
+            8
+          ]
+        }
+      ],
+      "promptZh": "女性求职者为什么需要知道面试委员会成员的性别？",
+      "marks": [
+        {
+          "index": 7,
+          "role": "support",
+          "option": "C",
+          "quote": "knowing whether the hiring committee will consist of men or women",
+          "reason": "对应题干中知道面试官性别这一前提。"
+        },
+        {
+          "index": 7,
+          "role": "answer",
+          "option": "C",
+          "quote": "decision about wearing makeup",
+          "reason": "是否化妆与 applying cosmetics 同义，直接得出 C。"
+        },
+        {
+          "index": 8,
+          "role": "trap",
+          "option": "D",
+          "quote": "the interviewers' actions",
+          "reason": "原文说的是面试官的行动，不是求职者对面试官问题的看法。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问女求职者为什么要知道面试官性别。听到 At a job interview 后，重点等 whether the hiring committee will consist of men or women，这句话对应题干。接着抓 might influence 后面的 a female candidate's decision about wearing makeup，就是要不要化妆，选 C。D 的 interviewers' questions 出现在下一句，但那是面试官怎样看她、是否影响面试结果，不是她看问题的立场。",
+          "refs": [
+            7,
+            8
+          ]
+        }
+      ],
+      "strategy": "题干问知道面试官性别的原因。定位 At a job interview，抓 whether... men or women，再听 might influence 后接 decision about wearing makeup。D 的 questions 来自后一句，但动作主体和对象都已改变。",
+      "pairs": [
+        {
+          "phrase": "knowing whether the hiring committee will consist of men or women",
+          "equivalent": "know the gender of the hiring committee members",
+          "note": "题干将面试委员会的性别构成概括为性别。",
+          "index": 7
+        },
+        {
+          "phrase": "might influence",
+          "equivalent": "might affect",
+          "note": "影响一义同义改写。",
+          "index": 7
+        },
+        {
+          "phrase": "decision about wearing makeup",
+          "equivalent": "decision on applying cosmetics",
+          "note": "化不化妆与使用化妆品同义改写。",
+          "index": 7
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "这篇短文讲化妆不只是改变外表，也会影响别人对你的看法。开头介绍斯特灵大学的研究：男女都认为化妆女性地位更高，但男性联想到声望等积极品质，女性却视化妆女性为更强势和潜在威胁。后续研究把这种差异归于女性之间的嫉妒。后半部分转向实用，在需要获得信任和赞赏的场合，了解化妆如何改变他人看法很有用。面试时面试官男女构成可能影响女性要不要化妆，而面试官对她的印象又会左右其行动和面试结果。",
+      "refs": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        8
+      ]
+    }
+  ]
+}

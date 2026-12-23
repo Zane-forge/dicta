@@ -1,0 +1,645 @@
+{
+  "edition": "2024 年 12 月六级 · 第 1 套",
+  "sectionName": "Section C · Recording 2",
+  "titleEn": "Color Shapes How We Taste",
+  "titleZh": "颜色如何影响味觉",
+  "summary": "讲座先谈颜色在食品行业中的商业价值，企业追求产品外观颜色以提升利润。随后从科学角度说明视觉在进食中非常关键，颜色会通过大脑的预期改变我们对味道的感知。实验证明颜色能左右人们对味道的辨认，而这些预测来自后天经验，例如红色常被期待为甜味，绿色则与酸味相连。",
+  "structure": [
+    {
+      "label": "颜色与商业价值",
+      "detail": "食品公司追求颜色标准以提升利润",
+      "start": 20,
+      "end": 24
+    },
+    {
+      "label": "视觉对味觉的重要性",
+      "detail": "眼睛可能主导进食体验，颜色改变味觉",
+      "start": 25,
+      "end": 27
+    },
+    {
+      "label": "实验证据",
+      "detail": "饮品颜色对味道辨认的影响",
+      "start": 28,
+      "end": 33
+    },
+    {
+      "label": "预期机制",
+      "detail": "大脑利用颜色预测，预测来自经验",
+      "start": 34,
+      "end": 39
+    },
+    {
+      "label": "后天习得的颜色联想",
+      "detail": "红色与甜、绿色与酸的关联来自学习",
+      "start": 40,
+      "end": 44
+    }
+  ],
+  "difficulty": "长句密集且多举例，容易把商业颜色标准和味觉实验混在一起。注意听百分数对比 a great number 和 only a percent or two；区分 prediction 和 expectation 这种表示预期的词；结尾要听清 red/sweet 与 green/sour 的对应关系。",
+  "id": "cet6y202412-t1s3-q19-21",
+  "groupId": "cet6y202412-t1-p3-q16-25",
+  "section": "t1s3",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/2024-12-1.json",
+  "title": "Recording 2 · Questions 19–21",
+  "audio": "cet6y202412/audio/cet6y202412-t1-p3.mp3",
+  "passageAudio": {
+    "start": 260.68,
+    "end": 484.24
+  },
+  "sentences": [
+    {
+      "index": 20,
+      "start": 263.0,
+      "end": 266.02,
+      "text": "When it comes to food, color is money.",
+      "zh": "说到食物，颜色就是金钱。",
+      "phrase": "When it comes to",
+      "meaning": "谈到；就……而言",
+      "grammar": "When it comes to 后接名词 food，引出话题。color is money 用比喻说明颜色能带来商业价值。",
+      "listening": "先抓住 food，再听 color is money，确认讲者在强调颜色值钱。"
+    },
+    {
+      "index": 21,
+      "start": 266.78,
+      "end": 274.88,
+      "text": "Food companies know that better color gives better prices, so they ensure that their products are attractive in color to bolster earnings.",
+      "zh": "食品公司知道颜色越好，价格越高，所以它们确保产品色泽诱人，以提升利润。",
+      "phrase": "bolster earnings",
+      "meaning": "提高盈利",
+      "grammar": "主句 Food companies know 后接 that 宾语从句。so 引出结果，they ensure that... to bolster earnings 表示目的。better color gives better prices 是因果关系。",
+      "listening": "先听 know that 后面 better color 和 better prices，再听 so 后 they ensure，对象是 products are attractive in color。"
+    },
+    {
+      "index": 22,
+      "start": 276.58,
+      "end": 280.12,
+      "text": "Oranges, for example, have to meet specific color standards.",
+      "zh": "例如，橙子必须达到特定的颜色标准。",
+      "phrase": "meet standards",
+      "meaning": "达到标准",
+      "grammar": "have to 表示必须。for example 插入语，引出橙子实例。",
+      "listening": "抓住 Oranges 和 have to meet specific color standards，这是具体例子。"
+    },
+    {
+      "index": 23,
+      "start": 280.58,
+      "end": 282.16,
+      "text": "And oranges are just the beginning.",
+      "zh": "而橙子只是开始。",
+      "phrase": "just the beginning",
+      "meaning": "只是开端",
+      "grammar": "And 承上启下，主语 oranges 指代上一句的例子。just 表示程度。",
+      "listening": "听到 beginning，预判后面会列举更多食物。"
+    },
+    {
+      "index": 24,
+      "start": 283.16,
+      "end": 291.76,
+      "text": "There are color standards for foods including French fries, tomatoes, pumpkins, olives, honey and cherries.",
+      "zh": "炸薯条、西红柿、南瓜、橄榄、蜂蜜和樱桃等食品也有颜色标准。",
+      "phrase": "including",
+      "meaning": "包括",
+      "grammar": "There are 引出存在。for foods 说明标准作用对象，including 后列举六种食物。",
+      "listening": "听 including 后连续名词，注意列举的食物名称。"
+    },
+    {
+      "index": 25,
+      "start": 292.82,
+      "end": 294.94,
+      "text": "The attention to color is for good reason.",
+      "zh": "对颜色的关注是有充分理由的。",
+      "phrase": "for good reason",
+      "meaning": "有充分理由",
+      "grammar": "The attention to color 是名词短语作主语。for good reason 作表语，说明关注并非随意。",
+      "listening": "抓住 attention to color，再听 for good reason；后面开始解释理由。"
+    },
+    {
+      "index": 26,
+      "start": 294.88,
+      "end": 301.84,
+      "text": "For all the talk of the tongue, our eyes really might be the most important part of the eating experience.",
+      "zh": "尽管人们总是谈论舌头，但眼睛可能才是进食体验中最重要的一环。",
+      "phrase": "For all",
+      "meaning": "尽管；虽然",
+      "grammar": "For all the talk of the tongue 是让步短语。主句 our eyes really might be... 中 might 表示可能性，不绝对。",
+      "listening": "先听 For all the talk...，注意让步语气。重点在 might be the most important。"
+    },
+    {
+      "index": 27,
+      "start": 303.0,
+      "end": 316.38,
+      "text": "A great number of our brain functions are dedicated to processing vision, while only a percent or two is given over to taste faculties, and the result is that color actually changes how we taste food.",
+      "zh": "我们大量的脑功能专门用于处理视觉，而只有百分之一二用于味觉，结果就是颜色实际上改变了我们品尝食物的方式。",
+      "phrase": "a percent or two",
+      "meaning": "百分之一二",
+      "grammar": "前半句对比处理视觉和味觉的脑功能占比。while 表对比。最后 the result is that 引出结论：color changes how we taste food。",
+      "listening": "对比 a great number 和 only a percent or two。重点等 the result is that 后的 changes how we taste food。"
+    },
+    {
+      "index": 28,
+      "start": 317.92,
+      "end": 322.62,
+      "text": "Scientists have demonstrated many times the importance of color to taste.",
+      "zh": "科学家们多次证明了颜色对味觉的重要性。",
+      "phrase": "demonstrated many times",
+      "meaning": "多次证明",
+      "grammar": "现在完成时 have demonstrated 表示已多次证明。the importance of color to taste 是宾语。",
+      "listening": "听 scientists 和 demonstrated many times，后面是 importance of color to taste。"
+    },
+    {
+      "index": 29,
+      "start": 324.94,
+      "end": 332.4,
+      "text": "In a 1980s study, for example, test participants were asked to name the flavor of the beverage they were drinking without being able to see that beverage.",
+      "zh": "例如，在 20 世纪 80 年代的一项研究中，受试者被要求在不看到饮料的情况下说出自己正在喝的饮料是什么味道。",
+      "phrase": "without being able to see",
+      "meaning": "在看不到的情况下",
+      "grammar": "主句 participants were asked to name the flavor。they were drinking 是定语从句修饰 beverage。without being able to see 说明条件。",
+      "listening": "听 In a 1980s study，注意 participants were asked to name the flavor，关键限制是 without being able to see。"
+    },
+    {
+      "index": 30,
+      "start": 333.32,
+      "end": 336.8,
+      "text": "Only one in five was able to identify it as orange.",
+      "zh": "只有五分之一的人能辨认出那是橙子味。",
+      "phrase": "one in five",
+      "meaning": "五分之一",
+      "grammar": "Only one in five 作主语，数字低。identify it as orange 中 it 指饮料。",
+      "listening": "抓 Only one in five，数字很小，说明大多数认不出。"
+    },
+    {
+      "index": 31,
+      "start": 337.9,
+      "end": 344.04,
+      "text": "But when they were allowed to see what they were drinking which was orange in color, each of them identified the orange flavor.",
+      "zh": "但当他们被允许看到自己正在喝的饮料是橙色时，每个人都辨认出了橙子味。",
+      "phrase": "each of them",
+      "meaning": "他们中的每一个",
+      "grammar": "when 引导时间状语从句，which was orange in color 修饰 drinking 的宾语。each of them 强调全部。",
+      "listening": "听 But 后转折。抓到 allowed to see，后面 orange in color，再听 each of them identified the orange flavor。"
+    },
+    {
+      "index": 32,
+      "start": 345.0,
+      "end": 352.6,
+      "text": "And when a drink that was lime flavor was colored orange, nearly half of respondents identified the flavor of the beverage as orange.",
+      "zh": "当一种酸橙味的饮料被染成橙色时，近一半的受访者把这种饮料的味道认作橙子味。",
+      "phrase": "nearly half",
+      "meaning": "将近一半",
+      "grammar": "when 从句中 that was lime flavor 修饰 a drink，was colored orange 说明颜色被改变。主句 nearly half identified... as orange 显示错误的辨识。",
+      "listening": "抓 lime flavor 和 colored orange 的矛盾，再听 nearly half identified...as orange。"
+    },
+    {
+      "index": 33,
+      "start": 354.94,
+      "end": 356.38,
+      "text": "None made that mistake when the beverage was green in color.",
+      "zh": "当饮料是绿色时，没有人犯那种错误。",
+      "phrase": "made that mistake",
+      "meaning": "犯那种错误",
+      "grammar": "None 指研究中没有人。when 从句说明另一种颜色条件。that mistake 指把味道认错。",
+      "listening": "听 None made that mistake，注意绿色条件下的对比。"
+    },
+    {
+      "index": 34,
+      "start": 357.54,
+      "end": 363.7,
+      "text": "What's happening when someone fails to identify the flavor of a beverage they can't see or that has an abnormal color?",
+      "zh": "当有人无法辨认自己看不到的、或颜色异常的饮料的味道时，发生了什么？",
+      "phrase": "fails to identify",
+      "meaning": "未能辨认",
+      "grammar": "What's happening 是提问。when 引导时间状语从句。they can't see 和 that has an abnormal color 两个定语修饰 beverage，用 or 连接。",
+      "listening": "注意问句 What's happening，后面 fails to identify the flavor 是关键情境。"
+    },
+    {
+      "index": 35,
+      "start": 364.64,
+      "end": 369.7,
+      "text": "Is it that participants can't discern what the flavor is, and so rely on visual cues?",
+      "zh": "是因为受试者分辨不出味道，所以就依赖视觉线索吗？",
+      "phrase": "rely on visual cues",
+      "meaning": "依赖视觉线索",
+      "grammar": "Is it that... 用于提出解释。can't discern 与 rely on visual cues 形成因果。",
+      "listening": "听 Is it that，这是第一种解释。重点听 can't discern 和 rely on visual cues。"
+    },
+    {
+      "index": 36,
+      "start": 370.44,
+      "end": 373.52,
+      "text": "Or does color actually change the experience of taste?",
+      "zh": "还是颜色真的改变了味觉体验？",
+      "phrase": "the experience of taste",
+      "meaning": "味觉体验",
+      "grammar": "Or 引出第二种可能。does color actually change... 强调实际改变。",
+      "listening": "听 Or 区分两种解释。注意 actually change the experience of taste。"
+    },
+    {
+      "index": 37,
+      "start": 374.86,
+      "end": 378.58,
+      "text": "The key to these questions is the effect of color on expectation.",
+      "zh": "这些问题的关键在于颜色对预期的影响。",
+      "phrase": "the key to",
+      "meaning": "……的关键",
+      "grammar": "The key to these questions 是主语，to 是介词。表语是 the effect of color on expectation。",
+      "listening": "抓 The key to... is，后面 effect of color on expectation。"
+    },
+    {
+      "index": 38,
+      "start": 379.26,
+      "end": 382.06,
+      "text": "The brain makes predictions using color.",
+      "zh": "大脑利用颜色做出预测。",
+      "phrase": "make predictions",
+      "meaning": "做出预测",
+      "grammar": "现在时陈述一般事实。using color 是方式状语，说明预测的手段。",
+      "listening": "听 The brain makes predictions，这是第 21 题的直接答案。"
+    },
+    {
+      "index": 39,
+      "start": 383.02,
+      "end": 386.88,
+      "text": "These predictions rely on expectations that come from experience.",
+      "zh": "这些预测依赖来自经验的预期。",
+      "phrase": "come from experience",
+      "meaning": "来自经验",
+      "grammar": "These predictions 指上一句。that come from experience 定语从句修饰 expectations。rely on 表示依赖。",
+      "listening": "抓 rely on expectations，再用 that come from experience 解释来源。"
+    },
+    {
+      "index": 40,
+      "start": 388.28,
+      "end": 397.16,
+      "text": "Research shows that we're all born liking sweet things and desire to eat them, but we aren't born knowing what the sweet things we crave look like.",
+      "zh": "研究表明，我们生来就喜欢甜食并想吃甜食，但我们并非天生就知道自己渴望的甜食长什么样。",
+      "phrase": "be born liking",
+      "meaning": "天生就喜欢",
+      "grammar": "Research shows 后接宾语从句。all born liking... and desire... 并列。but 转折后否定 aren't born knowing。what the sweet things we crave look like 是 knowing 的宾语从句。",
+      "listening": "先听 born liking sweet things，再听 but 后 aren't born knowing，注意对比天生喜欢与后天认知。"
+    },
+    {
+      "index": 41,
+      "start": 397.54,
+      "end": 399.54,
+      "text": "So we need to learn this over time.",
+      "zh": "所以我们需要随着时间慢慢学习。",
+      "phrase": "over time",
+      "meaning": "随着时间的推移",
+      "grammar": "So 引出结论。this 指上一句 knowing what sweet things look like。",
+      "listening": "听 So we need to learn this over time，确认后天学习。"
+    },
+    {
+      "index": 42,
+      "start": 400.72,
+      "end": 403.32,
+      "text": "The brain gets information from the environment.",
+      "zh": "大脑从环境中获取信息。",
+      "phrase": "gets information from",
+      "meaning": "从……获取信息",
+      "grammar": "一般现在时说明事实。from the environment 说明来源。",
+      "listening": "抓 The brain gets information，from the environment 说明信息来源。"
+    },
+    {
+      "index": 43,
+      "start": 403.8,
+      "end": 410.12,
+      "text": "And we learn, for example, that fruits go from green and sour to red and ripe and sweet.",
+      "zh": "例如，我们学到水果从青涩酸味变成红熟甜味。",
+      "phrase": "go from... to...",
+      "meaning": "从……变成……",
+      "grammar": "we learn 后接 that 从句。for example 是插入语。go from green and sour to red and ripe and sweet 表示变化过程。",
+      "listening": "听 for example 后 that 从句，抓 green and sour 到 red and ripe and sweet。"
+    },
+    {
+      "index": 44,
+      "start": 411.16,
+      "end": 421.98,
+      "text": "Thus, if we see a green berry, we equate its color with a sour taste, and just looking at a red fruit will activate our expectations that it will taste sweet and delicious.",
+      "zh": "因此，如果我们看到绿色浆果，就会把它的颜色等同于酸味；而仅仅看到红色水果，就会激活我们对其甜美好吃的预期。",
+      "phrase": "equate... with...",
+      "meaning": "把……等同于……",
+      "grammar": "Thus 引出结论。if 条件句说明 green berry 与 sour taste 的关联。and 连接并列分句，looking... activate...，expectations 后的 that 从句说明预期内容。",
+      "listening": "抓 green berry 对应 sour taste；后半句 red fruit 后 activate expectations，内容为 sweet and delicious。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 19,
+      "prompt": "What does the speaker say about our eyes?",
+      "answer": "A",
+      "listen": "从食品颜色的商业用途转到吃东西时，听讲者如何比较眼睛和舌头。",
+      "evidence": [
+        26
+      ],
+      "clip": [
+        292.75,
+        301.86
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "They might be the most important part of our eating experience.",
+          "zh": "眼睛可能是我们进食体验中最重要的一环。",
+          "reason": "原句 our eyes really might be the most important part of the eating experience 与 A 同义，只是把 our eyes 换成 They，保留了 might 的不确定语气。",
+          "tag": "原词复现",
+          "refs": [
+            26
+          ]
+        },
+        {
+          "key": "B",
+          "text": "They can activate our brain functions in a most direct fashion.",
+          "zh": "眼睛能以最直接的方式激活大脑功能。",
+          "reason": "后文说许多脑功能专门处理视觉，但没有说眼睛以最直接的方式激活大脑，most direct fashion 属于夸大。",
+          "tag": "程度夸大",
+          "refs": [
+            27
+          ]
+        },
+        {
+          "key": "C",
+          "text": "They can be viewed as the windows to our soul.",
+          "zh": "眼睛可以被视为心灵之窗。",
+          "reason": "讲座讨论的是眼睛在进食中的作用，没有提到心灵之窗这一比喻。",
+          "tag": "无中生有",
+          "refs": []
+        },
+        {
+          "key": "D",
+          "text": "They could mislead us in more ways than one.",
+          "zh": "眼睛会从多方面误导我们。",
+          "reason": "实验中有被颜色误导的情况，但讲者并未把眼睛概括为会在多个方面误导人。",
+          "tag": "过度推断",
+          "refs": [
+            31,
+            32
+          ]
+        }
+      ],
+      "promptZh": "讲者是如何谈论眼睛的？",
+      "marks": [
+        {
+          "index": 26,
+          "role": "answer",
+          "option": "A",
+          "quote": "our eyes really might be the most important part of the eating experience",
+          "reason": "直接说明眼睛在进食体验中的重要性，might 保留可能性。"
+        },
+        {
+          "index": 27,
+          "role": "trap",
+          "option": "B",
+          "quote": "A great number of our brain functions are dedicated to processing vision",
+          "reason": "这里说大量脑功能处理视觉，并未说眼睛以最直接方式激活大脑。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问讲者如何说眼睛。听到 For all the talk of the tongue 是让步，不要停在舌头。重点听 our eyes 后的 really might be the most important part of the eating experience。might 保留可能性，所以选 A。后面虽然提到视觉处理占大脑功能很多，但没有说眼睛直接激活大脑；别被 B 干扰。",
+          "refs": [
+            26,
+            27
+          ]
+        }
+      ],
+      "strategy": "题干问讲者关于眼睛的直接论述。先用 tongue 和 eyes 的对比定位，再听 might be the most important。后文的视觉与味觉功能占比是补充解释，不是本题直接答案。",
+      "pairs": [
+        {
+          "index": 26,
+          "phrase": "our eyes really might be the most important part of the eating experience",
+          "equivalent": "They might be the most important part of our eating experience",
+          "note": "our eyes 对应 They，the eating experience 改写为 our eating experience。"
+        }
+      ]
+    },
+    {
+      "number": 20,
+      "prompt": "What does color actually do according to this lecture?",
+      "answer": "D",
+      "listen": "留意颜色牵涉的两条线，一条是商业价格，一条是尝起来什么味道。",
+      "evidence": [
+        27
+      ],
+      "clip": [
+        294.84,
+        316.5
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "It attracts food companies' growing attention.",
+          "zh": "颜色越来越吸引食品公司关注。",
+          "reason": "食品公司确实重视颜色，但原文没有交代关注度逐年提高，growing attention 是外加信息。",
+          "tag": "无中生有",
+          "refs": [
+            21
+          ]
+        },
+        {
+          "key": "B",
+          "text": "It adversely impacts one's eating experience.",
+          "zh": "颜色对进食体验产生不利影响。",
+          "reason": "颜色会改变味觉，但讲者没有说这种改变是有害的，adversely 属于过度推断。",
+          "tag": "过度推断",
+          "refs": [
+            27
+          ]
+        },
+        {
+          "key": "C",
+          "text": "It invariably determines how food sells.",
+          "zh": "颜色总能决定食品的销售情况。",
+          "reason": "原文只说 better color gives better prices，没有说颜色始终决定销量，invariably 把话说得太绝对。",
+          "tag": "绝对化",
+          "refs": [
+            21
+          ]
+        },
+        {
+          "key": "D",
+          "text": "It changes the way people taste food.",
+          "zh": "颜色改变了人们品尝食物的方式。",
+          "reason": "结论 the result is that color actually changes how we taste food 与 D 同义改写，people 对应 we，the way 对应 how。",
+          "tag": "同义改写",
+          "refs": [
+            27
+          ]
+        }
+      ],
+      "promptZh": "根据讲座，颜色实际上会做什么？",
+      "marks": [
+        {
+          "index": 27,
+          "role": "answer",
+          "option": "D",
+          "quote": "color actually changes how we taste food",
+          "reason": "直接对应颜色改变尝味方式，是答案来源。"
+        },
+        {
+          "index": 21,
+          "role": "trap",
+          "option": "A",
+          "quote": "Food companies know that better color gives better prices",
+          "reason": "这里说公司知道颜色影响价格，并未说关注度逐年提高。"
+        },
+        {
+          "index": 21,
+          "role": "trap",
+          "option": "C",
+          "quote": "attractive in color to bolster earnings",
+          "reason": "这里说通过颜色提升盈利，未说颜色总能决定销售。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问颜色实际上做什么。先听到 better color gives better prices，说的是商业价值，A、C 都从这里做干扰，但一个加了 growing attention，一个用了绝对化的 invariably。真正要抓的是 the result is that 后面的 color actually changes how we taste food，所以选 D。B 的 adversely 原文没有依据。",
+          "refs": [
+            21,
+            27
+          ]
+        }
+      ],
+      "strategy": "题干问颜色实际作用，需区分商业价格和味觉体验两条线。先抓住 better color gives better prices 的商业线索，再沿 the result is that 定位真正的答案。D 是 how we taste food 的同义改写。",
+      "pairs": [
+        {
+          "index": 27,
+          "phrase": "color actually changes how we taste food",
+          "equivalent": "It changes the way people taste food",
+          "note": "color 对应 It，changes how we taste food 改写为 changes the way people taste food。"
+        }
+      ]
+    },
+    {
+      "number": 21,
+      "prompt": "What does the brain use color to do?",
+      "answer": "B",
+      "listen": "实验结束后听解释，特别留意颜色是提供预期，还是保证辨认出真实口味。",
+      "evidence": [
+        38
+      ],
+      "clip": [
+        374.79,
+        382.08
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Enhance the taste.",
+          "zh": "增强味道。",
+          "reason": "颜色通过形成预期来影响味觉，但原文没有说颜色一定能增强食物味道。",
+          "tag": "过度推断",
+          "refs": [
+            37,
+            38
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Make predictions.",
+          "zh": "做出预测。",
+          "reason": "The brain makes predictions using color 直接说明大脑用颜色做预测，后面绿色酸、红色甜的联想是具体例子。",
+          "tag": "原词复现",
+          "refs": [
+            38,
+            43,
+            44
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Identify distinct flavors.",
+          "zh": "分辨不同口味。",
+          "reason": "实验里有人把酸橙味认作橙子味，说明颜色可能让人误判，它不是可靠分辨真实口味的手段。",
+          "tag": "功能偷换",
+          "refs": [
+            29,
+            31,
+            32
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Enrich the eating experience.",
+          "zh": "丰富进食体验。",
+          "reason": "原文说眼睛是进食体验的重要部分，但这里问的是大脑利用颜色做什么，丰富体验太笼统。",
+          "tag": "概念笼统",
+          "refs": [
+            26,
+            38
+          ]
+        }
+      ],
+      "promptZh": "大脑用颜色来做什么？",
+      "marks": [
+        {
+          "index": 38,
+          "role": "answer",
+          "option": "B",
+          "quote": "The brain makes predictions using color",
+          "reason": "直接对应大脑用颜色做预测。"
+        },
+        {
+          "index": 37,
+          "role": "trap",
+          "option": "A",
+          "quote": "the effect of color on expectation",
+          "reason": "颜色通过预期起作用，并非增强味道。"
+        },
+        {
+          "index": 32,
+          "role": "trap",
+          "option": "C",
+          "quote": "nearly half of respondents identified the flavor of the beverage as orange",
+          "reason": "实验显示颜色让受访者认错，说明它不是可靠分辨真实口味。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问大脑用颜色做什么。听到 The brain makes predictions using color 就是直接答案，选 B。前面实验里有人把酸橙味认作橙子味，C 的 identify distinct flavors 看似相关，但颜色只是提供预期，不是保证分辨真实口味。后面 green berry 和 red fruit 的例子继续说明这种预测来自经验。",
+          "refs": [
+            29,
+            31,
+            32,
+            38,
+            43,
+            44
+          ]
+        }
+      ],
+      "strategy": "题干问大脑用颜色做什么，核心是找 makes predictions using color。实验中的误认是干扰，不能把颜色等同于辨认口味。后面红色甜、绿色酸的例子进一步支持预测这一功能。",
+      "pairs": [
+        {
+          "index": 38,
+          "phrase": "The brain makes predictions using color",
+          "equivalent": "Make predictions.",
+          "note": "题干问大脑用颜色做什么，正确选项直接保留 make predictions。"
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "这篇讲座从食品产业讲起，说颜色就是金钱，企业靠颜色提升利润。随后转向科学解释：眼睛在进食体验中可能最重要，大量脑功能处理视觉，只有少量用于味觉，所以颜色会改变我们尝到的味道。20世纪80年代的实验显示，看不到颜色时只有五分之一能认出橙子味，看到橙色后全部认对，酸橙味染成橙色时近一半也会误认。结尾解释机制：大脑用颜色做预测，预测来自经验。我们生来喜欢甜味，但不知道甜食长什么样，通过经验学会红色代表熟甜、绿色代表酸。",
+      "refs": [
+        20,
+        21,
+        26,
+        27,
+        29,
+        30,
+        31,
+        32,
+        38,
+        40,
+        43,
+        44
+      ]
+    }
+  ]
+}

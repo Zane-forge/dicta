@@ -11,6 +11,7 @@
     "dev:server": "node --watch server/index.ts",
     "prepare:content": "python3 scripts/build_content/download.py --tests 1,2,3,4 && python3 scripts/build_content/build.py",
     "prepare:cet": "python3 scripts/build_cet/build_cet.py",
+    "publish:cet-reviews": "node scripts/publish_cet_reviews.mjs",
     "prebuild": "node scripts/verify_assets.mjs",
     "build": "tsc -b && vite build",
     "build:server": "node scripts/build_server.mjs",

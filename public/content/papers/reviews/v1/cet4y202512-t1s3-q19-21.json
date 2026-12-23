@@ -1,0 +1,461 @@
+{
+  "edition": "2025 年 12 月四级 · 第 1 套",
+  "sectionName": "Section C · Passage 2",
+  "titleEn": "Flexible Seating in a Year 6 Classroom",
+  "titleZh": "六年级教室里的灵活座位",
+  "summary": "校长问如何让学生更投入学习，教师建议灵活座位。学校撤掉大部分传统桌椅，引入落地桌、沙发、豆袋椅等多种选择。实践后学生参与度提高，纪律处分减少，各方受益。",
+  "structure": [
+    {
+      "label": "引入与原有教室",
+      "detail": "校长提问和教室排排坐布局",
+      "start": 13,
+      "end": 15
+    },
+    {
+      "label": "灵活座位的理念与实践",
+      "detail": "从定义到学校采用多种座位",
+      "start": 16,
+      "end": 19
+    },
+    {
+      "label": "传统座位背后的考虑",
+      "detail": "排排坐的传统目的与教师沿用原因",
+      "start": 20,
+      "end": 21
+    },
+    {
+      "label": "新选择与成效",
+      "detail": "现在可选座位以及带来的结果",
+      "start": 22,
+      "end": 24
+    }
+  ],
+  "difficulty": "灵活座位相关术语集中，如 movable furniture、student-focused、on-task behavior、disciplinary actions 等。注意区分传统排排坐和灵活座位的不同目的：前者为了控制，后者为了参与。三题分别就校长提问初衷、学校具体操作和最终成效设问，听时把原因、行动和结果分开。",
+  "id": "cet4y202512-t1s3-q19-21",
+  "groupId": "cet4y202512-t1-p3-q16-25",
+  "section": "t1s3",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/cet4-2025-12-1.json",
+  "title": "Passage 2 · Questions 19–21",
+  "audio": "cet4y202512/audio/cet4y202512-t1-p3.mp3",
+  "passageAudio": {
+    "start": 171.28,
+    "end": 351.91
+  },
+  "sentences": [
+    {
+      "index": 13,
+      "start": 172.89,
+      "end": 180.69,
+      "text": "When planning for this year, our principal asked what needed to change to engage students more in their learning.",
+      "zh": "今年做规划时，校长问需要做出什么改变，才能让学生更投入学习。",
+      "phrase": "engage ... in",
+      "meaning": "让学生参与或投入学习",
+      "grammar": "When planning 省略了主语，逻辑主语是 our principal。asked 后接 what 引导的宾语从句，to engage 表示目的。",
+      "listening": "先听 principal asked，再留意 what needed to change；句末 to engage 说明目的。"
+    },
+    {
+      "index": 14,
+      "start": 180.91,
+      "end": 187.85,
+      "text": "I responded in a whisper \"flexible seating\", thinking about our then-current classroom.",
+      "zh": "我小声回答“灵活座位”，当时想到的是我们现有的教室。",
+      "phrase": "in a whisper",
+      "meaning": "低声地",
+      "grammar": "responded 后接方式状语，引号内是回答内容；thinking about 是现在分词作伴随状语。",
+      "listening": "先抓住 I responded，注意 whisper 后面引号里的 “flexible seating” 是具体答案。"
+    },
+    {
+      "index": 15,
+      "start": 189.05,
+      "end": 195.61,
+      "text": "It had rows of desks with blue chairs and nameplates reminding each student where they should be sitting.",
+      "zh": "教室里摆着一排排课桌，配蓝色椅子和姓名牌，提醒每个学生该坐哪里。",
+      "phrase": "rows of",
+      "meaning": "一排排的",
+      "grammar": "It 指教室；reminding 修饰 nameplates，说明姓名牌的作用；where 引导宾语从句。",
+      "listening": "先抓住 rows of desks，再听 with blue chairs and nameplates，最后 where they should be sitting 是固定座位的标志。"
+    },
+    {
+      "index": 16,
+      "start": 196.79,
+      "end": 207.53,
+      "text": "This began a journey to transform our practice and challenge the ways of learning for a group of Year 6 students used to sitting in desks and rows for years.",
+      "zh": "这开启了一段变革之旅：我们要转变教学实践，挑战一群习惯了多年排排坐的六年级学生的学习方式。",
+      "phrase": "used to",
+      "meaning": "习惯于",
+      "grammar": "This 指上文的建议；to transform 和 challenge 并列作目的；used to sitting 中 used to 后接动名词。",
+      "listening": "听到 This began a journey，跟住 to transform 和 challenge；后面 used to sitting 说明学生原本的习惯。"
+    },
+    {
+      "index": 17,
+      "start": 208.55,
+      "end": 215.55,
+      "text": "Flexible seating has been defined as movable furniture to create an engaging learning environment.",
+      "zh": "灵活座位被定义为可移动的家具，用来营造能吸引学生参与的学习环境。",
+      "phrase": "be defined as",
+      "meaning": "被定义为",
+      "grammar": "句子是现在完成时被动语态；to create 表目的。",
+      "listening": "抓住 defined as，后面 movable furniture 和 engaging learning environment 是理解定义的关键。"
+    },
+    {
+      "index": 18,
+      "start": 216.93,
+      "end": 222.13,
+      "text": "It is a shift in practice from being teacher-focused to student-focused learning.",
+      "zh": "这是教学实践上的一次转变，从以教师为中心转向以学生为中心。",
+      "phrase": "shift ... from ... to ...",
+      "meaning": "从……转向……",
+      "grammar": "It 指灵活座位；shift 后接 from...to... 结构表明转变方向。",
+      "listening": "听到 It is a shift，注意 from 和 to 后面分别接 teacher-focused 和 student-focused。"
+    },
+    {
+      "index": 19,
+      "start": 223.49,
+      "end": 234.07,
+      "text": "For us, flexible seating has meant removing most of the traditional chairs and desks and introducing a variety of different seating options to promote student engagement.",
+      "zh": "对我们来说，灵活座位意味着撤掉大部分传统桌椅，引入多种不同的座位选择，以提升学生的参与度。",
+      "phrase": "a variety of",
+      "meaning": "各种各样的",
+      "grammar": "has meant 后接两个并列动名词短语 removing 和 introducing；to promote 表目的。",
+      "listening": "先听 For us，说明后面是本校做法；跟住 removing 和 introducing 两个动作。"
+    },
+    {
+      "index": 20,
+      "start": 234.77,
+      "end": 245.73,
+      "text": "The use of rows and their minimal adaptations to \"U\" shape were traditionally intended to maximize on-task behavior and reduce distraction from the teacher.",
+      "zh": "使用排排坐，以及稍加调整形成的“U”形座位，传统上是为了让学生最大限度保持专注，减少教师的干扰。",
+      "phrase": "be intended to",
+      "meaning": "意在，目的是",
+      "grammar": "主语是 The use... and their minimal adaptations...；were intended to 后接两个并列目的。",
+      "listening": "注意主语较长，听到 were intended to 后跟住 maximize 和 reduce，弄清传统座位的目的。"
+    },
+    {
+      "index": 21,
+      "start": 247.29,
+      "end": 256.17,
+      "text": "Teachers tend to still use this format because of either the need to control students or the belief that the teacher is the most important person in the room.",
+      "zh": "老师们往往仍沿用这种形式，要么是因为觉得需要控制学生，要么是认为教师才是教室里最重要的人。",
+      "phrase": "tend to",
+      "meaning": "往往，倾向于",
+      "grammar": "because of 后接两个名词短语，由 either...or... 连接；belief 后接 that 同位语从句。",
+      "listening": "听到 Teachers tend to，注意 because of；后面 either...or... 给出两个原因。"
+    },
+    {
+      "index": 22,
+      "start": 256.97,
+      "end": 268.17,
+      "text": "Now our students have a range of different seating options, including a floor desk, couches, stools, bean bags, and the traditional desk-and-chair.",
+      "zh": "现在，学生们有了多种座位选择，包括落地桌、沙发、凳子、豆袋椅，以及传统的桌椅。",
+      "phrase": "a range of",
+      "meaning": "一系列，各种各样的",
+      "grammar": "including 后接并列名词作列举；the traditional desk-and-chair 连字符表示套餐组合。",
+      "listening": "先听 Now our students have，再留意 including 后列举的具体选项。"
+    },
+    {
+      "index": 23,
+      "start": 269.55,
+      "end": 281.83,
+      "text": "From our experience so far, flexible seating enhances student ownership of space and engagement in learning, while reducing rates of student disengagement and disciplinary actions.",
+      "zh": "从目前经验看，灵活座位增强了学生对空间的主人翁意识和学习参与度，同时降低了学生不投入行为和纪律处分的发生率。",
+      "phrase": "ownership of",
+      "meaning": "对……的主人翁感",
+      "grammar": "主语 flexible seating；enhances 和 reducing 并列，while 表示对比或同时。",
+      "listening": "前后对比，先听 enhances，再听 while 后面 reducing；注意 disengagement 和 disciplinary actions 是减少的对象。"
+    },
+    {
+      "index": 24,
+      "start": 282.59,
+      "end": 284.19,
+      "text": "It is a win for all concerned.",
+      "zh": "这对所有相关方来说都是件好事。",
+      "phrase": "all concerned",
+      "meaning": "所有相关的人",
+      "grammar": "It 指上文提到的灵活座位带来的变化；for all concerned 表示受益对象。",
+      "listening": "听到 a win for 后留意 all concerned，这句话是总结。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 19,
+      "prompt": "Why did the school principal ask what needed to change?",
+      "answer": "B",
+      "listen": "校长先说了一个目的，教师才给出办法；先抓目的，后听建议。",
+      "evidence": [
+        13
+      ],
+      "clip": [
+        172.82,
+        180.79
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "To respond actively to students' requests.",
+          "zh": "积极回应学生的要求。",
+          "reason": "故事由校长提问开始，未提有学生先提出请求。",
+          "tag": "无中生有",
+          "refs": []
+        },
+        {
+          "key": "B",
+          "text": "To engage students more in their learning.",
+          "zh": "让学生更多地参与到学习中。",
+          "reason": "校长询问该做何改变，目的是让学生更投入学习，目的从句直接给出了答案。",
+          "tag": "原文概括",
+          "refs": [
+            13
+          ]
+        },
+        {
+          "key": "C",
+          "text": "To enable teachers to interact more with their students.",
+          "zh": "使教师能够更多地与学生互动。",
+          "reason": "题目着眼于学生的学习投入，选项改成了师生互动次数。",
+          "tag": "主体偷换",
+          "refs": [
+            13
+          ]
+        },
+        {
+          "key": "D",
+          "text": "To allow students more freedom in their academic work.",
+          "zh": "让学生在学业上拥有更多自由。",
+          "reason": "灵活选座是后来采用的具体办法，校长开头问的是提升参与度。",
+          "tag": "过度推断",
+          "refs": [
+            13
+          ]
+        }
+      ],
+      "promptZh": "为什么校长会问需要做出什么改变？",
+      "marks": [
+        {
+          "index": 13,
+          "role": "answer",
+          "option": "B",
+          "quote": "to engage students more in their learning",
+          "reason": "目的状语直接对应选项 B。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问校长为什么会问需要改变什么。故事一开始就说 planning for this year 时，principal asked what needed to change，接着听到 to 引出的目的 engage students more in their learning，这就是 B 的直接同义。注意后面出现 flexible seating，那是教师回答的具体措施，不是校长提问的初衷。",
+          "refs": [
+            13
+          ]
+        }
+      ],
+      "strategy": "题干问校长的动机。开头 When planning for this year 定位背景，principal asked 后接 what needed to change，目的由 to engage students more in their learning 表明。不要被后面 flexible seating 的解决方案带偏。",
+      "pairs": [
+        {
+          "phrase": "to engage students more in their learning",
+          "equivalent": "To engage students more in their learning",
+          "note": "目的状语原词复现，选项首字母大写。",
+          "index": 13
+        }
+      ]
+    },
+    {
+      "number": 20,
+      "prompt": "What has flexible seating meant at the speaker's school?",
+      "answer": "C",
+      "listen": "听到“在我们学校”后，留意旧桌椅怎么处理、学生有哪些新选择。",
+      "evidence": [
+        19
+      ],
+      "clip": [
+        216.86,
+        234.17
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Using new furniture to create a comfortable environment.",
+          "zh": "使用新家具营造舒适的环境。",
+          "reason": "原文强调可选不同座位以提升参与度，选项改成以舒适为目标。",
+          "tag": "目的混淆",
+          "refs": [
+            17,
+            19
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Shifting from traditional teaching to task-based learning.",
+          "zh": "从传统教学转向基于任务的学习。",
+          "reason": "文中谈到转向以学生为中心，未提任务式教学。",
+          "tag": "概念混淆",
+          "refs": [
+            18
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Adopting a variety of different seating options.",
+          "zh": "采用多种不同的座位选择。",
+          "reason": "学校撤掉大部分传统桌椅，添了沙发、凳子等多种座位供学生选，这就是当地的实际做法。",
+          "tag": "原文概括",
+          "refs": [
+            19
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Rearranging most traditional chairs and desks.",
+          "zh": "重新摆放大部分传统的椅子和课桌。",
+          "reason": "大部分传统桌椅被撤掉，只说重新摆放遗漏了核心变化。",
+          "tag": "动作混淆",
+          "refs": [
+            19
+          ]
+        }
+      ],
+      "promptZh": "灵活座位在讲者的学校具体意味着什么？",
+      "marks": [
+        {
+          "index": 19,
+          "role": "answer",
+          "option": "C",
+          "quote": "introducing a variety of different seating options",
+          "reason": "引入多种座位选择，直接对应选项 C。"
+        },
+        {
+          "index": 19,
+          "role": "trap",
+          "option": "D",
+          "quote": "removing most of the traditional chairs and desks",
+          "reason": "原文是 removing，D 却改成 rearranging。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干锁定讲者学校的实际做法。听到 For us, flexible seating has meant 后，重点抓后面的两个并列动作：先 removing most of the traditional chairs and desks，再 introducing a variety of different seating options。后者直接对应选项 C。D 把 removing 换成 rearranging，意思被偷换；A 则把 engaging 换成 comfortable。",
+          "refs": [
+            19
+          ]
+        }
+      ],
+      "strategy": "题干锁定学校做法。For us 是定位信号，has meant 后的两个动作 removing 和 introducing 说明变化。正确项对应 introducing a variety of different seating options，D 将 removing 偷换为 rearranging。",
+      "pairs": [
+        {
+          "phrase": "introducing a variety of different seating options",
+          "equivalent": "a variety of different seating options",
+          "note": "原文 introducing 对应选项 Adopting。",
+          "index": 19
+        }
+      ]
+    },
+    {
+      "number": 21,
+      "prompt": "What has flexible seating brought about at the speaker's school?",
+      "answer": "A",
+      "listen": "听完参与度和纪律的几个变化，再抓讲者最后怎样概括整体结果。",
+      "evidence": [
+        24
+      ],
+      "clip": [
+        256.9,
+        284.29
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "A win for all people involved.",
+          "zh": "对所有相关人员都有益。",
+          "reason": "学生对学习空间更有主人翁意识，参与度提高，纪律处分减少，讲者据此总结各方都受益。",
+          "tag": "原文概括",
+          "refs": [
+            23,
+            24
+          ]
+        },
+        {
+          "key": "B",
+          "text": "A strengthened effect of its discipline.",
+          "zh": "加强了纪律效果。",
+          "reason": "处分减少是一个观察结果，原文没有说靠加强纪律取得效果。",
+          "tag": "反向干扰",
+          "refs": [
+            23
+          ]
+        },
+        {
+          "key": "C",
+          "text": "A harmonious relationship among its students.",
+          "zh": "学生之间关系和谐。",
+          "reason": "这里没有报告同学之间关系的变化。",
+          "tag": "无中生有",
+          "refs": []
+        },
+        {
+          "key": "D",
+          "text": "A change to teachers' opinion of their students.",
+          "zh": "改变了教师对学生的看法。",
+          "reason": "原文报告学生行为和投入程度，未提教师改变对学生的看法。",
+          "tag": "概念混淆",
+          "refs": [
+            21
+          ]
+        }
+      ],
+      "promptZh": "灵活座位在讲者的学校带来了什么？",
+      "marks": [
+        {
+          "index": 24,
+          "role": "answer",
+          "option": "A",
+          "quote": "a win for all concerned",
+          "reason": "总结性表达，对应选项 A 的所有人受益。"
+        },
+        {
+          "index": 23,
+          "role": "trap",
+          "option": "B",
+          "quote": "reducing rates of student disengagement and disciplinary actions",
+          "reason": "原文是处分减少，B 却说加强纪律效果。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问结果。听到 From our experience so far 时，知道要进入成效部分。先听到 enhances student ownership of space and engagement，以及 while reducing ... disciplinary actions，都是具体改变；但题目问带来的整体结果，最后一句 It is a win for all concerned 总结对应 A。B 借 disciplinary actions 干扰，但原文是减少处分，选项却说加强纪律效果。",
+          "refs": [
+            23,
+            24
+          ]
+        }
+      ],
+      "strategy": "题干问结果。先听到 From our experience so far，接着列举具体成效，最后一句 It is a win for all concerned 是总结，对应 A。B 利用 disciplinary actions 反向干扰。",
+      "pairs": [
+        {
+          "phrase": "a win for all concerned",
+          "equivalent": "A win for all people involved",
+          "note": "总结句原词概括，concerned 替换为 involved。",
+          "index": 24
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "这篇短文讲一所学校引入灵活座位的经历。校长在规划时问怎样让学生更投入学习，讲者就建议灵活座位。文章先描述原来教室里一排排桌椅和姓名牌，再解释灵活座位意味着把课堂从以教师为中心转向以学生为中心。学校撤掉大部分传统桌椅，提供落地桌、沙发、豆袋椅等多种选择。传统排排坐原本是为了维持专注和减少干扰，但很多老师因控制欲望或自我中心而沿用。学校实践后发现，学生更喜欢自己的学习空间，参与度提高，违纪处分减少，最后总结这对所有人都有好处。",
+      "refs": [
+        13,
+        14,
+        15,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ]
+    }
+  ]
+}

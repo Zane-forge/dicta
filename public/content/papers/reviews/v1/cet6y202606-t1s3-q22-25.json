@@ -1,0 +1,629 @@
+{
+  "edition": "2026 年 6 月六级 · 第 1 套",
+  "sectionName": "Section C · Recording 3",
+  "titleEn": "Monitoring Drivers to Make Autonomous Driving Safer",
+  "titleZh": "监测驾驶员状态的自动驾驶系统",
+  "summary": "瑞典研究团队正在开发基于传感器的自动驾驶系统，监测驾驶员分心、焦虑或疲劳，并在必要时接管控制权。数据显示瑞典和英国道路安全领先，但事故数量趋稳，疲劳驾驶仍是欧盟事故重要原因。尽管多数专家对长期效果乐观，公众仍因近期事故对自动驾驶更加担心。",
+  "structure": [
+    {
+      "label": "研发背景与系统功能",
+      "detail": "自动驾驶汽车可在疲劳或争执时接管",
+      "start": 39,
+      "end": 41
+    },
+    {
+      "label": "测量与安全目标",
+      "detail": "传感器监测状态，确保人车交接安全",
+      "start": 42,
+      "end": 43
+    },
+    {
+      "label": "道路安全与疲劳风险",
+      "detail": "瑞典、英国事故数据及疲劳事故比例",
+      "start": 44,
+      "end": 47
+    },
+    {
+      "label": "技术争论与公众态度",
+      "detail": "Level 3 安全性讨论和司机信任下降",
+      "start": 48,
+      "end": 51
+    }
+  ],
+  "difficulty": "材料涉及自动驾驶等级和多个数据来源，容易把研究动作、项目目标和公众态度变化原因混淆。注意抓 the aim was to、responsible for 和 With an increase in 等定位表达，区分监测、接管和归因。",
+  "id": "cet6y202606-t1s3-q22-25",
+  "groupId": "cet6y202606-t1-p3-q16-25",
+  "section": "t1s3",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/2026-06-1.json",
+  "title": "Recording 3 · Questions 22–25",
+  "audio": "cet6y202606/audio/cet6y202606-t1-p3.mp3",
+  "passageAudio": {
+    "start": 458.3,
+    "end": 670.01
+  },
+  "sentences": [
+    {
+      "index": 39,
+      "start": 460.31,
+      "end": 467.49,
+      "text": "Autonomous cars that can take over from drivers if they are tired or caught in the heat of an argument are being developed in Sweden.",
+      "zh": "瑞典正在研发一种自动驾驶汽车，当驾驶员感到疲劳或陷入激烈争吵时，它能接管驾驶。",
+      "phrase": "take over from",
+      "meaning": "接管，代替",
+      "grammar": "that can take over from drivers... 是修饰 autonomous cars 的定语从句；if they are tired or caught... 是条件状语，they 指 drivers。",
+      "listening": "先听 autonomous cars，再听 take over from drivers 和 if 后的两种状态。"
+    },
+    {
+      "index": 40,
+      "start": 468.55,
+      "end": 482.35,
+      "text": "Researchers working as part of the European Union's €77 billion research program are developing sensor-based systems that monitor whether a driver is distracted, anxious or tired.",
+      "zh": "作为欧盟770亿欧元研究项目的一部分，研究人员正在开发基于传感器的系统，以监测驾驶员是否分心、焦虑或疲劳。",
+      "phrase": "sensor-based systems",
+      "meaning": "基于传感器的系统",
+      "grammar": "Researchers... are developing... 是句子主干；working as part of... 是现在分词短语说明身份；that monitor... 修饰 systems。",
+      "listening": "先抓 are developing 后面的 sensor-based systems，再用 monitor whether 确认监测哪几种状态。"
+    },
+    {
+      "index": 41,
+      "start": 483.07,
+      "end": 490.79,
+      "text": "If a driver is not in a fit state to be on the road, the car automatically takes control of the wheel to prevent accidents.",
+      "zh": "如果驾驶员状态不适合开车，汽车会自动接管方向盘以防止事故发生。",
+      "phrase": "in a fit state",
+      "meaning": "处于适合的状态",
+      "grammar": "If 引导条件句；takes control of the wheel 表示接管方向盘；to prevent accidents 说明目的。",
+      "listening": "先听 If 后是否适合开车，再听 the car automatically takes control 的动作。"
+    },
+    {
+      "index": 42,
+      "start": 492.85,
+      "end": 509.53,
+      "text": "Doctor Anna Anund from the Swedish National Road and Transport Research Institute, who is leading the project, said a driver's state can be measured using a number of sensors, including heart rate monitors and eye sensors, which track where a driver's gaze is.",
+      "zh": "来自瑞典国家道路与交通研究所的项目负责人安娜·阿努德博士说，可以通过多种传感器测量驾驶员状态，包括心率监测器和追踪驾驶员视线的眼睛传感器。",
+      "phrase": "a number of",
+      "meaning": "许多，多种",
+      "grammar": "Anna Anund 和 who is leading the project 是同位语关系；said 后接状态可被测量；including 引出传感器类型；which track... 修饰 eye sensors。",
+      "listening": "听到人名后，抓住 said 后面的 state can be measured；再听 including 后有哪些传感器。"
+    },
+    {
+      "index": 43,
+      "start": 510.11,
+      "end": 528.69,
+      "text": "She said the aim was to really make sure that the transition from the driver to the vehicle is done in a safe way, so we can take into consideration the driver's state, and so we do not give control to a driver who is under pressure of fatigue, stress, anxiety, and so on.",
+      "zh": "她说，目标是真正确保从驾驶员到汽车的控制权交接安全进行，这样既能考虑驾驶员的状况，也不会把控制权交给疲劳、压力或焦虑等状态下的人。",
+      "phrase": "transition from ... to ...",
+      "meaning": "从……到……的交接/过渡",
+      "grammar": "the aim was to make sure that... 是目标从句；so we can... and so we do not... 并列说明两个目的，do not give 是否定。",
+      "listening": "先把 the aim was to 后的 transition 和 safe way 连起来，再听 so 引出的两个理由。"
+    },
+    {
+      "index": 44,
+      "start": 529.77,
+      "end": 537.63,
+      "text": "According to data from the European Commission, Sweden has the safest roads in the EU, with the UK a close second.",
+      "zh": "根据欧盟委员会的数据，瑞典拥有欧盟最安全的道路，英国紧随其后。",
+      "phrase": "a close second",
+      "meaning": "紧随其后的第二名",
+      "grammar": "According to data... 是信息来源；with the UK a close second 是独立主格结构，补充英国排名。",
+      "listening": "先听 Sweden has the safest roads，再用 with the UK 确认英国的相对位置。"
+    },
+    {
+      "index": 45,
+      "start": 538.43,
+      "end": 542.19,
+      "text": "However, the number of road accidents in both has largely levelled out since 2010.",
+      "zh": "然而，自2010年以来，这两个国家的事故数量基本趋于平稳。",
+      "phrase": "levelled out",
+      "meaning": "趋于平稳，不再大幅波动",
+      "grammar": "However 表示转折；in both 指瑞典和英国；has largely levelled out 是现在完成时。",
+      "listening": "听到 However 后先找 in both 指代两国，再抓 levelled out 的时间状语 since 2010。"
+    },
+    {
+      "index": 46,
+      "start": 545.17,
+      "end": 556.17,
+      "text": "Driver fatigue is thought to be responsible for as many as a fifth of road crashes across the EU, although there are certain times of the day when more accidents happen.",
+      "zh": "驾驶员疲劳被认为是欧盟多达五分之一道路交通事故的原因，尽管某些时段会发生更多事故。",
+      "phrase": "be responsible for",
+      "meaning": "是……的原因，应对……负责",
+      "grammar": "Driver fatigue 是主语；is thought to be 表示“被认为”；although 引出让步。",
+      "listening": "先抓 Driver fatigue 和 responsible for，再听 as many as a fifth 表示比例。"
+    },
+    {
+      "index": 47,
+      "start": 556.91,
+      "end": 564.41,
+      "text": "At 6:00 a.m., for example, drivers are said to be 20 times more likely to have an accident than at 10:00 a.m.",
+      "zh": "例如，早上6点，据称驾驶员发生事故的可能性是早上10点的20倍。",
+      "phrase": "be likely to",
+      "meaning": "有可能做某事",
+      "grammar": "At 6:00 a.m. 作时间状语；be said to 表示“据说”；20 times more likely... than... 是倍数比较。",
+      "listening": "先听 6:00 a.m.，再听 20 times more likely 和 than at 10:00 a.m. 的比较。"
+    },
+    {
+      "index": 48,
+      "start": 565.19,
+      "end": 574.65,
+      "text": "While most experts agree driverless technology should help bring down accident numbers in the long term, some have questioned whether it is safe.",
+      "zh": "虽然多数专家认为无人驾驶技术长期来看应能降低事故数量，但也有人质疑其安全性。",
+      "phrase": "in the long term",
+      "meaning": "从长远来看",
+      "grammar": "While 引导让步状语；should help bring down 表示预期；some 省略 experts。",
+      "listening": "先听 While 引出多数专家观点，再听 some have questioned 转折。"
+    },
+    {
+      "index": 49,
+      "start": 576.05,
+      "end": 592.35,
+      "text": "The researchers have said the technology they are developing is seeking to bridge the gap between Level 3 on the autonomy scale, in which drivers have to be ready to take control of the car at any point, and Level 4, in which driving is automated.",
+      "zh": "研究人员表示，他们正在开发的技术试图弥合自动驾驶等级中3级和4级之间的差距：3级要求驾驶员随时准备接管汽车，4级则实现自动驾驶。",
+      "phrase": "bridge the gap",
+      "meaning": "弥合差距",
+      "grammar": "the technology they are developing 是主语；between Level 3... and Level 4... 后接两个定语从句说明区别。",
+      "listening": "先听 Level 3 和 Level 4，再听两个 in which 分别解释不同等级的要求。"
+    },
+    {
+      "index": 50,
+      "start": 594.41,
+      "end": 614.81,
+      "text": "Daniel Ruiz, the chief executive of the UK's connected and autonomous vehicle programme Meridian, said: \"there is a strong debate going on about how it is possible to make a Level 3 car completely safe.\" Despite advances in technology, we still have some way to go in shifting public sentiment.",
+      "zh": "英国互联与自动驾驶汽车项目 Meridian 首席执行官丹尼尔·鲁伊斯说：“关于如何让3级汽车完全安全，正进行激烈争论。”尽管技术取得进步，要改变公众观念仍有很长的路要走。",
+      "phrase": "some way to go",
+      "meaning": "还有一段路要走，仍需努力",
+      "grammar": "said 后是引语；Despite advances 是让步状语；we still have some way to go... 是主句。",
+      "listening": "先抓 there is a strong debate，再听 Despite advances 和 still have some way to go 的转折。"
+    },
+    {
+      "index": 51,
+      "start": 615.51,
+      "end": 624.23,
+      "text": "With an increase in attention-grabbing accidents recently, drivers now view self-driving cars as less safe than they used to.",
+      "zh": "随着近期引人关注的事故增多，如今驾驶员认为自动驾驶汽车不如过去安全。",
+      "phrase": "attention-grabbing",
+      "meaning": "引人关注的",
+      "grammar": "With an increase in... 是表示原因的状语；drivers now view... as less safe than... 是比较结构。",
+      "listening": "先听 With an increase in attention-grabbing accidents，再听 drivers now view... as less safe。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 22,
+      "prompt": "What are researchers doing in Sweden?",
+      "answer": "D",
+      "listen": "听到争论、分心或疲劳时先记它们是研究背景，再听研究人员实际在开发什么。",
+      "evidence": [
+        40
+      ],
+      "clip": [
+        460.24,
+        482.37
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Surveying when drivers are caught in the heat of arguments.",
+          "zh": "调查驾驶员何时陷入激烈争论",
+          "reason": "争执是可能需要接管方向盘的场景，录音没有研究争执发生的时点。",
+          "tag": "偷换概念",
+          "refs": [
+            39
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Designing devices to prevent drivers from being distracted.",
+          "zh": "设计设备防止驾驶员分心",
+          "reason": "系统监测分心状态，必要时接管，未说设备能阻止分心本身。",
+          "tag": "动作偏差",
+          "refs": [
+            40
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Testing models for monitoring drivers easily getting tired.",
+          "zh": "测试监测易疲劳驾驶员的模型",
+          "reason": "原声说开发传感器系统，监测也包括焦虑和分心，范围更广。",
+          "tag": "范围缩小",
+          "refs": [
+            40
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Developing sensor-based systems for autonomous vehicles.",
+          "zh": "开发用于自动驾驶汽车的基于传感器的系统",
+          "reason": "developing 与 sensor-based systems 都是录音中的开发动作和对象。",
+          "tag": "原文概括",
+          "refs": [
+            39,
+            40
+          ]
+        }
+      ],
+      "promptZh": "研究人员在瑞典正在做什么？",
+      "marks": [
+        {
+          "index": 40,
+          "role": "answer",
+          "option": "D",
+          "quote": "developing sensor-based systems",
+          "reason": "研究人员在瑞典的直接工作是开发基于传感器的系统。"
+        },
+        {
+          "index": 39,
+          "role": "trap",
+          "option": "A",
+          "quote": "caught in the heat of an argument",
+          "reason": "争吵激烈是汽车可能接管的场景，不是研究内容。"
+        },
+        {
+          "index": 40,
+          "role": "trap",
+          "option": "B",
+          "quote": "monitor whether a driver is distracted",
+          "reason": "系统只是监测分心，未说防止分心。"
+        },
+        {
+          "index": 40,
+          "role": "support",
+          "option": "C",
+          "quote": "anxious or tired",
+          "reason": "监测范围不限于易疲劳，还包括分心和焦虑。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问研究人员在做什么。新闻开头先说自动驾驶汽车能在司机疲劳或争吵时接管，这只是背景。接着听到 Researchers 和 are developing，后面紧跟 sensor-based systems，就是研究人员的直接工作，对应 D。听到 distracted、anxious or tired 时不要选 B 或 C：系统只是监测状态，不是防止分心，也不是只盯着疲劳。",
+          "refs": [
+            39,
+            40
+          ]
+        }
+      ],
+      "strategy": "题干问研究人员在瑞典做什么。先用 researchers 和 are developing 定位；注意 autonomous cars 和 sensor-based systems 的关系，前者是应用方向，后者是研究人员正在开发的系统。",
+      "pairs": [
+        {
+          "index": 40,
+          "phrase": "developing sensor-based systems",
+          "equivalent": "Developing sensor-based systems",
+          "note": "题干对 researchers 的提问落在这一动作和对象上。"
+        }
+      ]
+    },
+    {
+      "number": 23,
+      "prompt": "What did the researchers' project aim to do according to Dr. Anna Anund?",
+      "answer": "B",
+      "listen": "听传感器做什么，再听项目负责人在 the aim was to 后说用它实现什么目的。",
+      "evidence": [
+        43
+      ],
+      "clip": [
+        492.4,
+        528.71
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Make sure the autonomous vehicle operates in the simplest manner.",
+          "zh": "确保自动驾驶汽车以最简单的方式运行",
+          "reason": "负责人强调安全交接，没有比较操作是否最简单。",
+          "tag": "无中生有",
+          "refs": [
+            43
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Ensure the transition from the driver to the vehicle is safely made.",
+          "zh": "确保从驾驶员到车辆的控制权安全交接",
+          "reason": "驾驶员和车辆的控制权交接要安全，这就是项目负责人说的目标。",
+          "tag": "原文概括",
+          "refs": [
+            43
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Alleviate the driver's pressure as much as possible.",
+          "zh": "尽可能减轻驾驶员的压力",
+          "reason": "压力是判断人是否适合接管的状态之一，团队没说系统能减压。",
+          "tag": "过度推断",
+          "refs": [
+            43
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Record the driver's state as accurately as possible.",
+          "zh": "尽可能精确地记录驾驶员状态",
+          "reason": "测量状态是手段；录音没把尽量提高记录精度设为项目目标。",
+          "tag": "主次颠倒",
+          "refs": [
+            42,
+            43
+          ]
+        }
+      ],
+      "promptZh": "据安娜·阿努德博士所说，研究项目的目标是什么？",
+      "marks": [
+        {
+          "index": 43,
+          "role": "answer",
+          "option": "B",
+          "quote": "make sure that the transition from the driver to the vehicle is done in a safe way",
+          "reason": "直接说明项目目标是安全完成人车交接。"
+        },
+        {
+          "index": 43,
+          "role": "trap",
+          "option": "C",
+          "quote": "under pressure of fatigue, stress, anxiety",
+          "reason": "这些状态是判断是否交回控制权，不是说系统能减轻压力。"
+        },
+        {
+          "index": 43,
+          "role": "trap",
+          "option": "D",
+          "quote": "take into consideration the driver's state",
+          "reason": "是把状态纳入决策，不是以尽量精确记录状态为目标。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问项目目标。先听到 sensors 测量状态，但这是手段；项目负责人接着说 the aim was to，真正目标是 make sure that the transition from the driver to the vehicle is done in a safe way，因此选 B。听到 pressure、fatigue、stress、anxiety 时不要选 C 或 D，那些只是交接时要考虑的状态，项目不是去减轻压力或追求记录精度。",
+          "refs": [
+            42,
+            43
+          ]
+        }
+      ],
+      "strategy": "题干锁定 Dr. Anna Anund 和 aim。先听她说状态能被测量，再听到 the aim was to 后面的 transition 和 safe way，确认目标是安全交接，而不是简化操作或准确记录状态。",
+      "pairs": [
+        {
+          "index": 43,
+          "phrase": "transition from the driver to the vehicle",
+          "equivalent": "the transition from the driver to the vehicle",
+          "note": "交接双方与题干和正确选项一致。"
+        }
+      ]
+    },
+    {
+      "number": 24,
+      "prompt": "What is thought to be responsible for a fifth of road accidents across the European Union?",
+      "answer": "A",
+      "listen": "这一小段有两组数字。听到五分之一和早上几点时，各记它在说明什么。",
+      "evidence": [
+        46
+      ],
+      "clip": [
+        538.32,
+        556.19
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Driver fatigue.",
+          "zh": "驾驶员疲劳",
+          "reason": "原声把欧盟约五分之一的事故归因于驾驶员疲劳。",
+          "tag": "原词复现",
+          "refs": [
+            46
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Dreadful traffic.",
+          "zh": "糟糕的交通",
+          "reason": "文中给了不同国家道路安全和事故趋势，未把这个比例归因于交通拥堵。",
+          "tag": "无中生有",
+          "refs": []
+        },
+        {
+          "key": "C",
+          "text": "Drunk driving.",
+          "zh": "酒后驾车",
+          "reason": "这里没提饮酒。",
+          "tag": "无中生有",
+          "refs": []
+        },
+        {
+          "key": "D",
+          "text": "Driving time.",
+          "zh": "开车时段",
+          "reason": "开车时段对应 6 点与 10 点的事故概率对比，与五分之一是两组数据。",
+          "tag": "信息错位",
+          "refs": [
+            46,
+            47
+          ]
+        }
+      ],
+      "promptZh": "什么被认为是欧盟五分之一道路交通事故的原因？",
+      "marks": [
+        {
+          "index": 46,
+          "role": "answer",
+          "option": "A",
+          "quote": "Driver fatigue",
+          "reason": "直接交代五分之一事故的归因。"
+        },
+        {
+          "index": 46,
+          "role": "trap",
+          "option": "D",
+          "quote": "certain times of the day",
+          "reason": "时段是补充说明，不是五分之一事故的归因。"
+        },
+        {
+          "index": 47,
+          "role": "support",
+          "option": "D",
+          "quote": "20 times more likely to have an accident",
+          "reason": "时段差异是另一组数字，和五分之一无关。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问欧盟五分之一事故归因于什么。听到 Driver fatigue is thought to be responsible for，可以直接对应 A。接着 as many as a fifth 确认比例，后面 although 之后的 certain times of the day 和下一句 6 点事故率是另一组信息，不要因此选 D。",
+          "refs": [
+            46,
+            47
+          ]
+        }
+      ],
+      "strategy": "题干问欧盟五分之一事故的原因。定位 Driver fatigue 和 responsible for，再听 as many as a fifth。后面 although 提及时段，容易与 D 混淆，但时段只是补充说明而非事故原因。",
+      "pairs": [
+        {
+          "index": 46,
+          "phrase": "Driver fatigue",
+          "equivalent": "Driver fatigue.",
+          "note": "归因主体原词复现。"
+        },
+        {
+          "index": 46,
+          "phrase": "a fifth",
+          "equivalent": "a fifth",
+          "note": "比例与题干一致。"
+        }
+      ]
+    },
+    {
+      "number": 25,
+      "prompt": "Why do drivers now view self-driving cars as less safe than they used to?",
+      "answer": "C",
+      "listen": "留意专家争论和司机看法出现在不同句。到段尾时找直接引出司机态度变化的事件。",
+      "evidence": [
+        51
+      ],
+      "clip": [
+        609.4,
+        624.25
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "There has been a strong debate on the feasibility of Level 3 cars.",
+          "zh": "关于三级自动驾驶可行性的争论激烈",
+          "reason": "前面有关于三级车能否完全安全的讨论，司机态度变化另有直接原因。",
+          "tag": "因果错位",
+          "refs": [
+            50
+          ]
+        },
+        {
+          "key": "B",
+          "text": "There have been few remarkable advances in auto technology.",
+          "zh": "汽车技术几乎没有显著进步",
+          "reason": "原声承认技术有进步，despite 引出的是公众仍有顾虑。",
+          "tag": "原文相反",
+          "refs": [
+            50
+          ]
+        },
+        {
+          "key": "C",
+          "text": "There has been a rise in attention-grabbing accidents recently.",
+          "zh": "近期引人关注的事故有所增加",
+          "reason": "with an increase in attention-grabbing accidents recently 直接解释了态度变化。",
+          "tag": "原文概括",
+          "refs": [
+            51
+          ]
+        },
+        {
+          "key": "D",
+          "text": "There have been few feasible ways to shift public sentiment.",
+          "zh": "改变公众看法的可行办法很少",
+          "reason": "还有一段路要走表示观念改变仍需时间，没有对可行方法的数量下判断。",
+          "tag": "过度推断",
+          "refs": [
+            50
+          ]
+        }
+      ],
+      "promptZh": "为什么驾驶员现在认为自动驾驶汽车不如以前安全？",
+      "marks": [
+        {
+          "index": 51,
+          "role": "answer",
+          "option": "C",
+          "quote": "With an increase in attention-grabbing accidents recently",
+          "reason": "直接给出态度变化的原因。"
+        },
+        {
+          "index": 50,
+          "role": "trap",
+          "option": "A",
+          "quote": "a strong debate going on about how it is possible to make a Level 3 car completely safe",
+          "reason": "专家争论是公众态度变化前的背景，不是直接原因。"
+        },
+        {
+          "index": 50,
+          "role": "trap",
+          "option": "B",
+          "quote": "Despite advances in technology",
+          "reason": "技术确实有进步，B却说几乎没进步。"
+        },
+        {
+          "index": 50,
+          "role": "trap",
+          "option": "D",
+          "quote": "some way to go in shifting public sentiment",
+          "reason": "指观念改变还需时间，未评价可行办法多少。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问车主态度变化的原因。听最后一段时，先听到 Level 3 的争论和 Despite advances in technology，这些都不是直接原因；到最后 With an increase in attention-grabbing accidents recently 直接引出 drivers now view self-driving cars as less safe，因此选 C。不要把前面的 debate 或 public sentiment 当成态度变化的原因。",
+          "refs": [
+            50,
+            51
+          ]
+        }
+      ],
+      "strategy": "题干问态度变化的原因。先听专家争论和技术讨论，到结尾找 With an increase in... 后的 attention-grabbing accidents，这是直接原因；despite 后的 public sentiment 只是过渡。",
+      "pairs": [
+        {
+          "index": 51,
+          "phrase": "With an increase in attention-grabbing accidents recently",
+          "equivalent": "There has been a rise in attention-grabbing accidents recently.",
+          "note": "increase 改写为 rise，原因保留。"
+        },
+        {
+          "index": 51,
+          "phrase": "view self-driving cars as less safe",
+          "equivalent": "view self-driving cars as less safe",
+          "note": "题干和原文的司机态度直接对应。"
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "这段录音讲的是瑞典研究团队正在开发一种能根据驾驶员状态自动接管的自动驾驶系统。开头说明当驾驶员疲劳或争吵时会由汽车接管；接着研究人员介绍传感器如何监测分心、焦虑和疲劳，项目目标是人车控制权安全交接。随后材料转向道路安全数据：瑞典和英国道路安全靠前但事故数趋于平稳，欧盟约五分之一事故与疲劳有关，早上六点事故率更高。结尾回到技术争议：专家认为长期看无人驾驶有助于减少事故，但也有人质疑安全性，公众因近期引人关注的事故而更不信任自动驾驶。",
+      "refs": [
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51
+      ]
+    }
+  ]
+}

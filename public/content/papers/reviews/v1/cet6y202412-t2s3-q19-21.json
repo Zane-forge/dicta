@@ -1,0 +1,595 @@
+{
+  "edition": "2024 年 12 月六级 · 第 2 套",
+  "sectionName": "Section C · Recording 2",
+  "titleEn": "Globalization as the Only Way Forward",
+  "titleZh": "全球化是唯一出路",
+  "summary": "罗斯林指出发达经济体许多人误以为世界在变糟，原因在于新闻只报道负面事件。尽管全球化给部分发达国家中产工资带来压力，但它帮助数亿人脱贫，并且是各国共享繁荣的唯一途径。历史上贫困长期普遍，但近年低收入国家增长迅速，全球不平等下降，约一半全球人口已成为中产阶级。",
+  "structure": [
+    {
+      "label": "公众的错误认知",
+      "detail": "发达经济体许多人认为世界在变糟",
+      "start": 25,
+      "end": 25
+    },
+    {
+      "label": "错误认知的原因",
+      "detail": "新闻偏好报道灾难，忽略积极进展",
+      "start": 26,
+      "end": 29
+    },
+    {
+      "label": "全球化与繁荣共享",
+      "detail": "全球化虽有压力，但帮助脱贫且是共享繁荣唯一途径",
+      "start": 30,
+      "end": 32
+    },
+    {
+      "label": "长期经济增长",
+      "detail": "历史上贫困普遍，长期增长率稳定，低收入国家追赶",
+      "start": 33,
+      "end": 37
+    },
+    {
+      "label": "全球不平等下降",
+      "detail": "全球不平等下降，约半数人口成为中产阶级",
+      "start": 38,
+      "end": 40
+    }
+  ],
+  "difficulty": "让步结构频繁出现，容易把 While 后的内容误作主旨。数字和范围词较多，需区分 200,000、300,000、half 以及 only way、all countries 等限定。长句多，听时要抓住主句和转折后的观点。",
+  "id": "cet6y202412-t2s3-q19-21",
+  "groupId": "cet6y202412-t2-p3-q16-25",
+  "section": "t2s3",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/2024-12-2.json",
+  "title": "Recording 2 · Questions 19–21",
+  "audio": "cet6y202412/audio/cet6y202412-t2-p3.mp3",
+  "passageAudio": {
+    "start": 236.63,
+    "end": 483.41
+  },
+  "sentences": [
+    {
+      "index": 25,
+      "start": 237.39,
+      "end": 255.65,
+      "text": "The late Swedish academic Hans Rosling has identified a worrying trend: not only do many people across advanced economies have no idea that the world is becoming a much better place, but they actually even think the opposite.",
+      "zh": "已故瑞典学者汉斯·罗斯林指出了一种令人担忧的趋势：发达经济体的许多人不仅不知道世界正在变得更好，他们实际上甚至认为情况相反。",
+      "phrase": "worrying trend",
+      "meaning": "令人担忧的趋势",
+      "grammar": "not only... but... 连接两个递进内容，but 后加 even 强调程度。the opposite 指与“世界正在变好”相反的看法。",
+      "listening": "先抓住 worrying trend 后的 not only 和 but，注意后半句 think the opposite，确认相反的对象。"
+    },
+    {
+      "index": 26,
+      "start": 256.79,
+      "end": 265.09,
+      "text": "This is no wonder, when the news focuses on reporting catastrophes, terrorist attacks, wars, and famines.",
+      "zh": "这并不奇怪，因为新闻聚焦于报道灾难、恐怖袭击、战争和饥荒。",
+      "phrase": "focuses on",
+      "meaning": "集中于",
+      "grammar": "This 指上一句人们误判世界趋势的现象。when 引导时间状语从句，解释原因。",
+      "listening": "听到 This is no wonder，等待 when 后的内容，确认新闻关注什么。"
+    },
+    {
+      "index": 27,
+      "start": 266.53,
+      "end": 275.65,
+      "text": "Who wants to hear about the fact that every day some 200,000 people around the world are lifted above the $2-a-day poverty line?",
+      "zh": "谁想听这样的事实：每天全世界约有 20 万人被提升到每天 2 美元的贫困线以上？",
+      "phrase": "lifted above",
+      "meaning": "被提升到……以上",
+      "grammar": "Who wants to hear about the fact that... 反问句，that 引导同位语从句说明 fact 的内容。some 表示大约。",
+      "listening": "抓住 200,000 和 poverty line，注意 lifted above 表示摆脱贫困。"
+    },
+    {
+      "index": 28,
+      "start": 276.17,
+      "end": 284.33,
+      "text": "Or that more than 300,000 people get access to electricity and clean water for the first time every day?",
+      "zh": "或者听这样的事实：每天有超过 30 万人首次获得电力和清洁用水？",
+      "phrase": "get access to",
+      "meaning": "获得，可以使用",
+      "grammar": "Or that... 承接上一句 Who wants to hear about the fact，省略了 Who wants to hear about。more than 300,000 表示数量。",
+      "listening": "听到 more than 300,000 后，注意 get access to 和 for the first time。"
+    },
+    {
+      "index": 29,
+      "start": 285.27,
+      "end": 291.65,
+      "text": "These stories in people in low-income countries simply don't make for exciting news coverage.",
+      "zh": "这些关于低收入国家人们的故事，根本无法成为激动人心的新闻报道。",
+      "phrase": "make for",
+      "meaning": "成为，构成",
+      "grammar": "These stories 指前两句的积极事实。in people in low-income countries 是 stories 的后置定语。句意是否定。",
+      "listening": "先抓住 stories，再听 don't make for，确认这些故事不适合新闻。"
+    },
+    {
+      "index": 30,
+      "start": 292.57,
+      "end": 300.49,
+      "text": "But, as Rosling pointed out in his book Factfulness, it's important to put all the bad news in perspective.",
+      "zh": "但正如罗斯林在他的书《事实》中指出的，重要的是把所有坏消息放到合适的视角中看待。",
+      "phrase": "in perspective",
+      "meaning": "正确地看待",
+      "grammar": "as Rosling pointed out 是方式状语从句。it's important to do 是形式主语结构，真正主语是 to put...。",
+      "listening": "听到 But 后注意作者态度，抓住 put all the bad news in perspective。"
+    },
+    {
+      "index": 31,
+      "start": 301.57,
+      "end": 317.25,
+      "text": "While it is true that globalization has put some downward pressure on middle-class wages in advanced economies in recent decades, it has also helped lift hundreds of millions of people above the global poverty line.",
+      "zh": "虽然全球化近几十年来确实给发达经济体的中产阶级工资带来了一些下行压力，但它也帮助数亿人摆脱了全球贫困线。",
+      "phrase": "downward pressure",
+      "meaning": "下行压力",
+      "grammar": "While 引导让步状语从句，主句是 it has also helped lift...。some 和 hundreds of millions of 分别限定程度和数量。",
+      "listening": "先听到 While it is true，留意让步内容；重点在后面的 it has also helped lift。"
+    },
+    {
+      "index": 32,
+      "start": 318.43,
+      "end": 333.15,
+      "text": "If we really care about global welfare, globalization is the only way forward to ensure that economic prosperity is shared among all countries and not only a select few advanced economies.",
+      "zh": "如果我们真的关心全球福祉，全球化是唯一的前进道路，以确保经济繁荣在所有国家之间共享，而不仅是少数几个发达经济体。",
+      "phrase": "the only way forward",
+      "meaning": "唯一的前进道路",
+      "grammar": "If 引导条件状语从句。主句 globalization is the only way forward，to ensure... 是目的状语。not only a select few 强调排除少数。",
+      "listening": "抓住 only way forward 和 shared among all countries，注意 not only a select few 的限定。"
+    },
+    {
+      "index": 33,
+      "start": 334.85,
+      "end": 351.27,
+      "text": "While some people glorify the past, one of the big facts of economic history is that until quite recently a significant part of the world population has lived under quite miserable conditions—and this has been true throughout most of human history.",
+      "zh": "虽然有些人美化过去，但经济史的一个重要事实是，直到相当近的时期，世界上很大一部分人口生活在相当悲惨的条件下——这在人类大部分历史中都是如此。",
+      "phrase": "glorify the past",
+      "meaning": "美化过去",
+      "grammar": "While 引导让步状语从句。主句是 one of the big facts... is that...。破折号后补充说明这一点在历史上长期成立。",
+      "listening": "先听 While some people glorify the past，重点抓主句 until quite recently 和 miserable conditions。"
+    },
+    {
+      "index": 34,
+      "start": 352.57,
+      "end": 364.83,
+      "text": "While there were many long-lasting ups and downs, like the Great Depression or the recent Great Recession, the constancy of the long-run growth rate is actually quite miraculous.",
+      "zh": "虽然有过许多长期的起伏，比如大萧条或最近的大衰退，但长期增长率的稳定性实际上相当惊人。",
+      "phrase": "ups and downs",
+      "meaning": "起起伏伏",
+      "grammar": "While there were... 引导让步，like 举例。主句的主语是 the constancy of the long-run growth rate，系表结构。",
+      "listening": "听到 ups and downs 和 Great Depression 时留意这是让步，重点在 constancy 和 miraculous。"
+    },
+    {
+      "index": 35,
+      "start": 366.11,
+      "end": 376.49,
+      "text": "Low-income countries, including China and India, have been growing at a significantly faster pace in recent decades and are quickly catching up to the West.",
+      "zh": "包括中国和印度在内的低收入国家近几十年来一直以显著更快的速度增长，并正在迅速追赶西方国家。",
+      "phrase": "catch up to",
+      "meaning": "追赶，赶上",
+      "grammar": "including China and India 是插入语补充说明 Low-income countries。have been growing 现在完成进行时，表示持续。and 连接并列谓语。",
+      "listening": "抓住 Low-income countries 和 growing at a significantly faster pace，注意 catch up to 的对象。"
+    },
+    {
+      "index": 36,
+      "start": 377.37,
+      "end": 385.03,
+      "text": "A 10% growth rate over a prolonged period means that income levels double roughly every seven years.",
+      "zh": "持续一段时间 10% 的增长率意味着收入水平大约每七年翻一番。",
+      "phrase": "double",
+      "meaning": "翻一番",
+      "grammar": "A 10% growth rate over a prolonged period 是主语。means 后接 that 引导的宾语从句。roughly every seven years 表示频率。",
+      "listening": "听到 10% growth rate 和 double，注意 roughly every seven years。"
+    },
+    {
+      "index": 37,
+      "start": 385.03,
+      "end": 391.09,
+      "text": "It is obviously good news if prosperity is more shared across the globe.",
+      "zh": "如果繁荣在全球范围内更广泛地共享，这显然是好消息。",
+      "phrase": "shared across the globe",
+      "meaning": "在全球范围内共享",
+      "grammar": "It is obviously good news 是主句。if 引导条件状语从句，说明在什么情况下是好事。",
+      "listening": "先听 It is obviously good news，再听 if 后的条件，注意 shared across the globe。"
+    },
+    {
+      "index": 38,
+      "start": 392.71,
+      "end": 403.55,
+      "text": "While inequality within countries has gone up as a result of globalization, global inequality has been on a steady downward trend for several decades.",
+      "zh": "虽然全球化导致各国内部的不平等加剧，但全球不平等几十年来一直呈稳步下降趋势。",
+      "phrase": "on a steady downward trend",
+      "meaning": "呈稳步下降趋势",
+      "grammar": "While 引导让步状语从句，对比国内不平等与全球不平等。主句是 global inequality has been on...。as a result of 表示原因。",
+      "listening": "听到 While inequality within countries，留意让步；重点在主句 global inequality 和 downward trend。"
+    },
+    {
+      "index": 39,
+      "start": 404.71,
+      "end": 411.27,
+      "text": "This is mostly a result of the improvement of hundreds of millions of people's living standards.",
+      "zh": "这主要是数亿人生活水平提高的结果。",
+      "phrase": "a result of",
+      "meaning": "……的结果",
+      "grammar": "This 指上一句全球不平等下降的趋势。mostly 限制程度。the improvement of... 是名词短语作 of 的宾语。",
+      "listening": "先听到 This is mostly a result of，注意后面 improvement 和 living standards。"
+    },
+    {
+      "index": 40,
+      "start": 412.07,
+      "end": 420.89,
+      "text": "In fact, for the first time ever since the Industrial Revolution, about half of the global population can be considered middle class.",
+      "zh": "事实上，自工业革命以来，全球约一半人口首次可以被视为中产阶级。",
+      "phrase": "can be considered",
+      "meaning": "可以被视为",
+      "grammar": "for the first time ever since... 是时间状语。about half of the global population 是主语。can be considered 是被动语态。",
+      "listening": "抓住 for the first time ever 和 about half，确认后面的 middle class。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 19,
+      "prompt": "What is the worrying trend the late Swedish academic has identified?",
+      "answer": "A",
+      "listen": "把学者观察的现象和讲者解释现象的原因分开，留意 think the opposite 回指什么。",
+      "evidence": [
+        25
+      ],
+      "clip": [
+        237.38,
+        265.09
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Many people across advanced economies think the world is going from bad to worse.",
+          "zh": "发达经济体许多人觉得世界在变糟",
+          "tag": "原文概括",
+          "reason": "第一句的 think the opposite 指与“世界正在变好”相反的看法，即认为世界在变糟。",
+          "refs": [
+            25
+          ]
+        },
+        {
+          "key": "B",
+          "text": "The news focuses on reporting catastrophes that occur across the world.",
+          "zh": "新闻集中报道灾难",
+          "tag": "因果混淆",
+          "reason": "新闻偏好报道灾难是讲者用来解释这种错误认知的原因，不是担忧趋势本身。",
+          "refs": [
+            26
+          ]
+        },
+        {
+          "key": "C",
+          "text": "A significant part of the world is experiencing another great recession.",
+          "zh": "世界很多地区又陷入大衰退",
+          "tag": "时态混淆",
+          "reason": "原文提到 Great Recession 是历史中的长期波动，并非说当下世界普遍再次大衰退。",
+          "refs": [
+            34
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Many people have no idea of those living under miserable conditions.",
+          "zh": "许多人不了解困境中的人",
+          "tag": "偷换概念",
+          "reason": "原文说发达经济体的人们不知道世界正在变好，不是不知道那些生活在困境中的人。",
+          "refs": [
+            25,
+            33
+          ]
+        }
+      ],
+      "promptZh": "这位已故瑞典学者指出的令人担忧的趋势是什么？",
+      "marks": [
+        {
+          "index": 25,
+          "role": "answer",
+          "option": "A",
+          "quote": "many people across advanced economies",
+          "reason": "明确趋势涉及的主体。"
+        },
+        {
+          "index": 25,
+          "role": "answer",
+          "option": "A",
+          "quote": "think the opposite",
+          "reason": "该词组对应选项中的悲观判断。"
+        },
+        {
+          "index": 26,
+          "role": "trap",
+          "option": "B",
+          "quote": "focuses on reporting catastrophes",
+          "reason": "这只是解释错误认知的原因。"
+        },
+        {
+          "index": 34,
+          "role": "trap",
+          "option": "C",
+          "quote": "Great Recession",
+          "reason": "原文举历史波动为例，并非说当下普遍再次大衰退。"
+        },
+        {
+          "index": 25,
+          "role": "trap",
+          "option": "D",
+          "quote": "have no idea",
+          "reason": "原文是不知道世界变好，不是不知道困境中的人。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问学者指出的担忧趋势。开头听到 Hans Rosling 和 worrying trend，随后出现 not only... but also 结构。重点抓 but 后面的 think the opposite，它说明许多人认为世界在变糟，对应 A。听到 news focuses on reporting catastrophes 时别急着选 B，因为那是解释这种错误认知的原因。",
+          "refs": [
+            25,
+            26
+          ]
+        }
+      ],
+      "strategy": "题干问的是学者指出的趋势本体。先定位 worrying trend，再沿 not only... but 结构找到后半句的 think the opposite。新闻内容是原因，不是趋势本身。",
+      "pairs": [
+        {
+          "index": 25,
+          "phrase": "many people across advanced economies",
+          "equivalent": "Many people across advanced economies",
+          "note": "主体直接复现。"
+        },
+        {
+          "index": 25,
+          "phrase": "think the opposite",
+          "equivalent": "think the world is going from bad to worse",
+          "note": "opposite 在这里指与“世界变好”相反的情形，即变糟。"
+        }
+      ]
+    },
+    {
+      "number": 20,
+      "prompt": "What does the speaker say about globalization?",
+      "answer": "C",
+      "listen": "听 globalization 后留意让步与立场，尤其抓范围词，是部分国家还是所有国家。",
+      "evidence": [
+        32
+      ],
+      "clip": [
+        301.5,
+        333.17
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "It has experienced ups and downs like any other historical trend.",
+          "zh": "自身像历史趋势一样起伏",
+          "tag": "主体偷换",
+          "reason": "原文的 ups and downs 描述的是经济历史的长期波动，并非全球化本身。",
+          "refs": [
+            34
+          ]
+        },
+        {
+          "key": "B",
+          "text": "It is hailed as a miracle by both economists and ordinary people.",
+          "zh": "得到经济学家和大众一致赞誉",
+          "tag": "过度推断",
+          "reason": "原文说长期增长率的稳定性很惊人，没有说经济学家和普通人都赞扬全球化。",
+          "refs": [
+            34
+          ]
+        },
+        {
+          "key": "C",
+          "text": "It is the only way for all countries to share economic prosperity.",
+          "zh": "是各国共享繁荣的唯一出路",
+          "tag": "原文概括",
+          "reason": "句子中 the only way forward 和 shared among all countries 直接对应选项。",
+          "refs": [
+            32
+          ]
+        },
+        {
+          "key": "D",
+          "text": "It has given more and more countries a rare chance to thrive.",
+          "zh": "给越来越多国家罕见的发展机会",
+          "tag": "弱化偷换",
+          "reason": "原文强调所有国家共享繁荣且排除少数，选项改成给更多国家机会，弱化了范围。",
+          "refs": [
+            32
+          ]
+        }
+      ],
+      "promptZh": "讲话者对全球化有什么看法？",
+      "marks": [
+        {
+          "index": 32,
+          "role": "answer",
+          "option": "C",
+          "quote": "the only way forward",
+          "reason": "对应选项中的唯一出路。"
+        },
+        {
+          "index": 32,
+          "role": "answer",
+          "option": "C",
+          "quote": "economic prosperity is shared among all countries",
+          "reason": "对应所有国家共享经济繁荣。"
+        },
+        {
+          "index": 34,
+          "role": "trap",
+          "option": "A",
+          "quote": "ups and downs",
+          "reason": "原文说的是经济历史的起伏，不是全球化本身。"
+        },
+        {
+          "index": 34,
+          "role": "trap",
+          "option": "B",
+          "quote": "miraculous",
+          "reason": "原文用该词形容长期增长率，而非全球化获赞誉。"
+        },
+        {
+          "index": 32,
+          "role": "trap",
+          "option": "D",
+          "quote": "not only a select few advanced economies",
+          "reason": "原文强调所有国家而不是少数，选项却说更多国家机会。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问讲者对全球化的看法。从 If we really care about global welfare 开始，抓住 globalization is the only way forward，再听 ensure 后 economic prosperity is shared among all countries，同时注意 not only a select few advanced economies 排除少数。这样就能确定 C。听到前一句的 downward pressure 是让步，不是主旨。",
+          "refs": [
+            31,
+            32
+          ]
+        }
+      ],
+      "strategy": "题干锁定 globalization。前面句子有让步，听的时候重点抓 only way forward 和 shared among all countries，并注意 not only 后的排除。C 项同时涵盖唯一性和所有国家两个限定。",
+      "pairs": [
+        {
+          "index": 32,
+          "phrase": "the only way forward",
+          "equivalent": "the only way",
+          "note": "主干名词短语复现。"
+        },
+        {
+          "index": 32,
+          "phrase": "economic prosperity is shared among all countries",
+          "equivalent": "all countries to share economic prosperity",
+          "note": "原句被动结构转为选项的不定式结构。"
+        }
+      ]
+    },
+    {
+      "number": 21,
+      "prompt": "What do we learn about half of the global population?",
+      "answer": "B",
+      "listen": "结尾连说几个总体趋势。把 about half 对应的那群人记下来，只选讲者确实给出的分类。",
+      "evidence": [
+        40
+      ],
+      "clip": [
+        404.64,
+        420.91
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Their fortunes may take a downturn.",
+          "zh": "境况可能走下坡",
+          "tag": "无中生有",
+          "reason": "原文只给出了目前的人口分类，没有预测这批人的前景会下行。",
+          "refs": []
+        },
+        {
+          "key": "B",
+          "text": "They can be classified as middle class.",
+          "zh": "可列为中产阶级",
+          "tag": "原词复现",
+          "reason": "句子中 can be considered middle class 直接对应选项。",
+          "refs": [
+            40
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Their living standards have been deteriorating.",
+          "zh": "生活水平变差",
+          "tag": "意义相反",
+          "reason": "原文说的是生活水平的提升，选项方向相反。",
+          "refs": [
+            39
+          ]
+        },
+        {
+          "key": "D",
+          "text": "They are experiencing a radical transformation.",
+          "zh": "正经历根本转变",
+          "tag": "无中生有",
+          "reason": "原文没有提到根本转变，只是说首次达到中产阶级比例。",
+          "refs": []
+        }
+      ],
+      "promptZh": "关于全球一半人口，我们了解到什么？",
+      "marks": [
+        {
+          "index": 40,
+          "role": "answer",
+          "option": "B",
+          "quote": "about half of the global population",
+          "reason": "对应题干中的 half of the global population。"
+        },
+        {
+          "index": 40,
+          "role": "answer",
+          "option": "B",
+          "quote": "can be considered middle class",
+          "reason": "对应选项中的 can be classified as middle class。"
+        },
+        {
+          "index": 39,
+          "role": "trap",
+          "option": "C",
+          "quote": "improvement of hundreds of millions of people's living standards",
+          "reason": "原文是提高，选项是变差。"
+        },
+        {
+          "index": 40,
+          "role": "trap",
+          "option": "D",
+          "quote": "for the first time ever",
+          "reason": "强调首次达到该比例，不是说根本转变。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问关于全球一半人口我们了解到什么。结尾先听到 improvement of hundreds of millions of people's living standards，说明生活水平在提升，C 方向相反。接着听到 for the first time ever since... about half of the global population can be considered middle class，直接对应 B。不要过度推断他们会经历根本转变或前景下行。",
+          "refs": [
+            39,
+            40
+          ]
+        }
+      ],
+      "strategy": "题干锁定 about half of the global population，定位到最后一句。听到 can be considered middle class 即可选 B。注意前一句的 improvement 是为了说明全球不平等下降的原因，不要与 C 混淆。",
+      "pairs": [
+        {
+          "index": 40,
+          "phrase": "about half of the global population",
+          "equivalent": "half of the global population",
+          "note": "题干中的询问对象直接复现。"
+        },
+        {
+          "index": 40,
+          "phrase": "can be considered middle class",
+          "equivalent": "can be classified as middle class",
+          "note": "consider 与 classify 同义替换。"
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "这段讲话先指出人们对世界趋势的错误认知，再解释原因，最后论证全球化带来的积极变化。罗斯林发现发达经济体许多人以为世界在变糟，原因是新闻总报道灾难，忽略每天数十万人脱贫等进展。他认为不能只看坏消息，要全面看待。尽管全球化给发达国家中产工资带来压力，但它帮助数亿人脱贫，并且是各国共享繁荣的唯一途径。历史上贫困长期普遍，但长期增长率稳定，低收入国家正在追赶，全球不平等下降，约一半人口已成为中产阶级。",
+      "refs": [
+        25,
+        26,
+        27,
+        28,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        38,
+        39,
+        40
+      ]
+    }
+  ]
+}

@@ -1,0 +1,413 @@
+{
+  "edition": "2024 年 12 月四级 · 第 1 套",
+  "sectionName": "Section A · News Report 1",
+  "titleEn": "Fayetteville Honors Longest-Serving Bus Driver",
+  "titleZh": "费耶特维尔表彰服务最久的公交司机",
+  "summary": "费耶特维尔市在公交司机感谢日前特别表彰司机，并重点介绍服务时间最长的司机谢里·克里斯蒂安。她已驾驶 25 年，觉得开校车能回馈社区，最喜欢看孩子们长大。官员表示希望司机知道他们对城市有多重要。",
+  "structure": [
+    {
+      "label": "活动宣布",
+      "detail": "市政府宣布公交司机感谢日并表彰司机",
+      "start": 0,
+      "end": 0
+    },
+    {
+      "label": "服务最久司机",
+      "detail": "介绍 Sherry Christian 及其 25 年驾龄",
+      "start": 1,
+      "end": 3
+    },
+    {
+      "label": "司机心声",
+      "detail": "她认为开校车能回馈社区并喜欢看孩子们长大",
+      "start": 4,
+      "end": 5
+    },
+    {
+      "label": "节日背景",
+      "detail": "全国自 2009 年庆祝，本市本周发布公告定于 3 月 18 日",
+      "start": 6,
+      "end": 7
+    },
+    {
+      "label": "官员表态",
+      "detail": "希望司机知道他们对城市的重要性和服务人数",
+      "start": 8,
+      "end": 8
+    }
+  ],
+  "difficulty": "出现多个时间数字和人物身份，容易把 25 年驾龄、2009 年全国庆祝、3 月 18 日本市公告混淆。听时注意句子的主语和数字修饰的名词，尤其区分司机个人经历与节日背景。",
+  "id": "cet4y202412-t1s1-q1-2",
+  "groupId": "cet4y202412-t1-p1-q1-7",
+  "section": "t1s1",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/cet4-2024-12-1.json",
+  "title": "News Report 1 · Questions 1–2",
+  "audio": "cet4y202412/audio/cet4y202412-t1-p1.mp3",
+  "passageAudio": {
+    "start": 0,
+    "end": 107.98
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "start": 2.11,
+      "end": 12.87,
+      "text": "The City of Fayetteville is making a special effort to recognize its bus drivers ahead of the newly proclaimed Transit Driver Appreciation Day happening Saturday.",
+      "zh": "费耶特维尔市正在特别努力表彰公交车司机，迎接本周六新宣布的公交司机感谢日。",
+      "phrase": "make a special effort",
+      "meaning": "特别努力，特意做某事",
+      "grammar": "主干是 The City of Fayetteville is making a special effort，to recognize its bus drivers 表示目的，ahead of 引出时间背景。",
+      "listening": "先抓住主语 The City of Fayetteville 和 making a special effort，确认表彰主体是市政府。"
+    },
+    {
+      "index": 1,
+      "start": 13.63,
+      "end": 18.71,
+      "text": "As part of the event, the city is celebrating its longest-serving driver on the force.",
+      "zh": "作为活动的一部分，该市正在表彰队里服务时间最长的司机。",
+      "phrase": "longest-serving",
+      "meaning": "服务时间最长的",
+      "grammar": "As part of the event 是状语，主干 the city is celebrating its longest-serving driver，on the force 说明是在司机队伍中。",
+      "listening": "听到 longest-serving driver，记下这是服务最久的人，后面会给出名字。"
+    },
+    {
+      "index": 2,
+      "start": 19.57,
+      "end": 21.31,
+      "text": "That driver is Sherry Christian.",
+      "zh": "这位司机就是谢里·克里斯蒂安。",
+      "phrase": "That driver",
+      "meaning": "那位司机，指上句服务最久的人",
+      "grammar": "That 指代上一句的 longest-serving driver，is 引出人名作表语。",
+      "listening": "听到 That driver，紧接着 is 后面的名字，确认身份。"
+    },
+    {
+      "index": 3,
+      "start": 22.41,
+      "end": 24.97,
+      "text": "Christian has been a driver for 25 years.",
+      "zh": "克里斯蒂安已经当了 25 年司机。",
+      "phrase": "has been a driver for 25 years",
+      "meaning": "当司机 25 年",
+      "grammar": "现在完成时 has been 表示从过去持续到现在，for 25 years 是时间段。",
+      "listening": "抓住 25 years，确认是驾驶年限，不是居住年限。"
+    },
+    {
+      "index": 4,
+      "start": 25.87,
+      "end": 31.09,
+      "text": "The Fayetteville native believes driving a school bus allows her to give back to her community.",
+      "zh": "这位费耶特维尔本地人认为，开校车让她能够回馈社区。",
+      "phrase": "give back to",
+      "meaning": "回馈",
+      "grammar": "The Fayetteville native 是主语，believes 后接宾语从句 driving a school bus allows her to give back to her community。",
+      "listening": "听到 believes 后跟 driving a school bus，确认她的职业和看法。"
+    },
+    {
+      "index": 5,
+      "start": 32.03,
+      "end": 37.33,
+      "text": "She says that the best part of the job is watching the children who ride her bus grow up.",
+      "zh": "她说这份工作最棒的部分，是看着乘坐她校车的孩子们长大。",
+      "phrase": "the best part of the job",
+      "meaning": "工作中最棒的部分",
+      "grammar": "watching... grow up 是动名词短语作表语；who ride her bus 是定语从句修饰 children。",
+      "listening": "抓住 best part 和 watching the children grow up，确认她喜欢工作的原因。"
+    },
+    {
+      "index": 6,
+      "start": 38.23,
+      "end": 44.51,
+      "text": "Transit Driver Appreciation Day has been celebrated across the country as far back as 2009.",
+      "zh": "公交司机感谢日早在 2009 年就已经在全国各地庆祝了。",
+      "phrase": "as far back as",
+      "meaning": "早在，远至",
+      "grammar": "has been celebrated 是现在完成时被动，表示从过去延续到现在；across the country 说明范围。",
+      "listening": "听到 as far back as 后跟 2009，确认这是全国庆祝的起始年份。"
+    },
+    {
+      "index": 7,
+      "start": 45.39,
+      "end": 53.43,
+      "text": "However, this week, the City of Fayetteville issued a proclamation for the day to take place March 18th.",
+      "zh": "不过，本周费耶特维尔市发布公告，将这一节日定在 3 月 18 日。",
+      "phrase": "issued a proclamation",
+      "meaning": "发布公告",
+      "grammar": "However 表示转折；this week 是时间状语，主干 the City of Fayetteville issued a proclamation，for the day to take place March 18th 说明公告内容。",
+      "listening": "听到 However 后，注意 this week 和 issued a proclamation，确认本市的新动作。"
+    },
+    {
+      "index": 8,
+      "start": 53.43,
+      "end": 61.75,
+      "text": "Officials said they want bus drivers to know how important they are to Fayetteville, serving almost 1.6 million riders a year.",
+      "zh": "官员们表示，他们希望公交司机们知道自己对费耶特维尔有多重要，每年服务近 160 万名乘客。",
+      "phrase": "how important they are",
+      "meaning": "他们有多重要",
+      "grammar": "said 后接宾语从句；they want bus drivers to know 后面 how important they are 是 know 的宾语；serving... 作状语说明重要性。",
+      "listening": "抓住 want bus drivers to know 后面的 how important，再听 serving 后的数字，分清重点。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 1,
+      "prompt": "What do we learn about Sherry Christian?",
+      "answer": "D",
+      "listen": "听正文时先留意区分身份和年份。",
+      "evidence": [
+        2
+      ],
+      "clip": [
+        2.04,
+        21.41
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "She is making a special effort to be recognized.",
+          "zh": "她正在特别努力以获得认可。",
+          "tag": "主体偷换",
+          "reason": "听到 special effort 时，注意句首主语是 The City of Fayetteville，是市政府在努力表彰司机，不是 Sherry 本人努力被认可。",
+          "refs": [
+            0
+          ]
+        },
+        {
+          "key": "B",
+          "text": "She has been living in Fayetteville for 25 years.",
+          "zh": "她在费耶特维尔生活了25年。",
+          "tag": "数字错位",
+          "reason": "原文说 Christian has been a driver for 25 years，25 年修饰的是驾驶年限，不是居住年限。她是本地人，但报道未说居住多久。",
+          "refs": [
+            3,
+            4
+          ]
+        },
+        {
+          "key": "C",
+          "text": "She has been driving a school bus ever since 2009.",
+          "zh": "她自2009年以来一直驾驶校车。",
+          "tag": "信息拼凑",
+          "reason": "校车驾驶来自她的工作，但 2009 年是全国庆祝司机感谢日的起始年份，不是她开始开车的年份。两句话的信息不能拼在一起。",
+          "refs": [
+            4,
+            6
+          ]
+        },
+        {
+          "key": "D",
+          "text": "She is the longest-serving bus driver in Fayetteville.",
+          "zh": "她是费耶特维尔服务时间最长的公交车司机。",
+          "tag": "原文概括",
+          "reason": "原文先说市里要表彰服务时间最长的司机，紧接着 That driver is Sherry Christian，直接对应 D。后面 25 年驾龄进一步说明她当司机很久。",
+          "refs": [
+            1,
+            2,
+            3
+          ]
+        }
+      ],
+      "promptZh": "关于谢里·克里斯蒂安，我们了解到什么？",
+      "marks": [
+        {
+          "index": 0,
+          "role": "trap",
+          "option": "A",
+          "quote": "The City of Fayetteville is making a special effort",
+          "reason": "努力的主体是市政府，不是 Sherry。"
+        },
+        {
+          "index": 1,
+          "role": "support",
+          "option": "D",
+          "quote": "longest-serving driver",
+          "reason": "点明她获得表彰的原因，对应选项中的服务时间最长。"
+        },
+        {
+          "index": 2,
+          "role": "answer",
+          "option": "D",
+          "quote": "That driver is Sherry Christian",
+          "reason": "确认服务时间最长的司机就是 Sherry。"
+        },
+        {
+          "index": 3,
+          "role": "support",
+          "option": "D",
+          "quote": "has been a driver for 25 years",
+          "reason": "驾龄数字补充说明她服务时间之长。"
+        },
+        {
+          "index": 4,
+          "role": "trap",
+          "option": "B",
+          "quote": "Fayetteville native",
+          "reason": "仅说她出生在本地，未提居住年限。"
+        },
+        {
+          "index": 6,
+          "role": "trap",
+          "option": "C",
+          "quote": "as far back as 2009",
+          "reason": "2009 是全国庆祝司机感谢日的起始年份，不是她开始开车的年份。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问从原文了解到 Sherry Christian 什么信息。听到 city is celebrating its longest-serving driver，先记下这里说的是服务时间最长的司机。接着 That driver is Sherry Christian，明确这个人就是她，因此选 D。后面 25 years 是驾龄，补充说明她当司机很久，但不是居住年限。听到 special effort 时注意主语是市政府，不是她本人。",
+          "refs": [
+            0,
+            1,
+            2,
+            3
+          ]
+        }
+      ],
+      "strategy": "题干问关于 Sherry Christian 的信息。先用 longest-serving driver 定位，听到 That driver is Sherry Christian 将身份与她绑定；再听 25 years 确认是驾龄。注意 special effort 的主语是 city，排除 A。",
+      "pairs": [
+        {
+          "phrase": "longest-serving driver",
+          "equivalent": "longest-serving bus driver",
+          "note": "原文省略 bus，选项补充。",
+          "index": 1
+        },
+        {
+          "phrase": "Sherry Christian",
+          "equivalent": "Sherry Christian",
+          "note": "确认身份。",
+          "index": 2
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "prompt": "What did city officials of Fayetteville want bus drivers to be aware of?",
+      "answer": "A",
+      "listen": "听正文时先留意官员希望他们知道什么。",
+      "evidence": [
+        8
+      ],
+      "clip": [
+        45.32,
+        61.85
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "The importance of their service to the city.",
+          "zh": "他们对城市服务的重要性。",
+          "tag": "同义改写",
+          "reason": "结尾 Officials said they want bus drivers to know how important they are to Fayetteville。how important they are 对应 importance，to Fayetteville 对应 to the city。160 万乘客是说明重要性的数据。",
+          "refs": [
+            8
+          ]
+        },
+        {
+          "key": "B",
+          "text": "The number of riders they serve in the city.",
+          "zh": "他们在城市服务的乘客数量。",
+          "tag": "以偏概全",
+          "reason": "原文提到 serving almost 1.6 million riders a year，这只是官员用来说明司机贡献的数据，想让司机知道的重点在 how important they are，不是具体数字。",
+          "refs": [
+            8
+          ]
+        },
+        {
+          "key": "C",
+          "text": "The new proclamation issued early this week.",
+          "zh": "本周早些时候发布的新公告。",
+          "tag": "信息错位",
+          "reason": "公告确实是本周发布，但那是活动安排，不是官员想让司机知道的内容。听 want bus drivers to know 后没有提到 proclamation。",
+          "refs": [
+            7
+          ]
+        },
+        {
+          "key": "D",
+          "text": "The significance of the event to take place March 18.",
+          "zh": "3月18日活动的重要性。",
+          "tag": "细节干扰",
+          "reason": "3 月 18 日是活动日期，但 important 说的是司机对城市的重要性，不是这个活动本身的重要性。",
+          "refs": [
+            7,
+            8
+          ]
+        }
+      ],
+      "promptZh": "费耶特维尔市官员想让公交司机们意识到什么？",
+      "marks": [
+        {
+          "index": 8,
+          "role": "answer",
+          "option": "A",
+          "quote": "how important they are",
+          "reason": "直接对应选项中的 importance。"
+        },
+        {
+          "index": 8,
+          "role": "trap",
+          "option": "B",
+          "quote": "1.6 million riders",
+          "reason": "数字只是说明重要性的例子，不是想让司机知道的重点。"
+        },
+        {
+          "index": 7,
+          "role": "trap",
+          "option": "C",
+          "quote": "issued a proclamation",
+          "reason": "公告是市政府行动，不是官员希望司机知道的内容。"
+        },
+        {
+          "index": 7,
+          "role": "trap",
+          "option": "D",
+          "quote": "take place March 18th",
+          "reason": "活动日期不是重要性所在。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问官员想让公交司机意识到什么。结尾听到 Officials said they want bus drivers to know，重点在 know 后面的 how important they are to Fayetteville，这对应 A。后面 serving almost 1.6 million riders 只是用具体数字说明重要性，不要选 B。前面的 proclamation 和 March 18th 属于公告细节，不是官员希望司机知道的内容。",
+          "refs": [
+            7,
+            8
+          ]
+        }
+      ],
+      "strategy": "题干锁定 city officials 和 want bus drivers to know。结尾句直接给出 know 的宾语 how important they are；服务人数是支撑性数据。干扰项多来自前文公告细节，注意区分官员表态与活动安排。",
+      "pairs": [
+        {
+          "phrase": "how important they are",
+          "equivalent": "The importance",
+          "note": "形容词 important 转为名词 importance，表达同一核心。",
+          "index": 8
+        },
+        {
+          "phrase": "to Fayetteville",
+          "equivalent": "to the city",
+          "note": "城市名替换为普通名词，指向一致。",
+          "index": 8
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "这条新闻报道费耶特维尔市在公交司机感谢日前表彰司机。市政府特别表扬服务时间最长的司机，这个人就是谢里·克里斯蒂安，她已开车 25 年。她认为开校车能回馈社区，最喜欢看孩子们长大。公交司机感谢日早在 2009 年就有全国庆祝，但费耶特维尔本周发布公告把日期定在 3 月 18 日。官员表示希望司机们知道自己对城市有多重要。",
+      "refs": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    }
+  ]
+}

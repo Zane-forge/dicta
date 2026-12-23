@@ -1,0 +1,646 @@
+{
+  "edition": "2025 年 12 月四级 · 第 2 套",
+  "sectionName": "Section B · Conversation 2",
+  "titleEn": "Choosing a School for Jake",
+  "titleZh": "为杰克选择学校",
+  "summary": "夫妇二人为儿子杰克明年的教育选择学校。一方提议 Westwood 寄宿学校，另一方认为孩子太小不宜寄宿。接着讨论 Lakeview 和本地学校，分别有户外环境和新学校、艺术课程和离家近等优点，但也存在新学校空气、严格和作业多等顾虑。最后女士建议考虑男士母亲家附近的那所学校。",
+  "structure": [
+    {
+      "label": "讨论开始与 Westwood 方案",
+      "detail": "提出讨论，一方想送 Westwood，另一方认为孩子太小不宜寄宿",
+      "start": 36,
+      "end": 40
+    },
+    {
+      "label": "Lakeview 方案与顾虑",
+      "detail": "建议 Lakeview，有户外校园和新鲜空气，但学校刚开办令人不放心",
+      "start": 41,
+      "end": 45
+    },
+    {
+      "label": "本地学校方案与顾虑",
+      "detail": "考虑本地学校，艺术课程好且离家近，但过于严格和作业多",
+      "start": 46,
+      "end": 50
+    },
+    {
+      "label": "最终提议",
+      "detail": "建议孩子母亲家附近的学校",
+      "start": 51,
+      "end": 51
+    }
+  ],
+  "difficulty": "对话中含多个学校名称和优缺点交织，容易混淆。注意听每处转折词 but、though，以及主语变化，区分是谁在说话以及评价的是哪所学校。结尾 What if 引出最终建议，要抓地点。",
+  "id": "cet4y202512-t2s2-q12-15",
+  "groupId": "cet4y202512-t2-p2-q8-15",
+  "section": "t2s2",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/cet4-2025-12-2.json",
+  "title": "Conversation 2 · Questions 12–15",
+  "audio": "cet4y202512/audio/cet4y202512-t2-p2.mp3",
+  "passageAudio": {
+    "start": 188.46,
+    "end": 369.05
+  },
+  "sentences": [
+    {
+      "index": 36,
+      "start": 190.44,
+      "end": 198.92,
+      "text": "If you have time right now, I think we need to sit down and discuss what exactly we are going to do for Jake's education next year.",
+      "zh": "如果你现在有时间，我觉得我们需要坐下来讨论一下明年杰克的教育我们究竟要做什么。",
+      "phrase": "sit down and discuss",
+      "meaning": "坐下来认真讨论",
+      "grammar": "条件状语从句 if... I think 主句，need to do 表示需要。",
+      "listening": "听到 If you have time 开头可预判提议，留意 discuss 后 what exactly 点明讨论内容。"
+    },
+    {
+      "index": 37,
+      "start": 199.66,
+      "end": 203.46,
+      "text": "I've been thinking it over, and I'd like to send him to Westwood Elementary.",
+      "zh": "我一直在考虑这件事，我想送他去韦斯特伍德小学。",
+      "phrase": "think it over",
+      "meaning": "仔细考虑",
+      "grammar": "I've been thinking 现在完成进行时表示一直考虑。and 连接两个部分。",
+      "listening": "注意 I'd like to 后跟 send him to Westwood Elementary，是提议具体学校。"
+    },
+    {
+      "index": 38,
+      "start": 204.42,
+      "end": 205.94,
+      "text": "You mean that boarding school?",
+      "zh": "你是说那所寄宿学校？",
+      "phrase": "boarding school",
+      "meaning": "寄宿学校",
+      "grammar": "简短问句，that 指代上文的 Westwood。",
+      "listening": "听到 boarding school 确认类型，疑问语气再核实。"
+    },
+    {
+      "index": 39,
+      "start": 206.38,
+      "end": 210.06,
+      "text": "I thought we agreed that we would not be sending him away at such a young age.",
+      "zh": "我以为我们商量过，不会在他这么小的时候就把他送走。",
+      "phrase": "send him away",
+      "meaning": "把他送走，离开家",
+      "grammar": "I thought 后接宾语从句，时态过去表达原本以为，实际可能有变化。",
+      "listening": "听到 thought 和 agreed 后跟 would not be sending，双重否定，注意 not 和 away。"
+    },
+    {
+      "index": 40,
+      "start": 210.52,
+      "end": 220.22,
+      "text": "I admit that their academic record is very strong with many outstanding awards for achievements in Science and Math, but he is just not mature enough to live on his own at this point.",
+      "zh": "我承认他们的学业成绩非常出色，在科学和数学方面获得过许多杰出奖项，但他现在还不够成熟，无法独立生活。",
+      "phrase": "mature enough",
+      "meaning": "足够成熟",
+      "grammar": "I admit that 引导让步，but 转折后面才是重点。not mature enough to do 不够成熟去做。",
+      "listening": "先跟随 admit 后赞扬学校，but 转折后找主语 he 和 not mature，这才是男人的态度。"
+    },
+    {
+      "index": 41,
+      "start": 220.96,
+      "end": 223.56,
+      "text": "What about enrolling him in Lakeview School?",
+      "zh": "让他就读湖景学校怎么样？",
+      "phrase": "enroll him in",
+      "meaning": "让他入学",
+      "grammar": "What about + doing 表示建议。",
+      "listening": "听到 What about 就知道是新提议，跟住 enrolling him in 后的校名。"
+    },
+    {
+      "index": 42,
+      "start": 224.34,
+      "end": 231.18,
+      "text": "They do have a great outdoor campus where he could finally learn all those outdoor sports you have been wanting him to try.",
+      "zh": "他们确实有一个很棒的户外校园，他最终可以在那里学那些你一直想让他尝试的户外运动。",
+      "phrase": "outdoor campus",
+      "meaning": "户外校园",
+      "grammar": "do have 强调确实有；where 引导定语从句修饰 campus；you have been wanting 现在完成进行时。",
+      "listening": "听到 do have 注意强调，然后 outdoor campus 和 where 后 learn all those outdoor sports，指向你的期望。"
+    },
+    {
+      "index": 43,
+      "start": 231.94,
+      "end": 237.94,
+      "text": "With so much greenery and fresh air, I think his current breathing problems would probably disappear.",
+      "zh": "有这么多绿植和新鲜空气，我觉得他目前的呼吸问题可能会消失。",
+      "phrase": "breathing problems",
+      "meaning": "呼吸问题",
+      "grammar": "with 介词短语表示伴随原因，I think 引导观点，would probably 表示推测。",
+      "listening": "听到 greenery, fresh air 后，注意 breathing problems 和 disappear，了解环境对健康的好处。"
+    },
+    {
+      "index": 44,
+      "start": 239.14,
+      "end": 245.98,
+      "text": "They did just open, though, so I don't think I feel comfortable having our son in the first class of a brand-new school.",
+      "zh": "不过他们才刚开办，所以我觉得让我们的儿子成为这所全新学校第一届学生，我不太放心。",
+      "phrase": "brand-new",
+      "meaning": "全新的",
+      "grammar": "though 置于句中表转折；did just open 表示刚开办，so 引出结果。having our son in the first class 作 feel comfortable 的宾语。",
+      "listening": "听到 just open 和 though 表示转折，后接 don't feel comfortable，抓住 brand-new school 与 first class 的联系。"
+    },
+    {
+      "index": 45,
+      "start": 246.52,
+      "end": 252.3,
+      "text": "Yeah, the classrooms would probably smell like paint, making the air in the school all stuffy.",
+      "zh": "是啊，教室可能会有油漆味，让学校里的空气很闷。",
+      "phrase": "smell like paint",
+      "meaning": "有油漆味",
+      "grammar": "would probably 表推测，making 现在分词作结果状语。",
+      "listening": "听到 yeah 表示附和，然后 paint 和 stuffy 一起解释新学校的问题。"
+    },
+    {
+      "index": 46,
+      "start": 252.84,
+      "end": 254.7,
+      "text": "What about our local school then?",
+      "zh": "那么我们本地的学校呢？",
+      "phrase": "local school",
+      "meaning": "本地学校",
+      "grammar": "then 承接上文表示既然其他不行，考虑本地学校。",
+      "listening": "听到 what about 又提新方案，local school 是目标。"
+    },
+    {
+      "index": 47,
+      "start": 255.04,
+      "end": 260.72,
+      "text": "They have a wonderful arts program that would really challenge Jake in terms of creativity and imagination.",
+      "zh": "他们有一个很棒的艺术课程，能在创造力和想象力方面真正挑战杰克。",
+      "phrase": "arts program",
+      "meaning": "艺术课程",
+      "grammar": "that 引导定语从句修饰 program；in terms of 就...而言。",
+      "listening": "听到 wonderful arts program 时抓住赞美对象，后面 creativity 和 imagination 是具体方面。"
+    },
+    {
+      "index": 48,
+      "start": 261.56,
+      "end": 262.84,
+      "text": "Being practically next door, one of us could take him to school every day before going to work.",
+      "zh": "实际上就在隔壁，我们中的一个人可以每天上班前送他去学校。",
+      "phrase": "practically next door",
+      "meaning": "实际上就在隔壁",
+      "grammar": "Being 现在分词作原因状语；one of us 作主语，could 表示可能性或建议。",
+      "listening": "听到 next door 即离家近，take him to school 表明接送方便。"
+    },
+    {
+      "index": 49,
+      "start": 267.06,
+      "end": 268.16,
+      "text": "I don't know.",
+      "zh": "我不知道。",
+      "phrase": "I don't know",
+      "meaning": "表示不确定",
+      "grammar": "简单句表达犹豫。",
+      "listening": "听到这句可能表示保留态度，别急着下结论，继续听后面解释。"
+    },
+    {
+      "index": 50,
+      "start": 268.42,
+      "end": 279.34,
+      "text": "They have a reputation of being overly strict with the students, not to mention the overwhelming amount of homework they assign, which would lead to a lot of pressure for Jake and me.",
+      "zh": "他们以对学生过于严格而闻名，更不用说他们布置的海量作业，这会给杰克和我带来很大压力。",
+      "phrase": "a reputation of",
+      "meaning": "以...闻名",
+      "grammar": "not to mention 递进；which 引导定语从句指前面整个情况。",
+      "listening": "听到 reputation of 就知道要听负面评价了，overly strict 和 homework 都是问题。"
+    },
+    {
+      "index": 51,
+      "start": 280.06,
+      "end": 282.6,
+      "text": "What if we send him to the place near your mother's house?",
+      "zh": "要是我们把他送到你母亲家附近的那所学校呢？",
+      "phrase": "What if",
+      "meaning": "要是...怎么样",
+      "grammar": "What if + 句子 表示建议或假设。",
+      "listening": "结尾听到 What if 又出新提议，抓住 near your mother's house 确定地点。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 12,
+      "prompt": "What does the man say about Jake?",
+      "answer": "C",
+      "listen": "男士先夸学校，再转折评价孩子，注意同一句里主语从学校变成了 Jake。",
+      "evidence": [
+        40
+      ],
+      "clip": [
+        206.31,
+        220.32
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "He is not outstanding in Science and Math.",
+          "zh": "他在科学和数学方面不突出。",
+          "reason": "科学和数学奖项说的是学校成绩，男士没说 Jake 这两科不突出。",
+          "tag": "张冠李戴",
+          "refs": [
+            40
+          ]
+        },
+        {
+          "key": "B",
+          "text": "He does not have a strong academic record.",
+          "zh": "他没有优秀的学业成绩。",
+          "reason": "男士肯定学校的学业表现，未对 Jake 本人的成绩作负面判断。",
+          "tag": "张冠李戴",
+          "refs": [
+            40
+          ]
+        },
+        {
+          "key": "C",
+          "text": "He is not yet mature enough to live on his own.",
+          "zh": "他还不够成熟,无法独立生活。",
+          "reason": "他担心 Jake 年纪小、还没成熟到能独立生活，这正是他反对现在寄宿的理由。",
+          "tag": "原文概括",
+          "refs": [
+            40
+          ]
+        },
+        {
+          "key": "D",
+          "text": "He does not like Westwood Elementary School.",
+          "zh": "他不喜欢Westwood小学。",
+          "reason": "男士表达自己的顾虑，没有说孩子不喜欢这所学校。",
+          "tag": "无中生有",
+          "refs": [
+            37,
+            40
+          ]
+        }
+      ],
+      "promptZh": "关于杰克，男士说了什么？",
+      "marks": [
+        {
+          "index": 40,
+          "role": "answer",
+          "option": "C",
+          "quote": "he is just not mature enough to live on his own",
+          "reason": "直接对应 C，说明孩子不够成熟独立。"
+        },
+        {
+          "index": 40,
+          "role": "trap",
+          "option": "B",
+          "quote": "their academic record is very strong",
+          "reason": "主语是学校，不是 Jake。"
+        },
+        {
+          "index": 40,
+          "role": "trap",
+          "option": "A",
+          "quote": "many outstanding awards for achievements in Science and Math",
+          "reason": "获奖的是学校，不是 Jake。"
+        },
+        {
+          "index": 37,
+          "role": "trap",
+          "option": "D",
+          "quote": "Westwood Elementary",
+          "reason": "只提到想送 Westwood，没有说孩子不喜欢。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问男士关于杰克的评价。男士先承认 Westwood 学术成绩强、数理获奖多，听到 but 和 he 时注意话题转到孩子本身。wait 后说 not mature enough to live on his own，对应 C。A 和 B 把学校的 strong academic record 和 awards 安到了 Jake 头上，D 原文只是家长在担心孩子小，没说孩子不喜欢那所学校。",
+          "refs": [
+            37,
+            40
+          ]
+        }
+      ],
+      "strategy": "题干问男士对杰克的评价。听到 Westwood 后男士先承认学校成绩好，but 转折后评价 Jake 不成熟。抓住主语 he 和 not mature enough 即可。",
+      "pairs": [
+        {
+          "phrase": "not mature enough to live on his own",
+          "equivalent": "not yet mature enough to live on his own",
+          "note": "原文没有 yet，选项补上 yet，语义一致。",
+          "index": 40
+        }
+      ]
+    },
+    {
+      "number": 13,
+      "prompt": "Why does the woman feel uncomfortable about sending Jake to Lakeview School?",
+      "answer": "B",
+      "listen": "女士先列 Lakeview 的好处，转折后再听她究竟担心哪件事。",
+      "evidence": [
+        44
+      ],
+      "clip": [
+        231.87,
+        246.08
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "It is too far away.",
+          "zh": "太远了。",
+          "reason": "她提到的顾虑和学校开办时间有关，没抱怨距离。",
+          "tag": "无中生有",
+          "refs": []
+        },
+        {
+          "key": "B",
+          "text": "It is newly opened.",
+          "zh": "刚开办不久。",
+          "reason": "学校才刚开办，女士不放心让儿子成为首届学生，所以关键在于学校太新。",
+          "tag": "原文概括",
+          "refs": [
+            44
+          ]
+        },
+        {
+          "key": "C",
+          "text": "It lacks outdoor sports facilities.",
+          "zh": "缺少户外运动设施。",
+          "reason": "她反而看中了这所学校的户外场地和运动机会。",
+          "tag": "与原文相反",
+          "refs": [
+            42,
+            44
+          ]
+        },
+        {
+          "key": "D",
+          "text": "It has too few first-class teachers.",
+          "zh": "一流教师太少。",
+          "reason": "原句的 first class 指首届学生，和教师水平或数量无关。",
+          "tag": "曲解原文",
+          "refs": [
+            44
+          ]
+        }
+      ],
+      "promptZh": "女士为什么对送杰克去湖景学校感到不安？",
+      "marks": [
+        {
+          "index": 44,
+          "role": "answer",
+          "option": "B",
+          "quote": "They did just open, though",
+          "reason": "直接指出学校刚开办，对应 newly opened。"
+        },
+        {
+          "index": 42,
+          "role": "trap",
+          "option": "C",
+          "quote": "great outdoor campus",
+          "reason": "原文说有好户外校园，与 C 缺少设施相反。"
+        },
+        {
+          "index": 44,
+          "role": "trap",
+          "option": "D",
+          "quote": "first class",
+          "reason": "这里指第一届学生，不是教师。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问女士为什么对 Lakeview 不放心。前面听到 outdoor campus 和 breathing problems，是女士先列举的 Lakeview 优点，所以 C 和 D 不能选。真正顾虑出现在 though 后，听到 did just open 和 don't feel comfortable，以及 brand-new school，说明她担心学校太新，选 B。A 的距离原文从未出现。",
+          "refs": [
+            42,
+            44
+          ]
+        }
+      ],
+      "strategy": "题干锁定女士对 Lakeview 的顾虑。听前文有 outdoor campus 和 breathing problems 等优点，但在 though 后出现 did just open 和 don't feel comfortable 才是原因。答案 B 对应 newly opened。",
+      "pairs": [
+        {
+          "phrase": "did just open",
+          "equivalent": "newly opened",
+          "note": "原文说学校刚开办，选项用 newly opened 概括。",
+          "index": 44
+        },
+        {
+          "phrase": "brand-new school",
+          "equivalent": "newly opened",
+          "note": "全新学校对应新开办。",
+          "index": 44
+        }
+      ]
+    },
+    {
+      "number": 14,
+      "prompt": "What does the man say about their local school?",
+      "answer": "C",
+      "listen": "几所学校各有优点，听本地学校出现后男士明确夸了哪一点。",
+      "evidence": [
+        47
+      ],
+      "clip": [
+        246.45,
+        260.82
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "It has a beautiful campus.",
+          "zh": "它有美丽的校园。",
+          "reason": "绿化和户外校园是前面 Lakeview 的优点。",
+          "tag": "张冠李戴",
+          "refs": [
+            42,
+            43
+          ]
+        },
+        {
+          "key": "B",
+          "text": "It is within walking distance.",
+          "zh": "步行就能到。",
+          "reason": "男士也说学校离家近，因此步行可达有一定推断空间；C 直接对应原声的评价。",
+          "tag": "过度推断",
+          "refs": [
+            48
+          ]
+        },
+        {
+          "key": "C",
+          "text": "It has a wonderful arts program.",
+          "zh": "它有出色的艺术课程。",
+          "reason": "男士特意称赞本地学校的艺术课程，认为它能锻炼 Jake 的创造力与想象力。",
+          "tag": "原词复现",
+          "refs": [
+            47
+          ]
+        },
+        {
+          "key": "D",
+          "text": "It is helpful to Jake's breathing problems.",
+          "zh": "它对Jake的呼吸问题有帮助。",
+          "reason": "新鲜空气或许有助呼吸是在介绍 Lakeview 时提的。",
+          "tag": "张冠李戴",
+          "refs": [
+            43
+          ]
+        }
+      ],
+      "promptZh": "关于他们本地的学校，男士说了什么？",
+      "marks": [
+        {
+          "index": 47,
+          "role": "answer",
+          "option": "C",
+          "quote": "They have a wonderful arts program",
+          "reason": "直接对应 C 的艺术课程。"
+        },
+        {
+          "index": 42,
+          "role": "trap",
+          "option": "A",
+          "quote": "great outdoor campus",
+          "reason": "户外校园是 Lakeview 的优点。"
+        },
+        {
+          "index": 48,
+          "role": "trap",
+          "option": "B",
+          "quote": "Being practically next door",
+          "reason": "只说离家近，没直接说 walking distance，且不是对本校的主要评价。"
+        },
+        {
+          "index": 43,
+          "role": "trap",
+          "option": "D",
+          "quote": "breathing problems",
+          "reason": "呼吸问题是 Lakeview 的好处。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问男士对本地学校的评价。听到 What about our local school 后，男士马上说 They have a wonderful arts program，这就是答案 C 的直接依据。后面 Being practically next door 是顺便说接送方便，可能对应 B 的步行距离，但原文没有说 walking distance，且问题问说的内容，应抓最明确的 arts program。A 的校园和 D 的呼吸问题属于 Lakeview。",
+          "refs": [
+            42,
+            43,
+            47,
+            48
+          ]
+        }
+      ],
+      "strategy": "题干焦点在本地学校，男士先赞艺术课程能挑战创造力和想象力，答案 C。注意 B 有距离近，但那是下一句说的方便接送，不是男士最直接的称赞点；如果问说了什么，应选原声明确夸赞的 art program。",
+      "pairs": [
+        {
+          "phrase": "They have a wonderful arts program",
+          "equivalent": "It has a wonderful arts program.",
+          "note": "主语替换，原文 They 指代本地学校，选项 It 同义，其余原词复现。",
+          "index": 47
+        }
+      ]
+    },
+    {
+      "number": 15,
+      "prompt": "What does the woman suggest at the end of the conversation?",
+      "answer": "D",
+      "listen": "最后一句是一个新提议，注意“你母亲”指谁，以及建议的是地点还是求意见。",
+      "evidence": [
+        51
+      ],
+      "clip": [
+        268.35,
+        282.7
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Asking Jake which school he himself prefers to enroll in.",
+          "zh": "询问Jake本人更愿意就读哪所学校。",
+          "reason": "女士直接提出另一个学校选址，没让 Jake 自己选择。",
+          "tag": "无中生有",
+          "refs": []
+        },
+        {
+          "key": "B",
+          "text": "Thinking twice about what is best for Jake's education next year.",
+          "zh": "再三考虑什么对Jake明年的教育最有利。",
+          "reason": "慎重讨论是整段背景，结尾有更具体的提议。",
+          "tag": "过度推断",
+          "refs": [
+            36,
+            51
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Consulting her mother about which school Jake is to attend.",
+          "zh": "咨询她母亲关于Jake该上哪所学校。",
+          "reason": "她提及男士母亲的住址，没有提议向自己的母亲咨询。",
+          "tag": "关系混淆",
+          "refs": [
+            51
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Sending Jake to the school near the home of the man's mother.",
+          "zh": "把Jake送到男士母亲家附近的学校。",
+          "reason": "女士建议考虑男士母亲家附近的那所学校，地点和亲属关系都吻合。",
+          "tag": "原文概括",
+          "refs": [
+            51
+          ]
+        }
+      ],
+      "promptZh": "女士在对话结尾建议了什么？",
+      "marks": [
+        {
+          "index": 51,
+          "role": "answer",
+          "option": "D",
+          "quote": "send him to the place near your mother's house",
+          "reason": "直接对应 D 的送孩子去男士母亲家附近学校。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "结尾听到 What if，知道女士提出新建议，重点抓地点。听到 send him to the place near your mother's house，注意 your mother 指男士的母亲，所以建议的是送孩子去男士母亲家附近的学校，选 D。A 让孩子自己选原文没提；C 说咨询女士妈妈，混淆了亲属关系。",
+          "refs": [
+            51
+          ]
+        }
+      ],
+      "strategy": "题干锁定结尾的女士建议。最后 What if 引出提议，地点是 near your mother's house，your mother 指男士的母亲，所以答案是 D。",
+      "pairs": [
+        {
+          "phrase": "send him to the place",
+          "equivalent": "Sending Jake to the school",
+          "note": "原文用 him 指 Jake，place 指 school，动词变为动名词。",
+          "index": 51
+        },
+        {
+          "phrase": "near your mother's house",
+          "equivalent": "near the home of the man's mother",
+          "note": "your mother 对应 the man's mother，house 对应 home，均为男士母亲家附近。",
+          "index": 51
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "这段对话是一对夫妇在为儿子杰克明年上学选校。一方提议 Westwood 寄宿学校，但另一方认为孩子太小不成熟。随后他们比较了 Lakeview 和本地学校：Lakeview 户外环境好、空气新鲜，但学校刚开办让人不放心；本地学校艺术课程出色且离家近，却担心过于严格、作业太多。最后女士提出考虑男士母亲家附近的那所学校，对话在开放建议中结束。",
+      "refs": [
+        36,
+        37,
+        40,
+        41,
+        42,
+        44,
+        47,
+        50,
+        51
+      ]
+    }
+  ]
+}

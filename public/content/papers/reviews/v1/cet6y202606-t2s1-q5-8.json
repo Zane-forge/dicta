@@ -1,0 +1,870 @@
+{
+  "edition": "2026 年 6 月六级 · 第 2 套",
+  "sectionName": "Section A · Conversation 2",
+  "titleEn": "Two Pharmacists Discuss Work and a Medication Program",
+  "titleZh": "两位药剂师的工作交流",
+  "summary": "两位药剂师在对话。男士日常配药、与患者沟通，女士分享了处理药物相互作用病例的经历，患者听取建议后医生换药。男士还介绍了他正在开发的面向慢病患者的用药管理项目，包括审查用药、短信提醒，并指出用药依从性差是老年患者的大问题。",
+  "structure": [
+    {
+      "label": "寒暄与职业确认",
+      "detail": "两人互相问候并确认都在配药、与患者沟通",
+      "start": 24,
+      "end": 29
+    },
+    {
+      "label": "一个药物相互作用病例",
+      "detail": "女士讲述处理经过，患者听从建议后医生换药",
+      "start": 30,
+      "end": 38
+    },
+    {
+      "label": "职业成就感与流感疫苗",
+      "detail": "两人感慨工作价值，又提到很多人来打流感疫苗",
+      "start": 39,
+      "end": 44
+    },
+    {
+      "label": "用药管理项目",
+      "detail": "男士介绍面向慢病患者的项目内容、反馈及短信提醒",
+      "start": 45,
+      "end": 57
+    }
+  ],
+  "difficulty": "医学场景词汇密集，如 prescription、interaction、non-adherence、therapy management 等；人物身份需从 Same here 和 expertise 推断；话题在病例、疫苗、项目间切换，容易混淆谁在说什么。听时注意主语切换和问题所属。",
+  "id": "cet6y202606-t2s1-q5-8",
+  "groupId": "cet6y202606-t2-p1-q1-8",
+  "section": "t2s1",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/2026-06-2.json",
+  "title": "Conversation 2 · Questions 5–8",
+  "audio": "cet6y202606/audio/cet6y202606-t2-p1.mp3",
+  "passageAudio": {
+    "start": 185.13,
+    "end": 384.51
+  },
+  "sentences": [
+    {
+      "index": 24,
+      "start": 186.43,
+      "end": 188.11,
+      "text": "Hey there, Paul.",
+      "zh": "你好啊，保罗。",
+      "phrase": "Hey there",
+      "meaning": "嗨，你好",
+      "grammar": "呼格，直接称呼对方名字 Paul。",
+      "listening": "先听 Hey there，再听人名 Paul，确认叫的是谁。"
+    },
+    {
+      "index": 25,
+      "start": 188.11,
+      "end": 189.13,
+      "text": "How's it going?",
+      "zh": "最近怎么样？",
+      "phrase": "How's it going?",
+      "meaning": "最近怎么样？",
+      "grammar": "常用口语问候，不用回答细节。",
+      "listening": "听到 How's 开头，判断这是在寒暄。"
+    },
+    {
+      "index": 26,
+      "start": 189.13,
+      "end": 190.19,
+      "text": "Hi, Suzanne.",
+      "zh": "嗨，苏珊娜。",
+      "phrase": "Hi",
+      "meaning": "嗨",
+      "grammar": "直接称呼对方 Suzanne，回礼。",
+      "listening": "听 Suzanne 确认对方名字。"
+    },
+    {
+      "index": 27,
+      "start": 190.13,
+      "end": 198.33,
+      "text": "Just keeping busy with the usual stuff, filling prescriptions, talking to patients about their medications, that kind of thing.",
+      "zh": "就是照常忙些工作，配药、和病人聊他们的用药，这类事情。",
+      "phrase": "filling prescriptions",
+      "meaning": "按处方配药",
+      "grammar": "keeping busy with 后接并列的动名词短语，说明日常工作内容。",
+      "listening": "先听 filling prescriptions，再听 talking to patients，确认说话人的职业线索。"
+    },
+    {
+      "index": 28,
+      "start": 198.23,
+      "end": 199.45,
+      "text": "How about you?",
+      "zh": "你呢？",
+      "phrase": "How about you?",
+      "meaning": "那你呢？",
+      "grammar": "承接上句，问对方同样问题。",
+      "listening": "听到 How about you，留意对方接下来的回答。"
+    },
+    {
+      "index": 29,
+      "start": 199.39,
+      "end": 204.29,
+      "text": "Same here, although I did have an interesting case come in this morning.",
+      "zh": "我也一样，不过今天早上我确实遇到一个有趣的病例。",
+      "phrase": "Same here",
+      "meaning": "我也一样",
+      "grammar": "Same here 指自己也做着同样的工作；although 后转折引入新话题。",
+      "listening": "先听 Same here，确认女士与男士职业相同；再听 although 后的 interesting case。"
+    },
+    {
+      "index": 30,
+      "start": 204.19,
+      "end": 212.23,
+      "text": "A patient came in, inquiring about a medication that had a potential interaction with another medication she was already taking.",
+      "zh": "一位病人进来，询问一种可能会与她正在服用的另一种药物发生相互作用的药。",
+      "phrase": "potential interaction",
+      "meaning": "潜在的相互作用",
+      "grammar": "inquiring about 后接 a medication，that 引导定语从句说明药物的潜在问题。",
+      "listening": "抓住 potential interaction 和 another medication，理清几个药物之间的关系。"
+    },
+    {
+      "index": 31,
+      "start": 213.03,
+      "end": 214.19,
+      "text": "Oh, that's always tricky.",
+      "zh": "哦，这种事总是很棘手。",
+      "phrase": "tricky",
+      "meaning": "棘手的，难处理的",
+      "grammar": "that 指上文的药物相互作用问题；always 表示这类情况常见。",
+      "listening": "听到 that's always tricky，判断说话人对这类情况的看法。"
+    },
+    {
+      "index": 32,
+      "start": 214.73,
+      "end": 215.45,
+      "text": "What did you do?",
+      "zh": "那你怎么做的？",
+      "phrase": "What did you do?",
+      "meaning": "你做了什么？",
+      "grammar": "一般过去时，询问对方过去的处理方式。",
+      "listening": "听到 What did you do，留意后面女士描述的步骤。"
+    },
+    {
+      "index": 33,
+      "start": 215.95,
+      "end": 221.61,
+      "text": "I explained the issue to her as best I could, and recommended she double-check with her doctor.",
+      "zh": "我尽力向她解释了这个情况，并建议她和她的医生再确认一下。",
+      "phrase": "double-check with",
+      "meaning": "与……再次确认",
+      "grammar": "and 连接两个并列谓语 explained 和 recommended；as best I could 表示尽力。",
+      "listening": "先听 recommended，再听 she double-check with her doctor，分清谁去找谁。"
+    },
+    {
+      "index": 34,
+      "start": 222.07,
+      "end": 222.93,
+      "text": "And you know what?",
+      "zh": "你猜怎么着？",
+      "phrase": "you know what",
+      "meaning": "你猜怎么着？",
+      "grammar": "口语插入语，引出意外或戏剧性的结果。",
+      "listening": "听到 And you know what，预测后面是结果。"
+    },
+    {
+      "index": 35,
+      "start": 223.11,
+      "end": 227.99,
+      "text": "She actually followed my advice, and the doctor ended up switching the patient's medication.",
+      "zh": "她真的听了我的建议，医生最后给病人换了药。",
+      "phrase": "followed my advice",
+      "meaning": "听从了我的建议",
+      "grammar": "actually 强调事实；and 后补充医生后续动作，主语切换为 the doctor。",
+      "listening": "先听 She actually followed my advice，确认患者听从；再听 the doctor ended up switching。"
+    },
+    {
+      "index": 36,
+      "start": 228.61,
+      "end": 229.47,
+      "text": "Ah, that's great.",
+      "zh": "啊，那真不错。",
+      "phrase": "that's great",
+      "meaning": "那太好了",
+      "grammar": "指示代词 that 指上文的积极结果。",
+      "listening": "听到 that's great，确认说话人认可这个结果。"
+    },
+    {
+      "index": 37,
+      "start": 229.99,
+      "end": 231.37,
+      "text": "You must feel quite accomplished.",
+      "zh": "你一定很有成就感吧。",
+      "phrase": "feel quite accomplished",
+      "meaning": "感到很有成就感",
+      "grammar": "must 表推测；accomplished 是形容词作表语。",
+      "listening": "听 Feel quite accomplished，判断这是在夸赞对方。"
+    },
+    {
+      "index": 38,
+      "start": 231.91,
+      "end": 232.25,
+      "text": "Totally.",
+      "zh": "完全是的。",
+      "phrase": "Totally",
+      "meaning": "完全同意",
+      "grammar": "副词单独成句，表示强烈同意。",
+      "listening": "听到 Totally，确认男士完全同意对方的评价。"
+    },
+    {
+      "index": 39,
+      "start": 232.87,
+      "end": 240.75,
+      "text": "These moments are the highlights of my routine work, employing my pharmaceutical expertise to the benefit of people's health and well-being.",
+      "zh": "这些时刻是我日常工作中的亮点，用我的药学专业知识造福人们的健康。",
+      "phrase": "pharmaceutical expertise",
+      "meaning": "药学专业知识",
+      "grammar": "These moments 指前面成功帮助病人的时刻；employing 现在分词说明方式。",
+      "listening": "先听 highlights，再听 employing my pharmaceutical expertise，确认男士的职业自豪感。"
+    },
+    {
+      "index": 40,
+      "start": 241.29,
+      "end": 242.05,
+      "text": "I fully agree.",
+      "zh": "我完全同意。",
+      "phrase": "fully agree",
+      "meaning": "完全同意",
+      "grammar": "fully 修饰 agree，表示毫不保留的赞同。",
+      "listening": "听到 fully agree，确认说话人赞同上文的观点。"
+    },
+    {
+      "index": 41,
+      "start": 243.19,
+      "end": 248.33,
+      "text": "Unfortunately, the opposite is true when the patient is too stubborn and they refuse to listen to us.",
+      "zh": "不幸的是，当病人太固执、不听我们劝告时，情况就正好相反。",
+      "phrase": "too stubborn",
+      "meaning": "太固执",
+      "grammar": "the opposite is true 指与前面的 highlights 相反；when 引导时间状语从句。",
+      "listening": "先听 Unfortunately，再听 too stubborn 和 refuse to listen，把握负面情况。"
+    },
+    {
+      "index": 42,
+      "start": 248.85,
+      "end": 249.41,
+      "text": "So true.",
+      "zh": "太对了。",
+      "phrase": "So true",
+      "meaning": "千真万确",
+      "grammar": "口语表达，表示非常同意。",
+      "listening": "听到 So true，确认对方有同感。"
+    },
+    {
+      "index": 43,
+      "start": 250.13,
+      "end": 255.75,
+      "text": "In other developments, we've had a lot of people coming in to get their flu shots, which is always good to see.",
+      "zh": "另外，最近有很多人来打流感疫苗，看到这种情况总是很好。",
+      "phrase": "flu shots",
+      "meaning": "流感疫苗注射",
+      "grammar": "In other developments 表示话题转换；which 引导非限制性定语从句补充评价。",
+      "listening": "先听 flu shots，再听 always good to see，留意话题从病例转到疫苗接种。"
+    },
+    {
+      "index": 44,
+      "start": 256.1,
+      "end": 257.0,
+      "text": "Good, good.",
+      "zh": "好，好。",
+      "phrase": "Good, good",
+      "meaning": "好，好",
+      "grammar": "重复表示同意或鼓励对方继续说。",
+      "listening": "听到两个 good，确认对方接话。"
+    },
+    {
+      "index": 45,
+      "start": 257.24,
+      "end": 262.94,
+      "text": "I've been working on a new medication therapy management program for our patients with chronic conditions.",
+      "zh": "我一直在做一个新的药物疗法管理项目，面向患有慢性病的患者。",
+      "phrase": "medication therapy management program",
+      "meaning": "药物疗法管理项目",
+      "grammar": "现在完成进行时 have been working on 表示持续进行；for our patients 说明对象。",
+      "listening": "先听 I've been working on，再听 new medication therapy management program，抓住项目名称。"
+    },
+    {
+      "index": 46,
+      "start": 263.38,
+      "end": 266.21,
+      "text": "It helps patients manage their medications more effectively.",
+      "zh": "它帮助病人更有效地管理他们的用药。",
+      "phrase": "manage their medications",
+      "meaning": "管理他们的用药",
+      "grammar": "It 指上文的 program；help sb do sth 结构中 do 前可省 to。",
+      "listening": "听到 manage their medications more effectively，确认项目的作用。"
+    },
+    {
+      "index": 47,
+      "start": 267.13,
+      "end": 268.31,
+      "text": "That sounds interesting.",
+      "zh": "这听起来很有意思。",
+      "phrase": "sounds interesting",
+      "meaning": "听起来很有趣",
+      "grammar": "That 指上文的项目；感官动词 sound 后接形容词。",
+      "listening": "听到 That sounds interesting，确认说话人对项目感兴趣。"
+    },
+    {
+      "index": 48,
+      "start": 268.99,
+      "end": 273.69,
+      "text": "We review all of their medications, and make sure that they're taking them as prescribed.",
+      "zh": "我们检查他们所有的药物，确保他们按医嘱服药。",
+      "phrase": "as prescribed",
+      "meaning": "按医嘱",
+      "grammar": "make sure 后接 that 从句，说明审查的目的。",
+      "listening": "先听 review all of their medications，再听 as prescribed，确认具体做法。"
+    },
+    {
+      "index": 49,
+      "start": 274.47,
+      "end": 278.05,
+      "text": "We also look for any potential drug interactions or side effects.",
+      "zh": "我们还会排查任何潜在的药物相互作用或副作用。",
+      "phrase": "side effects",
+      "meaning": "副作用",
+      "grammar": "also look for 表示除了检查用药外，还排查相互作用和副作用。",
+      "listening": "听到 also look for，再听 drug interactions or side effects，记住两个排查对象。"
+    },
+    {
+      "index": 50,
+      "start": 279.31,
+      "end": 281.83,
+      "text": "Patient response has so far been very positive.",
+      "zh": "到目前为止，病人的反馈非常积极。",
+      "phrase": "so far",
+      "meaning": "到目前为止",
+      "grammar": "so far 与现在时搭配，表示至今的情况。",
+      "listening": "听到 Patient response 和 very positive，确认反馈良好。"
+    },
+    {
+      "index": 51,
+      "start": 282.59,
+      "end": 287.09,
+      "text": "Some have reported seeing improvements in their health, which is really rewarding to see.",
+      "zh": "有些人报告说健康状况有所改善，这让人很有成就感。",
+      "phrase": "seeing improvements",
+      "meaning": "看到改善",
+      "grammar": "Some 指 some patients；which 引导非限制性定语从句修饰前面整个主句。",
+      "listening": "先听 Some have reported，再听 improvements in their health，确认是哪些改善。"
+    },
+    {
+      "index": 52,
+      "start": 287.37,
+      "end": 288.33,
+      "text": "That's great to hear.",
+      "zh": "听你这么说真好。",
+      "phrase": "That's great to hear",
+      "meaning": "听到这话真好",
+      "grammar": "it 作形式主语，真正主语是 to hear；that 指上文的好消息。",
+      "listening": "听到 That's great to hear，确认说话人回应积极。"
+    },
+    {
+      "index": 53,
+      "start": 288.83,
+      "end": 290.79,
+      "text": "Do you use text message reminders?",
+      "zh": "你们使用短信提醒吗？",
+      "phrase": "text message reminders",
+      "meaning": "短信提醒",
+      "grammar": "一般疑问句，Do you use 后接名词短语，询问某措施。",
+      "listening": "听到 Do you use 和 text message reminders，记下这是询问是否使用该措施。"
+    },
+    {
+      "index": 54,
+      "start": 292.03,
+      "end": 292.99,
+      "text": "Yes, absolutely.",
+      "zh": "是的，当然。",
+      "phrase": "absolutely",
+      "meaning": "当然，绝对地",
+      "grammar": "单独用 absolutely 表示肯定回答。",
+      "listening": "听到 Yes, absolutely，确认对方肯定的答复。"
+    },
+    {
+      "index": 55,
+      "start": 293.81,
+      "end": 294.89,
+      "text": "It's a great idea.",
+      "zh": "这是个好主意。",
+      "phrase": "a great idea",
+      "meaning": "一个好主意",
+      "grammar": "It 指上文的短信提醒；主系表结构表达评价。",
+      "listening": "听到 great idea，判断说话人认可这个做法。"
+    },
+    {
+      "index": 56,
+      "start": 295.55,
+      "end": 300.15,
+      "text": "Medication non-adherence is a big problem, especially for older patients.",
+      "zh": "用药依从性差是个大问题，对老年患者尤其严重。",
+      "phrase": "Medication non-adherence",
+      "meaning": "用药依从性差",
+      "grammar": "non-adherence 是 adherence 的反义名词，表示不遵从；especially for 突出老年群体。",
+      "listening": "先听 Medication non-adherence，再等 especially for older patients，抓住问题的核心。"
+    },
+    {
+      "index": 57,
+      "start": 300.67,
+      "end": 306.99,
+      "text": "We're still in the early stages of the program, but I'm hopeful that it will make a real difference for our patients.",
+      "zh": "我们仍处于项目早期阶段，但我希望它真能对患者有所改变。",
+      "phrase": "early stages",
+      "meaning": "早期阶段",
+      "grammar": "but 连接转折，前句说阶段，后句表达希望；make a real difference 表示产生真正影响。",
+      "listening": "先听 early stages，再听 but 后的 hopeful 和 make a real difference，分清现状与期待。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 5,
+      "prompt": "What do we learn about the speakers?",
+      "answer": "D",
+      "listen": "四项都在描述两个人。先听一人日常做什么，再看另一人是否也这样做。",
+      "evidence": [
+        29
+      ],
+      "clip": [
+        189.07,
+        204.29
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "They often share each other's experiences.",
+          "zh": "两人经常交流经历",
+          "tag": "过度推断",
+          "reason": "这次对话中他们交换了经历，看不出交流频率。",
+          "refs": [
+            27,
+            29
+          ]
+        },
+        {
+          "key": "B",
+          "text": "They enjoy interacting with patients.",
+          "zh": "两人喜欢和患者交流",
+          "tag": "过度推断",
+          "reason": "跟患者谈用药是职责，不能由此判断两人都喜欢聊天。",
+          "refs": [
+            27
+          ]
+        },
+        {
+          "key": "C",
+          "text": "They always do things tricky.",
+          "zh": "两人做事总很棘手",
+          "tag": "以偏概全",
+          "reason": "tricky 形容具体的一起药物相互作用病例，C 把范围扩到平时所有事。",
+          "refs": [
+            31
+          ]
+        },
+        {
+          "key": "D",
+          "text": "They are both pharmacists.",
+          "zh": "两人都是药剂师",
+          "tag": "综合推断",
+          "reason": "男士配药、女士也做这份工作，后面还提到自己的药学专长。",
+          "refs": [
+            27,
+            29,
+            39
+          ]
+        }
+      ],
+      "promptZh": "关于说话人，我们了解到什么？",
+      "marks": [
+        {
+          "index": 29,
+          "role": "answer",
+          "option": "D",
+          "quote": "Same here",
+          "reason": "女士表示自己也做同样的工作，结合上文可知两人同为药剂师。"
+        },
+        {
+          "index": 27,
+          "role": "support",
+          "option": "D",
+          "quote": "filling prescriptions",
+          "reason": "Paul 描述的工作内容与药剂师相符。"
+        },
+        {
+          "index": 27,
+          "role": "trap",
+          "option": "B",
+          "quote": "talking to patients about their medications",
+          "reason": "与病人沟通是工作职责，不能推出喜欢互动。"
+        },
+        {
+          "index": 31,
+          "role": "trap",
+          "option": "C",
+          "quote": "tricky",
+          "reason": "这里说的是具体病例棘手，C 把范围扩大到两人所有事。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "对话开头，保罗先说自己忙着配药、和病人谈用药，苏珊娜回答“Same here”，据此可判断两人都在做同样的药剂师工作。后面男士又提到自己的 pharmaceutical expertise，进一步印证。题干问说话人的身份或共同点，选 D。C 里的 tricky 只是形容一个具体病例，不能推出两人做事总很棘手。",
+          "refs": [
+            27,
+            29,
+            31,
+            39
+          ]
+        }
+      ],
+      "strategy": "题干问说话人的共同身份。从男士描述配药、与患者谈用药，到女士回应 Same here，说明两人工作相同。tricky 等词只形容个案，不能扩大为两人处事方式。",
+      "pairs": [
+        {
+          "phrase": "Same here",
+          "equivalent": "both",
+          "note": "女士表示自己也一样，推出两人都是药剂师。",
+          "index": 29
+        },
+        {
+          "phrase": "filling prescriptions",
+          "equivalent": "pharmacists",
+          "note": "配药是药剂师的典型工作。",
+          "index": 27
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "prompt": "What does the woman say about an interesting case she had?",
+      "answer": "C",
+      "listen": "留意三个角色。是谁建议谁核对，最后又是谁改了药？",
+      "evidence": [
+        35
+      ],
+      "clip": [
+        214.66,
+        228.01
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "The doctor ended up admitting his mistake.",
+          "zh": "医生认错",
+          "tag": "无中生有",
+          "reason": "医生后来换了药，录音没有他说自己犯错的情节。",
+          "refs": [
+            35
+          ]
+        },
+        {
+          "key": "B",
+          "text": "The patient consulted another doctor.",
+          "zh": "患者另找医生",
+          "tag": "概念偷换",
+          "reason": "her doctor 指她自己的医生，B 多加了 another。",
+          "refs": [
+            33
+          ]
+        },
+        {
+          "key": "C",
+          "text": "The patient actually took her advice.",
+          "zh": "患者听取了女士的建议",
+          "tag": "同义改写",
+          "reason": "followed my advice 就是听了女士的建议。",
+          "refs": [
+            33,
+            35
+          ]
+        },
+        {
+          "key": "D",
+          "text": "The doctor double-checked with her.",
+          "zh": "医生找女士复核",
+          "tag": "主体偷换",
+          "reason": "去找医生复核的是患者，D 颠倒了核对的方向。",
+          "refs": [
+            33
+          ]
+        }
+      ],
+      "promptZh": "女士对于她遇到的一个有趣病例说了什么？",
+      "marks": [
+        {
+          "index": 35,
+          "role": "answer",
+          "option": "C",
+          "quote": "She actually followed my advice",
+          "reason": "患者真的照做，对应听取建议。"
+        },
+        {
+          "index": 35,
+          "role": "trap",
+          "option": "A",
+          "quote": "the doctor ended up switching",
+          "reason": "医生说换药，不是认错。"
+        },
+        {
+          "index": 33,
+          "role": "trap",
+          "option": "B",
+          "quote": "with her doctor",
+          "reason": "患者咨询的是自己的医生，不是另一个医生。"
+        },
+        {
+          "index": 33,
+          "role": "trap",
+          "option": "D",
+          "quote": "recommended she double-check",
+          "reason": "建议患者去找医生复核，D 把方向说反了。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问女士对一个有趣病例说了什么。先听女士说一位病人咨询药物相互作用，这是背景；关键在她说自己 recommended she double-check with her doctor，然后听到 She actually followed my advice，说明患者照做了。后面医生说 switching medication，是患者听从后的结果，不是医生找女士复核。选 C。",
+          "refs": [
+            33,
+            35
+          ]
+        }
+      ],
+      "strategy": "题干问女士对病例的说法。先定位有趣病例和女士建议，再听患者是否照做。注意 doctor 是最后才出现的动作执行者，不要与 double-check 的主语混淆。",
+      "pairs": [
+        {
+          "phrase": "She actually followed my advice",
+          "equivalent": "actually took her advice",
+          "note": "同义改写，follow 替换为 take，主语从 She 变为 The patient。",
+          "index": 35
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "prompt": "What does the man say he has been working on?",
+      "answer": "B",
+      "listen": "对话连续换话题。只标某人明确说自己正在做的工作，留心工作名称后的用途。",
+      "evidence": [
+        45
+      ],
+      "clip": [
+        250.06,
+        266.23
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "A proposal for applying flu shots more effectively.",
+          "zh": "提高流感接种效率的提案",
+          "tag": "无中生有",
+          "reason": "录音提到接种人数多，没有提出提高接种效率的计划。",
+          "refs": [
+            43
+          ]
+        },
+        {
+          "key": "B",
+          "text": "A new medication therapy management program.",
+          "zh": "新的用药管理项目",
+          "tag": "原词复现",
+          "reason": "男士在做新项目，帮助慢性病患者管理用药。",
+          "refs": [
+            45
+          ]
+        },
+        {
+          "key": "C",
+          "text": "A novel strategy to persuade stubborn patients.",
+          "zh": "说服固执患者的策略",
+          "tag": "无中生有",
+          "reason": "固执的患者是两人先前感叹的困难，没有人说在设计劝服策略。",
+          "refs": [
+            41
+          ]
+        },
+        {
+          "key": "D",
+          "text": "A therapy for patients with similar conditions.",
+          "zh": "给同类患者一种治疗",
+          "tag": "概念偷换",
+          "reason": "这是核查患者如何用药的项目，D 将它说成治疗疾病的一种疗法。",
+          "refs": [
+            45,
+            46
+          ]
+        }
+      ],
+      "promptZh": "男士说他一直在做什么？",
+      "marks": [
+        {
+          "index": 45,
+          "role": "answer",
+          "option": "B",
+          "quote": "new medication therapy management program",
+          "reason": "项目名称原词复现。"
+        },
+        {
+          "index": 43,
+          "role": "trap",
+          "option": "A",
+          "quote": "get their flu shots",
+          "reason": "原文说人们来打疫苗，没有提高接种效率的提案。"
+        },
+        {
+          "index": 41,
+          "role": "trap",
+          "option": "C",
+          "quote": "too stubborn",
+          "reason": "患者固执是两人的感叹，并非劝说策略。"
+        },
+        {
+          "index": 45,
+          "role": "trap",
+          "option": "D",
+          "quote": "patients with chronic conditions",
+          "reason": "项目面向慢病患者，不是治疗疾病的方法。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问男士一直在做什么。录音中他先说 I've been working on，接着直接给出 a new medication therapy management program，项目名称与 B 一致。前面提到 flu shots 只是很多人来打疫苗，不是男士的提案；后面说 helps patients manage medications，也说明是管理项目而非治疗疾病。选 B。",
+          "refs": [
+            45
+          ]
+        }
+      ],
+      "strategy": "题干问男士当前的工作。用 I've been working on 定位，抓项目名称。flu shots 和 stubborn patients 都是之前话题，不要张冠李戴。",
+      "pairs": [
+        {
+          "phrase": "new medication therapy management program",
+          "equivalent": "new medication therapy management program",
+          "note": "项目名称原词复现。",
+          "index": 45
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "prompt": "What is a big problem, especially for older patients according to the woman?",
+      "answer": "C",
+      "listen": "听到短信先别急着选。留意交谈中哪些是解决办法，讲话人又把哪个现象称为 a big problem。",
+      "evidence": [
+        56
+      ],
+      "clip": [
+        293.75,
+        300.17
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Inability to send text messages.",
+          "zh": "不会发短信",
+          "tag": "无中生有",
+          "reason": "他们讨论的是发提醒这项措施，没人提患者不会发短信。",
+          "refs": [
+            53
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Distrust in pharmaceutical experts.",
+          "zh": "不信任药学专家",
+          "tag": "过度推断",
+          "reason": "先前说有患者固执，没有把老年患者的问题概括成不信专家。",
+          "refs": [
+            41
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Medication non-adherence.",
+          "zh": "未按医嘱用药",
+          "tag": "原词复现",
+          "reason": "说话人明确点出未能按要求服药，尤其在老年患者中突出。",
+          "refs": [
+            56
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Need for constant reminding.",
+          "zh": "总得有人提醒",
+          "tag": "概念偷换",
+          "reason": "需要提醒和未按医嘱用药有关，但原文明确点名的是后者。",
+          "refs": [
+            53,
+            56
+          ]
+        }
+      ],
+      "promptZh": "女士认为对老年患者尤其严重的大问题是什么？",
+      "marks": [
+        {
+          "index": 56,
+          "role": "answer",
+          "option": "C",
+          "quote": "Medication non-adherence",
+          "reason": "原词出现，题干问的大问题。"
+        },
+        {
+          "index": 53,
+          "role": "trap",
+          "option": "A",
+          "quote": "text message reminders",
+          "reason": "这里谈的是短信提醒措施，患者不会发短信原文未提。"
+        },
+        {
+          "index": 41,
+          "role": "trap",
+          "option": "B",
+          "quote": "too stubborn",
+          "reason": "患者固执与不信任专家不是一回事。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问女士认为对老年患者尤其严重的大问题是什么。录音中先出现 text message reminders，但那是问项目是否用短信提醒，回应说是个好主意。接着女士说 Medication non-adherence is a big problem，后面 especially for older patients 进一步锁定。这里的大问题就是不按医嘱用药，选 C。",
+          "refs": [
+            53,
+            56
+          ]
+        }
+      ],
+      "strategy": "题干问老年患者的大问题。先听到短信提醒是措施，不要误选；真正的大问题由 Medication non-adherence 直接点出，并接 especially for older patients。",
+      "pairs": [
+        {
+          "phrase": "Medication non-adherence",
+          "equivalent": "Medication non-adherence",
+          "note": "原词复现，对应题干中的大问题。",
+          "index": 56
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "这段对话发生在两位药剂师之间。男士先说自己在配药、和病人谈用药，女士回应 Same here，表明两人从事同一工作。接着女士讲了一个药物相互作用病例：她建议患者去和医生确认，患者照做后医生换了药。两人由此感叹专业知识的价值，也提到固执患者让人无奈。后来男士谈到自己正在做的慢病用药管理项目，包括检查用药、排查相互作用和短信提醒，最后女士指出用药依从性差是老年患者的大问题。整体从寒暄递进到职业经历和项目介绍。",
+      "refs": [
+        24,
+        27,
+        29,
+        33,
+        35,
+        39,
+        41,
+        43,
+        45,
+        46,
+        48,
+        49,
+        53,
+        56
+      ]
+    }
+  ]
+}

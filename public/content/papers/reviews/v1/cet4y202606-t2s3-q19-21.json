@@ -1,0 +1,543 @@
+{
+  "edition": "2026 年 6 月四级 · 第 2 套",
+  "sectionName": "Section C · Passage 2",
+  "titleEn": "Highly Processed Foods and Health",
+  "titleZh": "高度加工食品与健康",
+  "summary": "高度加工食品在美国饮食中占比很高。新研究发现，它们虽便宜方便，却有损健康：吃高度加工饮食的人摄入更多热量并增重。更意外的是，糖、脂肪和盐并非暴食主因，进食速度可能才是关键。",
+  "structure": [
+    {
+      "label": "背景与健康代价",
+      "detail": "高度加工食品的占比及新研究的核心结论",
+      "start": 14,
+      "end": 15
+    },
+    {
+      "label": "研究设计与主要发现",
+      "detail": "热量摄入和体重变化对比",
+      "start": 16,
+      "end": 17
+    },
+    {
+      "label": "意外发现",
+      "detail": "营养素并非暴食主因，其他研究佐证健康风险",
+      "start": 18,
+      "end": 20
+    },
+    {
+      "label": "进食速度与理论解释",
+      "detail": "吃得更快、食物质地及饱腹信号延迟",
+      "start": 21,
+      "end": 25
+    }
+  ],
+  "difficulty": "数字与比较较多，如 60%、500 calories、two pounds，容易混淆。转折和否定（But、unexpected、didn't seem）是听辨关键，需要区分新研究与先前研究的结论。",
+  "id": "cet4y202606-t2s3-q19-21",
+  "groupId": "cet4y202606-t2-p3-q16-25",
+  "section": "t2s3",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/cet4-2026-06-2.json",
+  "title": "Passage 2 · Questions 19–21",
+  "audio": "cet4y202606/audio/cet4y202606-t2-p3.mp3",
+  "passageAudio": {
+    "start": 188.02,
+    "end": 361.3
+  },
+  "sentences": [
+    {
+      "index": 14,
+      "start": 189.8,
+      "end": 199.8,
+      "text": "Highly processed foods—the kinds made with lots of sugar, fat and salt—make up as much as 60% of the average American diet.",
+      "zh": "高度加工食品——那些加入大量糖、脂肪和盐的食品——占美国人平均饮食的60%之多。",
+      "phrase": "make up",
+      "meaning": "构成，占（比例）",
+      "grammar": "主语 Highly processed foods，破折号中间是插入语解释说明，谓语 make up，宾语 60%。as much as 表示多达。",
+      "listening": "听到 60% 时确认说的是占比，插入语不用纠结。"
+    },
+    {
+      "index": 15,
+      "start": 200.46,
+      "end": 206.18,
+      "text": "But a new study shows that their low price and convenience come at a cost to health.",
+      "zh": "但一项新研究显示，它们低廉的价格和便利性是以健康为代价的。",
+      "phrase": "come at a cost to",
+      "meaning": "以……为代价，对……有负面影响",
+      "grammar": "But 转折。that 引导宾语从句，their 指代高度加工食品。come at a cost to health 是固定搭配。",
+      "listening": "听到 But 和 a new study 后，注意后面的结论。low price and convenience 连着听。"
+    },
+    {
+      "index": 16,
+      "start": 207.1,
+      "end": 218.0,
+      "text": "The study found that when people ate a highly processed diet, they consumed about 500 more calories per day than they did when they ate a less processed diet.",
+      "zh": "研究发现，人们吃高度加工饮食时，每天比吃较少加工饮食时多摄入约500千卡热量。",
+      "phrase": "consumed about 500 more calories",
+      "meaning": "多摄入约500千卡",
+      "grammar": "比较结构，when引导时间状语从句，than they did 代替 consumed。注意比较对象。",
+      "listening": "听清两个 diet 的对比，抓住 more calories 和数字。"
+    },
+    {
+      "index": 17,
+      "start": 219.7,
+      "end": 228.42,
+      "text": "They also gained two pounds over two weeks, even though both diets had the same amounts of nutrients, like sugar, fat, fiber and salt.",
+      "zh": "尽管两种饮食所含的糖、脂肪、纤维和盐等营养成分量相同，他们在两周内还是增重了两磅。",
+      "phrase": "gained two pounds",
+      "meaning": "增重两磅",
+      "grammar": "even though 引导让步状语从句，both diets 指前面提到的两种饮食。like 举例。",
+      "listening": "听到 also 和 gained 后注意增重数据。even though 后面说营养成分相同，是重要限定。"
+    },
+    {
+      "index": 18,
+      "start": 229.36,
+      "end": 238.12,
+      "text": "It wasn't a shock to find highly processed foods weren't healthy; other research has linked them to a higher risk of cancer and obesity.",
+      "zh": "发现高度加工食品不健康并不令人震惊；其他研究已将它们与更高的癌症和肥胖风险联系起来。",
+      "phrase": "linked them to",
+      "meaning": "将……与……联系起来",
+      "grammar": "分号连接两个分句。It wasn't a shock 中的 it 指后面的 to find...。后半句 other research 是主语。",
+      "listening": "听到 wasn't a shock 先记“不意外”，再听分号后 other research 的结论。注意 linked...to...。"
+    },
+    {
+      "index": 19,
+      "start": 239.28,
+      "end": 246.32,
+      "text": "What was unexpected was that sugar, fat and salt didn't seem to be what caused people to overeat.",
+      "zh": "出乎意料的是，糖、脂肪和盐似乎并不是导致人们暴食的原因。",
+      "phrase": "didn't seem to be",
+      "meaning": "似乎不是",
+      "grammar": "What 引导主语从句，was 后面 that 引导表语从句。didn't seem to be 后接 what 引导的从句。",
+      "listening": "听到 unexpected 后集中注意力，抓住 didn't seem to be 后面的否定。"
+    },
+    {
+      "index": 20,
+      "start": 247.14,
+      "end": 256.64,
+      "text": "This is the first trial that demonstrates that there is something about highly processed foods—independent of those nutrients—that causes people to overeat.",
+      "zh": "这是首个试验，证明高度加工食品中有些因素——与那些营养成分无关——会导致人们暴食。",
+      "phrase": "independent of",
+      "meaning": "独立于，与……无关",
+      "grammar": "主句 This is the first trial。that demonstrates 定语从句，后面 that there is... 是 demonstrates 的宾语从句。破折号中间是补充说明。",
+      "listening": "听到 first trial 和 demonstrates 后，注意 something about highly processed foods。independent of 后面提到 nutrients，说明不是营养原因。"
+    },
+    {
+      "index": 21,
+      "start": 257.62,
+      "end": 263.12,
+      "text": "The study also found that, when eating a highly processed diet, people ate faster.",
+      "zh": "研究还发现，吃高度加工饮食时，人们吃得更快。",
+      "phrase": "ate faster",
+      "meaning": "吃得更快",
+      "grammar": "when eating 是现在分词短语作时间状语，people ate faster 是主句。",
+      "listening": "先听到 also found，然后 when eating a highly processed diet，注意后面的比较级 faster。"
+    },
+    {
+      "index": 22,
+      "start": 263.92,
+      "end": 266.58,
+      "text": "This could be one reason why they gained more weight.",
+      "zh": "这可能是他们体重增加更多的原因之一。",
+      "phrase": "one reason why",
+      "meaning": "……的原因之一",
+      "grammar": "This 指代前面吃得快。why 引导定语从句修饰 reason。could be 表示可能性。",
+      "listening": "听到 This could be 后，注意它解释的是前面提到的现象。"
+    },
+    {
+      "index": 23,
+      "start": 267.8,
+      "end": 272.74,
+      "text": "Highly processed food tends to be softer, which makes it easier to chew and swallow.",
+      "zh": "高度加工食品往往更软，因此更容易咀嚼和吞咽。",
+      "phrase": "tends to be",
+      "meaning": "往往是，倾向于",
+      "grammar": "which 引导非限制性定语从句，修饰前面整个句子或 softer 这个特点。makes it easier to do。",
+      "listening": "听到 softer 后，注意 which 后面解释的结果：更容易咀嚼吞咽。"
+    },
+    {
+      "index": 24,
+      "start": 273.58,
+      "end": 284.44,
+      "text": "One theory is that if you're eating more quickly, you're not giving your guts enough time to signal to your brain that you've had enough calories and that you're full.",
+      "zh": "一种理论认为，如果你吃得更快，你就没有给肠道足够的时间向大脑发出信号，告诉它你已经摄入了足够的热量，已经饱了。",
+      "phrase": "signal to your brain",
+      "meaning": "向大脑发送信号",
+      "grammar": "One theory is that... 表语从句。if 引导条件状语从句，主句 you're not giving...。signal to your brain 后接 that 从句。",
+      "listening": "听到 One theory 和 if 后，注意条件与结果的关系。抓 signal to your brain。"
+    },
+    {
+      "index": 25,
+      "start": 285.48,
+      "end": 289.68,
+      "text": "By the time the brain gets that signal, you've already overeaten.",
+      "zh": "当大脑接收到那个信号时，你已经吃多了。",
+      "phrase": "By the time",
+      "meaning": "到……的时候",
+      "grammar": "By the time 引导时间状语从句，主句用完成时 you've already overeaten。强调时间差。",
+      "listening": "听到 By the time 后，注意主句的完成时态，表示已经发生。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 19,
+      "prompt": "What does a new study show about highly processed foods?",
+      "answer": "D",
+      "listen": "先听背景里的占比，再听 but 后的新研究说食用这些食品会怎样。",
+      "evidence": [
+        15
+      ],
+      "clip": [
+        189.73,
+        206.28
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "They have smaller amounts of nutrients than unprocessed diets.",
+          "zh": "与未加工饮食相比，其中的营养成分含量更低。",
+          "reason": "参与比较的两种饮食含有同样多的糖、脂肪、纤维和盐等，选项把实验条件说反了。",
+          "tag": "原文相反",
+          "refs": [
+            17
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Their contribution to calorie consumption is hard to determine.",
+          "zh": "它们对热量摄入的贡献难以确定。",
+          "reason": "研究量化了热量差，吃高度加工饮食时每天大约多摄入 500 千卡。",
+          "tag": "原文相反",
+          "refs": [
+            16
+          ]
+        },
+        {
+          "key": "C",
+          "text": "They account for nearly half of the average American diet.",
+          "zh": "它们约占美国人平均饮食的一半。",
+          "reason": "60% 是开头的背景数字，且 60% 高于一半；题目问后面引出的研究结论。",
+          "tag": "数字混淆",
+          "refs": [
+            14
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Their low price and convenience negatively impact health.",
+          "zh": "它们价格低廉且方便，这对健康有负面影响。",
+          "reason": "便宜和方便后面跟着对健康有代价的判断。研究举出的实际结果是多摄入热量和增重。",
+          "tag": "同义改写",
+          "refs": [
+            15
+          ]
+        }
+      ],
+      "promptZh": "关于高度加工食品，一项新研究显示了什么？",
+      "marks": [
+        {
+          "index": 15,
+          "role": "answer",
+          "option": "D",
+          "quote": "low price and convenience",
+          "reason": "直接对应选项中的低价格和便利性。"
+        },
+        {
+          "index": 15,
+          "role": "answer",
+          "option": "D",
+          "quote": "come at a cost to health",
+          "reason": "同义改写为对健康的负面影响，是答案核心。"
+        },
+        {
+          "index": 14,
+          "role": "trap",
+          "option": "C",
+          "quote": "60%",
+          "reason": "这是背景占比，不是研究结论，且与 half 不符。"
+        },
+        {
+          "index": 17,
+          "role": "trap",
+          "option": "A",
+          "quote": "same amounts of nutrients",
+          "reason": "两种饮食营养成分相同，选项却称更少。"
+        },
+        {
+          "index": 16,
+          "role": "trap",
+          "option": "B",
+          "quote": "500 more calories",
+          "reason": "热量差异有明确数字，并非难以确定。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问新研究显示了什么，所以要先跳过开头的背景数据。听到 But 和 a new study 后，抓住 low price and convenience 以及 come at a cost to health，这就是研究结论。后面听到 same amounts of nutrients 和 500 more calories 都是实验细节，不能回答题干。60% 只是背景占比，也不是研究结论。最后选 D。",
+          "refs": [
+            14,
+            15,
+            16,
+            17
+          ]
+        }
+      ],
+      "strategy": "题干问 new study 的结论，应定位到 But a new study 这句，抓住 low price and convenience 与 come at a cost to health。干扰项中 60% 是背景，nutrients 相同是实验条件，calorie consumption 有具体数字可确定。",
+      "pairs": [
+        {
+          "phrase": "low price and convenience",
+          "equivalent": "low price and convenience",
+          "note": "原文与选项原词复现。",
+          "index": 15
+        },
+        {
+          "phrase": "come at a cost to health",
+          "equivalent": "negatively impact health",
+          "note": "同义改写，表达对健康有负面影响。",
+          "index": 15
+        }
+      ]
+    },
+    {
+      "number": 20,
+      "prompt": "What are highly processed foods linked to, according to other research?",
+      "answer": "C",
+      "listen": "当前研究和其他研究各有结论，听到 other research 时把其后的风险单独记下。",
+      "evidence": [
+        18
+      ],
+      "clip": [
+        219.63,
+        238.22
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "A strong desire to overeat.",
+          "zh": "强烈的过量进食欲望。",
+          "reason": "新试验发现人会摄入过量，文中引用其他研究时谈的是疾病风险，没测量想吃更多的欲望。",
+          "tag": "过度推断",
+          "refs": [
+            20
+          ]
+        },
+        {
+          "key": "B",
+          "text": "A lack of nutrients like fiber.",
+          "zh": "缺乏纤维等营养素。",
+          "reason": "纤维是当前试验让两种饮食保持同量的营养成分之一。",
+          "tag": "原文相反",
+          "refs": [
+            17
+          ]
+        },
+        {
+          "key": "C",
+          "text": "A higher risk of cancer and obesity.",
+          "zh": "较高的癌症和肥胖风险。",
+          "reason": "提到其他研究时，文中把高度加工食品与癌症和肥胖风险升高联系起来；两个结果一起听。",
+          "tag": "原词复现",
+          "refs": [
+            18
+          ]
+        },
+        {
+          "key": "D",
+          "text": "A greater intake of sugar and salt.",
+          "zh": "摄入更多的糖和盐。",
+          "reason": "糖和盐是讨论暴食成因时提及的营养成分；其他研究的段落说的是健康风险。",
+          "tag": "信息错位",
+          "refs": [
+            19
+          ]
+        }
+      ],
+      "promptZh": "根据其他研究，高度加工食品与什么有关？",
+      "marks": [
+        {
+          "index": 18,
+          "role": "answer",
+          "option": "C",
+          "quote": "a higher risk of cancer and obesity",
+          "reason": "直接对应选项中的癌症和肥胖风险。"
+        },
+        {
+          "index": 19,
+          "role": "trap",
+          "option": "D",
+          "quote": "sugar, fat and salt",
+          "reason": "这些词在暴食成因讨论中出现，并非其他研究的结论。"
+        },
+        {
+          "index": 17,
+          "role": "trap",
+          "option": "B",
+          "quote": "same amounts of nutrients",
+          "reason": "原文说营养成分相同，并非缺乏。"
+        },
+        {
+          "index": 20,
+          "role": "trap",
+          "option": "A",
+          "quote": "causes people to overeat",
+          "reason": "这是新试验的发现，且说的是行为结果，不是欲望。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问的是 other research 的结论，因此听到分号后要集中。先听到 wasn't a shock，说明高度加工食品不健康不意外，但这不是答案。接着听到 other research 和 linked them to，后面两个宾语 cancer 和 obesity 就是答案。不要被前面的 overeat 或 sugar, fat and salt 带偏，那些分别属于新研究和暴食成因的讨论。选 C。",
+          "refs": [
+            17,
+            18,
+            19,
+            20
+          ]
+        }
+      ],
+      "strategy": "题干点明 other research，应定位到句18的分号后，抓住 linked to 和 a higher risk of cancer and obesity。注意与前面新研究的结论区分。",
+      "pairs": [
+        {
+          "phrase": "linked them to",
+          "equivalent": "linked to",
+          "note": "题干与原文为同义表达。",
+          "index": 18
+        },
+        {
+          "phrase": "higher risk of cancer and obesity",
+          "equivalent": "higher risk of cancer and obesity",
+          "note": "原词复现，答案核心。",
+          "index": 18
+        }
+      ]
+    },
+    {
+      "number": 21,
+      "prompt": "What do people tend to do when eating highly processed foods?",
+      "answer": "A",
+      "listen": "听清比较词修饰的是进食速度、饱腹时间，还是咀嚼方式。",
+      "evidence": [
+        21
+      ],
+      "clip": [
+        247.07,
+        263.22
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Eat more quickly.",
+          "zh": "吃得更快。",
+          "reason": "faster 修饰吃这个动作。下文又解释这类食物多半更软，容易咀嚼、吞咽。",
+          "tag": "原词改写",
+          "refs": [
+            21
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Feel full sooner.",
+          "zh": "更快产生饱腹感。",
+          "reason": "进食更快使肠道来不及通知大脑吃饱，选项把饱腹信号的方向听反了。",
+          "tag": "反向干扰",
+          "refs": [
+            24
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Chew thoroughly.",
+          "zh": "充分咀嚼。",
+          "reason": "文中说食物更容易咀嚼，没说人们嚼得更仔细。",
+          "tag": "动作主体混淆",
+          "refs": [
+            23
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Swallow bit by bit.",
+          "zh": "一小口一小口地吞咽。",
+          "reason": "文中说容易吞咽，没有描述一点一点吞的方式。",
+          "tag": "无中生有",
+          "refs": [
+            23
+          ]
+        }
+      ],
+      "promptZh": "人们在吃高度加工食品时往往会做什么？",
+      "marks": [
+        {
+          "index": 21,
+          "role": "answer",
+          "option": "A",
+          "quote": "ate faster",
+          "reason": "直接对应吃得更快。"
+        },
+        {
+          "index": 24,
+          "role": "trap",
+          "option": "B",
+          "quote": "that you're full",
+          "reason": "信号延迟导致饱腹感来得晚，并非更快。"
+        },
+        {
+          "index": 23,
+          "role": "trap",
+          "option": "C",
+          "quote": "easier to chew",
+          "reason": "原文强调食物容易咀嚼，不是人充分咀嚼。"
+        },
+        {
+          "index": 23,
+          "role": "trap",
+          "option": "D",
+          "quote": "swallow",
+          "reason": "只提到容易吞咽，没有描述吞咽方式。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问人们吃高度加工食品时的行为，听到 study also found 后，注意 when eating 和后面的 ate faster，这就是答案。后面解释原因时，听到 not giving your guts enough time 和 signal，说明饱腹感来得更晚，所以 B 反了。再听到 softer 和 easier to chew and swallow，说的是食物本身的特性，不是人的动作，排除 C 和 D。选 A。",
+          "refs": [
+            21,
+            23,
+            24
+          ]
+        }
+      ],
+      "strategy": "题干问 people tend to do，应定位句21，抓 ate faster。注意选项 B 与饱腹信号相反，C/D 将食物的特性误认为人的动作。",
+      "pairs": [
+        {
+          "phrase": "ate faster",
+          "equivalent": "more quickly",
+          "note": "比较级同义改写。",
+          "index": 21
+        },
+        {
+          "phrase": "when eating a highly processed diet",
+          "equivalent": "when eating highly processed foods",
+          "note": "题干对原文稍作变换，但语义一致。",
+          "index": 21
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "这篇短文讲高度加工食品为什么会导致多吃和增重。开头给出背景：这类食品在美国饮食中占比很高。But 引出新研究，说它们便宜方便却有损健康。研究对比两种饮食，发现吃高度加工饮食的人每天多摄入约五百千卡，两周增重两磅。意外的是，糖、脂肪和盐并不是暴食的原因，首个试验证明另有因素在起作用。研究还发现人们吃得更快，而食物更软、更容易咀嚼吞咽可能导致吃得过快，来不及收到饱腹信号，最终吃过量。",
+      "refs": [
+        14,
+        15,
+        16,
+        17,
+        19,
+        20,
+        21,
+        23,
+        24,
+        25
+      ]
+    }
+  ]
+}

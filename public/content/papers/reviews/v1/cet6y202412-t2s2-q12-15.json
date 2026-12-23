@@ -1,0 +1,591 @@
+{
+  "edition": "2024 年 12 月六级 · 第 2 套",
+  "sectionName": "Section B · Passage 2",
+  "titleEn": "Harnessing Our Drive to Acquire",
+  "titleZh": "驾驭获取欲，设定积极目标",
+  "summary": "短文指出人类天生具有获取欲，其阴暗面是盲目占有和与人攀比。讲者建议通过有意设定抱负来积极引导这种动力，目标既要提升自身幸福，也要帮助他人并完善品格。若没有目标，人只能随波逐流，无法享受生活的全部。",
+  "structure": [
+    {
+      "label": "获取欲及其阴暗面",
+      "detail": "人类追求目标、天生获取欲和盲目占有",
+      "start": 12,
+      "end": 14
+    },
+    {
+      "label": "积极引导获取欲",
+      "detail": "通过有意设定抱负兼顾个人成长与幸福",
+      "start": 15,
+      "end": 18
+    },
+    {
+      "label": "警惕盲目追求并扩展目标",
+      "detail": "不驾驭获取欲的后果与帮助他人、完善品格",
+      "start": 19,
+      "end": 21
+    },
+    {
+      "label": "没有目标的实际后果",
+      "detail": "若无奋斗方向只能随波逐流",
+      "start": 22,
+      "end": 24
+    }
+  ],
+  "difficulty": "短文围绕 inborn drive to acquire 与 intentional aspirational goals 展开，抽象名词反复出现。听时要区分获取欲的阴暗面和积极运用；条件句较多，需跟住 if 和 while 等逻辑词，弄清是哪一层的后果。",
+  "id": "cet6y202412-t2s2-q12-15",
+  "groupId": "cet6y202412-t2-p2-q9-15",
+  "section": "t2s2",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/2024-12-2.json",
+  "title": "Passage 2 · Questions 12–15",
+  "audio": "cet6y202412/audio/cet6y202412-t2-p2.mp3",
+  "passageAudio": {
+    "start": 198.13,
+    "end": 411.79
+  },
+  "sentences": [
+    {
+      "index": 12,
+      "start": 201.4,
+      "end": 204.04,
+      "text": "Humans are aspirational goal-seeking beings.",
+      "zh": "人类是有抱负、追求目标的生物。",
+      "phrase": "goal-seeking",
+      "meaning": "追求目标的",
+      "grammar": "主系表结构，说明人的特性；aspirational 和 goal-seeking 共同修饰 beings。",
+      "listening": "听 aspirational 和 goal-seeking 两个词，确认讲者给人类下的定义。"
+    },
+    {
+      "index": 13,
+      "start": 204.5,
+      "end": 208.2,
+      "text": "Each of us, according to research, has an inborn drive to acquire.",
+      "zh": "研究表明，我们每个人天生就有一种获取的驱动力。",
+      "phrase": "inborn drive",
+      "meaning": "天生的驱动力",
+      "grammar": "according to research 是插入语；Each of us 作主语，has 是谓语；to acquire 修饰 drive。",
+      "listening": "抓住 inborn drive 和 to acquire，这是后文讨论的核心概念。"
+    },
+    {
+      "index": 14,
+      "start": 208.86,
+      "end": 223.24,
+      "text": "The \"dark side\" of this drive to acquire is being mindlessly driven to possess more and more \"things\" and to socially compare our \"stuff\" with all the stuff other people have in their lives.",
+      "zh": "这种获取欲的“阴暗面”在于，我们会盲目地被驱使着占有越来越多的“东西”，并拿自己的“物品”和他人生活中拥有的所有物品做比较。",
+      "phrase": "socially compare",
+      "meaning": "在社交层面比较",
+      "grammar": "主语是 The dark side；is 后接 being driven 和 to compare 两个并列成分；things 和 stuff 都加了引号，指物质拥有。",
+      "listening": "先听 being mindlessly driven，再听 and to compare。注意 things 和 stuff 都加引号，指物质拥有。"
+    },
+    {
+      "index": 15,
+      "start": 223.14,
+      "end": 233.96,
+      "text": "So the question is, how do we ensure we tap into our drive to acquire in positive ways that will benefit our well-being?",
+      "zh": "所以问题是，我们怎样才能确保以有益于自身幸福的方式积极利用这种获取欲？",
+      "phrase": "tap into",
+      "meaning": "挖掘利用",
+      "grammar": "So the question is 后接 how 引导的表语从句；ensure 后接宾语从句；that will benefit 修饰 ways。",
+      "listening": "听到 the question is 后，抓 how do we ensure 和 tap into... positive ways。"
+    },
+    {
+      "index": 16,
+      "start": 235.02,
+      "end": 238.88,
+      "text": "One way is to become more intentionally aspirational.",
+      "zh": "一种方法是变得更有意识地树立抱负。",
+      "phrase": "intentionally aspirational",
+      "meaning": "有意地有抱负",
+      "grammar": "主系表结构，不定式短语 to become... 作表语。",
+      "listening": "抓 One way 和 more intentionally aspirational。"
+    },
+    {
+      "index": 17,
+      "start": 239.78,
+      "end": 249.02,
+      "text": "To be intentionally aspirational includes consciously aspiring to be the person you need to be to succeed in your professional and personal life.",
+      "zh": "有意识地树立抱负包括：自觉渴望成为那个能在职业和个人生活中取得成功的人。",
+      "phrase": "aspiring to be",
+      "meaning": "渴望成为",
+      "grammar": "主语是 To be intentionally aspirational 不定式短语；you need to be 是定语从句，修饰 person；to succeed 表目的。",
+      "listening": "听 includes 后接 consciously aspiring，注意 to succeed in professional and personal life。"
+    },
+    {
+      "index": 18,
+      "start": 249.02,
+      "end": 257.42,
+      "text": "It also includes consciously aspiring to acquire things in your life that will positively impact your sense of well-being.",
+      "zh": "它还包括自觉渴望获得那些会对你的幸福感产生积极影响的东西。",
+      "phrase": "sense of well-being",
+      "meaning": "幸福感",
+      "grammar": "It 指上一句提到的有意树立抱负；that will positively impact 修饰 things。",
+      "listening": "听 also includes，接着听 positively impact，注意它修饰的是 things。"
+    },
+    {
+      "index": 19,
+      "start": 259.06,
+      "end": 272.04,
+      "text": "If you're not consciously, mindfully and intentionally harnessing this inborn drive to acquire, you might be mindlessly pursuing all the wrong things.",
+      "zh": "如果你没有自觉、专注且有意识地驾驭这种与生俱来的获取欲，你可能会盲目地追求所有错误的东西。",
+      "phrase": "harnessing",
+      "meaning": "控制并利用",
+      "grammar": "If 引导条件状语从句，主句是 you might be pursuing；三个副词修饰 harnessing；this inborn drive 指前文提到的获取欲。",
+      "listening": "先听 not... harnessing，再听 mindlessly pursuing all the wrong things。"
+    },
+    {
+      "index": 20,
+      "start": 272.88,
+      "end": 287.84,
+      "text": "While your intentional aspirational goals will include pursuit of acquiring things that will increase your sense of well-being, they ought to also include goals to help other people in your various life roles.",
+      "zh": "虽然你的有意抱负目标会包括追求那些能提升幸福感的东西，但这些目标也应当包括在你各种生活角色中帮助他人的目标。",
+      "phrase": "ought to",
+      "meaning": "应该",
+      "grammar": "While 引导让步状语从句；they 指 intentional aspirational goals；ought to also include 与前面 will include 并列。",
+      "listening": "先听 will include 后的 acquiring things，再听 they ought to also include goals to help other people。"
+    },
+    {
+      "index": 21,
+      "start": 288.96,
+      "end": 299.56,
+      "text": "Your intentional aspirational goals will also include striving to be your personal best—a person of \"good\" character, integrity, and trustworthiness.",
+      "zh": "你的有意抱负目标还会包括努力成为最好的自己——一个品格“良好”、正直、值得信赖的人。",
+      "phrase": "striving to be",
+      "meaning": "努力成为",
+      "grammar": "破折号后 a person of... 补充说明 personal best；character、integrity、trustworthiness 三个并列名词作 of 的宾语。",
+      "listening": "听 also include 后接 striving to be your personal best，再听破折号后的品质。"
+    },
+    {
+      "index": 22,
+      "start": 301.94,
+      "end": 305.22,
+      "text": "Think about this from a practical, rather than theoretical viewpoint.",
+      "zh": "要从实际而非理论的角度来思考这一点。",
+      "phrase": "rather than",
+      "meaning": "而不是",
+      "grammar": "祈使句；from... viewpoint 表示角度；rather than 对比 practical 和 theoretical。",
+      "listening": "抓 practical 和 theoretical 的对比。"
+    },
+    {
+      "index": 23,
+      "start": 306.56,
+      "end": 312.46,
+      "text": "If you're not pursuing intentional aspirational goals, you have nothing to strive for.",
+      "zh": "如果你不追求有意抱负的目标，你就没有可为之奋斗的东西。",
+      "phrase": "strive for",
+      "meaning": "为…奋斗",
+      "grammar": "If 条件句；nothing to strive for 中不定式修饰 nothing。",
+      "listening": "听 not pursuing，再听 nothing to strive for。"
+    },
+    {
+      "index": 24,
+      "start": 313.16,
+      "end": 328.06,
+      "text": "If you have nothing to strive for, you're putting yourself in the dangerous position of simply drifting through life, and you will not be able to experience, live and enjoy all that life has to offer.",
+      "zh": "如果你没有可为之奋斗的东西，你就会把自己置于随波逐流过一生的危险境地，也无法体验、活出并享受生活所能提供的一切。",
+      "phrase": "drifting through life",
+      "meaning": "随波逐流地生活",
+      "grammar": "If 条件句；主句有两部分：you're putting yourself... 和 you will not be able...；all that life has to offer 是定语从句。",
+      "listening": "先听 dangerous position，再听 simply drifting through life；最后注意 not be able to experience, live and enjoy。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 12,
+      "prompt": "What is the dark side of our inborn drive to acquire?",
+      "answer": "D",
+      "listen": "听 drive to acquire 后，找讲者举的负面表现：是抽象的人生目标，还是摆在身边的东西？",
+      "evidence": [
+        14
+      ],
+      "clip": [
+        204.43,
+        223.26
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Exerting ourselves too hard in order to attain our life's goals.",
+          "zh": "为人生目标过于拼命",
+          "reason": "原文只说人是追求目标的生物，没有提到过度努力。",
+          "tag": "无中生有",
+          "refs": [
+            12
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Being possessed with a single thought of professional success.",
+          "zh": "只顾事业成功",
+          "reason": "后文提到职业成功，但那是积极设定抱负的一部分，并未说是唯一念头。",
+          "tag": "过度推断",
+          "refs": [
+            17
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Trying every means to beat others in terms of personal aspirations.",
+          "zh": "想方设法在抱负上超过别人",
+          "reason": "原文比较的是拥有的物品，不是个人抱负。",
+          "tag": "概念混淆",
+          "refs": [
+            14
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Being mindlessly driven to possess more and more material things.",
+          "zh": "盲目占有越来越多物品",
+          "reason": "盲目、占有、越来越多物品，三个细节都齐全。",
+          "tag": "原文概括",
+          "refs": [
+            14
+          ]
+        }
+      ],
+      "promptZh": "我们与生俱来的获取欲有什么阴暗面？",
+      "marks": [
+        {
+          "index": 14,
+          "role": "answer",
+          "option": "D",
+          "quote": "being mindlessly driven to possess more and more",
+          "reason": "直接点出盲目获取更多物品，对应选项 D 的核心。"
+        },
+        {
+          "index": 14,
+          "role": "trap",
+          "option": "C",
+          "quote": "socially compare our \"stuff\" with all the stuff other people have",
+          "reason": "这里比较的是拥有的物品，不是抱负，排除 C。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问的是获取欲的阴暗面。先听到 inborn drive to acquire 时集中注意力，接着听到 The dark side of this drive to acquire 就是定位点。关键信息是 being mindlessly driven to possess more and more things，盲目的占有和越来越多的东西三个要点合起来对应 D。后面听到 socially compare 时不要误解成在抱负上比别人强，这里比较的是物品，不是人生目标，所以 C 不对。",
+          "refs": [
+            13,
+            14
+          ]
+        }
+      ],
+      "strategy": "题干问阴暗面。用 dark side 定位，明确它指 being mindlessly driven 后并列的两种表现。对比选项时排除只说努力目标或只提事业成功的干扰。",
+      "pairs": [
+        {
+          "index": 14,
+          "phrase": "being mindlessly driven to possess more and more",
+          "equivalent": "Being mindlessly driven to possess more and more",
+          "note": "题干问阴暗面，选项复现盲目占有和无度获取。"
+        }
+      ]
+    },
+    {
+      "number": 13,
+      "prompt": "What might happen if we do not harness our inborn drive to acquire?",
+      "answer": "C",
+      "listen": "听 if 引出的条件。区分「没有掌控获取欲」这一次的后果和结尾「没有目标」的后果。",
+      "evidence": [
+        19
+      ],
+      "clip": [
+        248.95,
+        272.06
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "We might isolate ourselves from our fellow beings.",
+          "zh": "孤立自己",
+          "reason": "原文只说会追错东西，没有提到人际关系或孤立他人。",
+          "tag": "无中生有",
+          "refs": []
+        },
+        {
+          "key": "B",
+          "text": "We might acquire an incorrect sense of well-being.",
+          "zh": "形成错误幸福观",
+          "reason": "感幸福是积极获取的目标，这里不是说幸福观错误，而是追求对象错了。",
+          "tag": "概念混淆",
+          "refs": [
+            18
+          ]
+        },
+        {
+          "key": "C",
+          "text": "We might end up pursuing all the wrong things.",
+          "zh": "追逐错误的东西",
+          "reason": "条件句主句直接点出 pursuing all the wrong things。",
+          "tag": "原文概括",
+          "refs": [
+            19
+          ]
+        },
+        {
+          "key": "D",
+          "text": "We might make a mess of our personal lives.",
+          "zh": "把个人生活弄得一团糟",
+          "reason": "原句只说到追求错误的东西，没有说个人生活完全混乱。",
+          "tag": "过度推断",
+          "refs": [
+            19
+          ]
+        }
+      ],
+      "promptZh": "如果我们不驾驭这种与生俱来的获取欲，可能会怎样？",
+      "marks": [
+        {
+          "index": 19,
+          "role": "answer",
+          "option": "C",
+          "quote": "you might be mindlessly pursuing all the wrong things",
+          "reason": "条件句的主句，直接对应追逐错误的东西。"
+        },
+        {
+          "index": 18,
+          "role": "trap",
+          "option": "B",
+          "quote": "sense of well-being",
+          "reason": "这里说的是积极提升幸福感的东西，不是错误的幸福观。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问如果不驾驭这种获取欲会怎样。听到 If you're not consciously, mindfully and intentionally harnessing 时知道条件成立，后面主句 you might be mindlessly pursuing all the wrong things 就是直接后果，对应 C。前面听到 sense of well-being 是讲积极获得幸福感的物品，不是幸福观错误，所以别被 B 干扰。",
+          "refs": [
+            18,
+            19
+          ]
+        }
+      ],
+      "strategy": "题干问条件后果。先抓 If not harnessing，再抓主句 pursuing all the wrong things。其他选项要么偷换 well-being，要么扩大后果范围。",
+      "pairs": [
+        {
+          "index": 19,
+          "phrase": "you might be mindlessly pursuing all the wrong things",
+          "equivalent": "pursuing all the wrong things",
+          "note": "主句直接对应正确选项。"
+        }
+      ]
+    },
+    {
+      "number": 14,
+      "prompt": "What does the passage say about our intentional aspirational goals?",
+      "answer": "C",
+      "listen": "关注句中的 also。先听个人有什么收获，再听讲者强调还要把谁放进目标。",
+      "evidence": [
+        20
+      ],
+      "clip": [
+        259.05,
+        287.86
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "They should be based on solid theoretical concepts.",
+          "zh": "以扎实理论为基础",
+          "reason": "原文要求从实际而非理论角度思考，不能说以理论为基础。",
+          "tag": "反向干扰",
+          "refs": [
+            22
+          ]
+        },
+        {
+          "key": "B",
+          "text": "They should take personal interests into account.",
+          "zh": "照顾个人利益",
+          "reason": "原文提到提升个人幸福感，但题干问的是这些目标还应包含什么，重点在帮助他人。",
+          "tag": "部分相关",
+          "refs": [
+            20
+          ]
+        },
+        {
+          "key": "C",
+          "text": "They should include goals to help other people.",
+          "zh": "也应包含帮助别人",
+          "reason": "原文 ought to also include goals to help other people 直接对应。",
+          "tag": "原词复现",
+          "refs": [
+            20
+          ]
+        },
+        {
+          "key": "D",
+          "text": "They should increase our sense of worthiness.",
+          "zh": "增强价值感",
+          "reason": "原文提到品格、诚信和可信赖，但没有说要提升价值感。",
+          "tag": "偷换概念",
+          "refs": [
+            21
+          ]
+        }
+      ],
+      "promptZh": "关于有意抱负的目标，文章说了什么？",
+      "marks": [
+        {
+          "index": 20,
+          "role": "answer",
+          "option": "C",
+          "quote": "goals to help other people",
+          "reason": "also 引出的补充目标，直接对应帮助他人。"
+        },
+        {
+          "index": 20,
+          "role": "trap",
+          "option": "B",
+          "quote": "increase your sense of well-being",
+          "reason": "这里说的是个人幸福，不是题干问的核心目标，但可作为干扰。"
+        },
+        {
+          "index": 22,
+          "role": "trap",
+          "option": "A",
+          "quote": "practical, rather than theoretical viewpoint",
+          "reason": "原文说要从实际而非理论角度思考，不是目标以理论为基础。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问有意抱负目标应包含什么。先听到 While 开头，主句里的 pursuit of acquiring things that increase your sense of well-being 说的是提升个人幸福感，但这只是前半部分。关键是后面的 they ought to also include goals to help other people，帮助他人这一层对应 C。听到 practical 时别误以为目标要以理论为基础，后面的句子是在强调从实际角度看问题。",
+          "refs": [
+            20,
+            22
+          ]
+        }
+      ],
+      "strategy": "题干问目标内容。先定位 intentional aspirational goals，再顺着 include 和 ought to also include，找到帮助他人这层意思。",
+      "pairs": [
+        {
+          "index": 20,
+          "phrase": "intentional aspirational goals",
+          "equivalent": "intentional aspirational goals",
+          "note": "题干预先复现了关键词。"
+        },
+        {
+          "index": 20,
+          "phrase": "goals to help other people",
+          "equivalent": "goals to help other people",
+          "note": "正确选项原词复现。"
+        }
+      ]
+    },
+    {
+      "number": 15,
+      "prompt": "What will you end up doing without pursuing intentional aspirational goals?",
+      "answer": "A",
+      "listen": "结尾有连续两个 if，沿着「没有目标 → 没什么可奋斗 → 怎样生活」往下听。",
+      "evidence": [
+        24
+      ],
+      "clip": [
+        306.49,
+        328.08
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Drifting through life aimlessly.",
+          "zh": "漫无目的地过日子",
+          "reason": "simply drifting through life 呼应 aimlessly。",
+          "tag": "原词复现",
+          "refs": [
+            24
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Giving up the chance to fulfill yourself.",
+          "zh": "主动放弃实现自我的机会",
+          "reason": "原文是无法享受生活，而不是主动放弃某个机会。",
+          "tag": "过度推断",
+          "refs": [
+            24
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Abandoning all that life has to offer.",
+          "zh": "舍弃生活提供的一切",
+          "reason": "not be able to experience 表示无法体验，不是主动舍弃。",
+          "tag": "程度失当",
+          "refs": [
+            24
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Spoiling your character and integrity.",
+          "zh": "损伤品格与诚信",
+          "reason": "品格诚信是前面目标里要培养的品质，这里不是结果。",
+          "tag": "对象错位",
+          "refs": [
+            21
+          ]
+        }
+      ],
+      "promptZh": "如果不追求有意抱负的目标，你最终会怎样？",
+      "marks": [
+        {
+          "index": 24,
+          "role": "answer",
+          "option": "A",
+          "quote": "simply drifting through life",
+          "reason": "直接说明没有目标会导致随波逐流。"
+        },
+        {
+          "index": 24,
+          "role": "trap",
+          "option": "C",
+          "quote": "you will not be able to experience, live and enjoy all that life has to offer",
+          "reason": "原文是无法享受生活，不是主动舍弃生活提供的一切。"
+        },
+        {
+          "index": 21,
+          "role": "trap",
+          "option": "D",
+          "quote": "character, integrity, and trustworthiness",
+          "reason": "这些品质是积极目标要培养的，不等于生活中会损伤它们。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问不追求有意抱负目标会让你最终怎样。先听 If you're not pursuing intentional aspirational goals，后面紧接着 you have nothing to strive for。继续听 if you have nothing to strive for 的结果，关键在 simply drifting through life，对应 A 漫无目的地过日子。句末说无法 enjoy all that life has to offer，不要把它夸大成主动放弃生活或舍弃一切。",
+          "refs": [
+            23,
+            24
+          ]
+        }
+      ],
+      "strategy": "题干问最终结果。结尾的 if not pursuing 形成链条，听清 drifting through life，它才是题干里 end up doing 的直接改写。",
+      "pairs": [
+        {
+          "index": 24,
+          "phrase": "drifting through life",
+          "equivalent": "Drifting through life",
+          "note": "正确选项保留核心短语。"
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "这篇短文先给人类下定义：人天生会追求目标，也有获取欲，但这种欲望的阴暗面是盲目占有一堆东西并与人攀比。接着讲者提出要积极利用这股动力，办法是有意设定抱负，具体包括成为职业和生活中需要成为的人、获得能提升幸福感的东西。后面用 while 和 also 补充两层要求：目标还要帮助他人，并努力成为品格好、正直可信的人。最后从实际角度警告，如果没有有意抱负，就会没有奋斗目标，只能随波逐流，无法享受生活的全部。",
+      "refs": [
+        12,
+        13,
+        14,
+        16,
+        17,
+        18,
+        20,
+        21,
+        23,
+        24
+      ]
+    }
+  ]
+}

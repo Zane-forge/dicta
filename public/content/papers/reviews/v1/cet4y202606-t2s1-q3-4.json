@@ -1,0 +1,379 @@
+{
+  "edition": "2026 年 6 月四级 · 第 2 套",
+  "sectionName": "Section A · News Report 2",
+  "titleEn": "A Man Survives 24 Days at Sea",
+  "titleZh": "海上漂流 24 天获救",
+  "summary": "一名47岁的男子在修船时被洋流卷入大海，靠番茄酱、蔬菜粉和雨水存活24天。他在船上写下“HELP”，飞机经过时用镜子发信号，最终被商船救起。获救时他整体状况良好，只是体重有所下降。",
+  "structure": [
+    {
+      "label": "获救与关键信号",
+      "detail": "男子漂流24天后获救，写在船上的HELP成为关键",
+      "start": 9,
+      "end": 10
+    },
+    {
+      "label": "漂流的起因与求生",
+      "detail": "修船时被洋流卷走，靠收集雨水、舀水、点火求生",
+      "start": 11,
+      "end": 14
+    },
+    {
+      "label": "获救经过与后续",
+      "detail": "飞机飞过、商船接走，身体状况良好但体重下降",
+      "start": 15,
+      "end": 18
+    }
+  ],
+  "difficulty": "多个救援相关动作依次出现，包括写HELP、用镜子发信号、飞机发现、商船接走，容易混淆哪个才是直接关键。注意听清 key to his rescue 和结尾的 good health 与 lost weight 的转折。",
+  "id": "cet4y202606-t2s1-q3-4",
+  "groupId": "cet4y202606-t2-p1-q1-7",
+  "section": "t2s1",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/cet4-2026-06-2.json",
+  "title": "News Report 2 · Questions 3–4",
+  "audio": "cet4y202606/audio/cet4y202606-t2-p1.mp3",
+  "passageAudio": {
+    "start": 115.07,
+    "end": 225.28
+  },
+  "sentences": [
+    {
+      "index": 9,
+      "start": 117.64,
+      "end": 126.36,
+      "text": "The navy rescued a man who survived 24 days floating in the sea on a boat by eating tomato sauce and vegetable powder.",
+      "zh": "海军救起一名男子，他在海上的一艘船上漂流了24天，靠吃番茄酱和蔬菜粉活了下来。",
+      "phrase": "survive 24 days",
+      "meaning": "存活了24天",
+      "grammar": "who 引导定语从句修饰 a man。by eating 表示生存的方式，eating 的宾语是 tomato sauce 和 vegetable powder。",
+      "listening": "听到 survived 后注意 24 days 和 by eating，确认存活时长和食物来源。"
+    },
+    {
+      "index": 10,
+      "start": 126.36,
+      "end": 134.1,
+      "text": "The man, 47, wrote the word \"HELP\" in English on the boat, which was key to his rescue.",
+      "zh": "这名47岁的男子在船上写下英文单词“HELP”，这是他获救的关键。",
+      "phrase": "key to",
+      "meaning": "是……的关键",
+      "grammar": "which 指代前面整个写 HELP 的行为。key to his rescue 说明这一行为对获救至关重要。",
+      "listening": "听到 wrote 后紧跟 the word HELP，再注意 which was key to his rescue 的评价。"
+    },
+    {
+      "index": 11,
+      "start": 135.32,
+      "end": 143.52,
+      "text": "The man told authorities that his experience began in December when currents swept the sailboat out to sea while he was making repairs.",
+      "zh": "男子告诉当局，他的经历始于12月，当时他正在修船，洋流把帆船卷入了大海。",
+      "phrase": "swept ... out to sea",
+      "meaning": "把……卷到海里",
+      "grammar": "that 引导宾语从句。when 引导时间状语从句，while 表示同时进行的动作，making repairs 是修船。",
+      "listening": "听到 began in December 后，注意 when 和 while 引出的事情起因。"
+    },
+    {
+      "index": 12,
+      "start": 144.72,
+      "end": 147.88,
+      "text": "To survive, the man collected rainwater with a cloth.",
+      "zh": "为了求生，他用一块布收集雨水。",
+      "phrase": "collect rainwater",
+      "meaning": "收集雨水",
+      "grammar": "To survive 是不定式表目的。with a cloth 表示使用的工具。",
+      "listening": "听到 To survive 后，跟住 collected 和 with a cloth，确认收集雨水的动作。"
+    },
+    {
+      "index": 13,
+      "start": 148.72,
+      "end": 152.54,
+      "text": "He had to constantly remove water from the boat to prevent it from sinking.",
+      "zh": "他不得不不断把船里的水舀出去，防止船沉没。",
+      "phrase": "prevent ... from sinking",
+      "meaning": "防止……沉没",
+      "grammar": "had to 表示不得不。to prevent it from sinking 是目的状语，it 指 the boat。",
+      "listening": "听到 constantly remove water 后，留意 to prevent it from sinking 的目的。"
+    },
+    {
+      "index": 14,
+      "start": 153.18,
+      "end": 157.98,
+      "text": "He also tried to light a fire to send a distress signal without success.",
+      "zh": "他还试图点火发出求救信号，但没有成功。",
+      "phrase": "without success",
+      "meaning": "没有成功",
+      "grammar": "tried to light 表示尝试点火。to send a distress signal 是目的，without success 说明结果。",
+      "listening": "听到 also tried to light a fire 后，注意句尾 without success，说明没成功。"
+    },
+    {
+      "index": 15,
+      "start": 160.18,
+      "end": 163.16,
+      "text": "Finally, a plane passed by and he signaled with a mirror.",
+      "zh": "最后，一架飞机飞过，他用镜子发信号。",
+      "phrase": "signal with a mirror",
+      "meaning": "用镜子发信号",
+      "grammar": "Finally 表示时间顺序。and 连接两个并列动作，passed by 和 signaled。",
+      "listening": "听到 Finally 后，注意 a plane passed by，再听 he signaled with a mirror。"
+    },
+    {
+      "index": 16,
+      "start": 163.96,
+      "end": 168.18,
+      "text": "He said the navy told him that he was spotted when the plane passed again.",
+      "zh": "他说海军告诉他，飞机再次飞过时发现了他。",
+      "phrase": "be spotted",
+      "meaning": "被发现",
+      "grammar": "said 后接宾语从句，told him that 中的 that 引出具体内容。when 引导时间状语从句。",
+      "listening": "听到 the navy told him 后，注意 he was spotted 和 when the plane passed again。"
+    },
+    {
+      "index": 17,
+      "start": 169.4,
+      "end": 174.2,
+      "text": "The sailboat was abandoned at sea when the man was picked up by a nearby merchant ship.",
+      "zh": "男子被附近一艘商船接走，帆船被遗弃在海上。",
+      "phrase": "be picked up",
+      "meaning": "被接走",
+      "grammar": "when 引导时间状语从句。主句主语是 The sailboat，从句主语是 the man，动作主体不同。",
+      "listening": "听到 The sailboat was abandoned 时，注意 when 后面 who was picked up。"
+    },
+    {
+      "index": 18,
+      "start": 174.9,
+      "end": 177.8,
+      "text": "He was found in good health but had lost weight.",
+      "zh": "他被发现时身体状况良好，但体重有所下降。",
+      "phrase": "in good health",
+      "meaning": "身体健康",
+      "grammar": "but 连接两个并列谓语，found 后接形容词短语，lost weight 表示体重下降。",
+      "listening": "听到 He was found in good health 后，注意 but 转折，后面说 had lost weight。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 3,
+      "prompt": "What does the news report say was key to the man's rescue?",
+      "answer": "C",
+      "listen": "救援过程有好几个动作，优先听报道明确把哪一步称为关键。",
+      "evidence": [
+        10
+      ],
+      "clip": [
+        117.57,
+        134.2
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "The navy's timely arrival.",
+          "zh": "海军及时赶到。",
+          "reason": "海军参与营救，但报道没有把及时赶到称为获救关键；后来接走他的是附近商船。",
+          "tag": "过度推断",
+          "refs": [
+            16
+          ]
+        },
+        {
+          "key": "B",
+          "text": "His rich sailing experience.",
+          "zh": "他丰富的航海经验。",
+          "reason": "收集雨水、舀出船里的积水帮助他活下来，报道没说他拥有丰富的航海经验。",
+          "tag": "无中生有",
+          "refs": [
+            12,
+            13
+          ]
+        },
+        {
+          "key": "C",
+          "text": "The word HELP written on the boat.",
+          "zh": "船上写着“救命”二字。",
+          "reason": "开头说他把 HELP 写在船上，接着用 key 明确评价这个做法对获救至关重要。",
+          "tag": "原文概括",
+          "refs": [
+            10
+          ]
+        },
+        {
+          "key": "D",
+          "text": "His use of a mirror to send a signal.",
+          "zh": "他用镜子发出信号。",
+          "reason": "他确实用镜子向飞机打过信号，报道明确标作关键的是船上写下的求救字样。",
+          "tag": "主次混淆",
+          "refs": [
+            15
+          ]
+        }
+      ],
+      "promptZh": "新闻说这名男子获救的关键是什么？",
+      "marks": [
+        {
+          "index": 10,
+          "role": "answer",
+          "option": "C",
+          "quote": "the word \"HELP\" in English on the boat",
+          "reason": "选项对应原文的求救信息和书写位置。"
+        },
+        {
+          "index": 10,
+          "role": "answer",
+          "option": "C",
+          "quote": "key to his rescue",
+          "reason": "直接点明这是获救的关键。"
+        },
+        {
+          "index": 16,
+          "role": "trap",
+          "option": "A",
+          "quote": "he was spotted when the plane passed again",
+          "reason": "发现他的是飞机再次经过，不是海军及时赶到。"
+        },
+        {
+          "index": 12,
+          "role": "support",
+          "option": "B",
+          "quote": "collected rainwater with a cloth",
+          "reason": "这只是求生行动，不能说明他有丰富航海经验。"
+        },
+        {
+          "index": 15,
+          "role": "trap",
+          "option": "D",
+          "quote": "signaled with a mirror",
+          "reason": "镜子信号确实存在，但并非报道所说的关键。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问获救的关键，要抓报道中明确用 key 评价的那部分。开头先听到男子在船上写了英文单词 HELP，紧接着 which was key to his rescue 直接点明关键。后面还出现镜子发信号和飞机发现等细节，但那是后续获救经过，不是关键。因此选 C。",
+          "refs": [
+            10,
+            15,
+            16
+          ]
+        }
+      ],
+      "strategy": "题干问 what was key，定位到原文中 key to his rescue 所在句。前文写到 HELP 并说明这是获救关键，正确选项直接概括该信息。镜子信号和飞机发现都是后续步骤，不能替代 key 的评价。",
+      "pairs": [
+        {
+          "phrase": "the word \"HELP\" in English on the boat",
+          "equivalent": "The word HELP written on the boat",
+          "note": "选项省略了 in English，保留核心信息。",
+          "index": 10
+        },
+        {
+          "phrase": "key to his rescue",
+          "equivalent": "key to the man's rescue",
+          "note": "题干中的 his 换成了 the man's，意义相同。",
+          "index": 10
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "prompt": "What do we learn about the man when he was rescued?",
+      "answer": "B",
+      "listen": "听获救时的总体身体状况，别让转折后的一个细节盖掉主判断。",
+      "evidence": [
+        18
+      ],
+      "clip": [
+        169.33,
+        177.9
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "He lost all consciousness.",
+          "zh": "他完全失去了意识。",
+          "reason": "报道说找到他时身体状况良好，没有说他失去意识。",
+          "tag": "无中生有",
+          "refs": [
+            18
+          ]
+        },
+        {
+          "key": "B",
+          "text": "He was in good condition.",
+          "zh": "他的状况良好。",
+          "reason": "最后一句先说健康状况良好，接着用 but 补充体重下降。选项 overall 状态良好与原文一致。",
+          "tag": "同义改写",
+          "refs": [
+            18
+          ]
+        },
+        {
+          "key": "C",
+          "text": "He was too distressed to pick himself up.",
+          "zh": "他因过度悲痛而无法站起身来。",
+          "reason": "他被商船接走，报道没有说他因过度惊慌而站不起来。",
+          "tag": "无中生有",
+          "refs": [
+            17
+          ]
+        },
+        {
+          "key": "D",
+          "text": "He entirely abandoned himself to despair.",
+          "zh": "他完全陷入了绝望。",
+          "reason": "abandoned 说的是帆船被留在海上。人还在试着发出求救信号，没有放弃希望。",
+          "tag": "主体偷换",
+          "refs": [
+            17
+          ]
+        }
+      ],
+      "promptZh": "关于这名男子获救时的情况，我们能了解到什么？",
+      "marks": [
+        {
+          "index": 18,
+          "role": "answer",
+          "option": "B",
+          "quote": "in good health",
+          "reason": "对应选项中的 in good condition，说明身体状况良好。"
+        },
+        {
+          "index": 17,
+          "role": "trap",
+          "option": "D",
+          "quote": "The sailboat was abandoned at sea",
+          "reason": "主语是帆船，不是男子，不能推出人陷入绝望。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问获救时男子的情况，要听结尾部分。最后一句先听到 He was found in good health，整体状态良好，对应选项 B。紧接着 but had lost weight 提到体重下降，但这与状态良好并不冲突，不能因此选负面选项。",
+          "refs": [
+            17,
+            18
+          ]
+        }
+      ],
+      "strategy": "题干问 when he was rescued，定位到结尾 He was found in good health but had lost weight。先确认 good health 与 good condition 同义，再注意 but 后的 lost weight 只是补充细节，不影响总体判断。",
+      "pairs": [
+        {
+          "phrase": "in good health",
+          "equivalent": "in good condition",
+          "note": "同义替换，表示身体状况良好。",
+          "index": 18
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "这则新闻报道了一名男子在海上漂流的求生和获救过程。他修船时被洋流卷入大海，靠番茄酱、蔬菜粉和雨水存活了24天。他在船上写下 HELP，飞机飞过时用镜子发信号，最终被商船接走，帆船被遗弃。获救时他整体状况良好，只是体重下降。",
+      "refs": [
+        9,
+        10,
+        11,
+        12,
+        15,
+        16,
+        17,
+        18
+      ]
+    }
+  ]
+}

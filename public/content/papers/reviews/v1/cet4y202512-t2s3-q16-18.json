@@ -1,0 +1,562 @@
+{
+  "edition": "2025 年 12 月四级 · 第 2 套",
+  "sectionName": "Section C · Passage 1",
+  "titleEn": "Analytical Decision-Making",
+  "titleZh": "分析式决策的优缺点",
+  "summary": "短文先定义分析式决策：管理者仅凭可靠数据作重要决策，并与直觉型领导风格对比。接着指出其主要缺点是耗时，在时间紧迫时尤其成问题；另一种缺陷是执着于唯一正确方式，导致管理者缺乏灵活性并忽视他人想法。最后话锋一转，说明这种方式也有优势：依靠事实和数据可降低错误决策可能，并借助数据库技术分析市场和推广策略。",
+  "structure": [
+    {
+      "label": "定义与对比",
+      "detail": "分析式决策与直觉型风格",
+      "start": 0,
+      "end": 1
+    },
+    {
+      "label": "缺点一：耗时",
+      "detail": "需要时间，不适于紧迫决策",
+      "start": 2,
+      "end": 6
+    },
+    {
+      "label": "缺点二：缺乏灵活性",
+      "detail": "执着正确导致忽视他人",
+      "start": 7,
+      "end": 11
+    },
+    {
+      "label": "优点",
+      "detail": "降低误判并依靠数据",
+      "start": 12,
+      "end": 15
+    }
+  ],
+  "difficulty": "本文概念抽象，容易把定义、缺点和优点混在一起。听到 While、Despite、A key flaw、several key strengths 时，先判断讲者正在说正面还是负面。缺点部分要区分耗时和不灵活两个层次，优势部分抓住 minimize 和 rather than。",
+  "id": "cet4y202512-t2s3-q16-18",
+  "groupId": "cet4y202512-t2-p3-q16-25",
+  "section": "t2s3",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/cet4-2025-12-2.json",
+  "title": "Passage 1 · Questions 16–18",
+  "audio": "cet4y202512/audio/cet4y202512-t2-p3.mp3",
+  "passageAudio": {
+    "start": 0,
+    "end": 181.15
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "start": 2.47,
+      "end": 10.69,
+      "text": "Analytical decision-making is a decision-making approach where a manager makes important business decisions only with solid data.",
+      "zh": "分析式决策是一种决策方法，管理者只有在拥有可靠数据时才会作出重要商业决策。",
+      "phrase": "solid data",
+      "meaning": "可靠的数据",
+      "grammar": "where 引导定语从句修饰 approach，说明在这种方法下管理者如何决策。only with solid data 强调作出重要决策的唯一条件。",
+      "listening": "听清 only with solid data，确认分析式决策的核心是仅凭可靠数据作重要决策。"
+    },
+    {
+      "index": 1,
+      "start": 10.69,
+      "end": 19.33,
+      "text": "This style contrasts with more instinctive leadership styles where managers make many decisions using instinct or opinion.",
+      "zh": "这种风格与更凭直觉的领导风格形成对比，后者在作许多决策时依靠直觉或观点。",
+      "phrase": "contrast with",
+      "meaning": "与……形成对比",
+      "grammar": "This style 指上一句的分析式决策。where 引导定语从句修饰 instinctive leadership styles，using instinct or opinion 是方式状语。",
+      "listening": "听到 This style contrasts with 后，抓住对比对象 more instinctive leadership styles，区分两种决策依据。"
+    },
+    {
+      "index": 2,
+      "start": 20.45,
+      "end": 27.41,
+      "text": "While analytical decision-makers benefit from a deliberate, thoughtful approach, this style also has some shortcomings.",
+      "zh": "尽管分析式决策者能从深思熟虑的做法中获益，这种风格也有一些缺点。",
+      "phrase": "benefit from",
+      "meaning": "得益于",
+      "grammar": "While 引导让步状语从句，主句用 also has some shortcomings 引出转折，预示下文要讲缺点。",
+      "listening": "听到 While 先提好处，重点等在 also has some shortcomings，准备听缺点。"
+    },
+    {
+      "index": 3,
+      "start": 29.11,
+      "end": 33.35,
+      "text": "A key flaw with analytical decision-making is that it takes time.",
+      "zh": "分析式决策的一个关键缺点在于它耗费时间。",
+      "phrase": "key flaw",
+      "meaning": "关键缺点",
+      "grammar": "that 引导表语从句，it 指代 analytical decision-making。句子直接给出主要缺点的名称。",
+      "listening": "直接抓 A key flaw 和 it takes time，确认缺点内容是耗时。"
+    },
+    {
+      "index": 4,
+      "start": 34.07,
+      "end": 41.63,
+      "text": "While this approach is beneficial when you have the time and the decision is important, it is problematic when time is crucial.",
+      "zh": "当你时间充足且决策重要时，这种方法是有益的；而当时间至关重要时，它就会带来问题。",
+      "phrase": "is crucial",
+      "meaning": "至关重要",
+      "grammar": "While 连接两个对比句，when 引导时间条件。前面说 beneficial，后面说 problematic，转折点在于时间是否紧急。",
+      "listening": "听两个 when：第一个后是 beneficial，第二个后是 problematic，重点关注 time is crucial。"
+    },
+    {
+      "index": 5,
+      "start": 42.63,
+      "end": 47.81,
+      "text": "Analytical decision-makers struggle with deadlines and a sense of urgency with decisions.",
+      "zh": "分析式决策者在面对截止期限和决策紧迫感时会感到吃力。",
+      "phrase": "struggle with",
+      "meaning": "在……上有困难",
+      "grammar": "主语是 Analytical decision-makers，with 后接 deadlines 和 a sense of urgency 两个并列困难。",
+      "listening": "听到 struggle with 后，抓 deadlines 和 urgency 两个并列点，理解为何耗时是缺点。"
+    },
+    {
+      "index": 6,
+      "start": 48.51,
+      "end": 56.07,
+      "text": "In situations where you need more timely action, decisions based on some information and instinct may work better.",
+      "zh": "在需要更及时行动的情况下，基于部分信息和直觉的决策可能效果更好。",
+      "phrase": "timely action",
+      "meaning": "及时行动",
+      "grammar": "where 引导定语从句修饰 situations。decisions based on... 是主语，may work better 表示可能性，注意 some 和 may 的限定。",
+      "listening": "听到需要 timely action 时，注意后面 decisions based on some information and instinct，把握其中 some 和 may 的范围。"
+    },
+    {
+      "index": 7,
+      "start": 57.55,
+      "end": 61.67,
+      "text": "The desire to be right is a major driver of analytical decision-making.",
+      "zh": "追求正确的渴望是分析式决策的一大驱动力。",
+      "phrase": "major driver",
+      "meaning": "主要驱动因素",
+      "grammar": "不定式 to be right 作后置定语修饰 desire。句子说明这种决策风格的深层动机。",
+      "listening": "抓 desire to be right 和 major driver，知道这是驱动力，为下文讲僵化做铺垫。"
+    },
+    {
+      "index": 8,
+      "start": 62.69,
+      "end": 65.49,
+      "text": "Leaders who use this style don't want to make mistakes.",
+      "zh": "采用这种风格的领导者不想犯错。",
+      "phrase": "make mistakes",
+      "meaning": "犯错误",
+      "grammar": "who 引导定语从句修饰 Leaders。don't want 表示否定意愿，说明这类领导者对错误的回避。",
+      "listening": "听到 Leaders who use this style 后，确认 don't want to make mistakes 是否定含义。"
+    },
+    {
+      "index": 9,
+      "start": 69.95,
+      "end": 71.87,
+      "text": "This commitment, one right way of thinking or doing things, hinders the manager's flexibility.",
+      "zh": "这种执着——认为做事或思考只有一种正确方式——妨碍了管理者的灵活性。",
+      "phrase": "hinder",
+      "meaning": "妨碍，阻碍",
+      "grammar": "插入语 one right way of thinking or doing things 解释 This commitment。主语是 This commitment，谓语是 hinders。",
+      "listening": "听到 This commitment 后，插入语较长，抓住 hinders 和 flexibility 判断结果。"
+    },
+    {
+      "index": 10,
+      "start": 73.83,
+      "end": 78.71,
+      "text": "Inflexibility causes you to ignore or avoid listening to the thoughts and ideas of others.",
+      "zh": "缺乏灵活性会使你忽视或不愿听取他人的想法和意见。",
+      "phrase": "inflexibility",
+      "meaning": "缺乏灵活性",
+      "grammar": "动名词 listening 作 avoid 的宾语。ignore 和 avoid listening to 并列，对象是 the thoughts and ideas of others。",
+      "listening": "听到 Inflexibility causes you to 后，抓 ignore 和 avoid listening 两个动作，对象是 thoughts and ideas of others。"
+    },
+    {
+      "index": 11,
+      "start": 79.41,
+      "end": 82.57,
+      "text": "You only want to utilize hard data or facts.",
+      "zh": "你只想利用硬数据或事实。",
+      "phrase": "utilize",
+      "meaning": "利用",
+      "grammar": "only 限定 want，强调排他性，说明不愿接受其他依据。",
+      "listening": "听到 only 后，确认对象 hard data or facts，注意这种排他性。"
+    },
+    {
+      "index": 12,
+      "start": 83.79,
+      "end": 88.71,
+      "text": "Despite its restrictions, analytical decision-making does have several key strengths.",
+      "zh": "尽管有其局限性，分析式决策确实有几个关键优势。",
+      "phrase": "despite",
+      "meaning": "尽管",
+      "grammar": "Despite 介词短语作让步，does have 强调确实有优势，预示下文转向优点。",
+      "listening": "听到 Despite its restrictions，接下来转折到 does have several key strengths，准备听优点。"
+    },
+    {
+      "index": 13,
+      "start": 89.25,
+      "end": 93.79,
+      "text": "By relying on facts and data, you minimize your potential for a wrong decision.",
+      "zh": "依靠事实和数据，你能把作出错误决策的可能性降到最低。",
+      "phrase": "rely on",
+      "meaning": "依靠",
+      "grammar": "By 引导方式状语，minimize 是谓语，potential for a wrong decision 表示错误决策的可能性。",
+      "listening": "听到 By relying on facts and data，再抓 minimize 和 wrong decision，确认优势之一是降低误判。"
+    },
+    {
+      "index": 14,
+      "start": 94.53,
+      "end": 98.67,
+      "text": "You also get away from the habit of making guesses or following instincts.",
+      "zh": "你还能摆脱靠猜测或凭直觉行事的习惯。",
+      "phrase": "get away from",
+      "meaning": "摆脱",
+      "grammar": "also 表示并列优势。get away from 后接 habit，of making guesses or following instincts 说明具体习惯。",
+      "listening": "听到 also 知道是并列优势，抓 get away from 后面的 making guesses 和 following instincts。"
+    },
+    {
+      "index": 15,
+      "start": 99.89,
+      "end": 111.13,
+      "text": "Database technology enables business leaders to look to hard evidence in analyzing target markets and promotional strategies, rather than making assumptions or guesses on what works.",
+      "zh": "数据库技术使商业领导者能够依据确凿证据来分析目标市场和推广策略，而不是就去什么有效作出假设或猜测。",
+      "phrase": "rather than",
+      "meaning": "而不是",
+      "grammar": "enables...to look to... 表示使能；rather than 对比凭证据和凭猜测两种方式。",
+      "listening": "听到 Database technology enables 后，抓 look to hard evidence，再听 rather than 后面的 making assumptions or guesses。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 16,
+      "prompt": "What does the passage say is a major flaw of analytical decision-making?",
+      "answer": "A",
+      "listen": "分析型决策依靠数据，听讲者明确点名的主要缺点是什么。",
+      "evidence": [
+        3
+      ],
+      "clip": [
+        20.38,
+        33.45
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "It is time consuming.",
+          "zh": "它耗费时间。",
+          "reason": "讲者直接指出这种决策方式需要时间，又举截止期紧的场景说明为什么耗时是缺点。",
+          "tag": "原词复现",
+          "refs": [
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "key": "B",
+          "text": "It is unfit for crucial issues.",
+          "zh": "它不适合关键问题。",
+          "reason": "文中说时间充足且决策重要时，这种方法是有益的，与 B 的不适合关键问题相反。",
+          "tag": "原文相反",
+          "refs": [
+            4
+          ]
+        },
+        {
+          "key": "C",
+          "text": "It relies too much on solid data.",
+          "zh": "它过于依赖可靠数据。",
+          "reason": "依据可靠数据是这种方式的特点，原文直接点出的主要缺点是耗时，而不是依赖数据本身。",
+          "tag": "主旨混淆",
+          "refs": [
+            0
+          ]
+        },
+        {
+          "key": "D",
+          "text": "It dulls a leader's sense of urgency.",
+          "zh": "它削弱了领导者的紧迫感。",
+          "reason": "录音说决策者面对紧迫时限感到吃力，并没有说这种方式使领导者丧失紧迫感。",
+          "tag": "过度推断",
+          "refs": [
+            5
+          ]
+        }
+      ],
+      "promptZh": "文章说分析式决策的一个主要缺点是什么？",
+      "marks": [
+        {
+          "index": 3,
+          "role": "answer",
+          "option": "A",
+          "quote": "it takes time",
+          "reason": "直接点出主要缺点是耗时。"
+        },
+        {
+          "index": 4,
+          "role": "trap",
+          "option": "B",
+          "quote": "the decision is important",
+          "reason": "原文说重要决策在时间充足时适合用这种方法，与选项 B 的不适合关键问题相反。"
+        },
+        {
+          "index": 5,
+          "role": "trap",
+          "option": "D",
+          "quote": "struggle with deadlines and a sense of urgency",
+          "reason": "原文说决策者面对紧迫限时感到吃力，并非削弱紧迫感。"
+        },
+        {
+          "index": 0,
+          "role": "trap",
+          "option": "C",
+          "quote": "only with solid data",
+          "reason": "这是定义中对可靠数据的要求，不是主要缺点。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问主要缺点。听到 While analytical decision-makers benefit... also has some shortcomings 之后，讲者立刻用 A key flaw 引出缺点，后面就是 it takes time。因此选 A。B 的干扰在于原文提到 important，但那是在说明时间充足且决策重要时这种方法有益。D 把 struggle with a sense of urgency 曲解成削弱紧迫感。C 把定义里的依赖数据当成了缺点。",
+          "refs": [
+            2,
+            3,
+            4,
+            5
+          ]
+        }
+      ],
+      "strategy": "先通过 major flaw 定位缺点部分，抓住 A key flaw 后面的 it takes time。其他选项需要区分定义、有利场景和耗时后果，不要把特点误当缺点。",
+      "pairs": [
+        {
+          "index": 3,
+          "phrase": "A key flaw",
+          "equivalent": "a major flaw",
+          "note": "同义替换，题干问主要缺点。"
+        },
+        {
+          "index": 3,
+          "phrase": "it takes time",
+          "equivalent": "time consuming",
+          "note": "原文耗时对应选项的耗费时间。"
+        }
+      ]
+    },
+    {
+      "number": 17,
+      "prompt": "What does a leader tend to do when they are committed to analytical decision-making?",
+      "answer": "C",
+      "listen": "听坚持只有一种正确做法会怎样影响管理者对别人的态度。",
+      "evidence": [
+        10
+      ],
+      "clip": [
+        69.88,
+        78.81
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Depend on digital technology.",
+          "zh": "依赖数字技术。",
+          "reason": "数据库技术出现在后文解释这种方式的优势时，并不是这种承诺下管理者的倾向。",
+          "tag": "定位错误",
+          "refs": [
+            15
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Make assumptions and guesses.",
+          "zh": "做出假设和猜测。",
+          "reason": "这类管理者重视事实，尽量避免猜测，原文说摆脱这种习惯，方向相反。",
+          "tag": "原文相反",
+          "refs": [
+            14,
+            15
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Ignore others' thoughts and ideas.",
+          "zh": "忽视他人的想法和意见。",
+          "reason": "一心想找到唯一正确解法会让人缺乏灵活性，继而忽略或不愿听取他人想法，C 概括准确。",
+          "tag": "原文概括",
+          "refs": [
+            9,
+            10
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Lay emphasis on thinking flexibly.",
+          "zh": "强调灵活思考。",
+          "reason": "讲者说这种执着妨碍灵活思考，方向与选项相反。",
+          "tag": "原文相反",
+          "refs": [
+            9
+          ]
+        }
+      ],
+      "promptZh": "当管理者执着于采用分析式决策方式时，他们往往会做什么？",
+      "marks": [
+        {
+          "index": 10,
+          "role": "answer",
+          "option": "C",
+          "quote": "ignore or avoid listening to the thoughts and ideas of others",
+          "reason": "这是缺乏灵活性导致的结果，对应选项 C。"
+        },
+        {
+          "index": 9,
+          "role": "trap",
+          "option": "D",
+          "quote": "hinders the manager's flexibility",
+          "reason": "原文说这种执着妨碍灵活性，选项 D 强调灵活思考，方向相反。"
+        },
+        {
+          "index": 15,
+          "role": "trap",
+          "option": "A",
+          "quote": "Database technology",
+          "reason": "数据库技术在后文说明优势时出现，与承诺后的倾向无关。"
+        },
+        {
+          "index": 14,
+          "role": "trap",
+          "option": "B",
+          "quote": "making guesses or following instincts",
+          "reason": "这种风格是摆脱假设和猜测，不是作出假设和猜测。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问管理者执着于分析式决策后会怎么做。听到 This commitment 后，讲者说它 hinders the manager's flexibility，接着 Inflexibility causes you to ignore or avoid listening to the thoughts and ideas of others。因此选 C。D 的方向与 hinders flexibility 相反。B 是这类管理者避免的行为。A 出现在后文数据库技术的例子中，不是这种承诺下的倾向。",
+          "refs": [
+            9,
+            10,
+            14,
+            15
+          ]
+        }
+      ],
+      "strategy": "定位 commitment 后紧跟的因果链：执着唯一正确方式导致不灵活，进而忽视他人。抓住 Inflexibility causes you to ignore... 这一结果，即可对应 C。",
+      "pairs": [
+        {
+          "index": 10,
+          "phrase": "ignore or avoid listening to the thoughts and ideas of others",
+          "equivalent": "Ignore others' thoughts and ideas",
+          "note": "去掉或避免听，概括为忽视。"
+        }
+      ]
+    },
+    {
+      "number": 18,
+      "prompt": "What is a key strength of analytical decision-making?",
+      "answer": "B",
+      "listen": "前文刚说缺点，听转向优势后，依靠事实能降低哪种风险。",
+      "evidence": [
+        13
+      ],
+      "clip": [
+        83.72,
+        93.89
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Maximizing the advantage of available resources.",
+          "zh": "最大化可用资源的优势。",
+          "reason": "原文没有用资源利用程度来衡量这项优势，A 属于无关信息。",
+          "tag": "原文未提",
+          "refs": []
+        },
+        {
+          "key": "B",
+          "text": "Minimizing the possibility of a wrong decision.",
+          "zh": "最小化错误决策的可能性。",
+          "reason": "根据事实和数据行事，作出错误决定的概率就会降低，优势落在减少误判，B 语义一致。",
+          "tag": "同义改写",
+          "refs": [
+            13
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Discovering new potential markets.",
+          "zh": "发现新的潜在市场。",
+          "reason": "目标市场是应用数据的例子，原文只说分析目标市场，未说一定能发现新市场。",
+          "tag": "过度推断",
+          "refs": [
+            15
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Perfecting promotional strategies.",
+          "zh": "完善推广策略。",
+          "reason": "数据可用于分析推广策略，但“完善策略”超出了原文表述。",
+          "tag": "过度推断",
+          "refs": [
+            15
+          ]
+        }
+      ],
+      "promptZh": "分析式决策的一个关键优势是什么？",
+      "marks": [
+        {
+          "index": 13,
+          "role": "answer",
+          "option": "B",
+          "quote": "minimize your potential for a wrong decision",
+          "reason": "依靠事实和数据能降低错误决策概率。"
+        },
+        {
+          "index": 15,
+          "role": "trap",
+          "option": "D",
+          "quote": "promotional strategies",
+          "reason": "原文是用数据来分析推广策略，不是完善策略。"
+        },
+        {
+          "index": 15,
+          "role": "trap",
+          "option": "C",
+          "quote": "target markets",
+          "reason": "原文是分析目标市场，并非发现新市场。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问关键优势。听到 several key strengths 后，后面 By relying on facts and data, you minimize your potential for a wrong decision，直接对应 B。A 在原文没有依据。C 和 D 都来自最后一句的 target markets 和 promotional strategies，但原文只说分析，没有说发现或完善。因此选 B。",
+          "refs": [
+            12,
+            13,
+            15
+          ]
+        }
+      ],
+      "strategy": "先定位 strengths 信号，再抓 By relying on facts and data 后面的 minimize potential for a wrong decision。注意最后一句只是说明数据库技术的用途，不能过度推断为发现新市场或完善策略。",
+      "pairs": [
+        {
+          "index": 13,
+          "phrase": "minimize your potential for a wrong decision",
+          "equivalent": "Minimizing the possibility of a wrong decision",
+          "note": "动名词形式在选项中作主语，语义一致。"
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "这篇短文围绕分析式决策的优点和缺点展开。开头先下定义：管理者只凭可靠数据作重要决策，这与凭直觉或观点的风格相反。紧接着指出主要缺点是耗时，在时间紧时尤其成问题。另一个缺陷是执着于唯一正确方式，导致管理者缺乏灵活性，忽视他人想法。之后话锋一转，提到这种方式也有优势：依靠事实和数据可以降低错误决策的可能，还能摆脱猜测和直觉，并借助数据库分析市场和推广策略。",
+      "refs": [
+        0,
+        1,
+        3,
+        4,
+        9,
+        10,
+        13,
+        14,
+        15
+      ]
+    }
+  ]
+}

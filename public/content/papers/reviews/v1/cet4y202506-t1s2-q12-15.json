@@ -1,0 +1,900 @@
+{
+  "edition": "2025 年 6 月四级 · 第 1 套",
+  "sectionName": "Section B · Conversation 2",
+  "titleEn": "Johnny's Plastic Surgery",
+  "titleZh": "约翰尼的整容手术",
+  "summary": "两位朋友谈论约翰尼做整形手术的消息。他脸颊上的旧疤被手术淡化，但朋友们认为疤痕原本并不难看，还增添个性。后来得知是女友要求他做，两人批评女友肤浅自私，也觉得约翰尼太傻。",
+  "structure": [
+    {
+      "label": "引入话题",
+      "detail": "约翰尼做了整形手术",
+      "start": 31,
+      "end": 37
+    },
+    {
+      "label": "疤痕往事",
+      "detail": "旧疤与修复手术",
+      "start": 38,
+      "end": 47
+    },
+    {
+      "label": "朋友们的看法",
+      "detail": "认为手术不必要，疤痕有特色",
+      "start": 48,
+      "end": 54
+    },
+    {
+      "label": "手术的真正原因",
+      "detail": "女友希望他做",
+      "start": 55,
+      "end": 61
+    },
+    {
+      "label": "对女友的批评",
+      "detail": "指责女友肤浅自私，约翰尼太傻",
+      "start": 62,
+      "end": 68
+    }
+  ],
+  "difficulty": "对话短句多，说话人切换快，需要抓准谁在提问、谁在评价。听到 fixed 等口语化表达时，结合上下文理解实际含义；后半段态度词较多，注意区分批评与敌意。",
+  "id": "cet4y202506-t1s2-q12-15",
+  "groupId": "cet4y202506-t1-p2-q8-15",
+  "section": "t1s2",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/cet4-2025-06-1.json",
+  "title": "Conversation 2 · Questions 12–15",
+  "audio": "cet4y202506/audio/cet4y202506-t1-p2.mp3",
+  "passageAudio": {
+    "start": 187.22,
+    "end": 369.35
+  },
+  "sentences": [
+    {
+      "index": 31,
+      "start": 189.02,
+      "end": 190.38,
+      "text": "Did you hear about Johnny?",
+      "zh": "你听说约翰尼的事了吗？",
+      "phrase": "hear about",
+      "meaning": "听说",
+      "grammar": "一般疑问句，Did 开头询问对方是否听说。about 后接人物，表示关于此人的消息。",
+      "listening": "听到 Did you hear 开头，判断是引入话题的问句。跟住人名 Johnny。"
+    },
+    {
+      "index": 32,
+      "start": 191.02,
+      "end": 191.32,
+      "text": "No.",
+      "zh": "没有。",
+      "phrase": "No",
+      "meaning": "表示否定回答",
+      "grammar": "单独使用的否定回答，省略了 I haven't heard about him。",
+      "listening": "听完上一问后，确认对方给出否定回答。"
+    },
+    {
+      "index": 33,
+      "start": 191.6,
+      "end": 191.86,
+      "text": "Why?",
+      "zh": "怎么了？/为什么这么问？",
+      "phrase": "Why",
+      "meaning": "为什么",
+      "grammar": "承接对方没有听说，追问原因。",
+      "listening": "听到 Why 上扬，注意接下来对方会解释。"
+    },
+    {
+      "index": 34,
+      "start": 192.18,
+      "end": 192.76,
+      "text": "Is he okay?",
+      "zh": "他没事吧？",
+      "phrase": "Is he okay",
+      "meaning": "他好吗",
+      "grammar": "一般疑问句，主语 he 指 Johnny。表达关切。",
+      "listening": "听到 Is he okay，确认在询问约翰尼的状况。"
+    },
+    {
+      "index": 35,
+      "start": 193.3,
+      "end": 195.08,
+      "text": "He had some plastic surgery done.",
+      "zh": "他做了些整形手术。",
+      "phrase": "had some plastic surgery done",
+      "meaning": "做了些整形手术",
+      "grammar": "结构 have something done 表示让某事被做，主语经历某事。some 修饰 surgery，不指具体数量。",
+      "listening": "抓 had 和 done 之间的 plastic surgery，确认是做了整形手术。"
+    },
+    {
+      "index": 36,
+      "start": 195.54,
+      "end": 195.92,
+      "text": "What?",
+      "zh": "什么？",
+      "phrase": "What",
+      "meaning": "表示惊讶",
+      "grammar": "单独使用，表示没听清或难以置信。",
+      "listening": "听到 What 单独出现，判断对方很惊讶。"
+    },
+    {
+      "index": 37,
+      "start": 196.18,
+      "end": 196.38,
+      "text": "Why?",
+      "zh": "为什么？",
+      "phrase": "Why",
+      "meaning": "为什么",
+      "grammar": "追问原因，承接上句手术消息。",
+      "listening": "注意 Why 再次出现，期待解释原因。"
+    },
+    {
+      "index": 38,
+      "start": 196.8,
+      "end": 199.46,
+      "text": "Do you remember he had a scar on his face?",
+      "zh": "你还记得他脸上有道疤吗？",
+      "phrase": "a scar on his face",
+      "meaning": "脸上的疤",
+      "grammar": "Do you remember 后接宾语从句，省略 that。he had 描述过去持续状态。",
+      "listening": "听到 Do you remember，跟住 scar 和 face，确认在回忆长相。"
+    },
+    {
+      "index": 39,
+      "start": 200.12,
+      "end": 200.84,
+      "text": "Yes, of course.",
+      "zh": "当然记得。",
+      "phrase": "of course",
+      "meaning": "当然",
+      "grammar": "肯定回答 Yes，加强语气表示毫无疑问。",
+      "listening": "听到 yes 和 of course，确认对方记得疤痕。"
+    },
+    {
+      "index": 40,
+      "start": 201.24,
+      "end": 202.26,
+      "text": "He always had that.",
+      "zh": "他一直都有那道疤。",
+      "phrase": "always had",
+      "meaning": "一直有",
+      "grammar": "主语 He 指 Johnny。always 强调从过去到现在一直存在。",
+      "listening": "听到 always had，确认强调疤痕存在很久。"
+    },
+    {
+      "index": 41,
+      "start": 202.62,
+      "end": 207.56,
+      "text": "I've known him since primary school, and I always remember him having that on his cheek.",
+      "zh": "我从小学就认识他，印象里他脸颊上一直有那道疤。",
+      "phrase": "since primary school",
+      "meaning": "从小学起",
+      "grammar": "现在完成时 have known 与 since 搭配，表示从过去持续到现在。and 并列两个记忆。",
+      "listening": "抓 since primary school，确认认识时间长。跟住 cheek，明确疤痕位置。"
+    },
+    {
+      "index": 42,
+      "start": 208.28,
+      "end": 209.86,
+      "text": "Well, he had it fixed.",
+      "zh": "嗯，他已经把它弄好了/修复了。",
+      "phrase": "had it fixed",
+      "meaning": "把它修复了",
+      "grammar": "have something done 结构，it 指 the scar。fixed 表示通过手术等修复。",
+      "listening": "听到 had it fixed，留意 fixed 这个说法。"
+    },
+    {
+      "index": 43,
+      "start": 210.76,
+      "end": 211.02,
+      "text": "Fixed?",
+      "zh": "修复？",
+      "phrase": "Fixed",
+      "meaning": "修复",
+      "grammar": "重复对方用词，语调上扬表疑问。",
+      "listening": "听到 Fixed 单独重复，注意对方对用词的疑问。"
+    },
+    {
+      "index": 44,
+      "start": 211.38,
+      "end": 212.1,
+      "text": "What do you mean?",
+      "zh": "你什么意思？",
+      "phrase": "What do you mean",
+      "meaning": "你是什么意思",
+      "grammar": "询问对方话语含义。",
+      "listening": "听到 What do you mean，确认对方没听懂。"
+    },
+    {
+      "index": 45,
+      "start": 212.4,
+      "end": 214.1,
+      "text": "You can't fix a scar.",
+      "zh": "疤痕是不可能修复的。",
+      "phrase": "can't fix",
+      "meaning": "不能修复",
+      "grammar": "否定句，情态动词 can't 表示不可能。a scar 泛指疤痕。",
+      "listening": "听到 can't fix，抓住女士困惑的核心。"
+    },
+    {
+      "index": 46,
+      "start": 214.58,
+      "end": 215.86,
+      "text": "You know what I mean?",
+      "zh": "你明白我的意思吧？",
+      "phrase": "You know what I mean",
+      "meaning": "你明白我的意思",
+      "grammar": "反问句，确认对方理解。",
+      "listening": "听到这句话，注意对方会进一步解释。"
+    },
+    {
+      "index": 47,
+      "start": 216.32,
+      "end": 222.22,
+      "text": "He had an operation done on it, plastic surgery, in order to cover it and make it less noticeable.",
+      "zh": "他做了个手术来修复它，就是整形手术，为了盖住疤痕，让它不那么明显。",
+      "phrase": "make it less noticeable",
+      "meaning": "让它不那么明显",
+      "grammar": "had an operation done 为 have sth done。in order to 引导目的。cover 和 make 并列。",
+      "listening": "跟住 in order to 后面的 cover 和 less noticeable，明确手术目的。"
+    },
+    {
+      "index": 48,
+      "start": 222.88,
+      "end": 225.92,
+      "text": "Oh, well, that's ridiculous, isn't it?",
+      "zh": "哦，这也太荒唐了吧？",
+      "phrase": "that's ridiculous",
+      "meaning": "太荒唐了",
+      "grammar": "反意疑问句，表示说话人难以置信。that 指手术这件事。",
+      "listening": "听到 ridiculous，注意说话人对手术的负面评价。"
+    },
+    {
+      "index": 49,
+      "start": 226.16,
+      "end": 227.64,
+      "text": "It was noticeable, sure.",
+      "zh": "它是很明显，没错。",
+      "phrase": "It was noticeable",
+      "meaning": "它很明显",
+      "grammar": "sure 口语表示承认事实。It 指 scar。",
+      "listening": "先听 noticeable，再听 sure，确认承认疤明显。"
+    },
+    {
+      "index": 50,
+      "start": 227.84,
+      "end": 229.88,
+      "text": "But it wasn't an ugly scar.",
+      "zh": "但那不是一道难看的疤。",
+      "phrase": "wasn't an ugly scar",
+      "meaning": "不是难看的疤",
+      "grammar": "转折词 But 引出不同观点。否定句。",
+      "listening": "听到 But 后，注意 wasn't an ugly scar。"
+    },
+    {
+      "index": 51,
+      "start": 230.42,
+      "end": 233.98,
+      "text": "It never occurred to me that he should have it taken care of like that.",
+      "zh": "我从没想过他应该那样处理它。",
+      "phrase": "never occurred to me",
+      "meaning": "从没想到",
+      "grammar": "It occurs to sb that 结构，表示某人想到。should have done 表示本该做但未做。",
+      "listening": "听到 never occurred to me，确认主观态度。跟住 taken care of。"
+    },
+    {
+      "index": 52,
+      "start": 234.4,
+      "end": 235.04,
+      "text": "I agree.",
+      "zh": "我同意。",
+      "phrase": "I agree",
+      "meaning": "我同意",
+      "grammar": "简单句，表示赞同。",
+      "listening": "听到 I agree，确认同意前文观点。"
+    },
+    {
+      "index": 53,
+      "start": 235.66,
+      "end": 241.68,
+      "text": "I can understand some scars and physical defects can be ugly and distracting, but not Johnny's.",
+      "zh": "我能理解有些疤痕和身体缺陷可能难看、让人分心，但约翰尼的不是。",
+      "phrase": "physical defects",
+      "meaning": "身体缺陷",
+      "grammar": "can 表示可能性。but 转折，not Johnny's 省略 scar。",
+      "listening": "听到 some scars 和 physical defects，再听 but 后的 not Johnny's，注意对比。"
+    },
+    {
+      "index": 54,
+      "start": 241.92,
+      "end": 246.9,
+      "text": "In fact, I thought it added character… like it gave him a certain uniqueness.",
+      "zh": "事实上，我觉得它还增添了个性……像是给了他某种独特之处。",
+      "phrase": "added character",
+      "meaning": "增添个性",
+      "grammar": "In fact 加强语气。I thought 后接宾语从句。like 引出解释。",
+      "listening": "听到 In fact 后，抓 added character 和 uniqueness，这是男士对疤痕的正面评价。"
+    },
+    {
+      "index": 55,
+      "start": 247.62,
+      "end": 249.82,
+      "text": "He must have felt differently though.",
+      "zh": "不过他一定有不同的感受。",
+      "phrase": "must have felt",
+      "meaning": "一定感觉到了",
+      "grammar": "情态动词 must 后接完成时，表示对过去情况的推测。though 表转折。",
+      "listening": "听到 must have felt 和 though，注意推测约翰尼的感受。"
+    },
+    {
+      "index": 56,
+      "start": 250.22,
+      "end": 254.12,
+      "text": "He must have felt self-conscious and insecure, perhaps.",
+      "zh": "他也许感到难为情、缺乏自信吧。",
+      "phrase": "self-conscious and insecure",
+      "meaning": "难为情且不自信",
+      "grammar": "perhaps 表不确定。parallel adjectives。",
+      "listening": "听到 self-conscious 和 insecure，确认女士的猜测。"
+    },
+    {
+      "index": 57,
+      "start": 254.68,
+      "end": 256.52,
+      "text": "No, no, that's not the reason.",
+      "zh": "不，不，那不是原因。",
+      "phrase": "not the reason",
+      "meaning": "不是原因",
+      "grammar": "否定句，that 指女士的猜测。",
+      "listening": "听到 No, no，注意反驳。跟住 not the reason。"
+    },
+    {
+      "index": 58,
+      "start": 257.06,
+      "end": 258.8,
+      "text": "He was totally fine with his scar.",
+      "zh": "他完全接受自己的疤。",
+      "phrase": "totally fine with",
+      "meaning": "完全不在意",
+      "grammar": "过去时，was fine with 表示接受。totally 强调程度。",
+      "listening": "抓 totally fine with，纠正前面女士的猜测。"
+    },
+    {
+      "index": 59,
+      "start": 259.36,
+      "end": 262.22,
+      "text": "As you said, he had had it for most of his life.",
+      "zh": "就像你说的，他大半辈子都有这道疤。",
+      "phrase": "for most of his life",
+      "meaning": "大半辈子",
+      "grammar": "过去完成时 had had 表示在手术前已经有。As you said 引用对方。",
+      "listening": "听到 As you said，注意引用。跟住 had had it，确认时间久。"
+    },
+    {
+      "index": 60,
+      "start": 262.68,
+      "end": 264.52,
+      "text": "Then why did he have the operation?",
+      "zh": "那他为什么做手术？",
+      "phrase": "why did he have",
+      "meaning": "为什么做",
+      "grammar": "Then 承接。疑问句问原因。",
+      "listening": "听到 Then why，注意这是核心问题。"
+    },
+    {
+      "index": 61,
+      "start": 265.02,
+      "end": 267.14,
+      "text": "Because his girlfriend wanted him to.",
+      "zh": "因为他女朋友想让他做。",
+      "phrase": "wanted him to",
+      "meaning": "想让他做",
+      "grammar": "省略 to have the operation。Because 回答原因。",
+      "listening": "听到 Because 后，抓 girlfriend 和 wanted him to，确认真正原因。"
+    },
+    {
+      "index": 62,
+      "start": 267.58,
+      "end": 267.9,
+      "text": "What?",
+      "zh": "什么？",
+      "phrase": "What",
+      "meaning": "表示惊讶",
+      "grammar": "单独使用，表示震惊。",
+      "listening": "听到 What，注意对原因的惊讶。"
+    },
+    {
+      "index": 63,
+      "start": 268.3,
+      "end": 271.14,
+      "text": "That's so superficial and selfish of her.",
+      "zh": "她这么做太肤浅、太自私了。",
+      "phrase": "superficial and selfish",
+      "meaning": "肤浅且自私",
+      "grammar": "That 指女友要求。of her 构成逻辑主语。",
+      "listening": "听到 superficial 和 selfish，注意对女友的负面评价。"
+    },
+    {
+      "index": 64,
+      "start": 271.64,
+      "end": 277.58,
+      "text": "If Johnny's girlfriend doesn't like him for who he is, then she does not deserve to be his girlfriend.",
+      "zh": "如果约翰尼的女友不喜欢他本来的样子，那她就不配做他的女朋友。",
+      "phrase": "does not deserve",
+      "meaning": "不配",
+      "grammar": "条件句，If... then...。for who he is 表示本来的样子。",
+      "listening": "听到 If 后注意条件，抓 doesn't deserve，确认批评态度。"
+    },
+    {
+      "index": 65,
+      "start": 278.34,
+      "end": 278.56,
+      "text": "You are right.",
+      "zh": "你说得对。",
+      "phrase": "You are right",
+      "meaning": "你是对的",
+      "grammar": "简单句表示赞同。",
+      "listening": "听到 You are right，确认同意前文。"
+    },
+    {
+      "index": 66,
+      "start": 279.1,
+      "end": 281.68,
+      "text": "So he is insane to give in to her like that.",
+      "zh": "所以他那样向她屈服太不明智了。",
+      "phrase": "give in to",
+      "meaning": "屈服",
+      "grammar": "insane 不理智的，to give in 表结果。like that 指女友的要求。",
+      "listening": "听到 insane 和 give in to，注意对约翰尼的批评。"
+    },
+    {
+      "index": 67,
+      "start": 282.1,
+      "end": 286.92,
+      "text": "But when I told him, he said he loves her and would just do what she wants him to.",
+      "zh": "但我跟他说时，他说他爱她，而且愿意照她说的做。",
+      "phrase": "do what she wants him to",
+      "meaning": "照她说的做",
+      "grammar": "when 引导时间状语。he said 后接宾语从句。would 表意愿。",
+      "listening": "听到 But when I told him，注意约翰尼的回应。抓 loves her 和 will do。"
+    },
+    {
+      "index": 68,
+      "start": 287.72,
+      "end": 289.16,
+      "text": "What a fool he is.",
+      "zh": "他真是个傻瓜。",
+      "phrase": "What a fool",
+      "meaning": "真是个傻瓜",
+      "grammar": "感叹句，What a + 名词。",
+      "listening": "听到 What a fool，确认结尾的负面评价。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 12,
+      "prompt": "What does the man say about Johnny?",
+      "answer": "D",
+      "listen": "听男士如何回答，注意他提到约翰尼最近做了什么事。",
+      "evidence": [
+        35
+      ],
+      "clip": [
+        192.11,
+        195.18
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "He was remembered for the scar on his cheek.",
+          "zh": "他因脸颊上的疤痕而被人记住。",
+          "reason": "脸颊疤痕引出话题，此处男士报告的是近期变化。",
+          "tag": "主体偷换",
+          "refs": [
+            38,
+            41
+          ]
+        },
+        {
+          "key": "B",
+          "text": "He received a heart operation a few days ago.",
+          "zh": "他几天前接受了心脏手术。",
+          "reason": "他把手术描述为整形，选项换成了心脏手术。",
+          "tag": "事实错误",
+          "refs": [
+            35
+          ]
+        },
+        {
+          "key": "C",
+          "text": "He used to wear a sad face in school.",
+          "zh": "他在学校时常常一副悲伤的表情。",
+          "reason": "学生时代只是两人回忆约翰尼的背景。",
+          "tag": "无中生有",
+          "refs": [
+            41
+          ]
+        },
+        {
+          "key": "D",
+          "text": "He had some plastic surgery done.",
+          "zh": "他做了一些整形手术。",
+          "reason": "男士直接说约翰尼做了整形手术，随后两人才谈到脸上的疤。",
+          "tag": "原词复现",
+          "refs": [
+            35,
+            47
+          ]
+        }
+      ],
+      "promptZh": "关于约翰尼，男士说了什么？",
+      "marks": [
+        {
+          "index": 35,
+          "role": "answer",
+          "option": "D",
+          "quote": "had some plastic surgery done",
+          "reason": "直接对应选项中的 plastic surgery done。"
+        },
+        {
+          "index": 38,
+          "role": "trap",
+          "option": "A",
+          "quote": "a scar on his face",
+          "reason": "只是询问是否记得疤痕。"
+        },
+        {
+          "index": 41,
+          "role": "trap",
+          "option": "C",
+          "quote": "since primary school",
+          "reason": "只说明认识时间长，与悲伤面孔无关。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问男士关于约翰尼说了什么。开头听到 Did you hear about Johnny?，对方回答 No 后，男士接着说 He had some plastic surgery done。plastic surgery 是整形手术，直接对应选项 D。听到 scar 时不要急着选 A，那是在引出话题，问对方是否记得他脸上的疤。心脏手术和伤心表情在原文都没有出现。",
+          "refs": [
+            31,
+            32,
+            35,
+            38
+          ]
+        }
+      ],
+      "strategy": "题干问男士说的话。开头男士抛出约翰尼的消息，答案在后半句：约翰尼做了整形手术。听到 plastic surgery 直接对应 D。其他选项分别把疤痕记忆、心脏手术、悲伤表情混入。",
+      "pairs": [
+        {
+          "phrase": "He had some plastic surgery done",
+          "equivalent": "He had some plastic surgery done.",
+          "note": "男声原话，选项原样复现。",
+          "index": 35
+        }
+      ]
+    },
+    {
+      "number": 13,
+      "prompt": "What does the woman find puzzling?",
+      "answer": "B",
+      "listen": "女士重复了哪个词？她为哪个说法感到不解？",
+      "evidence": [
+        45
+      ],
+      "clip": [
+        210.69,
+        214.2
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "The man's deep sympathy for Johnny.",
+          "zh": "男士对Johnny的深切同情。",
+          "reason": "她的疑问针对一句措辞，没评价男士对约翰尼的同情。",
+          "tag": "原文未提",
+          "refs": []
+        },
+        {
+          "key": "B",
+          "text": "The man's use of the expression 'fixed'.",
+          "zh": "男士使用\"fixed\"这个表达。",
+          "reason": "男士用“修好”来形容处理疤痕，她立刻重复这个词并问是什么意思。",
+          "tag": "同义转述",
+          "refs": [
+            42,
+            43,
+            44,
+            45
+          ]
+        },
+        {
+          "key": "C",
+          "text": "The man's covering up of what happened.",
+          "zh": "男士对所发生事情的掩饰。",
+          "reason": "谈话里男士在解释用词，没有隐瞒事情的迹象。",
+          "tag": "无中生有",
+          "refs": []
+        },
+        {
+          "key": "D",
+          "text": "The man's good memory of his childhood.",
+          "zh": "男士对童年时光的良好记忆。",
+          "reason": "引出追问的是男士刚说的词，与他的记忆力无关。",
+          "tag": "无关干扰",
+          "refs": []
+        }
+      ],
+      "promptZh": "女士对什么感到困惑？",
+      "marks": [
+        {
+          "index": 42,
+          "role": "turn",
+          "option": "B",
+          "quote": "he had it fixed",
+          "reason": "男士使用 fixed 的说法。"
+        },
+        {
+          "index": 43,
+          "role": "turn",
+          "option": "B",
+          "quote": "Fixed?",
+          "reason": "女士重复该词，开始质疑。"
+        },
+        {
+          "index": 45,
+          "role": "answer",
+          "option": "B",
+          "quote": "can't fix a scar",
+          "reason": "核心依据：认为疤痕不能修复。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问女士对什么困惑。听到男士说 he had it fixed，女士立刻重复 Fixed? 接着问 What do you mean?，最后说 You can't fix a scar。这说明她困惑的是 fixed 这个用词，她认为疤痕不能修复。其他选项里同情、掩饰和童年记忆都没有出现。",
+          "refs": [
+            42,
+            43,
+            44,
+            45
+          ]
+        }
+      ],
+      "strategy": "女士在男士说 he had it fixed 后反复追问，说明困惑点在于 fixed 这个用词。她认为疤痕不能修复。答案 B 与此对应。其他选项与同情、掩饰、记忆力无关。",
+      "pairs": [
+        {
+          "phrase": "he had it fixed",
+          "equivalent": "fixed",
+          "note": "男士用 fixed 表示修复，女士困惑于此。",
+          "index": 42
+        }
+      ]
+    },
+    {
+      "number": 14,
+      "prompt": "What did the man think of Johnny's scar?",
+      "answer": "C",
+      "listen": "四项都是对疤痕的评价，听男士认为它给约翰尼添了什么。",
+      "evidence": [
+        54
+      ],
+      "clip": [
+        235.59,
+        247.0
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "It gave him a noticeable smartness.",
+          "zh": "它赋予了他明显的精明。",
+          "reason": "他形容的是外貌有特点，没有借此评价聪明程度。",
+          "tag": "偷换概念",
+          "refs": [
+            49
+          ]
+        },
+        {
+          "key": "B",
+          "text": "It made him appear even more manly.",
+          "zh": "它使他显得更加阳刚。",
+          "reason": "男士没有把疤痕同男子气概联系起来。",
+          "tag": "原文未提",
+          "refs": []
+        },
+        {
+          "key": "C",
+          "text": "It seemed to give him a certain uniqueness.",
+          "zh": "它似乎赋予了他某种独特性。",
+          "reason": "他觉得疤痕让约翰尼更有个性，随后用“独特”解释了这层意思。",
+          "tag": "同义转述",
+          "refs": [
+            54
+          ]
+        },
+        {
+          "key": "D",
+          "text": "It seemed to make up for his physical defects.",
+          "zh": "它似乎弥补了他的身体缺陷。",
+          "reason": "他看重疤痕带来的个人特色，没有说它能弥补别的缺陷。",
+          "tag": "偷换概念",
+          "refs": [
+            53
+          ]
+        }
+      ],
+      "promptZh": "男士怎么看约翰尼的疤痕？",
+      "marks": [
+        {
+          "index": 49,
+          "role": "trap",
+          "option": "A",
+          "quote": "noticeable",
+          "reason": "原文只是说疤明显，未提 smartness。"
+        },
+        {
+          "index": 54,
+          "role": "answer",
+          "option": "C",
+          "quote": "I thought it added character",
+          "reason": "正面评价疤痕，与选项 uniqueness 同义。"
+        },
+        {
+          "index": 54,
+          "role": "answer",
+          "option": "C",
+          "quote": "gave him a certain uniqueness",
+          "reason": "直接对应选项中的 uniqueness。"
+        },
+        {
+          "index": 53,
+          "role": "trap",
+          "option": "D",
+          "quote": "physical defects",
+          "reason": "泛指某些缺陷，与约翰尼的疤无关。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问男士认为约翰尼的疤怎么样。男士先承认疤很明显，但接着用 But 转折，说那不是难看的疤。随后听到 In fact，他进一步表达 I thought it added character… like it gave him a certain uniqueness。uniqueness 直接对应选项 C。A 断章取义 noticeable；B 和 D 的 manly、弥补缺陷都没有依据。",
+          "refs": [
+            49,
+            50,
+            54
+          ]
+        }
+      ],
+      "strategy": "题干问男士对疤痕的评价。临近结尾处，男士先说疤痕不丑，然后说 In fact, I thought it added character… like it gave him a certain uniqueness。与选项 C 的 uniqueness 对应。其他选项中的 smartness、manly、弥补缺陷都未提及。",
+      "pairs": [
+        {
+          "phrase": "gave him a certain uniqueness",
+          "equivalent": "give him a certain uniqueness",
+          "note": "时态变化，核心意思一致。",
+          "index": 54
+        }
+      ]
+    },
+    {
+      "number": 15,
+      "prompt": "How could we describe the speakers' attitude towards Johnny's girlfriend?",
+      "answer": "D",
+      "listen": "区分对女友行为的道德评价与对她本人的敌意。",
+      "evidence": [
+        64
+      ],
+      "clip": [
+        267.51,
+        277.68
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Liberal.",
+          "zh": "宽容的。",
+          "reason": "说话人用了明确的贬义评价。",
+          "tag": "语义相反",
+          "refs": []
+        },
+        {
+          "key": "B",
+          "text": "Hostile.",
+          "zh": "敌对的。",
+          "reason": "他们指责女友的做法，把这种评价说成敌意程度过强。",
+          "tag": "过度推断",
+          "refs": [
+            63,
+            64
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Indifferent.",
+          "zh": "漠不关心的。",
+          "reason": "谈话中有强烈的评价，冷漠与这种语气相反。",
+          "tag": "语义相反",
+          "refs": []
+        },
+        {
+          "key": "D",
+          "text": "Critical.",
+          "zh": "批评的。",
+          "reason": "他们批评女友只看外表、自私，还质疑她是否配得上约翰尼，体现批评态度。",
+          "tag": "概括归纳",
+          "refs": [
+            63,
+            64,
+            66,
+            68
+          ]
+        }
+      ],
+      "promptZh": "说话人对约翰尼的女友持什么态度？",
+      "marks": [
+        {
+          "index": 63,
+          "role": "support",
+          "option": "D",
+          "quote": "superficial and selfish",
+          "reason": "直接批评女友行为。"
+        },
+        {
+          "index": 64,
+          "role": "answer",
+          "option": "D",
+          "quote": "does not deserve to be his girlfriend",
+          "reason": "进一步批评女友不配。"
+        },
+        {
+          "index": 66,
+          "role": "support",
+          "option": "D",
+          "quote": "insane to give in",
+          "reason": "批评约翰尼屈服，也暗含对女友的不满。"
+        },
+        {
+          "index": 68,
+          "role": "support",
+          "option": "D",
+          "quote": "What a fool",
+          "reason": "结尾感叹，强化批评语气。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问说话人对约翰尼女友的态度。听到女友让约翰尼手术后，男士马上说 That's so superficial and selfish of her，女士也接着说 If Johnny's girlfriend doesn't like him for who he is, then she does not deserve to be his girlfriend。这些贬义评价表明两人持批评态度，选 D。Hostile 敌意太强，Liberal 宽容和 Indifferent 冷漠都与原文相反。",
+          "refs": [
+            61,
+            63,
+            64
+          ]
+        }
+      ],
+      "strategy": "题干问两位说话人对女友的态度。男士先说 That's so superficial and selfish of her，女士接着用 If... doesn't deserve 表达强烈批评。整体是批评性评价，选 D Critical。Hostile 敌意过强，原文没有直接攻击她本人，而是批评她的做法。",
+      "pairs": [
+        {
+          "phrase": "superficial and selfish",
+          "equivalent": "Critical",
+          "note": "负面评价词概括为批评态度。",
+          "index": 63
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "这段对话围绕朋友约翰尼做整形手术展开。开头一个人问对方听说没有，接着点明约翰尼做了整形手术。然后两人回忆他脸上的旧疤，男士说 had it fixed 让女士困惑，因为她认为疤痕不能修复。男士解释是通过手术盖住疤痕。接着两人都说疤并不难看，甚至给约翰尼增添了独特感。后来追问原因，得知是女友要求，于是两人批评女友肤浅自私，认为她不配，还觉得约翰尼太傻。注意 fixed 和 plastic surgery 是理解前半段的关键，后半段要抓住女朋友这个真正原因。",
+      "refs": [
+        31,
+        35,
+        38,
+        42,
+        45,
+        47,
+        54,
+        61,
+        63,
+        64,
+        68
+      ]
+    }
+  ]
+}

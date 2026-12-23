@@ -1,0 +1,747 @@
+{
+  "edition": "2026 年 6 月六级 · 第 1 套",
+  "sectionName": "Section A · Conversation 1",
+  "titleEn": "How to Get Ahead at Work",
+  "titleZh": "如何在职场中取得进步",
+  "summary": "主持人与职业发展顾问露西·威廉姆斯讨论如何在职场中取得进步。顾问指出不要只和上司沟通，要扩大人际网络；不要靠长时间加班营造好印象，而要投入高质量时间；帮助同事时要把握分寸，保持谦逊。",
+  "structure": [
+    {
+      "label": "节目引入",
+      "detail": "欢迎收听并介绍嘉宾和话题",
+      "start": 0,
+      "end": 1
+    },
+    {
+      "label": "抛出问题",
+      "detail": "晋升难得的现象和疑问",
+      "start": 2,
+      "end": 5
+    },
+    {
+      "label": "建议一",
+      "detail": "扩大人际网络，不要只和上司沟通",
+      "start": 6,
+      "end": 11
+    },
+    {
+      "label": "建议二",
+      "detail": "注重工作质量而非长时间堆砌",
+      "start": 12,
+      "end": 18
+    },
+    {
+      "label": "建议三",
+      "detail": "帮助他人并保持谦逊",
+      "start": 19,
+      "end": 25
+    }
+  ],
+  "difficulty": "听力难点在于对话中观点层层递进，容易把建议和问题混在一起。需要留意转折词 but、条件句 as long as、否定 not underestimate，以及 quality time 与 quantity of time 的对比。",
+  "id": "cet6y202606-t1s1-q1-4",
+  "groupId": "cet6y202606-t1-p1-q1-8",
+  "section": "t1s1",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/2026-06-1.json",
+  "title": "Conversation 1 · Questions 1–4",
+  "audio": "cet6y202606/audio/cet6y202606-t1-p1.mp3",
+  "passageAudio": {
+    "start": 0,
+    "end": 180.81
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "start": 1.27,
+      "end": 3.67,
+      "text": "Welcome to \"Business Matters\".",
+      "zh": "欢迎收听《商业要闻》。",
+      "phrase": "Business Matters",
+      "meaning": "商业要闻（节目名）",
+      "grammar": "节目开场白，没有复杂语法。",
+      "listening": "听到欢迎语后，抓住节目名，确认这不是谈话主题而是栏目名称。"
+    },
+    {
+      "index": 1,
+      "start": 4.15,
+      "end": 10.39,
+      "text": "Today we have invited career development consultant Lucy Williams to talk about how to get ahead at work.",
+      "zh": "今天我们邀请了职业发展顾问露西·威廉姆斯来谈谈如何在工作中取得进步。",
+      "phrase": "get ahead",
+      "meaning": "取得进展，获得成功",
+      "grammar": "have invited 是现在完成时；to talk about 表示邀请目的；how to get ahead at work 是 talk about 的宾语。",
+      "listening": "先抓 today we have invited，再听 to talk about 后面的 how to get ahead at work，这是全文主题。"
+    },
+    {
+      "index": 2,
+      "start": 10.93,
+      "end": 11.39,
+      "text": "Hi, Lucy.",
+      "zh": "你好，露西。",
+      "phrase": "Hi, Lucy",
+      "meaning": "问候语",
+      "grammar": "简单问候。",
+      "listening": "用于识别对话开始，没有关键信息。"
+    },
+    {
+      "index": 3,
+      "start": 12.07,
+      "end": 13.95,
+      "text": "Many of us never seem to get promoted.",
+      "zh": "我们很多人似乎从来没有得到晋升。",
+      "phrase": "get promoted",
+      "meaning": "升职",
+      "grammar": "many of us 是整体主语；never seem to 表示看起来从未。",
+      "listening": "听到 promoted 时，知道主持人在引出话题。"
+    },
+    {
+      "index": 4,
+      "start": 14.41,
+      "end": 15.15,
+      "text": "Why is that?",
+      "zh": "为什么会这样？",
+      "phrase": "Why is that?",
+      "meaning": "为什么会这样？",
+      "grammar": "询问原因。",
+      "listening": "问题标记，后面开始解答。"
+    },
+    {
+      "index": 5,
+      "start": 14.99,
+      "end": 16.89,
+      "text": "And what can we do about it?",
+      "zh": "我们又能做些什么呢？",
+      "phrase": "do about it",
+      "meaning": "采取措施解决",
+      "grammar": "what can we do 是问建议；about it 指上一句提到的晋升难。",
+      "listening": "听到 what can we do 后，接下来是具体建议。"
+    },
+    {
+      "index": 6,
+      "start": 17.56,
+      "end": 21.62,
+      "text": "One mistake people make is to limit communication only to their bosses.",
+      "zh": "人们常犯的一个错误是只和上司沟通。",
+      "phrase": "limit ... to",
+      "meaning": "把……限制在",
+      "grammar": "One mistake 是主语，people make 是定语；is 后接不定式表语。only 修饰 bosses。",
+      "listening": "先听 One mistake，再听 limit communication only to，注意对象是 bosses。"
+    },
+    {
+      "index": 7,
+      "start": 22.22,
+      "end": 25.85,
+      "text": "It's important to expand your network and include your co-workers.",
+      "zh": "重要的是扩大人际网络，把同事也包括进来。",
+      "phrase": "expand your network",
+      "meaning": "扩大人脉圈",
+      "grammar": "It's important to do sth 句型；and 并列两个动词 expand 和 include。 your co-workers 是 include 的宾语。",
+      "listening": "听到 important to expand 后，注意 include 的对象 co-workers。"
+    },
+    {
+      "index": 8,
+      "start": 26.45,
+      "end": 29.25,
+      "text": "But some of our co-workers are less senior to us.",
+      "zh": "但有些同事资历比我们浅。",
+      "phrase": "less senior to",
+      "meaning": "资历比……低",
+      "grammar": "some of our co-workers 是主语；be less senior to 表示比较。",
+      "listening": "听到 But 后注意转折，less senior 带来一个疑问。"
+    },
+    {
+      "index": 9,
+      "start": 29.69,
+      "end": 31.65,
+      "text": "Is it really necessary to connect with them?",
+      "zh": "真的有必要和他们建立联系吗？",
+      "phrase": "connect with",
+      "meaning": "与……建立联系",
+      "grammar": "It is necessary to do sth 的一般疑问句；them 指代 less senior co-workers。",
+      "listening": "听到 really necessary 后，关注后面回答是肯定还是否定。"
+    },
+    {
+      "index": 10,
+      "start": 32.53,
+      "end": 34.97,
+      "text": "It's important not to underestimate your colleagues.",
+      "zh": "重要的是不要低估你的同事。",
+      "phrase": "underestimate",
+      "meaning": "低估",
+      "grammar": "It's important not to do sth；your colleagues 泛指同事，不仅是资历浅的。",
+      "listening": "听到 not to underestimate，确认说话人态度是肯定的。"
+    },
+    {
+      "index": 11,
+      "start": 35.55,
+      "end": 40.09,
+      "text": "Sometimes a job title might not clearly demonstrate the influence they may have.",
+      "zh": "有时候职位头衔可能无法清楚地体现他们可能拥有的影响力。",
+      "phrase": "job title",
+      "meaning": "职位头衔",
+      "grammar": "a job title 是主语；might not clearly demonstrate 是谓语；they may have 是定语从句修饰 influence。",
+      "listening": "听清 job title 和 influence 的对比：头衔小不一定影响力小。"
+    },
+    {
+      "index": 12,
+      "start": 40.79,
+      "end": 46.33,
+      "text": "Now many of us think that working hard creates a good impression, but this isn't always true, is it?",
+      "zh": "我们许多人认为努力工作会给人留下好印象，但这并不总是如此，对吗？",
+      "phrase": "creates a good impression",
+      "meaning": "留下好印象",
+      "grammar": "think that 引导宾语从句；but 转折；isn't always true 不是全盘否定；反意疑问句 is it 征求同意。",
+      "listening": "听到 but this isn't always true 时，知道接下来要纠正观念。"
+    },
+    {
+      "index": 13,
+      "start": 46.57,
+      "end": 47.19,
+      "text": "That's right.",
+      "zh": "没错。",
+      "phrase": "That's right",
+      "meaning": "对，没错",
+      "grammar": "表同意。",
+      "listening": "确认上一句的观点。"
+    },
+    {
+      "index": 14,
+      "start": 47.61,
+      "end": 52.95,
+      "text": "We should avoid trying to take on too much work and constantly staying late, just to show that you are committed.",
+      "zh": "我们应该避免为了显示敬业而揽下过多工作并经常加班。",
+      "phrase": "take on too much work",
+      "meaning": "承担过多工作",
+      "grammar": "avoid 后接动名词 trying 和 staying；just to show 表示目的；that you are committed 是 show 的宾语。",
+      "listening": "听到 avoid 后注意 trying to take on 和 staying late 都是不该做的事。"
+    },
+    {
+      "index": 15,
+      "start": 54.05,
+      "end": 54.93,
+      "text": "I see.",
+      "zh": "我明白了。",
+      "phrase": "I see",
+      "meaning": "我明白了",
+      "grammar": "简单回应。",
+      "listening": "表示主持人理解了。"
+    },
+    {
+      "index": 16,
+      "start": 55.43,
+      "end": 61.11,
+      "text": "So setting expectations too high at the beginning can make us look bad if we don't maintain them.",
+      "zh": "所以一开始把期望定得太高，如果后面不能维持，会让我们看起来不好。",
+      "phrase": "setting expectations too high",
+      "meaning": "把期望定得太高",
+      "grammar": "动名词短语作主语；if 引导条件状语；them 指 expectations。",
+      "listening": "听到 setting expectations too high 后，注意 if 后的 don't maintain them 是后果的条件。"
+    },
+    {
+      "index": 17,
+      "start": 61.47,
+      "end": 67.79,
+      "text": "Yeah, it's better to make sure you are putting in quality time instead of just a large quantity of time.",
+      "zh": "是的，最好确保你投入的是高质量的时间，而不仅仅是大量的时间。",
+      "phrase": "quality time",
+      "meaning": "高质量的时间",
+      "grammar": "it's better to do sth；make sure 后接宾语从句；instead of 对比 quality time 和 large quantity of time。",
+      "listening": "听到 better to make sure 后，重点抓 quality time 与 quantity of time 的对比。"
+    },
+    {
+      "index": 18,
+      "start": 67.75,
+      "end": 72.15,
+      "text": "And these efforts can easily be demonstrated by the results we achieve.",
+      "zh": "这些努力可以很容易地通过我们取得的成果体现出来。",
+      "phrase": "demonstrated by",
+      "meaning": "由……证明",
+      "grammar": "these efforts 是主语；can be demonstrated 被动语态；by the results 引出方式；we achieve 定语从句。",
+      "listening": "听到 demonstrated by the results 后，明白成果是努力的证明。"
+    },
+    {
+      "index": 19,
+      "start": 72.89,
+      "end": 74.55,
+      "text": "What about helping others at work?",
+      "zh": "在工作中帮助别人呢？",
+      "phrase": "What about",
+      "meaning": "……怎么样",
+      "grammar": "What about + 动名词短语，用于提出新话题。",
+      "listening": "听到 What about 后，知道转入下一个建议点。"
+    },
+    {
+      "index": 20,
+      "start": 74.99,
+      "end": 79.99,
+      "text": "Should you try and go beyond your normal responsibilities and offer to help people with their projects?",
+      "zh": "你是否应该努力超越自己的正常职责，主动帮助别人做项目呢？",
+      "phrase": "go beyond",
+      "meaning": "超越",
+      "grammar": "Should you 提出疑问；try and go beyond 是口语化表达；offer to help 是主动提供帮助。",
+      "listening": "听到 try and go beyond 后，注意 offer to help 是具体做法。"
+    },
+    {
+      "index": 21,
+      "start": 80.93,
+      "end": 87.09,
+      "text": "Extend your assistance to those who need it, but only as long as your own work will not go unattended.",
+      "zh": "向需要帮助的人伸出援手，但前提是你自己的工作不会被搁置。",
+      "phrase": "as long as",
+      "meaning": "只要，在……条件下",
+      "grammar": "祈使句 Extend 给出建议；but 后用 only as long as 提出限制条件；go unattended 表示没人管。",
+      "listening": "听到 but only as long as 后，注意条件是你的工作不被耽误。"
+    },
+    {
+      "index": 22,
+      "start": 87.93,
+      "end": 93.51,
+      "text": "If someone can benefit from your assistance or advice, help them out to gain their respect and trust.",
+      "zh": "如果有人能从你的帮助或建议中受益，就帮助他们，以赢得他们的尊重和信任。",
+      "phrase": "benefit from",
+      "meaning": "从……受益",
+      "grammar": "if 条件句；help them out 是主句；to gain their respect and trust 表示目的。",
+      "listening": "听到 benefit from 后，注意 help them out 和后面的 to gain 目的。"
+    },
+    {
+      "index": 23,
+      "start": 94.19,
+      "end": 99.77,
+      "text": "But it goes without saying that you shouldn't act like a know-it-all, otherwise you'll appear arrogant.",
+      "zh": "但不用说，你不应该表现得像个万事通，否则你会显得傲慢。",
+      "phrase": "know-it-all",
+      "meaning": "自以为无所不知的人",
+      "grammar": "it goes without saying that 表示不言而喻；shouldn't act like 是不应该做；otherwise 引出后果。",
+      "listening": "听到 know-it-all 后，注意 otherwise 后面的 appear arrogant 是原因。"
+    },
+    {
+      "index": 24,
+      "start": 100.21,
+      "end": 100.67,
+      "text": "Absolutely.",
+      "zh": "完全同意。",
+      "phrase": "Absolutely",
+      "meaning": "当然，完全同意",
+      "grammar": "表强烈认同。",
+      "listening": "确认对方的态度。"
+    },
+    {
+      "index": 25,
+      "start": 101.23,
+      "end": 105.01,
+      "text": "Be humble, and you'll get a lot of time later on to show your genius.",
+      "zh": "保持谦逊，以后你会有很多时间来展示你的才华。",
+      "phrase": "Be humble",
+      "meaning": "保持谦逊",
+      "grammar": "祈使句 + and + 将来时，表示条件与结果；later on 是时间状语；to show your genius 表示目的。",
+      "listening": "听到 Be humble 后，注意 and 后面 later on 的结果。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 1,
+      "prompt": "What are the speakers mainly talking about?",
+      "answer": "B",
+      "listen": "四项都像职场话题。开场先分清节目名、嘉宾来谈的主题和主持人随后举的问题。",
+      "evidence": [
+        1
+      ],
+      "clip": [
+        1.26,
+        16.91
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "How to run one's business successfully.",
+          "zh": "如何成功经营企业",
+          "reason": "Business Matters 是节目名，正文谈的是在职场如何发展。A 把栏目名当成话题。",
+          "tag": "节目名干扰",
+          "refs": [
+            0
+          ]
+        },
+        {
+          "key": "B",
+          "text": "How to make progress in one's career.",
+          "zh": "如何在职业生涯中取得进步",
+          "reason": "开头点明 to talk about how to get ahead at work，后面的人脉、工作质量和帮助同事都是具体建议。",
+          "tag": "原文概括",
+          "refs": [
+            1,
+            7,
+            17,
+            21
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Why few people can fully display their capabilities.",
+          "zh": "为什么很少有人能充分发挥能力",
+          "reason": "对话讨论如何改进，没有分析能力难以发挥的原因。",
+          "tag": "原文未提",
+          "refs": []
+        },
+        {
+          "key": "D",
+          "text": "Why young people seldom get the expected promotion.",
+          "zh": "为什么年轻人很少获得预期晋升",
+          "reason": "开头提到 Many of us never seem to get promoted 是引出建议的问题，没有限定年轻人，也不是主题。",
+          "tag": "过度推断",
+          "refs": [
+            3
+          ]
+        }
+      ],
+      "promptZh": "说话人主要在讨论什么？",
+      "marks": [
+        {
+          "index": 1,
+          "role": "answer",
+          "option": "B",
+          "quote": "how to get ahead at work",
+          "reason": "直接点明主题：如何在工作中进步。"
+        },
+        {
+          "index": 0,
+          "role": "trap",
+          "option": "A",
+          "quote": "Business Matters",
+          "reason": "节目名称，容易误认为是经营话题。"
+        },
+        {
+          "index": 3,
+          "role": "trap",
+          "option": "D",
+          "quote": "never seem to get promoted",
+          "reason": "这是引出主题的一个现象，不是主要话题。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "主旨题要抓住开头嘉宾来谈的主题。听到 Today we have invited 后，重点跟住 to talk about 后面的 how to get ahead at work，这就是全文核心。前面的 Business Matters 只是节目名，后面的晋升难只是引出问题的现象。",
+          "refs": [
+            0,
+            1
+          ]
+        }
+      ],
+      "strategy": "主旨题要综合开头信息。节目名只是栏目，真正主题是嘉宾来谈的 how to get ahead at work，后面的网络、工作质量、帮助同事都是围绕这个主题展开。",
+      "pairs": [
+        {
+          "index": 1,
+          "phrase": "how to get ahead at work",
+          "equivalent": "make progress in one's career",
+          "note": "“get ahead at work”与“make progress in one's career”同义替换。"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "prompt": "What does the woman say is one mistake people make?",
+      "answer": "C",
+      "listen": "前三项只差交流对象。留意顾问在 mistake 后点了谁，又建议把谁加进交往范围。",
+      "evidence": [
+        6
+      ],
+      "clip": [
+        14.4,
+        25.87
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "To mix and interact with peers within the organization.",
+          "zh": "和同层同事来往",
+          "reason": "与同事来往是顾问建议补上的做法，与 mistake 相反。",
+          "tag": "建议反向",
+          "refs": [
+            7
+          ]
+        },
+        {
+          "key": "B",
+          "text": "To restrict their connections exclusively to colleagues.",
+          "zh": "只联系同事",
+          "reason": "原文说 only to their bosses，B 把 bosses 换成了 colleagues。",
+          "tag": "对象偷换",
+          "refs": [
+            6
+          ]
+        },
+        {
+          "key": "C",
+          "text": "To limit communication only to their superiors.",
+          "zh": "只向上级沟通",
+          "reason": "limit communication only to their bosses 与只和上级沟通直接对应。",
+          "tag": "同义转述",
+          "refs": [
+            6
+          ]
+        },
+        {
+          "key": "D",
+          "text": "To underestimate their role in the company.",
+          "zh": "低估自己",
+          "reason": "原文说不要低估同事，D 写的是低估自己。",
+          "tag": "对象错误",
+          "refs": [
+            10
+          ]
+        }
+      ],
+      "promptZh": "这位女士说人们常犯的一个错误是什么？",
+      "marks": [
+        {
+          "index": 6,
+          "role": "answer",
+          "option": "C",
+          "quote": "limit communication only to their bosses",
+          "reason": "直接指出错误：只和上司沟通。"
+        },
+        {
+          "index": 7,
+          "role": "trap",
+          "option": "A",
+          "quote": "include your co-workers",
+          "reason": "这是建议的正确做法，不是错误。"
+        },
+        {
+          "index": 10,
+          "role": "trap",
+          "option": "D",
+          "quote": "not to underestimate your colleagues",
+          "reason": "提醒不要低估同事，而不是低估自己。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问 mistake。听到 One mistake people make 后，紧跟的 to limit communication only to their bosses 就是答案，与 C 的 superiors 同义。接着听到 It's important to expand your network and include your co-workers 是纠正，不是错误本身。",
+          "refs": [
+            6,
+            7
+          ]
+        }
+      ],
+      "strategy": "细节题。题干问 mistake，定位到 One mistake people make，紧跟的 to limit communication only to their bosses 即是答案。注意 only 修饰 bosses。",
+      "pairs": [
+        {
+          "index": 6,
+          "phrase": "limit communication only to their bosses",
+          "equivalent": "limit communication only to their superiors",
+          "note": "bosses 与 superiors 同义替换。"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "prompt": "What does the woman advise people to do in their work?",
+      "answer": "A",
+      "listen": "留意说话人如何评价加班，以及接下来用 better 推荐了什么。成果和投入是两个层次。",
+      "evidence": [
+        17
+      ],
+      "clip": [
+        55.36,
+        72.17
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Put in quality time.",
+          "zh": "投入高质量时间",
+          "reason": "put in quality time 是顾问直接建议。",
+          "tag": "原词复现",
+          "refs": [
+            17
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Connect with managers.",
+          "zh": "联系管理层",
+          "reason": "前面劝人扩大交往范围，只盯着管理层正是她指出的问题。",
+          "tag": "建议反向",
+          "refs": [
+            6
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Make greater efforts.",
+          "zh": "更加卖力",
+          "reason": "文中提醒别把堆时间当成好表现，greater efforts 不准确。",
+          "tag": "过度推断",
+          "refs": [
+            17
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Demonstrate final results.",
+          "zh": "展示最终成果",
+          "reason": "成果可以体现投入，但那是建议之后的说明，不是核心建议。",
+          "tag": "结果误为建议",
+          "refs": [
+            18
+          ]
+        }
+      ],
+      "promptZh": "这位女士建议人们工作中应该怎么做？",
+      "marks": [
+        {
+          "index": 17,
+          "role": "answer",
+          "option": "A",
+          "quote": "putting in quality time",
+          "reason": "直接建议，对应 A 的 put in quality time。"
+        },
+        {
+          "index": 17,
+          "role": "trap",
+          "option": "C",
+          "quote": "a large quantity of time",
+          "reason": "与 quality time 形成对比，提醒不要只堆时间。"
+        },
+        {
+          "index": 18,
+          "role": "trap",
+          "option": "D",
+          "quote": "demonstrated by the results",
+          "reason": "成果是证明，不是建议本身。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问工作建议。听到 better to make sure 后，重点抓 putting in quality time 和 instead of 后面的 a large quantity of time 对比。quality time 直接对应 A。后面的 results 只是成果能体现努力，不是建议本身。",
+          "refs": [
+            16,
+            17
+          ]
+        }
+      ],
+      "strategy": "细节题。听到 better to make sure 后，抓住后面的 quality time。选项 A 是原词复现，也可以根据 instead of 后的 quantity of time 排除其他。",
+      "pairs": [
+        {
+          "index": 17,
+          "phrase": "quality time",
+          "equivalent": "quality time",
+          "note": "原词复现。"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "prompt": "Why does the man say one should not act like a know-it-all?",
+      "answer": "D",
+      "listen": "这几项都像目的。把「帮助别人」「装作无所不知」「保持谦逊」分别对应到各自的后果。",
+      "evidence": [
+        23
+      ],
+      "clip": [
+        87.86,
+        99.79
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "To show their genius.",
+          "zh": "展示才智",
+          "reason": "对话说以后有时间展示才华，当前建议先保持谦逊。",
+          "tag": "时间错位",
+          "refs": [
+            25
+          ]
+        },
+        {
+          "key": "B",
+          "text": "To gain due respect.",
+          "zh": "赢得尊重",
+          "reason": "赢得尊重是主动提供帮助的结果，不是不装万事通的原因。",
+          "tag": "因果错位",
+          "refs": [
+            22
+          ]
+        },
+        {
+          "key": "C",
+          "text": "To guard against humiliation.",
+          "zh": "避免受辱",
+          "reason": "原文说会显得傲慢，没提到受辱。",
+          "tag": "过度推断",
+          "refs": [
+            23
+          ]
+        },
+        {
+          "key": "D",
+          "text": "To avoid appearing arrogant.",
+          "zh": "避免显得傲慢",
+          "reason": "otherwise you'll appear arrogant 就是别装作什么都懂的原因。",
+          "tag": "同义复现",
+          "refs": [
+            23
+          ]
+        }
+      ],
+      "promptZh": "为什么这位男士说不应该表现得像个万事通？",
+      "marks": [
+        {
+          "index": 23,
+          "role": "answer",
+          "option": "D",
+          "quote": "otherwise you'll appear arrogant",
+          "reason": "直接给出原因：会显得傲慢。"
+        },
+        {
+          "index": 22,
+          "role": "trap",
+          "option": "B",
+          "quote": "gain their respect and trust",
+          "reason": "获得尊重信任是帮助别人的目的。"
+        },
+        {
+          "index": 25,
+          "role": "trap",
+          "option": "A",
+          "quote": "show your genius",
+          "reason": "展示才华是以后的事，不是不装万事通的直接原因。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问为什么不应该装作无所不知。听到 know-it-all 后，紧跟 otherwise 后面的 appear arrogant 就是原因，对应 D 的 avoid appearing arrogant。前面的 respect and trust 是帮助别人的结果，后面的 show your genius 是以后的事。",
+          "refs": [
+            23
+          ]
+        }
+      ],
+      "strategy": "原因题。题干问 why，定位 know-it-all，紧跟 otherwise 后面的 appear arrogant 就是原因。注意 otherwise 表示“否则”。",
+      "pairs": [
+        {
+          "index": 23,
+          "phrase": "appear arrogant",
+          "equivalent": "appearing arrogant",
+          "note": "appear arrogant 改写为 appearing arrogant，均为“显得傲慢”。"
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "这篇对话开头先介绍节目和嘉宾，主持人抛出职场晋升难的问题。嘉宾随后给出三条建议：一是扩大人际网络，不要只和上司沟通；二是不要靠长时间加班装样子，而要投入高质量时间；三是帮助同事时保持谦逊，不要显得傲慢。三部分都围绕 how to get ahead at work 展开。",
+      "refs": [
+        1,
+        6,
+        7,
+        17,
+        21,
+        23,
+        25
+      ]
+    }
+  ]
+}

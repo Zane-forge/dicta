@@ -1,0 +1,518 @@
+{
+  "edition": "2025 年 12 月四级 · 第 1 套",
+  "sectionName": "Section C · Passage 1",
+  "titleEn": "Getting Started in User Experience Design",
+  "titleZh": "用户体验设计入门",
+  "summary": "说话人分享对用户体验设计入门的看法，认为真实经验不可替代，高等教育只能提供核心技能，高效工作所需的适应性只能从实际工作中获得。他用自己的职业经历说明路径多样，但强调无论从哪里开始，都要明确目标并积极寻求成长机会。",
+  "structure": [
+    {
+      "label": "行业观点",
+      "detail": "真实经验不可替代，高等教育只是基础",
+      "start": 0,
+      "end": 2
+    },
+    {
+      "label": "技能与适应性",
+      "detail": "工具技能不等于设计师，适应性需在工作中获得",
+      "start": 3,
+      "end": 6
+    },
+    {
+      "label": "个人经历",
+      "detail": "从平面设计到用户体验的漫长过程",
+      "start": 7,
+      "end": 9
+    },
+    {
+      "label": "路径多样与总结",
+      "detail": "路径不唯一，但真实经验仍关键，可从任何地方开始",
+      "start": 10,
+      "end": 12
+    }
+  ],
+  "difficulty": "本篇句子较长，多处出现真实经验和适应性等核心概念，容易混淆。听时要抓住题干定位到具体句子，注意转折词 but 和 in other words，区分高等教育能提供什么和不能提供什么。",
+  "id": "cet4y202512-t1s3-q16-18",
+  "groupId": "cet4y202512-t1-p3-q16-25",
+  "section": "t1s3",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/cet4-2025-12-1.json",
+  "title": "Passage 1 · Questions 16–18",
+  "audio": "cet4y202512/audio/cet4y202512-t1-p3.mp3",
+  "passageAudio": {
+    "start": 0,
+    "end": 171.28
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "start": 1.67,
+      "end": 14.09,
+      "text": "The most common question I'm asked always centers around how to get started in user experience design, to which my response is always that nothing can substitute real-world experience.",
+      "zh": "我最常被问到的问题总是围绕着如何入门用户体验设计，而我的回答也总是：没有什么能替代真实世界的经验。",
+      "phrase": "center around",
+      "meaning": "围绕，以……为中心",
+      "grammar": "主句 The most common question 作主语，centers around 是谓语。后面 to which 引导定语从句修饰问题，表示“对这个问题”，my response is always that... 引出回答内容。",
+      "listening": "先抓住 the most common question，接着听 centers around 后面的内容。回答中出现 nothing can substitute，注意双重否定。"
+    },
+    {
+      "index": 1,
+      "start": 15.41,
+      "end": 21.69,
+      "text": "Building the skills required of a user experience designer takes time, patience, and commitment.",
+      "zh": "培养用户体验设计师所需的技能需要时间、耐心和投入。",
+      "phrase": "required of",
+      "meaning": "要求某人具备的",
+      "grammar": "动名词短语 Building the skills... 作主语，谓语 takes，后面三个并列宾语 time, patience, commitment。required of 是过去分词短语修饰 skills。",
+      "listening": "听到 Building the skills，注意主语后的 takes，后面三个名词要连续抓住。"
+    },
+    {
+      "index": 2,
+      "start": 22.97,
+      "end": 31.95,
+      "text": "Higher education is a great way to equip yourself with some core skills, but it will not prepare you for actual challenges you'll face with clients' work.",
+      "zh": "高等教育是让自己掌握一些核心技能的好途径，但它不会让你为实际工作中面对客户的挑战做好准备。",
+      "phrase": "equip yourself with",
+      "meaning": "使自己具备，武装自己",
+      "grammar": "but 连接两个并列句，前半句说高等教育的好处，后半句 it will not prepare you for 表示局限。you'll face with clients' work 是省略关系代词的定语从句修饰 challenges。",
+      "listening": "听到 but 后等待否定 will not，注意 actual challenges 的来源是 clients' work。"
+    },
+    {
+      "index": 3,
+      "start": 32.99,
+      "end": 40.97,
+      "text": "In other words, being proficient with a design tool and a few methods doesn't make you a user experience designer.",
+      "zh": "换句话说，熟练使用设计工具和几种方法并不能让你成为一名用户体验设计师。",
+      "phrase": "proficient with",
+      "meaning": "熟练使用，精通",
+      "grammar": "In other words 表示换一种说法。动名词短语 being proficient with... 作主语，doesn't make 后接宾语 you 和补语 a user experience designer。",
+      "listening": "听到 In other words 表示进一步解释，注意 doesn't make 的否定，工具和方法不等于设计师。"
+    },
+    {
+      "index": 4,
+      "start": 41.91,
+      "end": 44.71,
+      "text": "There simply isn't a one-size-fits-all process.",
+      "zh": "根本不存在一套放之四海而皆准的流程。",
+      "phrase": "one-size-fits-all",
+      "meaning": "通用的，一体适用的",
+      "grammar": "There be 句型的否定，simply 加强语气，one-size-fits-all 是复合形容词修饰 process。",
+      "listening": "抓住 simply isn't 和 one-size-fits-all，确认否定意义。"
+    },
+    {
+      "index": 5,
+      "start": 45.75,
+      "end": 54.71,
+      "text": "Being effective requires adaptability — something you don't really learn in school, much less in a 6-month training camp.",
+      "zh": "高效工作需要适应能力——这种能力你在学校学不到，更不用说在为期6个月的训练营里了。",
+      "phrase": "much less",
+      "meaning": "更不用说，更别提",
+      "grammar": "破折号后 something 是 adaptability 的同位语，后面接省略关系代词的定语从句 you don't really learn...。much less 表示递进否定。",
+      "listening": "先听到 Being effective requires adaptability，答案词 adaptability 要立即抓住，后面听到 in school 和 training camp 都是否定环境。"
+    },
+    {
+      "index": 6,
+      "start": 55.71,
+      "end": 61.47,
+      "text": "It's gained through experience on the job and learning what's appropriate given the needs of the project.",
+      "zh": "它（适应能力）是通过工作中的经验以及学习根据项目需求判断什么才是合适的而获得的。",
+      "phrase": "gain through",
+      "meaning": "通过……获得",
+      "grammar": "It 指代上一句的 adaptability。被动语态 is gained，后面 through 引出两个并列途径：experience on the job 和 learning...。given the needs of the project 是条件状语。",
+      "listening": "听到 It's gained，注意这里的 It 指代 adaptation，确认获取方式。"
+    },
+    {
+      "index": 7,
+      "start": 62.55,
+      "end": 70.35,
+      "text": "I found my way to user experience through graphic design and slowly over many different roles and experiences.",
+      "zh": "我是通过平面设计，并慢慢经过许多不同的岗位和经历，才找到进入用户体验领域的道路的。",
+      "phrase": "find one's way to",
+      "meaning": "找到通向……的道路，摸索到……",
+      "grammar": "主语 I，谓语 found，宾语 my way，后面 through 和 over 引导方式状语，说明途径和时间跨度。slowly 修饰过程。",
+      "listening": "先听到 found my way，后面 through graphic design 是起点，over many different roles 是漫长过程，注意不是一步到位。"
+    },
+    {
+      "index": 8,
+      "start": 70.35,
+      "end": 74.13,
+      "text": "That led me to become a user experience designer.",
+      "zh": "那（这些经历）使我成为了一名用户体验设计师。",
+      "phrase": "lead to",
+      "meaning": "导致，使成为",
+      "grammar": "That 指代前一句的经历。led me to become... 结构。",
+      "listening": "听到 That 指代上文，led me to 后接 become，表明结果的达成。"
+    },
+    {
+      "index": 9,
+      "start": 74.89,
+      "end": 82.71,
+      "text": "It took time and commitment to continue to pursue roles within teams that I knew could teach and challenge me.",
+      "zh": "我花了时间和投入，继续在团队中争取那些我知道能教导我、挑战我的职位。",
+      "phrase": "pursue roles",
+      "meaning": "追求职位，争取角色",
+      "grammar": "It 作形式主语，真正主语是 to continue to pursue roles...。that I knew could teach and challenge me 是定语从句修饰 teams，其中 I knew 是插入语，could teach 的主语是 that（teams）。",
+      "listening": "听到 took time and commitment，后面 to continue to pursue roles，that 从句修饰 teams，要听清这些团队能 teach and challenge。"
+    },
+    {
+      "index": 10,
+      "start": 83.33,
+      "end": 86.55,
+      "text": "That's not to say that I think my path is the only one.",
+      "zh": "这并不是说我认为自己的道路是唯一的。",
+      "phrase": "not to say",
+      "meaning": "并不是说，并非意味着",
+      "grammar": "That's not to say that... 句型，后面接宾语从句，从句内 I think 又接宾语从句。",
+      "listening": "听到 That's not to say，预判后面是否定前面观点的延伸，注意 not。"
+    },
+    {
+      "index": 11,
+      "start": 87.29,
+      "end": 90.89,
+      "text": "But once again, nothing can substitute real-world experience.",
+      "zh": "但再次强调，没有什么能替代真实世界的经验。",
+      "phrase": "once again",
+      "meaning": "再次",
+      "grammar": "But 转折，once again 表示重申，nothing can substitute 是主谓结构。",
+      "listening": "听到 But once again，注意这是第二次强调真实经验，确认核心观点。"
+    },
+    {
+      "index": 12,
+      "start": 91.89,
+      "end": 101.31,
+      "text": "You can start anywhere as long as you know your end goal and you commit to actively pursuing opportunities to learn and grow along the way.",
+      "zh": "只要你知道自己的最终目标，并致力于积极追求沿途学习和成长的机会，你就能从任何地方开始。",
+      "phrase": "as long as",
+      "meaning": "只要",
+      "grammar": "主句 You can start anywhere，as long as 引导条件状语从句，从句有两个并列谓语 know 和 commit，commit to 后接动名词 actively pursuing...。",
+      "listening": "听到 as long as 理解条件，后面两个动词 know 和 commit 并列，pursuing opportunities 是目的。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 16,
+      "prompt": "What does the speaker think is the best way to get started in user experience design?",
+      "answer": "B",
+      "listen": "听讲者怎样回答初学者的入行问题，把最看重的经历与辅助学习途径分开。",
+      "evidence": [
+        0
+      ],
+      "clip": [
+        1.6,
+        14.19
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Learning from skilled designers.",
+          "zh": "向熟练的设计师学习。",
+          "reason": "讲者强调亲身处理真实项目，未把向熟练设计师求教列为首选。",
+          "tag": "无中生有",
+          "refs": []
+        },
+        {
+          "key": "B",
+          "text": "Obtaining real-world experience.",
+          "zh": "获得真实世界的经验。",
+          "reason": "被问到怎么入行时，他说实际工作经验无可替代，直接指向亲身实践。",
+          "tag": "同义改写",
+          "refs": [
+            0
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Joining a 6-month training camp.",
+          "zh": "参加为期6个月的培训营。",
+          "reason": "六个月训练营被用来说明短期培训的局限。",
+          "tag": "过度推断",
+          "refs": [
+            5
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Anticipating actual challenges.",
+          "zh": "预见实际挑战。",
+          "reason": "实际工作带来的经验比预想将来可能遇到的难题更具体。",
+          "tag": "偷换概念",
+          "refs": [
+            2
+          ]
+        }
+      ],
+      "promptZh": "说话人认为入门用户体验设计的最佳方式是什么？",
+      "marks": [
+        {
+          "index": 0,
+          "role": "answer",
+          "option": "B",
+          "quote": "nothing can substitute real-world experience",
+          "reason": "直接说明真实经验无可替代，是入行的最佳方式。"
+        },
+        {
+          "index": 5,
+          "role": "trap",
+          "option": "C",
+          "quote": "6-month training camp",
+          "reason": "训练营被用来强调短期培训的局限，不是入行最佳方式。"
+        },
+        {
+          "index": 2,
+          "role": "trap",
+          "option": "D",
+          "quote": "actual challenges",
+          "reason": "原文说高等教育不能为实际挑战做准备，但选项说预见挑战，不是最佳方式。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "开头讲者被问到如何入门，回答中直接给出 nothing can substitute real-world experience，这就是答案来源。先抓住 nothing 和 real-world experience，确认获得真实经验最重要。后面出现的 higher education 和 6-month training camp 都是用来对比的，不要选。",
+          "refs": [
+            0,
+            2,
+            5
+          ]
+        }
+      ],
+      "strategy": "题干问入行最佳方式。根据第一句，讲者说没有什么能替代真实经验，实际即获得真实经验最重要。其他选项提到向设计师学习、训练营、预见挑战，都不直接。",
+      "pairs": [
+        {
+          "phrase": "real-world experience",
+          "equivalent": "real-world experience",
+          "note": "原文与选项原词复现，表达获得真实经验。",
+          "index": 0
+        }
+      ]
+    },
+    {
+      "number": 17,
+      "prompt": "What does the speaker say being effective requires?",
+      "answer": "C",
+      "listen": "区分学校能教的基础技能和面对不同项目时特别需要的能力。",
+      "evidence": [
+        5
+      ],
+      "clip": [
+        41.84,
+        54.81
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Core skills.",
+          "zh": "核心技能。",
+          "reason": "基础技能是高等教育能提供的内容。",
+          "tag": "答非所问",
+          "refs": [
+            2
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Higher education.",
+          "zh": "高等教育。",
+          "reason": "讲者认为学校教育可以打基础，这里问实际有效工作所需的能力。",
+          "tag": "答非所问",
+          "refs": [
+            2
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Adaptability.",
+          "zh": "适应能力。",
+          "reason": "他明确说高效工作需要适应能力，随后解释要随项目需要调整做法。",
+          "tag": "原词复现",
+          "refs": [
+            5,
+            6
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Capability.",
+          "zh": "能力。",
+          "reason": "泛说有能力漏掉了原文限定的“因情形调整”这一层。",
+          "tag": "过度概括",
+          "refs": [
+            5
+          ]
+        }
+      ],
+      "promptZh": "说话人说高效工作需要什么？",
+      "marks": [
+        {
+          "index": 5,
+          "role": "answer",
+          "option": "C",
+          "quote": "adaptability",
+          "reason": "直接给出高效工作所需的能力。"
+        },
+        {
+          "index": 2,
+          "role": "trap",
+          "option": "A",
+          "quote": "core skills",
+          "reason": "核心技能是高等教育提供的内容，不是高效工作所需。"
+        },
+        {
+          "index": 2,
+          "role": "trap",
+          "option": "B",
+          "quote": "Higher education",
+          "reason": "高等教育只能提供基础，不是高效工作所需的能力。"
+        },
+        {
+          "index": 6,
+          "role": "support",
+          "option": "C",
+          "quote": "experience on the job",
+          "reason": "进一步说明适应性从工作中获得。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "听到 Being effective requires 后，紧跟的 adaptability 就是答案词。后面 something you don't really learn in school 再次强调学校学不到，所以不能选 core skills 或 higher education。注意区分前后文，答案在 requires 之后。",
+          "refs": [
+            2,
+            5
+          ]
+        }
+      ],
+      "strategy": "题干关键词 being effective requires。直接定位到句5，答案词 adaptability 随后出现。注意后面 something you don't really learn in school 说明学校学不到，从而排除教育、培训等选项。",
+      "pairs": [
+        {
+          "phrase": "adaptability",
+          "equivalent": "Adaptability",
+          "note": "原词复现，直接对应。",
+          "index": 5
+        }
+      ]
+    },
+    {
+      "number": 18,
+      "prompt": "What can people do as long as they know their end goal and strive for it?",
+      "answer": "A",
+      "listen": "结尾是一句带条件的话，先听清只要目标明确，起点有什么自由。",
+      "evidence": [
+        12
+      ],
+      "clip": [
+        87.22,
+        101.41
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Start anywhere.",
+          "zh": "从任何地方开始。",
+          "reason": "讲者说，只要清楚最终目标并积极寻找成长机会，从哪里起步都可以。",
+          "tag": "原词复现",
+          "refs": [
+            12
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Face challenges.",
+          "zh": "面对挑战。",
+          "reason": "挑战是他个人成长经历的一部分，条件句直接说的是起点。",
+          "tag": "偷换概念",
+          "refs": [
+            2,
+            9
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Pursue roles in teams.",
+          "zh": "在团队中追求角色。",
+          "reason": "在团队中寻找岗位是讲者走过的路径。",
+          "tag": "偷换概念",
+          "refs": [
+            9
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Follow their own path.",
+          "zh": "遵循自己的道路。",
+          "reason": "这句明确谈从哪里开始，选项改成了笼统地走自己的路。",
+          "tag": "过度推断",
+          "refs": [
+            10
+          ]
+        }
+      ],
+      "promptZh": "只要人们知道最终目标并为之努力，他们能做什么？",
+      "marks": [
+        {
+          "index": 12,
+          "role": "answer",
+          "option": "A",
+          "quote": "You can start anywhere",
+          "reason": "条件句的主句，直接给出答案。"
+        },
+        {
+          "index": 2,
+          "role": "trap",
+          "option": "B",
+          "quote": "actual challenges",
+          "reason": "挑战是高等教育不能准备的内容，不是条件句的结论。"
+        },
+        {
+          "index": 9,
+          "role": "trap",
+          "option": "C",
+          "quote": "pursue roles within teams",
+          "reason": "这是讲者个人经历，与条件句结论无关。"
+        },
+        {
+          "index": 10,
+          "role": "trap",
+          "option": "D",
+          "quote": "my path",
+          "reason": "讲者提到自己的道路不是唯一，选项泛化为遵循自己的道路。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "结尾句先出现 as long as，表示条件。听到 know your end goal 和 commit to actively pursuing opportunities 后，回到主句 You can start anywhere，这就是答案。其他选项中的 pursue roles、challenges 等都是前文个人经历，不是这个条件句的结论。",
+          "refs": [
+            2,
+            9,
+            10,
+            12
+          ]
+        }
+      ],
+      "strategy": "题干 as long as 对应句12的 as long as，条件清楚后，主句 You can start anywhere 就是答案。其他选项中的面对挑战、追求团队角色、走自己的路都是个人经历中的细节，不是条件句的主句。",
+      "pairs": [
+        {
+          "phrase": "You can start anywhere",
+          "equivalent": "Start anywhere",
+          "note": "主句与选项仅大小写差异，意思一致。",
+          "index": 12
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "这篇短文讲的是如何入门用户体验设计。开头直接回答最常见的入行问题：真实经验无可替代。接着说明高等教育能提供核心技能，但无法应对真实客户工作。他强调高效工作需要适应性，而这种能力只能从实际工作中学到。讲者分享自己从平面设计一路摸索成为用户体验设计师的经历，说明路径可以不同，但再次重申真实经验的重要性。最后的条件句鼓励听众：只要目标明确并积极抓住成长机会，从哪里起步都可以。",
+      "refs": [
+        0,
+        2,
+        5,
+        6,
+        7,
+        9,
+        11,
+        12
+      ]
+    }
+  ]
+}

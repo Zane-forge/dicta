@@ -1,0 +1,786 @@
+{
+  "edition": "2025 年 12 月四级 · 第 1 套",
+  "sectionName": "Section B · Conversation 1",
+  "titleEn": "Dinner for a Vegetarian Activist",
+  "titleZh": "为素食活动家准备的晚餐",
+  "summary": "男士请女士递一本食谱，准备为妹妹的素食男友做晚餐。女士质疑只吃蔬菜不够均衡，男士解释对方吃多种高蛋白蔬菜和坚果。随后两人谈到这位素食者是动物权利活动人士，以及动物园和吃肉的话题，最后男士对女士保留动物园和热狗的看法表示认同。",
+  "structure": [
+    {
+      "label": "请求与晚餐准备",
+      "detail": "请递食谱及为素食客人做菜",
+      "start": 0,
+      "end": 3
+    },
+    {
+      "label": "女士的疑问",
+      "detail": "只吃蔬菜是否均衡、蛋白质和肌肉怎么保证",
+      "start": 4,
+      "end": 7
+    },
+    {
+      "label": "男士的解释",
+      "detail": "高蛋白蔬菜坚果与扎实研究",
+      "start": 8,
+      "end": 11
+    },
+    {
+      "label": "素食原因",
+      "detail": "动物权益活动人士及其行动",
+      "start": 12,
+      "end": 17
+    },
+    {
+      "label": "女士的回应",
+      "detail": "动物园的教育作用与吃热狗",
+      "start": 18,
+      "end": 20
+    },
+    {
+      "label": "结尾赞同与提醒",
+      "detail": "男士同意但提醒别说给男友听",
+      "start": 21,
+      "end": 22
+    }
+  ],
+  "difficulty": "对话中 vegetarian、protein、animal activist 等系列相关词汇交替出现，需要边听边区分男士、女士和第三方素食男友的观点。女士连续发问，男士随后解释；结尾的同意要回接女士上一轮的话，不能只凭 agree 判断。",
+  "id": "cet4y202512-t1s2-q8-11",
+  "groupId": "cet4y202512-t1-p2-q8-15",
+  "section": "t1s2",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/cet4-2025-12-1.json",
+  "title": "Conversation 1 · Questions 8–11",
+  "audio": "cet4y202512/audio/cet4y202512-t1-p2.mp3",
+  "passageAudio": {
+    "start": 0,
+    "end": 176.31
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "start": 2.77,
+      "end": 5.29,
+      "text": "Can you please hand me that book over there?",
+      "zh": "请你把那边那本书递给我好吗？",
+      "phrase": "hand me",
+      "meaning": "递给我",
+      "grammar": "Can you please do something? 是礼貌的请求。hand 在此作动词，me 是间接宾语，that book over there 是递的对象。",
+      "listening": "听到 hand me 后可确认这是请求别人递东西，而不是借书或还书。"
+    },
+    {
+      "index": 1,
+      "start": 5.71,
+      "end": 8.47,
+      "text": "It has instructions for making a winter bean salad.",
+      "zh": "里面有做冬季豆子沙拉的说明。",
+      "phrase": "instructions for",
+      "meaning": "……的说明/做法",
+      "grammar": "It 指上一句的那本书。has 后接名词短语 instructions for making...，说明书里有什么内容。",
+      "listening": "听到 instructions for making 后，记住这本书的用途是提供食谱。"
+    },
+    {
+      "index": 2,
+      "start": 9.05,
+      "end": 11.13,
+      "text": "My sister's boyfriend is coming over for dinner.",
+      "zh": "我妹妹的男朋友要来家里吃晚饭。",
+      "phrase": "come over",
+      "meaning": "上门做客",
+      "grammar": "is coming over 用进行时表示按计划将要做的事。for dinner 表示来意。",
+      "listening": "抓住 sister's boyfriend 和 coming over，确认来客身份和目的。"
+    },
+    {
+      "index": 3,
+      "start": 12.35,
+      "end": 14.89,
+      "text": "He's vegetarian, so I need to make a lot of vegetable dishes.",
+      "zh": "他是素食者，所以我需要做很多蔬菜菜肴。",
+      "phrase": "a lot of",
+      "meaning": "很多",
+      "grammar": "so 引出结果。need to make 表明说话人自己要负责做菜。",
+      "listening": "听到 vegetarian 后，注意 so 后面是说话人自己的任务。"
+    },
+    {
+      "index": 4,
+      "start": 15.47,
+      "end": 17.79,
+      "text": "He only eats vegetables, no meat?",
+      "zh": "他只吃蔬菜，不吃肉？",
+      "phrase": "only eats",
+      "meaning": "只吃",
+      "grammar": "no meat 是省略问句，用来确认是否完全不吃肉。",
+      "listening": "听到 only eats vegetables 后，留意对方用 no meat 求证。"
+    },
+    {
+      "index": 5,
+      "start": 18.23,
+      "end": 20.55,
+      "text": "That doesn't sound like a very balanced diet.",
+      "zh": "这听起来不像是非常均衡的饮食。",
+      "phrase": "balanced diet",
+      "meaning": "均衡饮食",
+      "grammar": "That 指上句提到的只吃蔬菜。doesn't sound like 表示主观判断。",
+      "listening": "听到 doesn't sound like 后，抓住 balanced diet，确认女士评价。"
+    },
+    {
+      "index": 6,
+      "start": 21.13,
+      "end": 22.53,
+      "text": "How can he get enough protein?",
+      "zh": "他怎么能获得足够的蛋白质呢？",
+      "phrase": "get enough protein",
+      "meaning": "摄入足够的蛋白质",
+      "grammar": "How can he...? 是疑问句，询问方式。enough 修饰 protein。",
+      "listening": "听到 How can he get enough protein 后，确认她怀疑蛋白质摄入。"
+    },
+    {
+      "index": 7,
+      "start": 23.09,
+      "end": 25.79,
+      "text": "What does he do to strengthen his muscles and all that?",
+      "zh": "他做什么来增强肌肉之类的呢？",
+      "phrase": "strengthen his muscles",
+      "meaning": "增强肌肉",
+      "grammar": "to strengthen his muscles 是不定式表目的，and all that 表示“诸如此类”。",
+      "listening": "听到 strengthen his muscles 后，这是对饮食营养的进一步追问。"
+    },
+    {
+      "index": 8,
+      "start": 26.59,
+      "end": 28.11,
+      "text": "Apparently that's no problem.",
+      "zh": "显然那没问题。",
+      "phrase": "no problem",
+      "meaning": "没问题",
+      "grammar": "Apparently 表明信息来源或推断。that 指上一轮的蛋白质和肌肉话题。",
+      "listening": "听到 that's no problem 后，注意这是对前面疑问的回应。"
+    },
+    {
+      "index": 9,
+      "start": 28.71,
+      "end": 30.83,
+      "text": "He's explained this to me when we first met.",
+      "zh": "我们第一次见面时他就向我解释过这一点。",
+      "phrase": "explain to me",
+      "meaning": "向我解释",
+      "grammar": "He's explained 是现在完成时，when we first met 表示过去的时间点。",
+      "listening": "听到 He's explained this to me 后，确认这是从别人那里听来的信息。"
+    },
+    {
+      "index": 10,
+      "start": 31.45,
+      "end": 36.81,
+      "text": "He eats a variety of different vegetables and nuts, especially those with high amounts of protein.",
+      "zh": "他吃各种各样的蔬菜和坚果，尤其是那些蛋白质含量高的。",
+      "phrase": "a variety of",
+      "meaning": "各种各样的",
+      "grammar": "especially those with high amounts of protein 补充说明重点选择哪类食物。",
+      "listening": "听到 a variety of 和 especially 后，抓住蛋白质来源是 vegetables and nuts。"
+    },
+    {
+      "index": 11,
+      "start": 36.81,
+      "end": 41.07,
+      "text": "It sounds a bit difficult, but he's done his research I suppose.",
+      "zh": "这听起来有点难，不过我想他做过研究。",
+      "phrase": "done his research",
+      "meaning": "做过研究/了解过",
+      "grammar": "but 转折，先承认听起来复杂，再推测对方有备而来。I suppose 表示不确定性。",
+      "listening": "听到 but 后，注意说话人从怀疑转为接受。"
+    },
+    {
+      "index": 12,
+      "start": 41.85,
+      "end": 43.53,
+      "text": "What's his reasoning for being vegetarian?",
+      "zh": "他选择素食的理由是什么？",
+      "phrase": "reasoning for",
+      "meaning": "……的理由/逻辑",
+      "grammar": "What's his reasoning for...? 询问原因。being vegetarian 是动名词短语作 for 的宾语。",
+      "listening": "听到 What's his reasoning 后，准备听素食动机。"
+    },
+    {
+      "index": 13,
+      "start": 44.35,
+      "end": 47.67,
+      "text": "Is it his religion, health condition, or lifestyle?",
+      "zh": "是因为他的宗教、健康状况还是生活方式？",
+      "phrase": "health condition",
+      "meaning": "健康状况",
+      "grammar": "Is it A, B, or C? 是选择疑问句，列举三种可能原因。",
+      "listening": "听到 Is it his religion 后，留意后面并列的两项。"
+    },
+    {
+      "index": 14,
+      "start": 48.49,
+      "end": 49.65,
+      "text": "He's an animal activist.",
+      "zh": "他是动物权益活动人士。",
+      "phrase": "animal activist",
+      "meaning": "动物权益活动人士",
+      "grammar": "简单句说明身份，是解释素食原因的关键。",
+      "listening": "听到 animal activist 后，可以推测回答围绕动物权利。"
+    },
+    {
+      "index": 15,
+      "start": 50.23,
+      "end": 53.31,
+      "text": "He's always been very sensitive and sympathizes with animals.",
+      "zh": "他一直非常敏感，并且同情动物。",
+      "phrase": "sympathizes with",
+      "meaning": "同情",
+      "grammar": "has always been 表示长期状态，sympathizes 进一步说明对动物的态度。",
+      "listening": "听到 sensitive 和 sympathizes 后，确认他的情感立场。"
+    },
+    {
+      "index": 16,
+      "start": 53.95,
+      "end": 58.15,
+      "text": "He's even written to his state senator about the torture of dolphins in sea parks.",
+      "zh": "他甚至给州参议员写信，反映海洋公园里海豚遭受折磨的问题。",
+      "phrase": "written to",
+      "meaning": "写信给",
+      "grammar": "He's even written 是现在完成时，说明做过的事。the torture of dolphins 是写信的主题。",
+      "listening": "听到 even written to 后，抓住 senator 和 dolphins 的具体例子。"
+    },
+    {
+      "index": 17,
+      "start": 58.73,
+      "end": 62.81,
+      "text": "He says that keeping animals in zoos and parks causes them great distress.",
+      "zh": "他说，把动物关在动物园和公园里会给它们带来极大的痛苦。",
+      "phrase": "causes them great distress",
+      "meaning": "给它们造成很大痛苦",
+      "grammar": "that 引导宾语从句。keeping animals... 是动名词短语作从句主语，causes 是谓语。",
+      "listening": "听到 keeping animals 后，注意说话人转述的是他的观点。"
+    },
+    {
+      "index": 18,
+      "start": 63.43,
+      "end": 67.27,
+      "text": "That's a little gloomy, but I can understand that to a point.",
+      "zh": "这有点沉重，不过我在一定程度上能理解。",
+      "phrase": "to a point",
+      "meaning": "在一定程度上",
+      "grammar": "That's a little gloomy 是对前述内容的评价。but 后表达部分认同。",
+      "listening": "听到 That's a little gloomy 后，留意 but 后面的部分认同。"
+    },
+    {
+      "index": 19,
+      "start": 68.11,
+      "end": 77.09,
+      "text": "Not all zoos and animal parks have the most favorable conditions, but without them it just wouldn't be feasible to learn about animals and their environments.",
+      "zh": "并非所有动物园和动物公园都拥有最理想的条件，但如果没有它们，就不可能了解动物及其生存环境。",
+      "phrase": "favorable conditions",
+      "meaning": "有利条件",
+      "grammar": "Not all 表示部分否定。but 后 without them 引出虚拟语气，强调动物园的作用。",
+      "listening": "听到 Not all zoos 后，注意 but 后的 without them，那是女士真正的立场。"
+    },
+    {
+      "index": 20,
+      "start": 78.21,
+      "end": 82.37,
+      "text": "Besides, I don't think I could ever give up a good hot dog at a baseball game.",
+      "zh": "再说，我想我永远无法放弃在棒球比赛时吃一个美味的热狗。",
+      "phrase": "give up",
+      "meaning": "放弃",
+      "grammar": "I don't think I could ever... 用否定主句来表达自己不会放弃。Besides 补充理由。",
+      "listening": "听到 Besides 后，抓住 give up a good hot dog，这是女士的第二个观点。"
+    },
+    {
+      "index": 21,
+      "start": 82.91,
+      "end": 86.55,
+      "text": "Honestly, I agree, but just don't let him hear you say that.",
+      "zh": "说实话，我同意，不过别让他听见你这么说。",
+      "phrase": "hear you say",
+      "meaning": "听见你说",
+      "grammar": "I agree 后紧跟 but，先表示赞同再提醒别说给素食者听。",
+      "listening": "听到 I agree 后，往回确认它接的是女士前面的观点。"
+    },
+    {
+      "index": 22,
+      "start": 87.01,
+      "end": 89.85,
+      "text": "He's the spokesperson for his local animal rights group.",
+      "zh": "他是当地动物权利组织的发言人。",
+      "phrase": "spokesperson for",
+      "meaning": "……的发言人",
+      "grammar": "此句补充说明他身份，解释为什么不能让他听见。",
+      "listening": "听到 spokesperson 后，确认这是支持上一句提醒的原因。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 8,
+      "prompt": "What does the man request the woman to do?",
+      "answer": "C",
+      "listen": "听开头请求中的动词，弄清男士请女士递东西还是帮忙做菜。",
+      "evidence": [
+        0
+      ],
+      "clip": [
+        2.7,
+        5.39
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Return the handbook to him.",
+          "zh": "把手册还给他。",
+          "reason": "原文只说把书递过来，没有提到借走、归还或手册；return 是无中生有。",
+          "tag": "无中生有",
+          "refs": []
+        },
+        {
+          "key": "B",
+          "text": "Make a vegetable dish.",
+          "zh": "做一道蔬菜菜肴。",
+          "reason": "做菜是男士自己要做的事，不是他请女士做的事。",
+          "tag": "主体偷换",
+          "refs": [
+            1,
+            3
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Pass a book to him.",
+          "zh": "把一本书递给他。",
+          "reason": "开头 Can you please hand me that book over there 是礼貌请求，hand me that book 与 C 的 Pass a book to me 同义。",
+          "tag": "同义改写",
+          "refs": [
+            0
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Meet his sister's boyfriend.",
+          "zh": "见见他姐姐的男朋友。",
+          "reason": "妹妹的男友确实要来做客，但这不是男士的请求，而是他解释拿食谱的原因。",
+          "tag": "信息错位",
+          "refs": [
+            2
+          ]
+        }
+      ],
+      "promptZh": "男士请求女士做什么？",
+      "marks": [
+        {
+          "index": 0,
+          "role": "answer",
+          "option": "C",
+          "quote": "hand me that book",
+          "reason": "这是男士请求的具体动作，对应选项中的 Pass a book。"
+        },
+        {
+          "index": 0,
+          "role": "trap",
+          "option": "A",
+          "quote": "over there",
+          "reason": "只能说明书的位置，没有归还或借走的意思。"
+        },
+        {
+          "index": 1,
+          "role": "trap",
+          "option": "B",
+          "quote": "making a winter bean salad",
+          "reason": "这是书里的内容，不是男士请女士做的事。"
+        },
+        {
+          "index": 2,
+          "role": "trap",
+          "option": "D",
+          "quote": "My sister's boyfriend is coming over",
+          "reason": "这是男士解释需要菜谱的背景，不是请求内容。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问男士请女士做什么。开头先听到 Can you please hand me that book over there，hand me 就是请她把那边的书递给自己。接着书里提到 making a winter bean salad 和需要自己做的菜，那些是男士拿书的目的，不是请女士做菜。所以请求本身是递书，选 C。",
+          "refs": [
+            0,
+            1,
+            2,
+            3
+          ]
+        }
+      ],
+      "strategy": "题干问开头的请求。定位到 Can you please hand me... 这个礼貌请求，hand 和 that book 决定是递书，后面出现的食谱和做菜只是拿书的目的。",
+      "pairs": [
+        {
+          "index": 0,
+          "phrase": "hand me",
+          "equivalent": "Pass a book",
+          "note": "hand 与 pass 同义，me 对应递给男士。"
+        },
+        {
+          "index": 0,
+          "phrase": "that book",
+          "equivalent": "a book",
+          "note": "定指换成泛指，对象不变。"
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "prompt": "What does the woman say about eating vegetables only?",
+      "answer": "A",
+      "listen": "辨清女士对纯素食的总体判断，再听她用蛋白质和肌肉举了什么疑问。",
+      "evidence": [
+        5
+      ],
+      "clip": [
+        12.28,
+        20.65
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "It doesn't seem to be a balanced diet.",
+          "zh": "这似乎不是均衡的饮食。",
+          "reason": "女士先说 That doesn't sound like a very balanced diet，直接表达对纯素饮食的看法。",
+          "tag": "同义改写",
+          "refs": [
+            5
+          ]
+        },
+        {
+          "key": "B",
+          "text": "It would reduce one's protein intake.",
+          "zh": "这会减少一个人的蛋白质摄入。",
+          "reason": "女士问 How can he get enough protein?，是在提问而非下结论说摄入会减少。",
+          "tag": "过度推断",
+          "refs": [
+            6
+          ]
+        },
+        {
+          "key": "C",
+          "text": "It would do harm to one's muscles.",
+          "zh": "这会对一个人的肌肉造成伤害。",
+          "reason": "女士问如何 strengthen his muscles，没有提到伤害肌肉。",
+          "tag": "过度推断",
+          "refs": [
+            7
+          ]
+        },
+        {
+          "key": "D",
+          "text": "It doesn't sound practical for her.",
+          "zh": "这对她来说听起来不实际。",
+          "reason": "女士评价的是这种饮食是否均衡，没有说对自己是否实际可行。",
+          "tag": "原文未提",
+          "refs": []
+        }
+      ],
+      "promptZh": "关于只吃蔬菜，女士说了什么？",
+      "marks": [
+        {
+          "index": 5,
+          "role": "answer",
+          "option": "A",
+          "quote": "doesn't sound like a very balanced diet",
+          "reason": "直接对应选项 A 的“不均衡”。"
+        },
+        {
+          "index": 6,
+          "role": "trap",
+          "option": "B",
+          "quote": "get enough protein",
+          "reason": "女士只是问蛋白质怎么够，不是断言会减少摄入。"
+        },
+        {
+          "index": 7,
+          "role": "trap",
+          "option": "C",
+          "quote": "strengthen his muscles",
+          "reason": "女士追问如何强健肌肉，没有说会损害肌肉。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问女士对只吃蔬菜怎么看。先听到她确认 He only eats vegetables, no meat?，接着她给出判断 That doesn't sound like a very balanced diet，直接对应“看起来不均衡”，所以选 A。后面她问 How can he get enough protein? 和如何 strengthen his muscles，只是在追问营养来源，并没有断言蛋白质摄入会减少或肌肉受损。",
+          "refs": [
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "strategy": "题干问女士对只吃蔬菜的评价。听到女士先确认 only eats vegetables, no meat，再抓住 That doesn't sound like a very balanced diet。后文的蛋白质和肌肉都是她进一步追问，并非结论。",
+      "pairs": [
+        {
+          "index": 5,
+          "phrase": "doesn't sound like",
+          "equivalent": "doesn't seem to be",
+          "note": "同义改写，意思相近。"
+        },
+        {
+          "index": 5,
+          "phrase": "a very balanced diet",
+          "equivalent": "a balanced diet",
+          "note": "直接对应均衡饮食。"
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "prompt": "Why does the boyfriend of the man's sister choose to be a vegetarian?",
+      "answer": "B",
+      "listen": "女士先列了几个猜测，男士回答时才说出这位素食者自己的理由。",
+      "evidence": [
+        15
+      ],
+      "clip": [
+        44.28,
+        53.41
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "To improve his health.",
+          "zh": "为了改善他的健康。",
+          "reason": "健康问题是女士猜测的可能原因，不是男士说明的理由。",
+          "tag": "猜测干扰",
+          "refs": [
+            13
+          ]
+        },
+        {
+          "key": "B",
+          "text": "To protect animal rights.",
+          "zh": "为了保护动物权利。",
+          "reason": "男士说他是一名动物权益活动人士，并强调他同情动物；所举写信事例也指向动物权利。",
+          "tag": "原文概括",
+          "refs": [
+            14,
+            15,
+            16
+          ]
+        },
+        {
+          "key": "C",
+          "text": "To follow a trendy lifestyle.",
+          "zh": "为了追随时尚的生活方式。",
+          "reason": "生活方式是女士列举的猜测之一，男士没有提到潮流。",
+          "tag": "猜测干扰",
+          "refs": [
+            13
+          ]
+        },
+        {
+          "key": "D",
+          "text": "To stick to his religious belief.",
+          "zh": "为了坚持他的宗教信仰。",
+          "reason": "宗教也是提问者列举的可能性，不是男士给出的理由。",
+          "tag": "猜测干扰",
+          "refs": [
+            13
+          ]
+        }
+      ],
+      "promptZh": "男士妹妹的男朋友为什么选择成为素食者？",
+      "marks": [
+        {
+          "index": 14,
+          "role": "support",
+          "option": "B",
+          "quote": "animal activist",
+          "reason": "点明身份，和动物保护直接相关。"
+        },
+        {
+          "index": 15,
+          "role": "answer",
+          "option": "B",
+          "quote": "sympathizes with animals",
+          "reason": "他对动物的同情是保护动物权利的直接体现。"
+        },
+        {
+          "index": 13,
+          "role": "trap",
+          "option": "A",
+          "quote": "health condition",
+          "reason": "健康只是女士的猜测，不是实际原因。"
+        },
+        {
+          "index": 13,
+          "role": "trap",
+          "option": "C",
+          "quote": "lifestyle",
+          "reason": "生活方式也是女士列举的可能性。"
+        },
+        {
+          "index": 13,
+          "role": "trap",
+          "option": "D",
+          "quote": "religion",
+          "reason": "宗教同样只是猜测，不是答案。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问妹妹的男友为什么吃素。女士先猜 Is it his religion, health condition, or lifestyle?，男士没有选这些，而是回答 He's an animal activist，接着解释 He's always been very sensitive and sympathizes with animals，还举了为海豚写信的例子。这些都指向保护动物权利，所以选 B。健康、宗教和生活方式只是提问者列出的猜测，并非男士给出的原因。",
+          "refs": [
+            13,
+            14,
+            15,
+            16
+          ]
+        }
+      ],
+      "strategy": "题干问素食原因。女士先列出宗教、健康、生活方式，男士没有接这些，而是先给身份 He's an animal activist，再具体说他一直同情动物，还为海豚写信。抓住 sympathizes with animals 即可归因到保护动物权利。",
+      "pairs": [
+        {
+          "index": 14,
+          "phrase": "animal activist",
+          "equivalent": "protect animal rights",
+          "note": "活动人士身份对应保护动物权利。"
+        },
+        {
+          "index": 15,
+          "phrase": "sympathizes with animals",
+          "equivalent": "animal rights",
+          "note": "同情动物和动物权利同向。"
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "prompt": "On what point does the man agree with the woman at the end of the conversation?",
+      "answer": "B",
+      "listen": "男士结尾简短表示赞同，要把它接回女士上一轮谈到的两件事。",
+      "evidence": [
+        20
+      ],
+      "clip": [
+        63.36,
+        82.47
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "The torture and distress dolphins suffer in parks.",
+          "zh": "海豚在公园里遭受的折磨和痛苦。",
+          "reason": "提到海豚受折磨的是那位素食男友，不是男士最后赞同的女士观点。",
+          "tag": "观点错位",
+          "refs": [
+            16,
+            17
+          ]
+        },
+        {
+          "key": "B",
+          "text": "The necessity of having zoos and eating meat.",
+          "zh": "拥有动物园和吃肉的必要性。",
+          "reason": "女士先说没有动物园就无法了解动物，又说离不开热狗；男士答 Honestly, I agree，表明赞同这两点。",
+          "tag": "归纳概括",
+          "refs": [
+            19,
+            20,
+            21
+          ]
+        },
+        {
+          "key": "C",
+          "text": "The gloomy environments animals are kept in.",
+          "zh": "动物被饲养的阴暗环境。",
+          "reason": "女士只是评价对方观点有些沉重，并承认部分园区条件不佳，但她的重点是肯定动物园的教育作用。",
+          "tag": "过度推断",
+          "refs": [
+            18,
+            19
+          ]
+        },
+        {
+          "key": "D",
+          "text": "The urgency of joining an animal rights group.",
+          "zh": "加入动物权利组织的紧迫性。",
+          "reason": "动物权利组织只出现在最后一句作为男友身份，没有提到加入或紧迫性。",
+          "tag": "无中生有",
+          "refs": [
+            22
+          ]
+        }
+      ],
+      "promptZh": "对话结尾男士在哪一点上同意女士？",
+      "marks": [
+        {
+          "index": 19,
+          "role": "support",
+          "option": "B",
+          "quote": "without them it just wouldn't be feasible to learn about animals",
+          "reason": "强调动物园对了解动物必不可少。"
+        },
+        {
+          "index": 20,
+          "role": "answer",
+          "option": "B",
+          "quote": "give up a good hot dog",
+          "reason": "女士不愿放弃吃肉，男士同意这一点。"
+        },
+        {
+          "index": 16,
+          "role": "trap",
+          "option": "A",
+          "quote": "torture of dolphins in sea parks",
+          "reason": "这是男友的观点，不是男士最后同意的内容。"
+        },
+        {
+          "index": 18,
+          "role": "trap",
+          "option": "C",
+          "quote": "a little gloomy",
+          "reason": "女士只是评价对方说法沉重，并非同意动物环境阴暗是重点。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问男士在结尾同意女士什么。结尾男士只说了 Honestly, I agree，所以必须回到女士上一轮的话。女士先让步说 Not all zoos... have the most favorable conditions，但强调没有动物园就无法了解动物；接着 Besides 补了第二点，说自己无法放弃热狗。男士的 agree 同时承接这两点，对应 B：保留动物园和吃肉的必要性。A、C 是转述男方素食男友的观点，D 原文未提加入组织。",
+          "refs": [
+            19,
+            20,
+            21
+          ]
+        }
+      ],
+      "strategy": "题干问男士在结尾同意什么。先定位 Honestly, I agree，这个 agree 指代女士刚刚说的两件事：Not all zoos... 后接动物园对了解动物必要，以及她无法放弃热狗。对应需要动物园和吃肉。",
+      "pairs": [
+        {
+          "index": 19,
+          "phrase": "without them it just wouldn't be feasible to learn about animals",
+          "equivalent": "having zoos",
+          "note": "强调动物园对教育的必要性。"
+        },
+        {
+          "index": 20,
+          "phrase": "give up a good hot dog",
+          "equivalent": "eating meat",
+          "note": "不愿意放弃热狗意味着继续吃肉。"
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "这段对话围绕男士为妹妹的素食男友准备晚餐展开。男士先请女士递食谱，解释要做很多蔬菜菜。女士对纯素食表示怀疑，问蛋白质和肌肉怎么办；男士说对方吃多种高蛋白蔬菜和坚果，已经做过研究。接着话题转向他为什么吃素，男士说他是个动物权利活动人士，一直同情动物，还为海豚受折磨写信。女士部分理解，但认为没有动物园就无法了解动物，还说自己舍不得放弃热狗。最后男士表示同意，只是提醒别让那位素食男友听见。",
+      "refs": [
+        0,
+        3,
+        5,
+        6,
+        10,
+        14,
+        15,
+        16,
+        19,
+        20,
+        21
+      ]
+    }
+  ]
+}

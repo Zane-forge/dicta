@@ -1,0 +1,976 @@
+{
+  "edition": "2025 年 6 月四级 · 第 2 套",
+  "sectionName": "Section B · Conversation 2",
+  "titleEn": "Choosing a Present for Her Nephew",
+  "titleZh": "为侄子挑选礼物",
+  "summary": "女士在玩具店为十岁左右的侄子 Lawrence 挑选礼物。店员先推荐畅销的 Bobo Man 人偶，后介绍经典游戏 Battleships。女士想到侄子有姐姐，想买能一起玩的游戏，最终决定购买售价 19 英镑 90 便士的 Battleships。",
+  "structure": [
+    {
+      "label": "购物需求",
+      "detail": "女士要为侄子挑选适合十岁男孩的礼物",
+      "start": 23,
+      "end": 29
+    },
+    {
+      "label": "Bobo Man 推荐",
+      "detail": "店员介绍畅销人偶及其动画背景",
+      "start": 30,
+      "end": 38
+    },
+    {
+      "label": "转向益智玩具",
+      "detail": "女士提出教育类玩具，想起姐姐后想要双人游戏",
+      "start": 39,
+      "end": 45
+    },
+    {
+      "label": "决定买 Battleships",
+      "detail": "经典游戏引起两代人的共鸣",
+      "start": 46,
+      "end": 56
+    },
+    {
+      "label": "成交与告别",
+      "detail": "问价、付款、互道祝福",
+      "start": 57,
+      "end": 63
+    }
+  ],
+  "difficulty": "对话信息较密集，商品名称、人名和评价同时出现。需要把 Bobo Man 的畅销属性和拼图的教育功能区分开，并抓住女士提到姐姐后选游戏的条件。听到室内游戏回忆时，不要扩大成室内外都可玩。",
+  "id": "cet4y202506-t2s2-q12-15",
+  "groupId": "cet4y202506-t2-p2-q8-15",
+  "section": "t2s2",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/cet4-2025-06-2.json",
+  "title": "Conversation 2 · Questions 12–15",
+  "audio": "cet4y202506/audio/cet4y202506-t2-p2.mp3",
+  "passageAudio": {
+    "start": 182.85,
+    "end": 375.9
+  },
+  "sentences": [
+    {
+      "index": 23,
+      "start": 184.31,
+      "end": 185.43,
+      "text": "Good morning.",
+      "zh": "早上好。",
+      "phrase": "Good morning",
+      "meaning": "早上好",
+      "grammar": "问候用语，作为对话开场。",
+      "listening": "先听这一句确认对话开始。"
+    },
+    {
+      "index": 24,
+      "start": 185.83,
+      "end": 188.65,
+      "text": "I'm looking for a present for my nephew, Lawrence.",
+      "zh": "我正想给我的侄子 Lawrence 买份礼物。",
+      "phrase": "look for",
+      "meaning": "寻找，想买",
+      "grammar": "I'm looking for 说明当前目的；for 引出要买的礼物，my nephew 是收礼人。Lawrence 是 nephew 的同位语。",
+      "listening": "先抓住 look for，再听 present。名字 Lawrence 说明礼物送给谁。"
+    },
+    {
+      "index": 25,
+      "start": 189.35,
+      "end": 189.59,
+      "text": "Hi.",
+      "zh": "嗨。",
+      "phrase": "Hi",
+      "meaning": "你好",
+      "grammar": "简短回应，表示对话开始。",
+      "listening": "听完 Good morning 后，注意这是另一位说话人的回应。"
+    },
+    {
+      "index": 26,
+      "start": 190.17,
+      "end": 191.59,
+      "text": "Do you have anything in mind?",
+      "zh": "你有想好什么吗？",
+      "phrase": "have ... in mind",
+      "meaning": "心里有想法",
+      "grammar": "店员询问女士是否有具体目标。",
+      "listening": "抓住 anything 和 in mind，确认在问购物想法。"
+    },
+    {
+      "index": 27,
+      "start": 191.59,
+      "end": 193.33,
+      "text": "I'm not sure.",
+      "zh": "我不太确定。",
+      "phrase": "not sure",
+      "meaning": "不确定",
+      "grammar": "女士表示还没有明确想法。",
+      "listening": "听到 not sure 后，预期接下来会继续询问。"
+    },
+    {
+      "index": 28,
+      "start": 193.63,
+      "end": 193.91,
+      "text": "No.",
+      "zh": "没有。",
+      "phrase": "No",
+      "meaning": "没有想法",
+      "grammar": "重复否定，加强上一句的不确定。",
+      "listening": "注意这个 No 是在回答有没有具体想法。"
+    },
+    {
+      "index": 29,
+      "start": 194.53,
+      "end": 198.31,
+      "text": "Do you know what boys aged around ten typically like?",
+      "zh": "你知道十岁左右的男孩一般都喜欢什么吗？",
+      "phrase": "aged around ten",
+      "meaning": "大约十岁",
+      "grammar": "what 引导宾语从句；typically 表示通常情况。女士把年龄范围锁定在 around ten。",
+      "listening": "先听 age around ten，再听 typically like。年龄是挑选礼物的关键线索。"
+    },
+    {
+      "index": 30,
+      "start": 199.09,
+      "end": 203.85,
+      "text": "For that age group, our biggest seller this year has been this action figure.",
+      "zh": "对那个年龄段的孩子来说，今年我们这里卖得最好的是这款人偶。",
+      "phrase": "biggest seller",
+      "meaning": "最畅销的商品",
+      "grammar": "For that age group 表示对象；this year 说明时间。this action figure 指后面的商品。",
+      "listening": "抓住 biggest seller 和 action figure。畅销是第一个推荐理由。"
+    },
+    {
+      "index": 31,
+      "start": 204.29,
+      "end": 207.29,
+      "text": "It's called Bobo Man, and it's incredibly popular.",
+      "zh": "它叫 Bobo Man，受欢迎得不得了。",
+      "phrase": "incredibly popular",
+      "meaning": "极其受欢迎",
+      "grammar": "It 指上一句的 action figure。called 后接名称，incredibly 加强 popular 的程度。",
+      "listening": "听到 incredibly 时注意它修饰 popular，这是在强调热度。"
+    },
+    {
+      "index": 32,
+      "start": 207.67,
+      "end": 208.87,
+      "text": "Does it do anything?",
+      "zh": "它会动、会做什么吗？",
+      "phrase": "do anything",
+      "meaning": "有什么功能",
+      "grammar": "用 does 提问，it 指 Bobo Man。女士关心玩具是否会自动做什么。",
+      "listening": "先听 Does it，再听 anything。这是问功能。"
+    },
+    {
+      "index": 33,
+      "start": 209.35,
+      "end": 210.39,
+      "text": "Not by itself.",
+      "zh": "它自己不会动。",
+      "phrase": "by itself",
+      "meaning": "独自、靠自身",
+      "grammar": "否定回答。by itself 说明没有外力或电池不会自己动。",
+      "listening": "听到 Not by itself 后，可联系上一句的问题，功能被否定。"
+    },
+    {
+      "index": 34,
+      "start": 210.99,
+      "end": 213.33,
+      "text": "It has no batteries, if that's what you mean.",
+      "zh": "它没有电池，如果你是这个意思的话。",
+      "phrase": "no batteries",
+      "meaning": "不用电池",
+      "grammar": "if that's what you mean 用来澄清对方的疑问。主句直接否定 battery 功能。",
+      "listening": "先听 no batteries，明确否定；后半句 if that's what you mean 用来确认。"
+    },
+    {
+      "index": 35,
+      "start": 213.97,
+      "end": 217.57,
+      "text": "There's a Bobo Man cartoon popular amongst young children, you see.",
+      "zh": "你看，有一部 Bobo Man 动画片在小孩子里很受欢迎。",
+      "phrase": "popular amongst",
+      "meaning": "在……中流行",
+      "grammar": "cartoon 后面的 popular amongst young children 作后置定语。you see 是口语里的解释提示。",
+      "listening": "先听 cartoon，再听 popular amongst young children。这是在解释人偶的背景。"
+    },
+    {
+      "index": 36,
+      "start": 217.83,
+      "end": 220.59,
+      "text": "And this toy is the lead character from the show.",
+      "zh": "这款玩具就是那部动画片的主角。",
+      "phrase": "lead character",
+      "meaning": "主角",
+      "grammar": "this toy 与上一句 cartoon 联系；from the show 说明来源。",
+      "listening": "抓住 lead character。玩具形象来自动画主角。"
+    },
+    {
+      "index": 37,
+      "start": 221.59,
+      "end": 222.91,
+      "text": "Oh, I understand now.",
+      "zh": "哦，现在我明白了。",
+      "phrase": "understand now",
+      "meaning": "现在明白了",
+      "grammar": "now 表示此前不清楚，听到解释后理解了。",
+      "listening": "听到 understand now 表示女士已经接受说明。"
+    },
+    {
+      "index": 38,
+      "start": 223.43,
+      "end": 227.81,
+      "text": "I've never heard of it, but I do know little Lawrence loves cartoons.",
+      "zh": "我从没听说过，但我知道小 Lawrence 喜欢动画片。",
+      "phrase": "do know",
+      "meaning": "确实知道",
+      "grammar": "but 前后转折。never heard of it 表示不了解这个动画形象；do 加强 know，后面说明喜欢动画。",
+      "listening": "先听 never heard of it，再听 but。do know 重点强调后面的事实。"
+    },
+    {
+      "index": 39,
+      "start": 228.99,
+      "end": 230.87,
+      "text": "Do you have any other popular toys?",
+      "zh": "你们还有其他受欢迎的玩具吗？",
+      "phrase": "any other",
+      "meaning": "其他任何",
+      "grammar": "女士问是否有更多选择，popular toys 是筛选标准。",
+      "listening": "抓住 any other 和 popular toys，说明她还在比较。"
+    },
+    {
+      "index": 40,
+      "start": 231.41,
+      "end": 232.83,
+      "text": "Perhaps something educational.",
+      "zh": "最好是有教育意义的。",
+      "phrase": "something educational",
+      "meaning": "有教育意义的东西",
+      "grammar": "Perhaps 表示建议，something 后接形容词 educational。",
+      "listening": "注意 something 后的 educational，这里是新的挑选标准。"
+    },
+    {
+      "index": 41,
+      "start": 233.71,
+      "end": 234.33,
+      "text": "Yes, of course.",
+      "zh": "当然有。",
+      "phrase": "of course",
+      "meaning": "当然",
+      "grammar": "店员肯定地回答。",
+      "listening": "听到 of course 表明有这类商品。"
+    },
+    {
+      "index": 42,
+      "start": 234.93,
+      "end": 238.73,
+      "text": "Right over here, we have dozens of puzzles for children of all ages.",
+      "zh": "就在这边，我们有很多适合各年龄段孩子的拼图。",
+      "phrase": "dozens of",
+      "meaning": "很多",
+      "grammar": "Right over here 指引位置；dozens of puzzles 数量多，for children of all ages 说明适用对象。",
+      "listening": "先听 dozens of puzzles。拼图是益智玩具的例子。"
+    },
+    {
+      "index": 43,
+      "start": 239.47,
+      "end": 245.01,
+      "text": "They are fun, great for exercising the mind and can be played either alone or in groups.",
+      "zh": "它们有趣，能锻炼思维，也可以一个人玩或多人一起玩。",
+      "phrase": "exercise the mind",
+      "meaning": "锻炼思维",
+      "grammar": "They 指代拼图。三个并列成分：fun、great for exercising the mind、can be played...。either alone or in groups 说明两种玩法。",
+      "listening": "先听 fun 和 exercising the mind。either alone or in groups 是玩法的具体说明。"
+    },
+    {
+      "index": 44,
+      "start": 245.51,
+      "end": 247.13,
+      "text": "I like this sort of idea.",
+      "zh": "我喜欢这类想法。",
+      "phrase": "this sort of",
+      "meaning": "这种",
+      "grammar": "sort of idea 指前面教育类玩具。女士对建议感兴趣。",
+      "listening": "抓住 like 和 this sort of idea，表示认可方向。"
+    },
+    {
+      "index": 45,
+      "start": 247.83,
+      "end": 253.81,
+      "text": "Lawrence has a sister who is slightly older, so maybe a game that they can play together would be good.",
+      "zh": "Lawrence 有个姐姐，年纪稍大一点，所以一个他们能一起玩的游戏可能不错。",
+      "phrase": "play together",
+      "meaning": "一起玩",
+      "grammar": "who 引导定语从句修饰 sister；so 引出女士的新想法。a game 后 that 再修饰，说明可一起玩的游戏。",
+      "listening": "先听 has a sister，再听 slightly older。so maybe 后 play together 是关键条件。"
+    },
+    {
+      "index": 46,
+      "start": 254.63,
+      "end": 256.71,
+      "text": "What do you think of Battleships, then?",
+      "zh": "那你觉得 Battleships 怎么样？",
+      "phrase": "What do you think of",
+      "meaning": "你觉得……怎么样",
+      "grammar": "then 承接前面讨论。店员提出具体游戏名称。",
+      "listening": "先听 What do you think of，再听 Battleships。这是新推荐。"
+    },
+    {
+      "index": 47,
+      "start": 257.11,
+      "end": 258.17,
+      "text": "It's a total classic.",
+      "zh": "这是一款非常经典的游戏。",
+      "phrase": "a total classic",
+      "meaning": "完全经典",
+      "grammar": "total 加强 classic。店员评价这款游戏。",
+      "listening": "注意 total classic 的语气比较强。"
+    },
+    {
+      "index": 48,
+      "start": 258.77,
+      "end": 261.33,
+      "text": "It has been around since the 1930s.",
+      "zh": "它从 20 世纪 30 年代就存在了。",
+      "phrase": "has been around",
+      "meaning": "存在、出现",
+      "grammar": "现在完成时表示从过去持续到现在。since the 1930s 是起点。",
+      "listening": "先听 since the 1930s。时间是它经典的原因。"
+    },
+    {
+      "index": 49,
+      "start": 261.79,
+      "end": 262.23,
+      "text": "Oh, yeah.",
+      "zh": "哦，对呀。",
+      "phrase": "Oh, yeah",
+      "meaning": "哦，是的",
+      "grammar": "表示女士突然想起或认同。",
+      "listening": "听到 Oh, yeah 表示她对这游戏有印象。"
+    },
+    {
+      "index": 50,
+      "start": 262.37,
+      "end": 264.27,
+      "text": "We had one of those when growing up.",
+      "zh": "我小时候家里也有一个。",
+      "phrase": "when growing up",
+      "meaning": "在成长过程中",
+      "grammar": "We had one 指 Battleships；when growing up 是时间状语，省略了 we were。",
+      "listening": "先听 We had one，再听 when growing up。女士回忆过去。"
+    },
+    {
+      "index": 51,
+      "start": 264.83,
+      "end": 265.71,
+      "text": "Of course you did.",
+      "zh": "你当然有。",
+      "phrase": "Of course",
+      "meaning": "当然",
+      "grammar": "店员用过去式 did 回应，带共鸣。",
+      "listening": "听到 Of course you did，表示对方回应女士。"
+    },
+    {
+      "index": 52,
+      "start": 266.31,
+      "end": 267.01,
+      "text": "Everyone did.",
+      "zh": "大家都有。",
+      "phrase": "Everyone did",
+      "meaning": "每个人都有",
+      "grammar": "did 代替 had one。店员说明这很普及。",
+      "listening": "注意 Everyone did 是对前句的进一步说明。"
+    },
+    {
+      "index": 53,
+      "start": 267.41,
+      "end": 271.65,
+      "text": "And kids enjoy it just as much today as you and I did when we were young.",
+      "zh": "而且今天的孩子和我们小时候一样喜欢它。",
+      "phrase": "just as much ... as",
+      "meaning": "和……一样喜欢",
+      "grammar": "as you and I did 是比较结构，did 代替 enjoyed。前面 kids enjoy it today。",
+      "listening": "先听 just as much，再听 as you and I did。对比今天孩子和过去大人。"
+    },
+    {
+      "index": 54,
+      "start": 272.27,
+      "end": 274.09,
+      "text": "Some games just never get old.",
+      "zh": "有些游戏就是永远不会过时。",
+      "phrase": "never get old",
+      "meaning": "永不过时",
+      "grammar": "Some games 是主语，just never 表示强调。get old 指变得过时。这句话总结为什么 Battleships 仍然值得买。",
+      "listening": "先听 Some games，再听 never get old。这句话是对经典的总结。"
+    },
+    {
+      "index": 55,
+      "start": 274.63,
+      "end": 275.85,
+      "text": "I suppose you are right.",
+      "zh": "我想你说得对。",
+      "phrase": "I suppose",
+      "meaning": "我想、我认为",
+      "grammar": "suppose 后接宾语从句 you are right。女士接受看法。",
+      "listening": "听到 I suppose 后注意认同的语气。"
+    },
+    {
+      "index": 56,
+      "start": 276.27,
+      "end": 280.23,
+      "text": "I have fond memories playing Battleships when it was raining outside and we had to stay indoors.",
+      "zh": "我有着玩 Battleships 的美好回忆：小时候下雨不能出门，只能待在屋里玩。",
+      "phrase": "fond memories",
+      "meaning": "美好回忆",
+      "grammar": "playing Battleships 作 memories 的定语；when 引出两个并列背景：raining outside 和 had to stay indoors。",
+      "listening": "先听 fond memories，再听 when it was raining outside 和 stay indoors。这些回忆支撑购买决定。"
+    },
+    {
+      "index": 57,
+      "start": 282.61,
+      "end": 283.87,
+      "text": "That's decided then.",
+      "zh": "那就决定了。",
+      "phrase": "That's decided",
+      "meaning": "就这么定了",
+      "grammar": "then 承接前面的讨论。女士决定买下 Battleships。",
+      "listening": "先听 That's decided，确认已经选择完毕。"
+    },
+    {
+      "index": 58,
+      "start": 284.23,
+      "end": 284.69,
+      "text": "How much?",
+      "zh": "多少钱？",
+      "phrase": "How much",
+      "meaning": "多少钱",
+      "grammar": "询问价格。省略了 is it。独立成句。",
+      "listening": "这句是价格询问，留意后面数字。"
+    },
+    {
+      "index": 59,
+      "start": 285.93,
+      "end": 287.79,
+      "text": "19 pounds and 90 pence, please.",
+      "zh": "19 英镑 90 便士。",
+      "phrase": "pounds and pence",
+      "meaning": "英镑和便士",
+      "grammar": "19 pounds and 90 pence 是英国货币价格表达。please 表示礼貌。",
+      "listening": "听到 nineteen pounds 后继续等 ninety pence。数字是价格。"
+    },
+    {
+      "index": 60,
+      "start": 288.45,
+      "end": 289.01,
+      "text": "There you are.",
+      "zh": "给你。",
+      "phrase": "There you are",
+      "meaning": "给你；好了",
+      "grammar": "付款时交给对方钱。也可以表示完成了。",
+      "listening": "听到 There you are，可以联系付款动作。"
+    },
+    {
+      "index": 61,
+      "start": 289.27,
+      "end": 290.03,
+      "text": "Have a nice day.",
+      "zh": "祝你有愉快的一天。",
+      "phrase": "Have a nice day",
+      "meaning": "祝一天愉快",
+      "grammar": "常用告别语。have a nice day 表祝愿。",
+      "listening": "抓到 Have a nice day，对话接近结束。"
+    },
+    {
+      "index": 62,
+      "start": 290.47,
+      "end": 290.85,
+      "text": "Thank you.",
+      "zh": "谢谢。",
+      "phrase": "Thank you",
+      "meaning": "谢谢",
+      "grammar": "礼貌回应。",
+      "listening": "简单的致谢，确认服务结束。"
+    },
+    {
+      "index": 63,
+      "start": 291.29,
+      "end": 291.73,
+      "text": "You too.",
+      "zh": "你也是。",
+      "phrase": "You too",
+      "meaning": "你也一样",
+      "grammar": "回应别人的祝福。",
+      "listening": "这句是更简短的祝福回应。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 12,
+      "prompt": "What is the woman doing?",
+      "answer": "C",
+      "listen": "从开场辨认购物者、收礼人和店员，特别注意 Lawrence 是谁。",
+      "evidence": [
+        24
+      ],
+      "clip": [
+        184.24,
+        188.75
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Interviewing the man.",
+          "zh": "正在面试这位男士。",
+          "reason": "女士是在店里挑东西，对话围绕购物目的展开，没有出现面试场景。",
+          "tag": "原文未提",
+          "refs": [
+            24
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Looking for Lawrence.",
+          "zh": "正在寻找 Lawrence。",
+          "reason": "原文说 looking for a present for my nephew, Lawrence；Lawrence 是侄子，不是寻找的对象。",
+          "tag": "对象错误",
+          "refs": [
+            24
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Choosing a present for her nephew.",
+          "zh": "正在为她的侄子挑选礼物。",
+          "reason": "女士说 I'm looking for a present for my nephew, Lawrence。选项把 looking for 改为 choosing，人称由 my 换成 her，内容一致。",
+          "tag": "原文概括",
+          "refs": [
+            24
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Helping the man with his shopping.",
+          "zh": "正在帮这位男士购物。",
+          "reason": "需要帮助的是女士，男士是给建议的店员。选项把帮助方向说反了。",
+          "tag": "主体偷换",
+          "refs": [
+            24,
+            26
+          ]
+        }
+      ],
+      "promptZh": "这位女士正在做什么？",
+      "marks": [
+        {
+          "index": 24,
+          "role": "answer",
+          "option": "C",
+          "quote": "I'm looking for a present",
+          "reason": "女士说明自己的购物目的，与 C 项的 Choosing a present 一致。"
+        },
+        {
+          "index": 24,
+          "role": "trap",
+          "option": "B",
+          "quote": "my nephew, Lawrence",
+          "reason": "Lawrence 是侄子，不是女士寻找的对象。"
+        },
+        {
+          "index": 26,
+          "role": "trap",
+          "option": "D",
+          "quote": "Do you have anything in mind?",
+          "reason": "男士向女士提问，说明他才是给建议的店员。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "开头听到女士说 I'm looking for a present for my nephew, Lawrence。这句话直接说出她的目的：为侄子 Lawrence 挑选礼物，选 C。别把 Lawrence 当成她在找的人，也不是她在帮男士购物。随后男士问 Do you have anything in mind?，说明他才是接待购物的店员。",
+          "refs": [
+            24,
+            26
+          ]
+        }
+      ],
+      "strategy": "开头女士自我介绍购物目的，nephew 和 Lawrence 说明人物关系。问话者是店员，女士是顾客。答案需抓住 looking for a present 这一动作。",
+      "pairs": [
+        {
+          "index": 24,
+          "phrase": "looking for a present",
+          "equivalent": "Choosing a present",
+          "note": "选项把进行时表达换为 choosing，动作一致。"
+        },
+        {
+          "index": 24,
+          "phrase": "my nephew",
+          "equivalent": "her nephew",
+          "note": "对话中的第一人称在听力题干和选项中转换为第三人称。"
+        }
+      ]
+    },
+    {
+      "number": 13,
+      "prompt": "How does the man describe Bobo Man, the action figure?",
+      "answer": "B",
+      "listen": "记住男士介绍人偶时依据的是销量、功能还是教育性。",
+      "evidence": [
+        31
+      ],
+      "clip": [
+        194.46,
+        207.39
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Quite educational.",
+          "zh": "相当有教育意义。",
+          "reason": "educational 是女士后来提出想要益智玩具时的要求，不是男士对 Bobo Man 的描述。",
+          "tag": "对象混淆",
+          "refs": [
+            40
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Incredibly popular.",
+          "zh": "非常受欢迎。",
+          "reason": "男士先提及 it's incredibly popular，又说出是今年 biggest seller，均对应受欢迎。",
+          "tag": "原词复现",
+          "refs": [
+            30,
+            31
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Driven by batteries.",
+          "zh": "由电池驱动。",
+          "reason": "店员听到是否有什么功能后明确说 It has no batteries，与电池驱动相反。",
+          "tag": "原文相反",
+          "refs": [
+            34
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Obviously childish.",
+          "zh": "明显很幼稚。",
+          "reason": "原文只说了受欢迎和畅销，没有评价幼稚。",
+          "tag": "原文未提",
+          "refs": []
+        }
+      ],
+      "promptZh": "男士怎样介绍 Bobo Man 这款人偶？",
+      "marks": [
+        {
+          "index": 30,
+          "role": "support",
+          "option": "B",
+          "quote": "our biggest seller this year",
+          "reason": "畅销说明很受欢迎，与 B 项一致。"
+        },
+        {
+          "index": 31,
+          "role": "answer",
+          "option": "B",
+          "quote": "incredibly popular",
+          "reason": "直接对应 B 项的 popular。"
+        },
+        {
+          "index": 34,
+          "role": "trap",
+          "option": "C",
+          "quote": "no batteries",
+          "reason": "原文明确没有电池，与 C 项相反。"
+        },
+        {
+          "index": 40,
+          "role": "trap",
+          "option": "A",
+          "quote": "educational",
+          "reason": "教育性是女士后来的要求，不是 Bobo Man 的特点。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "听到男士先说 For that age group, our biggest seller this year has been this action figure，接着介绍这款 Bobo Man。最重要的评价是 it's incredibly popular，直接对应 B 的 very popular。女士追问 Does it do anything? 后，店员说 Not by itself 和 no batteries，所以 C 电池驱动相反。后来女士才说 educational，是她的新要求，不是 Bobo Man 的特点。",
+          "refs": [
+            30,
+            31,
+            34,
+            40
+          ]
+        }
+      ],
+      "strategy": "题干问男士的描述。先抓住 Bobo Man 的定位。听到 biggest seller 和 incredibly popular 都可指向 B。听到 no batteries 要排除 C。教育性是后来女士提出的要求。",
+      "pairs": [
+        {
+          "index": 31,
+          "phrase": "incredibly popular",
+          "equivalent": "Incredibly popular",
+          "note": "程度与评价原词复现，大小写不同来自句首。"
+        },
+        {
+          "index": 30,
+          "phrase": "our biggest seller this year",
+          "equivalent": "popular",
+          "note": "最畅销意味着很受欢迎。"
+        }
+      ]
+    },
+    {
+      "number": 14,
+      "prompt": "What kind of game does the woman think would be good for Lawrence?",
+      "answer": "B",
+      "listen": "听女士为什么特意提起 Lawrence 的姐姐，再判断她挑游戏的条件。",
+      "evidence": [
+        45
+      ],
+      "clip": [
+        239.4,
+        253.91
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "One he loves for helping exercise his mind.",
+          "zh": "一个他喜欢的有助于锻炼思维的游戏。",
+          "reason": "锻炼思维是店员介绍拼图时说的，不是女士提出的游戏条件。",
+          "tag": "对象混淆",
+          "refs": [
+            43
+          ]
+        },
+        {
+          "key": "B",
+          "text": "One he can play together with his sister.",
+          "zh": "一个他可以和姐姐一起玩的游戏。",
+          "reason": "女士想到 Lawrence 有个稍大的姐姐，希望找到 a game that they can play together。选项用 play together with his sister 概括这一条件。",
+          "tag": "原文概括",
+          "refs": [
+            45
+          ]
+        },
+        {
+          "key": "C",
+          "text": "One he finds interesting and challenging.",
+          "zh": "一个他觉得有趣且有挑战性的游戏。",
+          "reason": "对话中女士没有提到游戏是有趣或有挑战性，只关注是否能和姐姐一起玩。",
+          "tag": "原文未提",
+          "refs": []
+        },
+        {
+          "key": "D",
+          "text": "One he can play either alone or in a group.",
+          "zh": "一个他可以单独玩或集体玩的游戏。",
+          "reason": "either alone or in groups 是拼图的特点，不是女士为 Lawrence 选择的游戏条件。",
+          "tag": "对象混淆",
+          "refs": [
+            43
+          ]
+        }
+      ],
+      "promptZh": "女士觉得什么样的游戏适合 Lawrence？",
+      "marks": [
+        {
+          "index": 45,
+          "role": "answer",
+          "option": "B",
+          "quote": "has a sister who is slightly older",
+          "reason": "引出一起玩的家人，是女士提出游戏条件的原因。"
+        },
+        {
+          "index": 45,
+          "role": "answer",
+          "option": "B",
+          "quote": "they can play together",
+          "reason": "对应 B 项的一起玩。"
+        },
+        {
+          "index": 43,
+          "role": "trap",
+          "option": "A",
+          "quote": "great for exercising the mind",
+          "reason": "这是拼图的功能，不是女士对游戏的要求。"
+        },
+        {
+          "index": 43,
+          "role": "trap",
+          "option": "D",
+          "quote": "either alone or in groups",
+          "reason": "这是拼图可选的玩法，不是女士提到的条件。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "听到店员介绍拼图 can be played either alone or in groups 时，别直接选 D，这是拼图的特点。接着女士提到 Lawrence has a sister who is slightly older，然后说 So maybe a game that they can play together would be good。they 指 Lawrence 和姐姐，因此她想买让他们一起玩的游戏，选 B。",
+          "refs": [
+            43,
+            45
+          ]
+        }
+      ],
+      "strategy": "题干问女士认为什么样的游戏合适。关键句出现 sister 和 together。此前提到的拼图可单人可多人，但女士真正想要的是姐弟俩一起玩。",
+      "pairs": [
+        {
+          "index": 45,
+          "phrase": "a sister who is slightly older",
+          "equivalent": "his sister",
+          "note": "选项用 his sister 概括，省略年龄信息。"
+        },
+        {
+          "index": 45,
+          "phrase": "they can play together",
+          "equivalent": "play together",
+          "note": "原句 they 指 Lawrence 和姐姐，选项换成 he 和 sister。"
+        }
+      ]
+    },
+    {
+      "number": 15,
+      "prompt": "What do we learn from the conversation about the game Battleships?",
+      "answer": "A",
+      "listen": "听两位大人怎样把自己小时候和今天的孩子放在一起比较。",
+      "evidence": [
+        54
+      ],
+      "clip": [
+        262.3,
+        274.19
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "It has been enjoyed by kids for decades.",
+          "zh": "几十年来一直深受孩子们喜爱。",
+          "reason": "店员说 It has been around since the 1930s，后来又说 kids enjoy it today。never get old 也说明它长期受欢迎。",
+          "tag": "原文概括",
+          "refs": [
+            48,
+            53,
+            54
+          ]
+        },
+        {
+          "key": "B",
+          "text": "It always reminds people of times of war.",
+          "zh": "总是让人想起战争时期。",
+          "reason": "游戏名含有 Battleships，但对话只谈了游戏和回忆，没有提到战争记忆。",
+          "tag": "原文未提",
+          "refs": []
+        },
+        {
+          "key": "C",
+          "text": "It has been played both indoors and outdoors.",
+          "zh": "既可以在室内玩也可以在室外玩。",
+          "reason": "女士只回忆下雨时在室内玩 Battleships，没有说也在户外玩。",
+          "tag": "以偏概全",
+          "refs": [
+            56
+          ]
+        },
+        {
+          "key": "D",
+          "text": "It distinguishes itself as one of the oldest games.",
+          "zh": "作为最古老的游戏之一而与众不同。",
+          "reason": "原文说它经典、从 1930 年代就有，但并未说它是历史上最古老的游戏之一。",
+          "tag": "过度推断",
+          "refs": [
+            48
+          ]
+        }
+      ],
+      "promptZh": "从对话中可以了解到 Battleships 这款游戏的什么信息？",
+      "marks": [
+        {
+          "index": 48,
+          "role": "support",
+          "option": "A",
+          "quote": "since the 1930s",
+          "reason": "起源早，支持几十年受欢迎。"
+        },
+        {
+          "index": 53,
+          "role": "support",
+          "option": "A",
+          "quote": "kids enjoy it just as much today as you and I did when we were young",
+          "reason": "今天的孩子和大人小时候都喜欢，说明跨代受欢迎。"
+        },
+        {
+          "index": 54,
+          "role": "answer",
+          "option": "A",
+          "quote": "Some games just never get old",
+          "reason": "概括 Battleships 经久不衰，对应 A 项。"
+        },
+        {
+          "index": 56,
+          "role": "trap",
+          "option": "C",
+          "quote": "playing Battleships when it was raining outside",
+          "reason": "女士只提到下雨天在室内玩，不能推出户外玩法。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "听到店员介绍 Battleships 时，先听到 It has been around since the 1930s，说明它很早就存在。女士也说 We had one of those when growing up，店员补充 kids enjoy it just as much today as you and I did when we were young。最后总结 Some games just never get old。这些合起来说明它几十年来一直受孩子们喜欢，选 A。女士只回忆下雨天在室内玩，所以不能说户外。",
+          "refs": [
+            48,
+            50,
+            53,
+            54,
+            56
+          ]
+        }
+      ],
+      "strategy": "题干问关于 Battleships 的信息。要综合时间线索和两人回忆。since the 1930s、kids enjoy it today、never get old 共同说明它跨越年代受孩子欢迎。",
+      "pairs": [
+        {
+          "index": 48,
+          "phrase": "since the 1930s",
+          "equivalent": "for decades",
+          "note": "从 20 世纪 30 年代起算，超过几十年。"
+        },
+        {
+          "index": 53,
+          "phrase": "kids enjoy it",
+          "equivalent": "enjoyed by kids",
+          "note": "原文主动，选项改为被动，意义一致。"
+        },
+        {
+          "index": 54,
+          "phrase": "Some games just never get old",
+          "equivalent": "for decades",
+          "note": "永不过时解释为长期受欢迎。"
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "这是玩具店里的购物对话。女士要为侄子 Lawrence 买礼物，她不清楚十岁左右男孩喜欢什么，于是请店员推荐。店员先拿出今年最畅销的 Bobo Man 人偶，说它特别受欢迎，还解释它来自动画片。女士没听说过这个形象，但知道 Lawrence 喜欢动画。接着她问有没有教育类玩具，店员介绍拼图。她想起 Lawrence 有姐姐，想买一个能一起玩的游戏。店员推荐经典游戏 Battleships，两人都回忆起小时候玩过。最后女士决定买下，问价付款结束。",
+      "refs": [
+        24,
+        29,
+        30,
+        31,
+        35,
+        38,
+        39,
+        40,
+        42,
+        45,
+        46,
+        48,
+        50,
+        53,
+        54,
+        57,
+        59
+      ]
+    }
+  ]
+}

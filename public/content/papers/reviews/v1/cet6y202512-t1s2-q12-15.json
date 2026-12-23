@@ -1,0 +1,664 @@
+{
+  "edition": "2025 年 12 月六级 · 第 1 套",
+  "sectionName": "Section B · Passage 2",
+  "titleEn": "Americans Cooking Less, Dining Out More",
+  "titleZh": "美国人下厨减少，外出就餐增多",
+  "summary": "短文引用 Eddie Yoon 的调查，指出喜欢做饭的美国人比例下降，越来越多人把外出就餐当作日常。Yoon 将烹饪比作缝纫，认为家庭烹饪者会减少。文章还以工作午餐为例说明自己做饭更省钱，并指出这种趋势给杂货行业带来挑战。",
+  "structure": [
+    {
+      "label": "外出就餐的两类人",
+      "detail": "从款待到日常，第二类成为多数",
+      "start": 14,
+      "end": 16
+    },
+    {
+      "label": "两次调查数据",
+      "detail": "喜欢做饭的比例下降",
+      "start": 17,
+      "end": 19
+    },
+    {
+      "label": "烹饪与缝纫的类比",
+      "detail": "家庭厨师将像缝纫者一样减少",
+      "start": 20,
+      "end": 23
+    },
+    {
+      "label": "外出就餐与自带午餐的成本",
+      "detail": "自带午餐更省钱",
+      "start": 24,
+      "end": 29
+    },
+    {
+      "label": "对行业和家庭的影响",
+      "detail": "杂货行业面临挑战，家庭财务可能受损",
+      "start": 30,
+      "end": 31
+    }
+  ],
+  "difficulty": "数字和百分比密集，注意区分两次调查的数据变化；还要听清 akin to 后的类比对象，以及结尾 aversion 与 challenges 的因果关系。",
+  "id": "cet6y202512-t1s2-q12-15",
+  "groupId": "cet6y202512-t1-p2-q9-15",
+  "section": "t1s2",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/2025-12-1.json",
+  "title": "Passage 2 · Questions 12–15",
+  "audio": "cet6y202512/audio/cet6y202512-t1-p2.mp3",
+  "passageAudio": {
+    "start": 161.44,
+    "end": 359.55
+  },
+  "sentences": [
+    {
+      "index": 14,
+      "start": 163.86,
+      "end": 168.2,
+      "text": "For some Americans, going out to dinner is a treat, planned and budgeted for.",
+      "zh": "对一些美国人来说，外出就餐是一种犒赏，会提前计划并做好预算。",
+      "phrase": "a treat",
+      "meaning": "一种难得的享受",
+      "grammar": "For some Americans 引出第一种人。planned and budgeted for 是过去分词短语修饰前面的 going out to dinner，说明这种外出就餐是经过计划和预算的。",
+      "listening": "先听 For some Americans，抓住 going out to dinner 和 treat，注意 planned 和 budgeted 是修饰它的。"
+    },
+    {
+      "index": 15,
+      "start": 168.86,
+      "end": 171.38,
+      "text": "For others, it's just a daily occurrence.",
+      "zh": "对另一些人来说，这不过是每天都会发生的事。",
+      "phrase": "daily occurrence",
+      "meaning": "日常发生的事情",
+      "grammar": "it 指代上句的 going out to dinner。others 与 some 形成对比。",
+      "listening": "听到 For others 时注意对比，抓住 daily occurrence 这个词。"
+    },
+    {
+      "index": 16,
+      "start": 172.1,
+      "end": 178.52,
+      "text": "And that second group of people is becoming the majority as the number of Americans who enjoy cooking is declining.",
+      "zh": "随着喜欢做饭的美国人数量下降，第二类人正在成为多数。",
+      "phrase": "the majority",
+      "meaning": "大多数",
+      "grammar": "that second group 指上一句的 others，即把外出就餐当日常的人。as 引导原因/伴随，说明成为多数的原因是喜欢做饭的人在减少。who enjoy cooking 是定语从句修饰 Americans。",
+      "listening": "先抓 second group，再听 becoming the majority，最后听 as 后面 declining 的原因。"
+    },
+    {
+      "index": 17,
+      "start": 179.92,
+      "end": 187.26,
+      "text": "In the early 2000s, researcher Eddie Yoon conducted a survey to ascertain Americans' attitudes to cooking.",
+      "zh": "在2000年代初，研究员埃迪·尹进行了一项调查，以了解美国人对做饭的态度。",
+      "phrase": "conducted a survey",
+      "meaning": "进行了一项调查",
+      "grammar": "In the early 2000s 时间状语。to ascertain 不定式表目的。attitudes to cooking 是调查对象。",
+      "listening": "注意人名 Eddie Yoon，听 conducted a survey 和后面的 attitudes to cooking。"
+    },
+    {
+      "index": 18,
+      "start": 188.02,
+      "end": 198.46,
+      "text": "The survey found that 15% of Americans loved to cook, 50% said they hated to cook and 35% reported mixed feelings.",
+      "zh": "调查发现，15%的美国人喜欢做饭，50%表示讨厌做饭，35%的人感觉复杂。",
+      "phrase": "mixed feelings",
+      "meaning": "复杂矛盾的感觉",
+      "grammar": "found that 后接三个并列宾语从句，分别用不同的动词 loved, said, reported。数字对比较明显。",
+      "listening": "分别记下三个百分比和对应的态度，注意 15%、50%、35%。"
+    },
+    {
+      "index": 19,
+      "start": 199.6,
+      "end": 213.02,
+      "text": "When Yoon conducted the same survey 15 years later, only 10% of respondents reported a love of cooking, 45% said they hated it and 45% had mixed feelings.",
+      "zh": "15年后，尹再次进行同样的调查时，只有10%的受访者表示喜欢做饭，45%说讨厌做饭，45%感觉复杂。",
+      "phrase": "the same survey",
+      "meaning": "同样的调查",
+      "grammar": "When 引导时间状语从句。15 years later 是“15年后”。only 强调喜欢做饭的比例下降。it 指 cooking。",
+      "listening": "对比上一句的数字，注意 10%、45%、45%，以及 only 表示下降。"
+    },
+    {
+      "index": 20,
+      "start": 214.22,
+      "end": 216.82,
+      "text": "Yoon asserts cooking is akin to sewing.",
+      "zh": "尹断言，烹饪和缝纫类似。",
+      "phrase": "akin to",
+      "meaning": "类似于",
+      "grammar": "asserts 后接宾语从句，省略 that。akin to 是固定搭配，表示相似。",
+      "listening": "听到 akin to 后，马上抓住 sewing。"
+    },
+    {
+      "index": 21,
+      "start": 217.4,
+      "end": 222.44,
+      "text": "As recently as the early 20th century, many Americans sewed their own clothing.",
+      "zh": "就在20世纪初，许多美国人还自己缝制衣服。",
+      "phrase": "As recently as",
+      "meaning": "就在不久前（相对于现在）",
+      "grammar": "As recently as 强调时间并不久远。sewed 是 sew 的过去式。their own clothing 强调自己动手。",
+      "listening": "先听时间 the early 20th century，再听 sewed their own clothing。"
+    },
+    {
+      "index": 22,
+      "start": 223.44,
+      "end": 231.52,
+      "text": "Today, the vast majority of Americans buy clothing; only a tiny minority still sew, and they do it mainly as a hobby.",
+      "zh": "如今，绝大多数美国人购买衣服，只有极少数人仍然缝纫，而且主要是作为爱好。",
+      "phrase": "a tiny minority",
+      "meaning": "极少数",
+      "grammar": "Today 与前面形成对比。分号连接两个对比句。they 指 still sew 的人，do it 指 sew，mainly as a hobby 说明目的。",
+      "listening": "注意 vast majority 和 tiny minority 的对比，以及 mainly as a hobby。"
+    },
+    {
+      "index": 23,
+      "start": 232.76,
+      "end": 236.72,
+      "text": "Yoon believes the number of home cooks will diminish in a similar fashion.",
+      "zh": "尹认为，在家做饭的人数将会以类似的方式减少。",
+      "phrase": "in a similar fashion",
+      "meaning": "以类似的方式",
+      "grammar": "believes 后接宾语从句。the number of home cooks 是主语。will diminish 将来时。in a similar fashion 指像缝纫者减少一样。",
+      "listening": "抓 home cooks 和 diminish，注意 in a similar fashion 回指前面的类比。"
+    },
+    {
+      "index": 24,
+      "start": 238.8,
+      "end": 244.32,
+      "text": "Currently, the average American household spends over $3,000 per year on dining out.",
+      "zh": "目前，美国家庭平均每年在外出就餐上花费超过3000美元。",
+      "phrase": "spends over",
+      "meaning": "花费超过",
+      "grammar": "Currently 现在。the average American household 是主语，单数。spends ... on dining out 花费在...上。",
+      "listening": "记下 $3,000 和 dining out 的对应。"
+    },
+    {
+      "index": 25,
+      "start": 244.98,
+      "end": 248.82,
+      "text": "However, what people save in convenience, they lose in cash.",
+      "zh": "然而，人们在便利上省下的，在金钱上却损失了。",
+      "phrase": "save in convenience",
+      "meaning": "在便利方面节省",
+      "grammar": "However 转折。what 引导主语从句，作 save 的宾语；they lose in cash 是主句。意思是外出就餐虽然方便，但花费更多钱。",
+      "listening": "注意 However 转折，听清楚 save 和 lose 的对象。"
+    },
+    {
+      "index": 26,
+      "start": 249.7,
+      "end": 252.3,
+      "text": "Take buying lunch on workdays for example.",
+      "zh": "以在工作日买午餐为例。",
+      "phrase": "Take ... for example",
+      "meaning": "以...为例",
+      "grammar": "祈使句。buying lunch on workdays 是动名词短语作 Take 的宾语。",
+      "listening": "听到这个句型，知道下文要举例说明。"
+    },
+    {
+      "index": 27,
+      "start": 252.24,
+      "end": 257.1,
+      "text": "People spend, on average, $10 per meal when they buy lunch.",
+      "zh": "人们买午餐时，平均每餐花费10美元。",
+      "phrase": "on average",
+      "meaning": "平均",
+      "grammar": "when 引导时间状语从句。主语 people，spend 宾语是 $10 per meal。",
+      "listening": "记下 $10 和 buy lunch。"
+    },
+    {
+      "index": 28,
+      "start": 257.68,
+      "end": 260.28,
+      "text": "Making your own lunch, meanwhile, will cost less.",
+      "zh": "与此同时，自己做午餐花费更少。",
+      "phrase": "cost less",
+      "meaning": "花费更少",
+      "grammar": "Making your own lunch 是动名词作主语。meanwhile 表示与此同时，对比前一句。will cost less 将来时，说明自己做饭省钱。",
+      "listening": "对比前一句的 $10，抓住 cost less。"
+    },
+    {
+      "index": 29,
+      "start": 260.96,
+      "end": 267.66,
+      "text": "One survey found people only spend on average $6.30 when they bring lunch prepared at home.",
+      "zh": "一项调查发现，人们自带家里准备的午餐时，平均只花6.30美元。",
+      "phrase": "bring lunch prepared at home",
+      "meaning": "自带家里准备的午餐",
+      "grammar": "found 后接宾语从句省略 that。people 是主语，spend 是谓语，$6.30 是宾语。only 强调花费少。when 从句说明条件。",
+      "listening": "对比 $6.30 和前面的 $10，注意 only 强调低价。"
+    },
+    {
+      "index": 30,
+      "start": 268.6,
+      "end": 275.5,
+      "text": "Americans' growing aversion to spending time in the kitchen signifies a host of challenges for the grocery industry.",
+      "zh": "美国人越来越不愿在厨房里花时间，这预示着杂货行业将面临一系列挑战。",
+      "phrase": "growing aversion to",
+      "meaning": "日益增长的厌恶",
+      "grammar": "Americans' growing aversion to spending time in the kitchen 是名词短语作主语，其中 aversion to 后接动名词 spending。signifies 谓语，宾语 a host of challenges。for the grocery industry 说明挑战的对象。",
+      "listening": "先抓 aversion to spending time in the kitchen，再听 signifies 后面的 challenges，并注意 for the grocery industry。"
+    },
+    {
+      "index": 31,
+      "start": 276.08,
+      "end": 280.04,
+      "text": "It's likely to detrimentally impact family finances as well.",
+      "zh": "这也很可能对家庭财务产生不利影响。",
+      "phrase": "detrimentally impact",
+      "meaning": "产生不利影响",
+      "grammar": "It 指代前一句的 aversion 或整个趋势。is likely to do 表示可能。as well 表示也，承接 grocery industry 的挑战。",
+      "listening": "注意 It 的指代，听 likely to 后面的 impact 和 family finances，并与前面的 grocery industry 区分。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 12,
+      "prompt": "What do an increasing number of Americans do according to the passage?",
+      "answer": "A",
+      "listen": "开头会分两类人，尤其听清 the second group 回指前面哪一种生活方式。",
+      "evidence": [
+        16
+      ],
+      "clip": [
+        163.79,
+        178.54
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Dine out daily.",
+          "zh": "天天外出吃饭",
+          "reason": "第二类人把外出就餐当作 daily occurrence，且这类人正在成为多数。Dine out daily 直接对应 daily occurrence。",
+          "tag": "同义改写",
+          "refs": [
+            15,
+            16
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Budget sensibly.",
+          "zh": "精打细算",
+          "reason": "planned and budgeted for 是第一类人的做法，人数增长说的是第二类。",
+          "tag": "主体偷换",
+          "refs": [
+            14
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Enjoy cooking.",
+          "zh": "喜欢做饭",
+          "reason": "原文说喜欢做饭的人在减少，与人数增加相反。",
+          "tag": "原文相反",
+          "refs": [
+            16
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Shop at groceries.",
+          "zh": "去杂货店购物",
+          "reason": "这一段比较用餐习惯，没有说去杂货店的人变多。",
+          "tag": "无中生有",
+          "refs": []
+        }
+      ],
+      "promptZh": "文章说越来越多的美国人正在做什么？",
+      "marks": [
+        {
+          "index": 16,
+          "role": "answer",
+          "option": "A",
+          "quote": "that second group of people",
+          "reason": "指代把外出就餐当日常的人。"
+        },
+        {
+          "index": 16,
+          "role": "answer",
+          "option": "A",
+          "quote": "is becoming the majority",
+          "reason": "说明这类人越来越多。"
+        },
+        {
+          "index": 15,
+          "role": "support",
+          "option": "A",
+          "quote": "a daily occurrence",
+          "reason": "直接对应 Dine out daily。"
+        },
+        {
+          "index": 14,
+          "role": "trap",
+          "option": "B",
+          "quote": "planned and budgeted for",
+          "reason": "这是第一类人的做法，不是人数增加的那一类。"
+        },
+        {
+          "index": 16,
+          "role": "trap",
+          "option": "C",
+          "quote": "the number of Americans who enjoy cooking is declining",
+          "reason": "喜欢做饭的人在减少，与选项相反。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问越来越多美国人做什么。开头听到 For some 和 For others，先区分两类人：第一类把外出就餐当 planned and budgeted 的享受，第二类则把它看作 daily occurrence。接着听到 that second group ... is becoming the majority，说明第二类人正在变多。把 daily occurrence 替换成 Dine out daily，选 A。听到 enjoy cooking 时注意它在 decline，C 与趋势相反。",
+          "refs": [
+            14,
+            15,
+            16
+          ]
+        }
+      ],
+      "strategy": "开头区分两类人，重点听清 the second group 回指哪一种生活方式。题干问 increasing number，因此要抓住 becoming the majority 的主语。",
+      "pairs": [
+        {
+          "phrase": "a daily occurrence",
+          "equivalent": "Dine out daily",
+          "note": "daily occurrence 即每天外出就餐，对应选项 Dine out daily。",
+          "index": 15
+        },
+        {
+          "phrase": "is becoming the majority",
+          "equivalent": "an increasing number of Americans",
+          "note": "成为多数即数量增加，对应题干中越来越多的美国人。",
+          "index": 16
+        }
+      ]
+    },
+    {
+      "number": 13,
+      "prompt": "What does Eddie Yoon think cooking is akin to?",
+      "answer": "B",
+      "listen": "听 akin to 后面举哪项活动。后面的服装、购买、爱好，都可能只是用来解释比喻。",
+      "evidence": [
+        20
+      ],
+      "clip": [
+        199.5,
+        222.46
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Shopping.",
+          "zh": "购物",
+          "reason": "买衣服是人们不再自己缝衣后的选择。",
+          "tag": "混淆概念",
+          "refs": [
+            22
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Sewing.",
+          "zh": "缝纫",
+          "reason": "sewing 紧跟在表示「类似」的 akin to 后面。",
+          "tag": "原词复现",
+          "refs": [
+            20
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Entertaining oneself.",
+          "zh": "自娱",
+          "reason": "hobby 形容今天少数人缝衣的动机。",
+          "tag": "混淆概念",
+          "refs": [
+            22
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Fashion designing.",
+          "zh": "服装设计",
+          "reason": "录音谈的是动手缝制衣服，没谈设计服装。",
+          "tag": "无中生有",
+          "refs": []
+        }
+      ],
+      "promptZh": "埃迪·尹认为烹饪类似于什么？",
+      "marks": [
+        {
+          "index": 20,
+          "role": "answer",
+          "option": "B",
+          "quote": "cooking is akin to sewing",
+          "reason": "直接点明类比对象。"
+        },
+        {
+          "index": 22,
+          "role": "trap",
+          "option": "A",
+          "quote": "buy clothing",
+          "reason": "买衣服是今天大多数人的行为，不是 akin 的对象。"
+        },
+        {
+          "index": 22,
+          "role": "trap",
+          "option": "C",
+          "quote": "mainly as a hobby",
+          "reason": "爱好是少数人缝纫的动机，与烹饪类比无关。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问 Yoon 认为烹饪类似于什么。听到 Yoon asserts，马上跟住 cooking is akin to 后面的名词。原文是 sewing，对应选项 B。后面听到 buy clothing 和 hobby 都是解释缝纫现状，不是烹饪的类比对象。注意不要被这些词干扰。",
+          "refs": [
+            20,
+            22
+          ]
+        }
+      ],
+      "strategy": "定位 akin to，直接抓其后的名词。后面的服装相关表达只是类比展开，需区分。",
+      "pairs": [
+        {
+          "phrase": "cooking is akin to sewing",
+          "equivalent": "Sewing",
+          "note": "原文 akin to 后接 sewing，选项直接给出 sewing。",
+          "index": 20
+        }
+      ]
+    },
+    {
+      "number": 14,
+      "prompt": "What will Americans be able to do by making their own lunch?",
+      "answer": "B",
+      "listen": "听工作日午餐的两组价格，分别记在「买」和「自己带」下面。",
+      "evidence": [
+        28
+      ],
+      "clip": [
+        249.63,
+        267.68
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Satisfy their taste.",
+          "zh": "更合口味",
+          "reason": "这组午餐比较没有评价口味。",
+          "tag": "无中生有",
+          "refs": []
+        },
+        {
+          "key": "B",
+          "text": "Cut down expenses.",
+          "zh": "节省开支",
+          "reason": "同是午餐，自己做的平均金额更低。",
+          "tag": "归纳推理",
+          "refs": [
+            28,
+            29
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Eat more healthily.",
+          "zh": "吃得更健康",
+          "reason": "两组数字衡量价格，录音没比较营养。",
+          "tag": "无中生有",
+          "refs": []
+        },
+        {
+          "key": "D",
+          "text": "Cultivate new hobbies.",
+          "zh": "培养爱好",
+          "reason": "爱好出现在前面缝衣服的比喻里。",
+          "tag": "无关干扰",
+          "refs": [
+            22
+          ]
+        }
+      ],
+      "promptZh": "美国人自己带午餐能做什么？",
+      "marks": [
+        {
+          "index": 28,
+          "role": "answer",
+          "option": "B",
+          "quote": "will cost less",
+          "reason": "自己做午餐花费更少，对应节省开支。"
+        },
+        {
+          "index": 29,
+          "role": "support",
+          "option": "B",
+          "quote": "$6.30",
+          "reason": "具体金额对比显示更便宜。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问自己带午餐能做什么。听到 Take buying lunch on workdays for example，知道要举例。先听到买午餐平均 $10，再听到 Making your own lunch will cost less，最后具体数字 $6.30。两组价格对比，自己带明显更便宜，所以选 B Cut down expenses。A 和 C 涉及口味和健康，原文都没有比较。",
+          "refs": [
+            27,
+            28,
+            29
+          ]
+        }
+      ],
+      "strategy": "题干锁定 making their own lunch，定位到午餐对比。重点听两组价格和 less。",
+      "pairs": []
+    },
+    {
+      "number": 15,
+      "prompt": "What does the passage say signifies a host of challenges for America's grocery industry?",
+      "answer": "D",
+      "listen": "听谁面临困难，分清杂货行业的挑战来自什么变化、家庭财务又是谁的后果。",
+      "evidence": [
+        30
+      ],
+      "clip": [
+        260.95,
+        275.52
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "People's intense focus on convenience.",
+          "zh": "看重便利",
+          "reason": "便利解释了外出的吸引力，但行业挑战那句直接点出对下厨的厌倦。",
+          "tag": "无关干扰",
+          "refs": [
+            25
+          ]
+        },
+        {
+          "key": "B",
+          "text": "People's deteriorating family finances.",
+          "zh": "家庭经济变差",
+          "reason": "家庭财务是随后补充的另一项可能受影响的对象。",
+          "tag": "对象错误",
+          "refs": [
+            31
+          ]
+        },
+        {
+          "key": "C",
+          "text": "People's strong aversion to junk foods.",
+          "zh": "讨厌垃圾食品",
+          "reason": "人们厌倦的是下厨，没有点名垃圾食品。",
+          "tag": "无中生有",
+          "refs": []
+        },
+        {
+          "key": "D",
+          "text": "People's increasing dislike of cooking.",
+          "zh": "越来越不爱做饭",
+          "reason": "不愿花时间待在厨房，对应 increasingly dislike cooking。",
+          "tag": "同义改写",
+          "refs": [
+            30
+          ]
+        }
+      ],
+      "promptZh": "文章说什么预示着美国杂货行业面临一系列挑战？",
+      "marks": [
+        {
+          "index": 30,
+          "role": "answer",
+          "option": "D",
+          "quote": "growing aversion to spending time in the kitchen",
+          "reason": "直接对应越来越不爱做饭，是挑战的原因。"
+        },
+        {
+          "index": 25,
+          "role": "trap",
+          "option": "A",
+          "quote": "save in convenience",
+          "reason": "便利是消费者得到的，但并非挑战的原因。"
+        },
+        {
+          "index": 31,
+          "role": "trap",
+          "option": "B",
+          "quote": "impact family finances",
+          "reason": "家庭财务是另一个影响对象，不是杂货行业挑战的原因。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问什么预示着杂货行业面临挑战。听到最后部分，Americans' growing aversion to spending time in the kitchen 就是原因，aversion 表示厌恶，对应 D 的 dislike of cooking。紧接着听到 signifies a host of challenges for the grocery industry，确认选 D。后面 It's likely to detrimentally impact family finances 说的是对家庭财务的影响，不是行业挑战，B 的对象错误。",
+          "refs": [
+            30,
+            31
+          ]
+        }
+      ],
+      "strategy": "定位到结尾的 signifies，前面主语即原因。注意区分 grocery industry 和 family finances 两个不同对象。",
+      "pairs": [
+        {
+          "phrase": "growing aversion to spending time in the kitchen",
+          "equivalent": "People's increasing dislike of cooking",
+          "note": "原文 aversion to spending time in the kitchen 即不喜欢做饭，对应选项 increasing dislike of cooking。",
+          "index": 30
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "短文从美国人对外出就餐的态度说起，第二类把下馆子当日常的人正在变成多数，因为喜欢做饭的人在减少。接着引用 Eddie Yoon 的调查数据说明这一变化，并把烹饪比作缝纫，预测在家做饭的人会继续减少。后面用工作午餐买与带的价格对比，说明自己做饭更省钱。最后指出不愿下厨给杂货行业带来挑战，也可能影响家庭财务。注意听到 akin to 时抓住后面的 sewing，听到 aversion 时对应后面的 challenges。",
+      "refs": [
+        14,
+        15,
+        16,
+        18,
+        19,
+        20,
+        23,
+        27,
+        28,
+        29,
+        30,
+        31
+      ]
+    }
+  ]
+}

@@ -1,0 +1,806 @@
+{
+  "edition": "2025 年 12 月六级 · 第 2 套",
+  "sectionName": "Section C · Recording 3",
+  "titleEn": "Don't Let Regret Stop You",
+  "titleZh": "别让后悔困住自己",
+  "summary": "说话人劝听众不要沉溺于对过去决定的后悔。每个决定无论好坏都塑造了今天的自己，纠结过去没有意义，重点是利用教训继续前进。",
+  "structure": [
+    {
+      "label": "开篇立场",
+      "detail": "劝人不要为不理想的决定后悔",
+      "start": 41,
+      "end": 45
+    },
+    {
+      "label": "反思与塑造",
+      "detail": "假设过去没有意义，每个决定塑造今天的自己",
+      "start": 46,
+      "end": 50
+    },
+    {
+      "label": "不要纠结过去",
+      "detail": "改变过去无益，做自己并关注重要事情",
+      "start": 51,
+      "end": 56
+    },
+    {
+      "label": "教训与前进",
+      "detail": "人生有教训，无法判断对错，但只能前进",
+      "start": 57,
+      "end": 62
+    },
+    {
+      "label": "接受不完美",
+      "detail": "人人都会做错决定，重要的是利用教训",
+      "start": 63,
+      "end": 70
+    }
+  ],
+  "difficulty": "本文观点密集，多个否定和反问句容易听混。注意区分后悔的对象、决定的结果和教训的作用；转折词 however、but 后常是关键判断。",
+  "id": "cet6y202512-t2s3-q22-25",
+  "groupId": "cet6y202512-t2-p3-q16-25",
+  "section": "t2s3",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/2025-12-2.json",
+  "title": "Recording 3 · Questions 22–25",
+  "audio": "cet6y202512/audio/cet6y202512-t2-p3.mp3",
+  "passageAudio": {
+    "start": 470.26,
+    "end": 700.24
+  },
+  "sentences": [
+    {
+      "index": 41,
+      "start": 472.3,
+      "end": 474.44,
+      "text": "Let me be honest with you.",
+      "zh": "跟你说句实话。",
+      "phrase": "be honest with",
+      "meaning": "对……说实话",
+      "grammar": "Let me 引出祈使，表示说话人要直言。",
+      "listening": "听到 Let me be honest，准备听说话人的核心态度。"
+    },
+    {
+      "index": 42,
+      "start": 474.92,
+      "end": 478.92,
+      "text": "If you're living your life full of regrets, you're wasting your time.",
+      "zh": "如果你的人生满是后悔，那你就是在浪费时间。",
+      "phrase": "full of regrets",
+      "meaning": "充满悔恨",
+      "grammar": "If 条件句，主句 you're wasting 表达后果。",
+      "listening": "听到 If 和 full of regrets，等主句 wasting your time。"
+    },
+    {
+      "index": 43,
+      "start": 479.72,
+      "end": 484.34,
+      "text": "Why would you go through life regretting the very decisions that made you who you are today?",
+      "zh": "为什么要一边过日子，一边为那些成就了今天的你的决定而后悔呢？",
+      "phrase": "go through life",
+      "meaning": "度过人生",
+      "grammar": "Why would you 反问表示不该这样。the very decisions 强调正是那些决定，that 从句修饰 decisions。",
+      "listening": "听到 Why would you 和 regretting，确认这是反问。"
+    },
+    {
+      "index": 44,
+      "start": 484.82,
+      "end": 490.46,
+      "text": "There are plenty of unfavorable decisions we've made, but does that mean we should regret them?",
+      "zh": "我们做过很多不理想的决定，但这意味着我们应该后悔吗？",
+      "phrase": "plenty of",
+      "meaning": "大量，很多",
+      "grammar": "but 前承认事实，后以 does that mean 引出质疑。",
+      "listening": "听到 unfavorable decisions，接着等 does that mean we should regret。"
+    },
+    {
+      "index": 45,
+      "start": 490.9,
+      "end": 491.26,
+      "text": "No!",
+      "zh": "不！",
+      "phrase": "No",
+      "meaning": "不",
+      "grammar": "对上一句问句的直接否定回答。",
+      "listening": "听到 No，确认说话人反对后悔。"
+    },
+    {
+      "index": 46,
+      "start": 492.34,
+      "end": 497.34,
+      "text": "I've had many moments where I sit and think about all the things I wish I could have done differently.",
+      "zh": "我也有很多次坐在那里，回想所有我希望当初能做得不一样的事。",
+      "phrase": "wish I could have done",
+      "meaning": "希望当初能做",
+      "grammar": "where 引导定语从句修饰 moments。wish 后接 could have done 表示对过去的虚拟愿望。",
+      "listening": "听到 I've had many moments，再听 wish I could have done，知道这是对过去的假设。"
+    },
+    {
+      "index": 47,
+      "start": 498.06,
+      "end": 503.42,
+      "text": "However, just because things could be different, it doesn't necessarily mean they would be better.",
+      "zh": "然而，事情本可以不同，并不一定意味着结果会更好。",
+      "phrase": "doesn't necessarily mean",
+      "meaning": "并不一定意味着",
+      "grammar": "just because 引导让步，主句 doesn't necessarily mean 否定必然性。",
+      "listening": "听到 However 后抓 doesn't necessarily mean better，分清可能与更好。"
+    },
+    {
+      "index": 48,
+      "start": 504.4,
+      "end": 510.36,
+      "text": "You don't have to continually be thinking of all your past decisions and whether or not you made the right one.",
+      "zh": "你不必总是不停地回想过去所有的决定，也不必总想着自己当初选得对不对。",
+      "phrase": "continually be thinking of",
+      "meaning": "不断回想",
+      "grammar": "don't have to 表示不必，and 连接两个 thinking 的内容：past decisions 和 whether 从句。",
+      "listening": "听到 don't have to，后面 continually be thinking 与 right one 一起听。"
+    },
+    {
+      "index": 49,
+      "start": 511.02,
+      "end": 515.68,
+      "text": "You can't go back and change anything, so what's the point in worrying about it?",
+      "zh": "你无法回到过去改变任何事，那担心又有什么意义呢？",
+      "phrase": "what's the point in",
+      "meaning": "……有什么意义",
+      "grammar": "so 引出结果。前句 cant go back，后句反问 worry 无意义。",
+      "listening": "听到 can't go back，接着 so what's the point 表示无需担心。"
+    },
+    {
+      "index": 50,
+      "start": 516.44,
+      "end": 522.46,
+      "text": "Every single decision you've ever made, positive or negative, has made you the person you are today.",
+      "zh": "你曾经做过的每一个决定，无论好坏，都造就了今天的你。",
+      "phrase": "positive or negative",
+      "meaning": "无论好坏",
+      "grammar": "主语是 Every single decision，positive or negative 作插入补充，谓语 has made 说明结果。",
+      "listening": "听到 Every single decision，继续等 has made you 后面的结果。"
+    },
+    {
+      "index": 51,
+      "start": 523.26,
+      "end": 528.0,
+      "text": "We want to go back and change parts of our past, but what would be the benefit of that?",
+      "zh": "我们想回到过去改变部分经历，但那会有什么好处呢？",
+      "phrase": "what would be the benefit",
+      "meaning": "会有什么好处",
+      "grammar": "but 转折，前句说想改变过去，后句用 what would be 反问好处。",
+      "listening": "听到 want to go back，接着 but what would be the benefit 表示质疑。"
+    },
+    {
+      "index": 52,
+      "start": 528.6,
+      "end": 532.26,
+      "text": "We would have lost the valuable knowledge from the lessons we learned.",
+      "zh": "我们会失去从已经学到的教训中获得的宝贵认识。",
+      "phrase": "valuable knowledge",
+      "meaning": "宝贵的认识",
+      "grammar": "would have lost 是虚拟结果，对上一问的假设回答。from the lessons 后接定语从句 we learned。",
+      "listening": "听到 would have lost，再听 valuable knowledge from the lessons。"
+    },
+    {
+      "index": 53,
+      "start": 533.36,
+      "end": 538.38,
+      "text": "There are reasons you make the choices you do, and that tells us about who you are.",
+      "zh": "你做出这些选择有其原因，而这些原因也说明了你是什么样的人。",
+      "phrase": "tells us about",
+      "meaning": "说明，揭示",
+      "grammar": "there are reasons 后省略 why，you make the choices you do 修饰 reasons。and 后 that 指代 reasons。",
+      "listening": "听到 reasons，再听 tells us about who you are。"
+    },
+    {
+      "index": 54,
+      "start": 538.38,
+      "end": 543.2,
+      "text": "So when it comes to any decision in life, be unapologetically yourself.",
+      "zh": "所以，面对人生中任何决定，都要毫无歉意地做自己。",
+      "phrase": "when it comes to",
+      "meaning": "当谈到，面对",
+      "grammar": "when it comes to 引出话题，主句 be yourself 是祈使，unapologetically 修饰方式。",
+      "listening": "听到 when it comes to any decision，等 be unapologetically yourself。"
+    },
+    {
+      "index": 55,
+      "start": 543.98,
+      "end": 547.1,
+      "text": "Because at the end of the day, it was you who made that decision.",
+      "zh": "因为说到底，做出那个决定的人是你自己。",
+      "phrase": "at the end of the day",
+      "meaning": "说到底，最终",
+      "grammar": "it was you who 是强调句，突出做决定的人。",
+      "listening": "听到 at the end of the day 和 it was you，确认强调做决定的主体。"
+    },
+    {
+      "index": 56,
+      "start": 548.56,
+      "end": 555.12,
+      "text": "With less time spent focused on regrets, you'll finally have time to focus on the more essential things in life.",
+      "zh": "花在后悔上的时间少了，你终于能腾出时间关注生活中更重要的事。",
+      "phrase": "focused on",
+      "meaning": "专注于",
+      "grammar": "With 复合结构作条件，主句 you'll finally have time 表结果。",
+      "listening": "听到 With less time 和 regrets，等主句 focus on more essential things。"
+    },
+    {
+      "index": 57,
+      "start": 556.16,
+      "end": 560.9,
+      "text": "In any situation, you grow more as a person with every decision you make.",
+      "zh": "在任何情况下，你每做一个决定，都会让自己成长更多。",
+      "phrase": "grow more as a person",
+      "meaning": "作为一个人成长更多",
+      "grammar": "with every decision 表示随着每一个决定，主句 grow 是核心结果。",
+      "listening": "听到 In any situation 后再抓 grow more as a person。"
+    },
+    {
+      "index": 58,
+      "start": 561.72,
+      "end": 566.92,
+      "text": "Life is full of lessons to learn, so we can't let regret stop us from moving forward.",
+      "zh": "生活中有许多教训要学，所以我们不能任由后悔阻止我们前进。",
+      "phrase": "is full of",
+      "meaning": "充满",
+      "grammar": "so 连接因果。stop us from moving forward 是阻止我们前进。",
+      "listening": "听到 Life is full of 后等 lessons to learn。"
+    },
+    {
+      "index": 59,
+      "start": 568.38,
+      "end": 576.02,
+      "text": "We don't know if we've made the right or wrong choice until after it's already been made, so it can be easy to start regretting your decision.",
+      "zh": "我们要到选择已经做出之后，才知道自己做对还是做错，所以很容易开始后悔自己的决定。",
+      "phrase": "right or wrong",
+      "meaning": "对或错",
+      "grammar": "not ... until 表示直到……才。so 引出容易后悔的结果。",
+      "listening": "听到 don't know 与 until after，注意后悔是容易发生的结果。"
+    },
+    {
+      "index": 60,
+      "start": 577.3,
+      "end": 581.78,
+      "text": "But if the decision has already been made, what's the purpose of dwelling on it?",
+      "zh": "但如果决定已经做出，老想着它又有什么意义呢？",
+      "phrase": "dwelling on",
+      "meaning": "老是想着，纠结于",
+      "grammar": "if 条件句，主句 what's the purpose 反问无意义。",
+      "listening": "听到 But 和 already been made，接着 what's the purpose 表质疑。"
+    },
+    {
+      "index": 61,
+      "start": 582.34,
+      "end": 583.3,
+      "text": "There isn't one.",
+      "zh": "没有意义。",
+      "phrase": "There isn't one",
+      "meaning": "没有（这样的意义）",
+      "grammar": "one 指代上一句的 purpose，省略回答。",
+      "listening": "听到 There isn't，确认对上一问的否定回答。"
+    },
+    {
+      "index": 62,
+      "start": 584.0,
+      "end": 585.8,
+      "text": "All you can do is move forward.",
+      "zh": "你唯一能做的就是向前走。",
+      "phrase": "All you can do is",
+      "meaning": "你唯一能做的就是",
+      "grammar": "All you can do 为主语，is 后接不带 to 的不定式 move forward。",
+      "listening": "听到 All you can do，等 move forward。"
+    },
+    {
+      "index": 63,
+      "start": 586.52,
+      "end": 589.96,
+      "text": "You can't let yourself sit there and worry about every past choice.",
+      "zh": "你不能让自己坐在那里，为每一个过去的选择担忧。",
+      "phrase": "let yourself",
+      "meaning": "让自己",
+      "grammar": "can't let 后接 yourself sit and worry，表示不应陷入。",
+      "listening": "听到 can't let yourself，再听 worry about every past choice。"
+    },
+    {
+      "index": 64,
+      "start": 590.42,
+      "end": 591.6,
+      "text": "We aren't all perfect.",
+      "zh": "我们并不都完美。",
+      "phrase": "aren't all perfect",
+      "meaning": "并非都完美",
+      "grammar": "all 与否定连用表示部分否定：并非人人都完美。",
+      "listening": "听到 We aren't all perfect，注意不是完全不完美。"
+    },
+    {
+      "index": 65,
+      "start": 593.2,
+      "end": 600.18,
+      "text": "Whenever you make a decision, there will always be a possibility for regret later, but that's how life is supposed to be.",
+      "zh": "每当你做决定时，以后总有可能后悔，但生活本来就是这样。",
+      "phrase": "be supposed to be",
+      "meaning": "本来就应该",
+      "grammar": "Whenever 引导让步时间。there will always be 表示可能性，but 转折说明这是常态。",
+      "listening": "听到 there will always be a possibility，接着 but that's how life is supposed to be。"
+    },
+    {
+      "index": 66,
+      "start": 600.8,
+      "end": 607.84,
+      "text": "You will make poor decisions in life — we all do — but it's what you do with the lessons learned that matters.",
+      "zh": "人生中你会做错决定——我们都会——但重要的是你如何利用从中学到的教训。",
+      "phrase": "what you do with",
+      "meaning": "你如何对待",
+      "grammar": "破折号内 we all do 补充。but 后是强调句 it's what ... that matters。",
+      "listening": "听到 poor decisions 后，抓住 but 后的 what you do with 和 matters。"
+    },
+    {
+      "index": 67,
+      "start": 608.86,
+      "end": 610.94,
+      "text": "Think about every decision you've ever made.",
+      "zh": "想想你曾经做过的每一个决定。",
+      "phrase": "Think about",
+      "meaning": "想一想",
+      "grammar": "祈使句，you've ever made 修饰 every decision。",
+      "listening": "听到 Think about every decision，准备进入一连串自问。"
+    },
+    {
+      "index": 68,
+      "start": 611.44,
+      "end": 612.48,
+      "text": "Were they always the best?",
+      "zh": "它们总是最好的吗？",
+      "phrase": "the best",
+      "meaning": "最好的",
+      "grammar": "Were 开头一般疑问，they 指前面的 every decision。",
+      "listening": "听到 Were they always the best，确认这是设问。"
+    },
+    {
+      "index": 69,
+      "start": 612.98,
+      "end": 613.66,
+      "text": "Of course not.",
+      "zh": "当然不是。",
+      "phrase": "Of course not",
+      "meaning": "当然不是",
+      "grammar": "否定回答。",
+      "listening": "听到 Of course not，确认并非所有决定都最佳。"
+    },
+    {
+      "index": 70,
+      "start": 614.22,
+      "end": 616.76,
+      "text": "But look at how far you've come since then.",
+      "zh": "但看看从那以后你已经走了多远。",
+      "phrase": "how far you've come",
+      "meaning": "你已经走了多远",
+      "grammar": "but 转折，look at 后接 how far 感叹从句。",
+      "listening": "听到 But look at，再听 how far you've come since then。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 22,
+      "prompt": "What should we do with the unfavorable decisions we've made?",
+      "answer": "C",
+      "listen": "开头既有虚拟的反问也有直接回答。听到 regret 后，等说话人表明是否赞成后悔。",
+      "evidence": [
+        45
+      ],
+      "clip": [
+        472.23,
+        491.28
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Regret having wasted much time in making them.",
+          "zh": "后悔在决定上浪费了很多时间。",
+          "reason": "浪费时间的是后悔本身，讲者没有要求懊悔当初花太多时间决定。",
+          "tag": "因果颠倒",
+          "refs": [
+            42
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Think how different we could have made them.",
+          "zh": "想我们当初本可以做得怎样不同。",
+          "reason": "想过去还有什么选法是说话人自己也做过的事，接着便提醒没有必要反复想。",
+          "tag": "部分信息失真",
+          "refs": [
+            46,
+            48
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Keep ourselves from regretting them.",
+          "zh": "不让自己为它们后悔。",
+          "reason": "讲者明确反对为不理想的决定而后悔。",
+          "tag": "原文概括",
+          "refs": [
+            44,
+            45
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Live with them for the time being.",
+          "zh": "暂时接受它们。",
+          "reason": "结尾说要从教训中前进，没有“暂时”这一时间限定。",
+          "tag": "无中生有",
+          "refs": [
+            62
+          ]
+        }
+      ],
+      "promptZh": "我们该如何对待自己做过的那些不理想决定？",
+      "marks": [
+        {
+          "index": 42,
+          "role": "trap",
+          "option": "A",
+          "quote": "wasting your time",
+          "reason": "这里说后悔这件事浪费时间，不是说当初做决定浪费时间。"
+        },
+        {
+          "index": 44,
+          "role": "support",
+          "option": "C",
+          "quote": "should regret them",
+          "reason": "设问引出是否应该后悔，为紧随其后的否定回答作铺垫。"
+        },
+        {
+          "index": 45,
+          "role": "answer",
+          "option": "C",
+          "quote": "No",
+          "reason": "直接否定后悔，对应不让自己后悔。"
+        },
+        {
+          "index": 46,
+          "role": "trap",
+          "option": "B",
+          "quote": "things I wish I could have done differently",
+          "reason": "说话人承认曾有过这种念头，但随后提醒不必反复想。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问对不理想决定该怎么做。开头承认 unfavorable decisions 后，听到 does that mean we should regret them? 这是设问。紧接着 No 直接否定，说明不该为它们后悔，所以选 C。听到 wasting time 不要选 A，那是在说后悔本身浪费时间；听到 think about all the things 也不要选 B，说话人随后就提醒不必反复想。",
+          "refs": [
+            42,
+            44,
+            45,
+            46,
+            48
+          ]
+        }
+      ],
+      "strategy": "题干问如何对待不利决定。先听到 unfavorable decisions 和 should regret them 的疑问，随后的 No 是直接否定，把后悔排除。A 的时间说的是一味后悔会浪费时间，不是当初做决定浪费时间；B 的回想是说话人承认有过的念头，但他接着提醒不必反复想。",
+      "pairs": []
+    },
+    {
+      "number": 23,
+      "prompt": "What does the speaker say about every single decision we've ever made?",
+      "answer": "A",
+      "listen": "抓住 every single decision 后面的结果，分清决定带来的改变与用来做决定的知识。",
+      "evidence": [
+        50
+      ],
+      "clip": [
+        510.95,
+        522.48
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "It has made us the person we are now.",
+          "zh": "塑造今天的我们",
+          "reason": "说话人直说无论好坏，每个决定都塑造了今天的自己。",
+          "tag": "原文概括",
+          "refs": [
+            50
+          ]
+        },
+        {
+          "key": "B",
+          "text": "It has been made with a lot of thinking.",
+          "zh": "是深思熟虑的结果",
+          "reason": "录音承认有糟糕的决定，没有说每一次都深思熟虑。",
+          "tag": "过度推断",
+          "refs": [
+            66
+          ]
+        },
+        {
+          "key": "C",
+          "text": "It stems from our valuable knowledge.",
+          "zh": "源于宝贵知识",
+          "reason": "知识是做出决定之后从教训中获得的，C 把先后调换了。",
+          "tag": "因果颠倒",
+          "refs": [
+            52
+          ]
+        },
+        {
+          "key": "D",
+          "text": "It benefits us greatly one way or another.",
+          "zh": "无论怎样都很有益",
+          "reason": "不能把“塑造了你”直接等同于“每次都给你很大好处”。",
+          "tag": "过度推断",
+          "refs": [
+            50
+          ]
+        }
+      ],
+      "promptZh": "说话人对我们做过的每一个决定有什么看法？",
+      "marks": [
+        {
+          "index": 50,
+          "role": "answer",
+          "option": "A",
+          "quote": "has made you the person you are today",
+          "reason": "直接说明决定的结果：成就今天的自己。"
+        },
+        {
+          "index": 50,
+          "role": "trap",
+          "option": "D",
+          "quote": "positive or negative",
+          "reason": "只是说决定有好有坏，不等于每个决定都带来巨大好处。"
+        },
+        {
+          "index": 52,
+          "role": "trap",
+          "option": "C",
+          "quote": "valuable knowledge from the lessons we learned",
+          "reason": "宝贵知识来自教训，发生在决定之后，不是决定的来源。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问每一个决定带来了什么。听到 Every single decision you've ever made 后，抓住 positive or negative 和 has made you the person you are today，便能把“无论好坏、都塑造今天的你”和 A 对应。C 听到 valuable knowledge 时要注意，那是改变过去会失去的教训，不是在说决定来自知识。D 的 benefits 也不能从塑造今天直接推出。",
+          "refs": [
+            50,
+            52,
+            66
+          ]
+        }
+      ],
+      "strategy": "题干直接问 every single decision 的结果。听到这个短语后跟住 has made you the person you are today，对应 A。B 把决定说成深思熟虑，但文中有 poor decisions 表明并非每个都经过充分思考；C 的 valuable knowledge 来自教训，是决定之后获得，不是决定来源；D 的 greatly benefits 把塑造今日理解为都有很大好处，超出原文。",
+      "pairs": [
+        {
+          "index": 50,
+          "phrase": "Every single decision you've ever made",
+          "equivalent": "every single decision we've ever made",
+          "note": "题干复现决定范围，说话对象由 you 转为 we，指代一致。"
+        },
+        {
+          "index": 50,
+          "phrase": "has made you the person you are today",
+          "equivalent": "has made us the person we are now",
+          "note": "结果一致，主语由 you 变为 us，today 与 now 同义。"
+        }
+      ]
+    },
+    {
+      "number": 24,
+      "prompt": "What is life full of according to the speaker?",
+      "answer": "D",
+      "listen": "四项都可能是人生感悟。等讲话人说出 life is full of 后真正接的名词。",
+      "evidence": [
+        58
+      ],
+      "clip": [
+        556.09,
+        566.94
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Challenging things to do.",
+          "zh": "充满挑战",
+          "reason": "没有说人生充满挑战。",
+          "tag": "原文未提",
+          "refs": []
+        },
+        {
+          "key": "B",
+          "text": "Beautiful things to share.",
+          "zh": "有美好事物可分享",
+          "reason": "没有说人生充满可分享的美好事物。",
+          "tag": "原文未提",
+          "refs": []
+        },
+        {
+          "key": "C",
+          "text": "Choices to make.",
+          "zh": "有很多选择要做",
+          "reason": "全段频繁提 decisions，但这句概括的宾语是 lessons。",
+          "tag": "原词干扰",
+          "refs": [
+            59
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Lessons to learn.",
+          "zh": "有很多教训要学",
+          "reason": "lessons to learn 直接点明人生有许多教训可学。",
+          "tag": "原词复现",
+          "refs": [
+            58
+          ]
+        }
+      ],
+      "promptZh": "根据说话人所说，人生充满了什么？",
+      "marks": [
+        {
+          "index": 58,
+          "role": "answer",
+          "option": "D",
+          "quote": "lessons to learn",
+          "reason": "Life is full of 的宾语就是可学的教训。"
+        },
+        {
+          "index": 59,
+          "role": "trap",
+          "option": "C",
+          "quote": "right or wrong choice",
+          "reason": "虽然提到选择，但题干问的是 life is full of 的内容。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问说话人说生活充满什么。听到 Life is full of 时，马上接着听后面的名词短语。原文给出 lessons to learn，因此选 D。C 的 choices 很容易因为全文反复谈决定而误选，但这一句填进 of 后面的是 lessons，不是 choices。A 和 B 在录音中没有对应信息。",
+          "refs": [
+            58,
+            59
+          ]
+        }
+      ],
+      "strategy": "题干问人生充满什么。听到 Life is full of 后直接跟 lessons to learn，即为答案。文中 choices、decisions 多次出现，但没有说人生充满选择。A、B 的挑战和美好事物原文未提。",
+      "pairs": [
+        {
+          "index": 58,
+          "phrase": "Life is full of",
+          "equivalent": "life full of",
+          "note": "题干复现提问对象，省略 is 不影响定位。"
+        },
+        {
+          "index": 58,
+          "phrase": "lessons to learn",
+          "equivalent": "Lessons to learn",
+          "note": "答案名词短语原词复现，仅首字母大小写不同。"
+        }
+      ]
+    },
+    {
+      "number": 25,
+      "prompt": "What is said to be of real importance when we make poor decisions in life?",
+      "answer": "B",
+      "listen": "结尾先承认谁都可能做错，再用 matters 给出重点。留意这两个信息各自的作用。",
+      "evidence": [
+        66
+      ],
+      "clip": [
+        593.13,
+        607.86
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Foreseeing the possibility for regret later.",
+          "zh": "预见可能后悔",
+          "reason": "说后悔有可能发生，没有提出提前预测它是最重要的。",
+          "tag": "主次混淆",
+          "refs": [
+            65
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Making proper use of the lessons learned.",
+          "zh": "从教训中吸取经验",
+          "reason": "原声把“怎么利用学到的教训”放在 matters 的强调位置。",
+          "tag": "原文概括",
+          "refs": [
+            66
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Perfecting the decision-making strategies.",
+          "zh": "完善决策策略",
+          "reason": "录音没有给出完善决策策略的方法。",
+          "tag": "原文未提",
+          "refs": []
+        },
+        {
+          "key": "D",
+          "text": "Seeing them as obstacles to moving forward.",
+          "zh": "当作前进障碍",
+          "reason": "讲者劝人向前走，别让后悔拦路，没说应将坏决定视作障碍。",
+          "tag": "主体偷换",
+          "refs": [
+            58
+          ]
+        }
+      ],
+      "promptZh": "当我们人生中做出糟糕决定时，什么据说是真正重要的？",
+      "marks": [
+        {
+          "index": 66,
+          "role": "answer",
+          "option": "B",
+          "quote": "what you do with the lessons learned that matters",
+          "reason": "强调真正重要的是如何利用学到的教训。"
+        },
+        {
+          "index": 66,
+          "role": "trap",
+          "option": "C",
+          "quote": "poor decisions",
+          "reason": "这里只是承认会有糟糕决定，没有提完善决策策略。"
+        },
+        {
+          "index": 65,
+          "role": "trap",
+          "option": "A",
+          "quote": "possibility for regret later",
+          "reason": "后悔可能发生是常态，不是需要提前预见的最重要内容。"
+        },
+        {
+          "index": 58,
+          "role": "trap",
+          "option": "D",
+          "quote": "stop us from moving forward",
+          "reason": "阻止前进的是后悔，不是坏决定本身。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问做错决定时什么才重要。听到 You will make poor decisions 先不要急着选 C 或 D。破折号后 we all do 承认普遍性，接着 but 引出真正重点：what you do with the lessons learned that matters。这里的 lessons learned 和 matters 直接支持 B。A 的 possibility 是上一句解释后悔可能出现，不是说话人强调的最重要内容。",
+          "refs": [
+            58,
+            65,
+            66
+          ]
+        }
+      ],
+      "strategy": "题干问做错决定时什么才是真正重要。结尾先听到 poor decisions 和 we all do，接着 but 转折后听到 what you do with the lessons learned 和 matters，强调运用教训的重要性。A 的 possibility for regret 在上一句只是说明后悔可能发生；D 把阻止前进的主体从后悔换成了坏决定。",
+      "pairs": [
+        {
+          "index": 66,
+          "phrase": "lessons learned",
+          "equivalent": "lessons learned",
+          "note": "教训这一核心名词原词复现。"
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "这篇讲座围绕后悔与决定展开。说话人先提出不要为过去的不理想决定后悔，因为改变不了，而且每个决定都塑造了今天的自己。中间解释后悔没有意义：即使过去不同也不一定更好，还会失去从教训中获得的知识。最后劝大家接受不完美，把注意力放在如何利用教训继续前进，而不是纠结无法改变的过去。",
+      "refs": [
+        44,
+        45,
+        47,
+        50,
+        52,
+        56,
+        58,
+        62,
+        66
+      ]
+    }
+  ]
+}

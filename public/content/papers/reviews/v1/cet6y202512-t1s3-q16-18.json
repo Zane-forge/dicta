@@ -1,0 +1,615 @@
+{
+  "edition": "2025 年 12 月六级 · 第 1 套",
+  "sectionName": "Section C · Recording 1",
+  "titleEn": "Why Bags Go Missing and How to Prevent It",
+  "titleZh": "行李丢失的原因与预防",
+  "summary": "这篇讲座先给出全球托运行李丢失的数据，指出头号原因是行李没有身份标签。接着说明行李中转的时间安排至关重要，即使先进自动化系统也可能导致标签被扯掉。报失后，行李会经历检查、追踪、库存和 90 天等待，最终可能被捐赠或拍卖。演讲者最后建议旅客不要托运贵重物品，并在行李上写明姓名和电话。",
+  "structure": [
+    {
+      "label": "丢失数据与首要原因",
+      "detail": "全球行李丢失统计及头号原因",
+      "start": 0,
+      "end": 2
+    },
+    {
+      "label": "中转环节与自动化系统",
+      "detail": "行李转运的时间挑战及先进系统仍可能出现的标签问题",
+      "start": 3,
+      "end": 8
+    },
+    {
+      "label": "行李丢失后的处理流程",
+      "detail": "报失、追踪、库存到最终处置的完整路径",
+      "start": 9,
+      "end": 17
+    },
+    {
+      "label": "给旅客的建议",
+      "detail": "托运前避免贵重物品并标明联系方式",
+      "start": 18,
+      "end": 19
+    }
+  ],
+  "difficulty": "数字和原因并列容易混淆，需抓住 number-one reason 和 Even so 等转折词。长句中的技术词汇如 automated systems、conveyor belt 是听辨难点，结尾两条建议要分清旅客该做和不该做的事。",
+  "id": "cet6y202512-t1s3-q16-18",
+  "groupId": "cet6y202512-t1-p3-q16-25",
+  "section": "t1s3",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/2025-12-1.json",
+  "title": "Recording 1 · Questions 16–18",
+  "audio": "cet6y202512/audio/cet6y202512-t1-p3.mp3",
+  "passageAudio": {
+    "start": 0,
+    "end": 219.59
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "start": 2.36,
+      "end": 15.3,
+      "text": "Every year, of the more than 2.5 billion bags checked onto flights worldwide, 26 million go missing — and of that 26 million, 1 million never make it back to their original owner.",
+      "zh": "每年，全球托运上飞机的超过 25 亿件行李中，有 2600 万件丢失；而这 2600 万件里，有 100 万件再也回不到原主人手中。",
+      "phrase": "go missing",
+      "meaning": "丢失，失踪",
+      "grammar": "句子用 of 引导范围，破折号后的 and 补充更小范围的数据。两个数字分别是 26 million 和 1 million，注意区别。",
+      "listening": "先听到 2.5 billion 是总体，接着 26 million go missing，再听 and of that 26 million 后面的 1 million never make it back。"
+    },
+    {
+      "index": 1,
+      "start": 16.22,
+      "end": 24.06,
+      "text": "Bad weather and flight delays, miscoded destination tags and some people simply forgetting to pick up one of their bags are a few of the reasons.",
+      "zh": "恶劣天气和航班延误、目的地标签编码错误，以及有些人干脆忘记取走其中一件行李，是其中的几个原因。",
+      "phrase": "miscoded destination tags",
+      "meaning": "编码错误的目的地标签",
+      "grammar": "主语是三个并列短语，谓语 are。forgetting 是动名词，someone forgetting... 是一个动名词短语作原因之一。",
+      "listening": "听列举的 a few of the reasons，注意三个并列项，最后落到 are a few of the reasons。"
+    },
+    {
+      "index": 2,
+      "start": 24.62,
+      "end": 32.3,
+      "text": "But the number-one reason a bag ends up lost is that it has no ID tag, and airlines don't know to whom it belongs.",
+      "zh": "但行李最终丢失的头号原因是它没有身份标签，航空公司不知道它属于谁。",
+      "phrase": "number-one reason",
+      "meaning": "头号原因，首要原因",
+      "grammar": "But 转折，the number-one reason 后跟表语从句，从句中 and 连接两个并列谓宾结构。to whom it belongs 是 whom 引导的宾语从句，正常语序是 it belongs to whom。",
+      "listening": "先听到 But 转折，跟住 number-one reason。听完 is that 后抓 no ID tag 和 don't know to whom it belongs。"
+    },
+    {
+      "index": 3,
+      "start": 33.42,
+      "end": 39.92,
+      "text": "Transferring baggage from check-in to departure gates to arrival gates to baggage claim is a delicate piece of timing.",
+      "zh": "把行李从值机处转运到登机口、再到到达口、再到行李认领处，需要精细的时间配合。",
+      "phrase": "a delicate piece of timing",
+      "meaning": "对时间要求非常精细的一件事",
+      "grammar": "主语是动名词短语 Transferring baggage from...to...to...to...，谓语是 is。delicate piece of timing 比喻时间安排很微妙。",
+      "listening": "先听 Transferring baggage 后的一串地点转移，最后抓住 is a delicate piece of timing。"
+    },
+    {
+      "index": 4,
+      "start": 40.5,
+      "end": 44.8,
+      "text": "If the system moves too slowly, the bags won't make connecting flights.",
+      "zh": "如果系统运行太慢，行李就赶不上转机航班。",
+      "phrase": "make connecting flights",
+      "meaning": "赶上转机航班",
+      "grammar": "if 条件句，the system moves too slowly 是条件，结果 the bags won't make connecting flights。",
+      "listening": "听到 If the system moves too slowly，留意主句 the bags won't make connecting flights。"
+    },
+    {
+      "index": 5,
+      "start": 45.46,
+      "end": 50.7,
+      "text": "If it's too fast, the bags may make the connection but the passengers might miss the flight.",
+      "zh": "如果太快，行李可能赶上了转机，但乘客也许会错过航班。",
+      "phrase": "make the connection",
+      "meaning": "成功衔接转机",
+      "grammar": "对比结构：but 前后是 bags 和 passengers 两个不同主语。may 和 might 表示可能，不绝对。",
+      "listening": "听到 If it's too fast，分清后面 the bags 和 the passengers 两个主语，以及 may make 和 might miss 两个结果。"
+    },
+    {
+      "index": 6,
+      "start": 51.5,
+      "end": 56.34,
+      "text": "Each airport has its own way of allotting how much time a bag needs to move in transit.",
+      "zh": "每个机场都有自己分配行李中转所需时间的方式。",
+      "phrase": "allotting",
+      "meaning": "分配，规定",
+      "grammar": "has its own way of 后接动名词 allotting，how much time 引导宾语从句作 allotting 的宾语。",
+      "listening": "听到 Each airport，留意 has its own way of allotting 后面的时间安排。"
+    },
+    {
+      "index": 7,
+      "start": 57.56,
+      "end": 71.98,
+      "text": "Some airports have sophisticated automated systems, including scanners that read baggage labels, destination-coded vehicles that load and unload the bags without stopping, and sorting machines that route baggage to the appropriate gate.",
+      "zh": "一些机场拥有先进的自动化系统，包括读取行李标签的扫描仪、不停车装卸行李的目的地编码车辆，以及将行李送往相应登机口的分拣机。",
+      "phrase": "sophisticated automated systems",
+      "meaning": "复杂精密的自动化系统",
+      "grammar": "主句 Some airports have sophisticated automated systems，including 后跟三个并列的 that 定语从句修饰 scanners、vehicles、sorting machines。",
+      "listening": "先抓住 sophisticated automated systems，然后听 including 后的三种设备，注意 read baggage labels、load and unload 和 route...to 分别对应不同机器。"
+    },
+    {
+      "index": 8,
+      "start": 72.94,
+      "end": 82.06,
+      "text": "Even so, all that technology may not save your baggage tag from being torn off on the conveyor belt, making you the owner of a bag with no name.",
+      "zh": "即便如此，所有这些技术也可能无法防止你的行李标签在传送带上被扯掉，让你成为无主行李的主人。",
+      "phrase": "being torn off",
+      "meaning": "被扯掉",
+      "grammar": "Even so 转折，may not save...from 表示无法避免。making you the owner... 是现在分词作结果状语。",
+      "listening": "听到 Even so，留意后面 may not save...from 的否定，抓到 being torn off on the conveyor belt 这个动作。"
+    },
+    {
+      "index": 9,
+      "start": 83.48,
+      "end": 89.18,
+      "text": "Once a bag goes missing and the passenger files a claim, the bag is declared \"mishandled\" by the carrier.",
+      "zh": "一旦行李丢失，乘客提出索赔，承运人就会把行李宣布为“处理不当”。",
+      "phrase": "files a claim",
+      "meaning": "提出索赔",
+      "grammar": "Once 引导的条件状语从句，主语是 a bag 和 the passenger，主句 the bag is declared \"mishandled\" 是被动语态。",
+      "listening": "听到 Once a bag goes missing，接着 and 连接 passenger files a claim，最后是 declared \"mishandled\"。"
+    },
+    {
+      "index": 10,
+      "start": 90.1,
+      "end": 94.98,
+      "text": "Mishandled refers to bags that have been delayed, lost, stolen or damaged.",
+      "zh": "“处理不当”指被延误、丢失、被盗或损坏的行李。",
+      "phrase": "refers to",
+      "meaning": "指的是",
+      "grammar": "Mishandled 是术语，refers to 解释其含义，that 引导定语从句修饰 bags，从句中四个过去分词并列。",
+      "listening": "听完 Mishandled refers to bags that have been 后，抓 delayed, lost, stolen or damaged 四个状态。"
+    },
+    {
+      "index": 11,
+      "start": 95.98,
+      "end": 101.72,
+      "text": "Most delayed bags are only one flight behind their owners and can be delivered within 24 hours.",
+      "zh": "大多数延误的行李只比主人晚一个航班，并且能在 24 小时内送达。",
+      "phrase": "one flight behind",
+      "meaning": "晚一个航班",
+      "grammar": "most delayed bags 是主语，are only one flight behind... 和 can be delivered... 并列谓语。",
+      "listening": "听到 Most delayed bags，注意 only one flight behind 和 24 hours 两个关键信息。"
+    },
+    {
+      "index": 12,
+      "start": 102.48,
+      "end": 107.78,
+      "text": "The other bags are examined by airline employees for clues to their ownership and destination.",
+      "zh": "其他行李由航空公司员工检查，寻找其主人和目的地的线索。",
+      "phrase": "examined for clues",
+      "meaning": "为了寻找线索而检查",
+      "grammar": "被动语态 are examined，by airline employees 是动作发出者，for clues 表目的。",
+      "listening": "听到 The other bags，留意 are examined by 后面的 airline employees，以及 for clues 的目的。"
+    },
+    {
+      "index": 13,
+      "start": 108.52,
+      "end": 113.58,
+      "text": "If the mystery is solved, those bags are returned to their owners within four or five days.",
+      "zh": "如果谜团解开，这些行李会在四五天内归还给主人。",
+      "phrase": "the mystery is solved",
+      "meaning": "谜团解开，问题得到解决",
+      "grammar": "If 条件句，主句 those bags are returned 是被动。within four or five days 是时间。",
+      "listening": "抓住 If the mystery is solved，然后听 returned to their owners 和 within four or five days。"
+    },
+    {
+      "index": 14,
+      "start": 115.14,
+      "end": 125.56,
+      "text": "Bags with no destination code or identification tag are shipped to a central warehouse, and undergo a comprehensive baggage tracing process over the next 90 days.",
+      "zh": "没有目的地代码或身份标签的行李被运到中央仓库，并在接下来 90 天内接受全面的行李追踪程序。",
+      "phrase": "undergo a comprehensive baggage tracing process",
+      "meaning": "接受全面行李追踪程序",
+      "grammar": "主语 Bags with... 是复数，谓语 are shipped 和 undergo 并列。over the next 90 days 是时间状语。",
+      "listening": "先听到 Bags with no destination code or identification tag，接着 are shipped to a central warehouse，再听 undergo... over the next 90 days。"
+    },
+    {
+      "index": 15,
+      "start": 126.94,
+      "end": 133.24,
+      "text": "Airlines inventory their mishandled baggage, and many use a database to match the contents with owners' descriptions.",
+      "zh": "航空公司清点他们处理不当的行李，许多公司使用数据库将行李内物品与失主描述进行匹配。",
+      "phrase": "inventory",
+      "meaning": "清点，盘点，登记",
+      "grammar": "Airlines inventory... 和 many use... 是两个并列分句。to match...with... 表目的。",
+      "listening": "先听 Airlines inventory...，再听 many use a database to match the contents with owners' descriptions。"
+    },
+    {
+      "index": 16,
+      "start": 134.1,
+      "end": 138.5,
+      "text": "It takes about three months to go from \"missing in action\" to \"irretrievably lost\".",
+      "zh": "从“行动中失踪”到“无可挽回地丢失”大约需要三个月。",
+      "phrase": "irretrievably lost",
+      "meaning": "无可挽回地丢失",
+      "grammar": "It takes + 时间 + to go from...to... 句型，描述状态转变所需时间。",
+      "listening": "听 about three months 和 from \"missing in action\" to \"irretrievably lost\" 两个状态。"
+    },
+    {
+      "index": 17,
+      "start": 139.28,
+      "end": 146.96,
+      "text": "Once that happens, the bags are donated to charity, sold at auction, or purchased by a company which sells them to the public.",
+      "zh": "一旦到了这一步，这些行李要么捐给慈善机构，要么拍卖出售，要么被一家公司买下后卖给公众。",
+      "phrase": "sold at auction",
+      "meaning": "拍卖出售",
+      "grammar": "Once 引导条件，主句 the bags are donated, sold, or purchased 三个被动动作并列。",
+      "listening": "注意 Once that happens 后的三个被动动作，donated to charity, sold at auction, or purchased by a company。"
+    },
+    {
+      "index": 18,
+      "start": 147.6,
+      "end": 151.64,
+      "text": "So never pack anything of real value in your checked baggage.",
+      "zh": "所以，绝对不要把真正贵重的东西放进托运行李。",
+      "phrase": "anything of real value",
+      "meaning": "任何真正贵重的东西",
+      "grammar": "祈使句，never 加强否定，pack 后接宾语 anything of real value，in your checked baggage 是地点。",
+      "listening": "听到 So 引出建议，抓住 never pack anything of real value 和 checked baggage。"
+    },
+    {
+      "index": 19,
+      "start": 151.54,
+      "end": 157.64,
+      "text": "And make sure your name is on the bag, along with your phone number, so an agent can contact you.",
+      "zh": "还要确保你的名字和电话号码在行李上，以便工作人员联系你。",
+      "phrase": "along with",
+      "meaning": "连同，和……一起",
+      "grammar": "make sure 后接宾语从句，along with 引出附加信息，so an agent can contact you 表目的。",
+      "listening": "注意 make sure 后是 your name，along with your phone number，最后听 so an agent can contact you 的目的。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 16,
+      "prompt": "What is the number-one reason a bag ends up lost according to this talk?",
+      "answer": "B",
+      "listen": "先听列出的普通原因，再听转折词后说话人给出哪个头号原因。",
+      "evidence": [
+        2
+      ],
+      "clip": [
+        16.15,
+        32.32
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Its owner's flight is delayed because of bad weather.",
+          "zh": "天气导致航班延误",
+          "reason": "原文提到 Bad weather and flight delays 是丢包的普通原因之一，但问题问的是 number-one reason，A 只属于 a few of the reasons。",
+          "tag": "混淆主次",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Airlines cannot find its owner without an ID tag on it.",
+          "zh": "无身份牌找不到主人",
+          "reason": "number-one reason 后给出 no ID tag 和 airlines don't know to whom it belongs，与 B 的 cannot find its owner without an ID tag 同义。",
+          "tag": "同义改写",
+          "refs": [
+            2
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Airline staff have not correctly coded its destination tag.",
+          "zh": "目的地编码错误",
+          "reason": "miscoded destination tags 同样只是列举的普通原因，不是首要。",
+          "tag": "混淆主次",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Its owner has forgot to pick it up from the baggage claim.",
+          "zh": "旅客忘记取包",
+          "reason": "原文提到 some people forgetting to pick up one of their bags 是普通原因之一，未列为首要。",
+          "tag": "混淆主次",
+          "refs": [
+            1
+          ]
+        }
+      ],
+      "promptZh": "根据这篇讲话，行李最终丢失的头号原因是什么？",
+      "marks": [
+        {
+          "index": 2,
+          "role": "answer",
+          "option": "B",
+          "quote": "has no ID tag",
+          "reason": "对应选项中的 without an ID tag on it。"
+        },
+        {
+          "index": 2,
+          "role": "answer",
+          "option": "B",
+          "quote": "airlines don't know to whom it belongs",
+          "reason": "对应选项中的 cannot find its owner。"
+        },
+        {
+          "index": 1,
+          "role": "trap",
+          "option": "A",
+          "quote": "Bad weather and flight delays",
+          "reason": "原文只是列举普通原因之一，并非首要原因。"
+        },
+        {
+          "index": 1,
+          "role": "trap",
+          "option": "C",
+          "quote": "miscoded destination tags",
+          "reason": "同样属于普通原因，未列为头号原因。"
+        },
+        {
+          "index": 1,
+          "role": "trap",
+          "option": "D",
+          "quote": "some people simply forgetting to pick up one of their bags",
+          "reason": "也是例子之一，并非 number-one reason。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问行李最终丢失的头号原因。开头列举了几个普通原因，像天气延误、编码错误和忘取包，但它们都只归入 a few of the reasons。听到 But 转折后，说话人给出 number-one reason，再跟住 no ID tag 和 airlines don't know to whom it belongs，就能把“没有身份标签、找不到主人”与选项 B 对应上。A、C、D 都来自前面的例子，不属于头号原因。",
+          "refs": [
+            1,
+            2
+          ]
+        }
+      ],
+      "strategy": "题干问头号原因，不能把普通例子误当首要。听到 But 和 number-one reason 后锁定关键信息，将 no ID tag 与没有身份牌对应。",
+      "pairs": [
+        {
+          "phrase": "has no ID tag",
+          "equivalent": "without an ID tag on it",
+          "note": "原文否定，选项用 without 同义表达。",
+          "index": 2
+        },
+        {
+          "phrase": "airlines don't know to whom it belongs",
+          "equivalent": "cannot find its owner",
+          "note": "原文的不知道归属即选项中的找不到主人。",
+          "index": 2
+        }
+      ]
+    },
+    {
+      "number": 17,
+      "prompt": "What may happen to your baggage even when there are sophisticated automated systems?",
+      "answer": "A",
+      "listen": "先分清先进系统包含的设备，再听 Even so 后仍防不住的问题。",
+      "evidence": [
+        8
+      ],
+      "clip": [
+        57.49,
+        82.08
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Its tag may get torn off on the conveyor belt.",
+          "zh": "标签被传送带扯掉",
+          "reason": "原文 being torn off on the conveyor belt 与选项 get torn off on the conveyor belt 同义，且发生在 Even so 之后。",
+          "tag": "同义改写",
+          "refs": [
+            8
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Its tag may get stuck in the sorting machine.",
+          "zh": "标签卡在分拣机",
+          "reason": "sorting machines 出现在先进系统例子中，原文未说标签卡住。",
+          "tag": "无中生有",
+          "refs": [
+            7
+          ]
+        },
+        {
+          "key": "C",
+          "text": "It may be sent to a wrong destination.",
+          "zh": "包被送错地方",
+          "reason": "原文只说标签被扯掉会让行李失去身份，未说已被送错目的地。",
+          "tag": "过度推断",
+          "refs": [
+            7
+          ]
+        },
+        {
+          "key": "D",
+          "text": "It may be picked up by someone else.",
+          "zh": "包被别人取走",
+          "reason": "没有提到别人拿走行李的情节。",
+          "tag": "原文未提",
+          "refs": []
+        }
+      ],
+      "promptZh": "即使有先进的自动化系统，行李仍可能发生什么？",
+      "marks": [
+        {
+          "index": 8,
+          "role": "answer",
+          "option": "A",
+          "quote": "being torn off on the conveyor belt",
+          "reason": "与选项 A 的 get torn off on the conveyor belt 对应。"
+        },
+        {
+          "index": 8,
+          "role": "turn",
+          "option": "A",
+          "quote": "Even so",
+          "reason": "转折提示即便有先进技术也可能发生问题。"
+        },
+        {
+          "index": 7,
+          "role": "trap",
+          "option": "B",
+          "quote": "sorting machines",
+          "reason": "原文只提到分拣机存在，未说标签卡在其中。"
+        },
+        {
+          "index": 7,
+          "role": "trap",
+          "option": "C",
+          "quote": "route baggage to the appropriate gate",
+          "reason": "原文说的是送往正确登机口，与选项的送错相反。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问即使有先进自动化系统，行李还可能发生什么。先听到 sophisticated automated systems 和三个例子，说明技术很完善。接着 Even so 转折，后面可能出现问题，要抓住 your baggage tag 和 being torn off on the conveyor belt，这就是选项 A 的同义表达。B 的卡住、D 的被别人拿走原文没有提到；C 的送错目的地也与原文只说失去身份标签不符。",
+          "refs": [
+            7,
+            8
+          ]
+        }
+      ],
+      "strategy": "题干提问范围是即使有 sophisticated automated systems 仍可能发生的事。转折词 Even so 是关键，证明技术不是万无一失，答案集中在 conveyor belt 上。",
+      "pairs": [
+        {
+          "phrase": "your baggage tag",
+          "equivalent": "Its tag",
+          "note": "原文 your baggage tag 与选项 Its tag 指代一致。",
+          "index": 8
+        },
+        {
+          "phrase": "being torn off on the conveyor belt",
+          "equivalent": "torn off on the conveyor belt",
+          "note": "原文被动语态，选项省略 being。",
+          "index": 8
+        }
+      ]
+    },
+    {
+      "number": 18,
+      "prompt": "What does the speaker advise us to do at the end of the talk?",
+      "answer": "D",
+      "listen": "听结尾的祈使句，分清旅客该做和不该做的事。",
+      "evidence": [
+        18
+      ],
+      "clip": [
+        139.21,
+        151.64
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Purchase irretrievably lost things at auction.",
+          "zh": "拍卖会上买失物",
+          "reason": "拍卖是行李最终处理方式，不是给旅客的建议。",
+          "tag": "处所混淆",
+          "refs": [
+            17
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Contact the airport staff to find our missing bag.",
+          "zh": "联系机场找包",
+          "reason": "报失索赔是丢包后的流程，不在结尾建议中。",
+          "tag": "偷换阶段",
+          "refs": [
+            9
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Get the airline agent's phone number before boarding.",
+          "zh": "登机前要工作人员号码",
+          "reason": "原文是让旅客留下自己的电话号码，不是获取工作人员号码。",
+          "tag": "主体偷换",
+          "refs": [
+            19
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Avoid packing valuable items in our checked baggage.",
+          "zh": "贵重物品别托运",
+          "reason": "never pack anything of real value 与 avoid packing valuable items 同义，是结尾第一条建议。",
+          "tag": "原词复现",
+          "refs": [
+            18
+          ]
+        }
+      ],
+      "promptZh": "讲话者最后建议我们做什么？",
+      "marks": [
+        {
+          "index": 18,
+          "role": "answer",
+          "option": "D",
+          "quote": "never pack anything of real value",
+          "reason": "直接对应选项 D 避免托运贵重物品。"
+        },
+        {
+          "index": 19,
+          "role": "trap",
+          "option": "C",
+          "quote": "your phone number",
+          "reason": "原文是留下旅客自己的号码，选项说成要工作人员号码。"
+        },
+        {
+          "index": 17,
+          "role": "trap",
+          "option": "A",
+          "quote": "sold at auction",
+          "reason": "拍卖是行李最终处理方式之一，并非给旅客的建议。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问说话人最后建议做什么。结尾以 So 引出两条建议：先听到 never pack anything of real value in your checked baggage，直接对应 D 的不要托运贵重物品；第二条 make sure your name...along with your phone number 是留下自己的联系方式，而不是 C 说的要工作人员号码。A 的拍卖和 B 的联系找包都不是结尾的祈使建议。",
+          "refs": [
+            18,
+            19
+          ]
+        }
+      ],
+      "strategy": "题干问 advice，结尾有 So 引出两条建议。选项要区分建议主体：旅客留下自己的联系方式，而不是获取工作人员号码；贵重物品避免托运。",
+      "pairs": [
+        {
+          "phrase": "never pack anything of real value",
+          "equivalent": "Avoid packing valuable items",
+          "note": "原文否定祈使，选项用肯定祈使表达。",
+          "index": 18
+        },
+        {
+          "phrase": "in your checked baggage",
+          "equivalent": "in our checked baggage",
+          "note": "人称代词变化，意思相同。",
+          "index": 18
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "这篇讲座围绕托运行李丢失的原因和处理流程展开。开头先用数据说明丢失数量，指出头号原因是行李没有身份标签。接着解释行李在中转过程中时间安排的重要性，即使自动化系统发达，标签仍可能在传送带上被扯掉。报失后，行李会经历检查、追踪、库存和 90 天等待，最后可能被捐赠或拍卖。结尾给旅客两条建议：贵重物品不要托运，行李上要写清姓名和电话。",
+      "refs": [
+        0,
+        2,
+        3,
+        8,
+        9,
+        14,
+        18,
+        19
+      ]
+    }
+  ]
+}

@@ -1,0 +1,425 @@
+{
+  "edition": "2024 年 12 月四级 · 第 1 套",
+  "sectionName": "Section C · Passage 2",
+  "titleEn": "Diverse Companies Attract Job Seekers Despite Lower Pay",
+  "titleZh": "公司多样性提升低薪职位吸引力",
+  "summary": "一项新研究发现，当公司更具多样性时，求职者甚至愿意考虑薪资较低的职位。研究团队与在线招聘平台合作，将用户分为两组，一组看普通邮件，另一组看含多样性评分的邮件。结果显示，多样性组更倾向于点击评分较高的低薪职位，说明他们在决定时会关注多样性信息。",
+  "structure": [
+    {
+      "label": "研究结论",
+      "detail": "公司多样性让低薪职位更吸引求职者",
+      "start": 12,
+      "end": 13
+    },
+    {
+      "label": "研究设计",
+      "detail": "与平台合作，设置两种实验条件",
+      "start": 14,
+      "end": 16
+    },
+    {
+      "label": "结果与分析",
+      "detail": "多样性组更关注多样性信息并选择低薪职位",
+      "start": 17,
+      "end": 19
+    }
+  ],
+  "difficulty": "全文围绕 diversity condition 和 baseline condition 展开，容易混淆两组看到的内容。长句里包含大量并列信息，听辨时需要紧跟主语和条件，尤其注意 that is 后的解释是对前文的总结。",
+  "id": "cet4y202412-t1s3-q19-21",
+  "groupId": "cet4y202412-t1-p3-q16-25",
+  "section": "t1s3",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/cet4-2024-12-1.json",
+  "title": "Passage 2 · Questions 19–21",
+  "audio": "cet4y202412/audio/cet4y202412-t1-p3.mp3",
+  "passageAudio": {
+    "start": 193.6,
+    "end": 369.21
+  },
+  "sentences": [
+    {
+      "index": 12,
+      "start": 194.17,
+      "end": 203.93,
+      "text": "A new study finds that job seekers are even willing to explore jobs with lower salaries when companies are more diverse.",
+      "zh": "一项新研究发现，当公司更加多元化时，求职者甚至愿意考虑薪资较低的职位。",
+      "phrase": "willing to",
+      "meaning": "愿意做某事",
+      "grammar": "that 引导宾语从句，从句中 even 表示出乎意料，when 引出条件状语从句。",
+      "listening": "先抓住 job seekers 和 lower salaries，再听 when 后的条件 more diverse。"
+    },
+    {
+      "index": 13,
+      "start": 204.67,
+      "end": 212.81,
+      "text": "It finds that sharing information about diversity makes job postings more attractive to job seekers, even when pay is lower.",
+      "zh": "该研究发现，分享多样性信息让招聘广告对求职者更有吸引力，即使薪资较低也是如此。",
+      "phrase": "more attractive",
+      "meaning": "更有吸引力",
+      "grammar": "It 指代 study，动名词 sharing 作主语，make 后接宾语补足语 more attractive。",
+      "listening": "听 sharing information about diversity 和 more attractive，确认这层因果关系。"
+    },
+    {
+      "index": 14,
+      "start": 213.91,
+      "end": 223.73,
+      "text": "To conduct the study, the team partnered with an online job listings platform which emails postings relevant to individuals and their job search criteria.",
+      "zh": "为了开展这项研究，团队与一个在线招聘信息平台合作，该平台会向用户发送符合其个人情况和求职条件的职位广告。",
+      "phrase": "partner with",
+      "meaning": "与……合作",
+      "grammar": "To conduct 作目的状语，which 引导定语从句修饰 platform。",
+      "listening": "听到 To conduct the study，知道要解释研究方式；留意 partnered with 后出现的在线平台。"
+    },
+    {
+      "index": 15,
+      "start": 224.41,
+      "end": 234.39,
+      "text": "For the course of the 11-week study, the platform emailed job listings to some 180,000 users placed in one of two conditions.",
+      "zh": "在为期11周的研究期间，该平台向约18万名用户发送了职位列表，这些用户被分配到两种不同条件之一。",
+      "phrase": "placed in",
+      "meaning": "被置于",
+      "grammar": "For the course of 表示持续时间，placed 前面省略了 who were，作后置定语。",
+      "listening": "抓住 11-week 和 180,000，知道是实验规模和时长，最后听清 one of two conditions。"
+    },
+    {
+      "index": 16,
+      "start": 235.35,
+      "end": 258.53,
+      "text": "In the baseline condition, participants saw emails in the normal format, with no information on diversity; in the diversity condition, participants saw a diversity score for each listing: information about the race, gender, education, and language skills of a company's workforce compared to others in the same sector and location.",
+      "zh": "在基线条件下，参与者看到的是正常格式的电子邮件，没有多样性信息；在多样性条件下，参与者看到每个职位的多样性评分：包括公司员工的种族、性别、教育和语言技能，并与同行业、同地区的其他公司进行比较。",
+      "phrase": "baseline condition",
+      "meaning": "基线条件/对照组",
+      "grammar": "分号连接两个对比条件，冒号后解释多样性评分的具体内容。",
+      "listening": "注意分号前后两种 condition 的对比，听清 baseline 和 diversity 后各看到什么。"
+    },
+    {
+      "index": 17,
+      "start": 259.23,
+      "end": 266.61,
+      "text": "Information was then gathered on whether the email was opened, and which job listings were clicked on by each user.",
+      "zh": "随后，研究人员收集了邮件是否被打开，以及每位用户点击了哪些职位列表的信息。",
+      "phrase": "clicked on",
+      "meaning": "点击",
+      "grammar": "被动语态 Information was gathered，whether 和 which 引导两个并列的宾语从句。",
+      "listening": "听到 whether 和 which 两个信息点，确认收集的是打开和点击行为。"
+    },
+    {
+      "index": 18,
+      "start": 267.73,
+      "end": 286.99,
+      "text": "Participants in the diversity condition tended to click on job listings from companies with slightly higher diversity scores than those in the baseline condition: that is, participants seemed to be paying attention to information about diversity, and using this when deciding whether to click on the listing.",
+      "zh": "多样性条件下的参与者倾向于点击那些公司多样性评分略高于基线条件下参与者所点公司的职位；也就是说，参与者似乎在关注多样性信息，并在决定是否点击职位时使用这些信息。",
+      "phrase": "tended to",
+      "meaning": "倾向于",
+      "grammar": "that is 引出解释，seemed to be paying attention 表示推测。",
+      "listening": "先听 tended to click，再听冒号后的 that is 解释，注意 attention 和 using。"
+    },
+    {
+      "index": 19,
+      "start": 287.73,
+      "end": 296.77,
+      "text": "And the team also found that participants were willing to look at listings with lower salaries if they came from companies with a higher diversity score.",
+      "zh": "团队还发现，如果职位来自多样性评分较高的公司，参与者愿意查看薪资较低的职位。",
+      "phrase": "look at",
+      "meaning": "查看，考虑",
+      "grammar": "And also 递进，if 引导条件从句。",
+      "listening": "听 also found，这是另一个发现；抓 if 后的条件 higher diversity score。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 19,
+      "prompt": "When are job seekers willing to explore jobs with lower salaries, according to a new study?",
+      "answer": "C",
+      "listen": "听正文时先留意 when 后面的条件，确认是公司层面的什么特点让低薪职位被接受。",
+      "evidence": [
+        12
+      ],
+      "clip": [
+        194.1,
+        204.03
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "When companies share their information online.",
+          "zh": "当公司在网上分享其信息时。",
+          "reason": "网络平台是发送招聘信息的渠道，但让求职者愿意考虑低薪职位的，是信息里显示出的公司员工多样性，而不是笼统的信息分享。",
+          "tag": "概念扩大",
+          "refs": [
+            13,
+            14
+          ]
+        },
+        {
+          "key": "B",
+          "text": "When their job search criteria are met fully.",
+          "zh": "当他们的求职标准得到充分满足时。",
+          "reason": "求职条件是平台筛选、推送职位的依据，但研究没有说所有条件全部满足后，人们才愿意看低薪职位。",
+          "tag": "偷换条件",
+          "refs": [
+            14
+          ]
+        },
+        {
+          "key": "C",
+          "text": "When companies embrace greater diversity",
+          "zh": "当公司拥抱更大的多样性时。",
+          "reason": "第一句的 when companies are more diverse 直接说明条件，embrace greater diversity 是其同义改写。",
+          "tag": "同义改写",
+          "refs": [
+            12,
+            19
+          ]
+        },
+        {
+          "key": "D",
+          "text": "When they find job postings visually attractive.",
+          "zh": "当他们发现招聘信息在视觉上有吸引力时。",
+          "reason": "attractive 说的是多样性信息让岗位更吸引人，选项加上 visually，把公司特点换成了招聘广告的视觉效果。",
+          "tag": "曲解词义",
+          "refs": [
+            13
+          ]
+        }
+      ],
+      "promptZh": "根据一项新研究，求职者什么时候愿意考虑薪资较低的职位？",
+      "marks": [
+        {
+          "index": 12,
+          "role": "answer",
+          "option": "C",
+          "quote": "when companies are more diverse",
+          "reason": "该条件直接对应选项 C 中 embrace greater diversity。"
+        },
+        {
+          "index": 14,
+          "role": "trap",
+          "option": "B",
+          "quote": "job search criteria",
+          "reason": "求职标准只是平台推送依据，不是低薪职位被接受的条件。"
+        },
+        {
+          "index": 13,
+          "role": "trap",
+          "option": "A",
+          "quote": "sharing information about diversity",
+          "reason": "分享多样性信息是整体行为，但选项 A 范围太宽，且未直接指向低薪接受条件。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问求职者何时愿意看低薪职位。开头第一句就给出答案：听到 job seekers 和 lower salaries 后，紧跟 when companies are more diverse。选项 C 中的 embrace greater diversity 就是对 more diverse 的同义改写。B 里的 job search criteria 只是平台推送依据，不是低薪接受条件；D 的 attractive 在下一句提到，但它是多样性信息让岗位更有吸引力，不是视觉上的吸引。",
+          "refs": [
+            12,
+            13,
+            14
+          ]
+        }
+      ],
+      "strategy": "题干问条件，先听 when 后的内容，再结合上下文确认只有公司多元化程度影响低薪意愿。",
+      "pairs": [
+        {
+          "phrase": "companies are more diverse",
+          "equivalent": "companies embrace greater diversity",
+          "note": "原文条件直接对应正确选项。",
+          "index": 12
+        },
+        {
+          "phrase": "willing to explore jobs with lower salaries",
+          "equivalent": "willing to explore jobs with lower salaries",
+          "note": "题干原词复现，确认问题焦点。",
+          "index": 12
+        }
+      ]
+    },
+    {
+      "number": 20,
+      "prompt": "What did participants see in the baseline condition of the study?",
+      "answer": "A",
+      "listen": "听正文时先留意 baseline condition 后跟的内容。",
+      "evidence": [
+        16
+      ],
+      "clip": [
+        224.34,
+        258.63
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Emails in the normal format.",
+          "zh": "正常格式的电子邮件。",
+          "reason": "句子明确说 In the baseline condition, participants saw emails in the normal format，直接对应。",
+          "tag": "原词复现",
+          "refs": [
+            16
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Major companies in one location.",
+          "zh": "一个地点的主要公司。",
+          "reason": "原文提到同地区是计算评分时选取参照企业的范围，但并没有说展示当地的大公司。",
+          "tag": "无中生有",
+          "refs": [
+            16
+          ]
+        },
+        {
+          "key": "C",
+          "text": "All companies in the same sector.",
+          "zh": "同一行业的所有公司。",
+          "reason": "same sector 交代评分会和同行比较，但基线组收到普通格式的邮件，没有看一份列出全行业公司的名单。",
+          "tag": "偷换概念",
+          "refs": [
+            16
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Various aspects of a company's workforce.",
+          "zh": "公司员工队伍的各个方面。",
+          "reason": "员工的种族、性别、教育和语言等信息用于多样性评分，是实验组看到的，不属于基线组。",
+          "tag": "信息错位",
+          "refs": [
+            16
+          ]
+        }
+      ],
+      "promptZh": "研究的基线条件下，参与者看到了什么？",
+      "marks": [
+        {
+          "index": 16,
+          "role": "answer",
+          "option": "A",
+          "quote": "emails in the normal format",
+          "reason": "基线条件下看到的邮件样式。"
+        },
+        {
+          "index": 16,
+          "role": "trap",
+          "option": "D",
+          "quote": "information about the race, gender, education, and language skills of a company's workforce",
+          "reason": "这是多样性条件下提供的评分内容，不属于基线组。"
+        },
+        {
+          "index": 16,
+          "role": "trap",
+          "option": "C",
+          "quote": "same sector",
+          "reason": "只是评分比较范围，不是参与者看到的内容。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问基线条件下参与者看到什么。听到 in the baseline condition 时，后面直接说 saw emails in the normal format，这就是 A。下一部分 in the diversity condition 才是看到 diversity score，涉及种族、性别等信息，所以 D 是另一组。C 里的 same sector 和 location 只是评分比较范围，不是参与者在邮件里看见的内容。",
+          "refs": [
+            16
+          ]
+        }
+      ],
+      "strategy": "题干锁定 baseline condition，听到该短语后跟的宾语即答案；注意 diversity condition 的描述是另一组，不要混淆。",
+      "pairs": [
+        {
+          "phrase": "emails in the normal format",
+          "equivalent": "Emails in the normal format.",
+          "note": "直接对应正确选项。",
+          "index": 16
+        }
+      ]
+    },
+    {
+      "number": 21,
+      "prompt": "What does the passage say participants seem to be paying attention to?",
+      "answer": "D",
+      "listen": "听正文时先留意 paying attention to 后面的对象。",
+      "evidence": [
+        18
+      ],
+      "clip": [
+        259.16,
+        287.09
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Job security.",
+          "zh": "工作保障。",
+          "reason": "研究记录求职者点开哪些岗位，并比较不同多样性评分的吸引力，但全文没有讨论工作稳定性。",
+          "tag": "原文未提",
+          "refs": []
+        },
+        {
+          "key": "B",
+          "text": "Potential pay raises.",
+          "zh": "潜在的加薪。",
+          "reason": "薪资在文中指职位当前标出的工资，研究没有提未来可能涨薪，更没说求职者据此决定点击。",
+          "tag": "原文未提",
+          "refs": []
+        },
+        {
+          "key": "C",
+          "text": "Minimum base salary.",
+          "zh": "最低基本工资。",
+          "reason": "工资较低的岗位也可能有人点开，这是用来说明多样性信息的吸引力，文中没有设定或调查最低底薪。",
+          "tag": "原文未提",
+          "refs": []
+        },
+        {
+          "key": "D",
+          "text": "Information about diversity.",
+          "zh": "关于多样性的信息。",
+          "reason": "句18明确说 participants seemed to be paying attention to information about diversity，直接回答关注对象。",
+          "tag": "原词复现",
+          "refs": [
+            18
+          ]
+        }
+      ],
+      "promptZh": "文章说参与者似乎在关注什么？",
+      "marks": [
+        {
+          "index": 18,
+          "role": "answer",
+          "option": "D",
+          "quote": "information about diversity",
+          "reason": "跟在 paying attention to 后，是关注的对象。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问参与者关注什么。在句18，听到 participants seemed to be paying attention to 后，紧跟 information about diversity，就是答案。前面说多样性条件下的参与者点击了评分稍高的公司，that is 后面给出解释，说明他们确实使用多样性信息做判断。A 的工作保障、B 的加薪、C 的最低工资在文中都没有出现，属于无中生有。",
+          "refs": [
+            18
+          ]
+        }
+      ],
+      "strategy": "题干问关注对象，定位 that is 后的解释，直接抓 paying attention to 的宾语。",
+      "pairs": [
+        {
+          "phrase": "information about diversity",
+          "equivalent": "Information about diversity.",
+          "note": "题干问关注对象，原文直接给出。",
+          "index": 18
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "这篇短文介绍一项关于公司多样性与求职行为的研究。研究团队与在线招聘平台合作，把用户分为基线组和多样性组，前者看普通邮件，后者看到公司的多样性评分。结果发现，多样性组更倾向于点击评分稍高的低薪职位，说明求职者在决定时会关注多样性信息。难点是区分两个实验条件，以及长句中 that is 的解释结构。",
+      "refs": [
+        12,
+        13,
+        14,
+        16,
+        18,
+        19
+      ]
+    }
+  ]
+}

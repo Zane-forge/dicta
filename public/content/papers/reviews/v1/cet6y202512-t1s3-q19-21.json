@@ -1,0 +1,654 @@
+{
+  "edition": "2025 年 12 月六级 · 第 1 套",
+  "sectionName": "Section C · Recording 2",
+  "titleEn": "Smartphone Use During Face-to-Face Conversations",
+  "titleZh": "面对面交谈时使用手机的影响",
+  "summary": "这段讲话讨论面对面交谈时使用手机这一常见行为。调查显示九成受访者在最近社交场合用过手机，新研究发现参与者对此持负面看法：手机出现越多，互动与关系质量越差。研究人员把这种行为解释为社会排斥，并指出它会形成疏离的恶性循环。",
+  "structure": [
+    {
+      "label": "普遍现象与负面证据",
+      "detail": "调查显示九成人最近社交时用过手机，研究指出这有害",
+      "start": 20,
+      "end": 25
+    },
+    {
+      "label": "新研究的背景与任务",
+      "detail": "应用社会心理学杂志发表研究，参与者观看动画并代入角色",
+      "start": 26,
+      "end": 30
+    },
+    {
+      "label": "三种实验情境",
+      "detail": "手机一直不用、一直玩和间歇使用",
+      "start": 31,
+      "end": 33
+    },
+    {
+      "label": "结果与解释",
+      "detail": "参与者持负面看法，手机越多评价越差，原因是社会排斥",
+      "start": 34,
+      "end": 41
+    },
+    {
+      "label": "意义与警示",
+      "detail": "加深对日常现象的理解，指出疏离循环",
+      "start": 42,
+      "end": 43
+    }
+  ],
+  "difficulty": "话题偏学术，需要在调查数据、实验情境和研究结论之间保持层次。注意区分几个相似评价：开头 socially harmful、实验中 negative view、adverse effects 到结尾 vicious cycles of detachment。数字 9/10、128 与三种实验版本容易干扰，听时抓每部分的主语和评价词。",
+  "id": "cet6y202512-t1s3-q19-21",
+  "groupId": "cet6y202512-t1-p3-q16-25",
+  "section": "t1s3",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/2025-12-1.json",
+  "title": "Recording 2 · Questions 19–21",
+  "audio": "cet6y202512/audio/cet6y202512-t1-p3.mp3",
+  "passageAudio": {
+    "start": 219.59,
+    "end": 462.36
+  },
+  "sentences": [
+    {
+      "index": 20,
+      "start": 222.26,
+      "end": 226.94,
+      "text": "You've probably been with someone who ignored you while interacting with his or her smartphone.",
+      "zh": "你很可能遇到过这样的人：对方只顾着摆弄手机，完全不理你。",
+      "phrase": "interacting with",
+      "meaning": "与……互动；这里指摆弄手机",
+      "grammar": "who ignored you 是定语从句，修饰 someone；while interacting 表示同时发生的动作；his or her 泛指性别。",
+      "listening": "先听 with someone 定位，再抓 who ignored you，确认对方只顾手机不看你。"
+    },
+    {
+      "index": 21,
+      "start": 227.78,
+      "end": 230.32,
+      "text": "And you've probably engaged in this behavior yourself.",
+      "zh": "而你自己很可能也有过这样的行为。",
+      "phrase": "engaged in",
+      "meaning": "参与；做出（某行为）",
+      "grammar": "And 递进；this behavior 指上一句说的只顾手机不理人；yourself 强调本人也这样做。",
+      "listening": "听到 And 后，重点抓 engaged in this behavior yourself，确认讲话者也指向听话人自己。"
+    },
+    {
+      "index": 22,
+      "start": 231.2,
+      "end": 238.76,
+      "text": "In a recent survey, nine out of ten respondents said they'd used their smartphone during their most recent social activity.",
+      "zh": "最近的一项调查显示，九成受访者表示，自己在最近一次社交活动中使用过智能手机。",
+      "phrase": "nine out of ten",
+      "meaning": "十个里有九个；百分之九十",
+      "grammar": "In a recent survey 是前置状语；said 后是省略 that 的宾语从句；they'd used 中的 'd 是 had。",
+      "listening": "先抓 nine out of ten，确定比例；再等 used their smartphone 和 most recent social activity。"
+    },
+    {
+      "index": 23,
+      "start": 239.78,
+      "end": 242.92,
+      "text": "There's also evidence that this behavior is socially harmful.",
+      "zh": "还有证据表明，这种行为对人际交往有害。",
+      "phrase": "socially harmful",
+      "meaning": "对社交或人际交往有害",
+      "grammar": "There's evidence 后接 that 同位语从句，说明 evidence 的内容；this behavior 指上文玩手机的行为。",
+      "listening": "听到 also evidence 后，留意 that 后面的 socially harmful，这是整段结论词。"
+    },
+    {
+      "index": 24,
+      "start": 243.8,
+      "end": 247.3,
+      "text": "It can leave people less satisfied with their face-to-face interactions.",
+      "zh": "它会让人对面对面互动的满意度降低。",
+      "phrase": "less satisfied",
+      "meaning": "满意度更低",
+      "grammar": "leave + 宾语 + 形容词补语，表示使某人处于某种状态；with their face-to-face interactions 限定满意对象。",
+      "listening": "抓 less satisfied 和 face-to-face interactions，注意不是完全不满意，而是程度降低。"
+    },
+    {
+      "index": 25,
+      "start": 248.56,
+      "end": 251.4,
+      "text": "And it can generate feelings of resentment and jealousy.",
+      "zh": "还会让人产生怨恨和嫉妒的情绪。",
+      "phrase": "resentment and jealousy",
+      "meaning": "怨恨和嫉妒",
+      "grammar": "And 并列第二个后果；generate 表示产生；resentment 和 jealousy 是两个具体负面情绪。",
+      "listening": "听到 generate 后，抓 resentment and jealousy，这是两个具体情绪。"
+    },
+    {
+      "index": 26,
+      "start": 252.72,
+      "end": 259.66,
+      "text": "Now, the Journal of Applied Social Psychology has published a new study exploring the reasons for these effects.",
+      "zh": "现在，《应用社会心理学杂志》发表了一项新研究，探究这些影响的原因。",
+      "phrase": "exploring the reasons for",
+      "meaning": "探究……的原因",
+      "grammar": "Now 引导新话题；期刊名作主语；exploring the reasons 作 study 的后置定语；these effects 指上文不满、怨恨等后果。",
+      "listening": "听到 Journal 后，留意 has published a new study；后面 exploring the reasons for these effects 说明研究目标。"
+    },
+    {
+      "index": 27,
+      "start": 260.98,
+      "end": 265.46,
+      "text": "The study included 128 mostly female student participants.",
+      "zh": "该研究包含 128 名参与者，其中大多数是女学生。",
+      "phrase": "mostly female",
+      "meaning": "大多数为女性",
+      "grammar": "included 引出研究对象；mostly female 修饰 participants；student 也修饰参与者。",
+      "listening": "抓数字 128 和 mostly female，确认参与者构成。"
+    },
+    {
+      "index": 28,
+      "start": 266.4,
+      "end": 273.22,
+      "text": "The participants watched a three-minute animation in which two cartoon figures interacted and engaged in a conversation.",
+      "zh": "参与者观看了一段三分钟的动画，动画里两个卡通人物在互动并交谈。",
+      "phrase": "engaged in a conversation",
+      "meaning": "进行交谈",
+      "grammar": "in which 引导定语从句修饰 animation；cartoon figures 作从句主语；interacted and engaged 并列动作。",
+      "listening": "先听 watched a three-minute animation，再跟 two cartoon figures 和 conversation。"
+    },
+    {
+      "index": 29,
+      "start": 274.26,
+      "end": 278.54,
+      "text": "The conversation couldn't be heard but could be detected through mouth movements.",
+      "zh": "对话听不到，但可以通过口型察觉。",
+      "phrase": "couldn't be heard",
+      "meaning": "听不见",
+      "grammar": "couldn't be heard 与 could be detected 形成对比；through mouth movements 说明察觉方式。",
+      "listening": "留意 couldn't be heard，后面 but could be detected through mouth movements，判断研究只给视觉信息。"
+    },
+    {
+      "index": 30,
+      "start": 280.26,
+      "end": 289.66,
+      "text": "Participants had to imagine themselves as the closest figure in the video and then make judgments about the conversations and how they felt about their conversation partners.",
+      "zh": "参与者必须把自己想象成视频中较近的那个人物，然后对对话以及自己对对话伙伴的感受作出判断。",
+      "phrase": "imagine themselves as",
+      "meaning": "把自己想象成",
+      "grammar": "had to 表示实验要求；the closest figure 指离镜头较近的卡通角色；make judgments about 后接两个并列对象。",
+      "listening": "听到 imagine themselves as，抓住 closest figure；后面 then make judgments 和 how they felt 是参与者任务。"
+    },
+    {
+      "index": 31,
+      "start": 291.14,
+      "end": 298.9,
+      "text": "In one version of the experiment, the phone of the participants' conversation partner remained unused on the table throughout the conversation.",
+      "zh": "在实验的一个版本中，参与者对话伙伴的手机全程放在桌上，一直没有使用。",
+      "phrase": "remained unused",
+      "meaning": "一直未被使用",
+      "grammar": "In one version 作状语；手机作主语；throughout the conversation 强调整个交谈期间。",
+      "listening": "听到 one version，留意 remained unused 和 throughout，这是第一种对照条件。"
+    },
+    {
+      "index": 32,
+      "start": 299.94,
+      "end": 307.94,
+      "text": "In another version, their partner's attention was quickly drawn to something on their phone and they spent the rest of the time interacting with their phone.",
+      "zh": "在另一个版本里，伙伴的注意力很快被手机上的某个东西吸引，之后其余时间都在摆弄手机。",
+      "phrase": "drawn to",
+      "meaning": "被吸引到",
+      "grammar": "两个并列分句：attention was quickly drawn... 和 they spent...；the rest of the time 表示时间段。",
+      "listening": "先听到 another version，再抓 quickly drawn to something on their phone；后面 spent the rest of the time interacting 是第二种情境。"
+    },
+    {
+      "index": 33,
+      "start": 308.74,
+      "end": 317.74,
+      "text": "A third version involved the participants' partner alternating between periods of interaction with their phone and periods where they ignored their phone.",
+      "zh": "第三个版本中，伙伴一会儿用手机，一会儿又不理手机，如此交替。",
+      "phrase": "alternating between",
+      "meaning": "在……之间交替",
+      "grammar": "involved 后接动名词结构；between periods of... and periods where... 对比两种时间段。",
+      "listening": "抓 third version 和 alternating between，注意 periods of interaction 与 periods where they ignored 两个阶段。"
+    },
+    {
+      "index": 34,
+      "start": 318.68,
+      "end": 325.02,
+      "text": "If you've experienced a similar situation, you probably won't be surprised by the results of the experiments.",
+      "zh": "如果你有过类似经历，看到实验结果可能就不会觉得意外了。",
+      "phrase": "won't be surprised by",
+      "meaning": "不会感到惊讶",
+      "grammar": "If 引导条件句；主句用 won't be surprised 表示结果在意料之中；the results 指下面的发现。",
+      "listening": "听到 If you've experienced，再等 results of the experiments，预示下面要讲结论。"
+    },
+    {
+      "index": 35,
+      "start": 325.84,
+      "end": 330.4,
+      "text": "The participants had a negative view of phone use during social interactions.",
+      "zh": "参与者对社交互动中使用手机持负面看法。",
+      "phrase": "had a negative view of",
+      "meaning": "对……持负面看法",
+      "grammar": "had a negative view of 整体表达态度；during social interactions 限定场景。",
+      "listening": "重点抓 negative view 和 phone use，这是实验结果的总述。"
+    },
+    {
+      "index": 36,
+      "start": 331.06,
+      "end": 337.98,
+      "text": "The more it was present, the worse they considered both the quality of the interaction and the quality of the relationship.",
+      "zh": "手机参与得越多，他们就越觉得互动质量和关系质量都更差。",
+      "phrase": "the more ... the worse",
+      "meaning": "越……越……",
+      "grammar": "The more..., the worse... 表示比例关系；considered 后接两个宾语：互动质量和关系质量。",
+      "listening": "听到 the more it was present，注意 the worse；后面两个 quality 并列，确认评价的对象。"
+    },
+    {
+      "index": 37,
+      "start": 339.04,
+      "end": 348.56,
+      "text": "The researchers believed that focusing on one's phone instead of the person one is with has this effect because it's seen as a form of social exclusion.",
+      "zh": "研究人员认为，只盯着手机而不看身边的人会带来这种影响，因为这被视为一种社会排斥。",
+      "phrase": "focusing on one's phone",
+      "meaning": "专注看手机",
+      "grammar": "believed that 引导长宾语从句，主语是 focusing...；because 引出原因；be seen as 被视为。",
+      "listening": "先抓 focusing on one's phone instead of the person，再听 because it's seen as ... social exclusion，这是原因解释。"
+    },
+    {
+      "index": 38,
+      "start": 349.88,
+      "end": 356.36,
+      "text": "They assert that the behavior is analogous to when people have no choice but to eat alone in the school cafeteria.",
+      "zh": "他们断言，这种行为就类似于人们别无选择、只能在学校食堂独自吃饭。",
+      "phrase": "analogous to",
+      "meaning": "与……类似",
+      "grammar": "assert that 后接宾语从句；have no choice but to 表示只能做某事；eat alone 是关键字。",
+      "listening": "听到 analogous to，后面重点听 have no choice but to eat alone，这是类比。"
+    },
+    {
+      "index": 39,
+      "start": 357.6,
+      "end": 363.56,
+      "text": "The twist is that this exclusion occurs while sharing a physical encounter and having a conversation.",
+      "zh": "特别之处在于，这种排斥发生的同时，彼此仍身处同一场合并正在交谈。",
+      "phrase": "the twist is",
+      "meaning": "关键或特别之处在于",
+      "grammar": "that 引导表语从句；while sharing... and having... 作时间状语，表示两件事同时发生。",
+      "listening": "听到 The twist 后，抓 exclusion occurs while sharing... and having a conversation，理解矛盾点。"
+    },
+    {
+      "index": 40,
+      "start": 365.3,
+      "end": 372.98,
+      "text": "Researchers found that the behavior had adverse effects on participants' sense of belonging, need for meaning and self-esteem.",
+      "zh": "研究人员发现，这种行为对参与者的归属感、意义感需求以及自尊都产生了不良影响。",
+      "phrase": "adverse effects on",
+      "meaning": "对……有不良影响",
+      "grammar": "found that 后接宾语从句；三个并列名词 sense of belonging, need for meaning, self-esteem。",
+      "listening": "听到 adverse effects on，后面快速列出 belonging、meaning、self-esteem 三项；先听清 adverse 和 effects。"
+    },
+    {
+      "index": 41,
+      "start": 374.14,
+      "end": 379.4,
+      "text": "These negative effects are similar to those caused by traditional forms of social exclusion.",
+      "zh": "这些负面影响与传统形式的社会排斥所造成的影响相似。",
+      "phrase": "similar to",
+      "meaning": "与……相似",
+      "grammar": "those 代指 negative effects；caused by... 过去分词短语修饰 those。",
+      "listening": "听到 similar to 后，注意 traditional forms of social exclusion，确认危害来源。"
+    },
+    {
+      "index": 42,
+      "start": 381.94,
+      "end": 387.5,
+      "text": "The new findings are important because they elaborate our understanding of a subtle but common aspect of our daily experience.",
+      "zh": "这些新发现很重要，因为它们深化了我们对日常生活中一个微妙而普遍现象的理解。",
+      "phrase": "elaborate our understanding",
+      "meaning": "加深、细化我们的理解",
+      "grammar": "because 引出原因；elaborate 作动词，后接 understanding；subtle but common 修饰 aspect。",
+      "listening": "听到 important because 后，抓 elaborate our understanding，后面 subtle but common 是研究价值。"
+    },
+    {
+      "index": 43,
+      "start": 388.42,
+      "end": 394.46,
+      "text": "This common behavior can create vicious cycles of detachment even as we try to connect with others.",
+      "zh": "这种常见行为会制造疏离的恶性循环，尽管我们本意是想与他人建立联系。",
+      "phrase": "vicious cycles",
+      "meaning": "恶性循环",
+      "grammar": "can create 表示潜在后果；even as 表让步；we try to connect with others 与疏离构成对比。",
+      "listening": "抓 create vicious cycles of detachment，后面 even as we try to connect 说明反差。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 19,
+      "prompt": "What does the speaker say about using one's smartphone during a face-to- face conversation?",
+      "answer": "C",
+      "listen": "四项都是负面评价，留意讲话人给面对面交谈时玩手机造成的影响用了哪个范围词。",
+      "evidence": [
+        23
+      ],
+      "clip": [
+        231.13,
+        242.94
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "It can be behaviorally hazardous.",
+          "zh": "造成行为危险",
+          "reason": "原文只评价 socially harmful，没有提到行为安全风险。",
+          "tag": "无中生有",
+          "refs": []
+        },
+        {
+          "key": "B",
+          "text": "It can be especially disappointing.",
+          "zh": "特别令人失望",
+          "reason": "原文的 less satisfied 指对互动更不满意，不等于 especially disappointing。",
+          "tag": "过度推断",
+          "refs": [
+            24
+          ]
+        },
+        {
+          "key": "C",
+          "text": "It can be socially harmful.",
+          "zh": "有损人际交往",
+          "reason": "socially harmful 是第 23 句的原词，也能概括后面的不满、怨恨和嫉妒。",
+          "tag": "原词复现",
+          "refs": [
+            23,
+            24,
+            25
+          ]
+        },
+        {
+          "key": "D",
+          "text": "It can be really embarrassing.",
+          "zh": "真让人尴尬",
+          "reason": "原文提到的是 resentment 和 jealousy，没有说尴尬。",
+          "tag": "原文未提",
+          "refs": [
+            25
+          ]
+        }
+      ],
+      "promptZh": "讲话人说面对面交谈时使用智能手机会怎样？",
+      "marks": [
+        {
+          "index": 23,
+          "role": "answer",
+          "option": "C",
+          "quote": "socially harmful",
+          "reason": "直接对应 C 的评价词。"
+        },
+        {
+          "index": 24,
+          "role": "trap",
+          "option": "B",
+          "quote": "less satisfied",
+          "reason": "原文是 less satisfied，B 把它夸大成 especially disappointing。"
+        },
+        {
+          "index": 25,
+          "role": "trap",
+          "option": "D",
+          "quote": "resentment and jealousy",
+          "reason": "原文具体情绪是怨恨和嫉妒，不是尴尬。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问讲话人对面对面交谈时用手机的评价。听到 There's also evidence，紧接 this behavior is socially harmful，socially harmful 直接对应 C。后面的 less satisfied 和 resentment and jealousy 是具体后果，不能当成 especially disappointing 或 embarrassing。",
+          "refs": [
+            23,
+            24,
+            25
+          ]
+        }
+      ],
+      "strategy": "先用题干核心词 face-to-face conversation 和 smartphone 定位评价句；There's also evidence 后是总结性判断，socially harmful 对应 C。再听两个并列的 It can... 补充负面感受，排除用词相近但无原文依据的选项。",
+      "pairs": [
+        {
+          "phrase": "this behavior is socially harmful",
+          "equivalent": "socially harmful",
+          "note": "评价词原词对应 C。",
+          "index": 23
+        }
+      ]
+    },
+    {
+      "number": 20,
+      "prompt": "How did the participants in the new study respond regarding phone use during social interactions?",
+      "answer": "B",
+      "listen": "留心实验参加者看完动画以后给出的评价，和研究人员后来解释的原因分开记。",
+      "evidence": [
+        35
+      ],
+      "clip": [
+        318.61,
+        330.42
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "They considered it inevitable.",
+          "zh": "觉得不可避免",
+          "reason": "九成受访者用过手机只说明行为常见，不等于参与者认为它不可避免。",
+          "tag": "过度推断",
+          "refs": [
+            22
+          ]
+        },
+        {
+          "key": "B",
+          "text": "They held a negative view towards it.",
+          "zh": "评价负面",
+          "reason": "实验结果直接报告参与者 had a negative view，与 B 同义。",
+          "tag": "原词复现",
+          "refs": [
+            35,
+            36
+          ]
+        },
+        {
+          "key": "C",
+          "text": "They were concerned with its effects.",
+          "zh": "担心后果",
+          "reason": "参与者只评判互动和关系质量，原文没有说他们担心后果。",
+          "tag": "偷换概念",
+          "refs": [
+            35,
+            36
+          ]
+        },
+        {
+          "key": "D",
+          "text": "They saw it as a sign of social evolution.",
+          "zh": "视为社会演进",
+          "reason": "原文没有 social evolution 的表述。",
+          "tag": "无中生有",
+          "refs": []
+        }
+      ],
+      "promptZh": "新研究中的参与者对社交互动中使用手机作何反应？",
+      "marks": [
+        {
+          "index": 35,
+          "role": "answer",
+          "option": "B",
+          "quote": "had a negative view",
+          "reason": "对应 B 的 held a negative view。"
+        },
+        {
+          "index": 22,
+          "role": "trap",
+          "option": "A",
+          "quote": "nine out of ten respondents",
+          "reason": "九成使用只说明普遍，不意味着参与者认为不可避免。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问参与者对社交中玩手机的态度。实验情境讲完后，听到 The participants had a negative view of phone use，had a negative view 对应 B。前面九成人最近用过只说明行为常见，不能推出 inevitable；后面研究人员的社会排斥解释不是参与者自己的回应。",
+          "refs": [
+            22,
+            35,
+            37
+          ]
+        }
+      ],
+      "strategy": "先定位结果句 The participants had... 抓态度词 negative view；调查数据只是背景，研究人员 later 的解释与参与者的直接反应分开。",
+      "pairs": [
+        {
+          "phrase": "The participants",
+          "equivalent": "They",
+          "note": "主语指参加者。",
+          "index": 35
+        },
+        {
+          "phrase": "had a negative view of phone use",
+          "equivalent": "a negative view",
+          "note": "态度词对应，held 替换为 had。",
+          "index": 35
+        },
+        {
+          "phrase": "during social interactions",
+          "equivalent": "during social interactions",
+          "note": "场景原词复现。",
+          "index": 35
+        }
+      ]
+    },
+    {
+      "number": 21,
+      "prompt": "What does the speaker say can result from the common behavior of using phones during face-to-face conversations?",
+      "answer": "D",
+      "listen": "区分单次谈话后的感受和反复看手机产生的长期后果；留心结尾是否用词比「关系差」更具体。",
+      "evidence": [
+        43
+      ],
+      "clip": [
+        380.3,
+        394.48
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Elaborate forms of social contact.",
+          "zh": "复杂社交形式",
+          "reason": "elaborate 在原文里是动词，表示研究加深理解，不是说社交形式变复杂。",
+          "tag": "偷换概念",
+          "refs": [
+            42
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Ill effects on one's sense of pride.",
+          "zh": "伤自豪感",
+          "reason": "原文说的是 self-esteem 受影响，不是 pride。",
+          "tag": "偷换概念",
+          "refs": [
+            40
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Poor relationships with others.",
+          "zh": "人际关系差",
+          "reason": "前文的 relationship quality 只是实验中的评价，结尾的 detachment 循环更具体地说明结果。",
+          "tag": "概括不足",
+          "refs": [
+            36,
+            43
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Vicious cycles of detachment.",
+          "zh": "疏离的恶性循环",
+          "reason": "create vicious cycles of detachment 几乎逐词对应 D。",
+          "tag": "原词复现",
+          "refs": [
+            43
+          ]
+        }
+      ],
+      "promptZh": "讲话人说面对面交谈时使用手机这种常见行为会导致什么结果？",
+      "marks": [
+        {
+          "index": 43,
+          "role": "answer",
+          "option": "D",
+          "quote": "vicious cycles of detachment",
+          "reason": "直接对应 D 的结果。"
+        },
+        {
+          "index": 42,
+          "role": "trap",
+          "option": "A",
+          "quote": "elaborate our understanding",
+          "reason": "这里的 elaborate 是动词，表示加深理解，不是复杂形式。"
+        },
+        {
+          "index": 40,
+          "role": "trap",
+          "option": "B",
+          "quote": "self-esteem",
+          "reason": "原文是自尊，不是 pride。"
+        },
+        {
+          "index": 36,
+          "role": "trap",
+          "option": "C",
+          "quote": "the quality of the relationship",
+          "reason": "关系质量变差只是实验评价，结尾结论更具体为疏离循环。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问这种常见玩手机行为会导致什么结果。结尾 This common behavior can create vicious cycles of detachment，create 后直接给出 D。前面参与者对 relationship quality 的评价只是实验层面的发现，结尾用 can create 和 even as we try to connect 说明长期循环。",
+          "refs": [
+            36,
+            43
+          ]
+        }
+      ],
+      "strategy": "题干锁定 result from common behavior。听到 This common behavior 后紧跟 can create，核对 vicious cycles of detachment；A 的 elaborate 不是 complicated forms，与 understanding 分开。",
+      "pairs": [
+        {
+          "phrase": "This common behavior",
+          "equivalent": "the common behavior",
+          "note": "题干同义表达，指示代词替换为定冠词。",
+          "index": 43
+        },
+        {
+          "phrase": "create vicious cycles of detachment",
+          "equivalent": "Vicious cycles of detachment",
+          "note": "考点词原词复现。",
+          "index": 43
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "这段讲话先指出熟悉现象：交谈时看手机很普遍，调查显示九成人最近社交中用过，有证据表明 socially harmful。接着介绍《应用社会心理学杂志》的新研究：参与者看动画并想象自己是近处角色，比较手机闲置、一直玩和间歇玩三种情境。结果发现参与者普遍 negative view，手机出现越多，互动和关系质量越差。研究人员认为，只顾手机会被看作 social exclusion，就像不得不独自在食堂吃饭。结尾指出这种常见行为会形成疏离的恶性循环，即使本意是想与人建立联系。",
+      "refs": [
+        20,
+        22,
+        23,
+        26,
+        28,
+        31,
+        32,
+        33,
+        35,
+        36,
+        37,
+        38,
+        43
+      ]
+    }
+  ]
+}

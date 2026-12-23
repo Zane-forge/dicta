@@ -1,0 +1,728 @@
+{
+  "edition": "2025 年 6 月六级 · 第 2 套",
+  "sectionName": "Section C · Recording 3",
+  "titleEn": "Why We Stop Setting Goals",
+  "titleZh": "我们为何不再设定目标",
+  "summary": "这篇讲座探讨人们为何停止设定目标并停止进步。讲者指出，自我接纳应作为成长基础而非停滞借口；想象力是设定目标的关键，但中年后人们往往停止梦想。最后介绍丹·沙利文的“差距与收获”概念，建议衡量起点而非目标，从而获得积极改变。",
+  "structure": [
+    {
+      "label": "问题与误区",
+      "detail": "从停止设定目标引出自我接纳与成长的关系",
+      "start": 49,
+      "end": 52
+    },
+    {
+      "label": "想象力与中年停滞",
+      "detail": "想象力本是关键工具，但中年后人们停止梦想",
+      "start": 53,
+      "end": 57
+    },
+    {
+      "label": "理性文化与想象力的再认知",
+      "detail": "西方文化重理性，但想象力的力量开始被理解",
+      "start": 58,
+      "end": 60
+    },
+    {
+      "label": "目标变化与衡量误区",
+      "detail": "因目标不断变化导致挫败，并引出差距与收获的对比",
+      "start": 61,
+      "end": 66
+    },
+    {
+      "label": "衡量起点带来的转变",
+      "detail": "回看走过的路能立即改善思维",
+      "start": 67,
+      "end": 70
+    }
+  ],
+  "difficulty": "抽象概念较多，如 self-acceptance、stagnate、the gap and the gain。听时要抓住转折词 yet、instead of、rather than，以及讲者多次用对比强调正确做法与常见误区。",
+  "id": "cet6y202506-t2s3-q22-25",
+  "groupId": "cet6y202506-t2-p3-q16-25",
+  "section": "t2s3",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/2025-06-2.json",
+  "title": "Recording 3 · Questions 22–25",
+  "audio": "cet6y202506/audio/cet6y202506-t2-p3.mp3",
+  "passageAudio": {
+    "start": 444.92,
+    "end": 691.31
+  },
+  "sentences": [
+    {
+      "index": 49,
+      "start": 447.21,
+      "end": 452.01,
+      "text": "Why do we stop making goals for ourselves and stop progressing in life?",
+      "zh": "为什么我们会不再为自己设定目标，也不再在生活中取得进步？",
+      "phrase": "stop making goals",
+      "meaning": "停止设定目标",
+      "grammar": "两个 stop 并列作谓语，making goals 和 progressing 都是动名词，表示停止某种持续的行为。",
+      "listening": "听到开头的 Why do we stop 时，准备听接下来并列的两个方面：目标和进步。"
+    },
+    {
+      "index": 50,
+      "start": 452.99,
+      "end": 458.89,
+      "text": "One reason is the belief that we should accept who we are and not constantly strive to improve ourselves.",
+      "zh": "一个原因是，我们相信应该接纳自己，而不必不断努力提升自己。",
+      "phrase": "strive to improve",
+      "meaning": "努力提升",
+      "grammar": "that 引导同位语从句解释 belief，从句中 accept 和 not constantly strive 并列。",
+      "listening": "抓住 One reason is the belief，后面 that 从句里先听 accept who we are，再听到 not constantly 时留意被否定的是什么。"
+    },
+    {
+      "index": 51,
+      "start": 459.79,
+      "end": 467.87,
+      "text": "The mistake we make with this is that whilst self-acceptance is imperative, it should actually be used as the basis for growth.",
+      "zh": "我们这样想时犯的错在于，尽管自我接纳很重要，但它实际上应当作为成长的基础。",
+      "phrase": "be used as",
+      "meaning": "被用作",
+      "grammar": "whilst 引导让步状语从句，相当于 although；主句 it should actually be used as the basis for growth 强调真正的用法。",
+      "listening": "听到 The mistake 后，留意 whilst 后半句里的 actually，它后面通常会出现讲者真正想强调的内容。"
+    },
+    {
+      "index": 52,
+      "start": 468.89,
+      "end": 478.09,
+      "text": "When we're not growing, learning and seeking improvements in our lives, we tend to stagnate, accepting what is, and stop believing we can be better.",
+      "zh": "当我们不再成长、学习和寻求生活中的改进时，我们往往会停滞不前，接受现状，不再相信自己能变得更好。",
+      "phrase": "tend to stagnate",
+      "meaning": "往往会停滞",
+      "grammar": "When 引导时间状语从句，主句 we tend to stagnate；后面 accepting 和 stop believing 是并列的现在分词短语，补充说明停滞的表现。",
+      "listening": "先听 not growing, learning and seeking improvements，再听主句里的 stagnate。最后 stop believing 进一步说明停滞的后果。"
+    },
+    {
+      "index": 53,
+      "start": 479.71,
+      "end": 484.27,
+      "text": "A key tool for creating goals and progressing, is using our imagination.",
+      "zh": "设定目标和取得进步的一个关键工具，就是运用我们的想象力。",
+      "phrase": "key tool",
+      "meaning": "关键工具",
+      "grammar": "句子主语是 A key tool，for creating goals and progressing 作后置定语，is 后面的 using our imagination 是表语。",
+      "listening": "先抓住 A key tool，然后听 for 后面两个并列的动名词，最后确认工具是 imagination。"
+    },
+    {
+      "index": 54,
+      "start": 485.63,
+      "end": 496.23,
+      "text": "Yet as is so often the case, by the time we've reached midlife, we've stopped dreaming about what we want to achieve and feel quite negatively about goal setting.",
+      "zh": "然而，正如常见的那样，到我们步入中年时，我们已经不再梦想自己想要实现什么，而且对设定目标感到相当消极。",
+      "phrase": "as is so often the case",
+      "meaning": "正如常见的那样",
+      "grammar": "Yet 表示转折；as is so often the case 是固定的非限制性定语从句。by the time 引导时间状语从句，主句用现在完成时表示已经发生的状态。",
+      "listening": "听到 Yet 知道要转折了。接着 as is so often the case，重点听 by the time 后的 midlife，再听主句里 stopped dreaming 和 feel quite negatively 两个并列结果。"
+    },
+    {
+      "index": 55,
+      "start": 497.35,
+      "end": 505.31,
+      "text": "Instead of feeling confidence, happiness and satisfaction from achieving our goals, we feel we are always falling short.",
+      "zh": "我们并没有从实现目标中获得自信、快乐和满足，反而觉得自己总是做得不够。",
+      "phrase": "falling short",
+      "meaning": "达不到标准；做得不够",
+      "grammar": "Instead of 引出被替代的理想状态，主句 we feel we are always falling short 说明现实感受。",
+      "listening": "听到 Instead of 时先记下后面的 confidence, happiness and satisfaction，这些是被对照的理想感受，真正的感受在主句 falling short。"
+    },
+    {
+      "index": 56,
+      "start": 506.51,
+      "end": 509.33,
+      "text": "That leads to disappointment, and we stop dreaming.",
+      "zh": "这又导致失望，于是我们不再梦想。",
+      "phrase": "lead to",
+      "meaning": "导致",
+      "grammar": "That 指代上句“总觉得自己做得不够”的感受。and 连接两个并列结果。",
+      "listening": "听到 That leads to disappointment，注意 disappointment 是结果。紧接着 and we stop dreaming 表示进一步的后果。"
+    },
+    {
+      "index": 57,
+      "start": 510.31,
+      "end": 519.15,
+      "text": "We stop imagining the life we'd like to have or the person we'd like to be, quickly finding ourselves shattered by the pain of our reality.",
+      "zh": "我们不再想象自己想要的生活或想成为的人，很快就发现自己被现实的痛苦击碎。",
+      "phrase": "shattered by",
+      "meaning": "被……击垮；深受打击",
+      "grammar": "主句 We stop imagining，后面两个并列的定语从句修饰 life 和 person。quickly finding ourselves shattered 是现在分词短语作结果状语。",
+      "listening": "先听 We stop imagining，再听 the life 和 the person 两个并列内容。最后的 shattered 说明这种停止想象带来的痛苦结果。"
+    },
+    {
+      "index": 58,
+      "start": 520.67,
+      "end": 527.85,
+      "text": "Up until now, unless we work in the creative industry, we've found the idea of using \"play\" a bit childish.",
+      "zh": "直到现在，除非我们从事创意行业，否则我们一直觉得把“玩”当作方法有点孩子气。",
+      "phrase": "a bit childish",
+      "meaning": "有点孩子气",
+      "grammar": "unless 引导条件状语从句，表示“除非”。主句 we've found the idea ... a bit childish 是现在完成时。",
+      "listening": "听到 Up until now，再听 unless 后的条件。重点抓住主句里 a bit childish 这一评价。"
+    },
+    {
+      "index": 59,
+      "start": 530.75,
+      "end": 533.23,
+      "text": "In the West, we're mostly operating from our heads, the rational mind.",
+      "zh": "在西方，我们大多依赖头脑，也就是理性思维来行事。",
+      "phrase": "operate from",
+      "meaning": "从……出发；依靠……运作",
+      "grammar": "the rational mind 作 our heads 的同位语，说明头脑指理性思维。",
+      "listening": "听到 In the West 后，抓住 mostly operating from our heads。后面的 the rational mind 是对 heads 的解释。"
+    },
+    {
+      "index": 60,
+      "start": 534.17,
+      "end": 542.09,
+      "text": "But it's beginning to be better understood, because using our imagination is actually one of the most powerful things we could ever do.",
+      "zh": "但人们开始更好地理解这一点，因为运用想象力实际上是我们能做的最强大的事情之一。",
+      "phrase": "one of the most powerful",
+      "meaning": "最强大的之一",
+      "grammar": "But 表转折。it's beginning to be better understood 中 it 指运用想象力这种观念。because 引导原因状语从句。",
+      "listening": "听到 But 表示态度转变。重点听 because 后面的 using our imagination 和 one of the most powerful things。"
+    },
+    {
+      "index": 61,
+      "start": 542.87,
+      "end": 552.63,
+      "text": "The problem with finding ourselves irritated for not achieving the goal is because the goal always changes and we're always adapting, whether we realize it or not.",
+      "zh": "我们会因为没能实现目标而烦恼，问题在于目标总是在变化，而且我们也在不断调整，无论我们是否意识到。",
+      "phrase": "finding ourselves irritated",
+      "meaning": "发现自己感到烦躁",
+      "grammar": "主语是 The problem with finding ourselves irritated for not achieving the goal，其中动名词短语作 with 的宾语。is because 后面给出原因，whether we realize it or not 是让步状语从句。",
+      "listening": "先抓住 finding ourselves irritated，再听 is because 后面的 the goal always changes 和 we're always adapting。最后 whether 表示无论是否意识到。"
+    },
+    {
+      "index": 62,
+      "start": 553.51,
+      "end": 558.05,
+      "text": "What happens, therefore, is that we end up feeling like we're never going to reach our goals.",
+      "zh": "因此，结果就是我们最终感觉自己永远也达不到目标。",
+      "phrase": "end up feeling",
+      "meaning": "最终感到",
+      "grammar": "What happens is that... 是主从句结构，that 引导表语从句。end up 后接动名词 feeling。",
+      "listening": "听到 therefore 表示结果，重点听 end up feeling 后面的内容，never going to reach our goals 表示一种绝望感。"
+    },
+    {
+      "index": 63,
+      "start": 559.01,
+      "end": 565.99,
+      "text": "And herein lies one of the biggest misconceptions and reasons for failure, dissatisfaction and unhappiness.",
+      "zh": "而这里正隐藏着最大的误解之一，也是失败、不满和不快乐的原因之一。",
+      "phrase": "herein lies",
+      "meaning": "这里正存在；就在此处",
+      "grammar": "herein lies 是倒装结构，主语是 one of the biggest misconceptions and reasons...。and 连接两个名词短语。",
+      "listening": "听到 And herein lies 时，注意后面会出现关键名词 misconceptions 和 reasons，并听清 reasons 后面并列的三个内容。"
+    },
+    {
+      "index": 64,
+      "start": 566.83,
+      "end": 570.51,
+      "text": "We measure against the goal, rather than where we've come from.",
+      "zh": "我们总是拿目标来衡量，而不是衡量自己已经走了多远。",
+      "phrase": "measure against",
+      "meaning": "以……为标准来衡量",
+      "grammar": "rather than 连接两个比较对象：the goal 和 where we've come from。where we've come from 是名词性从句。",
+      "listening": "先听 measure against the goal，再听 rather than 后面被忽略的对象 where we've come from。"
+    },
+    {
+      "index": 65,
+      "start": 571.33,
+      "end": 574.39,
+      "text": "Dan Sullivan calls this \"the gap and the gain\".",
+      "zh": "丹·沙利文把这称为“差距与收获”。",
+      "phrase": "calls this",
+      "meaning": "把这称为",
+      "grammar": "直接引语作宾语补足语。this 指上句衡量的两种方式。",
+      "listening": "听到人名 Dan Sullivan 时，留意他提出的称呼 the gap and the gain。"
+    },
+    {
+      "index": 66,
+      "start": 575.23,
+      "end": 583.19,
+      "text": "We measure always against the goal, which we never feel we're reaching, rather than the gain, that is where we've come from.",
+      "zh": "我们总是拿目标来衡量，却总觉得自己没有达到，而不是衡量收获，也就是我们已经走了多远。",
+      "phrase": "rather than the gain",
+      "meaning": "而不是衡量收获",
+      "grammar": "which 引导非限制性定语从句，补充说明 the goal；that is 在这里解释 the gain，相当于 which means。",
+      "listening": "注意重复的 measure always against the goal，然后听 rather than the gain，后面 that is where we've come from 是对 gain 的解释。"
+    },
+    {
+      "index": 67,
+      "start": 583.93,
+      "end": 589.19,
+      "text": "In measuring where we've come from, rather than where we're trying to get to, we see results.",
+      "zh": "当我们衡量自己从哪里来，而不是试图到达哪里时，我们就会看到成果。",
+      "phrase": "see results",
+      "meaning": "看到成果",
+      "grammar": "介词短语 In measuring... 作状语，其中 rather than 连接两个 where 从句。主句 we see results。",
+      "listening": "先听 In measuring where we've come from，再听 rather than where we're trying to get to，最后听主句结果 we see results。"
+    },
+    {
+      "index": 68,
+      "start": 590.75,
+      "end": 593.11,
+      "text": "We see things we've taken for granted, or not noticed.",
+      "zh": "我们会看到那些我们曾经视为理所当然或未曾留意的事情。",
+      "phrase": "take for granted",
+      "meaning": "视为理所当然",
+      "grammar": "things 后面是省略了 that 的定语从句，or 连接两个并列的谓语部分。",
+      "listening": "听到 We see things，接着听两个描述这些事情的成分 taken for granted 和 not noticed。"
+    },
+    {
+      "index": 69,
+      "start": 593.93,
+      "end": 602.51,
+      "text": "It's a simple, yet profound change in perception, and what I love about it is the power it has to instantly shift us up a gear.",
+      "zh": "这是感知上一个简单却深刻的转变，我喜欢它的地方在于它能立刻让我们提升一个层次。",
+      "phrase": "shift us up a gear",
+      "meaning": "让我们提升一个层次；使我们加速前进",
+      "grammar": "yet 表示转折，simple 和 profound 对比。and 后是 what 引导的主语从句，表语 the power 后接定语从句 it has。",
+      "listening": "听到 It's a simple, yet profound change，注意简单的和深刻的并列。后面 what I love about it 引出讲者的评价，shift us up a gear 表示积极影响。"
+    },
+    {
+      "index": 70,
+      "start": 603.33,
+      "end": 608.71,
+      "text": "It's so, so simple, yet has an immediate, positive impact on our thinking.",
+      "zh": "它真的非常简单，却能立即对我们的思维产生积极影响。",
+      "phrase": "immediate, positive impact",
+      "meaning": "立即的积极影响",
+      "grammar": "so, so simple 重复加强语气，yet 表示转折，has 的主语仍是 It。",
+      "listening": "听到 It's so, so simple，然后等 yet 后面的 has an immediate, positive impact on our thinking。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 22,
+      "prompt": "What should self-acceptance be used as according to the speaker?",
+      "answer": "C",
+      "listen": "听 self-acceptance 出现时，区分讲者转述的想法和自己提出的用法，尤其听 actually 后面。",
+      "evidence": [
+        51
+      ],
+      "clip": [
+        452.92,
+        467.89
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "The motive for hard work.",
+          "zh": "努力工作的动力",
+          "tag": "概念替换",
+          "reason": "growth 范围是自我成长，录音没有把它限为努力工作的动力。",
+          "refs": [
+            51
+          ]
+        },
+        {
+          "key": "B",
+          "text": "The reason for stagnation.",
+          "zh": "停滞不前的原因",
+          "tag": "因果倒置",
+          "reason": "讲者随后说停止成长、学习和寻求改进才会导致停滞。",
+          "refs": [
+            52
+          ]
+        },
+        {
+          "key": "C",
+          "text": "The basis for self-improvement.",
+          "zh": "提升自己的基础",
+          "tag": "原文概括",
+          "reason": "basis for growth 和 basis for self-improvement 表示同一个作用。",
+          "refs": [
+            51
+          ]
+        },
+        {
+          "key": "D",
+          "text": "The justification for self-confidence.",
+          "zh": "自信的理由",
+          "tag": "无中生有",
+          "reason": "自信出现在后文讨论达成目标的感受，没把自我接纳说成自信的理由。",
+          "refs": [
+            55
+          ]
+        }
+      ],
+      "promptZh": "讲者认为自我接纳应该被用作什么？",
+      "marks": [
+        {
+          "index": 51,
+          "role": "answer",
+          "option": "C",
+          "quote": "basis for growth",
+          "reason": "直接对应 self-improvement。"
+        },
+        {
+          "index": 52,
+          "role": "trap",
+          "option": "B",
+          "quote": "we tend to stagnate",
+          "reason": "这里说停止成长会导致停滞，而不是自我接纳导致停滞。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问自我接纳应该被用作什么。听到 self-acceptance 时，先别急着选“接受自己”相关的选项。讲者先用 whilst 让步，说自我接纳很重要，接着 actually 后才给出真正用途：it should actually be used as the basis for growth。basis for growth 换一种说法就是选项 C 的 basis for self-improvement。B 提到的停滞是停止成长造成的结果，不是自我接纳的作用。",
+          "refs": [
+            51,
+            52
+          ]
+        }
+      ],
+      "strategy": "题干问 should...be used as。先定位 self-acceptance 出现的让步句，抓住 actually 后面的真正态度，不要停在 accept who we are 或 imperative 上。",
+      "pairs": [
+        {
+          "phrase": "self-acceptance",
+          "equivalent": "self-acceptance",
+          "note": "原词复现。",
+          "index": 51
+        },
+        {
+          "phrase": "basis for growth",
+          "equivalent": "basis for self-improvement",
+          "note": "growth 与 self-improvement 同义替换。",
+          "index": 51
+        }
+      ]
+    },
+    {
+      "number": 23,
+      "prompt": "What do people tend to do when they have reached midlife?",
+      "answer": "D",
+      "listen": "听 midlife 前后有没有转折。特别分清实际感受与 instead of 后被拿来对照的理想状态。",
+      "evidence": [
+        57
+      ],
+      "clip": [
+        479.64,
+        519.15
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Feel confidence, happiness and satisfaction.",
+          "zh": "感到自信幸福满足",
+          "tag": "反向干扰",
+          "reason": "自信、快乐、满足出现在 instead of 后，是现实感受的对照。",
+          "refs": [
+            55
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Believe they have achieved their life goals.",
+          "zh": "相信人生目标已达成",
+          "tag": "原文相反",
+          "reason": "原声说他们总觉得自己没有达到，没说相信已经达成。",
+          "refs": [
+            55
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Use a key tool for setting ambitious goals.",
+          "zh": "借助工具设更大目标",
+          "tag": "曲解原意",
+          "reason": "imagination 本来是有用的工具，中年部分讲的是许多人停止使用它来想未来。",
+          "refs": [
+            53,
+            54
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Stop imagining further progress in life.",
+          "zh": "不再想象自己还能进步",
+          "tag": "原文概括",
+          "reason": "stopped dreaming 和 stop imagining 连续指向不再想象未来的进步。",
+          "refs": [
+            54,
+            57
+          ]
+        }
+      ],
+      "promptZh": "人们到了中年后往往会怎么做？",
+      "marks": [
+        {
+          "index": 57,
+          "role": "answer",
+          "option": "D",
+          "quote": "We stop imagining",
+          "reason": "直接对应停止想象。"
+        },
+        {
+          "index": 55,
+          "role": "trap",
+          "option": "A",
+          "quote": "Instead of feeling confidence, happiness and satisfaction",
+          "reason": "这些是理想状态，不是现实感受。"
+        },
+        {
+          "index": 55,
+          "role": "trap",
+          "option": "B",
+          "quote": "we feel we are always falling short",
+          "reason": "说明人们觉得自己没达到目标，与 B 相反。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问人们到中年后往往会怎样。先听到 by the time we've reached midlife，接着讲者说 stopped dreaming 和 feel quite negatively。后面继续解释 Instead of...，说明自信、快乐、满足是理想状态，现实是总觉得自己 falling short，于是 stop dreaming，再到 stop imagining。所以 D 的 stop imagining further progress 就是原文的概括。A 把理想状态当成现实，B 与原文相反，C 曲解了 imagination 的作用。",
+          "refs": [
+            54,
+            55,
+            57
+          ]
+        }
+      ],
+      "strategy": "题干锁定 midlife。听到 midlife 后，抓 stopped dreaming 和后面的 instead of、falling short 等，确认人们停止想象未来，而不是感到满足或实现目标。",
+      "pairs": [
+        {
+          "phrase": "stopped dreaming",
+          "equivalent": "Stop imagining",
+          "note": "停止梦想即停止想象未来。",
+          "index": 54
+        },
+        {
+          "phrase": "We stop imagining",
+          "equivalent": "Stop imagining",
+          "note": "原词复现。",
+          "index": 57
+        }
+      ]
+    },
+    {
+      "number": 24,
+      "prompt": "Why do we find ourselves irritated for not achieving the goal?",
+      "answer": "B",
+      "listen": "遇到 irritated 时听它后面的 because。讲者可能先直接交代原因，随后再说人们衡量目标时的误区。",
+      "evidence": [
+        61
+      ],
+      "clip": [
+        534.1,
+        552.65
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "We feel we are always falling behind others.",
+          "zh": "总觉得落后于别人",
+          "tag": "无中生有",
+          "reason": "讨论的比较基准是自己的目标或过去，没有拿别人作比较。",
+          "refs": [
+            61
+          ]
+        },
+        {
+          "key": "B",
+          "text": "We have to adapt to the ever-changing goal.",
+          "zh": "不得不适应不断变化的目标",
+          "tag": "原文概括",
+          "reason": "因为目标一直在变、人也跟着调整，未达目标才会不断令人烦恼。",
+          "refs": [
+            61
+          ]
+        },
+        {
+          "key": "C",
+          "text": "There are various misconceptions about goal setting.",
+          "zh": "对设目标有各种误解",
+          "tag": "错位因果",
+          "reason": "后文确实举了衡量进步的误区，紧跟 irritated 给出的原因是目标与本人都在变化。",
+          "refs": [
+            61,
+            63
+          ]
+        },
+        {
+          "key": "D",
+          "text": "There are always problems with the goal originally set.",
+          "zh": "最初设下的目标总有问题",
+          "tag": "过度推断",
+          "reason": "目标会变化这点有依据，录音没有断言最初的设定总有问题。",
+          "refs": [
+            61
+          ]
+        }
+      ],
+      "promptZh": "为什么我们会因为没能实现目标而感到烦恼？",
+      "marks": [
+        {
+          "index": 61,
+          "role": "answer",
+          "option": "B",
+          "quote": "because the goal always changes and we're always adapting",
+          "reason": "直接给出两个并列原因。"
+        },
+        {
+          "index": 63,
+          "role": "trap",
+          "option": "C",
+          "quote": "one of the biggest misconceptions",
+          "reason": "misconceptions 出现在后文，不是本题直接原因。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问为什么没达成目标会让我们烦恼。听到 irritated for not achieving the goal 后，紧跟的是 is because。because 后面给出两个并列原因：the goal always changes 和 we're always adapting。这说明目标不断变化，我们也得不断调整，所以总觉得追不上，选 B。C 提到的 misconceptions 出现在后文，是另一个话题，不是本题直接原因。D 把目标会变化夸大成最初的目标有问题。",
+          "refs": [
+            61,
+            63
+          ]
+        }
+      ],
+      "strategy": "题干问原因。先定位 irritated for not achieving the goal，再听 is because 后的两个并列成分。注意区分后文衡量标准的误区，那是另一个问题。",
+      "pairs": [
+        {
+          "phrase": "finding ourselves irritated for not achieving the goal",
+          "equivalent": "find ourselves irritated for not achieving the goal",
+          "note": "题干原词复现，仅时态变化。",
+          "index": 61
+        },
+        {
+          "phrase": "because the goal always changes and we're always adapting",
+          "equivalent": "adapt to the ever-changing goal",
+          "note": "把目标和人的变化概括为不断适应。",
+          "index": 61
+        }
+      ]
+    },
+    {
+      "number": 25,
+      "prompt": "What does the speaker say has an immediate positive impact on our thinking?",
+      "answer": "C",
+      "listen": "把 gap 和 gain 记在两边。留意哪一种是旧习惯，哪一种会带来思维上的积极变化。",
+      "evidence": [
+        70
+      ],
+      "clip": [
+        558.94,
+        608.83
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "A noticeable change in the number of goals to achieve.",
+          "zh": "改变要达成的目标数量",
+          "tag": "无中生有",
+          "reason": "改的是衡量进步的参照点，讲者没有讨论增减目标数量。",
+          "refs": []
+        },
+        {
+          "key": "B",
+          "text": "Measuring always against the gap rather than the gain.",
+          "zh": "总拿目标差距作衡量标准",
+          "tag": "反向干扰",
+          "reason": "总跟目标的差距比是会让人挫败的旧做法。",
+          "refs": [
+            64,
+            66
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Measuring where we've come from instead of measuring against the goal.",
+          "zh": "回看走了多远来衡量进步",
+          "tag": "原文概括",
+          "reason": "和从前的自己比，就会看见已经取得的成果，这个视角转换能马上改善想法。",
+          "refs": [
+            64,
+            66,
+            67,
+            70
+          ]
+        },
+        {
+          "key": "D",
+          "text": "A proper conception of what we fail to notice in trying to achieve our goals.",
+          "zh": "正确认识追目标时没注意的事",
+          "tag": "结果而非做法",
+          "reason": "看见以往忽略的东西是采用新衡量方式之后的结果，原声提出的做法是回看自己的进步。",
+          "refs": [
+            68
+          ]
+        }
+      ],
+      "promptZh": "讲者说哪件事能立即对思维产生积极影响？",
+      "marks": [
+        {
+          "index": 70,
+          "role": "answer",
+          "option": "C",
+          "quote": "an immediate, positive impact on our thinking",
+          "reason": "直接对应题干中的积极影响。"
+        },
+        {
+          "index": 69,
+          "role": "support",
+          "option": "C",
+          "quote": "shift us up a gear",
+          "reason": "指这种视角转变带来的积极推动。"
+        },
+        {
+          "index": 64,
+          "role": "trap",
+          "option": "B",
+          "quote": "measure against the goal, rather than where we've come from",
+          "reason": "这是旧做法，让人总盯着差距。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问什么能立即对思维产生积极影响。听完最后一句 it's so simple, yet has an immediate, positive impact 时，要往前找回 it 指代的内容。前面讲的是不要总拿目标衡量，而要衡量 where we've come from，也就是 measuring the gain 而不是 the gap。C 把这种新做法概括为 Measuring where we've come from instead of measuring against the goal。B 说的是旧做法，A 和 D 都偏离了衡量参照点这个核心。",
+          "refs": [
+            64,
+            66,
+            67,
+            69,
+            70
+          ]
+        }
+      ],
+      "strategy": "题干关键词 immediate positive impact 出现在结尾。先定位这句，再借助 it 回指前文说的衡量方式。区分 gap 和 gain，别选成旧做法。",
+      "pairs": [
+        {
+          "phrase": "measuring where we've come from",
+          "equivalent": "Measuring where we've come from",
+          "note": "原词复现。",
+          "index": 67
+        },
+        {
+          "phrase": "rather than where we're trying to get to",
+          "equivalent": "instead of measuring against the goal",
+          "note": "不同表述，意思相同。",
+          "index": 67
+        },
+        {
+          "phrase": "an immediate, positive impact on our thinking",
+          "equivalent": "immediate positive impact on our thinking",
+          "note": "题干关键词复现。",
+          "index": 70
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "这篇讲座回答了一个核心问题：我们为什么不再设定目标、不再进步。开头先指出一个常见错误观念：认为接纳自己就不必努力提升；讲者修正说自我接纳应作为成长基础，否则人会停滞。接着提出想象力是关键工具，但人到中年往往停止梦想，总觉得自己做得不够，最终失望。后半部分引入 gap 和 gain 的对比，解释挫败源于总拿目标而非起点衡量，并建议衡量 already come from，这样能立即改善思维。",
+      "refs": [
+        49,
+        51,
+        54,
+        57,
+        64,
+        67,
+        70
+      ]
+    }
+  ]
+}

@@ -1,0 +1,532 @@
+{
+  "edition": "2024 年 12 月四级 · 第 1 套",
+  "sectionName": "Section C · Passage 1",
+  "titleEn": "Why Kids Need Physical Activity",
+  "titleZh": "孩子为什么需要体育活动",
+  "summary": "文章强调儿童每天需要时间跑跳玩耍，并从建立自信、发展运动技能、减轻压力、培养终身运动习惯等方面阐述体育活动的益处。对于不爱竞争性运动的孩子，还可以选择想象游戏、非竞争性游戏或园艺等替代活动。",
+  "structure": [
+    {
+      "label": "引入运动的重要性",
+      "detail": "孩子每天需要跑跳玩耍，这些活动带来多方面益处",
+      "start": 0,
+      "end": 1
+    },
+    {
+      "label": "第一点：天生愿望",
+      "detail": "孩子天生喜欢克服挑战和冒险，这有助于建立自信和解决问题的能力",
+      "start": 2,
+      "end": 3
+    },
+    {
+      "label": "第二点：发展运动技能",
+      "detail": "运动发展大肌肉技能和精细动作技能",
+      "start": 4,
+      "end": 4
+    },
+    {
+      "label": "第三点：减压与情绪调节",
+      "detail": "规律活动能减轻压力抑郁，改善专注与自我调节",
+      "start": 5,
+      "end": 7
+    },
+    {
+      "label": "最后一点：养成习惯要早",
+      "detail": "体育活动对身心健康重要，早期积极体验能培养终身热爱",
+      "start": 8,
+      "end": 9
+    },
+    {
+      "label": "补充替代活动",
+      "detail": "不爱竞争性运动的孩子也有其他选择",
+      "start": 10,
+      "end": 11
+    }
+  ],
+  "difficulty": "文章用 To begin with, Secondly, Thirdly, Finally 连接不同益处，但各点内容相近，容易混淆。第16题需区分孩子天生的愿望和活动带来的好处；第17题需注意 American Psychological Association 这个信息来源；第18题要抓住 starts early，与 lifelong 区分。",
+  "id": "cet4y202412-t1s3-q16-18",
+  "groupId": "cet4y202412-t1-p3-q16-25",
+  "section": "t1s3",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/cet4-2024-12-1.json",
+  "title": "Passage 1 · Questions 16–18",
+  "audio": "cet4y202412/audio/cet4y202412-t1-p3.mp3",
+  "passageAudio": {
+    "start": 0,
+    "end": 193.6
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "start": 0.95,
+      "end": 6.07,
+      "text": "Kids need time every day to run, jump, stretch and play.",
+      "zh": "孩子们每天都需要时间跑、跳、伸展和玩耍。",
+      "phrase": "need time to do",
+      "meaning": "需要时间做某事",
+      "grammar": "句子以 Kids 为主语，need 是谓语，time 是宾语，后面 to run... play 是不定式短语说明时间用于做什么。",
+      "listening": "听到 every day 后，连续捕捉 run, jump, stretch, play 四个动作。"
+    },
+    {
+      "index": 1,
+      "start": 6.61,
+      "end": 16.43,
+      "text": "These experiences have been shown to build children's confidence and pleasure in physical activities, develop their motor skills, and even improve emotional well-being.",
+      "zh": "这些经历已被证明能建立孩子在体育活动中的信心和乐趣，发展他们的运动技能，甚至改善情绪健康。",
+      "phrase": "be shown to do",
+      "meaning": "被证明能做某事",
+      "grammar": "These experiences 指上句的跑跳玩耍。have been shown to 后接三个并列动词短语：build..., develop..., and even improve...，even 表示递进。",
+      "listening": "先听到 build，再跟住 develop 和 even improve，三个好处并列出现。"
+    },
+    {
+      "index": 2,
+      "start": 16.99,
+      "end": 24.03,
+      "text": "To begin with, children seem to have a natural desire to overcome challenges and take risks.",
+      "zh": "首先，孩子们似乎天生就有克服挑战和冒险的愿望。",
+      "phrase": "a natural desire to do",
+      "meaning": "做某事的天生愿望",
+      "grammar": "To begin with 引出第一点。seem to have 表示似乎有，to overcome challenges and take risks 是 desire 的后置定语，说明愿望的内容。",
+      "listening": "听到 To begin with 后，等待 natural desire，再抓 to 后面的两个动作。"
+    },
+    {
+      "index": 3,
+      "start": 24.73,
+      "end": 33.75,
+      "text": "Taking healthy risks through physical movement builds children's confidence and ability to solve problems and persist through frustration.",
+      "zh": "通过身体活动承担健康的风险能建立孩子的信心，以及解决问题和在挫折中坚持的能力。",
+      "phrase": "persist through frustration",
+      "meaning": "在挫折中坚持不懈",
+      "grammar": "动名词短语 Taking healthy risks 作主语，builds 是谓语。through physical movement 说明方式，to solve problems and persist through frustration 修饰 ability。",
+      "listening": "先听到 Taking healthy risks，再听 builds 后面接的两个能力：solve problems 和 persist。"
+    },
+    {
+      "index": 4,
+      "start": 35.09,
+      "end": 50.91,
+      "text": "Secondly, movement activities build children's big body skills such as coordination and balance, as well as the fine motor skills they need for tasks like writing, tying their shoes, or throwing and catching a ball.",
+      "zh": "第二，运动活动能建立孩子的大肌肉技能，如协调性和平衡能力，以及他们完成写字、系鞋带或投接球等任务所需的精细动作技能。",
+      "phrase": "as well as",
+      "meaning": "也，以及",
+      "grammar": "Secondly 引出第二点。主语是 movement activities，谓语 build，宾语是 big body skills 和 fine motor skills。such as 举例，they need for tasks 是定语从句修饰 fine motor skills，like 后举例。",
+      "listening": "听到 Secondly 后，先抓 big body skills 的例子，再听 as well as 后面的 fine motor skills。"
+    },
+    {
+      "index": 5,
+      "start": 51.95,
+      "end": 65.67,
+      "text": "Thirdly, according to the American Psychological Association, regular physical activity (and especially outdoor activity) reduces children's stress and depression, and improves their ability to focus and learn.",
+      "zh": "第三，根据美国心理学会，规律的体育活动（尤其是户外活动）能减轻儿童的压力和抑郁，并提高他们专注和学习的能力。",
+      "phrase": "according to",
+      "meaning": "根据，按照",
+      "grammar": "Thirdly 引出第三点。according to 后的机构是信息来源。主语 regular physical activity，谓语 reduces 和 improves 并列，括号内容补充尤其户外活动。",
+      "listening": "听到 Thirdly 后，注意 according to 后的机构名，再听 reduces 和 improves 后的具体好处。"
+    },
+    {
+      "index": 6,
+      "start": 65.67,
+      "end": 74.93,
+      "text": "Regular exercise can significantly improve self-regulation and decrease disciplinary consequences for negative behavior.",
+      "zh": "规律锻炼能显著改善自我调节能力，并减少不良行为带来的纪律后果。",
+      "phrase": "self-regulation",
+      "meaning": "自我调节",
+      "grammar": "主语 Regular exercise，情态动词 can 后接两个并列动词 improve 和 decrease。significantly 修饰 improve，for negative behavior 说明 disciplinary consequences 的来源。",
+      "listening": "听到 Regular exercise 后，跟住 improve 和 decrease 两个方向相反的动词。"
+    },
+    {
+      "index": 7,
+      "start": 76.57,
+      "end": 86.03,
+      "text": "Physical activity provides a positive outlet for frustration, anxiety, or anger and can become a healthy coping skill throughout life.",
+      "zh": "体育活动为挫折、焦虑或愤怒提供了一个积极的出口，并能成为贯穿一生的健康应对技能。",
+      "phrase": "a positive outlet for",
+      "meaning": "……的积极宣泄途径",
+      "grammar": "主语 Physical activity，谓语 provides，宾语 a positive outlet，for 后接三种负面情绪。and 连接第二个谓语 can become，a healthy coping skill 是表语。",
+      "listening": "听到 provides a positive outlet，再听 for 后面的情绪词，然后跟住 can become a healthy coping skill。"
+    },
+    {
+      "index": 8,
+      "start": 86.03,
+      "end": 96.49,
+      "text": "Finally, we know that physical activity is important for our physical and mental health, and cultivating the habit of physical activity starts early.",
+      "zh": "最后，我们知道体育活动对我们的身心健康很重要，而且养成体育活动的习惯要趁早。",
+      "phrase": "cultivating the habit of",
+      "meaning": "培养……的习惯",
+      "grammar": "Finally 引出最后一点。we know 后接 that 宾语从句，从句由 and 连接两部分：前半句说体育活动重要，后半句说养成习惯 starts early。",
+      "listening": "听到 Finally 后，先听 physical and mental health，再抓 cultivating the habit 和 starts early。"
+    },
+    {
+      "index": 9,
+      "start": 97.35,
+      "end": 105.23,
+      "text": "Children are more likely to develop a lifelong love of physical activity from frequent positive early experiences.",
+      "zh": "如果早年经常有积极体验，孩子更有可能对体育活动产生终身的热爱。",
+      "phrase": "be more likely to",
+      "meaning": "更有可能做某事",
+      "grammar": "主语 Children，are more likely to develop 表示更可能发展出。from frequent positive early experiences 说明来源。",
+      "listening": "听到 more likely 后，抓 develop 后面的 lifelong love，再听 from 后的 early experiences。"
+    },
+    {
+      "index": 10,
+      "start": 106.05,
+      "end": 111.27,
+      "text": "Not every child enjoys competitive sports or playing with balls and that's OK.",
+      "zh": "不是每个孩子都喜欢竞技体育或球类运动，这没关系。",
+      "phrase": "Not every child",
+      "meaning": "并非每个孩子",
+      "grammar": "Not every 表示部分否定。主语是 every child，谓语 enjoys，宾语 competitive sports 和 playing with balls。and that's OK 是一个独立分句，表示这是可接受的。",
+      "listening": "听到 Not every child，注意部分否定，再听 competitive sports 和 playing with balls。"
+    },
+    {
+      "index": 11,
+      "start": 111.67,
+      "end": 121.33,
+      "text": "There are plenty of other options such as imaginative play, non-competitive games, and gardening or nature experiences.",
+      "zh": "还有很多其他选择，如想象游戏、非竞争性游戏、园艺或自然体验。",
+      "phrase": "plenty of",
+      "meaning": "大量的，充足的",
+      "grammar": "There are 句型，主语 other options，such as 后举例，列举了三种活动。",
+      "listening": "听到 such as 后，连续听 imaginative play, non-competitive games, gardening or nature experiences 三个例子。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 16,
+      "prompt": "What do children seem to have a natural desire to do?",
+      "answer": "B",
+      "listen": "听正文时先留意自然想做的动作。",
+      "evidence": [
+        2
+      ],
+      "clip": [
+        6.54,
+        24.13
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Play outdoors and enjoy themselves.",
+          "zh": "在户外玩耍并享受乐趣。",
+          "reason": "开头提到孩子每天需要跑跳玩耍，但题目问的是天生的愿望，而 natural desire 指的是克服挑战和冒险。A 把日常活动当成了天生愿望。",
+          "tag": "过度推断",
+          "refs": [
+            0
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Beat challenges and take risks.",
+          "zh": "战胜挑战并承担风险。",
+          "reason": "原文说 children seem to have a natural desire to overcome challenges and take risks，B 用 Beat 替换 overcome，保留 challenges 和 take risks，语义一致。",
+          "tag": "同义替换",
+          "refs": [
+            2
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Take care of their well-being.",
+          "zh": "照顾自己的健康。",
+          "reason": "well-being 出现在运动益处的描述中，不是孩子天生想做的事。",
+          "tag": "主体偷换",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Grow up strong and healthy.",
+          "zh": "健康强壮地成长。",
+          "reason": "原文只说身心健康重要，没提到孩子天生想长得强壮健康。",
+          "tag": "过度推断",
+          "refs": [
+            8
+          ]
+        }
+      ],
+      "promptZh": "孩子们似乎天生想做什么？",
+      "marks": [
+        {
+          "index": 2,
+          "role": "answer",
+          "option": "B",
+          "quote": "overcome challenges and take risks",
+          "reason": "直接对应 B 项的 Beat challenges and take risks。"
+        },
+        {
+          "index": 0,
+          "role": "trap",
+          "option": "A",
+          "quote": "play",
+          "reason": "开头提到 play，但并不是 natural desire 的具体内容，A 偷换了对象。"
+        },
+        {
+          "index": 1,
+          "role": "trap",
+          "option": "C",
+          "quote": "emotional well-being",
+          "reason": "well-being 是运动带来的益处，不是孩子天生愿望。"
+        },
+        {
+          "index": 8,
+          "role": "trap",
+          "option": "D",
+          "quote": "physical and mental health",
+          "reason": "健康是重要性，不是天生的愿望。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问孩子天生想做什么。听到 To begin with 后，抓住 natural desire to overcome challenges and take risks。前面的 play 只是每日活动，well-being 是运动好处，都不是天生愿望。正确选项 B 用 Beat 替换 overcome，含义一致。",
+          "refs": [
+            0,
+            1,
+            2
+          ]
+        }
+      ],
+      "strategy": "题干问 natural desire，定位到 To begin with 后的 natural desire to overcome challenges and take risks。正确选项 B 用 beat 替换 overcome。注意不要被前面的 play 和后面的 well-being 干扰。",
+      "pairs": [
+        {
+          "phrase": "natural desire",
+          "equivalent": "natural desire",
+          "note": "题干原词复现。",
+          "index": 2
+        },
+        {
+          "phrase": "overcome challenges",
+          "equivalent": "Beat challenges",
+          "note": "overcome 与 beat 同义替换。",
+          "index": 2
+        },
+        {
+          "phrase": "take risks",
+          "equivalent": "take risks",
+          "note": "原词复现。",
+          "index": 2
+        }
+      ]
+    },
+    {
+      "number": 17,
+      "prompt": "According to the American Psychological Association, what does regular physical activity do to children?",
+      "answer": "C",
+      "listen": "听正文时先留意听谁给出的作用。",
+      "evidence": [
+        5
+      ],
+      "clip": [
+        35.02,
+        65.77
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Enable them to develop their motor skills.",
+          "zh": "使他们能够发展运动技能。",
+          "reason": "发展动作技能是第二点内容，不是美国心理学会的结论。听到机构名后要等 reduces。",
+          "tag": "张冠李戴",
+          "refs": [
+            4
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Help them to conceal their frustration.",
+          "zh": "帮助他们掩饰挫败感。",
+          "reason": "原文说运动给挫败感提供积极出口，不是 conceal 掩饰。",
+          "tag": "反向干扰",
+          "refs": [
+            7
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Reduce their stress and depression.",
+          "zh": "减轻他们的压力和抑郁。",
+          "reason": "reduces children's stress and depression 说经常活动能缓解孩子的压力和抑郁；提高专注力是同句的另一个好处。",
+          "tag": "同义复现",
+          "refs": [
+            5
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Prevent them from feeling lonely.",
+          "zh": "防止他们感到孤独。",
+          "reason": "学会提到压力、抑郁，以及专注和学习能力，没有把预防孤独列在这项结论里。",
+          "tag": "原文未提",
+          "refs": []
+        }
+      ],
+      "promptZh": "根据美国心理学会，规律体育活动对儿童有什么作用？",
+      "marks": [
+        {
+          "index": 5,
+          "role": "answer",
+          "option": "C",
+          "quote": "reduces children's stress and depression",
+          "reason": "APA 给出的结论之一，直接对应 C 项。"
+        },
+        {
+          "index": 4,
+          "role": "trap",
+          "option": "A",
+          "quote": "motor skills",
+          "reason": "发展运动技能是第二点，不是 APA 的结论。"
+        },
+        {
+          "index": 7,
+          "role": "trap",
+          "option": "B",
+          "quote": "positive outlet for frustration",
+          "reason": "原文说积极出口，B 说 conceal 掩饰，方向相反。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干指定 American Psychological Association，所以先听机构名。然后抓 reduces children's stress and depression，对应 C 项。A 的 motor skills 属于第二点，B 的 conceal 与原文 positive outlet 相反，D 未提及。",
+          "refs": [
+            4,
+            5,
+            7
+          ]
+        }
+      ],
+      "strategy": "题干指定 American Psychological Association，先听机构名，再抓 reduces 后的 stress and depression。选项 A 的 motor skills 属于第二点，B 的 conceal 与 positive outlet 相反，D 未提及。",
+      "pairs": [
+        {
+          "phrase": "regular physical activity",
+          "equivalent": "regular physical activity",
+          "note": "题干原词复现。",
+          "index": 5
+        },
+        {
+          "phrase": "reduces children's stress and depression",
+          "equivalent": "Reduce their stress and depression",
+          "note": "原文 reduces children's 对应选项 Reduce their，主体换为代词。",
+          "index": 5
+        }
+      ]
+    },
+    {
+      "number": 18,
+      "prompt": "What does the passage say about cultivating the habit of physical activity?",
+      "answer": "A",
+      "listen": "听正文时先留意习惯从什么时候开始。",
+      "evidence": [
+        8
+      ],
+      "clip": [
+        76.5,
+        96.59
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "It begins early.",
+          "zh": "它从早期开始。",
+          "reason": "cultivating the habit 指养成活动习惯，starts early 把题目的重点落到开始得早。",
+          "tag": "同义替换",
+          "refs": [
+            8
+          ]
+        },
+        {
+          "key": "B",
+          "text": "It proves demanding.",
+          "zh": "它证明很费力。",
+          "reason": "前面说运动给孩子克服挑战的机会。讲养成习惯时强调从小开始，没有评价这个过程有多难。",
+          "tag": "原文未提",
+          "refs": []
+        },
+        {
+          "key": "C",
+          "text": "It calls for lifelong efforts.",
+          "zh": "它需要终身努力。",
+          "reason": "lifelong 形容从小积累好体验后，对运动的喜爱可以持续一生。选项把它挪来形容要付出一辈子的努力。",
+          "tag": "概念混淆",
+          "refs": [
+            9
+          ]
+        },
+        {
+          "key": "D",
+          "text": "It lies in nature experiences.",
+          "zh": "它在于自然体验。",
+          "reason": "亲近自然和园艺都是留给不爱竞技运动的孩子的活动例子。它们是可选做法，没被说成养成习惯的必要途径。",
+          "tag": "以偏概全",
+          "refs": [
+            11
+          ]
+        }
+      ],
+      "promptZh": "关于养成体育活动的习惯，文章说了什么？",
+      "marks": [
+        {
+          "index": 8,
+          "role": "answer",
+          "option": "A",
+          "quote": "starts early",
+          "reason": "养成习惯从早期开始，对应 A 项 begins early。"
+        },
+        {
+          "index": 9,
+          "role": "trap",
+          "option": "C",
+          "quote": "lifelong love of physical activity",
+          "reason": "lifelong 修饰的是对运动的热爱，而不是养成习惯需要终身努力。"
+        },
+        {
+          "index": 11,
+          "role": "trap",
+          "option": "D",
+          "quote": "gardening or nature experiences",
+          "reason": "只是替代活动选项，并非养成习惯的途径。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问养成体育活动习惯。听到 Finally 后，抓 cultivating the habit of physical activity starts early。正确选项 A 把 starts early 改为 begins early。C 借后面 lifelong 混淆，但那是说对运动的热爱持续一生，不是养成习惯需终身努力。",
+          "refs": [
+            8,
+            9,
+            11
+          ]
+        }
+      ],
+      "strategy": "题干关键词 cultivating the habit of physical activity，定位到 Finally 后 starts early。正确选项 A 将 starts early 改为 begins early。干扰项 C 借 lifelong 混淆。",
+      "pairs": [
+        {
+          "phrase": "cultivating the habit of physical activity",
+          "equivalent": "cultivating the habit of physical activity",
+          "note": "题干原词复现。",
+          "index": 8
+        },
+        {
+          "phrase": "starts early",
+          "equivalent": "begins early",
+          "note": "starts 与 begins 同义。",
+          "index": 8
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "这篇短文讲孩子为什么需要体育活动。开头提出孩子每天需要时间跑跳玩耍，并指出这些活动能建立信心、发展技能。接着分四点：第一，孩子天生喜欢克服挑战和冒险；第二，运动发展大小肌肉技能；第三，根据美国心理学会，规律活动能减压并提高专注；第四，养成运动习惯要趁早。最后补充，不爱竞争性运动的孩子可以选择想象游戏、园艺等替代活动。",
+      "refs": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        8,
+        10,
+        11
+      ]
+    }
+  ]
+}

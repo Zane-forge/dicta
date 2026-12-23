@@ -1,0 +1,626 @@
+{
+  "edition": "2025 年 12 月六级 · 第 2 套",
+  "sectionName": "Section C · Recording 2",
+  "titleEn": "Electronic Books vs. Print for Young Children",
+  "titleZh": "电子书与纸质书对幼儿阅读的影响",
+  "summary": "本文讨论电子书与纸质书对幼儿阅读学习的影响。新研究发现幼儿更喜欢电子书并不意外，但读电子书的孩子学得更多、亲子行为也有不同。先前研究结论不一致；本研究随机对比发现电子书组儿童参与度更高、学词更多，但额外功能需引导注意教育内容才能促进学习。",
+  "structure": [
+    {
+      "label": "话题引入",
+      "detail": "亲子阅读与电子书/纸质书之问",
+      "start": 20,
+      "end": 22
+    },
+    {
+      "label": "新研究发现",
+      "detail": "幼儿喜欢电子书不意外，但学习更多和行为差异意外",
+      "start": 23,
+      "end": 24
+    },
+    {
+      "label": "先前研究",
+      "detail": "电子书有优势，但也有负面发现",
+      "start": 25,
+      "end": 27
+    },
+    {
+      "label": "研究设计",
+      "detail": "目的、样本、随机分组与朗读方式",
+      "start": 28,
+      "end": 31
+    },
+    {
+      "label": "研究结果",
+      "detail": "父母指页行为电子书组少，儿童相反，学习更多归因参与",
+      "start": 32,
+      "end": 35
+    },
+    {
+      "label": "注意事项",
+      "detail": "电子书简单，对较大儿童不一定有效，额外功能需导向教育内容",
+      "start": 36,
+      "end": 40
+    }
+  ],
+  "difficulty": "本篇为讲座独白，涉及研究对比和多次转折。难点在于区分先前研究与新研究、电子书与纸质书下父母和儿童各自的行为差异，以及结尾对额外功能条件的限定。听时注意连接词 but/however 和比较对象。",
+  "id": "cet6y202512-t2s3-q19-21",
+  "groupId": "cet6y202512-t2-p3-q16-25",
+  "section": "t2s3",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/2025-12-2.json",
+  "title": "Recording 2 · Questions 19–21",
+  "audio": "cet6y202512/audio/cet6y202512-t2-p3.mp3",
+  "passageAudio": {
+    "start": 231.59,
+    "end": 470.26
+  },
+  "sentences": [
+    {
+      "index": 20,
+      "start": 233.08,
+      "end": 235.86,
+      "text": "Reading with a young child is important.",
+      "zh": "与年幼的孩子一起阅读很重要。",
+      "phrase": "read with",
+      "meaning": "与……一起阅读",
+      "grammar": "动名词短语 Reading with a young child 作主语，is important 说明重要性。",
+      "listening": "听到 Reading with a young child 时，确认主题是亲子阅读。"
+    },
+    {
+      "index": 21,
+      "start": 236.48,
+      "end": 240.54,
+      "text": "But does it matter whether you read from an electronic book or traditional print?",
+      "zh": "但是，读电子书还是传统纸质书有区别吗？",
+      "phrase": "does it matter",
+      "meaning": "有关系吗",
+      "grammar": "But 转折，whether...or... 引导宾语从句，表示两种选择。",
+      "listening": "听到 does it matter 后，留意 whether 后面并列的两种书。"
+    },
+    {
+      "index": 22,
+      "start": 241.26,
+      "end": 245.22,
+      "text": "As any parent knows, small children are generally keen on screens.",
+      "zh": "任何家长都知道，小孩子通常很喜欢屏幕。",
+      "phrase": "keen on",
+      "meaning": "喜爱",
+      "grammar": "As any parent knows 是方式状语从句，主句是 small children are generally keen on screens。",
+      "listening": "抓住 keen on screens，理解为什么电子书受孩子欢迎。"
+    },
+    {
+      "index": 23,
+      "start": 245.82,
+      "end": 264.34,
+      "text": "So the finding from a new study that very young children enjoy electronic books more than printed picture books may not come as a huge surprise — but the following additional findings might: both parents and children behaved differently when reading electronic versus printed picture books.",
+      "zh": "因此，一项新研究发现幼儿更喜欢电子书而不是纸质图画书，这也许并不令人意外——但接下来的额外发现可能出乎意料：在阅读电子书和纸质图画书时，父母和孩子的行为都有所不同。",
+      "phrase": "come as a surprise",
+      "meaning": "让人意外",
+      "grammar": "that 引导同位语从句修饰 finding；but 后冒号引出具体意外发现；when reading... 是省略主语的时间状语。",
+      "listening": "先听到 not come as a huge surprise 表示不意外，然后等 but 后的 additional findings，注意 behaved differently 的双方是父母和孩子分别在两种书下。"
+    },
+    {
+      "index": 24,
+      "start": 264.94,
+      "end": 268.26,
+      "text": "And the children who read the electronic books learned more.",
+      "zh": "而且读电子书的孩子学得更多。",
+      "phrase": "learn more",
+      "meaning": "学得更多",
+      "grammar": "who 引导定语从句修饰 children，主句是 the children learned more。",
+      "listening": "听到 And 后，抓住 learned more，这是意外发现之一。"
+    },
+    {
+      "index": 25,
+      "start": 269.78,
+      "end": 281.42,
+      "text": "Previous studies of young children have suggested that electronic books, which incorporate extra features such as dictionaries and images that depict story events, may have advantages over print.",
+      "zh": "此前针对幼儿的研究表明，电子书可能比纸质书有优势，因为电子书包含词典和描绘故事情节的图像等额外功能。",
+      "phrase": "have advantages over",
+      "meaning": "比……有优势",
+      "grammar": "which 引导非限制性定语从句修饰 electronic books；such as 举例；that depict story events 修饰 images。",
+      "listening": "听到 Previous studies 时，注意后面跟的是电子书的正面评价，留意 advantages over print。"
+    },
+    {
+      "index": 26,
+      "start": 282.52,
+      "end": 292.31,
+      "text": "In fact, multiple studies have found that electronic books support story comprehension and vocabulary gains beyond what is provided by printed books.",
+      "zh": "事实上，多项研究发现电子书在故事理解和词汇增长方面能提供比纸质书更多的支持。",
+      "phrase": "beyond what is provided by",
+      "meaning": "超出……所提供的",
+      "grammar": "that 引导宾语从句，beyond 后接 what 从句，比较电子书和纸质书提供的支持。",
+      "listening": "听到 In fact 后，确认多项研究支持电子书，留意 beyond 后与纸质书对比。"
+    },
+    {
+      "index": 27,
+      "start": 292.95,
+      "end": 303.78,
+      "text": "But there's also work suggesting that children sometimes invest less mental effort in learning from electronic books, and that parents talk less about content when sharing such books.",
+      "zh": "但也有研究表明，孩子有时在电子书学习中投入的脑力更少，而且父母在分享这类书时谈论内容也更少。",
+      "phrase": "invest less mental effort",
+      "meaning": "投入更少脑力",
+      "grammar": "suggesting 后接两个 that 宾语从句，表示负面结果。when sharing such books 省略了 parents 和 are。",
+      "listening": "听到 But there's also work 后，留意两个负面发现，分别关于 child 和 parents。"
+    },
+    {
+      "index": 28,
+      "start": 305.3,
+      "end": 312.3,
+      "text": "The study we're looking at today aims to give us a better understanding of how good electronic books are for young children.",
+      "zh": "我们今天讨论的这项研究旨在让我们更好地了解电子书对幼儿有多大好处。",
+      "phrase": "aim to do",
+      "meaning": "旨在做某事",
+      "grammar": "we're looking at today 是省略关系代词的定语从句修饰 study；how good 引导宾语从句。",
+      "listening": "听到 The study we're looking at today 时，知道要介绍本研究的目的。"
+    },
+    {
+      "index": 29,
+      "start": 313.06,
+      "end": 319.7,
+      "text": "For this study, researchers videoed children aged 17 to 26 months reading with one of their parents.",
+      "zh": "在这项研究中，研究人员拍摄了17至26个月大的幼儿与父母中一方一起阅读的视频。",
+      "phrase": "aged ... to ...",
+      "meaning": "年龄在……到……之间",
+      "grammar": "researchers videoed children 是主谓宾，aged 17 to 26 months 修饰 children，reading with... 是现在分词作伴随状语。",
+      "listening": "听到 For this study 后，注意视频记录的对象和年龄段，以及 reading with 表明是亲子共读。"
+    },
+    {
+      "index": 30,
+      "start": 320.6,
+      "end": 330.18,
+      "text": "Each parent-child pair was randomly assigned to read either two educational electronic books or two printed books with the same content.",
+      "zh": "每对亲子被随机分配阅读两本教育电子书或两本内容相同的纸质书。",
+      "phrase": "randomly assigned",
+      "meaning": "随机分配",
+      "grammar": "was assigned to read 被动语态；either...or... 表示两种条件之一；with the same content 修饰 printed books。",
+      "listening": "听到 randomly assigned 后，留意 either...or 后的两种材料和 same content 说明内容一致。"
+    },
+    {
+      "index": 31,
+      "start": 331.34,
+      "end": 338.5,
+      "text": "While the parent read the words in the printed books aloud, the electronic books had audio of voice actors reading the text.",
+      "zh": "纸质书由父母大声朗读文字，而电子书则有配音演员朗读文本的音频。",
+      "phrase": "read aloud",
+      "meaning": "大声读",
+      "grammar": "While 引导对比从句，比较两种书的朗读方式；had audio of voice actors reading 中 reading 是现在分词作定语。",
+      "listening": "听到 While 后，分辨纸质书是家长读，电子书是录音。"
+    },
+    {
+      "index": 32,
+      "start": 339.64,
+      "end": 347.7,
+      "text": "The researchers found that parents who read the printed books pointed more frequently to pages than parents who read the electronic books.",
+      "zh": "研究人员发现，阅读纸质书的父母比阅读电子书的父母更频繁地用手指指书页。",
+      "phrase": "point to",
+      "meaning": "指向",
+      "grammar": "that 引导宾语从句，who 引导定语从句分别修饰两类 parents；more frequently than 进行比较。",
+      "listening": "听到 parents...printed books 后，注意 pointed more frequently，比较对象是两类父母。"
+    },
+    {
+      "index": 33,
+      "start": 349.78,
+      "end": 350.54,
+      "text": "But the opposite was true for the children.",
+      "zh": "但孩子们的情况正好相反。",
+      "phrase": "the opposite was true",
+      "meaning": "情况正好相反",
+      "grammar": "But 转折，the opposite 指与前面父母行为相反，for the children 说明主体。",
+      "listening": "听到 But 后，确认 opposite 指的是孩子们指页更多（或类似），注意主语换成 children。"
+    },
+    {
+      "index": 34,
+      "start": 351.26,
+      "end": 360.04,
+      "text": "Children who read the electronic books also commented more on the content and learned more new words than the children who read printed books.",
+      "zh": "阅读电子书的孩子也比阅读纸质书的孩子对内容发表更多评论，并学会了更多新单词。",
+      "phrase": "comment on",
+      "meaning": "评论",
+      "grammar": "两个并列谓语 commented 和 learned，than 比较两类孩子；who 定语从句修饰 children。",
+      "listening": "听到 also commented more 后，继续抓住 learned more new words，注意比较对象。"
+    },
+    {
+      "index": 35,
+      "start": 360.96,
+      "end": 365.56,
+      "text": "This greater learning is ascribed to greater engagement with the electronic books.",
+      "zh": "这种更大的学习收获被归因于对电子书的更高参与度。",
+      "phrase": "be ascribed to",
+      "meaning": "归因于",
+      "grammar": "is ascribed to 被动语态，说明学习收获的原因。",
+      "listening": "听到 This greater learning 后，抓住 is ascribed to 后面的 greater engagement。"
+    },
+    {
+      "index": 36,
+      "start": 367.26,
+      "end": 370.84,
+      "text": "It's important to note that the electronic books in the study were simple.",
+      "zh": "需要注意的是，研究中的电子书都很简单。",
+      "phrase": "it's important to note that",
+      "meaning": "需要注意的是",
+      "grammar": "It 作形式主语，真正主语是 to note that...；that 引导宾语从句。",
+      "listening": "听到 It's important to note 时，提醒自己后面是限制条件。"
+    },
+    {
+      "index": 37,
+      "start": 371.48,
+      "end": 377.74,
+      "text": "While they included background music, animation and sound effects, there were no other extra features.",
+      "zh": "虽然这些电子书包含背景音乐、动画和音效，但没有其他额外功能。",
+      "phrase": "sound effects",
+      "meaning": "音效",
+      "grammar": "While 引导让步状语从句，主句是 there were no other extra features，说明电子书功能有限。",
+      "listening": "听到 While they included 后，列举音乐动画音效，然后注意 no other extra features。"
+    },
+    {
+      "index": 38,
+      "start": 379.98,
+      "end": 385.92,
+      "text": "It's also important to note that there's research on older children, finding that electronic books don't always bolster learning.",
+      "zh": "同样需要注意的是，还有针对较大儿童的研究发现，电子书并不总能促进学习。",
+      "phrase": "bolster learning",
+      "meaning": "促进学习",
+      "grammar": "It's also important to note that... 中 that 引导真实主语；finding that... 现在分词作状语，补充说明研究结果。",
+      "listening": "听到 also important to note 后，注意 older children 和 don't always，说明电子书并非对所有人有效。"
+    },
+    {
+      "index": 39,
+      "start": 387.42,
+      "end": 389.14,
+      "text": "Parents and educators need to beware.",
+      "zh": "家长和教育工作者需要保持警惕。",
+      "phrase": "need to beware",
+      "meaning": "需要警惕",
+      "grammar": "简单句，need to do 表示需要。",
+      "listening": "听到 Parents and educators 后，注意 beware 提示接下来是警告。"
+    },
+    {
+      "index": 40,
+      "start": 389.98,
+      "end": 402.84,
+      "text": "Extra features in electronic books may increase children's participation with them; however, if these features don't draw attention to the educational content, they may not serve as a supportive feature.",
+      "zh": "电子书中的额外功能可能会提高儿童的参与度；然而，如果这些功能不能将注意力引向教育内容，它们可能无法起到支持作用。",
+      "phrase": "draw attention to",
+      "meaning": "吸引注意力到",
+      "grammar": "分号连接两个分句。however 转折，if 引导条件状语从句；don't draw attention to 否定。",
+      "listening": "听到 Extra features...may increase 后，留意 however 后的条件，抓住 draw attention to the educational content。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 19,
+      "prompt": "What finding from the new study might come as a huge surprise?",
+      "answer": "D",
+      "listen": "留意说话人从「不意外」转向「可能让人意外」时，分清喜欢、行为变化与学习收获。",
+      "evidence": [
+        24
+      ],
+      "clip": [
+        241.16,
+        268.28
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Small children are even more keen on screens than their elders.",
+          "zh": "幼儿比长辈还爱屏幕",
+          "reason": "原文只说幼儿通常喜欢屏幕，没有与长辈比较，A 添加了比较对象。",
+          "tag": "无中生有",
+          "refs": [
+            22
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Both parents and children preferred to read electronic books.",
+          "zh": "亲子都更爱电子书",
+          "reason": "只有幼儿更喜欢电子书，未说父母也喜欢，B 把主体扩大到双方。",
+          "tag": "范围扩大",
+          "refs": [
+            23
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Parents differed from children in reading behavior.",
+          "zh": "父母和孩子的读书行为不同",
+          "reason": "原文说父母和孩子在阅读电子书与纸质书时行为不同，即两种书条件下各自不同；C 改成父母和孩子互相比较。",
+          "tag": "偷换比较对象",
+          "refs": [
+            23
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Children reading electronic books learned more.",
+          "zh": "读电子书的孩子学得更多",
+          "reason": "直接对应原文，电子书组儿童学得更多。",
+          "tag": "原文概括",
+          "refs": [
+            24
+          ]
+        }
+      ],
+      "promptZh": "新研究中哪项发现可能让人大感意外？",
+      "marks": [
+        {
+          "index": 22,
+          "role": "trap",
+          "option": "A",
+          "quote": "small children are generally keen on screens",
+          "reason": "原文只说幼儿爱屏幕，A 却加入了与长辈的比较。"
+        },
+        {
+          "index": 23,
+          "role": "trap",
+          "option": "B",
+          "quote": "very young children enjoy electronic books more than printed picture books",
+          "reason": "喜欢电子书的主体是幼儿，B 把范围扩大到父母。"
+        },
+        {
+          "index": 23,
+          "role": "turn",
+          "option": "D",
+          "quote": "but the following additional findings might",
+          "reason": "转折引出可能令人意外的发现。"
+        },
+        {
+          "index": 23,
+          "role": "trap",
+          "option": "C",
+          "quote": "both parents and children behaved differently",
+          "reason": "原文比较的是两种书条件下的行为差异，C 改成父母和孩子互相比较。"
+        },
+        {
+          "index": 24,
+          "role": "answer",
+          "option": "D",
+          "quote": "the children who read the electronic books learned more",
+          "reason": "直接对应 D 选项，电子书组学得更多。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问新研究可能让人意外的发现。先听到 very young children enjoy electronic books more 这部分并不意外，接着 but the following additional findings might 提示后面才是意外。随后 And the children who read the electronic books learned more，直接对应 D：读电子书的孩子学得更多。C 把原文中父母和孩子在两种书条件下行为各异，误解为父母和孩子互相对比，要注意区分。",
+          "refs": [
+            23,
+            24
+          ]
+        }
+      ],
+      "strategy": "题干锁定 new study 和 huge surprise。先定位到转折词 but 后的 additional findings，再捕捉 learned more。注意区别前面不意外的偏好发现和后面意外的学习效果。",
+      "pairs": [
+        {
+          "index": 24,
+          "phrase": "the children who read the electronic books",
+          "equivalent": "Children reading electronic books",
+          "note": "同义改写，表达读电子书的孩子。"
+        },
+        {
+          "index": 24,
+          "phrase": "learned more",
+          "equivalent": "learned more",
+          "note": "原词复现。"
+        }
+      ]
+    },
+    {
+      "number": 20,
+      "prompt": "What do we learn about previous studies of young children reading electronic books?",
+      "answer": "A",
+      "listen": "听到 previous studies 时留意不同研究发现之间用什么词连接，和今天新实验的设计分开。",
+      "evidence": [
+        27
+      ],
+      "clip": [
+        269.71,
+        303.8
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "They came to conflicting conclusions.",
+          "zh": "结论不一致",
+          "reason": "前面说电子书有优势，But 转折说有负面发现，结论冲突。",
+          "tag": "原文概括",
+          "refs": [
+            25,
+            26,
+            27
+          ]
+        },
+        {
+          "key": "B",
+          "text": "They were based on small samples.",
+          "zh": "样本小",
+          "reason": "讲者没有报告此前研究的样本量大小。",
+          "tag": "未提及",
+          "refs": []
+        },
+        {
+          "key": "C",
+          "text": "They yielded unanticipated findings.",
+          "zh": "结果出乎意料",
+          "reason": "出乎意料用于新研究的发现，不是此前研究的特点。",
+          "tag": "张冠李戴",
+          "refs": []
+        },
+        {
+          "key": "D",
+          "text": "They were focused on younger kids.",
+          "zh": "聚焦更小的孩子",
+          "reason": "原文只说幼儿，未与当前研究比较年龄。",
+          "tag": "未提及",
+          "refs": []
+        }
+      ],
+      "promptZh": "关于此前对幼儿阅读电子书的研究，我们了解到什么？",
+      "marks": [
+        {
+          "index": 25,
+          "role": "support",
+          "option": "A",
+          "quote": "may have advantages over print",
+          "reason": "此前有研究认为电子书有优势，构成冲突的一方。"
+        },
+        {
+          "index": 26,
+          "role": "support",
+          "option": "A",
+          "quote": "support story comprehension and vocabulary gains",
+          "reason": "多项研究支持电子书，与后面的负面发现相反。"
+        },
+        {
+          "index": 27,
+          "role": "answer",
+          "option": "A",
+          "quote": "children sometimes invest less mental effort in learning from electronic books",
+          "reason": "这是负面研究发现，与前面的正面结论形成冲突。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问此前研究对幼儿读电子书的结论。听到 Previous studies 后，先出现 may have advantages over print，接着 In fact 又补充 support story comprehension and vocabulary gains，都是正面结论。随后 But 转折，说有研究发现孩子投入的脑力更少、父母讨论内容也更少。正反两方面的结论合起来就是 conflicting conclusions，选 A。要注意 C 的 unanticipated 指的是开头新研究的意外发现，不是此前研究的特点。",
+          "refs": [
+            25,
+            26,
+            27
+          ]
+        }
+      ],
+      "strategy": "题干问 previous studies。先听到 Previous studies，转折词 But 是区分正反研究结论的关键。综合正面和负面发现得出 conflicting conclusions。",
+      "pairs": [
+        {
+          "index": 27,
+          "phrase": "children sometimes invest less mental effort",
+          "equivalent": "conflicting conclusions",
+          "note": "负面发现与正面结论形成冲突。"
+        }
+      ]
+    },
+    {
+      "number": 21,
+      "prompt": "What extra features should be included in electronic books to bolster children's learning?",
+      "answer": "C",
+      "listen": "把本次实验用过的功能和讲话人最后给的选用标准分开记。",
+      "evidence": [
+        40
+      ],
+      "clip": [
+        387.35,
+        402.86
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Those that prove simple enough for them to comprehend.",
+          "zh": "简单易懂",
+          "reason": "简单是本次电子书的特点，不是选择额外功能的标准。",
+          "tag": "混淆特征",
+          "refs": [
+            36
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Those that produce both audio and visual effects on them.",
+          "zh": "有声画效果",
+          "reason": "这些效果本实验有，但结尾指出效果不引导教育内容就无效。",
+          "tag": "原词干扰",
+          "refs": [
+            37,
+            40
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Those that draw their attention to the educational content.",
+          "zh": "引导注意教学内容",
+          "reason": "结尾明确要求功能把注意力引到教育内容。",
+          "tag": "原文概括",
+          "refs": [
+            40
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Those that contribute to their increased interest in reading.",
+          "zh": "让孩子更爱阅读",
+          "reason": "提高参与度不等于更爱阅读，且结尾说明要看注意力落在哪。",
+          "tag": "偷换概念",
+          "refs": [
+            40
+          ]
+        }
+      ],
+      "promptZh": "为了促进儿童学习，电子书应包含哪些额外功能？",
+      "marks": [
+        {
+          "index": 36,
+          "role": "trap",
+          "option": "A",
+          "quote": "the electronic books in the study were simple",
+          "reason": "简单是本次电子书特点，不是选择额外功能的标准。"
+        },
+        {
+          "index": 37,
+          "role": "trap",
+          "option": "B",
+          "quote": "background music, animation and sound effects",
+          "reason": "本实验包含这些效果，但结尾并不认为它们自动促进学习。"
+        },
+        {
+          "index": 40,
+          "role": "answer",
+          "option": "C",
+          "quote": "draw attention to the educational content",
+          "reason": "这是功能成为支持性特征的条件，直接对应 C。"
+        },
+        {
+          "index": 40,
+          "role": "trap",
+          "option": "D",
+          "quote": "may increase children's participation",
+          "reason": "提高参与度是可能效果，但还需注意力落在教育内容上。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问哪些额外功能能促进儿童学习。结尾先听到 Extra features may increase children's participation，但 however 后给出关键条件：if these features don't draw attention to the educational content, they may not serve as a supportive feature。也就是说，功能必须引导注意教育内容，对应 C。B 提到的音乐、动画和音效虽然本实验有，但结尾的 however 表明只有效果还不够。",
+          "refs": [
+            40
+          ]
+        }
+      ],
+      "strategy": "题干问功能标准。定位结尾 however 后的条件，抓住 draw attention to the educational content。注意参与度增加不等于促进学习。",
+      "pairs": [
+        {
+          "index": 40,
+          "phrase": "draw attention to the educational content",
+          "equivalent": "draw their attention to the educational content",
+          "note": "原词复现，代词 their 指 children。"
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "这篇讲座讨论电子书和纸质书对幼儿阅读的影响。开头先确认亲子阅读很重要，接着提出电子书是否与纸质书不同。说话人指出幼儿爱屏幕，所以新研究发现幼儿更喜欢电子书并不意外；真正意外的是亲子在两种书下的行为不同，而且读电子书的孩子学得更多。随后回顾先前研究，发现电子书既有优势，也有研究显示孩子投入不足、父母讨论减少。接着介绍研究设计：研究人员让亲子对随机读两种内容相同的书，结果电子书组儿童参与度更高、学词更多。最后提醒，电子书里的额外功能必须把注意力引向教育内容，否则不一定促进学习。",
+      "refs": [
+        20,
+        21,
+        23,
+        24,
+        25,
+        27,
+        30,
+        34,
+        40
+      ]
+    }
+  ]
+}

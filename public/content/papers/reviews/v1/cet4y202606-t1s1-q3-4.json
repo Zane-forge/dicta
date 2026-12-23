@@ -1,0 +1,390 @@
+{
+  "edition": "2026 年 6 月四级 · 第 1 套",
+  "sectionName": "Section A · News Report 2",
+  "titleEn": "Zoo Visitors and Animal Behaviour",
+  "titleZh": "动物园游客与动物行为",
+  "summary": "专家通过分析百余篇论文，发现游客会影响动物园中许多动物的行为。大象在游客多时社交增加、重复行为减少，其他一些物种也有类似表现。部分动物因在动物园出生成长而习惯人类，但游客仍可能造成压力。",
+  "structure": [
+    {
+      "label": "研究概述",
+      "detail": "专家查阅研究论文并考察游客对动物行为的影响",
+      "start": 9,
+      "end": 10
+    },
+    {
+      "label": "对大象的影响",
+      "detail": "游客在场使大象社交更多、重复行为减少",
+      "start": 11,
+      "end": 13
+    },
+    {
+      "label": "其他受影响的物种",
+      "detail": "北极熊、丛林猫和黑尾草原犬鼠等也有类似反应",
+      "start": 14,
+      "end": 14
+    },
+    {
+      "label": "解释与总结",
+      "detail": "部分动物因在动物园出生成长而习惯人类，但游客也可能带来压力",
+      "start": 15,
+      "end": 16
+    }
+  ],
+  "difficulty": "涉及多个物种和行为变化的描述，容易把研究问题、具体发现和原因解释混淆。注意连接词 so、although 表达的因果和让步关系，以及 less likely 等比较结构。",
+  "id": "cet4y202606-t1s1-q3-4",
+  "groupId": "cet4y202606-t1-p1-q1-7",
+  "section": "t1s1",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/cet4-2026-06-1.json",
+  "title": "News Report 2 · Questions 3–4",
+  "audio": "cet4y202606/audio/cet4y202606-t1-p1.mp3",
+  "passageAudio": {
+    "start": 115.64,
+    "end": 232.88
+  },
+  "sentences": [
+    {
+      "index": 9,
+      "start": 117.79,
+      "end": 122.49,
+      "text": "Animal behaviour experts looked at more than 100 research papers.",
+      "zh": "动物行为专家查看了100多篇研究论文。",
+      "phrase": "looked at",
+      "meaning": "查阅、研究",
+      "grammar": "主语是 Animal behaviour experts，谓语 looked at，宾语 research papers。more than 100 表明数量多。",
+      "listening": "听到 experts 和 looked at，确认这是研究的起点；注意数字 100 后面接的是 research papers。"
+    },
+    {
+      "index": 10,
+      "start": 124.51,
+      "end": 128.93,
+      "text": "They examined how visitors affected the behaviour of more than 250 species in zoos.",
+      "zh": "他们研究了游客如何影响动物园中250多个物种的行为。",
+      "phrase": "examined",
+      "meaning": "研究、考察",
+      "grammar": "They 指代前句专家。examined 后的宾语从句由 how 引导，说明研究的问题。of more than 250 species 修饰 behaviour。",
+      "listening": "抓 examined 后接 how visitors affected，听清影响的对象是 behaviour 和 zoo 中的物种数量。"
+    },
+    {
+      "index": 11,
+      "start": 129.71,
+      "end": 134.89,
+      "text": "They found that elephants socialised more with each other during public feeding times.",
+      "zh": "他们发现，大象在公众喂食时段彼此之间的社交活动更多。",
+      "phrase": "socialised",
+      "meaning": "交往、社交",
+      "grammar": "found 后接 that 从句。more with each other 是比较结构，during public feeding times 是时间状语。",
+      "listening": "听到 found 后注意结论；跟住 socialised 和 during，把社交行为和公开喂食时段对应起来。"
+    },
+    {
+      "index": 12,
+      "start": 135.79,
+      "end": 141.41,
+      "text": "After public feeding times, they were more likely to search for food and less likely to be inactive.",
+      "zh": "在公众喂食时段之后，它们更可能去寻找食物，而不太可能无所事事。",
+      "phrase": "be likely to",
+      "meaning": "可能做某事",
+      "grammar": "After 引导时间状语。they 指代前句的大象。more likely to … and less likely to … 形成对比。",
+      "listening": "注意 After 引导的时间点，然后听 more likely 和 less likely 后分别接的两个动作。"
+    },
+    {
+      "index": 13,
+      "start": 142.53,
+      "end": 149.51,
+      "text": "In the presence of many visitors, elephants were less likely to use repetitive behaviours which often indicate boredom.",
+      "zh": "当有很多游客在场时，大象不太可能做出通常表示无聊的重复行为。",
+      "phrase": "repetitive behaviours",
+      "meaning": "重复行为",
+      "grammar": "In the presence of many visitors 是条件状语。which 定语从句修饰 repetitive behaviours，说明其常含义。",
+      "listening": "抓住 In the presence of 后的 many visitors，确认谁出现时导致后面行为变化。"
+    },
+    {
+      "index": 14,
+      "start": 149.51,
+      "end": 159.91,
+      "text": "Visitors had a similar effect on some other species too, including polar bears, certain jungle cats and black-tailed plain dogs.",
+      "zh": "游客对其他一些物种也有类似影响，包括北极熊、某些丛林猫和黑尾草原犬鼠。",
+      "phrase": "had a similar effect on",
+      "meaning": "对……有类似影响",
+      "grammar": "similar effect 指前面提到的游客影响。including 列举几个受影响的物种。",
+      "listening": "听到 similar effect 时注意这是对前文影响的延伸；列举的动物名称只需听出是其他物种即可。"
+    },
+    {
+      "index": 15,
+      "start": 161.03,
+      "end": 167.63,
+      "text": "Some animal species have been born and raised in zoos, and so have likely become used to the presence of humans.",
+      "zh": "一些动物物种在动物园中出生和长大，因此很可能已经习惯了人类的存在。",
+      "phrase": "become used to",
+      "meaning": "习惯于",
+      "grammar": "have been born and raised 是现在完成时，表示从过去到现在的经历。and so 表示因果关系，引出结果。",
+      "listening": "先听 born and raised 表示成长经历，再抓 so 后面的 become used to，确认原因与结果。"
+    },
+    {
+      "index": 16,
+      "start": 168.57,
+      "end": 182.81,
+      "text": "Zoo visitors are often aspects of a zoo animal's environment that animals cannot control, and as such can be stressful, although some species appear to show good adaptability to the changing conditions of visitors.",
+      "zh": "动物园游客往往是动物环境中无法控制的一部分，因此可能带来压力，尽管一些物种似乎对游客变化的条件表现出良好的适应能力。",
+      "phrase": "adaptability",
+      "meaning": "适应能力",
+      "grammar": "句子较长：主句是 visitors are aspects … that animals cannot control，and as such can be stressful 是结果。although 引导让步从句，表示对比。",
+      "listening": "注意 although 后的转折，说明并非所有动物都受负面影响；抓 adaptability 表示适应。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 3,
+      "prompt": "What did animal behaviour experts do according to the news report?",
+      "answer": "A",
+      "listen": "先找专家研究的总问题，再把大象的喂食和社交行为当作观察结果。",
+      "evidence": [
+        10
+      ],
+      "clip": [
+        117.72,
+        129.03
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "They examined how visitors affected animal behaviour in zoos.",
+          "zh": "他们研究了游客如何影响动物园中动物的行为。",
+          "reason": "专家汇总一百多篇论文，考察游客在场会怎样影响动物园里不同物种的行为。游客是影响来源，动物行为是观察对象。",
+          "tag": "原文概括",
+          "refs": [
+            9,
+            10
+          ]
+        },
+        {
+          "key": "B",
+          "text": "They studied when the best time to feed animals in public was.",
+          "zh": "他们研究了在公众场合喂食动物的最佳时间。",
+          "reason": "公开喂食是观察大象的时段，专家没有比较哪个时间最适合喂食。选项把观察时段当作研究目的。",
+          "tag": "偷换概念",
+          "refs": [
+            11
+          ]
+        },
+        {
+          "key": "C",
+          "text": "They studied how animals adapted themselves to life in zoos.",
+          "zh": "他们研究了动物如何适应动物园生活。",
+          "reason": "适应人类在场是研究人员解释部分现象时提到的内容；选项把范围扩大成适应整个动物园生活。",
+          "tag": "扩大范围",
+          "refs": [
+            15,
+            16
+          ]
+        },
+        {
+          "key": "D",
+          "text": "They examined what behaviours indicated animal boredom.",
+          "zh": "他们研究了哪些行为表明动物感到无聊。",
+          "reason": "重复动作常提示无聊，报道用它说明大象在游客多时的变化；研究还考察了觅食、社交等行为。选项以偏概全。",
+          "tag": "以偏概全",
+          "refs": [
+            13
+          ]
+        }
+      ],
+      "promptZh": "根据新闻报道，动物行为专家做了什么？",
+      "marks": [
+        {
+          "index": 9,
+          "role": "support",
+          "option": "A",
+          "quote": "looked at more than 100 research papers",
+          "reason": "研究的第一步是查阅大量论文。"
+        },
+        {
+          "index": 10,
+          "role": "answer",
+          "option": "A",
+          "quote": "examined how visitors affected the behaviour",
+          "reason": "直接说出研究问题，对应选项中的 examined how visitors affected animal behaviour。"
+        },
+        {
+          "index": 10,
+          "role": "support",
+          "option": "A",
+          "quote": "more than 250 species in zoos",
+          "reason": "说明研究覆盖的物种范围和地点，选项概括为 animal behaviour in zoos。"
+        },
+        {
+          "index": 11,
+          "role": "trap",
+          "option": "B",
+          "quote": "public feeding times",
+          "reason": "这只是观察大象行为的时间背景，并非研究目的。"
+        },
+        {
+          "index": 13,
+          "role": "trap",
+          "option": "D",
+          "quote": "repetitive behaviours which often indicate boredom",
+          "reason": "重复行为只是研究中一个指标，不是研究的核心问题。"
+        },
+        {
+          "index": 16,
+          "role": "trap",
+          "option": "C",
+          "quote": "show good adaptability to the changing conditions of visitors",
+          "reason": "原文说的是适应游客条件变化，选项扩大为适应动物园生活。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问专家做了什么。先听开头，专家 looked at 上百篇研究论文，但这不是直接答案。接着听到 They examined how visitors affected the behaviour，要跟住这个研究问题。后面的 more than 250 species in zoos 说明对象范围，对应选项 A。B 只听到 public feeding times 就选，但原文说的是观察时段而非研究目的。C 和 D 分别把后文解释中的 adapt 和 boredom 误当成研究主题。",
+          "refs": [
+            9,
+            10,
+            11,
+            13,
+            16
+          ]
+        }
+      ],
+      "strategy": "题干的 What did ... do 问研究行为。定位第9-10句，重点听 examined 后的宾语从句，确认研究问题是游客如何影响动物行为。注意区分研究问题与具体发现、解释。",
+      "pairs": [
+        {
+          "phrase": "examined how visitors affected the behaviour",
+          "equivalent": "examined how visitors affected animal behaviour",
+          "note": "原句用 behaviour of more than 250 species，选项概括为 animal behaviour。",
+          "index": 10
+        },
+        {
+          "phrase": "more than 250 species in zoos",
+          "equivalent": "animal behaviour in zoos",
+          "note": "原句具体的物种数量在选项中被概括为 animal，地点 zoos 保持一致。",
+          "index": 10
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "prompt": "Why have some animal species likely become used to the presence of humans?",
+      "answer": "D",
+      "listen": "听到结果“习惯有人在场”时，回想连词 so 前面给了什么原因。",
+      "evidence": [
+        15
+      ],
+      "clip": [
+        149.44,
+        167.73
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "They socialise with zookeepers as well as with each other.",
+          "zh": "它们既与动物园饲养员交往，也彼此交往。",
+          "reason": "原文第11句说大象在公众喂食时段彼此社交更多，并未提到与饲养员社交。选项添加了 zookeepers。",
+          "tag": "主体偷换",
+          "refs": [
+            11
+          ]
+        },
+        {
+          "key": "B",
+          "text": "They show good adaptability to living with humans.",
+          "zh": "它们表现出与人类共同生活的良好适应性。",
+          "reason": "第16句提到一些物种对游客条件变化表现出良好适应能力，这是现象或说明，不是本题问的原因，而且 living with humans 范围扩大。",
+          "tag": "因果混淆",
+          "refs": [
+            16
+          ]
+        },
+        {
+          "key": "C",
+          "text": "They have been kept as pets by humans.",
+          "zh": "它们曾被人类当作宠物饲养。",
+          "reason": "原文说 born and raised in zoos，从未提到被人类当宠物饲养。",
+          "tag": "无中生有",
+          "refs": []
+        },
+        {
+          "key": "D",
+          "text": "They have been born and raised in zoos.",
+          "zh": "它们出生并成长于动物园。",
+          "reason": "有些动物在动物园出生、长大，从小就接触人。so 把这段成长经历和“习惯人类在场”连起来。",
+          "tag": "原文因果",
+          "refs": [
+            15
+          ]
+        }
+      ],
+      "promptZh": "为什么一些动物物种可能已经习惯了人类的存在？",
+      "marks": [
+        {
+          "index": 15,
+          "role": "answer",
+          "option": "D",
+          "quote": "have been born and raised in zoos",
+          "reason": "在动物园出生和长大，对应正确选项的成长经历。"
+        },
+        {
+          "index": 15,
+          "role": "answer",
+          "option": "D",
+          "quote": "have likely become used to the presence of humans",
+          "reason": "这是题干中结果部分的同义表达。"
+        },
+        {
+          "index": 11,
+          "role": "trap",
+          "option": "A",
+          "quote": "socialised more with each other",
+          "reason": "原文只提到彼此社交，选项加入与饲养员社交。"
+        },
+        {
+          "index": 16,
+          "role": "trap",
+          "option": "B",
+          "quote": "show good adaptability to the changing conditions of visitors",
+          "reason": "这是适应能力表现，不是习惯人类在场的原因。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问为什么一些动物习惯人类在场。听到第15句的 Some animal species 后，重点听 born and raised in zoos，这是成长经历。随后 and so 表示因果，后面 have likely become used to the presence of humans 就是结果。抓住这两部分就可以选 D。A 利用 socialised with each other 设置干扰，但原文没有提到 zookeepers。B 的 adaptability 出现在后一句，是适应能力表现，不是原因。",
+          "refs": [
+            15,
+            16
+          ]
+        }
+      ],
+      "strategy": "题干问原因，定位第15句的 so 前出生和成长经历。注意区分习惯人类存在的原因和适应能力的结果。选项 A 混入错误主体，B 是结果或适应能力，C 原文未提。",
+      "pairs": [
+        {
+          "phrase": "have been born and raised in zoos",
+          "equivalent": "They have been born and raised in zoos",
+          "note": "出生和成长经历是习惯人类存在的原因。",
+          "index": 15
+        },
+        {
+          "phrase": "have likely become used to the presence of humans",
+          "equivalent": "likely become used to the presence of humans",
+          "note": "题干中的结果表达几乎原词复现。",
+          "index": 15
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "这篇新闻讲专家研究游客对动物园动物的影响。专家看了百余篇论文后，发现游客在场会改变许多动物的行为，尤其大象在公众喂食时社交更多、重复行为减少。游客对其他物种如北极熊、丛林猫等也有类似效果。最后解释原因：一些动物在动物园出生和长大，所以习惯人类，但游客仍可能带来压力。听时需注意研究问题、具体发现和解释之间的层次。",
+      "refs": [
+        9,
+        10,
+        11,
+        13,
+        14,
+        15,
+        16
+      ]
+    }
+  ]
+}

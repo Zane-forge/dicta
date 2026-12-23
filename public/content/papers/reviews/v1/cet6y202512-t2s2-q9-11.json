@@ -1,0 +1,533 @@
+{
+  "edition": "2025 年 12 月六级 · 第 2 套",
+  "sectionName": "Section B · Passage 1",
+  "titleEn": "Menu Design and Vegetarian Choices",
+  "titleZh": "菜单设计与素食选择",
+  "summary": "这篇短文介绍一项关于菜单设计的研究。餐厅试图鼓励顾客多吃植物性食物、少吃肉，但研究发现专设素食区反而可能促使顾客点肉。研究将750名常吃或很少吃素食的人分组比较，并发现菜单位置和描述方式对两组人的影响相反。",
+  "structure": [
+    {
+      "label": "研究背景与核心发现",
+      "detail": "餐厅鼓励可持续饮食，但单设素食区可能适得其反",
+      "start": 0,
+      "end": 1
+    },
+    {
+      "label": "研究者观点与研究对象",
+      "detail": "环保影响与750名参与者的分组",
+      "start": 2,
+      "end": 3
+    },
+    {
+      "label": "实验设置",
+      "detail": "排除素食者并模拟与朋友外出选餐",
+      "start": 4,
+      "end": 5
+    },
+    {
+      "label": "菜单单独分区的影响",
+      "detail": "对少吃素食者无显著影响，但降低常吃素食者选择概率",
+      "start": 6,
+      "end": 7
+    },
+    {
+      "label": "菜单描述调整的影响",
+      "detail": "对少吃素食者积极，却让常吃素食者更少选素菜",
+      "start": 8,
+      "end": 9
+    }
+  ],
+  "difficulty": "研究类词汇和两组比较是难点。需要听清 frequently 与 rarely 的对比，以及 No vegetarians 表示排除对象。counter-intuitive 与 backfired 都是反预期表达，听到 although 和 but again 时要准备转折。",
+  "id": "cet6y202512-t2s2-q9-11",
+  "groupId": "cet6y202512-t2-p2-q9-15",
+  "section": "t2s2",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/2025-12-2.json",
+  "title": "Passage 1 · Questions 9–11",
+  "audio": "cet6y202512/audio/cet6y202512-t2-p2.mp3",
+  "passageAudio": {
+    "start": 0,
+    "end": 183.73
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "start": 0.91,
+      "end": 10.79,
+      "text": "Many restaurants are trying to persuade customers to eat more sustainably, moving away from environmentally unfriendly meat towards greener dishes.",
+      "zh": "许多餐厅正努力说服顾客吃得更可持续，从对环境不友好的肉类转向更环保的菜肴。",
+      "phrase": "move away from",
+      "meaning": "从……转向离开",
+      "grammar": "主句是 restaurants are trying to persuade...，moving away... 是现在分词短语作方式或伴随，说明如何 eat more sustainably。",
+      "listening": "先抓 trying to persuade，再听 moving away from meat towards greener dishes，确认餐厅目标。"
+    },
+    {
+      "index": 1,
+      "start": 11.91,
+      "end": 24.19,
+      "text": "Although it sounds counter-intuitive, restaurants which include specific vegetarian sections on their menus may be unintentionally encouraging customers to eat meat, a new study suggests.",
+      "zh": "虽然这听起来违反直觉，但一项新研究表明，菜单上设有单独素食区的餐厅可能无意中鼓励顾客吃肉。",
+      "phrase": "counter-intuitive",
+      "meaning": "违反直觉的",
+      "grammar": "Although 引导让步状语从句；主句 restaurants... may be...，which 引导定语从句修饰 restaurants，a new study suggests 是插入说明信息来源。",
+      "listening": "听到 Although it sounds counter-intuitive 后，注意主句 may be encouraging customers to eat meat，这是研究结论，不要被通常预期带偏。"
+    },
+    {
+      "index": 2,
+      "start": 26.21,
+      "end": 39.79,
+      "text": "Behavioral scientist Linda Bacon, one of the study's authors, said, \"Restaurants can have a positive impact on the environment by encouraging their customers to choose more plant-based food and less meat.",
+      "zh": "该研究作者之一、行为科学家琳达·培根说：“餐厅可以通过鼓励顾客多选植物性食物、少选肉类，对环境产生积极影响。”",
+      "phrase": "have a positive impact on",
+      "meaning": "对……有积极影响",
+      "grammar": "Behavioral scientist Linda Bacon 与 one of the study's authors 是同位语。引语中 by encouraging... 表示方式。",
+      "listening": "注意引语开头 Restaurants can... 和 by encouraging，具体方式是 choose more plant-based food and less meat。"
+    },
+    {
+      "index": 3,
+      "start": 41.05,
+      "end": 62.39,
+      "text": "However, our findings suggest that while certain restaurant menu designs can encourage some consumers to make pro-environmental food choices, they can have the opposite effect on others.\" The study involved 750 people, half of whom frequently ate vegetarian food and half of whom rarely ate it.",
+      "zh": "然而，我们的研究结果表明，虽然某些菜单设计能促使一些消费者做出环保食物选择，但对另一些人可能产生相反效果。” 该研究涉及750人，其中一半经常吃素食，一半很少吃素食。",
+      "phrase": "pro-environmental food choices",
+      "meaning": "有利于环保的食物选择",
+      "grammar": "while 引导让步/对比，some consumers 与 others 形成对照，they 指代 menu designs。后一句 half of whom... and half of whom... 构成研究对象的两个分组。",
+      "listening": "先抓 However，后面 our findings suggest。听完 some consumers 接着听 others，知道研究结果相反。后半句抓 half... frequently... and half... rarely，这是分组关键。"
+    },
+    {
+      "index": 4,
+      "start": 62.79,
+      "end": 64.71,
+      "text": "No vegetarians were included.",
+      "zh": "素食主义者没有被纳入其中。",
+      "phrase": "No vegetarians were included",
+      "meaning": "没有包含任何素食主义者",
+      "grammar": "简单被动句，No 放在名词前表示全部否定。",
+      "listening": "短句，完整听懂 No vegetarians，确认实验排除了素食者。"
+    },
+    {
+      "index": 5,
+      "start": 65.87,
+      "end": 70.53,
+      "text": "They were given different menus and asked to choose a meal as if they were eating out with friends.",
+      "zh": "他们拿到了不同的菜单，并被要求想象自己正和朋友外出吃饭时选一道菜。",
+      "phrase": "as if they were eating out",
+      "meaning": "好像他们正在外面吃饭",
+      "grammar": "They were given... and asked... 是并列被动结构。as if 引导虚拟方式状语从句，说明选择情境。",
+      "listening": "先抓 given different menus，再听 asked to choose a meal，最后听 as if... eating out with friends，确认模拟情境。"
+    },
+    {
+      "index": 6,
+      "start": 72.03,
+      "end": 80.67,
+      "text": "Placing vegetarian dishes in a separate section did not have a significant effect on the choices made by infrequent vegetarian food eaters.",
+      "zh": "把素菜单独放在一个区域，对不常吃素食者的选择没有显著影响。",
+      "phrase": "have a significant effect on",
+      "meaning": "对……有显著影响",
+      "grammar": "动名词短语 Placing... 作主语。choices made by... 表示由这些人做出的选择。",
+      "listening": "注意开头的 Placing vegetarian dishes in a separate section，再听 did not... significant effect，最后听 on... infrequent... eaters，明确对哪组无影响。"
+    },
+    {
+      "index": 7,
+      "start": 81.15,
+      "end": 90.07,
+      "text": "But it did have a notable effect on the frequent eaters, lowering their chance of picking a vegetarian option by 65%.",
+      "zh": "但对经常吃素食的人却有明显影响，使他们选择素食菜品的概率降低了65%。",
+      "phrase": "lowering their chance of",
+      "meaning": "降低……的可能性",
+      "grammar": "But 与前句无显著影响形成转折。lowering... 是现在分词短语作结果状语，说明影响的具体表现。",
+      "listening": "听到 But 转折，注意 frequent eaters。后面 lowering... by 65% 是具体数据。"
+    },
+    {
+      "index": 8,
+      "start": 90.57,
+      "end": 107.21,
+      "text": "The researchers also discovered that presenting a vegetarian dish as the chef's recommendation, or including a more appealing description of a non-meat meal, leads to a greater proportion of infrequent vegetarian eaters choosing a vegetarian option.",
+      "zh": "研究人员还发现，把某道素食标为厨师推荐，或对非肉类餐食进行更吸引人的描述，会使更高比例的不常吃素食者选择素食菜品。",
+      "phrase": "a greater proportion of",
+      "meaning": "更高比例的",
+      "grammar": "discovered that 引导宾语从句。presenting... or including... 两个动名词短语并列作主语，谓语是 leads to。",
+      "listening": "先抓 The researchers also discovered，后面两个并列操作 as the chef's recommendation 和 more appealing description，最后听结果 greater proportion of infrequent... choosing vegetarian option。"
+    },
+    {
+      "index": 9,
+      "start": 108.17,
+      "end": 118.91,
+      "text": "But again, these altered menu designs backfired with those who ate vegetarian food more frequently, leading them to be less likely to choose a vegetarian dish.",
+      "zh": "但同样，这些调整过的菜单设计在更常吃素食的人身上适得其反，导致他们选择素食菜品的可能性降低。",
+      "phrase": "backfired with",
+      "meaning": "对……适得其反",
+      "grammar": "But again 表示与前文 infrequent eaters 的积极结果对比。these altered menu designs 指上一句的推荐和描述。leading... 作结果状语。",
+      "listening": "听到 But again 时，注意与上一句 infrequent eaters 的结果相反。抓 those... more frequently 和 less likely to choose vegetarian dish。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 9,
+      "prompt": "What does a new study suggest about restaurants including vegetarian sections on their menus?",
+      "answer": "B",
+      "listen": "听研究说单列素食区后，点菜会往哪个方向变；开场的环保目标可以先记作背景。",
+      "evidence": [
+        1
+      ],
+      "clip": [
+        0.84,
+        24.21
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "They may unconsciously help customers choose greener dishes.",
+          "zh": "它们可能会无意识地帮助顾客选择更环保的菜肴。",
+          "tag": "方向相反",
+          "reason": "餐厅的目标是让顾客选绿色菜肴，但研究结论是专设素食区可能让人更多点肉，与选项相反。",
+          "refs": [
+            0,
+            1
+          ]
+        },
+        {
+          "key": "B",
+          "text": "They may unintentionally encourage customers to eat meat.",
+          "zh": "它们可能会无意中鼓励顾客吃肉。",
+          "tag": "原文概括",
+          "reason": "句子直接说明 may be unintentionally encouraging customers to eat meat，选项与之一致。",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "key": "C",
+          "text": "They raise customers' environmental awareness.",
+          "zh": "它们会提高顾客的环保意识。",
+          "tag": "无中生有",
+          "reason": "环保是餐厅努力的背景，研究没有测量顾客环保意识是否提高。",
+          "refs": [
+            0
+          ]
+        },
+        {
+          "key": "D",
+          "text": "They enable customers to eat in a healthy way.",
+          "zh": "它们使顾客能够健康饮食。",
+          "tag": "原文未提",
+          "reason": "研究关注的是选择素食还是肉类，未讨论饮食健康。",
+          "refs": []
+        }
+      ],
+      "promptZh": "一项新研究对菜单中设置单独素食区的餐厅有何发现？",
+      "marks": [
+        {
+          "index": 0,
+          "role": "trap",
+          "option": "A",
+          "quote": "moving away from environmentally unfriendly meat towards greener dishes",
+          "reason": "这是餐厅努力方向，不是研究关于专设素食区的结论。"
+        },
+        {
+          "index": 1,
+          "role": "turn",
+          "option": "B",
+          "quote": "Although it sounds counter-intuitive",
+          "reason": "提示后面结论与直觉相反。"
+        },
+        {
+          "index": 1,
+          "role": "answer",
+          "option": "B",
+          "quote": "may be unintentionally encouraging customers to eat meat",
+          "reason": "直接对应研究结论：专设素食区可能鼓励吃肉。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问研究对单设素食区餐厅的发现。开头先说许多餐厅想让人少吃肉、多吃素，这是背景。听到 Although it sounds counter-intuitive 后，注意后面可能不是顺着环保说。接着 specific vegetarian sections on their menus，再听 may be unintentionally encouraging customers to eat meat，就能选 B。A 利用开头的 greener dishes 做相反干扰。",
+          "refs": [
+            0,
+            1
+          ]
+        }
+      ],
+      "strategy": "题干问研究对 restaurants including vegetarian sections 的发现。首先听 Although 和 counter-intuitive，预示结论与常规不同；随后听 specific vegetarian sections... may be unintentionally... 直接对应 B。A 来自开头 greener dishes，不是研究结论。",
+      "pairs": [
+        {
+          "index": 1,
+          "phrase": "specific vegetarian sections on their menus",
+          "equivalent": "vegetarian sections on their menus",
+          "note": "题干询问专设素食区，原文保留 specific 细节。"
+        },
+        {
+          "index": 1,
+          "phrase": "may be unintentionally encouraging customers to eat meat",
+          "equivalent": "may unintentionally encourage customers to eat meat",
+          "note": "研究结论改写为选项主句，主体和动作一致。"
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "prompt": "How was the study carried out on 750 participants?",
+      "answer": "C",
+      "listen": "听研究按什么把 750 人分组、排除了谁，以及他们是和谁一起外出用餐的情境。",
+      "evidence": [
+        3
+      ],
+      "clip": [
+        40.98,
+        64.73
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "By inviting them to taste different kinds of food.",
+          "zh": "通过邀请他们品尝不同种类的食物。",
+          "tag": "动作偷换",
+          "reason": "参与者只是根据菜单选择，没有实际品尝。",
+          "refs": [
+            5
+          ]
+        },
+        {
+          "key": "B",
+          "text": "By observing the eating behavior of strict vegetarians.",
+          "zh": "通过观察严格素食者的饮食行为。",
+          "tag": "与原文相反",
+          "reason": "原文明确 No vegetarians were included，实验排除了素食者。",
+          "refs": [
+            4
+          ]
+        },
+        {
+          "key": "C",
+          "text": "By comparing participants eating vegetarian food frequently with those doing so rarely.",
+          "zh": "通过比较经常吃素食与很少吃素食的参与者。",
+          "tag": "原文概括",
+          "reason": "原文 half of whom frequently ate vegetarian food and half of whom rarely ate it，说明研究比较这两组。",
+          "refs": [
+            3
+          ]
+        },
+        {
+          "key": "D",
+          "text": "By requiring participants to choose a meal as if they were feasting at a family gathering.",
+          "zh": "通过要求参与者模拟家庭聚餐选餐。",
+          "tag": "细节混淆",
+          "reason": "原文情境是 eating out with friends，不是家庭聚会。",
+          "refs": [
+            5
+          ]
+        }
+      ],
+      "promptZh": "这项750人的研究是如何开展的？",
+      "marks": [
+        {
+          "index": 3,
+          "role": "support",
+          "option": "C",
+          "quote": "The study involved 750 people",
+          "reason": "对应题干的研究对象。"
+        },
+        {
+          "index": 3,
+          "role": "answer",
+          "option": "C",
+          "quote": "half of whom frequently ate vegetarian food and half of whom rarely ate it",
+          "reason": "说明研究比较常吃和少吃素食两组。"
+        },
+        {
+          "index": 4,
+          "role": "trap",
+          "option": "B",
+          "quote": "No vegetarians were included",
+          "reason": "排除素食者，与观察严格素食者相反。"
+        },
+        {
+          "index": 5,
+          "role": "trap",
+          "option": "A",
+          "quote": "They were given different menus and asked to choose a meal",
+          "reason": "参与者只是选餐，没有试吃。"
+        },
+        {
+          "index": 5,
+          "role": "trap",
+          "option": "D",
+          "quote": "as if they were eating out with friends",
+          "reason": "模拟的是与朋友外出就餐，不是家庭聚会。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问750人的研究如何开展。听到 The study involved 750 people，后面 half of whom frequently ate... and half of whom rarely ate，是分组比较。接着 No vegetarians were included，先排除 B。最后 They were given different menus... eating out with friends，说明任务不是试吃也不是家庭聚会。",
+          "refs": [
+            3,
+            4,
+            5
+          ]
+        }
+      ],
+      "strategy": "题干问 750 名参与者的研究方式。先定位 study involved 750 people，接着 half of whom frequently ate... and half... rarely，对比两组；再听 No vegetarians 排除干扰。后面 given different menus... as if eating out with friends 是任务细节。",
+      "pairs": [
+        {
+          "index": 3,
+          "phrase": "The study involved 750 people",
+          "equivalent": "the study carried out on 750 participants",
+          "note": "题干中的研究对象和人数与原文一致。"
+        },
+        {
+          "index": 3,
+          "phrase": "half of whom frequently ate vegetarian food",
+          "equivalent": "participants eating vegetarian food frequently",
+          "note": "把一半经常吃素的人概括为组别。"
+        },
+        {
+          "index": 3,
+          "phrase": "half of whom rarely ate it",
+          "equivalent": "doing so rarely",
+          "note": "另一半很少吃素用代词替代，避免重复。"
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "prompt": "How do altered menu designs affect frequent eaters of vegetarian food?",
+      "answer": "A",
+      "listen": "把「常吃」和「少吃」分两栏。菜单每变化一次，只记对应那组人的选择方向。",
+      "evidence": [
+        9
+      ],
+      "clip": [
+        90.5,
+        118.93
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "They are less likely to choose a vegetarian dish.",
+          "zh": "他们选择素食菜品的可能性更低。",
+          "tag": "原词复现",
+          "reason": "结尾 leading them to be less likely to choose a vegetarian dish 直接对应。",
+          "refs": [
+            9
+          ]
+        },
+        {
+          "key": "B",
+          "text": "They find vegetarian dishes become more appealing.",
+          "zh": "他们觉得素食菜品变得更吸引人。",
+          "tag": "张冠李戴",
+          "reason": "more appealing description 是调整菜单的一种方式，研究没有说常吃素食者觉得更诱人。",
+          "refs": [
+            8,
+            9
+          ]
+        },
+        {
+          "key": "C",
+          "text": "They tend to consume larger portions of unhealthy food.",
+          "zh": "他们往往会吃更多不健康的食物。",
+          "tag": "无中生有",
+          "reason": "研究记录的是选择素食还是肉类，没有提到份量和健康程度。",
+          "refs": []
+        },
+        {
+          "key": "D",
+          "text": "They are less likely to choose dishes recommended by chefs.",
+          "zh": "他们更不可能选择厨师推荐的菜。",
+          "tag": "范围扩大",
+          "reason": "厨师推荐只是菜单调整之一；结论是少点素菜，不等同于拒绝所有推荐菜。",
+          "refs": [
+            8,
+            9
+          ]
+        }
+      ],
+      "promptZh": "调整过的菜单设计对经常吃素食的人有什么影响？",
+      "marks": [
+        {
+          "index": 8,
+          "role": "trap",
+          "option": "B",
+          "quote": "including a more appealing description of a non-meat meal",
+          "reason": "这只是菜单调整方式，不等于常吃素食者觉得更诱人。"
+        },
+        {
+          "index": 8,
+          "role": "trap",
+          "option": "D",
+          "quote": "presenting a vegetarian dish as the chef's recommendation",
+          "reason": "厨师推荐是操作手段之一，结论不是拒绝所有推荐菜。"
+        },
+        {
+          "index": 9,
+          "role": "turn",
+          "option": "A",
+          "quote": "But again",
+          "reason": "表示与上一句对少吃素食者的积极效果转折。"
+        },
+        {
+          "index": 9,
+          "role": "support",
+          "option": "A",
+          "quote": "those who ate vegetarian food more frequently",
+          "reason": "点明常吃素食者这一组。"
+        },
+        {
+          "index": 9,
+          "role": "answer",
+          "option": "A",
+          "quote": "less likely to choose a vegetarian dish",
+          "reason": "直接对应 A 选项。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问调整后的菜单设计对常吃素食者的影响。先听到 But again，说明与上一句对不常吃者的积极效果相反。再抓 those who ate vegetarian food more frequently，后面 less likely to choose a vegetarian dish，就能选 A。B 错把菜单描述更吸引人当成常吃者的感受。",
+          "refs": [
+            8,
+            9
+          ]
+        }
+      ],
+      "strategy": "题干问 altered menu designs 对 frequent eaters 的影响。先听 But again 表示与上一句 infrequent eaters 的积极结果相反，再抓 those who ate vegetarian food more frequently，最后 less likely to choose a vegetarian dish 对应 A。",
+      "pairs": [
+        {
+          "index": 9,
+          "phrase": "these altered menu designs",
+          "equivalent": "altered menu designs",
+          "note": "题干中的菜单设计在原文以 these 回指上一句。"
+        },
+        {
+          "index": 9,
+          "phrase": "those who ate vegetarian food more frequently",
+          "equivalent": "frequent eaters of vegetarian food",
+          "note": "原文更具体的表述概括为题干词组。"
+        },
+        {
+          "index": 9,
+          "phrase": "less likely to choose a vegetarian dish",
+          "equivalent": "less likely to choose a vegetarian dish",
+          "note": "选项原词保留。"
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "这篇短文讲一项关于菜单设计的研究。餐厅本意是鼓励顾客多吃素、少吃肉，但研究发现专设素食区反而可能促使一些顾客点肉。研究把750人分成常吃和少吃素食两组，让他们在模拟外出就餐时看菜单选餐。单列素食区或调整推荐方式，对少吃素食者或没有影响或有积极效果，却让常吃素食者更少选素菜。",
+      "refs": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    }
+  ]
+}

@@ -1,0 +1,652 @@
+{
+  "edition": "2025 年 6 月四级 · 第 1 套",
+  "sectionName": "Section C · Passage 3",
+  "titleEn": "Early Zoos and Animal Collections",
+  "titleZh": "早期动物园与动物收藏",
+  "summary": "这篇短文回顾人类收集和展出动物的历史：最古老的洞穴壁画里动物形象多于人类，早期动物收藏由王室私有、不向公众开放。埃及女王可能创建了第一处公共动物园以便炫耀财富；中国周文王和英格兰亨利一世也都建有早期动物园，亨利一世的收藏后来迁入伦敦塔并留存六百年。",
+  "structure": [
+    {
+      "label": "人类对动物的着迷与最早图像",
+      "detail": "古老洞穴壁画中动物多于人类",
+      "start": 28,
+      "end": 29
+    },
+    {
+      "label": "早期私人收藏",
+      "detail": "人类开始圈养动物，最早收藏为王室所有",
+      "start": 30,
+      "end": 31
+    },
+    {
+      "label": "古埃及的动物遗存",
+      "detail": "动物处境艰难，遗骸有重伤",
+      "start": 32,
+      "end": 34
+    },
+    {
+      "label": "最早的公开动物园",
+      "detail": "埃及女王可能建园，动机也许是炫耀财富",
+      "start": 35,
+      "end": 37
+    },
+    {
+      "label": "中国的早期动物园",
+      "detail": "周文王建“灵囿”",
+      "start": 38,
+      "end": 40
+    },
+    {
+      "label": "英格兰的收藏",
+      "detail": "亨利一世建立，迁至伦敦塔",
+      "start": 41,
+      "end": 44
+    }
+  ],
+  "difficulty": "本篇历史信息密集，地点、年代和首创者容易张冠李戴。听时要抓住首次公开、属于王室、动物来源、建园动机等不同设问维度，并留意 may、might、unclear 等推测和限定词。",
+  "id": "cet4y202506-t1s3-q22-25",
+  "groupId": "cet4y202506-t1-p3-q16-25",
+  "section": "t1s3",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/cet4-2025-06-1.json",
+  "title": "Passage 3 · Questions 22–25",
+  "audio": "cet4y202506/audio/cet4y202506-t1-p3.mp3",
+  "passageAudio": {
+    "start": 351.75,
+    "end": 549.06
+  },
+  "sentences": [
+    {
+      "index": 28,
+      "start": 354.01,
+      "end": 357.93,
+      "text": "Human fascination with animals goes back as far as humans do.",
+      "zh": "人类对动物的着迷和人类本身一样古老。",
+      "phrase": "go back",
+      "meaning": "追溯，起源",
+      "grammar": "as far as humans do 省略了 go back，表达时间上同样久远。主语是 Human fascination with animals，goes back 作谓语。",
+      "listening": "听到 goes back 后留意 as far as，表示程度相当，别丢掉比较。"
+    },
+    {
+      "index": 29,
+      "start": 358.24,
+      "end": 367.73,
+      "text": "Of the oldest cave paintings discovered, some are up to 40,000 years old, and there are more images of animals than humans.",
+      "zh": "在已发现的最古老洞穴壁画中，有些距今长达4万年，而且其中动物的图像比人类多。",
+      "phrase": "up to",
+      "meaning": "多达",
+      "grammar": "介词短语 Of the oldest cave paintings discovered 限定范围。and 并列两句，第二句比较动物与人类图像数量。",
+      "listening": "先抓住 40,000 years old 限定年代，再听 more images of animals than humans 中的比较对象。"
+    },
+    {
+      "index": 30,
+      "start": 368.79,
+      "end": 372.85,
+      "text": "At some point, humans began to capture and hold animals.",
+      "zh": "在某个阶段，人类开始捕捉并圈养动物。",
+      "phrase": "at some point",
+      "meaning": "在某一时间点",
+      "grammar": "主语 humans，began 后接不定式 to capture and hold，and 连接两个并列动词。",
+      "listening": "听到 began to capture 后继续等 hold，注意这两个动作一起构成转折。"
+    },
+    {
+      "index": 31,
+      "start": 373.57,
+      "end": 378.57,
+      "text": "The first-known collections were held by royalty and were not open to the public.",
+      "zh": "已知最早的动物收藏由王室所有，并且不向公众开放。",
+      "phrase": "be held by",
+      "meaning": "由……持有、拥有",
+      "grammar": "主语 collections 是复数。were held by 是被动语态，后接 by royalty 说明持有者；and 连接 were not open to the public。",
+      "listening": "先听 held by 后的 owner，再听 not open 的否定，别把对公众开放记反。"
+    },
+    {
+      "index": 32,
+      "start": 379.69,
+      "end": 390.41,
+      "text": "In Egypt, researchers have found buildings from around 3500 B.C., containing the remains of animals, including elephants, which were not native to Egypt.",
+      "zh": "在埃及，研究人员发现了约公元前3500年的建筑，里面有动物遗骸，包括并非埃及当地原产的大象。",
+      "phrase": "be native to",
+      "meaning": "原产于，土生土长于",
+      "grammar": "主句 researchers have found buildings。from around 3500 B.C. 修饰 buildings。containing... 为现在分词短语作补充。which 指 elephants。",
+      "listening": "听到 buildings 后留意 containing 后面的动物遗骸，最后听 not native to 确认大象非本土。"
+    },
+    {
+      "index": 33,
+      "start": 391.09,
+      "end": 393.27,
+      "text": "But life wasn't easy for these animals.",
+      "zh": "但是这些动物的日子并不好过。",
+      "phrase": "wasn't easy",
+      "meaning": "不容易，艰难",
+      "grammar": "But 转折。these animals 指上一句提到的埃及建筑里的动物。wasn't 是 was not 的缩写。",
+      "listening": "听到 But 后抓住 wasn't easy，明白后面要讲动物处境困难。"
+    },
+    {
+      "index": 34,
+      "start": 393.87,
+      "end": 398.89,
+      "text": "They probably had short lives, and their remains show evidence of severe injuries.",
+      "zh": "它们很可能寿命很短，遗骸还显示出严重受伤的痕迹。",
+      "phrase": "show evidence of",
+      "meaning": "显示出……的证据",
+      "grammar": "probably 表示推测。短句并列。their remains 指动物的遗骸，show 是谓语。",
+      "listening": "听完 probably had short lives 后，留意 evidence of severe injuries，确认受伤依据来自遗骸。"
+    },
+    {
+      "index": 35,
+      "start": 399.59,
+      "end": 408.17,
+      "text": "The first public exhibit of animals may have been created by Egypt's Queen Hatshepsut around 1480 B.C.",
+      "zh": "最早的动物公开展出可能是由埃及女王哈特谢普苏特在约公元前1480年创办的。",
+      "phrase": "may have been",
+      "meaning": "可能曾经是",
+      "grammar": "may have been created 表对过去事情的推测。by 引出动作的执行者。around 1480 B.C. 为时间。",
+      "listening": "听到 first public exhibit 这个关键表达后，再听 may have been 表示不确定，最后确认女王和时间。"
+    },
+    {
+      "index": 36,
+      "start": 409.55,
+      "end": 414.85,
+      "text": "Researchers think the zoo was started with animals brought home from a far-off land known as Punt.",
+      "zh": "研究人员认为，这座动物园最初是用从遥远之地蓬特带回的动物建起来的。",
+      "phrase": "far-off",
+      "meaning": "遥远的",
+      "grammar": "think 后接宾语从句。was started with 表示启动时的来源。过去分词 brought home 修饰 animals。known as Punt 修饰 land。",
+      "listening": "听到 started with animals 后可回放 brought home，把 animals 与 far-off land 分开记。"
+    },
+    {
+      "index": 37,
+      "start": 415.57,
+      "end": 421.23,
+      "text": "It's unclear why the Queen built the zoo, but it might have been to show off her wealth and power.",
+      "zh": "女王建动物园的原因尚不清楚，但可能是为了炫耀她的财富和权力。",
+      "phrase": "show off",
+      "meaning": "炫耀",
+      "grammar": "It 作形式主语。why 引导主语从句。but 转折后 it might have been 表推测，to show off... 说明目的。",
+      "listening": "先听到 It's unclear 知道原因不明确，再听 but 后的 might have been to，锁定推测的目的。"
+    },
+    {
+      "index": 38,
+      "start": 422.11,
+      "end": 425.11,
+      "text": "Early zoos are found all over the world.",
+      "zh": "早期动物园在世界各地都有发现。",
+      "phrase": "all over the world",
+      "meaning": "世界各地",
+      "grammar": "are found 被动语态。Early zoos 作主语。all over the world 表范围。",
+      "listening": "听到 all over the world 时，准备承接不同地区举例。"
+    },
+    {
+      "index": 39,
+      "start": 425.79,
+      "end": 432.63,
+      "text": "In China, Emperor Wenwang is said to have built a \"Garden of Intelligence\" around 1060 B.C.",
+      "zh": "在中国，据说周文王在约公元前1060年建造了一座“灵囿”。",
+      "phrase": "is said to have built",
+      "meaning": "据说建造了",
+      "grammar": "be said to have done 表示据传闻。Emperor Wenwang 是主语。around 1060 B.C. 是时间。",
+      "listening": "听到 In China 后留意 Emperor Wenwang，跟住 is said to have built 和引号里的名称。"
+    },
+    {
+      "index": 40,
+      "start": 433.79,
+      "end": 436.77,
+      "text": "It included deer, birds, and many fish.",
+      "zh": "园里有鹿、鸟和许多鱼。",
+      "phrase": "include",
+      "meaning": "包括",
+      "grammar": "It 指上一句的 Garden of Intelligence。included 后接并列名词 deer, birds, and many fish。",
+      "listening": "听到 included 后逐项记 deer、birds 和 fish，不要漏掉 many。"
+    },
+    {
+      "index": 41,
+      "start": 437.87,
+      "end": 445.03,
+      "text": "In England, King Henry I set up a collection of animals in about 1110 as part of the royal estate.",
+      "zh": "在英格兰，国王亨利一世大约在1110年建立了一处动物收藏，作为王室地产的一部分。",
+      "phrase": "set up",
+      "meaning": "建立，设立",
+      "grammar": "King Henry I 作主语。set up 是动词短语，宾语 a collection of animals。as part of the royal estate 说明归属。",
+      "listening": "听清 set up 的时间 in about 1110 和后面 as part of 表示的归属关系。"
+    },
+    {
+      "index": 42,
+      "start": 445.91,
+      "end": 448.49,
+      "text": "His collection included tigers and lions.",
+      "zh": "他的收藏中包括老虎和狮子。",
+      "phrase": "his collection",
+      "meaning": "他的收藏",
+      "grammar": "His 指 King Henry I。included 动词，后接 tigers and lions。",
+      "listening": "先听到 His collection 回想上一句的归属，再听 included 后的动物。"
+    },
+    {
+      "index": 43,
+      "start": 449.49,
+      "end": 453.67,
+      "text": "This collection eventually moved to the Tower of London in 1235.",
+      "zh": "这座收藏后来于1235年迁至伦敦塔。",
+      "phrase": "move to",
+      "meaning": "移至，搬迁到",
+      "grammar": "This collection 指代亨利一世的动物收藏。eventually 表示最终。moved to 后接地点。",
+      "listening": "听到 this collection 后跟 moved to，注意时间 1235 和地点 Tower of London。"
+    },
+    {
+      "index": 44,
+      "start": 454.59,
+      "end": 458.07,
+      "text": "The collection stayed at that location for 600 years.",
+      "zh": "这个收藏在那里停留了600年。",
+      "phrase": "stay at",
+      "meaning": "停留在",
+      "grammar": "The collection 是主语。stayed 过去式。at that location 指代伦敦塔。for 600 years 表示持续时长。",
+      "listening": "听到 stayed at that location 时能回指伦敦塔，再记 600 years 的长度。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 22,
+      "prompt": "What can we see in the oldest cave paintings?",
+      "answer": "B",
+      "listen": "选项涉及画面数量的比较，记准哪两类形象相比较。",
+      "evidence": [
+        29
+      ],
+      "clip": [
+        353.94,
+        367.83
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Much evidence of humans capturing animals.",
+          "zh": "人类捕捉动物的大量证据。",
+          "reason": "研究统计画中形象数量，没有说画面展示人类捕猎。",
+          "tag": "无中生有",
+          "refs": [
+            30
+          ]
+        },
+        {
+          "key": "B",
+          "text": "More images of animals than humans.",
+          "zh": "动物的图像多于人类的图像。",
+          "reason": "最古老的洞穴壁画中，动物形象多于人物，类别和多少关系都吻合。",
+          "tag": "原词复现",
+          "refs": [
+            29
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Fewer images of buildings than animals.",
+          "zh": "建筑物的图像少于动物的图像。",
+          "reason": "原文比较的是动物与人，选项把人换成了建筑。",
+          "tag": "对象偷换",
+          "refs": [
+            29
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Little proof of human fascination with animals.",
+          "zh": "人类对动物着迷的证据很少。",
+          "reason": "动物画更多是可直接观察的现象，选项另作了心理推断。",
+          "tag": "过度推断",
+          "refs": [
+            28,
+            29
+          ]
+        }
+      ],
+      "promptZh": "我们能在最古老的洞穴壁画中看到什么？",
+      "marks": [
+        {
+          "index": 29,
+          "role": "answer",
+          "option": "B",
+          "quote": "more images of animals than humans",
+          "reason": "直接对应选项。"
+        },
+        {
+          "index": 30,
+          "role": "trap",
+          "option": "A",
+          "quote": "capture and hold animals",
+          "reason": "洞穴壁画并未描绘捕猎，这是人类后来行为。"
+        },
+        {
+          "index": 28,
+          "role": "support",
+          "option": "D",
+          "quote": "Human fascination with animals goes back",
+          "reason": "壁画内容说明着迷由来已久，并非 little proof。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问在古老洞穴壁画中可以看到什么。听到 oldest cave paintings 后，抓住后面的 more images of animals than humans，明确比较的是动物和人类图像，即可选 B。前文说人类对动物的着迷由来已久，是为引出这组壁画。A 把捕捉动物当作壁画内容，录音只在稍后才说人类开始捕捉并圈养动物；C 把比较对象换成建筑物，原文没有这样比较。",
+          "refs": [
+            28,
+            29
+          ]
+        }
+      ],
+      "strategy": "题干问最古老洞穴壁画中的内容。听到 oldest cave paintings 和 more images of animals than humans，即可锁定 B。注意比较对象是动物与人类，不是建筑或人类捕猎证据。",
+      "pairs": [
+        {
+          "index": 29,
+          "phrase": "more images of animals than humans",
+          "equivalent": "More images of animals than humans.",
+          "note": "选项与原文逐词对应，比较对象和方向一致。"
+        }
+      ]
+    },
+    {
+      "number": 23,
+      "prompt": "What do we learn about the first-known collections of animals?",
+      "answer": "C",
+      "listen": "留心最早的动物收藏归谁所有，以及当时谁能参观。",
+      "evidence": [
+        31
+      ],
+      "clip": [
+        368.72,
+        378.67
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "They were open to the public.",
+          "zh": "它们向公众开放。",
+          "reason": "原文明确说当时未向公众开放。",
+          "tag": "与原文相反",
+          "refs": [
+            31
+          ]
+        },
+        {
+          "key": "B",
+          "text": "They were primarily native.",
+          "zh": "它们主要是本地的。",
+          "reason": "关于最早的收藏，介绍的是主人与开放情况，未说明大多为本土动物。",
+          "tag": "原文未提",
+          "refs": [
+            31
+          ]
+        },
+        {
+          "key": "C",
+          "text": "They were kept by royalty.",
+          "zh": "它们由皇室饲养。",
+          "reason": "最早已知的动物收藏由王室拥有，选项用 kept 表达王室饲养收藏的关系。",
+          "tag": "同义替换",
+          "refs": [
+            31
+          ]
+        },
+        {
+          "key": "D",
+          "text": "They were hardly injured.",
+          "zh": "它们几乎没有受伤。",
+          "reason": "这一处没有介绍动物的伤情。",
+          "tag": "原文未提",
+          "refs": [
+            31
+          ]
+        }
+      ],
+      "promptZh": "我们了解到关于已知最早的动物收藏的什么信息？",
+      "marks": [
+        {
+          "index": 31,
+          "role": "answer",
+          "option": "C",
+          "quote": "were held by royalty",
+          "reason": "对应 kept by royalty。"
+        },
+        {
+          "index": 31,
+          "role": "trap",
+          "option": "A",
+          "quote": "were not open to the public",
+          "reason": "与 open to public 相反。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "问最早已知动物收藏的情况。听到 first-known collections 后，先抓 were held by royalty，确定这些收藏归王室所有，选 C。接着听到 were not open to the public，表示当时并不向公众开放，因此排除 A。B 提到本地物种，原文没有说明这类收藏主要来自本土；D 提到受伤，录音直到介绍埃及建筑中的动物时才谈到受伤证据，并不属于最早收藏的介绍。",
+          "refs": [
+            31,
+            34
+          ]
+        }
+      ],
+      "strategy": "题目问最早已知收藏的情况。抓住 first-known collections 定位，重点关注 were held by 后的所属者和是否 open to public。听到否定即可排除 A。",
+      "pairs": [
+        {
+          "index": 31,
+          "phrase": "held by royalty",
+          "equivalent": "kept by royalty",
+          "note": "held 与 kept 同义表达，所有者为皇室。"
+        }
+      ]
+    },
+    {
+      "number": 24,
+      "prompt": "What might be the reason the Egyptian Queen created the zoo?",
+      "answer": "D",
+      "listen": "区分女王从哪里带来动物与她可能为什么建动物园。",
+      "evidence": [
+        37
+      ],
+      "clip": [
+        409.48,
+        421.33
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "To enable the public to watch animals close by.",
+          "zh": "使公众能够近距离观看动物。",
+          "reason": "文中没有把向公众开放列为女王的动机。",
+          "tag": "动机混淆",
+          "refs": [
+            35,
+            37
+          ]
+        },
+        {
+          "key": "B",
+          "text": "To introduce to Egyptians animals from Punt.",
+          "zh": "向埃及人介绍来自Punt的动物。",
+          "reason": "产地和引进过程只能说明动物来自哪里。",
+          "tag": "来源混淆",
+          "refs": [
+            36
+          ]
+        },
+        {
+          "key": "C",
+          "text": "To protect the endangered animals.",
+          "zh": "保护濒危动物。",
+          "reason": "文中提到的是君主展示实力，没有濒危物种保护目标。",
+          "tag": "原文未提",
+          "refs": []
+        },
+        {
+          "key": "D",
+          "text": "To show off her riches and power.",
+          "zh": "炫耀她的财富和权力。",
+          "reason": "讲者推测女王建园可能为了展示自己的财富和权力，题干也保留了这种推测语气。",
+          "tag": "同义替换",
+          "refs": [
+            37
+          ]
+        }
+      ],
+      "promptZh": "埃及女王建造动物园的可能原因是什么？",
+      "marks": [
+        {
+          "index": 37,
+          "role": "answer",
+          "option": "D",
+          "quote": "to show off her wealth and power",
+          "reason": "直接对应选项。"
+        },
+        {
+          "index": 37,
+          "role": "turn",
+          "option": "D",
+          "quote": "but",
+          "reason": "转折引出推测目的。"
+        },
+        {
+          "index": 35,
+          "role": "trap",
+          "option": "A",
+          "quote": "first public exhibit",
+          "reason": "公开性不是建园动机。"
+        },
+        {
+          "index": 36,
+          "role": "trap",
+          "option": "B",
+          "quote": "brought home from a far-off land known as Punt",
+          "reason": "只是动物来源。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问埃及女王建动物园的可能原因。先听到 It's unclear why，说明原因并不确定；继续听到 but it might have been to，就要抓住后面的 show off her wealth and power，这与 D 对应。听到 Punt 时别急着选 B，那是动物来源地，介绍的是动物园最初从哪里带来动物，不是建园动机。A 把首次公开展出当成目的，原文只交代它可能是最早的公共展出，并未说是为了让人参观。",
+          "refs": [
+            35,
+            36,
+            37
+          ]
+        }
+      ],
+      "strategy": "问女王建动物园的可能原因。原文首先说明原因不确定，再给出 might have been to show off her wealth and power，抓住转折 but 后的推测目的。",
+      "pairs": [
+        {
+          "index": 37,
+          "phrase": "to show off her wealth and power",
+          "equivalent": "show off her riches and power",
+          "note": "wealth 与 riches 同义替换，选项保留 show off 和 power。"
+        }
+      ]
+    },
+    {
+      "number": 25,
+      "prompt": "What do we learn about King Henry I's collection of animals in England?",
+      "answer": "A",
+      "listen": "切换到英格兰国王亨利一世时，听收藏与王室地产是什么关系。",
+      "evidence": [
+        41
+      ],
+      "clip": [
+        433.72,
+        445.13
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "It was part of the royal estate.",
+          "zh": "它是皇家庄园的一部分。",
+          "reason": "约1110年亨利一世建立这处动物收藏，把它纳入王室地产，正好回答其归属。",
+          "tag": "原词复现",
+          "refs": [
+            41
+          ]
+        },
+        {
+          "key": "B",
+          "text": "It was a shelter for wild animals.",
+          "zh": "它是野生动物的庇护所。",
+          "reason": "建立收藏没有被描述为收容野生动物。",
+          "tag": "原文未提",
+          "refs": [
+            41
+          ]
+        },
+        {
+          "key": "C",
+          "text": "It was the kingdom's best-equipped zoo.",
+          "zh": "它是王国中设备最齐全的动物园。",
+          "reason": "原文给出年代和归属，没有比较设施好坏。",
+          "tag": "无中生有",
+          "refs": [
+            41
+          ]
+        },
+        {
+          "key": "D",
+          "text": "It was the first public exhibit of animals.",
+          "zh": "它是第一个公开展出动物的地方。",
+          "reason": "这里记载的是王室地产中的收藏，未提它首次向公众展出。",
+          "tag": "张冠李戴",
+          "refs": [
+            35,
+            41
+          ]
+        }
+      ],
+      "promptZh": "我们了解到英格兰亨利一世国王的动物收藏是什么样的？",
+      "marks": [
+        {
+          "index": 41,
+          "role": "answer",
+          "option": "A",
+          "quote": "as part of the royal estate",
+          "reason": "直接对应选项。"
+        },
+        {
+          "index": 35,
+          "role": "trap",
+          "option": "D",
+          "quote": "first public exhibit",
+          "reason": "最早公开展出属于埃及女王。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问亨利一世在英格兰建立的动物收藏。听到 King Henry I set up a collection of animals 后，重点听接下来的 as part of the royal estate，它说明这处收藏属于王室地产，选 A。前文提到 first public exhibit 是埃及女王时期的，容易和 D 混淆，但那是更早且明确为首次公开展出，这里只交代亨利一世收藏的归属，并未说它第一个对公众开放。B、C 在原文中都没有提及。",
+          "refs": [
+            35,
+            41
+          ]
+        }
+      ],
+      "strategy": "问亨利一世收藏的性质。听到 King Henry I 和 set up 后，注意 as part of the royal estate 这个归属说明。前文提到的 first public exhibit 属于埃及女王，不能混淆。",
+      "pairs": [
+        {
+          "index": 41,
+          "phrase": "as part of the royal estate",
+          "equivalent": "part of the royal estate",
+          "note": "原文用 as 引出归属，选项替换为 was part of。"
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "这篇短文讲人类收集和展出动物的历史。开头由古老洞穴壁画说明人类很早就在画动物。随后介绍最早的动物收藏为王室所有、不向公众开放，埃及建筑中圈养的动物伤痕累累。再说到埃及女王可能建造了最早的公共动物园，动机也许是炫耀财富。后半篇举例中国周文王的“灵囿”和英格兰亨利一世的收藏，后者后来迁到伦敦塔。听时注意各阶段的首创者和地点，以及“可能”“已知最早”等限定。",
+      "refs": [
+        28,
+        29,
+        31,
+        34,
+        35,
+        37,
+        39,
+        41,
+        43,
+        44
+      ]
+    }
+  ]
+}

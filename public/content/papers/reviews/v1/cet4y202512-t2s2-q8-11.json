@@ -1,0 +1,948 @@
+{
+  "edition": "2025 年 12 月四级 · 第 2 套",
+  "sectionName": "Section B · Conversation 1",
+  "titleEn": "Hannah's Missing Millions",
+  "titleZh": "中奖后花光奖金的朋友",
+  "summary": "女士告诉男士，他们的朋友 Hannah 赢得电视知识竞赛，一夜暴富，但很快把奖金花光。Hannah 买了多栋房子和一辆昂贵跑车，现在无法按计划提前退休，十分后悔。丈夫拒绝卖车，甚至威胁离婚。",
+  "structure": [
+    {
+      "label": "引出中奖消息",
+      "detail": "女士提到 Hannah，告知她赢得电视竞赛",
+      "start": 0,
+      "end": 4
+    },
+    {
+      "label": "男士的怀疑与女士的确认",
+      "detail": "男士难以相信，女士发誓并解释节目",
+      "start": 5,
+      "end": 12
+    },
+    {
+      "label": "奖金数额与再次怀疑",
+      "detail": "讨论具体金额，男士仍不相信",
+      "start": 13,
+      "end": 19
+    },
+    {
+      "label": "转折：钱已花光",
+      "detail": "女士解释为什么说“可怜的 Hannah”",
+      "start": 20,
+      "end": 23
+    },
+    {
+      "label": "花钱方式与 Hannah 的后悔",
+      "detail": "买房买车，后来无法辞职并后悔",
+      "start": 24,
+      "end": 32
+    },
+    {
+      "label": "卖车分歧与丈夫威胁",
+      "detail": "女士提议卖车，丈夫拒绝并威胁离婚",
+      "start": 33,
+      "end": 35
+    }
+  ],
+  "difficulty": "对话语速较快，金额和人物关系容易混淆。注意多位说话人之间的快速反问，尤其是“发誓”针对的是男士的不相信；最后需听清丈夫的条件句 if she sells it 和结论 divorce her。",
+  "id": "cet4y202512-t2s2-q8-11",
+  "groupId": "cet4y202512-t2-p2-q8-15",
+  "section": "t2s2",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/cet4-2025-12-2.json",
+  "title": "Conversation 1 · Questions 8–11",
+  "audio": "cet4y202512/audio/cet4y202512-t2-p2.mp3",
+  "passageAudio": {
+    "start": 0,
+    "end": 188.46
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "start": 1.14,
+      "end": 2.74,
+      "text": "Poor Hannah!",
+      "zh": "可怜的 Hannah！",
+      "phrase": "Poor Hannah",
+      "meaning": "同情 Hannah 的感叹",
+      "grammar": "省略句，表达对 Hannah 的同情。",
+      "listening": "听到 Poor 时记住这是对 Hannah 的感叹。"
+    },
+    {
+      "index": 1,
+      "start": 3.52,
+      "end": 3.8,
+      "text": "Why?",
+      "zh": "为什么？",
+      "phrase": "Why",
+      "meaning": "询问原因",
+      "grammar": "单个疑问词构成的问句。",
+      "listening": "听到 Why 时意识到对方在追问原因。"
+    },
+    {
+      "index": 2,
+      "start": 4.3,
+      "end": 4.78,
+      "text": "What happened?",
+      "zh": "发生什么了？",
+      "phrase": "What happened",
+      "meaning": "询问发生了什么事",
+      "grammar": "特殊疑问句，用过去时问已发生的事。",
+      "listening": "听到 What happened 时确认询问的是过去事件。"
+    },
+    {
+      "index": 3,
+      "start": 5.34,
+      "end": 6.14,
+      "text": "Didn't you hear?",
+      "zh": "你没听说吗？",
+      "phrase": "Didn't you hear",
+      "meaning": "反问对方是否听说",
+      "grammar": "否定疑问句，用来表示惊讶和反问。",
+      "listening": "听到 Didn't you hear 时注意对方期待回应。"
+    },
+    {
+      "index": 4,
+      "start": 6.56,
+      "end": 10.46,
+      "text": "She won a TV competition and became a millionaire overnight.",
+      "zh": "她赢了一场电视竞赛，一夜之间成了百万富翁。",
+      "phrase": "overnight",
+      "meaning": "一夜之间，突然",
+      "grammar": "两个并列谓语 won 和 became 描述先后动作。",
+      "listening": "跟住 won 和 became 两个动词，确认她经历了什么。"
+    },
+    {
+      "index": 5,
+      "start": 11.2,
+      "end": 11.66,
+      "text": "No way.",
+      "zh": "不可能。",
+      "phrase": "No way",
+      "meaning": "表示强烈不相信",
+      "grammar": "口语省略句，表示怀疑。",
+      "listening": "听到 No way 时标记这是怀疑语气。"
+    },
+    {
+      "index": 6,
+      "start": 12.06,
+      "end": 12.74,
+      "text": "That's incredible.",
+      "zh": "太难以置信了。",
+      "phrase": "incredible",
+      "meaning": "难以置信的",
+      "grammar": "主系表结构，That 指上一条消息。",
+      "listening": "听到 incredible 时确认对方也觉得惊讶。"
+    },
+    {
+      "index": 7,
+      "start": 13.4,
+      "end": 13.92,
+      "text": "Are you kidding?",
+      "zh": "你在开玩笑吗？",
+      "phrase": "Are you kidding",
+      "meaning": "质问对方是否在开玩笑",
+      "grammar": "现在进行时表示当前说话时刻的质疑。",
+      "listening": "听到 Are you kidding 时确认对方仍不相信。"
+    },
+    {
+      "index": 8,
+      "start": 14.56,
+      "end": 15.44,
+      "text": "No, I'm serious.",
+      "zh": "不，我是认真的。",
+      "phrase": "serious",
+      "meaning": "认真的，当真的",
+      "grammar": "否定前文，后接主系表。",
+      "listening": "听到 No 后抓住 serious，确认说话人在强调真实性。"
+    },
+    {
+      "index": 9,
+      "start": 15.44,
+      "end": 16.66,
+      "text": "I swear it.",
+      "zh": "我发誓。",
+      "phrase": "swear",
+      "meaning": "发誓",
+      "grammar": "主谓宾结构，it 指前文所说的消息。",
+      "listening": "听到 swear 时注意说话人用发誓来加强可信度。"
+    },
+    {
+      "index": 10,
+      "start": 17.14,
+      "end": 22.36,
+      "text": "She went on a TV show where they quiz on general knowledge, and she won first prize.",
+      "zh": "她参加了一个电视节目，节目考的是常识，她得了一等奖。",
+      "phrase": "general knowledge",
+      "meaning": "常识",
+      "grammar": "where 引导定语从句修饰 TV show；and 连接两个并列分句。",
+      "listening": "跟住 went on a TV show 后，听 where 从句说明节目类型。"
+    },
+    {
+      "index": 11,
+      "start": 22.36,
+      "end": 23.14,
+      "text": "Wow.",
+      "zh": "哇。",
+      "phrase": "Wow",
+      "meaning": "表示惊叹",
+      "grammar": "感叹词。",
+      "listening": "听到 Wow 确认对方的赞叹。"
+    },
+    {
+      "index": 12,
+      "start": 23.42,
+      "end": 24.9,
+      "text": "That's so lucky of her.",
+      "zh": "她可真幸运。",
+      "phrase": "lucky of her",
+      "meaning": "她真幸运",
+      "grammar": "That's so + 形容词 + of sb. 的评价句型。",
+      "listening": "听到 lucky 时确认是在评价她的运气。"
+    },
+    {
+      "index": 13,
+      "start": 25.08,
+      "end": 26.24,
+      "text": "How much did she win?",
+      "zh": "她赢了多少钱？",
+      "phrase": "How much",
+      "meaning": "多少钱",
+      "grammar": "特殊疑问句，did 表示过去时。",
+      "listening": "听到 How much 时准备记录金额。"
+    },
+    {
+      "index": 14,
+      "start": 26.68,
+      "end": 33.84,
+      "text": "I'm not sure of the exact figure, but it's a few million Euros, maybe five million Euros after tax.",
+      "zh": "我不确定确切数字，但有几百万欧元，可能是税后五百万欧元。",
+      "phrase": "exact figure",
+      "meaning": "确切数字",
+      "grammar": "not sure of 后接名词短语；but 引出转折补充信息。",
+      "listening": "跟住 I'm not sure 后，听 but 后面的具体金额。"
+    },
+    {
+      "index": 15,
+      "start": 34.6,
+      "end": 35.8,
+      "text": "I can't believe it.",
+      "zh": "我真不敢相信。",
+      "phrase": "can't believe",
+      "meaning": "无法相信",
+      "grammar": "情态动词 can't 表示否定判断。",
+      "listening": "听到 can't believe 时确认对方仍持怀疑态度。"
+    },
+    {
+      "index": 16,
+      "start": 35.94,
+      "end": 37.8,
+      "text": "You're really not joking, are you?",
+      "zh": "你真的不是在开玩笑，对吗？",
+      "phrase": "not joking",
+      "meaning": "不是开玩笑",
+      "grammar": "反意疑问句，前半句陈述，后半句 are you 确认。",
+      "listening": "听到 not joking 后留意反问，确认对方再次质疑。"
+    },
+    {
+      "index": 17,
+      "start": 38.08,
+      "end": 39.56,
+      "text": "Honestly, look at my face.",
+      "zh": "说实话，看看我的表情。",
+      "phrase": "look at my face",
+      "meaning": "看我的表情",
+      "grammar": "祈使句，用表情证明自己没开玩笑。",
+      "listening": "听到 Honestly 时准备听进一步的保证。"
+    },
+    {
+      "index": 18,
+      "start": 39.58,
+      "end": 42.02,
+      "text": "Our friend Hannah won a ton of money.",
+      "zh": "我们的朋友 Hannah 赢了一大笔钱。",
+      "phrase": "a ton of",
+      "meaning": "大量的",
+      "grammar": "Our friend Hannah 是同位语，won 是谓语。",
+      "listening": "跟住 a ton of money，确认金额很大。"
+    },
+    {
+      "index": 19,
+      "start": 42.96,
+      "end": 43.56,
+      "text": "Unbelievable.",
+      "zh": "难以置信。",
+      "phrase": "Unbelievable",
+      "meaning": "难以置信的",
+      "grammar": "形容词单独成句，表达感叹。",
+      "listening": "听到 Unbelievable 时确认对方仍在惊叹。"
+    },
+    {
+      "index": 20,
+      "start": 44.1,
+      "end": 46.44,
+      "text": "Then why were you saying \"poor Hannah\"?",
+      "zh": "那你刚才为什么说‘可怜的 Hannah’？",
+      "phrase": "why were you saying",
+      "meaning": "为什么说",
+      "grammar": "用过去进行时询问此前说过的话。",
+      "listening": "听到 Then why 时意识到话题发生转折。"
+    },
+    {
+      "index": 21,
+      "start": 47.04,
+      "end": 50.28,
+      "text": "Well, it turns out that she's spent it all already.",
+      "zh": "嗯，结果她已经把钱全花光了。",
+      "phrase": "turns out",
+      "meaning": "结果是，原来",
+      "grammar": "it turns out that 引导结果从句；现在完成时表示已花完。",
+      "listening": "听到 turns out 后抓 spent it all，确认关键转折。"
+    },
+    {
+      "index": 22,
+      "start": 51.02,
+      "end": 52.0,
+      "text": "Five million Euros?",
+      "zh": "五百万欧元？",
+      "phrase": "Five million Euros",
+      "meaning": "五百万欧元",
+      "grammar": "名词短语单独成句，表惊讶确认。",
+      "listening": "听到 Five million 时确认对方重复金额。"
+    },
+    {
+      "index": 23,
+      "start": 52.64,
+      "end": 53.96,
+      "text": "How is that even possible?",
+      "zh": "那怎么可能？",
+      "phrase": "even possible",
+      "meaning": "怎么可能",
+      "grammar": "特殊疑问句，even 加强语气。",
+      "listening": "听到 How is that 时确认对方表达难以置信。"
+    },
+    {
+      "index": 24,
+      "start": 54.38,
+      "end": 61.94,
+      "text": "She bought a house for herself and her husband, a house for her parents, and then a house for each of her four brothers and sisters.",
+      "zh": "她给自己和丈夫买了一栋房子，给父母买了一栋，又给四个兄弟姐妹每人买了一栋。",
+      "phrase": "for each of",
+      "meaning": "每一个",
+      "grammar": "三个并列宾语，注意 for 后面对象不同。",
+      "listening": "听到 bought 后逐一核对房子给谁。"
+    },
+    {
+      "index": 25,
+      "start": 62.82,
+      "end": 67.0,
+      "text": "And then she bought her husband a ridiculously expensive sports car.",
+      "zh": "然后她又给丈夫买了一辆贵得离谱的跑车。",
+      "phrase": "ridiculously expensive",
+      "meaning": "贵得离谱",
+      "grammar": "bought 接双宾语，her husband 是间接宾语。",
+      "listening": "听到 bought 后跟住 a ridiculously expensive sports car，留意买车的对象。"
+    },
+    {
+      "index": 26,
+      "start": 67.0,
+      "end": 67.96,
+      "text": "Wow.",
+      "zh": "哇。",
+      "phrase": "Wow",
+      "meaning": "表示惊叹",
+      "grammar": "感叹词。",
+      "listening": "听到 Wow 确认对方反应。"
+    },
+    {
+      "index": 27,
+      "start": 68.82,
+      "end": 69.8,
+      "text": "Are they all happy?",
+      "zh": "他们都开心吗？",
+      "phrase": "all happy",
+      "meaning": "都开心",
+      "grammar": "一般疑问句，all 修饰 they。",
+      "listening": "听到 Are they 后抓 happy，确认问到感受。"
+    },
+    {
+      "index": 28,
+      "start": 70.34,
+      "end": 72.0,
+      "text": "Because that's what matters, isn't it?",
+      "zh": "因为那才是最重要的，不是吗？",
+      "phrase": "what matters",
+      "meaning": "重要的事",
+      "grammar": "表语从句 what matters 指真正重要的东西。",
+      "listening": "听到 what matters 时确认说话人强调的关键。"
+    },
+    {
+      "index": 29,
+      "start": 72.5,
+      "end": 74.66,
+      "text": "I know for a fact Hannah isn't.",
+      "zh": "我确定 Hannah 不开心。",
+      "phrase": "know for a fact",
+      "meaning": "确切知道",
+      "grammar": "省略句，isn't 后省略了 happy。",
+      "listening": "听到 know for a fact 后确认说话人很肯定。"
+    },
+    {
+      "index": 30,
+      "start": 74.96,
+      "end": 79.06,
+      "text": "You see, she was planning to quit the job she hates and retire early.",
+      "zh": "你看，她原本打算辞掉她讨厌的工作，提前退休。",
+      "phrase": "retire early",
+      "meaning": "提前退休",
+      "grammar": "was planning to 表示过去的计划；she hates 是定语从句。",
+      "listening": "听到 planning to 后跟上 quit 和 retire，确认原计划。"
+    },
+    {
+      "index": 31,
+      "start": 79.7,
+      "end": 82.32,
+      "text": "But now that she ran out of money, she can't.",
+      "zh": "但现在她钱用光了，不能这么做了。",
+      "phrase": "ran out of",
+      "meaning": "用完，耗尽",
+      "grammar": "now that 引导原因状语；can't 后省略了 quit and retire。",
+      "listening": "听到 ran out of 时确认现状与前计划相反。"
+    },
+    {
+      "index": 32,
+      "start": 82.98,
+      "end": 89.58,
+      "text": "Basically, she miscalculated how fast she was burning through the money, and she's now full of regret.",
+      "zh": "基本上，她算错了自己花钱的速度，现在满是后悔。",
+      "phrase": "burning through",
+      "meaning": "迅速花光",
+      "grammar": "miscalculated 后接 how 引导的宾语从句；and 连接结果。",
+      "listening": "听到 miscalculated 后关注如何算错，再听 full of regret。"
+    },
+    {
+      "index": 33,
+      "start": 90.22,
+      "end": 92.52,
+      "text": "Why don't they sell that flashy new car?",
+      "zh": "他们为什么不卖掉那辆拉风的新车？",
+      "phrase": "flashy",
+      "meaning": "炫目的，拉风的",
+      "grammar": "Why don't they 表示建议。",
+      "listening": "听到 Why don't 时确认这是提议。"
+    },
+    {
+      "index": 34,
+      "start": 92.52,
+      "end": 96.32,
+      "text": "She wants to, but her husband refuses to get rid of it.",
+      "zh": "她想卖，但她丈夫拒绝处理掉它。",
+      "phrase": "get rid of",
+      "meaning": "摆脱，处理掉",
+      "grammar": "but 连接两个并列分句，转折关系。",
+      "listening": "听到 She wants to 后，留意 but 后面的 refuses。"
+    },
+    {
+      "index": 35,
+      "start": 96.76,
+      "end": 102.68,
+      "text": "He says the car is the best thing that has ever happened to him, and if she sells it, he will divorce her.",
+      "zh": "他说这辆车是他这辈子遇到过的最好的事，如果她卖掉车，他就和她离婚。",
+      "phrase": "the best thing that has ever happened to him",
+      "meaning": "他遇到过的最好的事",
+      "grammar": "and 连接两个分句，后一个分句含 if 条件句。",
+      "listening": "听到 if she sells it 后，跟住 he will divorce her，确认后果。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 8,
+      "prompt": "Why does the woman say she swears it?",
+      "answer": "B",
+      "listen": "把女士发誓前男士的反问接上，确认他当时对哪个消息表示怀疑。",
+      "evidence": [
+        16
+      ],
+      "clip": [
+        26.61,
+        37.9
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "The man doesn't agree Hannah is poor.",
+          "zh": "男人不同意汉娜很穷。",
+          "reason": "开头“可怜的汉娜”是女士说的，男士并未对“穷”表态；他质疑的是中奖消息。",
+          "tag": "主体偷换",
+          "refs": [
+            0
+          ]
+        },
+        {
+          "key": "B",
+          "text": "The man doesn't believe what she says.",
+          "zh": "男人不相信她说的话。",
+          "reason": "男士先连续用“不可能”“难以置信”“你在开玩笑”表示怀疑，后来又再次确认“你真的不是开玩笑吧”，这些都是在质疑消息真实性。",
+          "tag": "原文概括",
+          "refs": [
+            5,
+            6,
+            7,
+            16
+          ]
+        },
+        {
+          "key": "C",
+          "text": "The man doesn't think she can be a millionaire.",
+          "zh": "男人不认为她能成为百万富翁。",
+          "reason": "男士怀疑的是中奖事件是否真实，并未评价她是否有致富的能力。",
+          "tag": "过度推断",
+          "refs": [
+            4
+          ]
+        },
+        {
+          "key": "D",
+          "text": "The man doesn't consider her to be trustworthy.",
+          "zh": "男人不认为她值得信任。",
+          "reason": "他惊讶于这则消息，并未对女士或 Hannah 的一贯可信度作评价。",
+          "tag": "过度推断",
+          "refs": []
+        }
+      ],
+      "promptZh": "女士为什么说自己发誓？",
+      "marks": [
+        {
+          "index": 0,
+          "role": "trap",
+          "option": "A",
+          "quote": "Poor Hannah",
+          "reason": "这是女士的感叹，男士并未对“穷”表态。"
+        },
+        {
+          "index": 5,
+          "role": "support",
+          "option": "B",
+          "quote": "No way",
+          "reason": "男士一开始就表示难以置信。"
+        },
+        {
+          "index": 6,
+          "role": "support",
+          "option": "B",
+          "quote": "That's incredible",
+          "reason": "进一步表达惊讶。"
+        },
+        {
+          "index": 7,
+          "role": "support",
+          "option": "B",
+          "quote": "Are you kidding",
+          "reason": "直接质疑女士在开玩笑。"
+        },
+        {
+          "index": 9,
+          "role": "support",
+          "option": "B",
+          "quote": "I swear it",
+          "reason": "女士发誓证明自己说的是真的。"
+        },
+        {
+          "index": 16,
+          "role": "answer",
+          "option": "B",
+          "quote": "not joking",
+          "reason": "表示男士仍然不相信，指向 B。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问女士为什么发誓。先听到男士一连串反应：No way、That's incredible、Are you kidding，都是在说他不信。女士接着回答“我是认真的，我发誓”，说明她要用发誓来让对方相信。后来男士又追问“你真的不是开玩笑吧”，再次证明他不相信这则中奖消息。所以答案是 B，男人不相信她说的话。",
+          "refs": [
+            5,
+            6,
+            7,
+            9,
+            16
+          ]
+        }
+      ],
+      "strategy": "题干问女士发誓的原因。男士先连续用 No way、Are you kidding 表达怀疑，女士才说“我是认真的，我发誓”。后来男士仍追问“你真的不是开玩笑吧”，说明他不相信这则中奖消息，因此女士才发誓。",
+      "pairs": [
+        {
+          "phrase": "No way",
+          "equivalent": "doesn't believe what she says",
+          "note": "直接表达怀疑。",
+          "index": 5
+        },
+        {
+          "phrase": "not joking",
+          "equivalent": "doesn't believe what she says",
+          "note": "“不是开玩笑”的质疑对应不相信。",
+          "index": 16
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "prompt": "What do we learn about Hannah from the conversation?",
+      "answer": "A",
+      "listen": "听清中了奖金、花掉奖金和后来后悔这三步，问题问 Hannah 的现状。",
+      "evidence": [
+        21
+      ],
+      "clip": [
+        44.03,
+        50.38
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "She no longer has any money left.",
+          "zh": "她已经没有任何钱了。",
+          "reason": "直接听到“她已经全花光了”和“钱用光了”，都表明奖金已耗尽。",
+          "tag": "原文概括",
+          "refs": [
+            21,
+            31
+          ]
+        },
+        {
+          "key": "B",
+          "text": "She has been betrayed by her family.",
+          "zh": "她被家人背叛了。",
+          "reason": "房子是她主动买给家人的，对话没有指控家人背叛她。",
+          "tag": "无中生有",
+          "refs": [
+            24
+          ]
+        },
+        {
+          "key": "C",
+          "text": "She can no longer hold on to her job.",
+          "zh": "她不能再保住她的工作了。",
+          "reason": "她想辞掉工作但钱花光后必须继续工作，选项说不能保住工作与原文矛盾。",
+          "tag": "正反混淆",
+          "refs": [
+            30,
+            31
+          ]
+        },
+        {
+          "key": "D",
+          "text": "She has been robbed of 5 million Euros.",
+          "zh": "她被抢劫了500万欧元。",
+          "reason": "几百万欧元是她赢得的奖金，且已经花光，并非被抢。",
+          "tag": "无中生有",
+          "refs": [
+            14,
+            21
+          ]
+        }
+      ],
+      "promptZh": "从对话中我们了解到 Hannah 什么情况？",
+      "marks": [
+        {
+          "index": 14,
+          "role": "trap",
+          "option": "D",
+          "quote": "a few million Euros",
+          "reason": "这些钱是她赢得的奖金，不是被抢劫。"
+        },
+        {
+          "index": 21,
+          "role": "answer",
+          "option": "A",
+          "quote": "spent it all already",
+          "reason": "已花光所有钱，对应 no longer has any money left。"
+        },
+        {
+          "index": 24,
+          "role": "trap",
+          "option": "B",
+          "quote": "for each of her four brothers and sisters",
+          "reason": "她主动给兄弟姐妹买房，并非被家人背叛。"
+        },
+        {
+          "index": 30,
+          "role": "trap",
+          "option": "C",
+          "quote": "quit the job she hates",
+          "reason": "她计划辞掉讨厌的工作，但钱花光后无法辞职，选项说不能保住工作与原文相反。"
+        },
+        {
+          "index": 31,
+          "role": "support",
+          "option": "A",
+          "quote": "ran out of money",
+          "reason": "再次确认钱已用完。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问从对话中了解到 Hannah 什么情况。先听到女士解释为什么说“可怜的 Hannah”：结果是钱已经全花光了。后面进一步听到她给全家人买房、给丈夫买跑车，最后说 ran out of money，并提到她原本想辞职退休但现在不能了。这些都指向她已经没钱。所以选 A。",
+          "refs": [
+            21,
+            24,
+            25,
+            31
+          ]
+        }
+      ],
+      "strategy": "题干问 Hannah 现状。先听到 it turns out that she's spent it all already，直接表明奖金已花光；后面又说她 ran out of money，进一步确认。",
+      "pairs": [
+        {
+          "phrase": "spent it all already",
+          "equivalent": "no longer has any money left",
+          "note": "花光所有钱即不再有钱。",
+          "index": 21
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "prompt": "What does the man think really matters to people?",
+      "answer": "D",
+      "listen": "男士听完买房买车的经过后用反问评价这件事，注意他最关心的感受。",
+      "evidence": [
+        28
+      ],
+      "clip": [
+        66.93,
+        72.1
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Fortune.",
+          "zh": "财富。",
+          "reason": "财富引出了整段对话，但男士接着追问有钱后是否开心。",
+          "tag": "未及主旨",
+          "refs": [
+            14
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Family.",
+          "zh": "家庭。",
+          "reason": "家人是房子的受赠者，问句关心的是他们的感受而非家庭本身。",
+          "tag": "错误概括",
+          "refs": [
+            24,
+            27
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Harmony.",
+          "zh": "和睦。",
+          "reason": "男士只问大家快不快乐，未讨论彼此是否和睦。",
+          "tag": "原文未提",
+          "refs": [
+            27,
+            28
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Happiness.",
+          "zh": "幸福。",
+          "reason": "男士先问大家是否开心，接着说这才是要紧的事，因此他重视的是幸福。",
+          "tag": "同义替换",
+          "refs": [
+            27,
+            28
+          ]
+        }
+      ],
+      "promptZh": "男士认为对人们来说真正重要的是什么？",
+      "marks": [
+        {
+          "index": 14,
+          "role": "trap",
+          "option": "A",
+          "quote": "a few million Euros",
+          "reason": "财富只是话题，不是他认为最重要的。"
+        },
+        {
+          "index": 24,
+          "role": "trap",
+          "option": "B",
+          "quote": "her four brothers and sisters",
+          "reason": "家人是房子的受赠者，但男士关心的是他们是否 happy，不是重视家庭本身。"
+        },
+        {
+          "index": 27,
+          "role": "support",
+          "option": "D",
+          "quote": "Are they all happy?",
+          "reason": "他首先关心大家是否幸福。"
+        },
+        {
+          "index": 28,
+          "role": "answer",
+          "option": "D",
+          "quote": "what matters",
+          "reason": "直接指向真正重要的事，前文是 happiness。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问男士认为什么真正重要。他在听完 Hannah 买房买车的经过后，先问 Are they all happy? 接着补充 Because that's what matters, isn't it? 可见他把幸福当作最重要的事。所以选 D。",
+          "refs": [
+            27,
+            28
+          ]
+        }
+      ],
+      "strategy": "男士先问 Are they all happy? 接着补充 Because that's what matters, isn't it? 可见他认为 happiness 最重要。",
+      "pairs": [
+        {
+          "phrase": "Are they all happy?",
+          "equivalent": "Happiness",
+          "note": "问是否开心，概括为幸福。",
+          "index": 27
+        },
+        {
+          "phrase": "what matters",
+          "equivalent": "really matters",
+          "note": "题干复现 matter。",
+          "index": 28
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "prompt": "What does Hannah's husband say he'll do if she sells the new car?",
+      "answer": "A",
+      "listen": "在卖车这个条件之后，听丈夫明确扬言采取什么行动。",
+      "evidence": [
+        35
+      ],
+      "clip": [
+        90.15,
+        102.78
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Divorce her.",
+          "zh": "和她离婚。",
+          "reason": "丈夫把跑车看得很重，声称她要是卖车，他就会与她离婚。",
+          "tag": "原词复现",
+          "refs": [
+            35
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Leave home.",
+          "zh": "离开家。",
+          "reason": "他说的具体后果是解除婚姻，单说离家没有表达完整意思。",
+          "tag": "概括不准",
+          "refs": [
+            35
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Buy her a more expensive model.",
+          "zh": "给她买一辆更贵的车。",
+          "reason": "对话讲的是他拒绝卖现有的车，未提出再买一辆。",
+          "tag": "无中生有",
+          "refs": [
+            25
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Let the best thing happen to them.",
+          "zh": "让最好的事情发生在他们身上。",
+          "reason": "“最好的事”是他对得到跑车的评价，题目问他会怎样回应卖车。",
+          "tag": "答非所问",
+          "refs": [
+            35
+          ]
+        }
+      ],
+      "promptZh": "汉娜的丈夫说如果她卖掉新车他会怎么做？",
+      "marks": [
+        {
+          "index": 25,
+          "role": "trap",
+          "option": "C",
+          "quote": "ridiculously expensive sports car",
+          "reason": "车是现有的，但选项说再买一辆，原文未提。"
+        },
+        {
+          "index": 34,
+          "role": "support",
+          "option": "A",
+          "quote": "her husband refuses to get rid of it",
+          "reason": "丈夫拒绝处理掉车，为后文威胁铺垫。"
+        },
+        {
+          "index": 35,
+          "role": "answer",
+          "option": "A",
+          "quote": "divorce her",
+          "reason": "条件满足时丈夫声称会离婚。"
+        },
+        {
+          "index": 35,
+          "role": "trap",
+          "option": "D",
+          "quote": "the best thing that has ever happened to him",
+          "reason": "这是丈夫对车的评价，不是他将会做的事。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问丈夫对卖车的反应。先听到女士建议卖掉那辆拉风的新车，但丈夫 refuses to get rid of it。最后听到丈夫说这辆车是他经历过的最好的事，并且明确条件：if she sells it, he will divorce her。因此选 A。",
+          "refs": [
+            33,
+            34,
+            35
+          ]
+        }
+      ],
+      "strategy": "题干问丈夫对卖车的反应。最后一句先听到 He says the car is the best thing...，接着听到 if she sells it, he will divorce her。直接对应 A。",
+      "pairs": [
+        {
+          "phrase": "if she sells it",
+          "equivalent": "if she sells the new car",
+          "note": "条件对应题干。",
+          "index": 35
+        },
+        {
+          "phrase": "divorce her",
+          "equivalent": "Divorce her.",
+          "note": "原词复现。",
+          "index": 35
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "这段对话围绕朋友 Hannah 中奖又花光奖金展开。女士先说“可怜的 Hannah”，却给出她赢得电视竞赛、一夜暴富的消息，男士反复表示怀疑，女士只好发誓确认。接着透露具体金额是几百万欧元，但话锋一转，她其实已经把钱全部花光：买了几栋房子和一辆昂贵跑车。Hannah 原本打算辞职提前退休，现在钱没了，只能继续工作并后悔。最后两人讨论卖车，丈夫拒绝，甚至威胁如果卖车就离婚。整段听下来，重点在“中奖—花钱—后悔—卖车受阻”这条线。",
+      "refs": [
+        0,
+        4,
+        5,
+        9,
+        14,
+        21,
+        24,
+        25,
+        30,
+        31,
+        32,
+        35
+      ]
+    }
+  ]
+}

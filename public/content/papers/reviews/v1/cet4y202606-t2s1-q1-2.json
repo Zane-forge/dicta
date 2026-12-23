@@ -1,0 +1,388 @@
+{
+  "edition": "2026 年 6 月四级 · 第 2 套",
+  "sectionName": "Section A · News Report 1",
+  "titleEn": "A 104-Year-Old Woman Sells Her House",
+  "titleZh": "百岁老人出售居住了102年的房子",
+  "summary": "一位104岁的老妇人正在出售她从两岁起一直居住的房子。她出生于一战结束几个月后，在这栋房子里住了102年。房子1921年买入时仅200英镑，如今标价约17万英镑。由于健康原因，她将搬到附近格拉斯顿伯里的养老院。",
+  "structure": [
+    {
+      "label": "老人与房子的渊源",
+      "detail": "百岁老人出售住了102年的房子",
+      "start": 0,
+      "end": 2
+    },
+    {
+      "label": "房屋的买入与现值",
+      "detail": "1921年200英镑买入，如今标价约17万英镑",
+      "start": 3,
+      "end": 5
+    },
+    {
+      "label": "房屋历史与现状",
+      "detail": "建于1882年，除卫浴外基本保持原样",
+      "start": 6,
+      "end": 7
+    },
+    {
+      "label": "出售与搬离原因",
+      "detail": "因健康原因搬到附近养老院",
+      "start": 8,
+      "end": 8
+    }
+  ],
+  "difficulty": "开头年龄与居住时长并用，104和102容易听混；中段一连串年份和金额（1921、200、1882、7,750、170,000）容易张冠李戴。听时抓住名词所指：104-year-old woman是年龄，102 years是居住时长，1921和200是买入，1882是建造。",
+  "id": "cet4y202606-t2s1-q1-2",
+  "groupId": "cet4y202606-t2-p1-q1-7",
+  "section": "t2s1",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/cet4-2026-06-2.json",
+  "title": "News Report 1 · Questions 1–2",
+  "audio": "cet4y202606/audio/cet4y202606-t2-p1.mp3",
+  "passageAudio": {
+    "start": 0,
+    "end": 115.07
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "start": 2.4,
+      "end": 8.06,
+      "text": "A 104-year-old woman is selling the house she has lived in since she was two years old.",
+      "zh": "一位104岁的老妇人正在出售她从两岁起就一直居住的房子。",
+      "phrase": "since she was two years old",
+      "meaning": "从她两岁起（一直居住）",
+      "grammar": "定语从句 she has lived in 修饰 the house，since 表示从过去某时持续到现在。",
+      "listening": "先抓住 104-year-old woman 和 selling，再听 since 后她开始住在这里的年龄。"
+    },
+    {
+      "index": 1,
+      "start": 9.12,
+      "end": 19.2,
+      "text": "Nancy Gifford was born months after the end of the First World War, and spent 102 years living in her three-bedroom house in the Somerset Village of Street.",
+      "zh": "Nancy Gifford 出生于一战结束几个月后，她已经在萨默塞特郡斯特里特村的三居室房子里住了102年。",
+      "phrase": "months after the end of the First World War",
+      "meaning": "第一次世界大战结束几个月后",
+      "grammar": "并列句：主语 Nancy Gifford 有两个谓语 was born 和 spent。months after... 介词短语作时间状语。",
+      "listening": "听到 born 后注意 months after 和 First World War，确认出生时间；后面再听 102 years 指的是居住时长，不是年龄。"
+    },
+    {
+      "index": 2,
+      "start": 20.42,
+      "end": 27.0,
+      "text": "She is now putting it on the market, having lived in it through the Second World War and the invention of television.",
+      "zh": "她现在正把这栋房子挂牌出售，此前她住在这里经历了第二次世界大战和电视机的发明。",
+      "phrase": "putting it on the market",
+      "meaning": "把（房子）挂牌出售",
+      "grammar": "now 与现在进行时连用；having lived... 是现在分词完成式作状语，表示先于 selling 的经历。",
+      "listening": "跟上 putting it on the market，再听到 having lived 时，留意她在这所房子里经历的重大事件。"
+    },
+    {
+      "index": 3,
+      "start": 28.46,
+      "end": 32.16,
+      "text": "Her family bought the house for £200 in 1921.",
+      "zh": "她的家人在1921年以200英镑买下了这栋房子。",
+      "phrase": "bought ... for £200",
+      "meaning": "花200英镑买下",
+      "grammar": "一般过去时，主语 Her family 指她的家人；for £200 表示价格。",
+      "listening": "注意数字 200 和年份 1921，分清买入价格和时间。"
+    },
+    {
+      "index": 4,
+      "start": 32.16,
+      "end": 36.7,
+      "text": "And it is now priced at some £170,000.",
+      "zh": "现在这栋房子的标价大约是17万英镑。",
+      "phrase": "priced at",
+      "meaning": "标价为",
+      "grammar": "is priced at 表示标价；some 在这里表示“大约”，修饰金额。",
+      "listening": "听到 now 和 priced at 后，重点抓后面的大额数字 170,000。"
+    },
+    {
+      "index": 5,
+      "start": 37.9,
+      "end": 47.2,
+      "text": "According to the Bank of England's inflation calculator, £200 in 1921 would be worth £7,750 today.",
+      "zh": "根据英格兰银行的通胀计算器，1921年的200英镑相当于今天的7,750英镑。",
+      "phrase": "inflation calculator",
+      "meaning": "通胀计算器",
+      "grammar": "According to 引出信息来源；would be worth 是虚拟式，表示按计算器的估算。",
+      "listening": "先听 According to 引出 Bank of England，再听 200 和 7,750 两个数字之间的换算关系。"
+    },
+    {
+      "index": 6,
+      "start": 48.48,
+      "end": 55.56,
+      "text": "According to the estate agent, the house was built in 1882 and originally featured a well for the entire road.",
+      "zh": "据房产经纪人介绍，这栋房子建于1882年，最初为整条街提供一口水井。",
+      "phrase": "featured a well",
+      "meaning": "设有一口水井",
+      "grammar": "was built in 1882 一般过去时，and 连接 originally featured；According to the estate agent 标明信息出处。",
+      "listening": "听完 estate agent 后，抓住年份 1882 和 featured a well，确认房屋建造时间。"
+    },
+    {
+      "index": 7,
+      "start": 56.48,
+      "end": 61.34,
+      "text": "Except for some changes in the toilet and wash area, much of the house remains the same.",
+      "zh": "除了卫生间和盥洗区有些改动外，房子的许多部分保持原样。",
+      "phrase": "except for",
+      "meaning": "除……之外",
+      "grammar": "Except for 引出唯一例外；much of the house 作主语，remains the same 表示保持不变。",
+      "listening": "先听 Except for，再听 changes 具体发生在 toilet and wash area，后半句确认其余部分基本没变。"
+    },
+    {
+      "index": 8,
+      "start": 61.9,
+      "end": 68.54,
+      "text": "Mrs. Gifford is selling the house and moving to a nursing home in nearby Glastonbury because of her health.",
+      "zh": "Gifford 夫人因健康原因正在出售房子，并搬到附近的格拉斯顿伯里一家养老院。",
+      "phrase": "moving to a nursing home",
+      "meaning": "搬去养老院",
+      "grammar": "is selling... and moving... 两个并列的现在进行时动作；because of her health 说明原因。",
+      "listening": "听到 moving 后立刻跟住目的地 nursing home 和 nearby Glastonbury，最后听 because of 引出原因。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 1,
+      "prompt": "What does the news report say about Nancy Gifford?",
+      "answer": "A",
+      "listen": "开头同时出现年龄和时间点，给年龄、居住时长和战争年份分别做标记。",
+      "evidence": [
+        1
+      ],
+      "clip": [
+        2.33,
+        19.3
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "She was born months after the end of World War I.",
+          "zh": "她出生于第一次世界大战结束几个月后。",
+          "reason": "句1明确 Nancy Gifford was born months after the end of the First World War，与选项一致。",
+          "tag": "同义改写",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "key": "B",
+          "text": "She has been living in her house throughout her life.",
+          "zh": "她一生都住在自己的房子里。",
+          "reason": "句0明确她从两岁起住在这房子里，选项说一生，多算了出生到两岁的时间。",
+          "tag": "范围扩大",
+          "refs": [
+            0
+          ]
+        },
+        {
+          "key": "C",
+          "text": "She suffered a great deal during the Second World War.",
+          "zh": "她在二战期间遭受了巨大痛苦。",
+          "reason": "句2只提到她住在这里经历了二战，原文没有提及她遭受苦难。",
+          "tag": "无中生有",
+          "refs": [
+            2
+          ]
+        },
+        {
+          "key": "D",
+          "text": "She is a 102-year-old woman living in Somerset Village.",
+          "zh": "她是一位住在萨默塞特村的102岁女性。",
+          "reason": "句0说她是104岁，句1的102年指居住时长；村名是 Street，Somerset 是郡。选项把居住时长当成年龄，还把地点弄错。",
+          "tag": "数字与地点混淆",
+          "refs": [
+            0,
+            1
+          ]
+        }
+      ],
+      "promptZh": "新闻里关于 Nancy Gifford 说了什么？",
+      "marks": [
+        {
+          "index": 0,
+          "role": "trap",
+          "option": "B",
+          "quote": "since she was two years old",
+          "reason": "表明她两岁起才住进这栋房子，并非整个一生。"
+        },
+        {
+          "index": 1,
+          "role": "answer",
+          "option": "A",
+          "quote": "was born months after the end of the First World War",
+          "reason": "出生时间直接对应 A，其中 First World War 同义改写为 World War I。"
+        },
+        {
+          "index": 1,
+          "role": "trap",
+          "option": "D",
+          "quote": "spent 102 years living",
+          "reason": "102年指的是居住时长，不是她的年龄。"
+        },
+        {
+          "index": 2,
+          "role": "trap",
+          "option": "C",
+          "quote": "having lived in it through the Second World War",
+          "reason": "只表示经历二战时期，没有 suffering 的意思。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "开头说一位104岁的老太太正在卖房，她两岁起就住在这里。接着听到 Nancy Gifford 这个名字和 born，后面是 months after the end of the First World War，与 A 一致。102 年这个数字说的是她在房子里住的时间，不是年龄，所以 D 不对。B 的 throughout 多算了出生到两岁这一段。C 的 suffered 在原文只提到 lived through，没提受苦。",
+          "refs": [
+            0,
+            1,
+            2
+          ]
+        }
+      ],
+      "strategy": "题干问关于 Nancy 的事实，需在开头抓住关于她的出生信息，与年龄、居住时长区分。定位到 Nancy Gifford was born... 后的 months after... 可以确定 A。干扰项都围绕年龄、居住时长、战争经历、地点混淆。",
+      "pairs": [
+        {
+          "phrase": "Nancy Gifford",
+          "equivalent": "Nancy Gifford",
+          "note": "人物名字原词复现。",
+          "index": 1
+        },
+        {
+          "phrase": "was born months after the end of the First World War",
+          "equivalent": "born months after the end of World War I",
+          "note": "First World War 与 World War I 同义。",
+          "index": 1
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "prompt": "Why is Mrs. Gifford selling the house?",
+      "answer": "D",
+      "listen": "房产价格和房屋历史都只是背景，留心卖房后她要搬去哪里。",
+      "evidence": [
+        8
+      ],
+      "clip": [
+        56.41,
+        68.64
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "She has been persuaded by the estate agent.",
+          "zh": "她被房地产经纪人说服了。",
+          "reason": "句6出现 estate agent 介绍房屋历史，没有提及说服她卖房。",
+          "tag": "无中生有",
+          "refs": [
+            6
+          ]
+        },
+        {
+          "key": "B",
+          "text": "She needs the money badly for her health.",
+          "zh": "她因健康问题急需这笔钱。",
+          "reason": "句8提到 because of her health，但只是搬家原因，未提及需要钱或经济困难。",
+          "tag": "过度推断",
+          "refs": [
+            8
+          ]
+        },
+        {
+          "key": "C",
+          "text": "She is leaving Glastonbury Village.",
+          "zh": "她要离开格拉斯顿伯里村。",
+          "reason": "她现在住在 Street 村，Glastonbury 是附近她要搬去的地方，不是离开的地方。",
+          "tag": "地点偷换",
+          "refs": [
+            1,
+            8
+          ]
+        },
+        {
+          "key": "D",
+          "text": "She is moving to a nursing home.",
+          "zh": "她要搬到养老院去。",
+          "reason": "句8 直接说 moving to a nursing home，且前后 sell 和 because of health 相连，解释了卖房与搬家的关系。",
+          "tag": "同义改写",
+          "refs": [
+            8
+          ]
+        }
+      ],
+      "promptZh": "Gifford 夫人为什么要卖房？",
+      "marks": [
+        {
+          "index": 8,
+          "role": "answer",
+          "option": "D",
+          "quote": "moving to a nursing home",
+          "reason": "搬家目的地就是养老院，对应 D。"
+        },
+        {
+          "index": 8,
+          "role": "trap",
+          "option": "B",
+          "quote": "because of her health",
+          "reason": "健康解释的是搬家原因，并未提到缺钱。"
+        },
+        {
+          "index": 6,
+          "role": "trap",
+          "option": "A",
+          "quote": "the estate agent",
+          "reason": "经纪人只介绍房屋信息，没有说服卖房。"
+        },
+        {
+          "index": 1,
+          "role": "trap",
+          "option": "C",
+          "quote": "the Somerset Village of Street",
+          "reason": "她离开的是 Street 村，不是 Glastonbury。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "前面讲房子历史、价格和经纪人的话都不直接回答 Why。最后一句先听到 selling，接着 moving to a nursing home，最后 because of health，所以选 D。B 的 health 虽然提到，但没有说需要钱；A 的 estate agent 只介绍了房屋；C 把离开的 Street 与目的地 Glastonbury 弄反。",
+          "refs": [
+            6,
+            8
+          ]
+        }
+      ],
+      "strategy": "题干问卖房原因，最后一句是答案。要抓住 moving to a nursing home 和 because of health。注意之前出现的 price, estate agent, village 都是干扰，不作为原因。",
+      "pairs": [
+        {
+          "phrase": "Mrs. Gifford",
+          "equivalent": "Mrs. Gifford",
+          "note": "题干主语原词复现。",
+          "index": 8
+        },
+        {
+          "phrase": "moving to a nursing home",
+          "equivalent": "moving to a nursing home",
+          "note": "动词和地点与选项 D 完全一致。",
+          "index": 8
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "这条新闻围绕一位百岁老人卖房展开。开头说她104岁，从两岁起就住在这栋房子里，接着补充她出生于一战结束几个月后，在这里住了102年。中间用数字对比：1921年买入时是200英镑，如今标价约17万；按通胀计算，当年的200英镑约等于今天的7,750英镑。后面介绍房子建于1882年，除卫浴外基本保持原样。结尾交代她因为健康原因卖房，要搬到附近的格拉斯顿伯里养老院。",
+      "refs": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    }
+  ]
+}

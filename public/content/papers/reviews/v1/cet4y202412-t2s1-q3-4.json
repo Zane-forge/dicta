@@ -1,0 +1,393 @@
+{
+  "edition": "2024 年 12 月四级 · 第 2 套",
+  "sectionName": "Section A · News Report 2",
+  "titleEn": "Many Americans Overestimate Their Diet",
+  "titleZh": "许多美国人高估了自己的饮食健康",
+  "summary": "一项新研究发现，许多美国人虽自认为吃得健康，却往往高估了自己的饮食质量。研究者让九千多名参与者自评饮食并填写24小时问卷，约85%的人判断有偏差。唯一较准确的是自评为差的群体，其评分十次中九次以上与研究者一致。",
+  "structure": [
+    {
+      "label": "研究主要发现",
+      "detail": "美国人饮食自评过于乐观",
+      "start": 11,
+      "end": 13
+    },
+    {
+      "label": "研究方法",
+      "detail": "自评与24小时问卷对比",
+      "start": 14,
+      "end": 17
+    },
+    {
+      "label": "研究结果",
+      "detail": "85%有偏差，评为差者更准",
+      "start": 18,
+      "end": 20
+    }
+  ],
+  "difficulty": "这篇报道把自评与实际饮食对比，多个数字和等级词连在一起，容易漏听 but 后的结论和 who 从句。听前半段要区分人们“自认为”和“实际”吃什么；后半段抓 85 percent 和 those who rated poor。",
+  "id": "cet4y202412-t2s1-q3-4",
+  "groupId": "cet4y202412-t2-p1-q1-7",
+  "section": "t2s1",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/cet4-2024-12-2.json",
+  "title": "News Report 2 · Questions 3–4",
+  "audio": "cet4y202412/audio/cet4y202412-t2-p1.mp3",
+  "passageAudio": {
+    "start": 129.11,
+    "end": 248.33
+  },
+  "sentences": [
+    {
+      "index": 11,
+      "start": 131.23,
+      "end": 138.63,
+      "text": "Many Americans think they make healthy food choices, but they may be viewing their diet too optimistically.",
+      "zh": "许多美国人认为自己选择了健康的食物，但他们可能对自己的饮食看得过于乐观。",
+      "phrase": "viewing their diet too optimistically",
+      "meaning": "对自己的饮食过于乐观",
+      "grammar": "主句 Many Americans think 后接省略 that 的宾语从句。but 引出转折，may be viewing 表示可能，重点落在后半句。",
+      "listening": "先听 healthy food choices，再注意 but 后的 viewing...too optimistically，确认他们可能判断过于乐观。"
+    },
+    {
+      "index": 12,
+      "start": 139.29,
+      "end": 143.15,
+      "text": "That's the main finding of a new study by researchers at the U.S.",
+      "zh": "这是美国一所机构的研究人员开展的一项新研究的主要发现。",
+      "phrase": "main finding",
+      "meaning": "主要发现",
+      "grammar": "That's 指代上一句；by researchers at the U.S. 与下一句 Department of Agriculture 共同组成机构名称。",
+      "listening": "听到 That's the main finding，注意该句在 U.S. 后结束是不完整的，机构名称要接着听下一句。"
+    },
+    {
+      "index": 13,
+      "start": 143.41,
+      "end": 144.37,
+      "text": "Department of Agriculture in Stoneville, Mississippi.",
+      "zh": "该机构是位于密西西比州斯通维尔的农业部。",
+      "phrase": "Department of Agriculture",
+      "meaning": "农业部",
+      "grammar": "这是上一句 U.S. 之后补充的机构名称。Stoneville, Mississippi 交代地点。",
+      "listening": "听到 Department of Agriculture，把它与上一句末尾的 U.S. 连成完整名称。"
+    },
+    {
+      "index": 14,
+      "start": 146.39,
+      "end": 155.01,
+      "text": "The study aimed to identify disconnects between how healthily Americans think they eat and how they actually do.",
+      "zh": "这项研究旨在找出美国人自认为吃得多健康与实际饮食之间的差距。",
+      "phrase": "identify disconnects",
+      "meaning": "找出脱节或差距",
+      "grammar": "The study aimed to identify...；between 后接两个 how 引导的并列宾语，分别代表自我感知和实际情况。",
+      "listening": "听到 between 后注意两个 how：一个是 think they eat，另一个是 actually do，听出对比。"
+    },
+    {
+      "index": 15,
+      "start": 155.83,
+      "end": 163.85,
+      "text": "For the study, the researchers asked participants to rate their diet as excellent, very good, good, fair or poor.",
+      "zh": "在研究中，研究人员要求参与者用“优秀、很好、好、一般、差”来评价自己的饮食。",
+      "phrase": "rate their diet as ...",
+      "meaning": "把饮食评为……",
+      "grammar": "asked participants to rate...；as 后跟五个等级形容词，构成自评量表。",
+      "listening": "听到 rate their diet as 后，注意五个等级词，尤其是 excellent 到 poor。"
+    },
+    {
+      "index": 16,
+      "start": 164.59,
+      "end": 168.51,
+      "text": "Folks also completed 24-hour food questionnaires.",
+      "zh": "参与者还填写了24小时饮食问卷。",
+      "phrase": "24-hour food questionnaires",
+      "meaning": "24小时饮食问卷",
+      "grammar": "also 引出另一项数据；completed 是过去时，说明问卷已完成。",
+      "listening": "听到 also completed，确认这是自评之外的另一个信息来源。"
+    },
+    {
+      "index": 17,
+      "start": 168.51,
+      "end": 175.69,
+      "text": "Then, the researchers compared answers to see how well responses to the two exercises matched up.",
+      "zh": "然后，研究人员比较了两组回答，看两次评估的结果有多吻合。",
+      "phrase": "matched up",
+      "meaning": "相符，吻合",
+      "grammar": "compared answers to see...；how well 引导宾语从句；the two exercises 指前面的自评和问卷。",
+      "listening": "听到 Then 和 compared，注意 how well 后的 matched up，判断吻合程度。"
+    },
+    {
+      "index": 18,
+      "start": 176.41,
+      "end": 189.65,
+      "text": "Of more than 9,700 people, roughly 85 percent were off base when asked to rate the quality of their diet, and almost all overestimated how healthy it was.",
+      "zh": "在9700多人中，约85%的人在评价自己饮食质量时判断有偏差，而且几乎所有人都高估了自己饮食的健康程度。",
+      "phrase": "off base",
+      "meaning": "判断有误，不准确",
+      "grammar": "Of more than 9,700 people 限定范围；roughly 85 percent were off base 为主句；when asked... 表时间；and 后为递进。",
+      "listening": "听到数字 9,700 和 85 percent，再抓 off base；接着 all overestimated 是重点。"
+    },
+    {
+      "index": 19,
+      "start": 190.27,
+      "end": 194.95,
+      "text": "Those who rated their diet as poor tended to be far more accurate.",
+      "zh": "那些把自己饮食评为差的人往往要准确得多。",
+      "phrase": "tended to be",
+      "meaning": "往往，倾向于",
+      "grammar": "Those who... 为定语从句；as poor 与上文的 as excellent 一致；far more accurate 表示比较。",
+      "listening": "听到 Those who rated their diet as poor，抓住主语；再听 tended to be far more accurate。"
+    },
+    {
+      "index": 20,
+      "start": 194.95,
+      "end": 200.53,
+      "text": "Their rating matched that of the researchers more than nine times out of ten.",
+      "zh": "他们的评分与研究人员评分十次中有九次以上相符。",
+      "phrase": "more than nine times out of ten",
+      "meaning": "十次里有九次以上",
+      "grammar": "Their rating 指那些自评为差者的评分；matched that of the researchers 中 that 指代 rating；nine times out of ten 表比例。",
+      "listening": "听到 matched that of the researchers，再听 nine times out of ten，确认准确率。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 3,
+      "prompt": "What is the main finding of a new study about many Americans?",
+      "answer": "C",
+      "listen": "前两句先听清人们自认为的饮食状态，紧接 but 后的评价才是研究结论。",
+      "evidence": [
+        11,
+        12
+      ],
+      "clip": [
+        131.16,
+        144.47
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "They care less about their diet now than before.",
+          "zh": "他们现在对饮食的关注程度不如以前。",
+          "reason": "原文只比较自我评价和实际饮食，没有比较现在与过去的关注程度。要得出该结论需有两个时间点的数据，录音中未提。",
+          "tag": "无中生有",
+          "refs": []
+        },
+        {
+          "key": "B",
+          "text": "They may lack adequate knowledge of healthy food.",
+          "zh": "他们可能缺乏关于健康食品的充分知识。",
+          "reason": "研究人员测量的是自评是否准确，并未深究自评过高是否源于知识不足。选项替研究补了一个可能原因，原文没有证据。",
+          "tag": "过度推断",
+          "refs": []
+        },
+        {
+          "key": "C",
+          "text": "They may hold too optimistic a view about their diet.",
+          "zh": "他们可能对自己的饮食持过于乐观的看法。",
+          "reason": "第一句 but 后的 viewing their diet too optimistically 就是选项 C 的含义。紧随其后的 main finding 也确认这是研究结论。",
+          "tag": "同义改写",
+          "refs": [
+            11,
+            12,
+            18
+          ]
+        },
+        {
+          "key": "D",
+          "text": "They pay insufficient attention to their choice of food.",
+          "zh": "他们对食物选择的关注不足。",
+          "reason": "开头有 food choices，但说的是他们自认为做出了健康选择；原文没有说关注不足。D 借原词换成了不同的判断。",
+          "tag": "原词干扰",
+          "refs": [
+            11
+          ]
+        }
+      ],
+      "promptZh": "一项关于许多美国人的新研究主要发现了什么？",
+      "marks": [
+        {
+          "index": 11,
+          "role": "answer",
+          "option": "C",
+          "quote": "may be viewing their diet too optimistically",
+          "reason": "直接改写为选项中的过于乐观。"
+        },
+        {
+          "index": 11,
+          "role": "trap",
+          "option": "D",
+          "quote": "healthy food choices",
+          "reason": "出现 food choices，但原文没有说关注不足。"
+        },
+        {
+          "index": 12,
+          "role": "support",
+          "option": "C",
+          "quote": "main finding",
+          "reason": "确认上一句就是研究的主要发现。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问一项新研究的主要发现。开头先听到 Many Americans think ... healthy food choices，这是人们自己的感觉；接着 but 转折，听到 may be viewing their diet too optimistically。再听到 That's the main finding，确认前面的观点就是研究的主要发现，因此选 C。选项 D 借 food choices 干扰，但原文说的是自认为选得健康，而不是关注不足。",
+          "refs": [
+            11,
+            12,
+            18
+          ]
+        }
+      ],
+      "strategy": "题干问研究的“主要发现”。用 main finding 定位后，重点听上一句 but 后的内容。may be viewing... too optimistically 是 C 的改写；food choices 只是干扰项 D 的原词。",
+      "pairs": [
+        {
+          "phrase": "may be viewing their diet too optimistically",
+          "equivalent": "may hold too optimistic a view about their diet",
+          "note": "把动词 viewing 改写为名词 view，语义一致。",
+          "index": 11
+        },
+        {
+          "phrase": "That's the main finding",
+          "equivalent": "main finding",
+          "note": "题干定位到主要发现，答案回指上一句。",
+          "index": 12
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "prompt": "Who tended to rate their diet more accurately in the survey?",
+      "answer": "D",
+      "listen": "后半段听到 those who 时要确定是哪类人，并听清后面形容准确度的词。",
+      "evidence": [
+        20
+      ],
+      "clip": [
+        176.34,
+        200.63
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Those who finished 24-hour food questionnaires.",
+          "zh": "那些完成了24小时食物问卷的人。",
+          "reason": "24-hour food questionnaires 是研究人员收集的另一类数据，所有参与者都完成问卷；它不是划分哪类人更准的依据。",
+          "tag": "答非所问",
+          "refs": [
+            16
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Those who fully understood the rating scale.",
+          "zh": "那些完全理解评分量表的人。",
+          "reason": "原文只是让参与者按五个等级打分，并没有调查他们对量表是否理解。",
+          "tag": "无中生有",
+          "refs": [
+            15
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Those who cared about food quality.",
+          "zh": "那些关心食品质量的人。",
+          "reason": "原文 quality 指参与者自己饮食的质量，选项把评价对象换成了参与者是否在意食品质量。",
+          "tag": "概念偷换",
+          "refs": [
+            18
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Those who rated their diet as poor.",
+          "zh": "那些将自己的饮食评为差的人。",
+          "reason": "Those who rated their diet as poor 在结尾部分明确出现，其后 far more accurate 和 nine times out of ten 都说明他们更准。",
+          "tag": "原文复现",
+          "refs": [
+            19,
+            20
+          ]
+        }
+      ],
+      "promptZh": "在调查中，哪类人对自己饮食的评价更准确？",
+      "marks": [
+        {
+          "index": 16,
+          "role": "trap",
+          "option": "A",
+          "quote": "24-hour food questionnaires",
+          "reason": "问卷只是数据方式，不是更准确的人群。"
+        },
+        {
+          "index": 15,
+          "role": "trap",
+          "option": "B",
+          "quote": "rate their diet as excellent, very good, good, fair or poor",
+          "reason": "只是五档量表，未提参与者是否理解。"
+        },
+        {
+          "index": 18,
+          "role": "trap",
+          "option": "C",
+          "quote": "quality of their diet",
+          "reason": "quality 说的是饮食质量，与在意食品质量不同。"
+        },
+        {
+          "index": 20,
+          "role": "answer",
+          "option": "D",
+          "quote": "Their rating matched that of the researchers",
+          "reason": "代词 their 指自评为差的人，与研究者评分相符说明更准确。"
+        },
+        {
+          "index": 19,
+          "role": "support",
+          "option": "D",
+          "quote": "Those who rated their diet as poor",
+          "reason": "直接对应选项 D 的人群。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题目问哪类人给自己的饮食评价更准。结尾先听到85%的人 off base，说明大多数人自评不准。接着听到 Those who rated their diet as poor，抓住这组人，再听 tended to be far more accurate，就对应到 D。最后 Their rating matched ... more than nine times out of ten 用比例强化。A 的问卷是所有人做的数据收集，不能定位人群；B 的理解程度原文未提；C 把饮食质量与在意食品质量混在一起。",
+          "refs": [
+            18,
+            19,
+            20
+          ]
+        }
+      ],
+      "strategy": "题干用 Who 提问人群。听到 Those who rated their diet as poor 后，用 tended to be far more accurate 确认这是答案。末尾 nine times out of ten 进一步验证；问卷、量表都不是人群分组依据。",
+      "pairs": [
+        {
+          "phrase": "Those who rated their diet as poor",
+          "equivalent": "Those who rated their diet as poor",
+          "note": "原文与选项完全一致。",
+          "index": 19
+        },
+        {
+          "phrase": "matched that of the researchers",
+          "equivalent": "more accurately",
+          "note": "与研究人员相符说明自评更准确。",
+          "index": 20
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "这篇报道讲的是一项关于美国人饮食自评的研究。开头提出许多美国人自认为吃得健康，紧接着 but 引出主要发现：他们可能过于乐观。研究者让参与者用五个等级给自己的饮食打分，同时填写24小时问卷，再比较两套答案。结果显示9700多人里约85%都判断有偏差，几乎所有人都高估了自己的饮食健康。唯一更准确的是那些自评为差的人，他们的评分与研究者评分十次中九次以上一致。",
+      "refs": [
+        11,
+        12,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ]
+    }
+  ]
+}

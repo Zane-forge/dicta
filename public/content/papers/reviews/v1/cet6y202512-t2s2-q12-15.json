@@ -1,0 +1,616 @@
+{
+  "edition": "2025 年 12 月六级 · 第 2 套",
+  "sectionName": "Section B · Passage 2",
+  "titleEn": "Freezing Polluted Air to Make Indoor Air Cleaner",
+  "titleZh": "冷冻污染空气净化室内环境",
+  "summary": "这段短文介绍一种用冷冻净化空气的研究。两所机构一直寻找阻止室外污染进入室内的办法，结果发现把污染空气冻到零下18℃左右，颗粒会沉淀，能去掉99%的污染物。这项技术有望改造空调设备来净化室内空气；而现有净化技术又贵又低效，人们即使待在室内仍会受苦。最后潘刚教授说，这个研究可能让家用电器增加空气净化功能，对公众健康有益。",
+  "structure": [
+    {
+      "label": "研究目标与发现",
+      "detail": "两机构的研究方向和冷冻净化法能去除99%污染物",
+      "start": 10,
+      "end": 12
+    },
+    {
+      "label": "应用前景",
+      "detail": "有望改造空调设备净化室内空气",
+      "start": 13,
+      "end": 13
+    },
+    {
+      "label": "问题背景",
+      "detail": "室外污染是全球问题，现有技术有缺陷，人们待在室内仍受影响",
+      "start": 14,
+      "end": 18
+    },
+    {
+      "label": "研究人员评价",
+      "detail": "潘刚教授说明实验效果，并展望家电增加净化功能",
+      "start": 19,
+      "end": 21
+    }
+  ],
+  "difficulty": "科学术语与机构名较多，还出现温度、百分比和死亡人数等数字。听时先把研究目标、实验方法和未来应用分开；现有技术部分注意并列的负面描述；教授引语中 makes it possible 表可能，不是已经完成。",
+  "id": "cet6y202512-t2s2-q12-15",
+  "groupId": "cet6y202512-t2-p2-q9-15",
+  "section": "t2s2",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/2025-12-2.json",
+  "title": "Passage 2 · Questions 12–15",
+  "audio": "cet6y202512/audio/cet6y202512-t2-p2.mp3",
+  "passageAudio": {
+    "start": 183.73,
+    "end": 379.67
+  },
+  "sentences": [
+    {
+      "index": 10,
+      "start": 184.75,
+      "end": 195.01,
+      "text": "Nottingham Trent University and the Chinese Academy of Sciences have been trying to find a way to prevent deadly outdoor air pollution from penetrating indoors.",
+      "zh": "诺丁汉特伦特大学和中国科学院一直在寻找一种方法，阻止致命的室外空气污染进入室内。",
+      "phrase": "prevent ... from penetrating",
+      "meaning": "阻止……进入/渗透",
+      "grammar": "主语是两个机构。have been trying 表示从过去持续到现在的努力。to find a way 说明目的，prevent... from doing 是固定搭配。outdoor air pollution 是 prevent 的宾语。",
+      "listening": "先抓住两个机构名称和 have been trying to，再听 prevent 后面的 air pollution 和 indoors。"
+    },
+    {
+      "index": 11,
+      "start": 194.93,
+      "end": 208.21,
+      "text": "They found that if pollution is frozen to around –18 ℃ in a condensing tube, the particles gather together and fall to the bottom, allowing fresh, clean air to pass through.",
+      "zh": "他们发现，如果污染空气在冷凝管中被冷冻到约零下18摄氏度，颗粒会聚集在一起并沉到底部，让新鲜洁净的空气通过。",
+      "phrase": "condensing tube",
+      "meaning": "冷凝管",
+      "grammar": "found that 后接条件句。if pollution is frozen 用被动表示污染空气被冷冻。allowing... 是现在分词作结果状语，表示随后产生的结果。",
+      "listening": "听到 if 后先记温度 –18 ℃，再听 particles 后面的 gather 和 fall，最后等 allowing 引出的 clean air。"
+    },
+    {
+      "index": 12,
+      "start": 209.11,
+      "end": 212.03,
+      "text": "Their method was able to remove 99% of pollutants.",
+      "zh": "他们的方法能够去除99%的污染物。",
+      "phrase": "remove 99% of pollutants",
+      "meaning": "去除99%的污染物",
+      "grammar": "Their method 回指前面两家机构的发现。was able to 表示能力。99% 是具体去除比例。",
+      "listening": "先抓 method 和 was able to，再确认 99% 后面的 pollutants。"
+    },
+    {
+      "index": 13,
+      "start": 212.85,
+      "end": 221.53,
+      "text": "It is hoped that the work could pave the way for simple modification of air conditioning units so that they can also clean polluted indoor air.",
+      "zh": "人们希望这项研究能为空调设备的简易改造铺平道路，让空调也能净化受污染的室内空气。",
+      "phrase": "pave the way for",
+      "meaning": "为……铺平道路，为……创造条件",
+      "grammar": "It is hoped that 表示人们的期望。could 表示可能性。so that 引导目的/结果，they 指 air conditioning units。also 表示在原功能之外。",
+      "listening": "听到 hoped 后留意 could。重点抓 pave the way for 后面的 modification of air conditioning units。"
+    },
+    {
+      "index": 14,
+      "start": 222.63,
+      "end": 232.19,
+      "text": "Outdoor air pollution in cities is a global problem, whether it be haze plaguing Calcutta or poor air impacting the health of children in London schools.",
+      "zh": "城市室外空气污染是一个全球性问题，无论是困扰加尔各答的雾霾，还是影响伦敦学校儿童健康的污浊空气。",
+      "phrase": "whether it be",
+      "meaning": "无论是……还是……",
+      "grammar": "whether it be... or... 表示无论哪种情况。plaguing 和 impacting 都是现在分词作后置定语。句子举例说明全球问题。",
+      "listening": "先抓 global problem，再用 whether... or... 连接两个例子时，注意听地点和受影响对象。"
+    },
+    {
+      "index": 15,
+      "start": 233.61,
+      "end": 241.79,
+      "text": "While there are some existing technologies to purify indoor air, they can be inefficient, expensive or produce harmful by-products.",
+      "zh": "虽然已有一些净化室内空气的现有技术，但它们可能效率低、价格昂贵或产生有害副产品。",
+      "phrase": "by-products",
+      "meaning": "副产品；附带产物",
+      "grammar": "While 引导让步状语，突出后面的缺点。they 指 existing technologies。can be 表示可能性，并列三个负面结果。",
+      "listening": "先听 While 后的 existing technologies，再集中记后面并列的 inefficient、expensive、harmful by-products。"
+    },
+    {
+      "index": 16,
+      "start": 242.71,
+      "end": 247.47,
+      "text": "When outdoor air quality is poor, people tend to spend even more time indoors.",
+      "zh": "当室外空气质量差时，人们往往在室内待更长时间。",
+      "phrase": "tend to spend",
+      "meaning": "往往会花费，倾向于花费",
+      "grammar": "When 引导时间条件。people 是主语，tend to 表示倾向。even more 强调比较。indoors 是地点。",
+      "listening": "听到 When outdoor air quality is poor，马上等 people tend to 后的动作。"
+    },
+    {
+      "index": 17,
+      "start": 247.99,
+      "end": 252.99,
+      "text": "But outdoor pollution also leads to indoor pollution, and people still suffer.",
+      "zh": "但室外污染也会导致室内污染，人们仍然受到影响。",
+      "phrase": "leads to",
+      "meaning": "导致，引起",
+      "grammar": "But 表转折。also 强调室外污染还会带来室内污染。and 并列两个结果。suffer 概括人们受污染影响。",
+      "listening": "重点听 But 后的 also。抓住 leads to 这个因果链，再确认 people still suffer。"
+    },
+    {
+      "index": 18,
+      "start": 253.87,
+      "end": 258.95,
+      "text": "It is estimated that pollution is linked to over 40,000 early deaths in Britain each year.",
+      "zh": "据估计，英国每年有超过四万例过早死亡与污染有关。",
+      "phrase": "be linked to",
+      "meaning": "与……有关联",
+      "grammar": "It is estimated that 表示估算。that 后的从句中 is linked to 说明相关性。over 40,000 early deaths 是数字。in Britain 和 each year 限定范围。",
+      "listening": "先听 estimated 后的数字 40,000，再确认 linked to 后面是 early deaths。"
+    },
+    {
+      "index": 19,
+      "start": 260.17,
+      "end": 273.21,
+      "text": "Professor Gang Pan of the Chinese Academy of Sciences said, \"We have shown in our experiments that simply by circulating polluted air through a small freezing chamber, we can remove most of the fine particles and gas pollutants.",
+      "zh": "中国科学院潘刚教授说：“我们的实验已表明，只需让污染空气通过一个小型冷冻室循环，就能去除大部分细颗粒物和气态污染物。”",
+      "phrase": "circulate polluted air through",
+      "meaning": "使污染空气循环通过",
+      "grammar": "Professor Gang Pan 是主语。said 后引语。We have shown 是现在完成时。by circulating... 介词短语说明方式。we can remove 后跟去除对象。",
+      "listening": "听到 Professor Gang Pan 后，注意引语里的 by circulating。抓住 remove 后面的 fine particles 和 gas pollutants。"
+    },
+    {
+      "index": 20,
+      "start": 273.89,
+      "end": 282.95,
+      "text": "Our study makes it possible to add an air cleaner option to household appliances in areas which might experience extremely poor air conditions.",
+      "zh": "我们的研究使人们可以在可能遭受极端恶劣空气条件的地区，为家用电器增加空气净化选项成为可能。",
+      "phrase": "add an air cleaner option to",
+      "meaning": "为……增加空气净化选项",
+      "grammar": "Our study makes it possible 中 it 是形式宾语，真正宾语是 to add...。which 引导定语从句修饰 areas。might 表示可能性。",
+      "listening": "先抓 makes it possible，然后等 to add 后面的 air cleaner option 和 household appliances。"
+    },
+    {
+      "index": 21,
+      "start": 283.73,
+      "end": 291.19,
+      "text": "By controlling indoor air pollution and improving air quality in this way, this work could be greatly beneficial to public health.\"",
+      "zh": "通过这种方式控制室内空气污染并改善空气质量，这项研究可能对公众健康非常有益。”",
+      "phrase": "be beneficial to",
+      "meaning": "对……有益",
+      "grammar": "By controlling... and improving... 是方式状语。this work 是主语。could be 表示可能性。greatly beneficial to 后接受益对象 public health。",
+      "listening": "听结尾引语，抓住 By 后的 controlling 和 improving，再确认 this work could be beneficial 的对象。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 12,
+      "prompt": "What does the passage say about Nottingham Trent University and the Chinese Academy of Sciences?",
+      "answer": "C",
+      "listen": "听清两所机构持续努力的目标，不要把实验手段和未来应用当成他们当前正在做的事。",
+      "evidence": [
+        10,
+        11,
+        13
+      ],
+      "clip": [
+        184.74,
+        221.53
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "They have found a solution to the global problem of air pollution.",
+          "zh": "解决全球污染",
+          "reason": "全球污染是背景，项目着眼于室外污染进入室内这一环节，不能说已经解决全球污染。",
+          "tag": "过度推断",
+          "refs": [
+            14
+          ]
+        },
+        {
+          "key": "B",
+          "text": "They have managed to freeze polluting particles to around –18 °C.",
+          "zh": "把污染颗粒降到约 −18℃",
+          "reason": "原文说的是把污染空气在冷凝管中冷冻，不是对污染颗粒本身进行降温处理，B 混淆了对象。",
+          "tag": "主体偷换",
+          "refs": [
+            11
+          ]
+        },
+        {
+          "key": "C",
+          "text": "They have been seeking a way to prevent pollutants from penetrating indoors.",
+          "zh": "寻找防止污染进室内的办法",
+          "reason": "第一句用 have been trying to find a way 直接说明共同研究目标，与 C 的 seeking a way to prevent pollutants from penetrating indoors 同义。",
+          "tag": "原文概括",
+          "refs": [
+            10,
+            11,
+            13
+          ]
+        },
+        {
+          "key": "D",
+          "text": "They have been cooperating closely on developing a new type of air-conditioner.",
+          "zh": "合研新式空调",
+          "reason": "空调改造属于未来应用设想，原文没有说两家机构正在联合开发新型号。",
+          "tag": "细节偏差",
+          "refs": [
+            13
+          ]
+        }
+      ],
+      "promptZh": "关于诺丁汉特伦特大学和中国科学院，这篇短文说了什么？",
+      "marks": [
+        {
+          "index": 10,
+          "role": "answer",
+          "option": "C",
+          "quote": "have been trying to find a way",
+          "reason": "直接对应题干中的持续努力和选项 C 的 seeking。"
+        },
+        {
+          "index": 10,
+          "role": "answer",
+          "option": "C",
+          "quote": "prevent deadly outdoor air pollution from penetrating indoors",
+          "reason": "说明研究目标，与 C 的防止污染进入室内一致。"
+        },
+        {
+          "index": 11,
+          "role": "trap",
+          "option": "B",
+          "quote": "pollution is frozen to around –18 ℃",
+          "reason": "B 把污染空气的冷冻说成对污染颗粒的处理，主体不一致。"
+        },
+        {
+          "index": 13,
+          "role": "trap",
+          "option": "D",
+          "quote": "simple modification of air conditioning units",
+          "reason": "这处只是未来应用设想，不是正在联合开发新型空调。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问开头两所机构的情况。听到机构名后，注意 have been trying to find a way，后面跟 prevent ... penetrating indoors，所以他们在寻找阻止污染进入室内的办法，对应 C。不要被 B 里的 freezing 带偏：原文说的是污染空气被冷冻在冷凝管里，不是对污染颗粒本身的处理。结尾的 air conditioning 是未来可能的应用，也不是题干问的内容。",
+          "refs": [
+            10,
+            11,
+            13
+          ]
+        }
+      ],
+      "strategy": "题干用机构名称定位到开篇。重点听 have been trying to find a way 这个持续状态，以及 prevent ... penetrating indoors 的目的。后面 freezing 和 air conditioning 分别是实验手段与展望，不能替代主题。",
+      "pairs": [
+        {
+          "index": 10,
+          "phrase": "have been trying to find a way",
+          "equivalent": "have been seeking a way",
+          "note": "trying to find 与 seeking 同义，都表示持续寻找。"
+        },
+        {
+          "index": 10,
+          "phrase": "prevent deadly outdoor air pollution from penetrating indoors",
+          "equivalent": "prevent pollutants from penetrating indoors",
+          "note": "选项省略 deadly outdoor air，概括为 pollutants。"
+        }
+      ]
+    },
+    {
+      "number": 13,
+      "prompt": "What do we learn from the passage about existing technologies to purify indoor air?",
+      "answer": "A",
+      "listen": "听 existing technologies 出现时记它后面列的缺点，也注意四万这个数字在数什么。",
+      "evidence": [
+        15
+      ],
+      "clip": [
+        222.56,
+        241.81
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "They can be costly and inefficient.",
+          "zh": "又贵又低效",
+          "reason": "原句 they can be inefficient, expensive or produce harmful by-products 说明现有技术可能低效、昂贵，与 A 一致。",
+          "tag": "同义改写",
+          "refs": [
+            15
+          ]
+        },
+        {
+          "key": "B",
+          "text": "They are constantly being perfected.",
+          "zh": "不断完善",
+          "reason": "原文没有说这些技术正在被持续改进。",
+          "tag": "原文未提",
+          "refs": []
+        },
+        {
+          "key": "C",
+          "text": "They are by-products of health research.",
+          "zh": "健康研究的副产品",
+          "reason": "原文提到 harmful by-products 是净化技术可能产生的有害物，不是技术的来源。",
+          "tag": "概念混淆",
+          "refs": [
+            15
+          ]
+        },
+        {
+          "key": "D",
+          "text": "They can save over 40,000 lives each year.",
+          "zh": "每年能救四万多人",
+          "reason": "40,000 是污染关联的早逝人数，不是净化设备能救的人数。",
+          "tag": "张冠李戴",
+          "refs": [
+            18
+          ]
+        }
+      ],
+      "promptZh": "关于现有的室内空气净化技术，我们从短文中了解到什么？",
+      "marks": [
+        {
+          "index": 15,
+          "role": "answer",
+          "option": "A",
+          "quote": "inefficient, expensive",
+          "reason": "直接对应 A 的 costly and inefficient。"
+        },
+        {
+          "index": 15,
+          "role": "trap",
+          "option": "C",
+          "quote": "by-products",
+          "reason": "这里说的是可能产生有害副产品，不是技术本身来自健康研究。"
+        },
+        {
+          "index": 18,
+          "role": "trap",
+          "option": "D",
+          "quote": "over 40,000 early deaths",
+          "reason": "数字说的是与污染相关的早逝人数，不是技术能救的人数。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问现有室内空气净化技术的情况。听到 While 后的 existing technologies 后，要把后面三个并列的缺点听全：inefficient, expensive, or harmful by-products。因此 A 的 costly and inefficient 是对前两个缺点的概括。数字 40,000 后面接的是 early deaths，不是净化技术救的人数，不能选 D。",
+          "refs": [
+            15,
+            18
+          ]
+        }
+      ],
+      "strategy": "用 existing technologies 定位。注意 While 后的让步和 can be 引出的负面评价。把 expensive 和 inefficient 与选项 A 对应；40,000 是污染导致早逝的数据，属于干扰数字。",
+      "pairs": [
+        {
+          "index": 15,
+          "phrase": "some existing technologies to purify indoor air",
+          "equivalent": "existing technologies to purify indoor air",
+          "note": "题干复现，去掉 some。"
+        },
+        {
+          "index": 15,
+          "phrase": "inefficient, expensive",
+          "equivalent": "costly and inefficient",
+          "note": "expensive 与 costly 同义，inefficient 原词复现。"
+        }
+      ]
+    },
+    {
+      "number": 14,
+      "prompt": "What do people tend to do when outdoor air quality is poor?",
+      "answer": "B",
+      "listen": "听室外空气变差以后 people tend to 紧跟的行为，再听 But 后说明这个行为的局限。",
+      "evidence": [
+        16
+      ],
+      "clip": [
+        233.6,
+        247.47
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "They keep their windows closed.",
+          "zh": "关上窗",
+          "reason": "原文没有提到关窗这个动作。",
+          "tag": "原文未提",
+          "refs": []
+        },
+        {
+          "key": "B",
+          "text": "They spend a lot more time indoors.",
+          "zh": "待在室内更久",
+          "reason": "people tend to spend even more time indoors 与 B 同义。",
+          "tag": "原文复现",
+          "refs": [
+            16
+          ]
+        },
+        {
+          "key": "C",
+          "text": "They make more use of air-conditioners.",
+          "zh": "增加空调使用",
+          "reason": "空调在前文作为潜在改造设备出现，没有说人们因此更常开空调。",
+          "tag": "原文未提",
+          "refs": []
+        },
+        {
+          "key": "D",
+          "text": "They try various ways to purify indoor air.",
+          "zh": "想办法净化室内空气",
+          "reason": "原声说的是他们待在哪里，没有说他们试用净化手段。",
+          "tag": "过度推断",
+          "refs": []
+        }
+      ],
+      "promptZh": "当室外空气质量差时，人们倾向于做什么？",
+      "marks": [
+        {
+          "index": 16,
+          "role": "answer",
+          "option": "B",
+          "quote": "spend even more time indoors",
+          "reason": "直接对应 B 的待更久室内。"
+        },
+        {
+          "index": 13,
+          "role": "trap",
+          "option": "C",
+          "quote": "air conditioning units",
+          "reason": "空调出现在未来改造设想中，不是人们在空气质量差时增加使用的行为。"
+        },
+        {
+          "index": 15,
+          "role": "trap",
+          "option": "D",
+          "quote": "some existing technologies to purify indoor air",
+          "reason": "现有技术只是客观描述，不能推出人们会主动尝试各种净化方法。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问室外空气质量差时人们倾向于做什么。听到 When outdoor air quality is poor 后，紧跟 people tend to spend even more time indoors，对应 B。A 的关窗、C 的空调和 D 的净化室内空气都是原文没有提到的行为。听到 But 后可以确认人们即使待在室内仍可能受污染影响，但不能因此改成其他选项。",
+          "refs": [
+            16,
+            17
+          ]
+        }
+      ],
+      "strategy": "用 When outdoor air quality is poor 定位。重点听 people tend to 后面的行为。spend even more time indoors 原词直接对应 B，干扰项均为无中生有。",
+      "pairs": [
+        {
+          "index": 16,
+          "phrase": "When outdoor air quality is poor",
+          "equivalent": "when outdoor air quality is poor",
+          "note": "题干复现时间条件。"
+        },
+        {
+          "index": 16,
+          "phrase": "people tend to spend even more time indoors",
+          "equivalent": "spend a lot more time indoors",
+          "note": "even more time 与 a lot more time 同义。"
+        }
+      ]
+    },
+    {
+      "number": 15,
+      "prompt": "What did Professor Gang Pan of the Chinese Academy of Sciences say about their study?",
+      "answer": "D",
+      "listen": "教授先谈实验能过滤什么，再谈研究可让现有家电多出什么功能。",
+      "evidence": [
+        20
+      ],
+      "clip": [
+        260.1,
+        282.97
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "It shows the importance of eliminating indoor pollution.",
+          "zh": "说明清除室内污染重要",
+          "reason": "教授说明改善空气有益健康，但直接谈到的研究应用是给家电增加净化功能，不是强调清除污染的抽象重要性。",
+          "tag": "重点偏差",
+          "refs": [
+            21
+          ]
+        },
+        {
+          "key": "B",
+          "text": "It may change the way of future environmental research.",
+          "zh": "改变环境研究方式",
+          "reason": "原文没有说研究范式会改变。",
+          "tag": "原文未提",
+          "refs": []
+        },
+        {
+          "key": "C",
+          "text": "It demonstrates the fruitful cooperation between UK and Chinese scientists.",
+          "zh": "证明中英科研合作成果",
+          "reason": "两机构合作是开篇背景，教授这段评论侧重发现和应用，没有评价合作本身。",
+          "tag": "张冠李戴",
+          "refs": [
+            10
+          ]
+        },
+        {
+          "key": "D",
+          "text": "It may make household appliances serve an additional air cleaner function.",
+          "zh": "让家用设备附带净化功能",
+          "reason": "add an air cleaner option to household appliances 表明研究有望使家电增加空气净化功能。",
+          "tag": "原文概括",
+          "refs": [
+            20
+          ]
+        }
+      ],
+      "promptZh": "中国科学院潘刚教授对他们的研究说了什么？",
+      "marks": [
+        {
+          "index": 20,
+          "role": "answer",
+          "option": "D",
+          "quote": "add an air cleaner option to household appliances",
+          "reason": "直接说明研究可让家电增加空气净化选项。"
+        },
+        {
+          "index": 10,
+          "role": "trap",
+          "option": "C",
+          "quote": "Nottingham Trent University and the Chinese Academy of Sciences",
+          "reason": "合作机构是开篇背景，不是教授这段话评价的重点。"
+        },
+        {
+          "index": 21,
+          "role": "support",
+          "option": "D",
+          "quote": "beneficial to public health",
+          "reason": "补充说明研究对公众健康有益，呼应家电净化功能。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问潘刚教授如何评价他们的研究。听到教授的名字后，先听到实验已能去除大部分细颗粒物和气态污染物；接着听到 Our study makes it possible to add an air cleaner option to household appliances，这句是答案来源，告诉我们可以给家用电器增加净化选项，对应 D。A 说清除室内污染的重要性，不是教授谈的重点；C 用合作背景误当作教授自己的评价。",
+          "refs": [
+            19,
+            20
+          ]
+        }
+      ],
+      "strategy": "用 Professor Gang Pan 定位到引语。先听实验里已能做到什么，重点抓 makes it possible to add an air cleaner option 这个未来应用。D 中的 may make household appliances serve an additional air cleaner function 是这句的同义转述。",
+      "pairs": [
+        {
+          "index": 20,
+          "phrase": "Our study",
+          "equivalent": "It",
+          "note": "It 指代我们的研究。"
+        },
+        {
+          "index": 20,
+          "phrase": "add an air cleaner option to household appliances",
+          "equivalent": "make household appliances serve an additional air cleaner function",
+          "note": "给家电增加净化选项 = 让家用设备具备附加空气净化功能。"
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "这段短文介绍一种用冷冻净化空气的新技术。开头说两所机构一直研究如何防止室外污染进入室内；他们发现把污染空气在冷凝管中冻到零下18℃左右，颗粒会沉到底部，能去除99%的污染物。接下来从应用和背景展开：这项技术有望让空调设备顺便净化室内空气；但城市空气污染是全球问题，现有技术又贵又低效，人们待在室内仍然受苦。结尾引用潘刚教授的话，说明实验已能去除大部分颗粒和气态污染物，研究或许能让家电多一个空气净化功能，对公众健康有益。",
+      "refs": [
+        10,
+        11,
+        12,
+        13,
+        15,
+        16,
+        17,
+        19,
+        20,
+        21
+      ]
+    }
+  ]
+}

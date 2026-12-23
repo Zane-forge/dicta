@@ -1,0 +1,577 @@
+{
+  "id": "cet4y202412-t1s3-q22-25",
+  "groupId": "cet4y202412-t1-p3-q16-25",
+  "section": "t1s3",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/cet4-2024-12-1.json",
+  "title": "Passage 3 · Questions 22–25",
+  "audio": "cet4y202412/audio/cet4y202412-t1-p3.mp3",
+  "passageAudio": {
+    "start": 369.21,
+    "end": 558.61
+  },
+  "edition": "2024 年 12 月四级 · 第 1 套",
+  "sectionName": "Section C · Passage 3",
+  "titleEn": "Dogs Tend to Match Children's Behavior",
+  "titleZh": "狗倾向于模仿儿童行为",
+  "summary": "俄勒冈州立大学研究发现，狗倾向于与家中孩子的行为保持一致。这一发现很重要，因为越来越多的证据表明狗能在多方面帮助孩子，但相关研究仍很少。研究者指出狗很关注同住孩子，模仿频率低于对成人，且狗与孩子的关系既有积极影响也有咬伤风险，不过孩子很擅长训练狗。",
+  "structure": [
+    {
+      "label": "研究发现及其重要性",
+      "detail": "新研究发现狗匹配儿童行为，且证据显示狗能多方面帮助孩子",
+      "start": 20,
+      "end": 22
+    },
+    {
+      "label": "研究空白与研究者观察",
+      "detail": "相关研究很少，但狗关注孩子，匹配频率低于成人",
+      "start": 23,
+      "end": 26
+    },
+    {
+      "label": "积极影响与潜在风险",
+      "detail": "狗对孩子有积极影响，但其他研究显示咬伤风险更高",
+      "start": 27,
+      "end": 28
+    },
+    {
+      "label": "尚需了解与孩子能力",
+      "detail": "仍需学习狗与孩子关系，但孩子很擅长训练狗",
+      "start": 29,
+      "end": 30
+    }
+  ],
+  "difficulty": "本文涉及多项研究来源，需区分作者评价、研究者原话和其他研究结论。注意比较级与限定词，如 less frequently than 和 may view，它们决定选项程度是否成立。还要听清末句 does 的强调和 capable of 后的具体动作。",
+  "sentences": [
+    {
+      "index": 20,
+      "start": 369.79,
+      "end": 378.53,
+      "text": "A new study from Oregon State University found that dogs tend to match their behavior with the children in their family.",
+      "zh": "俄勒冈州立大学的一项新研究发现，狗倾向于与家中孩子的行为保持一致。",
+      "phrase": "match ... with",
+      "meaning": "使……与……一致",
+      "grammar": "that 引导宾语从句，从句主语 dogs；their behavior 指狗的行为；match...with 表示与孩子的行为相匹配。",
+      "listening": "先听 Oregon State University 定位研究来源，再听 found that 后的 dogs tend to match，确认主体是狗。"
+    },
+    {
+      "index": 21,
+      "start": 379.43,
+      "end": 386.43,
+      "text": "The findings are important because there is a growing body of evidence that dogs can help children in many ways.",
+      "zh": "这些发现很重要，因为越来越多的证据表明，狗可以在许多方面帮助孩子。",
+      "phrase": "a growing body of evidence",
+      "meaning": "越来越多的证据",
+      "grammar": "because 引导原因状语从句；that 引导同位语从句，说明 evidence 的内容。",
+      "listening": "先抓 The findings are important 这一评价，再听 because 后的 growing body of evidence 和 help。"
+    },
+    {
+      "index": 22,
+      "start": 387.11,
+      "end": 399.65,
+      "text": "These include helping with social development, increasing physical activity, managing anxiety or serving as a source of attachment in the face of changing family structures.",
+      "zh": "这些方面包括帮助社交发展、增加身体活动、缓解焦虑，或在家庭结构变化时成为依恋来源。",
+      "phrase": "serving as",
+      "meaning": "充当，作为",
+      "grammar": "These 指上一句的 many ways；include 后接四个并列动名词短语；in the face of 表示面对。",
+      "listening": "听到 These include 后连续承接多个 -ing 结构，留意 serving as 这一项说明情感依恋。"
+    },
+    {
+      "index": 23,
+      "start": 400.35,
+      "end": 406.83,
+      "text": "Yet, very little research has focused on how dogs perceive and socially engage with children.",
+      "zh": "然而，很少有研究关注狗如何感知儿童并与他们进行社交互动。",
+      "phrase": "engage with",
+      "meaning": "与……互动",
+      "grammar": "Yet 表示转折；how 引导宾语从句，从句中两个并列动词 perceive 和 engage。",
+      "listening": "先听到 Yet，注意作者转向研究空白；留意 how 后 perceive 和 engage with 两个动作。"
+    },
+    {
+      "index": 24,
+      "start": 407.55,
+      "end": 418.27,
+      "text": "\"The great news is that this study suggests dogs are paying a lot of attention to the kids that they live with,\" said Monique Udell, the lead author of the study.",
+      "zh": "该研究的主要作者莫妮克·尤德尔说：“好消息是，这项研究表明，狗非常关注与它们一起生活的孩子。”",
+      "phrase": "pay attention to",
+      "meaning": "关注，注意",
+      "grammar": "引述结构；The great news is that 后接表语从句；suggests 后接宾语从句，省略 that；the lead author 是 Monique Udell 的同位语。",
+      "listening": "听到引号后的 The great news，留意 suggests 后 dogs are paying a lot of attention to，确认关注的主体是狗。"
+    },
+    {
+      "index": 25,
+      "start": 419.03,
+      "end": 429.41,
+      "text": "\"One interesting thing we have observed is that dogs are matching children's behavior, but less frequently than what we have seen between dogs and adults.",
+      "zh": "“我们观察到的一个有趣现象是，狗会模仿孩子们的行为，但频率低于我们所见到的狗与成年人之间的匹配程度。",
+      "phrase": "less frequently than",
+      "meaning": "频率低于",
+      "grammar": "表语从句；but 连接对比；less frequently than 后接 what 引导宾语从句，表示所见的情况。",
+      "listening": "先跟住 One interesting thing，再听 but 后的 less frequently than，这是与成人的关键比较。"
+    },
+    {
+      "index": 26,
+      "start": 430.31,
+      "end": 438.91,
+      "text": "This suggests that while dogs may view children as social companions, there are also some differences that we need to understand better.\"",
+      "zh": "这表明，尽管狗可能将孩子视为社交伙伴，但也存在一些我们需要更好理解的差异。”",
+      "phrase": "view...as",
+      "meaning": "把……视为",
+      "grammar": "This 指上一句的观察；while 引导让步状语从句；may view 表示可能性。",
+      "listening": "听到 This suggests that while 时注意让步信号；跟住 may view 和 differences，别把可能说成确定。"
+    },
+    {
+      "index": 27,
+      "start": 438.91,
+      "end": 448.97,
+      "text": "While research has found dogs can have a lot of positive impacts on a child's life, there are also risks associated with the dog-child relationship.",
+      "zh": "尽管研究发现狗对孩子的生活能产生很多积极影响，但人与狗的关系也存在风险。",
+      "phrase": "associated with",
+      "meaning": "与……相关",
+      "grammar": "While 引导让步状语从句；主句 there are also risks；associated with 作后置定语修饰 risks。",
+      "listening": "听到 While 后先等主句；出现 also risks 时，注意是与积极影响并列的另一面。"
+    },
+    {
+      "index": 28,
+      "start": 449.71,
+      "end": 456.01,
+      "text": "For example, other studies have found dogs are more likely to bite children versus adults.",
+      "zh": "例如，其他研究发现，狗咬儿童的可能性比咬成年人的更大。",
+      "phrase": "be likely to",
+      "meaning": "有可能做某事",
+      "grammar": "For example 举例说明风险；宾语从句省略 that；more likely to bite children versus adults 中 versus 表示对比。",
+      "listening": "听到 For example 时，注意这是具体风险；抓住 more likely to bite 和 versus adults。"
+    },
+    {
+      "index": 29,
+      "start": 457.03,
+      "end": 461.97,
+      "text": "\"We still have a lot to learn about the dog-child relationship,\" Udell said.",
+      "zh": "尤德尔说：“关于狗与孩子的关系，我们还有很多东西需要了解。”",
+      "phrase": "have a lot to learn",
+      "meaning": "有很多需要了解",
+      "grammar": "引述；still 表示仍然；a lot to learn 不定式作后置定语；about 引出话题。",
+      "listening": "听到 We still have a lot to learn，留意说话人 Udell 和话题 dog-child relationship。"
+    },
+    {
+      "index": 30,
+      "start": 462.41,
+      "end": 467.49,
+      "text": "\"But research does show that kids are very capable of training dogs.\"",
+      "zh": "“但研究确实表明，孩子非常擅长训练狗。”",
+      "phrase": "be capable of",
+      "meaning": "有能力做，擅长",
+      "grammar": "But 与上一句形成转折；does 加强语气；that 引导宾语从句；be capable of doing 结构。",
+      "listening": "抓住 But research does show，留意强调词 does；再听 capable of 后的 training dogs，确认具体能力。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 22,
+      "prompt": "What does the passage say about the findings of a new study from Oregon State University?",
+      "answer": "C",
+      "listen": "听正文时先留意评价和原因分开。",
+      "evidence": [
+        21
+      ],
+      "clip": [
+        369.72,
+        386.53
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Positive.",
+          "zh": "积极的",
+          "tag": "评价对象混淆",
+          "reason": "positive 形容的是狗给孩子的生活带来积极影响。题目把评价对象指定为研究发现，要回到讨论 findings 的那句。",
+          "refs": [
+            27
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Original.",
+          "zh": "原创的",
+          "tag": "原文未提",
+          "reason": "研究是新发表的，而且相关研究较少；这两点都没说明作者评价其发现具有首创性。",
+          "refs": []
+        },
+        {
+          "key": "C",
+          "text": "Important.",
+          "zh": "重要的",
+          "tag": "原词复现",
+          "reason": "The findings are important 直接给结果的评价：重要。because 后面是在讲为什么重要。",
+          "refs": [
+            21
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Surprising.",
+          "zh": "令人惊讶的",
+          "tag": "近义干扰",
+          "reason": "研究者说有项观察很有意思，但没有把研究发现形容成出乎意料。",
+          "refs": [
+            25
+          ]
+        }
+      ],
+      "promptZh": "关于俄勒冈州立大学新研究的发现，文章说了什么？",
+      "marks": [
+        {
+          "index": 21,
+          "role": "answer",
+          "option": "C",
+          "quote": "The findings are important",
+          "reason": "直接评价研究发现重要。"
+        },
+        {
+          "index": 27,
+          "role": "trap",
+          "option": "A",
+          "quote": "positive impacts",
+          "reason": "这里说的是狗对孩子生活的积极影响，不是对研究发现的评价。"
+        },
+        {
+          "index": 25,
+          "role": "trap",
+          "option": "D",
+          "quote": "One interesting thing",
+          "reason": "interesting 可能使人联想 surprising，但并非评价研究发现。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问如何评价俄勒冈州立大学的新研究发现。听完开头的研究结论后，留意紧接的 The findings are important，这是对发现的直接评价。because 后面是解释为什么重要，不必等后面的具体例子。听到 Positive 容易误选，但那是描述狗对孩子生活的积极影响，不是评价研究本身。听到 interesting 也别选 Surprising，原文没有表达惊讶。",
+          "refs": [
+            21,
+            25,
+            27
+          ]
+        }
+      ],
+      "strategy": "定位到 The findings are important 后，确认研究发现的评价。because 后是解释重要性的原因，回答时不要错把后面例子当成评价。",
+      "pairs": [
+        {
+          "index": 21,
+          "phrase": "The findings are important",
+          "equivalent": "Important.",
+          "note": "选项直接复现重要评价。"
+        }
+      ]
+    },
+    {
+      "number": 23,
+      "prompt": "What does a growing body of evidence show according to the passage?",
+      "answer": "D",
+      "listen": "听正文时先留意证据表明什么。",
+      "evidence": [
+        21
+      ],
+      "clip": [
+        369.72,
+        386.53
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Dogs match their behavior with kids as much as with adults.",
+          "zh": "狗对儿童的行为表现与对成年人的一样多",
+          "tag": "与原文相反",
+          "reason": "狗确实会跟随孩子的行为，但研究人员说这种情况比跟随成人的行为更少。as much as 把两者说成一样多。",
+          "refs": [
+            25
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Kids and adults alike find in dogs a source of attachment.",
+          "zh": "儿童和成年人都在狗身上找到了依恋的来源",
+          "tag": "范围扩大",
+          "reason": "狗可以在家庭结构变化时给孩子提供依恋支持。这是帮助孩子的例子，文中没有把同一结论扩展到成人。",
+          "refs": [
+            22
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Kids' attitude to dogs is influenced by adults.",
+          "zh": "儿童对狗的态度受到成年人的影响",
+          "tag": "原文未提",
+          "reason": "文中拿儿童和成人作比较，看狗会怎样回应他们，没有谈成人怎样影响孩子对狗的态度。",
+          "refs": []
+        },
+        {
+          "key": "D",
+          "text": "Dogs can help kids in many ways.",
+          "zh": "狗可以在许多方面帮助儿童",
+          "tag": "原词复现",
+          "reason": "growing body of evidence 后面说 dogs can help children in many ways，后续列了社交、运动和焦虑等方面。",
+          "refs": [
+            21,
+            22
+          ]
+        }
+      ],
+      "promptZh": "根据文章，越来越多的证据表明了什么？",
+      "marks": [
+        {
+          "index": 21,
+          "role": "answer",
+          "option": "D",
+          "quote": "dogs can help children in many ways",
+          "reason": "证据直接表明狗能在多方面帮助孩子。"
+        },
+        {
+          "index": 25,
+          "role": "trap",
+          "option": "A",
+          "quote": "less frequently than what we have seen between dogs and adults",
+          "reason": "比较频率不是相同。"
+        },
+        {
+          "index": 22,
+          "role": "trap",
+          "option": "B",
+          "quote": "serving as a source of attachment",
+          "reason": "依恋来源仅举例帮助孩子，未扩大到成年人。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干锁定 growing body of evidence。听到这个短语后，直接跟住 that 引导的内容 dogs can help children in many ways，这就是证据显示的核心，选 D。后面列举 help 的具体方面时，不要只抓一个细节。A 里 as much as 与原文 less frequently than 相反。B 把依恋对象扩大到成年人，原文只说孩子。C 说孩子态度受成人影响，全文没提。",
+          "refs": [
+            21,
+            22,
+            25
+          ]
+        }
+      ],
+      "strategy": "先抓 growing body of evidence，再等 that 后的 dogs can help children in many ways。后续列举的具体帮助用于验证 D 的 many ways。",
+      "pairs": [
+        {
+          "index": 21,
+          "phrase": "dogs can help children in many ways",
+          "equivalent": "Dogs can help kids in many ways",
+          "note": "children 与 kids 同义，many ways 保留。"
+        }
+      ]
+    },
+    {
+      "number": 24,
+      "prompt": "What did Monique Udell say their study suggests?",
+      "answer": "A",
+      "listen": "听正文时先留意研究者直接说了什么。",
+      "evidence": [
+        24
+      ],
+      "clip": [
+        400.28,
+        418.37
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Dogs pay much attention to the kids they live with.",
+          "zh": "狗对与它们一起生活的儿童十分关注",
+          "tag": "原词复现/同义改写",
+          "reason": "研究者用 paying a lot of attention 描述狗对同住孩子的关注。后面一段另讲狗模仿儿童的频率。",
+          "refs": [
+            24
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Dogs view both adults and kids as social companions.",
+          "zh": "狗将成年人和儿童都视为社交伙伴",
+          "tag": "过度推断",
+          "reason": "研究者说狗可能把孩子视为社交伙伴，并指出它回应孩子和成人的频率有差异。选项加上成人，还把“可能”说成确定。",
+          "refs": [
+            26
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Kids differ from adults in their behavior towards dogs.",
+          "zh": "儿童对狗的行为不同于成年人",
+          "tag": "主体偷换",
+          "reason": "比较的是狗跟随孩子、跟随成人的频率。选项调换了观察对象，变成比较孩子和成人怎样对待狗。",
+          "refs": [
+            25
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Kids need to be aware of the risks in playing with dogs.",
+          "zh": "儿童需要意识到与狗玩耍的风险",
+          "tag": "来源混淆",
+          "reason": "后面提到被狗咬的风险，来自其他研究。题目问 Udell 怎么概括这项研究，她说的是狗对同住孩子的关注。",
+          "refs": [
+            28
+          ]
+        }
+      ],
+      "promptZh": "莫妮克·尤德尔说他们的研究表明了什么？",
+      "marks": [
+        {
+          "index": 24,
+          "role": "answer",
+          "option": "A",
+          "quote": "dogs are paying a lot of attention to the kids that they live with",
+          "reason": "对应选项中 dogs pay much attention to kids they live with。"
+        },
+        {
+          "index": 26,
+          "role": "trap",
+          "option": "B",
+          "quote": "may view children as social companions",
+          "reason": "只提到孩子，且用 may 表可能，不能推出 both adults and kids。"
+        },
+        {
+          "index": 25,
+          "role": "trap",
+          "option": "C",
+          "quote": "dogs are matching children's behavior, but less frequently than what we have seen between dogs and adults",
+          "reason": "比较的是狗的行为，不是孩子的行为差异。"
+        },
+        {
+          "index": 28,
+          "role": "trap",
+          "option": "D",
+          "quote": "more likely to bite children",
+          "reason": "咬伤风险来自其他研究，不是该研究的结论。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问 Monique Udell 说的研究结论。听到人名和 The great news is that 后，集中听 suggests 后的内容：dogs are paying a lot of attention to the kids that they live with，这就是 A。后文提到 may view children as social companions 是另一个观察，且用了 may，不能推出 B 的 both adults and kids。比较频次时说的是狗的行为，不是 C 的孩子态度。咬伤风险来自其他研究，不是这个研究的结论。",
+          "refs": [
+            24,
+            25,
+            26,
+            28
+          ]
+        }
+      ],
+      "strategy": "听到 Monique Udell 和 The great news 后，跟住 suggests 后的完整宾语，确认狗对同住孩子的关注。注意研究者与其他研究来源区分。",
+      "pairs": [
+        {
+          "index": 24,
+          "phrase": "dogs are paying a lot of attention to the kids that they live with",
+          "equivalent": "Dogs pay much attention to the kids they live with",
+          "note": "a lot of 与 much 同义，that 省略，paying 与 pay 时态调整。"
+        }
+      ]
+    },
+    {
+      "number": 25,
+      "prompt": "What does research show kids are very capable of doing?",
+      "answer": "B",
+      "listen": "听正文时先留意capable of 后面的动词。",
+      "evidence": [
+        30
+      ],
+      "clip": [
+        456.96,
+        467.59
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Understanding dogs.",
+          "zh": "理解狗",
+          "tag": "张冠李戴",
+          "reason": "谈话里说还要进一步了解人和狗的关系，说这话的是研究者。并没有说孩子已经擅长理解狗。",
+          "refs": [
+            29
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Training dogs.",
+          "zh": "训练狗",
+          "tag": "原词复现",
+          "reason": "very capable of training dogs 的 training 就是训练，别把同段里其他和狗打交道的动作代进去。",
+          "refs": [
+            30
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Taking care of dogs.",
+          "zh": "照顾狗",
+          "tag": "原文未提",
+          "reason": "文中讲狗怎样帮助孩子，也讲孩子能训练狗。这两个动作都没有涉及孩子给狗喂食、照料等日常护理。",
+          "refs": []
+        },
+        {
+          "key": "D",
+          "text": "Associating with dogs.",
+          "zh": "与狗交往",
+          "tag": "过于宽泛",
+          "reason": "儿童和狗的交往是整篇的话题，末句专门点出孩子很能做好的一件事：教狗接受训练。单说交往太宽了。",
+          "refs": []
+        }
+      ],
+      "promptZh": "研究表明孩子们非常擅长做什么？",
+      "marks": [
+        {
+          "index": 30,
+          "role": "answer",
+          "option": "B",
+          "quote": "kids are very capable of training dogs",
+          "reason": "直接对应题干和正确选项。"
+        },
+        {
+          "index": 29,
+          "role": "trap",
+          "option": "A",
+          "quote": "have a lot to learn",
+          "reason": "这里说的是研究者仍需学习，不是说孩子理解狗。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "末尾问孩子很擅长做什么。听到 But research does show，注意 does 的强调，然后跟住 capable of 后面的 training dogs。正确选项 B 直接复现。前面说到对狗的研究还不够，容易被理解成孩子不懂狗，但那是研究者的总体评价，不是孩子能力。Associating with dogs 范围太宽，原文明确说的是训练。",
+          "refs": [
+            29,
+            30
+          ]
+        }
+      ],
+      "strategy": "结尾出现 But research does show，强调后的 capable of 引出具体能力。答案直接对应 training dogs。",
+      "pairs": [
+        {
+          "index": 30,
+          "phrase": "kids are very capable of training dogs",
+          "equivalent": "Training dogs.",
+          "note": "题干和选项直接复现训练狗这一能力。"
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "这段短文围绕一项关于狗与儿童行为的研究展开。开头介绍俄勒冈州立大学的新研究发现：狗会与家中的孩子保持行为一致。接着说明这一发现很重要，因为越来越多的证据显示狗能在社交、运动、情绪等多方面帮助孩子。但作者指出，少有研究关注狗如何看待孩子。研究者尤德尔说，狗非常关注同住的孩子，不过它们模仿孩子行为的频率低于模仿成人，说明狗可能把孩子当社交伙伴，但仍存在需要理解的差异。短文还提醒，狗对孩子有积极影响也有咬伤风险。最后说仍需学习，但孩子其实很擅长训练狗。",
+      "refs": [
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ]
+    }
+  ]
+}

@@ -1,0 +1,618 @@
+{
+  "edition": "2025 年 12 月六级 · 第 2 套",
+  "sectionName": "Section C · Recording 1",
+  "titleEn": "Can Fish Recognize Themselves?",
+  "titleZh": "鱼能认出自己吗？",
+  "summary": "讲者介绍自己团队的研究：某种鱼通过了被认为能证明动物自我识别的镜子测试。实验显示这种鱼会在镜中看到自己身上的标记后，蹭刮硬物去除标记，且对照实验排除了其他解释。讲者最终指出，这些结果要么说明鱼有自我意识，要么说明镜子测试本身有缺陷，并呼吁用更丰富的理论继续研究。",
+  "structure": [
+    {
+      "label": "研究结论与镜子测试定义",
+      "detail": "鱼可能具有自我意识，以及镜子测试的核心标准",
+      "start": 0,
+      "end": 2
+    },
+    {
+      "label": "自我识别与智力意义",
+      "detail": "能通过测试的少数动物及其能力含义",
+      "start": 3,
+      "end": 7
+    },
+    {
+      "label": "鱼的实验表现",
+      "detail": "鱼在镜前去除标记，对照实验支持该行为",
+      "start": 8,
+      "end": 11
+    },
+    {
+      "label": "结果引发的解释争议",
+      "detail": "鱼类是否算自我意识，以及镜子测试是否可靠",
+      "start": 12,
+      "end": 15
+    },
+    {
+      "label": "更多问题与未来方向",
+      "detail": "研究带来的问题和探索自我意识的新思路",
+      "start": 16,
+      "end": 19
+    }
+  ],
+  "difficulty": "本段学术讲座句式较长，多个否定、条件句和 either…or 结构同时出现。听时要区分实验事实与讲者不确定的解释，抓住 all criteria、functionally similar、more questions than answers 这类关键短语。",
+  "id": "cet6y202512-t2s3-q16-18",
+  "groupId": "cet6y202512-t2-p3-q16-25",
+  "section": "t2s3",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/2025-12-2.json",
+  "title": "Recording 1 · Questions 16–18",
+  "audio": "cet6y202512/audio/cet6y202512-t2-p3.mp3",
+  "passageAudio": {
+    "start": 0,
+    "end": 231.59
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "start": 2.48,
+      "end": 7.64,
+      "text": "Research recently carried out by my team suggests that fish may be self-aware.",
+      "zh": "我团队最近开展的研究表明，鱼类可能具有自我意识。",
+      "phrase": "carry out",
+      "meaning": "进行，开展",
+      "grammar": "主语是 research，过去分词短语 carried out by my team 修饰 research；suggests 后接 that 从句，may 表示可能性。",
+      "listening": "听到 research ... suggests that 后，注意 may be，确认讲者表达的是可能而非确定的结论。"
+    },
+    {
+      "index": 1,
+      "start": 8.68,
+      "end": 12.82,
+      "text": "A certain species of fish recently passed the well-known mirror test.",
+      "zh": "某种鱼类最近通过了著名的镜子测试。",
+      "phrase": "a certain species of",
+      "meaning": "某个特定物种",
+      "grammar": "主语是 A certain species of fish，passed 为过去式，后面接 the well-known mirror test。",
+      "listening": "先抓住 passed the well-known mirror test，再联系上一句的研究结论。"
+    },
+    {
+      "index": 2,
+      "start": 12.76,
+      "end": 17.56,
+      "text": "This is a test that demonstrates self-recognition in animals.",
+      "zh": "这是一种用于证明动物具有自我识别能力的测试。",
+      "phrase": "self-recognition",
+      "meaning": "自我识别",
+      "grammar": "This 指代上句的 mirror test。that 引导定语从句修饰 a test，demonstrates 的宾语是 self-recognition in animals。",
+      "listening": "听到 This is a test that 后，抓住 demonstrates 和 self-recognition，这就是题目定义句。"
+    },
+    {
+      "index": 3,
+      "start": 18.96,
+      "end": 26.2,
+      "text": "Only a few animals, such as humans, apes, dolphins and some birds, can recognize themselves in a mirror.",
+      "zh": "只有少数动物，例如人类、猿、海豚和某些鸟类，能在镜中认出自己。",
+      "phrase": "recognize themselves",
+      "meaning": "认出自己",
+      "grammar": "Only a few animals ... can recognize 是主干。such as 列举例子，some birds 中的 some 表示部分，不是所有鸟类。",
+      "listening": "注意 Only a few animals 的范围，再听 such as 后面的例子；some birds 不要理解成 all birds。"
+    },
+    {
+      "index": 4,
+      "start": 27.0,
+      "end": 35.4,
+      "text": "And only these animals, capable of self-recognition, will attempt to remove marks placed on their skin after noticing them in the reflection.",
+      "zh": "而且只有这些具备自我识别能力的动物，会在从镜中倒影看到自己皮肤上的标记后，试图把标记弄掉。",
+      "phrase": "be capable of",
+      "meaning": "有能力做到",
+      "grammar": "主语 these animals 后接 capable of self-recognition 作后置定语；will attempt to remove marks 是谓语部分；after noticing them in the reflection 说明动作发生的时间。",
+      "listening": "听完 only these animals 后，抓住 will attempt to remove marks；留意 after noticing them in the reflection，两个动作的先后。"
+    },
+    {
+      "index": 5,
+      "start": 36.94,
+      "end": 40.88,
+      "text": "This ability suggests a level of higher intelligence and awareness.",
+      "zh": "这种能力意味着一定程度的较高智力和意识。",
+      "phrase": "suggest",
+      "meaning": "暗示，表明",
+      "grammar": "This ability 指前文提到的自我识别能力；suggests 后接 a level of higher intelligence and awareness。a level of 表示一定程度。",
+      "listening": "注意 suggests 并不是直接测量智力的意思，而是从表现推出的暗示。"
+    },
+    {
+      "index": 6,
+      "start": 42.82,
+      "end": 44.88,
+      "text": "This is not shown by children until around 18 months.",
+      "zh": "儿童要到 18 个月左右才表现出这种能力。",
+      "phrase": "not ... until",
+      "meaning": "直到……才",
+      "grammar": "This is not shown by children 是主句，until around 18 months 表示时间；句子逻辑是儿童 18 个月左右才表现出该能力。",
+      "listening": "抓住 not 和 until around 18 months，理解是 18 个月左右才出现，而不是此前就具备。"
+    },
+    {
+      "index": 7,
+      "start": 46.66,
+      "end": 49.7,
+      "text": "Until now, no fish has demonstrated the ability.",
+      "zh": "到目前为止，还没有鱼表现出这种能力。",
+      "phrase": "Until now",
+      "meaning": "迄今为止",
+      "grammar": "Until now 是时间状语；主句具有否定意义 no fish 与现在完成时 has demonstrated 连用，表示此前没有出现过。",
+      "listening": "听到 Until now 后注意 no fish has，和下句的 But 可能形成转折。"
+    },
+    {
+      "index": 8,
+      "start": 50.3,
+      "end": 61.28,
+      "text": "But our experiments show the fish in question will scrape up against hard surfaces to remove marks placed on its body by our researchers after viewing itself in a mirror.",
+      "zh": "但我们的实验显示，所讨论的这种鱼在照镜子看到自己身体上的标记后，会蹭刮坚硬表面来去除标记。",
+      "phrase": "in question",
+      "meaning": "讨论中的，提及的",
+      "grammar": "主句 our experiments show 后接宾语从句。the fish in question 是对象；will scrape up against hard surfaces 是行为；to remove marks 表目的；placed on its body by our researchers 是过去分词短语修饰 marks；after viewing itself in a mirror 表示时间。",
+      "listening": "先听 But 和 show，再抓住主干 will scrape up against hard surfaces to remove marks；最后确认 after viewing itself in a mirror。"
+    },
+    {
+      "index": 9,
+      "start": 63.22,
+      "end": 72.42,
+      "text": "The behaviors we observe leave little doubt that this fish behaviorally fulfills all criteria of the mirror test as originally laid out.",
+      "zh": "我们观察到的行为几乎无可置疑地表明，这种鱼在行为上满足了最初设定的镜子测试全部标准。",
+      "phrase": "leave little doubt",
+      "meaning": "几乎没有疑问",
+      "grammar": "主语 The behaviors we observe，其中 we observe 是定语从句。谓语 leave little doubt 后接 that 从句；this fish behaviorally fulfills all criteria of the mirror test 是从句主干，as originally laid out 修饰 the mirror test。",
+      "listening": "听到 leave little doubt 和 fulfills all criteria，注意是 all criteria，不是 most 或 some。"
+    },
+    {
+      "index": 10,
+      "start": 74.3,
+      "end": 81.7,
+      "text": "The fish in our study never attempted to remove the marks when no mirror was present or when the marks were just placed on the mirror.",
+      "zh": "研究中的鱼在没有镜子，或标记只是放在镜子上时，从不试图去除标记。",
+      "phrase": "attempt to do",
+      "meaning": "试图做某事",
+      "grammar": "The fish in our study 是主语，never attempted to remove the marks 是谓语；两个 when 引导的从句并列，说明去掉标记行为的条件。",
+      "listening": "抓住 never attempted 和两个 when 条件，区分有镜子和无镜子的表现差异。"
+    },
+    {
+      "index": 11,
+      "start": 82.98,
+      "end": 90.32,
+      "text": "Unmarked fish also did not attempt to remove marks from themselves when interacting with a marked fish on the other side of a window.",
+      "zh": "未做标记的鱼在与窗户另一侧有标记的鱼互动时，也不会试图去掉自己身上的标记。",
+      "phrase": "interact with",
+      "meaning": "与……互动",
+      "grammar": "主语 Unmarked fish，谓语 did not attempt to remove marks from themselves；when interacting with a marked fish on the other side of a window 是时间状语，说明条件。",
+      "listening": "听清 Unmarked fish 和 did not attempt，以及 when interacting with ... window，这是对照实验。"
+    },
+    {
+      "index": 12,
+      "start": 91.32,
+      "end": 103.0,
+      "text": "These results show either that fish are self-aware or that the mirror test, which is considered to be the gold standard test used to denote higher intelligence, may be flawed.",
+      "zh": "这些结果要么说明鱼类具有自我意识，要么说明被视为衡量较高智力的金标准测试——镜子测试——可能存在缺陷。",
+      "phrase": "gold standard",
+      "meaning": "金标准，最佳参照",
+      "grammar": "These results show 后接 either ... or ... 连接两个 that 从句。第二个从句中 which 引导非限制性定语从句修饰 the mirror test，may be flawed 表示可能性。",
+      "listening": "听到 either ... or ... 时，抓住两个可能解读；注意第二项 may be flawed 是对测试的质疑。"
+    },
+    {
+      "index": 13,
+      "start": 104.3,
+      "end": 116.98,
+      "text": "What is less clear is whether these behaviors should be considered as evidence that fish are self-aware, even though in the past these same behaviors have been interpreted as self-awareness in so many other animals.",
+      "zh": "不太明确的是，这些行为是否应被视为鱼类具有自我意识的证据，尽管过去在众多其他动物身上，同样的行为一直被解读为自我意识。",
+      "phrase": "be interpreted as",
+      "meaning": "被解释为",
+      "grammar": "主语为 What is less clear；whether 引导表语从句。even though 引导让步状语从句，in the past 和现在完成时 have been interpreted 连用。",
+      "listening": "抓住 What is less clear 和 whether 从句；后半句的 even though 表示让步，不改变前面不确定的结论。"
+    },
+    {
+      "index": 14,
+      "start": 118.14,
+      "end": 125.92,
+      "text": "Depending on your position, you might reject the interpretation that these behaviors in a fish satisfy passing the test at all.",
+      "zh": "根据你的立场，你可能会否认一种解释，即鱼的这些行为根本算不上通过测试。",
+      "phrase": "depending on",
+      "meaning": "取决于，根据",
+      "grammar": "Depending on your position 是状语；主句 you might reject the interpretation，that 引导同位语从句说明 interpretation 的内容；at all 用于否定含义中加强语气。",
+      "listening": "听到 Depending on your position 后，留意 might reject，确认讲者在讨论解释分歧。"
+    },
+    {
+      "index": 15,
+      "start": 126.66,
+      "end": 135.06,
+      "text": "But on what objective basis can you do this when the behaviors they show are so functionally similar to those of other species that have passed the test?",
+      "zh": "但是，当它们表现出的行为在功能上与已通过测试的其他物种如此相似时，你有什么客观依据来否认这一点呢？",
+      "phrase": "on what basis",
+      "meaning": "依据什么",
+      "grammar": "But 后接疑问句，on what objective basis can you do this 是主干；when 引导时间/条件从句，they show 是定语从句修饰 behaviors，so functionally similar to those... 表示相似程度。",
+      "listening": "听到 But 和 on what objective basis 后，抓住 so functionally similar to those of other species，这是判断 B 的关键。"
+    },
+    {
+      "index": 16,
+      "start": 136.3,
+      "end": 139.9,
+      "text": "Results from our research raise more questions than answers.",
+      "zh": "我们研究的结果带来的问题多于答案。",
+      "phrase": "raise questions",
+      "meaning": "引发问题",
+      "grammar": "主语 Results from our research，raise 作谓语，more questions than answers 是比较结构作宾语。",
+      "listening": "直接抓住 raise more questions than answers，这就是研究结果的结论。"
+    },
+    {
+      "index": 17,
+      "start": 139.8,
+      "end": 147.38,
+      "text": "What if self-awareness develops like an onion, building layer upon layer rather than appearing all at once?",
+      "zh": "如果自我意识像洋葱一样一层一层地发展，而不是一下子全部出现呢？",
+      "phrase": "layer upon layer",
+      "meaning": "一层接一层",
+      "grammar": "What if 引导假设性问句；develops like an onion 是比喻，现在分词 building layer upon layer 补充说明发展方式，rather than 引出对比。",
+      "listening": "听到 What if 时，知道是提出问题；抓 like an onion 和 rather than all at once，确认这是假设而非结论。"
+    },
+    {
+      "index": 18,
+      "start": 148.32,
+      "end": 155.58,
+      "text": "Perhaps in order to explore self-awareness further, we should stop looking at responses to the mirror as a decisive test.",
+      "zh": "也许为了进一步探索自我意识，我们不应再把镜中反应看作决定性测试。",
+      "phrase": "in order to",
+      "meaning": "为了",
+      "grammar": "in order to explore self-awareness further 是目的状语；主句 we should stop looking at responses to the mirror as a decisive test，as a decisive test 是宾补。",
+      "listening": "听到 Perhaps 和 we should stop looking at ... as a decisive test，注意讲者提出的是建议，不是已确定结论。"
+    },
+    {
+      "index": 19,
+      "start": 156.34,
+      "end": 169.62,
+      "text": "Only with a richer theory of the self and a larger test battery will we be able to determine all of the various levels of self-awareness, including where exactly fish fit in.",
+      "zh": "只有借助更丰富的自我理论和更全面的测试组合，我们才能确定自我意识的各种不同层级，包括鱼类到底属于哪一层次。",
+      "phrase": "test battery",
+      "meaning": "一组测试，测验组合",
+      "grammar": "Only with ... and ... 位于句首，主句用部分倒装 will we be able to determine。宾语 all of the various levels of self-awareness 后接 including 分词补充。",
+      "listening": "注意句首 Only with ... will we 的倒装表达；抓 determine all of the various levels，以及 where exactly fish fit in。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 16,
+      "prompt": "What do we learn about the well-known mirror test?",
+      "answer": "C",
+      "listen": "听讲者先给镜子测试下定义，再看智力是直接测量对象还是从测试表现推出来的。",
+      "evidence": [
+        2
+      ],
+      "clip": [
+        8.61,
+        26.22
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "It distinguishes different species of animals.",
+          "zh": "区分动物物种",
+          "reason": "列举几个动物是说明会认出自己的例子，测试不靠行为来分类物种。",
+          "tag": "过度推断",
+          "refs": [
+            3
+          ]
+        },
+        {
+          "key": "B",
+          "text": "It reflects distinct traits in animal behavior.",
+          "zh": "体现不同的行为特征",
+          "reason": "定义说的是识别自身，不是泛泛表现行为特征。",
+          "tag": "概念混淆",
+          "refs": [
+            2
+          ]
+        },
+        {
+          "key": "C",
+          "text": "It demonstrates animals' ability to recognize themselves.",
+          "zh": "证明动物能认出自己",
+          "reason": "能在镜中认出自己，是讲者给镜子测试的直接定义。",
+          "tag": "同义改写",
+          "refs": [
+            2
+          ]
+        },
+        {
+          "key": "D",
+          "text": "It gauges the level of intelligence of various animal species.",
+          "zh": "衡量各物种智力",
+          "reason": "讲者说这项能力提示较高智力，不等于测试给各种动物测定智力水平。",
+          "tag": "过度推断",
+          "refs": [
+            5
+          ]
+        }
+      ],
+      "promptZh": "关于这个著名的镜子测试，我们了解到什么？",
+      "marks": [
+        {
+          "index": 2,
+          "role": "trap",
+          "option": "B",
+          "quote": "This is a test",
+          "reason": "定义句说的是自我识别，不是用来表现一般行为特征。"
+        },
+        {
+          "index": 2,
+          "role": "answer",
+          "option": "C",
+          "quote": "demonstrates self-recognition in animals",
+          "reason": "直接对应 C 的 ability to recognize themselves。"
+        },
+        {
+          "index": 3,
+          "role": "trap",
+          "option": "A",
+          "quote": "Only a few animals",
+          "reason": "列举少数动物是举例，不是将测试用于物种分类。"
+        },
+        {
+          "index": 5,
+          "role": "trap",
+          "option": "D",
+          "quote": "a level of higher intelligence and awareness",
+          "reason": "只说能力暗示较高智力，不是测试直接给出智力等级。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问镜子测试能说明什么。开头下定义时先听到 This is a test，后面直接接 demonstrates self-recognition，所以 C 的同义改写能够成立。后面说只有少数动物能认出自己，并说这种能力提示较高智力，但说测试能衡量智力属于过度推断；定义本身也不涉及区分物种或反映一般行为特征。",
+          "refs": [
+            2,
+            3,
+            5
+          ]
+        }
+      ],
+      "strategy": "题干问镜子测试的性质。先定位 mirror test 后的定义句，直接听到 demonstrates self-recognition；后面的能力提示智力是推断，不能反过来说测试量化智力。",
+      "pairs": [
+        {
+          "phrase": "a test that demonstrates self-recognition in animals",
+          "equivalent": "demonstrates animals' ability to recognize themselves",
+          "note": "定义句与选项用 ability to recognize themselves 同义替换。",
+          "index": 2
+        }
+      ]
+    },
+    {
+      "number": 17,
+      "prompt": "What does the study by the speaker's team show about the fish they experimented with?",
+      "answer": "B",
+      "listen": "听到鱼刮标记时先记做了什么，再听讲者对「行为像不像」和「能否说明自我意识」分别怎么说。",
+      "evidence": [
+        15
+      ],
+      "clip": [
+        50.16,
+        135.06
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "It meets few of the behavioral criteria set in the mirror test.",
+          "zh": "只满足少数行为标准",
+          "reason": "讲者明确说鱼的表现满足测试的所有行为标准。",
+          "tag": "与原文相反",
+          "refs": [
+            9
+          ]
+        },
+        {
+          "key": "B",
+          "text": "It behaves similarly to animals capable of self-recognition.",
+          "zh": "行为像能认出自身的动物",
+          "reason": "它的行为与能通过镜子测试的动物功能上相似，这一层事实有直接依据。",
+          "tag": "同义改写",
+          "refs": [
+            15
+          ]
+        },
+        {
+          "key": "C",
+          "text": "It removes marks from itself to show self-awareness.",
+          "zh": "去除标记是为展示自我意识",
+          "reason": "鱼确实去除标记，但讲者仍在讨论这能否证明自我意识；录音没说鱼为了展示自我意识才这么做。",
+          "tag": "目的强加",
+          "refs": [
+            8,
+            13
+          ]
+        },
+        {
+          "key": "D",
+          "text": "It matches children over 18 months in intelligence.",
+          "zh": "智力相当于 18 个月以上儿童",
+          "reason": "十八个月指孩子开始表现出这种能力，并未比较智力水平。",
+          "tag": "无中生有",
+          "refs": [
+            6
+          ]
+        }
+      ],
+      "promptZh": "讲者团队的研究表明他们实验中的鱼怎么样？",
+      "marks": [
+        {
+          "index": 15,
+          "role": "answer",
+          "option": "B",
+          "quote": "functionally similar to those of other species that have passed the test",
+          "reason": "功能相似对应 behave similarly，通过测试的物种即能够自我识别。"
+        },
+        {
+          "index": 9,
+          "role": "trap",
+          "option": "A",
+          "quote": "fulfills all criteria of the mirror test",
+          "reason": "满足全部标准，A 把它说成只满足少数。"
+        },
+        {
+          "index": 8,
+          "role": "trap",
+          "option": "C",
+          "quote": "scrape up against hard surfaces to remove marks",
+          "reason": "去除标记是实验观察到的行为，但原文没有说是为了展示自我意识。"
+        },
+        {
+          "index": 6,
+          "role": "trap",
+          "option": "D",
+          "quote": "until around 18 months",
+          "reason": "18 个月只是儿童表现出该能力的时间点，不是与鱼比较智力。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "听众要确认实验鱼在镜前做了什么，以及讲者如何评价这些行为。先听到 the fish will scrape up ... to remove marks ... after viewing itself in a mirror，说明鱼去除镜中看到的标记。接着听到 fulfills all criteria，可知 A 把满足所有标准反过来说。最后讲者问能否拒绝这一解释，并用 functionally similar to those of other species that have passed the test 对比，B 同义改写为 behaves similarly to animals capable of self-recognition。C 给行为加上了 to show self-awareness 的目的，不是原文直接说明的；D 只借 18 months 时间点作比较，原文并未做智力匹配。",
+          "refs": [
+            8,
+            9,
+            15
+          ]
+        }
+      ],
+      "strategy": "题干问实验鱼的 study show。重点听鱼的行为和讲者的评价：先听鱼去除标记的动作，再听它是否满足所有标准，最后听功能相似这句。",
+      "pairs": [
+        {
+          "phrase": "functionally similar to those of other species that have passed the test",
+          "equivalent": "behaves similarly to animals capable of self-recognition",
+          "note": "功能相似对应行为相似；能通过测试的物种即能自我识别。",
+          "index": 15
+        }
+      ]
+    },
+    {
+      "number": 18,
+      "prompt": "What does the speaker say about the results of their research?",
+      "answer": "D",
+      "listen": "听讲话人最后把研究成果说成确定结论，还是引出尚待解决的问题。",
+      "evidence": [
+        16
+      ],
+      "clip": [
+        126.59,
+        139.92
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "They have conclusively established the criteria of animal intelligence.",
+          "zh": "确定动物智力标准",
+          "reason": "说话人质疑拿镜子测试当作决定性标准，谈不上确立了一套标准。",
+          "tag": "与原文相反",
+          "refs": [
+            18
+          ]
+        },
+        {
+          "key": "B",
+          "text": "They have advanced the concept of self-awareness to a higher level.",
+          "zh": "提升自我意识概念",
+          "reason": "洋葱式分层只是她抛出的思考问题，未被确立成新概念。",
+          "tag": "过度推断",
+          "refs": [
+            17
+          ]
+        },
+        {
+          "key": "C",
+          "text": "They incorporate more perspectives than one.",
+          "zh": "包含多个视角",
+          "reason": "两种解读确实出现，结论强调的是研究留下的问题多于答案。",
+          "tag": "非结论",
+          "refs": [
+            12
+          ]
+        },
+        {
+          "key": "D",
+          "text": "They raise more questions than answers.",
+          "zh": "留下更多疑问",
+          "reason": "more questions than answers 原声直接对应 D。",
+          "tag": "原词复现",
+          "refs": [
+            16
+          ]
+        }
+      ],
+      "promptZh": "讲者如何看待他们的研究结果？",
+      "marks": [
+        {
+          "index": 16,
+          "role": "answer",
+          "option": "D",
+          "quote": "raise more questions than answers",
+          "reason": "直接给出研究结果带来的正面结论。"
+        },
+        {
+          "index": 18,
+          "role": "trap",
+          "option": "A",
+          "quote": "stop looking at responses to the mirror as a decisive test",
+          "reason": "建议放弃决定性测试，而不是确立标准。"
+        },
+        {
+          "index": 17,
+          "role": "trap",
+          "option": "B",
+          "quote": "develops like an onion",
+          "reason": "洋葱是假设性问题，不是已确立的新概念。"
+        },
+        {
+          "index": 12,
+          "role": "trap",
+          "option": "C",
+          "quote": "either that fish are self-aware or that the mirror test",
+          "reason": "两种解读只是分歧，不是研究结果包含多视角。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "最后研究结论在一句直接说明：Results ... raise more questions than answers，原词对应 D。前面虽然出现两种解释，但讲者没有把它们并称为研究结果，也没有说已建立新标准；洋葱式比喻只是提出问题，不能等同于结论。",
+          "refs": [
+            12,
+            16,
+            17,
+            18
+          ]
+        }
+      ],
+      "strategy": "题干问结果的评价。最后讲者用一句话直接总结 raise more questions than answers。不要被前面的两种解释或洋葱比喻带偏，它们不是最终结论。",
+      "pairs": [
+        {
+          "phrase": "raise more questions than answers",
+          "equivalent": "raise more questions than answers",
+          "note": "原词复现。",
+          "index": 16
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "这篇讲座先提出研究发现：一种鱼通过了通常用来证明动物自我识别的镜子测试。讲者解释只有少数动物能在镜中认出自己，并会在看到反光后去除身上标记，这种能力提示较高智力。随后她介绍实验中的鱼也会在镜前蹭擦身体去除标记，且对照实验排除了单纯看见标记的可能。最关键的争议是，这些行为与已通过测试的物种高度相似，但能否据此说鱼有自我意识仍不清楚，作者反而提出镜子测试可能并非金标准，并建议未来用更丰富的理论继续探讨。",
+      "refs": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        15,
+        16,
+        17,
+        18,
+        19
+      ]
+    }
+  ]
+}

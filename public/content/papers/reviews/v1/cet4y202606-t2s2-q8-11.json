@@ -1,0 +1,732 @@
+{
+  "edition": "2026 年 6 月四级 · 第 2 套",
+  "sectionName": "Section B · Conversation 1",
+  "titleEn": "Booking Tickets for Cats Over the Phone",
+  "titleZh": "电话预订音乐剧《猫》门票",
+  "summary": "海伦想订伦敦《猫》音乐剧门票，但网上支付失败，于是致电剧院票房。接线员菲利普提出电话支付并帮她预留两张上层中间座位，因为前排已售罄，且海伦怕高。最后菲利普索要卡号和姓名以完成订票。",
+  "structure": [
+    {
+      "label": "问候与来电缘由",
+      "detail": "女士想订音乐剧票，网上付款失败",
+      "start": 0,
+      "end": 6
+    },
+    {
+      "label": "提供电话订票",
+      "detail": "男士愿意电话收款，女士说明不熟电脑和丈夫出差",
+      "start": 7,
+      "end": 12
+    },
+    {
+      "label": "确认演出和座位",
+      "detail": "核对场次、前排售罄与怕高的座位偏好",
+      "start": 13,
+      "end": 19
+    },
+    {
+      "label": "预留与信息",
+      "detail": "男士预留票并索要卡号和姓名",
+      "start": 20,
+      "end": 21
+    }
+  ],
+  "difficulty": "对话围绕订票和付款展开，涉及剧名 Cats、城市 London、日期 May 28th 等细节。注意区分电脑支付失败与丈夫出差的原因，以及前排售罄和女士怕高导致选择楼上座位。",
+  "id": "cet4y202606-t2s2-q8-11",
+  "groupId": "cet4y202606-t2-p2-q8-15",
+  "section": "t2s2",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/cet4-2026-06-2.json",
+  "title": "Conversation 1 · Questions 8–11",
+  "audio": "cet4y202606/audio/cet4y202606-t2-p2.mp3",
+  "passageAudio": {
+    "start": 0,
+    "end": 173.73
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "start": 2.76,
+      "end": 5.12,
+      "text": "Good afternoon, Theatre Bookings International.",
+      "zh": "下午好，这里是国际剧院订票中心。",
+      "phrase": "Theatre Bookings International",
+      "meaning": "国际剧院订票中心的公司名称",
+      "grammar": "这是接线员自报家门的完整机构名称，可以听出这是一家订票服务公司。",
+      "listening": "先抓 Theatre Bookings，确认对方是剧院订票部门。"
+    },
+    {
+      "index": 1,
+      "start": 5.88,
+      "end": 6.54,
+      "text": "My name's Philip.",
+      "zh": "我是菲利普。",
+      "phrase": "My name's",
+      "meaning": "我的名字是",
+      "grammar": "常用自我介绍缩略形式，'s 是 is 的缩写。听清说话人。",
+      "listening": "听到 My name's 后跟上 Philip，确认接线员的名字。"
+    },
+    {
+      "index": 2,
+      "start": 7.1,
+      "end": 8.18,
+      "text": "How may I help you today?",
+      "zh": "今天有什么可以帮您的吗？",
+      "phrase": "How may I help you",
+      "meaning": "我可以如何帮您",
+      "grammar": "礼貌的服务用语。today 作时间状语。",
+      "listening": "听清这是一句询问来电意图的固定问句。"
+    },
+    {
+      "index": 3,
+      "start": 8.8,
+      "end": 9.82,
+      "text": "Oh, good afternoon.",
+      "zh": "哦，下午好。",
+      "phrase": "good afternoon",
+      "meaning": "下午好",
+      "grammar": "回应问候的简单寒暄。",
+      "listening": "听到 good afternoon 表明女士开始回应。"
+    },
+    {
+      "index": 4,
+      "start": 10.59,
+      "end": 11.66,
+      "text": "My name's Helen.",
+      "zh": "我是海伦。",
+      "phrase": "Helen",
+      "meaning": "海伦（女士的名字）",
+      "grammar": "与第1句结构相同，注意区分来电者和接线员。",
+      "listening": "听清名字 Helen，这是来电者的名字。"
+    },
+    {
+      "index": 5,
+      "start": 11.66,
+      "end": 21.6,
+      "text": "I've been trying to book tickets for the musical Cats in London on the evening of May the 28th, but I can't get the computer to accept my card payment.",
+      "zh": "我一直在尝试预订5月28日晚上在伦敦上演的音乐剧《猫》的票，但是电脑不接受我的银行卡付款。",
+      "phrase": "book tickets for",
+      "meaning": "预订……的票",
+      "grammar": "主句是现在完成进行时 have been trying，表示一直尝试。but 后转折，说明电脑支付失败。",
+      "listening": "先抓住 trying to book tickets，再听 for 后面的音乐剧名和日期。注意 but 引出问题。"
+    },
+    {
+      "index": 6,
+      "start": 21.9,
+      "end": 25.72,
+      "text": "I've tried three times, but it just doesn't want to take it.",
+      "zh": "我已经试了三次，但它就是不肯接受。",
+      "phrase": "three times",
+      "meaning": "三次",
+      "grammar": "I've tried 是现在完成时，强调已尝试多次。it 指电脑系统，take it 指接受支付。",
+      "listening": "听清 three times 和 take it，确认反复失败。"
+    },
+    {
+      "index": 7,
+      "start": 25.72,
+      "end": 27.18,
+      "text": "That's OK, madam.",
+      "zh": "没关系，女士。",
+      "phrase": "That's OK",
+      "meaning": "没关系",
+      "grammar": "表示安慰，不必担心。madam 是对女士的尊称。",
+      "listening": "听到 That's OK 可以预期接线员会提供替代办法。"
+    },
+    {
+      "index": 8,
+      "start": 27.18,
+      "end": 31.66,
+      "text": "I can book it and take the payment over the phone if that's not a problem for you.",
+      "zh": "如果您不介意的话，我可以通过电话帮您订票并收款。",
+      "phrase": "over the phone",
+      "meaning": "通过电话",
+      "grammar": "if 引导条件句。can book 和 take 并列，说明可提供的服务。",
+      "listening": "注意 over the phone 表明付款方式改为电话。"
+    },
+    {
+      "index": 9,
+      "start": 31.66,
+      "end": 32.94,
+      "text": "That would be wonderful.",
+      "zh": "那太好了。",
+      "phrase": "would be wonderful",
+      "meaning": "太好了",
+      "grammar": "would 表示委婉接受。",
+      "listening": "听到 wonderful 可判断女士同意电话操作。"
+    },
+    {
+      "index": 10,
+      "start": 33.14,
+      "end": 35.04,
+      "text": "I'm not very good with computers.",
+      "zh": "我不太擅长用电脑。",
+      "phrase": "not very good with",
+      "meaning": "不太擅长",
+      "grammar": "be good with 表示擅长使用某物。否定说明不熟练。",
+      "listening": "听清 computers，确认她解释为什么网上失败。"
+    },
+    {
+      "index": 11,
+      "start": 35.04,
+      "end": 45.3,
+      "text": "My husband usually does all of these things, but he is in Italy on a business trip until next Thursday, and I know how quickly these things can sell out.",
+      "zh": "我丈夫通常做所有这些事，但他去意大利出差了，要到下周四才回来，而且我知道这些票卖得有多快。",
+      "phrase": "on a business trip",
+      "meaning": "出差",
+      "grammar": "but 前后转折：平时丈夫处理这些事，但现在他不在。until next Thursday 表示出差持续到下周四。",
+      "listening": "先听 usually 了解平日分工，再抓 but 后的目前状况，最后听 sell out 对应抢票焦虑。"
+    },
+    {
+      "index": 12,
+      "start": 45.56,
+      "end": 46.92,
+      "text": "They do indeed, madam.",
+      "zh": "确实卖得很快，女士。",
+      "phrase": "do indeed",
+      "meaning": "确实如此",
+      "grammar": "do 强调肯定上文。indeed 加强同意。",
+      "listening": "听到 indeed 可确认接线员同意票很抢手。"
+    },
+    {
+      "index": 13,
+      "start": 47.72,
+      "end": 54.8,
+      "text": "Firstly, can you confirm that it's the performance of Cats on May the 28th at the Lion Theatre in London at 7:30 pm?",
+      "zh": "首先，您能确认这是5月28日晚上7点30分在伦敦狮子剧院上演的《猫》吗？",
+      "phrase": "confirm that",
+      "meaning": "确认",
+      "grammar": "Firstly 引出核对的第一步。that 引导宾语从句，包含剧名、日期、剧院、时间多个细节。",
+      "listening": "听到 performance of Cats 时要关注后面并列的时间地点，避免遗漏日期或剧院。"
+    },
+    {
+      "index": 14,
+      "start": 56.0,
+      "end": 61.24,
+      "text": "Yes, that's the one, and I will need two tickets please, not too close to the front.",
+      "zh": "是的，就是那场。我需要两张票，不要太靠前。",
+      "phrase": "not too close to the front",
+      "meaning": "不要太靠前",
+      "grammar": "that's the one 指前面确认的场次。not too close 表达座位偏好。",
+      "listening": "听到 two tickets 后留意 not too close 这个否定偏好。"
+    },
+    {
+      "index": 15,
+      "start": 61.24,
+      "end": 65.6,
+      "text": "Actually, all the tickets at the front are already sold out anyway.",
+      "zh": "实际上，前排的所有票都已经卖完了。",
+      "phrase": "sold out",
+      "meaning": "售罄",
+      "grammar": "all the tickets at the front 作主语，are sold out 表示已售完，anyway 表示无论如何。",
+      "listening": "注意 sold out 表示无票，别和前面的折扣等词混淆。"
+    },
+    {
+      "index": 16,
+      "start": 65.98,
+      "end": 68.88,
+      "text": "But I can offer you two upstairs near the middle.",
+      "zh": "但我可以为您提供两张楼上靠近中间的票。",
+      "phrase": "upstairs near the middle",
+      "meaning": "楼上靠中间的位置",
+      "grammar": "But 表示转折，提供另一选择。upstairs 与前面 front 形成对比。",
+      "listening": "听到 upstairs 和 near the middle 时记录替代座位的位置。"
+    },
+    {
+      "index": 17,
+      "start": 69.66,
+      "end": 71.8,
+      "text": "I assume that you don't want to be too high up.",
+      "zh": "我想您不愿意坐得太高吧。",
+      "phrase": "too high up",
+      "meaning": "太高",
+      "grammar": "I assume 表示推测，that 引导宾语从句，don't want 表明不愿。",
+      "listening": "听清 too high up，为后续女士怕高埋下伏笔。"
+    },
+    {
+      "index": 18,
+      "start": 72.2,
+      "end": 73.22,
+      "text": "Oh, my goodness, no.",
+      "zh": "哦，天哪，不行。",
+      "phrase": "my goodness",
+      "meaning": "天哪",
+      "grammar": "感叹词表示强烈否定。no 直接拒绝高座位。",
+      "listening": "听到 my goodness 和 no 可判断女士非常排斥高处。"
+    },
+    {
+      "index": 19,
+      "start": 73.64,
+      "end": 78.44,
+      "text": "I'm scared of heights, and you can never see anything if you are too high up anyway.",
+      "zh": "我恐高，而且坐得太高也什么都看不见。",
+      "phrase": "scared of heights",
+      "meaning": "恐高",
+      "grammar": "主句 I'm scared of heights 说明害怕高处。and 后补充理由，if 引导条件。",
+      "listening": "先直接听 scared of heights，再听 too high up 指同一问题。"
+    },
+    {
+      "index": 20,
+      "start": 78.92,
+      "end": 80.14,
+      "text": "No problem, madam.",
+      "zh": "没问题，女士。",
+      "phrase": "No problem",
+      "meaning": "没问题",
+      "grammar": "表示同意或安抚。",
+      "listening": "听到 No problem 表示接线员会按女士偏好安排。"
+    },
+    {
+      "index": 21,
+      "start": 80.68,
+      "end": 88.32,
+      "text": "I'll reserve those for you now, and all we need after that is the details of your card number and your full name, and then we are done.",
+      "zh": "我现在就为您预留这些票，之后我们还需要您的卡号和全名，然后就可以了。",
+      "phrase": "reserve those for you",
+      "meaning": "为您预留那些票",
+      "grammar": "and 连接三个步骤：预留、提供卡号和全名、完成。all we need after that 是一个主语从句。",
+      "listening": "先听 reserve 和 after that，逐步抓取规定要提供的信息。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 8,
+      "prompt": "Why does the woman call the man?",
+      "answer": "A",
+      "listen": "把来电要办的事和为什么改打电话分开，尤其听清 Cats 指什么。",
+      "evidence": [
+        5
+      ],
+      "clip": [
+        10.52,
+        21.7
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "To book tickets for a musical.",
+          "zh": "预订音乐剧的票。",
+          "reason": "女士想在伦敦看音乐剧 Cats，要订票。网上刷卡失败，所以改为电话办理。",
+          "tag": "原文概括",
+          "refs": [
+            5
+          ]
+        },
+        {
+          "key": "B",
+          "text": "To enquire about the price of cats.",
+          "zh": "询问猫的价格。",
+          "reason": "Cats 是音乐剧名称；谈话商量的是演出门票。",
+          "tag": "混淆专名",
+          "refs": [
+            5
+          ]
+        },
+        {
+          "key": "C",
+          "text": "To pay for her afternoon flight to London.",
+          "zh": "支付她下午飞往伦敦的航班费用。",
+          "reason": "London 是剧院所在地，刷卡用来买演出票；对话没有提她要搭班机。",
+          "tag": "无中生有",
+          "refs": [
+            5
+          ]
+        },
+        {
+          "key": "D",
+          "text": "To have her personal computer repaired.",
+          "zh": "维修她的个人电脑。",
+          "reason": "电脑没收下卡付款是拨电话的缘由。男士接下来帮她订票并收款。",
+          "tag": "原因混淆",
+          "refs": [
+            5,
+            6
+          ]
+        }
+      ],
+      "promptZh": "女士为什么打电话给男士？",
+      "marks": [
+        {
+          "index": 5,
+          "role": "answer",
+          "option": "A",
+          "quote": "trying to book tickets",
+          "reason": "对应来电目的：订票。"
+        },
+        {
+          "index": 5,
+          "role": "trap",
+          "option": "B",
+          "quote": "Cats",
+          "reason": "剧名大写，不是动物猫。"
+        },
+        {
+          "index": 5,
+          "role": "trap",
+          "option": "C",
+          "quote": "London",
+          "reason": "地点指剧院所在城市，不是航班目的地。"
+        },
+        {
+          "index": 5,
+          "role": "trap",
+          "option": "D",
+          "quote": "can't get the computer",
+          "reason": "电脑支付失败，非维修问题。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问女士为何来电。答案在女士首次说明来意的长句中：先听到 trying to book tickets，跟上 for the musical Cats，就可确定她是要订音乐剧票。不要一听到 Cats 就想到动物或价格，也不要被 computer 带偏；电脑只是网上付款失败的原因，不是来电要找修理工。后面接线员提出电话订票，也印证她是为买票而来。",
+          "refs": [
+            5,
+            8
+          ]
+        }
+      ],
+      "strategy": "题干问女士来电目的。听首轮女士说明时，先抓 trying to book tickets，再确认宾语是 musical Cats。注意区分她遇到的技术障碍和真正想办的事。",
+      "pairs": [
+        {
+          "index": 5,
+          "phrase": "trying to book tickets",
+          "equivalent": "To book tickets",
+          "note": "保留订票核心动作。"
+        },
+        {
+          "index": 5,
+          "phrase": "musical Cats",
+          "equivalent": "a musical",
+          "note": "专名概括为音乐剧。"
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "prompt": "What do we learn about the woman's husband?",
+      "answer": "D",
+      "listen": "女士讲到丈夫平时帮她做什么，留心 but 后才交代他目前在哪里。",
+      "evidence": [
+        11
+      ],
+      "clip": [
+        33.07,
+        45.4
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "He frequents the Lion Theatre.",
+          "zh": "他经常去狮子剧院。",
+          "reason": "Lion Theatre 是男士用来确认的演出地点，女士没有说丈夫常去这家剧院。",
+          "tag": "无中生有",
+          "refs": [
+            13
+          ]
+        },
+        {
+          "key": "B",
+          "text": "He knows how to sell things well.",
+          "zh": "他知道如何很好地销售东西。",
+          "reason": "票会很快卖完是女士担心等不到丈夫回来，与丈夫卖东西的能力无关。",
+          "tag": "望文生义",
+          "refs": [
+            11
+          ]
+        },
+        {
+          "key": "C",
+          "text": "He is a computer science expert.",
+          "zh": "他是计算机科学专家。",
+          "reason": "丈夫平时会帮她做这类网上操作，这只说明他经常代办购票等事。",
+          "tag": "过度推断",
+          "refs": [
+            11
+          ]
+        },
+        {
+          "key": "D",
+          "text": "He is away on a business trip.",
+          "zh": "他出差了。",
+          "reason": "女士说丈夫去意大利出差，要到下周四才结束这次行程。定位在 business 和 trip 连起来的地方。",
+          "tag": "原词复现",
+          "refs": [
+            11
+          ]
+        }
+      ],
+      "promptZh": "关于女士的丈夫，我们了解到什么？",
+      "marks": [
+        {
+          "index": 11,
+          "role": "answer",
+          "option": "D",
+          "quote": "on a business trip",
+          "reason": "直接对应选项 D 的出差。"
+        },
+        {
+          "index": 13,
+          "role": "trap",
+          "option": "A",
+          "quote": "Lion Theatre",
+          "reason": "剧院名称，与丈夫是否常去无关。"
+        },
+        {
+          "index": 11,
+          "role": "trap",
+          "option": "B",
+          "quote": "sell out",
+          "reason": "票卖光，与丈夫销售能力无关。"
+        },
+        {
+          "index": 11,
+          "role": "trap",
+          "option": "C",
+          "quote": "My husband usually does all of these things",
+          "reason": "代办事务，不等于电脑专家。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问关于女士丈夫的信息。答案在第11句：女士先说他 usually does all of these things，帮家里处理这类网上事务，但紧接着 but 后才是重点，he is in Italy on a business trip until next Thursday。听到 on a business trip 就能对应 D 的出差。不要被前面的 computers 干扰，以为他是电脑专家；那只是平时代办。sell out 指票卖得快，也不是他会销售。",
+          "refs": [
+            10,
+            11
+          ]
+        }
+      ],
+      "strategy": "题干锁定 husband。听女士解释自己为何亲自打电话时，先听到 usually 表明丈夫常做这些事，但 but 之后才交代现状。重点抓 on a business trip 和 until next Thursday。",
+      "pairs": [
+        {
+          "index": 11,
+          "phrase": "My husband",
+          "equivalent": "the woman's husband",
+          "note": "指同一个人。"
+        },
+        {
+          "index": 11,
+          "phrase": "he is in Italy on a business trip",
+          "equivalent": "He is away on a business trip",
+          "note": "出差状态对应选项。"
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "prompt": "What does the man say about the tickets at the front?",
+      "answer": "C",
+      "listen": "题目指定前排票，只听它还有没有，别跟后面推荐的楼上座位混在一起。",
+      "evidence": [
+        15
+      ],
+      "clip": [
+        55.93,
+        65.7
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "They are sold at a discount.",
+          "zh": "这些票打折出售。",
+          "reason": "售罄表达里出现 sold，但整段没有谈打折。",
+          "tag": "望文生义",
+          "refs": [
+            15
+          ]
+        },
+        {
+          "key": "B",
+          "text": "They are in low demand.",
+          "zh": "这些票需求量很低。",
+          "reason": "前排票已全部卖完，原话没有评价这种座位需求低。",
+          "tag": "原文未提",
+          "refs": [
+            15
+          ]
+        },
+        {
+          "key": "C",
+          "text": "They are no longer available.",
+          "zh": "这些票已经没有了。",
+          "reason": "out 跟在 sold 后构成售罄，说明前排已经没有余票。男士随后才推荐楼上的座位。",
+          "tag": "同义替换",
+          "refs": [
+            15
+          ]
+        },
+        {
+          "key": "D",
+          "text": "They are not too expensive.",
+          "zh": "这些票并不太贵。",
+          "reason": "男士在核对票的库存和座位，没有报价。",
+          "tag": "原文未提",
+          "refs": [
+            15
+          ]
+        }
+      ],
+      "promptZh": "关于前排的票，男士说了什么？",
+      "marks": [
+        {
+          "index": 15,
+          "role": "answer",
+          "option": "C",
+          "quote": "already sold out",
+          "reason": "售罄对应 no longer available。"
+        },
+        {
+          "index": 15,
+          "role": "trap",
+          "option": "B",
+          "quote": "tickets at the front",
+          "reason": "讨论对象是前排票，售罄不表示需求低。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干只问前排票。注意听到 Actually 后，男士说 all the tickets at the front are already sold out anyway。sold out 就是售罄，等于 C 的 no longer available，所以前排已经没票。不要听到 sold 就联想打折，A 的 discount 原文没有；男士随后说 but I can offer you two upstairs near the middle，那是推荐别的座位，可能让人误以为前排还有其他票，但那是楼上票。",
+          "refs": [
+            15,
+            16
+          ]
+        }
+      ],
+      "strategy": "题干限定前排票和男士说的话。听到 tickets at the front 后紧跟 already sold out，直接锁定售罄。后面的 upstairs 是替代座位，与题干对象不同。",
+      "pairs": [
+        {
+          "index": 15,
+          "phrase": "tickets at the front",
+          "equivalent": "the tickets at the front",
+          "note": "题干中的前排票。"
+        },
+        {
+          "index": 15,
+          "phrase": "already sold out",
+          "equivalent": "no longer available",
+          "note": "售罄等于没有余票。"
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "prompt": "What does the woman say she is scared of?",
+      "answer": "A",
+      "listen": "把女士表达害怕时提到的事物和前一句的座位高度连起来。",
+      "evidence": [
+        19
+      ],
+      "clip": [
+        72.13,
+        78.54
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Heights.",
+          "zh": "高处。",
+          "reason": "男士问会不会坐得太高，女士立即说自己怕高，接着提到太高也看不清。",
+          "tag": "原词复现",
+          "refs": [
+            19
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Circus.",
+          "zh": "马戏团。",
+          "reason": "他们谈的是剧院音乐剧，女士没有提到马戏表演。",
+          "tag": "无中生有",
+          "refs": []
+        },
+        {
+          "key": "C",
+          "text": "Wild animals.",
+          "zh": "野生动物。",
+          "reason": "不要把剧名 Cats 当作她害怕的动物，她担心的是坐得太高。",
+          "tag": "混淆专名",
+          "refs": [
+            5,
+            19
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Dark nights.",
+          "zh": "漆黑的夜晚。",
+          "reason": "演出安排在晚上是订票背景，女士表露的担忧与座位高度有关。",
+          "tag": "时间干扰",
+          "refs": [
+            5
+          ]
+        }
+      ],
+      "promptZh": "女士说她害怕什么？",
+      "marks": [
+        {
+          "index": 19,
+          "role": "answer",
+          "option": "A",
+          "quote": "scared of heights",
+          "reason": "直接对应 Heights。"
+        },
+        {
+          "index": 5,
+          "role": "trap",
+          "option": "C",
+          "quote": "Cats",
+          "reason": "音乐剧名，不是野生动物。"
+        },
+        {
+          "index": 5,
+          "role": "trap",
+          "option": "D",
+          "quote": "evening of May the 28th",
+          "reason": "演出时间，与害怕无关。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问女士害怕什么。答案在第19句：先听到 I'm scared of heights，heights 就是高处，直接对应 A。前面第17句男士问 too high up，第18句她强烈否定，这里才给出原因。不要被剧名 Cats 带偏，以为是野生动物；她怕的是坐得太高，和晚上演出也无关。",
+          "refs": [
+            17,
+            18,
+            19
+          ]
+        }
+      ],
+      "strategy": "题干锁定女士的害怕对象。前面男士提到 too high up 时，女士立即否定并解释原因，重点听 scared of 后的名词 heights。",
+      "pairs": [
+        {
+          "index": 19,
+          "phrase": "scared of heights",
+          "equivalent": "Heights",
+          "note": "害怕对象对应选项。"
+        },
+        {
+          "index": 19,
+          "phrase": "too high up",
+          "equivalent": "Heights",
+          "note": "同样指高处。"
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "这是女士海伦给剧院订票中心打电话的一段对话。她原本想在网上订5月28日伦敦《猫》音乐剧的票，但电脑一直不接受信用卡付款。接线员菲利普提出可以通过电话帮订并收款。海伦解释自己不熟电脑，丈夫出差下周四才回来，而票卖得快。接着菲利普确认演出信息，海伦要两张不要太靠前的票。菲利普说前排已售罄，只能提供楼上靠中间的座位；海伦怕高，立即拒绝。最后菲利普为她预留，并索要卡号和姓名完成订票。",
+      "refs": [
+        5,
+        8,
+        11,
+        13,
+        14,
+        15,
+        16,
+        17,
+        19,
+        21
+      ]
+    }
+  ]
+}

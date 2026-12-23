@@ -1,0 +1,693 @@
+{
+  "edition": "2025 年 12 月四级 · 第 2 套",
+  "sectionName": "Section C · Passage 3",
+  "titleEn": "Where You Sit Matters",
+  "titleZh": "教室座位的重要性",
+  "summary": "讲者以开学选座引入，说明座位会影响学习能力、教师看法和成绩。研究显示坐在教室前中部和中间的学生表现优于后排学生，原因包括视线更清楚、更专注、听得更好，并且与教师有更多联系。但坐前排也可能更容易被点名，给未准备或害羞的学生带来压力。",
+  "structure": [
+    {
+      "label": "引出问题",
+      "detail": "开学选座与座位的重要性",
+      "start": 34,
+      "end": 38
+    },
+    {
+      "label": "研究发现",
+      "detail": "座位影响学习、成绩及位置比较",
+      "start": 39,
+      "end": 45
+    },
+    {
+      "label": "原因与师生联系",
+      "detail": "视线、专注、听力和互动带来的联系",
+      "start": 46,
+      "end": 49
+    },
+    {
+      "label": "前排潜在压力",
+      "detail": "容易被点名，对害羞学生造成压力",
+      "start": 50,
+      "end": 51
+    }
+  ],
+  "difficulty": "本篇比较结构较多，容易把前排、中部和后排的关系弄混，例如把 outscored 理解成全班最高。还要区分研究结果与推测原因，以及听到 called on 后是关注老师行为还是学生感受。听时要抓住比较对象和结尾 So 引出的结论。",
+  "id": "cet4y202512-t2s3-q22-25",
+  "groupId": "cet4y202512-t2-p3-q16-25",
+  "section": "t2s3",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/cet4-2025-12-2.json",
+  "title": "Passage 3 · Questions 22–25",
+  "audio": "cet4y202512/audio/cet4y202512-t2-p3.mp3",
+  "passageAudio": {
+    "start": 350.41,
+    "end": 534.73
+  },
+  "sentences": [
+    {
+      "index": 34,
+      "start": 352.47,
+      "end": 356.77,
+      "text": "It's the first day of school, and your teacher tells you to find a seat in the classroom.",
+      "zh": "开学第一天，老师让你在教室里找个座位。",
+      "phrase": "find a seat",
+      "meaning": "找个座位",
+      "grammar": "句子由 and 连接两个并列分句，前一个说明时间背景，后一个说明老师的指令。tells you to find 是“让你找”的复合结构。",
+      "listening": "先抓住 first day of school，然后留意 find a seat，确认话题是关于座位。"
+    },
+    {
+      "index": 35,
+      "start": 357.41,
+      "end": 358.05,
+      "text": "Where do you sit?",
+      "zh": "你坐在哪里？",
+      "phrase": "Where do you sit",
+      "meaning": "你坐在哪里",
+      "grammar": "特殊疑问句，疑问词 Where 位于句首，助动词 do 帮助构成疑问句。",
+      "listening": "听清这个问句后，准备听下一句是否给肯定或否定回答。"
+    },
+    {
+      "index": 36,
+      "start": 358.79,
+      "end": 359.33,
+      "text": "Does it matter?",
+      "zh": "这要紧吗？",
+      "phrase": "Does it matter",
+      "meaning": "这重要吗",
+      "grammar": "it 指代上一句提到的座位选择。一般疑问句用 Does 开头。",
+      "listening": "听完这个问句，注意下一句是 Yes 还是 No。"
+    },
+    {
+      "index": 37,
+      "start": 360.01,
+      "end": 360.21,
+      "text": "Yes.",
+      "zh": "是的。",
+      "phrase": "Yes",
+      "meaning": "表示肯定",
+      "grammar": "独立肯定回答，承接上一句 Does it matter。",
+      "listening": "听到 Yes 时，确认说话者认为座位是重要的。"
+    },
+    {
+      "index": 38,
+      "start": 360.69,
+      "end": 365.39,
+      "text": "It does matter where you sit in your classroom, so choose and choose carefully.",
+      "zh": "坐在教室哪里确实重要，所以要选，而且要仔细选。",
+      "phrase": "choose carefully",
+      "meaning": "小心选择",
+      "grammar": "It does matter 中 does 加强语气。so 引出结果，choose and choose carefully 强调要谨慎选择。",
+      "listening": "抓住 choose carefully，并准备听后面说明为什么选座位重要。"
+    },
+    {
+      "index": 39,
+      "start": 366.35,
+      "end": 373.13,
+      "text": "Studies report that where you sit in the classroom can impact your ability to learn and the way your teacher perceives you.",
+      "zh": "研究报告显示，你坐在教室的哪个位置会影响你的学习能力以及老师对你的看法。",
+      "phrase": "impact your ability to learn",
+      "meaning": "影响你的学习能力",
+      "grammar": "that 引导宾语从句，主语是 where you sit in the classroom。can impact 后接两个并列宾语：your ability to learn 和 the way your teacher perceives you。",
+      "listening": "先听清 impact 后面的两个对象：ability to learn 和 teacher perceives you。"
+    },
+    {
+      "index": 40,
+      "start": 373.67,
+      "end": 374.35,
+      "text": "Guess what else?",
+      "zh": "猜猜还有什么？",
+      "phrase": "Guess what else",
+      "meaning": "猜猜还有什么",
+      "grammar": "祈使句，Guess 后接宾语从句 what else，表示还有另外的影响因素。",
+      "listening": "听到 Guess what else 时，准备接收额外的影响，尤其注意后面可能出现的名词。"
+    },
+    {
+      "index": 41,
+      "start": 374.83,
+      "end": 375.31,
+      "text": "Your grade.",
+      "zh": "你的成绩。",
+      "phrase": "Your grade",
+      "meaning": "你的成绩",
+      "grammar": "名词短语，承接上一句的 what else，作为省略回答。",
+      "listening": "听到 grade 后，知道座位还会影响成绩，继续听研究给出的具体说明。"
+    },
+    {
+      "index": 42,
+      "start": 378.27,
+      "end": 378.57,
+      "text": "Then what is the best seat in the classroom?",
+      "zh": "那么教室里最好的座位是什么呢？",
+      "phrase": "the best seat",
+      "meaning": "最好的座位",
+      "grammar": "特殊疑问句，询问最佳座位。what is 用于一般现在时的构成。",
+      "listening": "抓住 the best seat，准备听研究给出的具体位置。"
+    },
+    {
+      "index": 43,
+      "start": 379.17,
+      "end": 390.33,
+      "text": "In one study, students who sat in the front and center of the classroom received a higher grade average and scored higher on tests than those sitting towards the back of the classroom.",
+      "zh": "一项研究发现，坐在教室前排和中间位置的学生，平均成绩更高，考试得分也比坐在教室靠后位置的学生高。",
+      "phrase": "received a higher grade average",
+      "meaning": "获得了更高的平均成绩",
+      "grammar": "who sat in the front and center of the classroom 修饰 students。received 和 scored 是并列谓语，than 引导比较状语。",
+      "listening": "先抓住 front and center 和 back 两个位置，再跟上 higher grade average 和 scored higher，注意比较方向。"
+    },
+    {
+      "index": 44,
+      "start": 391.23,
+      "end": 391.71,
+      "text": "Get this.",
+      "zh": "听好了。",
+      "phrase": "Get this",
+      "meaning": "注意听这个",
+      "grammar": "口语祈使句，用来引起注意，表示接下来有重要信息。",
+      "listening": "听到 Get this 时，准备听补充发现，不要漏掉接下来的研究结果。"
+    },
+    {
+      "index": 45,
+      "start": 392.59,
+      "end": 397.57,
+      "text": "Students sitting in the middle of the classroom also outscored students sitting behind them.",
+      "zh": "坐在教室中部的学生也比坐在他们后面的学生得分高。",
+      "phrase": "outscored",
+      "meaning": "得分超过",
+      "grammar": "also 表示补充。主语是 students sitting in the middle of the classroom，谓语 outscored 后接 students sitting behind them，说明中部与后方的比较。",
+      "listening": "抓住 outscored 前后的两个比较对象，分清前面是中部，后面是后排。"
+    },
+    {
+      "index": 46,
+      "start": 398.37,
+      "end": 404.95,
+      "text": "This study gathered that students had a clearer vision of the blackboard and were able to focus more attention on the instructor.",
+      "zh": "这项研究收集到的信息显示，这些学生看黑板更清楚，而且能把更多注意力放在老师身上。",
+      "phrase": "focus more attention on",
+      "meaning": "将更多注意力集中在……上",
+      "grammar": "that 引导宾语从句，students 作主语，had 和 were able to focus 作并列谓语。a clearer vision 和 more attention 是比较级表达。",
+      "listening": "先抓住 clearer vision 和 focus more attention，确认说的是坐在前面的学生的两个优势。"
+    },
+    {
+      "index": 47,
+      "start": 405.85,
+      "end": 409.99,
+      "text": "By sitting front and center, students were able to hear better too.",
+      "zh": "坐在前排和中间位置的学生听得也更清楚。",
+      "phrase": "hear better",
+      "meaning": "听得更清楚",
+      "grammar": "By sitting front and center 为方式状语，students 作主语，were able to hear better too 中 too 表示又多一个好处。",
+      "listening": "听到 front and center 和 hear better，把这一听觉优势和前面的视觉优势联系起来。"
+    },
+    {
+      "index": 48,
+      "start": 410.75,
+      "end": 415.67,
+      "text": "The instructors said that they also formed a better connection with the students who sat in front.",
+      "zh": "老师们说，他们和坐在前面的学生也建立了更好的联系。",
+      "phrase": "formed a better connection",
+      "meaning": "建立了更好的联系",
+      "grammar": "that 引导宾语从句，they 指代 the instructors。formed 是谓语，with the students who sat in front 说明联系的对象。",
+      "listening": "听清 they 指老师，还要注意联系的对象是坐在前面的学生。"
+    },
+    {
+      "index": 49,
+      "start": 417.25,
+      "end": 422.77,
+      "text": "Perhaps the connection is made because of eye contact and visibility and more interaction.",
+      "zh": "这种联系的形成，也许是因为目光接触、彼此更容易看见和互动增多。",
+      "phrase": "because of eye contact",
+      "meaning": "因为目光接触",
+      "grammar": "Perhaps 表示推测。the connection is made 是被动语态，because of 后跟三个并列名词短语。",
+      "listening": "听到 because of 后，抓住三个并列因素：eye contact、visibility 和 more interaction。"
+    },
+    {
+      "index": 50,
+      "start": 423.75,
+      "end": 431.27,
+      "text": "But when you sit in the front row, you may be called on more by your teacher, mainly due to the fact that you are easier to see.",
+      "zh": "但是，当你坐在前排时，老师点你名字的可能会更多，主要是因为你更容易被看到。",
+      "phrase": "be called on",
+      "meaning": "被点名",
+      "grammar": "when 引导条件状语从句，主句中 may be called on 是情态被动结构，mainly due to 引出原因。",
+      "listening": "听到 But 后注意转折，抓住 called on more 和原因是 easier to see。"
+    },
+    {
+      "index": 51,
+      "start": 431.99,
+      "end": 439.91,
+      "text": "So for students who are not prepared and for those who are extremely shy, the attention could cause some unwanted stress.",
+      "zh": "所以，对那些没有准备的学生和特别害羞的学生来说，这种关注可能会带来一些本不想承受的压力。",
+      "phrase": "unwanted stress",
+      "meaning": "不必要的压力",
+      "grammar": "So 承接前句，for 引出两类学生，主语 attention 指代前句提到的被点名关注，could cause 表示可能造成。",
+      "listening": "抓住 students who are not prepared 和 those who are extremely shy，再确认 attention cause 的是 unwanted stress。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 22,
+      "prompt": "What is of great importance to students according to the speaker?",
+      "answer": "D",
+      "listen": "开头连续设问后，听讲者让学生仔细作哪项选择。",
+      "evidence": [
+        39
+      ],
+      "clip": [
+        359.94,
+        373.23
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "The ability to learn.",
+          "zh": "学习能力。",
+          "tag": "影响结果",
+          "reason": "原文说座位位置会影响学习能力，但题干问的是重要的事情本身，而不是它带来的影响之一。",
+          "refs": [
+            39
+          ]
+        },
+        {
+          "key": "B",
+          "text": "The first day of school.",
+          "zh": "开学第一天。",
+          "tag": "场景混淆",
+          "reason": "开学第一天只是引出选座话题的场景，说话者并未说它对重要。",
+          "refs": [
+            34
+          ]
+        },
+        {
+          "key": "C",
+          "text": "How teachers perceive them.",
+          "zh": "教师如何看待他们。",
+          "tag": "影响结果",
+          "reason": "教师看法也是座位选择可能带来的影响，不能回答题干所问的重要事情。",
+          "refs": [
+            39
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Where they sit in the classroom.",
+          "zh": "他们在教室里坐在哪里。",
+          "tag": "原文概括",
+          "reason": "说话者先让学生仔细选座，并说坐哪里确实重要，后面研究进一步说明座位位置的重要性，因此强调的就是坐在哪里。",
+          "refs": [
+            39
+          ]
+        }
+      ],
+      "promptZh": "根据讲者，什么对学生来说非常重要？",
+      "marks": [
+        {
+          "index": 34,
+          "role": "trap",
+          "option": "B",
+          "quote": "first day of school",
+          "reason": "这是引入话题的时间背景，不是重要的事情本身。"
+        },
+        {
+          "index": 39,
+          "role": "answer",
+          "option": "D",
+          "quote": "where you sit in the classroom",
+          "reason": "明确指出座位位置是影响学习和老师看法的因素。"
+        },
+        {
+          "index": 39,
+          "role": "trap",
+          "option": "A",
+          "quote": "ability to learn",
+          "reason": "这是座位位置带来的结果之一，不是重要的事情本身。"
+        },
+        {
+          "index": 39,
+          "role": "trap",
+          "option": "C",
+          "quote": "the way your teacher perceives you",
+          "reason": "同样属于影响结果，不能回答题干所问的重要事情。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问什么对学生很重要。开头连续出现选座问题和“这要紧吗”，听到 Yes 之后，说话者又强调要仔细选择。接着听到 Studies report that where you sit in the classroom...，这里 where you sit in the classroom 就是核心内容，后面的 ability to learn 和 teacher perceives you 只是说明座位重要的两个理由。因此不要被这两个细节带偏，答案选 D。",
+          "refs": [
+            34,
+            38,
+            39
+          ]
+        }
+      ],
+      "strategy": "题干问的是重要的事情本身，而不是它的影响。先用开头连续提问和 Yes 确定说话者强调选择，再用 where you sit 抓住核心。能力学习和教师看法只是后果，不能作为答案。",
+      "pairs": [
+        {
+          "index": 39,
+          "phrase": "where you sit in the classroom",
+          "equivalent": "Where they sit in the classroom",
+          "note": "原文第二人称 you 转为选项中的 they，指代学生。"
+        }
+      ]
+    },
+    {
+      "number": 23,
+      "prompt": "What did one study find about students seated in the middle of the classroom?",
+      "answer": "D",
+      "listen": "听两个位置比较时记全双方，尤其留意高于后排和全班最高的差别。",
+      "evidence": [
+        45
+      ],
+      "clip": [
+        379.1,
+        397.67
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "They often received close attention from the instructors.",
+          "zh": "他们经常受到教师的密切关注。",
+          "tag": "主客体颠倒",
+          "reason": "原文说学生能将更多注意力放在教师身上，而不是教师密切关注学生。关注方向相反。",
+          "refs": [
+            46
+          ]
+        },
+        {
+          "key": "B",
+          "text": "They obtained the highest grade average in their class.",
+          "zh": "他们获得了班级中最高的平均成绩。",
+          "tag": "过度推断",
+          "reason": "原文只说他们比后排学生得分高，没有说他们取得全班最高平均成绩。",
+          "refs": [
+            43,
+            45
+          ]
+        },
+        {
+          "key": "C",
+          "text": "They actually wanted a clear vision of the blackboard.",
+          "zh": "他们实际上想要清楚地看到黑板。",
+          "tag": "动词偷换",
+          "reason": "原文只说他们看黑板更清楚，并不涉及他们是否想要看清黑板。",
+          "refs": [
+            46
+          ]
+        },
+        {
+          "key": "D",
+          "text": "They scored higher than students sitting behind them.",
+          "zh": "他们的分数高于坐在他们后面的学生。",
+          "tag": "同义改写",
+          "reason": "outscored 就是得分超过，比较对象是 behind them，与选项完全一致。",
+          "refs": [
+            45
+          ]
+        }
+      ],
+      "promptZh": "关于坐在教室中部的学生，一项研究发现了什么？",
+      "marks": [
+        {
+          "index": 45,
+          "role": "answer",
+          "option": "D",
+          "quote": "outscored",
+          "reason": "outscored 对应选项的 scored higher than。"
+        },
+        {
+          "index": 45,
+          "role": "answer",
+          "option": "D",
+          "quote": "students sitting behind them",
+          "reason": "明确指出比较对象是坐在后面的学生。"
+        },
+        {
+          "index": 43,
+          "role": "trap",
+          "option": "B",
+          "quote": "higher grade average",
+          "reason": "这是前排和中部的平均成绩，但没有说最高，不能推出 B。"
+        },
+        {
+          "index": 46,
+          "role": "trap",
+          "option": "A",
+          "quote": "focus more attention on the instructor",
+          "reason": "这是学生专注老师，不是老师关注学生，主体方向反了。"
+        },
+        {
+          "index": 46,
+          "role": "trap",
+          "option": "C",
+          "quote": "clearer vision",
+          "reason": "原文是结果，不涉及学生想要看清黑板的动机。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问一项研究关于教室中部学生有什么发现。先听到 In one study，但那句说的是 front and center 的学生成绩更高。接着 Get this 引出补充，听到 Students sitting in the middle of the classroom also outscored students sitting behind them，注意 also 表示在前文基础上增加一个比较结果。关键动词是 outscored，意思是得分超过，比较双方是中部学生和他们后面的学生。因此 D 正确。听到 higher grade average 时不要误选 B，那只是在和后排比，并不是全班最高。",
+          "refs": [
+            43,
+            45
+          ]
+        }
+      ],
+      "strategy": "题干限定 one study 和 middle of the classroom。听到 outscored 时确定是成绩比较，重点确认比较双方：是中部学生超过后方学生，而不是超过所有人或全班最高。选项 A 和 C 谈的是注意或动机，不是本研究的发现。",
+      "pairs": [
+        {
+          "index": 45,
+          "phrase": "outscored",
+          "equivalent": "scored higher than",
+          "note": "同义改写，outscored 意为得分超过。"
+        },
+        {
+          "index": 45,
+          "phrase": "students sitting behind them",
+          "equivalent": "students sitting behind them",
+          "note": "比较对象原词对应。"
+        }
+      ]
+    },
+    {
+      "number": 24,
+      "prompt": "What can eye contact, visibility and more interaction probably bring about?",
+      "answer": "B",
+      "listen": "目光接触、容易看见彼此和互动增多这三点，共同解释了什么结果？",
+      "evidence": [
+        49
+      ],
+      "clip": [
+        405.78,
+        422.87
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "A higher grade average among all students of a class.",
+          "zh": "一个班级所有学生的平均成绩更高。",
+          "tag": "范围扩大",
+          "reason": "原文这里讨论的是老师与学生之间的联系，并未说全班平均成绩因此提高。",
+          "refs": [
+            43
+          ]
+        },
+        {
+          "key": "B",
+          "text": "A better connection between instructors and students.",
+          "zh": "教师与学生之间更好的联系。",
+          "tag": "同义改写",
+          "reason": "上一句说老师与坐前面的学生建立了更好的联系，这一句用 Perhaps 推测原因就是目光接触、可见度和更多互动。",
+          "refs": [
+            48,
+            49
+          ]
+        },
+        {
+          "key": "C",
+          "text": "A stronger support for a student-centered teaching approach.",
+          "zh": "对以学生为中心的教学方法更有力的支持。",
+          "tag": "无中生有",
+          "reason": "原文完全没有提到以学生为中心的教学方法。",
+          "refs": []
+        },
+        {
+          "key": "D",
+          "text": "A more favorable atmosphere for effective classroom learning.",
+          "zh": "更有利于有效课堂学习的氛围。",
+          "tag": "过度概括",
+          "reason": "原文说的是特定的师生联系，选项扩大为整个课堂学习氛围。",
+          "refs": [
+            49
+          ]
+        }
+      ],
+      "promptZh": "目光接触、可见度和更多的互动可能带来什么？",
+      "marks": [
+        {
+          "index": 48,
+          "role": "support",
+          "option": "B",
+          "quote": "formed a better connection",
+          "reason": "上一句已经提到老师与学生之间更好的联系。"
+        },
+        {
+          "index": 49,
+          "role": "answer",
+          "option": "B",
+          "quote": "the connection",
+          "reason": "这里的 connection 指代师生之间的联系，对应 B 的 better connection。"
+        },
+        {
+          "index": 49,
+          "role": "answer",
+          "option": "B",
+          "quote": "eye contact and visibility and more interaction",
+          "reason": "这三个因素正是题干中的原因，它们带来的是联系的建立。"
+        },
+        {
+          "index": 43,
+          "role": "trap",
+          "option": "A",
+          "quote": "higher grade average",
+          "reason": "成绩方面的发现是前述研究的现象，不是这三个因素带来的结果。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问目光接触、可见度和更多互动可能带来什么。先把这三个词作为一组来定位，它们出现在 Perhaps the connection is made because of... 后面。这里 Perhaps 表示推测，connection 是结果。前面一句已经说老师们和坐前面的学生建立了更好的联系，所以这三个因素解释的就是这种更好的联系。听到 because of 时不要误以为要选原因本身，题目问的是这三点带来的结果，所以选 B。",
+          "refs": [
+            48,
+            49
+          ]
+        }
+      ],
+      "strategy": "题干问三个因素的共同结果。可以先在上文听到 better connection，再听到 because of 引出解释。正确项是 connection 的复现，A、D 是过度概括，C 无中生有。",
+      "pairs": [
+        {
+          "index": 49,
+          "phrase": "the connection",
+          "equivalent": "A better connection",
+          "note": "定冠词转为不定冠词，语义上升。"
+        }
+      ]
+    },
+    {
+      "number": 25,
+      "prompt": "What do we learn about extremely shy students sitting in the front row of the classroom?",
+      "answer": "A",
+      "listen": "老师容易看见前排是背景，重点听这对特别害羞的学生有什么心理影响。",
+      "evidence": [
+        51
+      ],
+      "clip": [
+        423.68,
+        440.01
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "They may experience some unwanted stress.",
+          "zh": "他们可能会经历一些不必要的压力。",
+          "tag": "同义改写",
+          "reason": "原文说前排学生的关注可能给害羞学生带来一些不必要的压力，unwanted stress 原词对应。",
+          "refs": [
+            51
+          ]
+        },
+        {
+          "key": "B",
+          "text": "They may try hard to show their preparedness.",
+          "zh": "他们可能会努力展示自己的准备情况。",
+          "tag": "原文未提",
+          "reason": "原文只提到没有准备的学生和害羞的学生并列，并未说他们会展示准备情况。",
+          "refs": [
+            51
+          ]
+        },
+        {
+          "key": "C",
+          "text": "They may receive extra attention from the instructor.",
+          "zh": "他们可能会受到教师的额外关注。",
+          "tag": "原因代替结果",
+          "reason": "受到更多注意是所有前排学生的处境，题干问害羞学生具体会怎样，落点应该是注意带来的压力。",
+          "refs": [
+            50,
+            51
+          ]
+        },
+        {
+          "key": "D",
+          "text": "They may feel helpless when called on by the instructor.",
+          "zh": "他们在被教师点名时可能会感到无助。",
+          "tag": "过度推断",
+          "reason": "原文只说可能带来压力，并未提到无助。",
+          "refs": [
+            51
+          ]
+        }
+      ],
+      "promptZh": "关于坐在教室前排的极度害羞的学生，我们了解到什么？",
+      "marks": [
+        {
+          "index": 50,
+          "role": "trap",
+          "option": "C",
+          "quote": "called on more",
+          "reason": "这是前排学生的共同情况，不是因为害羞特有的结果。"
+        },
+        {
+          "index": 51,
+          "role": "trap",
+          "option": "B",
+          "quote": "not prepared",
+          "reason": "原文说的是没有准备的学生，选项改为展示准备。"
+        },
+        {
+          "index": 51,
+          "role": "answer",
+          "option": "A",
+          "quote": "the attention could cause some unwanted stress",
+          "reason": "明确指出关注可能带来不必要的压力。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问特别害羞的学生坐在前排会怎么样。先听到 But when you sit in the front row, called on more，这是所有前排学生因为容易看见而被点名的可能性。接着 So for students who are not prepared and for those who are extremely shy, the attention could cause some unwanted stress。这里的 attention 指前面被点名带来的关注，题目问害羞学生，答案落在 unwanted stress，选 A。听到 not prepared 和 extremely shy 是并列两类学生，不要误选展示准备。",
+          "refs": [
+            50,
+            51
+          ]
+        }
+      ],
+      "strategy": "题干锁定 extremely shy students。先听到前排容易被看见和点名的前提，再听 So 引出的结论。答案词是 unwanted stress，并且是可能造成，不是必然。C 只说明了关注，不是后果；D 把压力进一步说成无助，程度不一致。",
+      "pairs": [
+        {
+          "index": 51,
+          "phrase": "unwanted stress",
+          "equivalent": "unwanted stress",
+          "note": "选项原词复现，且用 some 修饰。"
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "这篇讲话围绕教室座位的重要性展开。开头用开学第一天老师让找座位引出问题，并通过一系列问答明确“坐在哪里确实重要”。接着研究报告指出座位会影响学习能力、老师看法和成绩，并用一项研究比较不同位置：坐在前排中间和中部学生的表现优于后排。然后作者解释原因，比如前排学生看黑板更清楚、更能集中注意力、听得更好，也更容易与老师建立联系，而目光接触、可见度和互动可能是这种联系产生的原因。最后转折提醒，前排也更容易被点到，对没准备好或特别害羞的学生反而可能带来压力。听的时候注意比较对象是“座位位置”而不是它带来的各种结果，结尾要把注意力从老师点名转移到学生的感受上。",
+      "refs": [
+        34,
+        38,
+        39,
+        43,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51
+      ]
+    }
+  ]
+}

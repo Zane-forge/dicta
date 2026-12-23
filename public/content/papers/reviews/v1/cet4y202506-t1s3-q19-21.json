@@ -1,0 +1,541 @@
+{
+  "edition": "2025 年 6 月四级 · 第 1 套",
+  "sectionName": "Section C · Passage 2",
+  "titleEn": "The Effects of Status Signaling",
+  "titleZh": "炫耀地位的影响",
+  "summary": "本文讨论展示奢侈品牌和地位是否明智。研究表明，炫耀地位会让人觉得更在乎自己、不愿帮助别人，因此人们不太愿意与之合作；但在竞争场景下，炫耀者反而更受欢迎。作者提醒，在社交媒体上分享财富和地位前需考虑后果。",
+  "structure": [
+    {
+      "label": "问题引入",
+      "detail": "展示地位是否明智取决于情境",
+      "start": 15,
+      "end": 16
+    },
+    {
+      "label": "研究发现的转折",
+      "detail": "富有外表带来正面印象，但炫耀地位让人认为自私",
+      "start": 17,
+      "end": 19
+    },
+    {
+      "label": "实验证据与建议",
+      "detail": "合作场景下不选炫耀者，竞争场景下更可能选，需依目标调整展示",
+      "start": 20,
+      "end": 23
+    },
+    {
+      "label": "社交媒体时代的提醒",
+      "detail": "分享财富地位容易但需考虑后果，可能传递自私信号",
+      "start": 24,
+      "end": 27
+    }
+  ],
+  "difficulty": "本文的难点在于多个转折词 But 和对比信息。需分清旧研究与新研究的差异，以及合作场景与竞争场景下对炫耀者态度的相反结论。同时注意 less likely 与 more likely、合作与竞争等关键词。长句中的宾语从句和否定结构也需留心。",
+  "id": "cet4y202506-t1s3-q19-21",
+  "groupId": "cet4y202506-t1-p3-q16-25",
+  "section": "t1s3",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/cet4-2025-06-1.json",
+  "title": "Passage 2 · Questions 19–21",
+  "audio": "cet4y202506/audio/cet4y202506-t1-p3.mp3",
+  "passageAudio": {
+    "start": 173.94,
+    "end": 351.75
+  },
+  "sentences": [
+    {
+      "index": 15,
+      "start": 174.73,
+      "end": 180.79,
+      "text": "Is it a good idea to display luxury brands and other signals of status?",
+      "zh": "展示奢侈品牌和其他地位象征，这是个好主意吗？",
+      "phrase": "display",
+      "meaning": "展示，炫耀",
+      "grammar": "一般疑问句，用 Is it a good idea to do sth. 询问做某事是否明智。",
+      "listening": "留意问句语气，听清 luxury brands 和 signals of status 并列。"
+    },
+    {
+      "index": 16,
+      "start": 181.67,
+      "end": 183.19,
+      "text": "It depends on the situation.",
+      "zh": "这要视情况而定。",
+      "phrase": "depend on",
+      "meaning": "取决于",
+      "grammar": "It 指代上一句的问题，depends on 后接 the situation。",
+      "listening": "抓住 depends on，听后面的 situation，这是对前一句的回答。"
+    },
+    {
+      "index": 17,
+      "start": 184.43,
+      "end": 193.67,
+      "text": "Studies have shown that people who appear to be wealthy tend to be considered more intelligent, disciplined, and competent than those who do not.",
+      "zh": "研究表明，那些看起来富有的人往往被认为比不富有的人更聪明、更自律、更有能力。",
+      "phrase": "tend to be considered",
+      "meaning": "往往被认为",
+      "grammar": "主句 Studies have shown that 后接宾语从句，从句中 people who appear to be wealthy 是主语，tend to be considered 后接三个形容词，并有比较状语 than those who do not。",
+      "listening": "抓住 appear to be wealthy，听后面三个形容词 intelligent, disciplined, competent，注意这些都是正面特质。"
+    },
+    {
+      "index": 18,
+      "start": 196.03,
+      "end": 203.95,
+      "text": "But new research found that people believe someone who shows off their social status cares more about benefiting themselves than helping others.",
+      "zh": "但新研究发现，人们认为炫耀自己社会地位的人更关心让自己获益，而不是帮助他人。",
+      "phrase": "show off",
+      "meaning": "炫耀",
+      "grammar": "But 转折，new research found that 后接宾语从句，从句中 people believe 后面省略 that，someone who shows off... 是主语，cares more about... 是谓语，than helping others 是比较。",
+      "listening": "听到 But 和 new research，抓住转折后新的发现。听 shows off 和 cares more about benefiting themselves。"
+    },
+    {
+      "index": 19,
+      "start": 205.17,
+      "end": 208.43,
+      "text": "This means people are less willing to collaborate with them.",
+      "zh": "这意味着人们不太愿意与他们合作。",
+      "phrase": "be less willing to",
+      "meaning": "不太愿意",
+      "grammar": "This 指上文人们对炫耀者的看法，means 后接宾语从句，people are less willing...。",
+      "listening": "听 This means，这是对上一句的推论，注意 less willing 和 collaborate。"
+    },
+    {
+      "index": 20,
+      "start": 209.59,
+      "end": 218.95,
+      "text": "Modesty may be key when cooperation is essential, but the researchers also found that in some cases, status signaling has advantages.",
+      "zh": "当合作至关重要时，谦虚可能是关键，但研究人员也发现，在某些情况下，炫耀地位也有好处。",
+      "phrase": "status signaling",
+      "meaning": "炫耀地位",
+      "grammar": "并列句：前半句是时间状语从句 when cooperation is essential，主句 Modesty may be key；but 连接后半句，the researchers also found that...。",
+      "listening": "注意 may be key，听到 but 后转折到 advantages，留意 in some cases 限定。"
+    },
+    {
+      "index": 21,
+      "start": 220.17,
+      "end": 229.31,
+      "text": "Experiments showed that participants were less likely to choose someone who signals their wealth or status to join a group seeking cooperative members.",
+      "zh": "实验表明，参与者不太可能选择一个炫耀财富或地位的人加入一个寻求合作成员的团体。",
+      "phrase": "signal their wealth or status",
+      "meaning": "炫耀财富或地位",
+      "grammar": "Experiments showed that 后接宾语从句，participants were less likely to choose someone...；someone 后接 who 引导定语从句；to join a group 表示目的。",
+      "listening": "抓住 less likely to choose，听 someone who signals...，注意 to join a group seeking cooperative members。"
+    },
+    {
+      "index": 22,
+      "start": 230.39,
+      "end": 236.07,
+      "text": "But participants were more likely to choose that person when they're looking for a competitive team member.",
+      "zh": "但当参与者寻找一个有竞争力的团队成员时，他们更有可能选择那个人。",
+      "phrase": "more likely to choose",
+      "meaning": "更有可能选择",
+      "grammar": "But 转折，主句 participants were more likely to choose that person，when 引导时间状语从句。",
+      "listening": "听到 But 和 more likely to choose，对比前一句的 less likely，听 when they're looking for a competitive team member。"
+    },
+    {
+      "index": 23,
+      "start": 237.23,
+      "end": 243.25,
+      "text": "These findings suggest that people should change how they present themselves depending on their social goal.",
+      "zh": "这些发现表明，人们应该根据他们的社交目标来改变展示自己的方式。",
+      "phrase": "depending on",
+      "meaning": "根据",
+      "grammar": "These findings suggest that 后接宾语从句，people should change how they present themselves...；depending on their social goal 是分词短语作状语。",
+      "listening": "抓住 should change 和 depending on，听清 social goal。"
+    },
+    {
+      "index": 24,
+      "start": 244.23,
+      "end": 246.07,
+      "text": "This is the era of social media.",
+      "zh": "这是社交媒体的时代。",
+      "phrase": "the era of",
+      "meaning": "……的时代",
+      "grammar": "简单句，This 指上文讨论的内容。",
+      "listening": "听 social media，这是引出下文社交媒体话题的过渡句。"
+    },
+    {
+      "index": 25,
+      "start": 246.75,
+      "end": 253.43,
+      "text": "People can easily share their wealth and status to large audiences, but they need to consider the consequences.",
+      "zh": "人们可以轻松地向大量受众分享他们的财富和地位，但他们需要考虑后果。",
+      "phrase": "share ... to large audiences",
+      "meaning": "向大量受众分享",
+      "grammar": "并列句：前半句 can easily share...，but 转折，后半句 they need to consider the consequences。",
+      "listening": "抓住 easily share，听 but 后 need to consider the consequences，这是作者提醒。"
+    },
+    {
+      "index": 26,
+      "start": 256.07,
+      "end": 271.39,
+      "text": "Posting about luxury purchases and expensive vacations online may help you to persuade others and frighten competitors, but it could also signal to potential friends or future employers that you are unlikely to think about the needs of others.",
+      "zh": "在网上发布关于奢侈品消费和昂贵度假的内容，可能有助于说服他人、吓唬竞争对手，但也可能向潜在的朋友或未来的雇主发出信号：你不太可能考虑他人的需求。",
+      "phrase": "signal to",
+      "meaning": "向……发出信号",
+      "grammar": "主语是动名词短语 Posting...online，谓语 may help...and frighten...；but 转折，it could also signal...that...；that 引导宾语从句。",
+      "listening": "先抓住 may help you to persuade and frighten，注意 but 后 could also signal，重点听 unlikely to think about the needs of others。"
+    },
+    {
+      "index": 27,
+      "start": 272.33,
+      "end": 279.85,
+      "text": "This makes things tricky for people who may want to impress others while also demonstrating that they are a team player.",
+      "zh": "这让那些可能想给他人留下好印象、同时又想表明自己是团队合作者的人处境艰难。",
+      "phrase": "tricky",
+      "meaning": "棘手的，难办的",
+      "grammar": "This makes things tricky for people...；people 后接 who 引导定语从句，从句中 want to impress others while also demonstrating that...。",
+      "listening": "听 This makes things tricky，注意 while also demonstrating，强调两者难以兼顾。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 19,
+      "prompt": "How would people describe someone who shows off their social status according to new research?",
+      "answer": "C",
+      "listen": "研究讨论炫耀地位给旁观者的印象，听他们认为谁会从中获益。",
+      "evidence": [
+        18
+      ],
+      "clip": [
+        184.36,
+        204.05
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Well disciplined.",
+          "zh": "纪律严明的",
+          "reason": "研究结果没有涉及自律能力。",
+          "tag": "旧信息混淆",
+          "refs": [
+            17
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Quite confident.",
+          "zh": "相当自信的",
+          "reason": "说话人谈别人如何判断其动机，没以自信解释这种印象。",
+          "tag": "原文未提",
+          "refs": []
+        },
+        {
+          "key": "C",
+          "text": "Somewhat selfish.",
+          "zh": "有些自私的",
+          "reason": "旁观者觉得炫耀的人更关心自己获利，较少关心帮助别人，因而会觉得这人有些自私。",
+          "tag": "原文概括",
+          "refs": [
+            18
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Highly intelligent.",
+          "zh": "高度聪明的",
+          "reason": "这项判断围绕自利程度，与智力高低无关。",
+          "tag": "旧信息混淆",
+          "refs": [
+            17
+          ]
+        }
+      ],
+      "promptZh": "根据新研究，人们会怎样描述炫耀社会地位的人？",
+      "marks": [
+        {
+          "index": 18,
+          "role": "answer",
+          "option": "C",
+          "quote": "shows off their social status",
+          "reason": "锁定题干对象。"
+        },
+        {
+          "index": 18,
+          "role": "answer",
+          "option": "C",
+          "quote": "cares more about benefiting themselves than helping others",
+          "reason": "直接概括为自私，对应选项C。"
+        },
+        {
+          "index": 17,
+          "role": "trap",
+          "option": "A",
+          "quote": "disciplined",
+          "reason": "旧研究认为富有外表的人自律，但题干问新研究，且并非炫耀地位。"
+        },
+        {
+          "index": 17,
+          "role": "trap",
+          "option": "D",
+          "quote": "intelligent",
+          "reason": "同A，旧研究的正面印象，不是新研究中炫耀者的评价。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问新研究如何描述炫耀地位的人。听到 But new research，注意前面旧研究的正面评价不是答案。接着抓 shows off their social status 和 cares more about benefiting themselves than helping others，意思是更在乎自己而非帮助别人，能概括为有些自私，选 C。Disciplined 和 intelligent 来自前一句说的富有外表，不是炫耀地位，且属于旧研究；confident 原文未提。",
+          "refs": [
+            17,
+            18
+          ]
+        }
+      ],
+      "strategy": "先用 new research 定位，跳过旧研究。抓住 shows off 后谁获益的表达，选项C是对 benefiting themselves 的概括。",
+      "pairs": [
+        {
+          "index": 18,
+          "phrase": "shows off their social status",
+          "equivalent": "someone who shows off their social status",
+          "note": "题干对象的原词复现。"
+        },
+        {
+          "index": 18,
+          "phrase": "benefiting themselves",
+          "equivalent": "selfish",
+          "note": "只关心自己获益，概括为自私。"
+        }
+      ]
+    },
+    {
+      "number": 20,
+      "prompt": "When were participants more likely to choose someone who signaled their wealth or status?",
+      "answer": "A",
+      "listen": "对比挑选竞争型与合作型队友时，受试者在哪种任务下更偏爱炫富者。",
+      "evidence": [
+        22
+      ],
+      "clip": [
+        220.1,
+        236.17
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "When they wanted to have a competitive team member.",
+          "zh": "当他们想要一个有竞争力的团队成员时",
+          "reason": "招募竞争型队友时，受试者更愿意选展示财富或地位的人，题目问的正是这种条件。",
+          "tag": "原词复现",
+          "refs": [
+            22
+          ]
+        },
+        {
+          "key": "B",
+          "text": "When they were looking for a cooperative workmate.",
+          "zh": "当他们在寻找一个合作的工作伙伴时",
+          "reason": "合作型队友是实验中用来比较的另一种需求。",
+          "tag": "反向干扰",
+          "refs": [
+            21
+          ]
+        },
+        {
+          "key": "C",
+          "text": "When they found collaboration essential to them.",
+          "zh": "当他们发现合作对自己至关重要时",
+          "reason": "重视合作与寻找竞争型队友指向相反的任务。",
+          "tag": "概念混淆",
+          "refs": [
+            20
+          ]
+        },
+        {
+          "key": "D",
+          "text": "When they were seeking someone to help them.",
+          "zh": "当他们在寻找能帮助自己的人时",
+          "reason": "需要帮助与竞争场景不同，炫耀者给人的印象恰是更看重自己。",
+          "tag": "原文未提",
+          "refs": []
+        }
+      ],
+      "promptZh": "参与者在什么情况下更有可能选择那些炫耀财富或地位的人？",
+      "marks": [
+        {
+          "index": 22,
+          "role": "answer",
+          "option": "A",
+          "quote": "more likely to choose that person",
+          "reason": "直接对应题干更可能选择。"
+        },
+        {
+          "index": 22,
+          "role": "answer",
+          "option": "A",
+          "quote": "looking for a competitive team member",
+          "reason": "条件与A一致。"
+        },
+        {
+          "index": 21,
+          "role": "trap",
+          "option": "B",
+          "quote": "cooperative members",
+          "reason": "合作场景下更不可能选择。"
+        },
+        {
+          "index": 20,
+          "role": "trap",
+          "option": "C",
+          "quote": "cooperation is essential",
+          "reason": "这里讲 modesty 关键，并非选择炫耀者条件。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问什么时候更可能选择炫耀财富或地位的人。先听到 Experiments 和 less likely...cooperative members，说明合作场景下大家避开炫耀者，所以 B 不对。继续听 But participants were more likely...when they're looking for a competitive team member，转折后才是答案条件，选 A。C 中 collaboration essential 与 cooperation essential 相近，但原文说的是谦虚在此时重要，不是选择炫耀者的理由；D 指寻求帮助，原文未提。",
+          "refs": [
+            20,
+            21,
+            22
+          ]
+        }
+      ],
+      "strategy": "题干问更可能选择炫耀者的条件。听到 Less likely...cooperative 是排除合作场景，But 转折后 more likely...competitive 才是答案。注意区分 cooperative 和 competitive。",
+      "pairs": [
+        {
+          "index": 22,
+          "phrase": "more likely to choose",
+          "equivalent": "more likely to choose",
+          "note": "选择行为的原词复现。"
+        },
+        {
+          "index": 22,
+          "phrase": "looking for a competitive team member",
+          "equivalent": "have a competitive team member",
+          "note": "条件对应：寻找竞争型队友等同于想要有这样的队友。"
+        }
+      ]
+    },
+    {
+      "number": 21,
+      "prompt": "What should people do when sharing their wealth and status online?",
+      "answer": "D",
+      "listen": "结尾先说网络传播容易，再听转折后对分享者的提醒。",
+      "evidence": [
+        25
+      ],
+      "clip": [
+        244.16,
+        253.53
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Avoid frightening competitors.",
+          "zh": "避免吓到竞争对手",
+          "reason": "提醒针对分享可能引来的各种反应，文中没专门说会吓退对手。",
+          "tag": "目的混淆",
+          "refs": [
+            26
+          ]
+        },
+        {
+          "key": "B",
+          "text": "Make clear their social goal.",
+          "zh": "明确自己的社交目标",
+          "reason": "这里说的是发帖前应考虑什么，没要求公开交代目的。",
+          "tag": "张冠李戴",
+          "refs": [
+            23
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Adopt persuasive strategies.",
+          "zh": "采用有说服力的策略",
+          "reason": "说话人没有给出说服他人的策略。",
+          "tag": "目的混淆",
+          "refs": [
+            26
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Consider the consequences.",
+          "zh": "考虑后果",
+          "reason": "炫富消息很容易传给很多人，作者紧接着提醒分享者想想可能造成什么后果。",
+          "tag": "原词复现",
+          "refs": [
+            25
+          ]
+        }
+      ],
+      "promptZh": "在网络上分享财富和地位时，人们应该怎么做？",
+      "marks": [
+        {
+          "index": 25,
+          "role": "answer",
+          "option": "D",
+          "quote": "consider the consequences",
+          "reason": "直接对应选项D。"
+        },
+        {
+          "index": 26,
+          "role": "trap",
+          "option": "A",
+          "quote": "frighten competitors",
+          "reason": "发帖的好处之一，并非建议。"
+        },
+        {
+          "index": 26,
+          "role": "trap",
+          "option": "C",
+          "quote": "persuade others",
+          "reason": "同上，是可能带来的效果。"
+        },
+        {
+          "index": 23,
+          "role": "trap",
+          "option": "B",
+          "quote": "social goal",
+          "reason": "另一处的建议，非本题所指。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问在网上分享财富和地位时应该怎么做。听到 People can easily share their wealth and status，先说明分享很容易。接着注意 but 之后的 need to consider the consequences，这是直接建议，选 D。A 和 C 中 frighten competitors 和 persuade others 出现在下一句，是发帖可能带来的好处，不是提醒；B 的 social goal 来自前文，也不是针对在线分享的具体建议。",
+          "refs": [
+            23,
+            25,
+            26
+          ]
+        }
+      ],
+      "strategy": "定位到最后部分，听到 social media 和 share their wealth and status 后，注意 but 后面的 need to consider the consequences，这正是答案。其他选项是发帖可能带来的好处或前文建议，非本题所指。",
+      "pairs": [
+        {
+          "index": 25,
+          "phrase": "consider the consequences",
+          "equivalent": "Consider the consequences",
+          "note": "原词复现，注意大小写但等效。"
+        },
+        {
+          "index": 25,
+          "phrase": "share their wealth and status",
+          "equivalent": "sharing their wealth and status",
+          "note": "题干动名词形式对应。"
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "这篇文章探讨炫耀财富和地位是否明智。开头先问展示奢侈品牌好不好，回答要视情境而定。一方面，看起来富有的人常被认为聪明自律；但转折后说，新研究发现炫耀地位会让人觉得更在乎自己、不愿帮助别人，因此人们不愿与之合作。后续实验进一步印证：找合作型队友时大家避开炫耀者，找竞争型队友时反而更愿意选他。最后作者把话题引到社交媒体，提醒人们分享财富和地位虽然容易，但要考虑后果，因为发帖可能让别人觉得你不考虑他人需求，让想同时留下好印象和展示团队精神的人处境尴尬。",
+      "refs": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        21,
+        22,
+        23,
+        25,
+        26,
+        27
+      ]
+    }
+  ]
+}

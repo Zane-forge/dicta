@@ -1,0 +1,567 @@
+{
+  "edition": "2026 年 6 月六级 · 第 2 套",
+  "sectionName": "Section B · Passage 1",
+  "titleEn": "Passion, Culture, and Achievement",
+  "titleZh": "热情、文化与成就",
+  "summary": "文章讨论了热情与成就之间的关系是否具有普遍性。斯坦福大学的研究表明，热情对成就的重要性因文化而异：个人主义文化中关联更强，集体主义文化中较弱，热情并非实现目标的唯一动力。",
+  "structure": [
+    {
+      "label": "引入：热情在美国被看重",
+      "detail": "职位描述和面试中常出现热情，热情者被认为更容易实现目标",
+      "start": 0,
+      "end": 1
+    },
+    {
+      "label": "问题提出与研究结论",
+      "detail": "热情的重要性是否被高估？研究认为其可能因文化而异，并反映西方动机模式",
+      "start": 2,
+      "end": 3
+    },
+    {
+      "label": "研究框架：个人主义与集体主义",
+      "detail": "研究关注社会的个人主义程度，区分两种文化下的动机与优先项",
+      "start": 4,
+      "end": 6
+    },
+    {
+      "label": "数据发现与文化对比",
+      "detail": "近60国数据显示热情与科学成绩正相关，但在不同文化中强度不同；个人主义社会更强，集体主义社会更弱",
+      "start": 7,
+      "end": 13
+    },
+    {
+      "label": "结论",
+      "detail": "热情不是激励人们实现目标的唯一因素",
+      "start": 14,
+      "end": 14
+    }
+  ],
+  "difficulty": "本文在个人主义与集体主义两组文化概念间反复对比，容易把修饰关联强度的词（如 stronger、more subtle）安到错误的社会类型上。还要区分“他人对热情者的评价”与“热情者自己的态度”，并注意文中被动评价与主语转换。",
+  "id": "cet6y202606-t2s2-q9-11",
+  "groupId": "cet6y202606-t2-p2-q9-15",
+  "section": "t2s2",
+  "source": "https://cet4-listening-review.azure-swift-8125.chatgpt.site/data/2026-06-2.json",
+  "title": "Passage 1 · Questions 9–11",
+  "audio": "cet6y202606/audio/cet6y202606-t2-p2.mp3",
+  "passageAudio": {
+    "start": 0,
+    "end": 190.08
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "start": 2.02,
+      "end": 8.9,
+      "text": "In America, at least, passion is a word that often comes up on job descriptions and in interviews.",
+      "zh": "至少在美国，热情这个词经常出现在职位描述和面试中。",
+      "phrase": "come up",
+      "meaning": "被提到，出现",
+      "grammar": "at least 表示范围限定；that 引导定语从句修饰 word，说明这个词出现的场景。",
+      "listening": "先听 at least 和 America，确认范围；再听 comes up 以及后面两个场景，判断热情在哪里被提及。"
+    },
+    {
+      "index": 1,
+      "start": 9.94,
+      "end": 16.62,
+      "text": "On the whole, passionate people are thought of in a positive light and considered likely to achieve their goals.",
+      "zh": "总体而言，有热情的人被认为是积极正面的，也被认为有可能实现自己的目标。",
+      "phrase": "in a positive light",
+      "meaning": "从积极的角度看待",
+      "grammar": "and 连接两个被动结构，主语都是 passionate people；先讲他人的评价，再讲对未来的预测。",
+      "listening": "先抓住 be thought of 和 in a positive light，再听并列的 considered likely to achieve，确认别人怎么看待有热情的人。"
+    },
+    {
+      "index": 2,
+      "start": 17.6,
+      "end": 22.32,
+      "text": "But when it comes to predicting achievement, has the importance of passion been overstated?",
+      "zh": "但在预测成就时，热情的重要性是否被高估了？",
+      "phrase": "when it comes to",
+      "meaning": "当涉及，谈到",
+      "grammar": "when it comes to 后接动名词 predicting；has been overstated 是现在完成时被动，构成一个疑问。",
+      "listening": "听到 But 留意转折，接着听 when it comes to 以及 overstated 这个关键词，确认问题聚焦在热情的重要性上。"
+    },
+    {
+      "index": 3,
+      "start": 23.42,
+      "end": 38.12,
+      "text": "According to a new study from Stanford University, passion may be less important in certain cultures, and the fact that passion is often seen as a key to achievement may reflect a distinctly Western model of motivation.",
+      "zh": "根据斯坦福大学的一项新研究，热情在某些文化中可能不那么重要；热情常被视为成就关键这一事实，可能反映的是一种典型的西方动机模式。",
+      "phrase": "reflect a ... model",
+      "meaning": "体现了某种模式",
+      "grammar": "该句包含 and 连接的两个并列句；the fact that 引导同位语从句解释 fact 的内容，distinctly 修饰 Western，强调明显属于西方。",
+      "listening": "先听 According to 引出研究来源，再听 less important 和 certain cultures；接着听 the fact that 后内容，并在最后抓住 Western model。"
+    },
+    {
+      "index": 4,
+      "start": 38.96,
+      "end": 44.46,
+      "text": "The chief factor explored in the study was how individualistic a society was.",
+      "zh": "研究中探讨的主要因素是一个社会有多崇尚个人主义。",
+      "phrase": "chief factor",
+      "meaning": "主要因素",
+      "grammar": "主语核心是 factor，explored in the study 是过去分词短语作后置定语；表语为 how 引导的从句。",
+      "listening": "听到 chief factor 后，留意表语中 individualistic 和 society 的关系，确认研究关注的变量。"
+    },
+    {
+      "index": 5,
+      "start": 45.38,
+      "end": 59.66,
+      "text": "In individualistic cultures, the researchers assert, people are more motivated by pursuing paths related to their passions, but those in collectivistic cultures are more likely to see themselves as part of a network.",
+      "zh": "研究人员断言，在个人主义文化中，人们更受追求与自身热情相关道路的激励；而在集体主义文化中，人们更可能视自己为关系网络的一部分。",
+      "phrase": "pursue paths related to",
+      "meaning": "追求与……相关的道路",
+      "grammar": "the researchers assert 是插入语；but 前后对比两类文化，主句分别为 people are more motivated... 和 those... are more likely...；pursuing 为动名词作 by 的宾语，related to their passions 修饰 paths。",
+      "listening": "先听 individualistic cultures，找到 pursue 后与 passions 相关的内容；听到 but 转向 collectivistic cultures，注意 see themselves as part of a network。"
+    },
+    {
+      "index": 6,
+      "start": 59.66,
+      "end": 66.16,
+      "text": "They often place fulfilling obligations to others above focusing on their own interests.",
+      "zh": "他们常常把履行对他人的义务置于关注自身利益之上。",
+      "phrase": "place ... above ...",
+      "meaning": "将……置于……之上",
+      "grammar": "They 指上一句的 those in collectivistic cultures；句式为 place A above B，A 和 B 都是动名词短语。",
+      "listening": "听到 They 和 place 后，注意 obligations to others 与 own interests 的比较，确认集体主义文化中的优先级。"
+    },
+    {
+      "index": 7,
+      "start": 67.34,
+      "end": 70.76,
+      "text": "The researchers looked at data from nearly 60 countries.",
+      "zh": "研究人员分析了来自近 60 个国家的数据。",
+      "phrase": "look at data",
+      "meaning": "分析数据",
+      "grammar": "主语为 researchers；looked at 此处表示研究、分析；from nearly 60 countries 说明数据范围。",
+      "listening": "抓住 nearly 60 countries，确认研究样本规模。"
+    },
+    {
+      "index": 8,
+      "start": 71.42,
+      "end": 77.18,
+      "text": "They found that in science subjects, passion was positively correlated with academic achievements.",
+      "zh": "他们发现，在科学学科中，热情与学业成绩呈正相关。",
+      "phrase": "be positively correlated with",
+      "meaning": "与……呈正相关",
+      "grammar": "They 指研究人员；that 从句中的主语是 passion，与 academic achievements 之间是相关关系，positively 修饰 correlated。",
+      "listening": "听到 found that 后，注意 science subjects 限定范围，并听清 positively correlated 表明方向为正。"
+    },
+    {
+      "index": 9,
+      "start": 78.24,
+      "end": 82.92,
+      "text": "Higher levels of enjoyment and interest also bolstered test scores.",
+      "zh": "更高水平的享受和兴趣也能提高考试成绩。",
+      "phrase": "bolster",
+      "meaning": "提升，支撑",
+      "grammar": "主语是 Higher levels of enjoyment and interest，bolstered 是谓语，test scores 是宾语；also 表示与前面的发现并列。",
+      "listening": "先抓 enjoyment 和 interest，再听 bolstered test scores，确认这两个情绪因素对成绩的积极作用。"
+    },
+    {
+      "index": 10,
+      "start": 83.84,
+      "end": 86.8,
+      "text": "But the strength of this correlation wasn't the same across cultures.",
+      "zh": "但这种相关性的强度在不同文化中并不相同。",
+      "phrase": "the strength of this correlation",
+      "meaning": "这种相关性的强度",
+      "grammar": "But 转折，this correlation 指上文的热情与成绩的正相关；wasn't the same across cultures 指出文化差异。",
+      "listening": "听到 But 后，注意 the strength 和 wasn't the same，确认比较的是相关性的强弱。"
+    },
+    {
+      "index": 11,
+      "start": 89.66,
+      "end": 98.36,
+      "text": "Those in individualistic societies such as the U.S., Australia, and the UK showed a stronger link between passion and achievement.",
+      "zh": "在美国、澳大利亚、英国等个人主义社会，热情与成就之间的联系更强。",
+      "phrase": "a stronger link",
+      "meaning": "更强的联系",
+      "grammar": "Those in individualistic societies 是主语，such as 举例；showed 后接宾语 a stronger link，between passion and achievement 补充联系的两端。",
+      "listening": "听到 stronger link 时，回看前面的个人主义社会举例，确认这一组国家代表哪种文化。"
+    },
+    {
+      "index": 12,
+      "start": 99.36,
+      "end": 107.96,
+      "text": "The effect of passion on performance was more subtle for those in more collectivistic societies such as Colombia or Thailand.",
+      "zh": "对于哥伦比亚、泰国等更偏集体主义社会的人们，热情对表现的影响则更为微妙（不那么明显）。",
+      "phrase": "more subtle",
+      "meaning": "更微妙，更不明显",
+      "grammar": "主语为 The effect of passion on performance，was more subtle 是系表结构，for 引出对象 those in more collectivistic societies，such as 举例。",
+      "listening": "听到 more subtle 时，注意前面修饰的是 effect，再听 for 后面指代的社会类型，对照 more collectivistic 的例证。"
+    },
+    {
+      "index": 13,
+      "start": 109.16,
+      "end": 113.52,
+      "text": "These findings were mirrored in achievement in both mathematics and reading.",
+      "zh": "这些发现同样体现在数学和阅读两门学科的成绩中。",
+      "phrase": "be mirrored in",
+      "meaning": "在……中得到同样的体现",
+      "grammar": "These findings 指上文关于不同文化中热情效应差异的发现；were mirrored 是被动语态，in achievement in both mathematics and reading 表示学科范围。",
+      "listening": "听到 mirrored 后，注意 both mathematics and reading，说明这一模式不限于科学学科。"
+    },
+    {
+      "index": 14,
+      "start": 113.52,
+      "end": 120.96,
+      "text": "It's clear from the findings that passion isn't the only thing that motivates people to achieve their goals.",
+      "zh": "研究结果表明，热情并非促使人们实现目标的唯一因素。",
+      "phrase": "isn't the only thing",
+      "meaning": "不是唯一因素",
+      "grammar": "It 为形式主语，真正主语是 that 引导的从句；from the findings 表明结论依据；that 从句中 passion isn't the only thing，后面 that 引导定语从句修饰 thing。",
+      "listening": "听到 It's clear from the findings，再听 isn't the only thing 和 motivates，确认结论中包含其他因素。"
+    }
+  ],
+  "questions": [
+    {
+      "number": 9,
+      "prompt": "What are passionate people considered likely to do in America?",
+      "answer": "A",
+      "listen": "听清他人对有热情的人给出什么评价，再沿着 likely to 找出被预测的结果。",
+      "evidence": [
+        1
+      ],
+      "clip": [
+        1.95,
+        16.64
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Accomplish their goals.",
+          "zh": "实现自己的目标",
+          "reason": "achieve their goals 与 accomplish their goals 同义替换。",
+          "tag": "同义替换",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "key": "B",
+          "text": "View things positively.",
+          "zh": "积极看待事物",
+          "reason": "原句说别人正面评价有热情的人；B 改成这些人以积极态度看事情，主语错位。",
+          "tag": "主体偷换",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "key": "C",
+          "text": "Overstate their importance.",
+          "zh": "夸大自己的重要性",
+          "reason": "后面被拿来讨论是否高估的是热情的作用，不是这些人自夸。",
+          "tag": "主体偷换",
+          "refs": [
+            2
+          ]
+        },
+        {
+          "key": "D",
+          "text": "Dominate job interviews.",
+          "zh": "在面试中占主导",
+          "reason": "面试只是常谈热情的场景，开头没有说谁主导面试。",
+          "tag": "过度推断",
+          "refs": [
+            0
+          ]
+        }
+      ],
+      "promptZh": "在美国，有热情的人被认为可能做什么？",
+      "marks": [
+        {
+          "index": 1,
+          "role": "answer",
+          "option": "A",
+          "quote": "achieve their goals",
+          "reason": "明确热情者被预测能实现目标。"
+        },
+        {
+          "index": 1,
+          "role": "trap",
+          "option": "B",
+          "quote": "are thought of in a positive light",
+          "reason": "这是他人的看法，不是热情者自己积极看待事物。"
+        },
+        {
+          "index": 2,
+          "role": "trap",
+          "option": "C",
+          "quote": "overstated",
+          "reason": "原文讨论热情的重要性是否被高估，而不是这些人夸大自己。"
+        },
+        {
+          "index": 0,
+          "role": "trap",
+          "option": "D",
+          "quote": "in interviews",
+          "reason": "面试只是提到热情的场景，没有说谁主导面试。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问热情者被认为可能做到什么。开头先听到 passion 常出现在职位描述和面试中，这只是背景；接着听到 are thought of in a positive light 和 considered likely to achieve their goals，确认被预测的是实现目标，而非积极看事。后面的 overstated 是在问热情的重要性是否被高估，与热情者自夸无关；面试也只是例子，没有说主导面试。",
+          "refs": [
+            0,
+            1,
+            2
+          ]
+        }
+      ],
+      "strategy": "题干的 considered likely to 对应原句的 considered likely to achieve their goals。注意原句先讲他人对热情者的正面评价，再讲对未来的预测，听时需区分评价主体和结果。",
+      "pairs": [
+        {
+          "phrase": "passionate people",
+          "equivalent": "passionate people",
+          "note": "题干和原文使用同一名词短语。",
+          "index": 1
+        },
+        {
+          "phrase": "considered likely to achieve their goals",
+          "equivalent": "Accomplish their goals",
+          "note": "considered likely to 与题干呼应；achieve 与 accomplish 同义。",
+          "index": 1
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "prompt": "What does a new study from Stanford show about the importance of passion in predicting achievement?",
+      "answer": "C",
+      "listen": "注意作者先提问，再听研究结论中 less important 和 certain cultures 这些限定词，最后判断这个模式的文化属性。",
+      "evidence": [
+        3
+      ],
+      "clip": [
+        17.53,
+        38.14
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "It reflects a strong sense of obligation to others.",
+          "zh": "体现对他人的责任",
+          "reason": "对他人的责任是后面解释集体主义文化时提到的另一种动力，不是该研究对热情重要性的结论。",
+          "tag": "旁枝信息",
+          "refs": [
+            6
+          ]
+        },
+        {
+          "key": "B",
+          "text": "It signifies a universal model of motivation.",
+          "zh": "全世界都遵循同一模式",
+          "reason": "distinctly Western 直接限制了适用范围，与 universal 相反。",
+          "tag": "与原文相反",
+          "refs": [
+            3
+          ]
+        },
+        {
+          "key": "C",
+          "text": "It may differ in various cultures.",
+          "zh": "热情的作用随文化而异",
+          "reason": "同一种热情在不同文化中对成就的重要性可以不同。",
+          "tag": "同义替换",
+          "refs": [
+            3
+          ]
+        },
+        {
+          "key": "D",
+          "text": "It may have been underestimated.",
+          "zh": "热情的重要性被低估",
+          "reason": "研究说在一些文化中作用可能更小；D 却说其重要性曾被低估，方向相反。",
+          "tag": "与原文相反",
+          "refs": [
+            2,
+            3
+          ]
+        }
+      ],
+      "promptZh": "斯坦福大学的新研究对热情在预测成就中的重要性得出了什么结论？",
+      "marks": [
+        {
+          "index": 3,
+          "role": "answer",
+          "option": "C",
+          "quote": "may be less important in certain cultures",
+          "reason": "重要性因文化而异，对应 C。"
+        },
+        {
+          "index": 3,
+          "role": "trap",
+          "option": "B",
+          "quote": "a distinctly Western model of motivation",
+          "reason": "西方模式与 universal 相对，排除 B。"
+        },
+        {
+          "index": 6,
+          "role": "trap",
+          "option": "A",
+          "quote": "fulfilling obligations to others",
+          "reason": "这是集体主义文化的特征，不是研究对热情重要性的结论。"
+        },
+        {
+          "index": 2,
+          "role": "trap",
+          "option": "D",
+          "quote": "overstated",
+          "reason": "原文讨论是否高估，没有说低估，排除 D。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问斯坦福新研究对热情重要性的判断。先听到 But when it comes to predicting achievement... 一句提问是否高估；接着 According to a new study... 给出回答：passion may be less important in certain cultures，而且后面 distinctly Western model 点明这是西方模式，因此选 C。A 的 obligation 来自后面集体主义文化的描述，不是研究对热情重要性的直接结论；D 的 underestimated 与原文方向相反。",
+          "refs": [
+            2,
+            3,
+            5,
+            6
+          ]
+        }
+      ],
+      "strategy": "定位研究结论句，抓住 may be less important in certain cultures 和 distinctly Western model 两个关键限定。前者对应 C 的文化差异，后者排除 universal。",
+      "pairs": [
+        {
+          "phrase": "a new study from Stanford University",
+          "equivalent": "a new study from Stanford",
+          "note": "题干省略 University。",
+          "index": 3
+        },
+        {
+          "phrase": "may be less important in certain cultures",
+          "equivalent": "may differ in various cultures",
+          "note": "less important 概括为 differ，certain cultures 对应 various cultures。",
+          "index": 3
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "prompt": "What did the researchers find about the effect of passion on academic achievement for those in more collectivistic societies?",
+      "answer": "D",
+      "listen": "注意比较两个社会类型，听到 stronger 后紧接着的群体是个人主义；听到 more subtle 后，确认它修饰的是 effect 并且适用于哪些社会。",
+      "evidence": [
+        12
+      ],
+      "clip": [
+        88.74,
+        107.98
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "It was under-investigated.",
+          "zh": "研究不足",
+          "reason": "研究比较了近六十个国家的数据，这里评价的是观察到的效果，并非研究不足。",
+          "tag": "与原文相反",
+          "refs": [
+            7
+          ]
+        },
+        {
+          "key": "B",
+          "text": "It was more predictable.",
+          "zh": "更容易预测",
+          "reason": "原文比较关联强弱，没有说集体主义社会的成绩更容易预测。",
+          "tag": "无中生有",
+          "refs": [
+            11
+          ]
+        },
+        {
+          "key": "C",
+          "text": "It was taken for granted.",
+          "zh": "被视为理所当然",
+          "reason": "研究报告了一项差异，没有描述谁把这种效果当作理所当然。",
+          "tag": "原文未提",
+          "refs": []
+        },
+        {
+          "key": "D",
+          "text": "It was more subtle.",
+          "zh": "作用较不明显",
+          "reason": "哥伦比亚、泰国是这一组的例子，原词就是 more subtle。",
+          "tag": "原词复现",
+          "refs": [
+            12
+          ]
+        }
+      ],
+      "promptZh": "研究人员发现，在更集体主义社会中，热情对学业成绩的影响是怎样的？",
+      "marks": [
+        {
+          "index": 12,
+          "role": "answer",
+          "option": "D",
+          "quote": "more subtle",
+          "reason": "直接对应选项 D 的表达。"
+        },
+        {
+          "index": 11,
+          "role": "trap",
+          "option": "B",
+          "quote": "a stronger link",
+          "reason": "这是个人主义社会的发现，题干问的是集体主义社会。"
+        },
+        {
+          "index": 7,
+          "role": "trap",
+          "option": "A",
+          "quote": "nearly 60 countries",
+          "reason": "显示研究覆盖范围不小，排除 under-investigated。"
+        }
+      ],
+      "guidedQA": [
+        {
+          "question": "这道题应该怎么听？",
+          "answer": "题干问集体主义社会中热情对学业成就的影响。先听到 researchers looked at data from nearly 60 countries，排除 A 说的研究不足；之后听到在科学学科中热情正相关，但强度有差异；接着听到 individualistic societies such as US... showed a stronger link，再听到 more collectivistic societies such as Colombia or Thailand，后接 more subtle，锁定 D。B 的 predictable 和 C 的 taken for granted 原文没有提到。",
+          "refs": [
+            7,
+            8,
+            10,
+            11,
+            12
+          ]
+        }
+      ],
+      "strategy": "题干锁定 more collectivistic societies，答案句直接给出 more subtle。听时需把 stronger link 留给个人主义社会，不要误用到题干问的群体。",
+      "pairs": [
+        {
+          "phrase": "The effect of passion on performance",
+          "equivalent": "the effect of passion on academic achievement",
+          "note": "performance 与 academic achievement 在题干中同义。",
+          "index": 12
+        },
+        {
+          "phrase": "more subtle",
+          "equivalent": "more subtle",
+          "note": "原词复现。",
+          "index": 12
+        }
+      ]
+    }
+  ],
+  "guidedQA": [
+    {
+      "question": "帮我讲讲这段原文",
+      "answer": "这段话讨论热情是否真的能预测成就。开头说在美国，热情常出现在职位描述和面试中，有热情的人被看好；随后作者提问：热情的重要性是否被高估？接着引用斯坦福研究，指出热情对成就的作用在不同文化中并不相同，而且把热情看作关键可能只是西方模式。研究发现个人主义文化里热情与成绩关联更强，集体主义文化里更弱，数学和阅读也是如此；结尾强调热情并非唯一动力。",
+      "refs": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        8,
+        11,
+        12,
+        14
+      ]
+    }
+  ]
+}
