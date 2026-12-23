@@ -331,4 +331,43 @@ describe("imports API", () => {
     });
     expect(audioB.status).toBe(404);
   });
+
+  it("recovers interrupted jobs on boot and reaps stale in-flight jobs on quota read", async () => {
+    const { recoverInterruptedImportJobs, STALE_IMPORT_JOB_MS } = await import("./service.ts");
+    const now = Date.now();
+    const cookie = await loginUser(baseUrl, "13800138077");
+    const userRow = db.prepare("SELECT id FROM users WHERE phone='13800138077'").get() as { id: string };
+    const staleAt = 1_000_000;
+    expect(STALE_IMPORT_JOB_MS).toBeGreaterThan(0);
+
+    db.prepare(
+      `INSERT INTO import_jobs(id,user_id,exam,source_type,request_id,day_key,word_count,status,created_at,updated_at)
+       VALUES('stale-job-0001',?,'ielts','text','req-stale-1','2026-12-22',334,'generating_audio',?,?)`,
+    ).run(userRow.id, staleAt, staleAt);
+
+    const quotaAfterStale = await fetch(`${baseUrl}/api/imports/quota`, { headers: { Cookie: cookie } });
+    expect(quotaAfterStale.status).toBe(200);
+    const quotaBody = (await quotaAfterStale.json()) as { activeJob: unknown };
+    expect(quotaBody.activeJob).toBeNull();
+
+    const staleRow = db.prepare("SELECT status, error_code FROM import_jobs WHERE id='stale-job-0001'").get() as {
+      status: string;
+      error_code: string;
+    };
+    expect(staleRow).toEqual({ status: "failed", error_code: "IMPORT_TIMEOUT" });
+
+    db.prepare(
+      `INSERT INTO import_jobs(id,user_id,exam,source_type,request_id,day_key,word_count,status,created_at,updated_at)
+       VALUES('boot-job-0002',?,'cet4','text','req-boot-2','2026-12-23',200,'generating_audio',?,?)`,
+    ).run(userRow.id, now - 5_000, now - 5_000);
+
+    const recovered = recoverInterruptedImportJobs(db, now);
+    expect(recovered).toBe(1);
+
+    const bootRow = db.prepare("SELECT status, error_code FROM import_jobs WHERE id='boot-job-0002'").get() as {
+      status: string;
+      error_code: string;
+    };
+    expect(bootRow).toEqual({ status: "failed", error_code: "IMPORT_INTERRUPTED" });
+  });
 });

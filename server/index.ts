@@ -29,9 +29,11 @@ if (import.meta.url.endsWith(".ts")) {
 const { createApp } = await import("./app.ts");
 const { createFeishuBot } = await import("./notify/feishuApp.ts");
 const { DeepSeekTtsProvider, DialogueWorker, HybridTtsProvider, KokoroLocalTtsProvider } = await import("./dialogue/index.ts");
+const { recoverInterruptedImportJobs } = await import("./imports/service.ts");
 const config = loadConfig();
 const db = openDb(config.dbPath);
 runMigrations(db, config.pointsPolicy);
+recoverInterruptedImportJobs(db, Date.now());
 function createDialogueTts() {
   const kokoro = new KokoroLocalTtsProvider({
     pythonPath: config.kokoroPython,

@@ -17,6 +17,7 @@ import type { ImportJobRunner, ImportJobStage } from "./runner.ts";
 const VALID_EXAMS = new Set<DailyExamId>(["cet4", "cet6", "ielts"]);
 const VALID_SOURCES = new Set<"text" | "image">(["text", "image"]);
 const SAFE_ID_RE = /^[a-zA-Z0-9_-]{8,64}$/;
+export const STALE_IMPORT_JOB_MS = 6 * 60 * 1000;
 
 export type ImportJobStatus = ImportJobStage | "completed" | "failed";
 
@@ -111,12 +112,56 @@ function materialFolder(rootDir: string, userId: string, materialId: string): st
   return join(rootDir, userId, materialId);
 }
 
+export function recoverInterruptedImportJobs(db: DatabaseSync, now = Date.now()): number {
+  const res = db
+    .prepare(
+      `UPDATE import_jobs
+       SET status='failed',
+           error_code='IMPORT_INTERRUPTED',
+           error_message='生成过程因服务重启已中断，请重新提交',
+           updated_at=?
+       WHERE status IN ('queued','generating_audio','generating_questions')`,
+    )
+    .run(now);
+  return Number(res.changes ?? 0);
+}
+
+export function reapStaleImportJobs(db: DatabaseSync, now: number, userId?: string): number {
+  const cutoff = now - STALE_IMPORT_JOB_MS;
+  const res = userId
+    ? db
+        .prepare(
+          `UPDATE import_jobs
+           SET status='failed',
+               error_code='IMPORT_TIMEOUT',
+               error_message='生成超时，请重新提交',
+               updated_at=?
+           WHERE user_id=?
+             AND status IN ('queued','generating_audio','generating_questions')
+             AND updated_at < ?`,
+        )
+        .run(now, userId, cutoff)
+    : db
+        .prepare(
+          `UPDATE import_jobs
+           SET status='failed',
+               error_code='IMPORT_TIMEOUT',
+               error_message='生成超时，请重新提交',
+               updated_at=?
+           WHERE status IN ('queued','generating_audio','generating_questions')
+             AND updated_at < ?`,
+        )
+        .run(now, cutoff);
+  return Number(res.changes ?? 0);
+}
+
 export function getImportQuota(
   db: DatabaseSync,
   config: Config,
   userId: string,
   now: number,
 ): ImportQuotaDto {
+  reapStaleImportJobs(db, now, userId);
   const day = shanghaiDay(now);
   const usedRow = db
     .prepare("SELECT COUNT(*) AS cnt FROM imported_materials WHERE user_id=? AND day_key=?")
@@ -173,7 +218,9 @@ export function getImportJob(
   db: DatabaseSync,
   userId: string,
   rawJobId: string,
+  now = Date.now(),
 ): ImportJobDto {
+  reapStaleImportJobs(db, now, userId);
   const jobId = assertSafeId(rawJobId, "IMPORT_JOB_NOT_FOUND", "导入任务不存在");
   const row = db
     .prepare("SELECT * FROM import_jobs WHERE id=? AND user_id=?")
@@ -219,6 +266,7 @@ export function submitImportJob(
     throw new HttpError(400, "TEXT_EMPTY", `请输入 ${IMPORT_MIN_WORDS}–${IMPORT_MAX_WORDS} 个英文单词`);
   }
 
+  reapStaleImportJobs(db, now, userId);
   const day = shanghaiDay(now);
 
   const created = immediate(db, () => {

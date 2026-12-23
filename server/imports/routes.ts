@@ -63,7 +63,7 @@ export async function handleImportRoute(
 
   const jobMatch = /^\/api\/imports\/jobs\/([^/]+)$/.exec(pathname);
   if (method === "GET" && jobMatch) {
-    return { job: getImportJob(ctx.db, ctx.userId, jobMatch[1]) };
+    return { job: getImportJob(ctx.db, ctx.userId, jobMatch[1], ctx.now) };
   }
 
   const audioMatch = /^\/api\/imports\/([^/]+)\/audio$/.exec(pathname);
