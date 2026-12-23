@@ -1,7 +1,7 @@
 import { EXAM_STORAGE_KEY } from "../config";
 import type { VisualModeStorage } from "./visualMode";
 
-export const EXAM_IDS = ["ielts", "cet4", "cet6"] as const;
+export const EXAM_IDS = ["cet4", "cet6", "ielts"] as const;
 export type ExamId = (typeof EXAM_IDS)[number];
 
 export const CET_MATERIAL_TYPES = ["news", "conversation", "passage", "lecture"] as const;
@@ -230,12 +230,12 @@ function browserStorage(): VisualModeStorage | null {
 }
 
 export function readExam(storage: VisualModeStorage | null = browserStorage()): ExamId {
-  if (!storage) return "ielts";
+  if (!storage) return "cet4";
   try {
     const raw = storage.getItem(EXAM_STORAGE_KEY);
-    return isExamId(raw) ? raw : "ielts";
+    return isExamId(raw) ? raw : "cet4";
   } catch {
-    return "ielts";
+    return "cet4";
   }
 }
 

@@ -105,10 +105,9 @@ export function PaperReviewSession({
   const errorCounts = useMemo(() => paperErrorCounts(attempt.items), [attempt.items]);
   const wrongCount = attempt.total - attempt.correct;
 
-  const isCetGroup = useMemo(() => {
-    const exam = examOfBookId(detail.bookId, detail.exam);
-    return exam === "cet4" || exam === "cet6";
-  }, [detail.bookId, detail.exam]);
+  const examKind = useMemo(() => examOfBookId(detail.bookId, detail.exam), [detail.bookId, detail.exam]);
+  const isCetGroup = examKind === "cet4" || examKind === "cet6";
+  const showIeltsReviewPlaceholder = showNextGroup && examKind === "ielts";
 
   const coveredQuestionSet = useMemo(() => {
     const set = new Set<number>();
@@ -399,23 +398,29 @@ export function PaperReviewSession({
           <GlassPopover padding="sm" fill>
             <div className={styles.listHead}>
               <UnderlineTabs label={copy.paperReview} value={filter} options={tabs} onChange={setFilter} />
-              {firstCoveredQuestion !== null ? (
-                <Button
-                  variant="local"
-                  size="compact"
-                  onClick={() => {
-                    player.stop();
-                    setDetailQuestion(firstCoveredQuestion);
-                  }}
-                >
-                  进入逐题精讲 ›
-                </Button>
-              ) : null}
-              {mapBlock ? (
-                <Button variant="local" size="compact" onClick={() => setShowMap((open) => !open)}>
-                  {showMap ? copy.paperMapHide : copy.paperMapShow}
-                </Button>
-              ) : null}
+              <div className={styles.listHeadActions}>
+                {firstCoveredQuestion !== null ? (
+                  <Button
+                    variant="local"
+                    size="compact"
+                    onClick={() => {
+                      player.stop();
+                      setDetailQuestion(firstCoveredQuestion);
+                    }}
+                  >
+                    进入逐题精讲 ›
+                  </Button>
+                ) : showIeltsReviewPlaceholder ? (
+                  <Button variant="local" size="compact" disabled>
+                    逐题精讲 · 敬请期待
+                  </Button>
+                ) : null}
+                {mapBlock ? (
+                  <Button variant="local" size="compact" onClick={() => setShowMap((open) => !open)}>
+                    {showMap ? copy.paperMapHide : copy.paperMapShow}
+                  </Button>
+                ) : null}
+              </div>
             </div>
             {visible.length === 0 ? (
               <p className={styles.empty}>{copy.paperReviewNoMistakes}</p>

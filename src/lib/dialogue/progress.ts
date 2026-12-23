@@ -125,7 +125,7 @@ function readStore(storage: KeyValueStorage = getLearningStorage()): DialoguePra
     if (!isRecord(parsed) || parsed.version !== 1) return emptyStore();
     const activeJobByExam: DialoguePracticeStore["activeJobByExam"] = {};
     if (isRecord(parsed.activeJobByExam)) {
-      for (const exam of ["ielts", "cet4", "cet6"] as const) {
+      for (const exam of ["cet4", "cet6", "ielts"] as const) {
         const jobId = parsed.activeJobByExam[exam];
         if (typeof jobId === "string" && jobId.length > 0) activeJobByExam[exam] = jobId;
       }

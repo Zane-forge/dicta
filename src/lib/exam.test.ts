@@ -56,9 +56,9 @@ describe("exam helpers & formatting", () => {
 
   it("persists exam choice and per-exam paper browse preference", () => {
     const store = memoryStorage();
-    expect(readExam(store)).toBe("ielts");
-    writeExam("cet4", store);
     expect(readExam(store)).toBe("cet4");
+    writeExam("ielts", store);
+    expect(readExam(store)).toBe("ielts");
 
     expect(defaultPaperBrowse("ielts").type.kind).toBe("completion");
     expect(defaultPaperBrowse("cet4").type.kind).toBe("choice");

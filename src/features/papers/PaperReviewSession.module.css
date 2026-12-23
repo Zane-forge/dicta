@@ -69,6 +69,12 @@
   border-bottom: var(--glass-rule) solid var(--home-divider);
 }
 
+.listHeadActions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-xs);
+}
+
 .mapPreview {
   padding: var(--space-sm) var(--space-sm) 0;
 }

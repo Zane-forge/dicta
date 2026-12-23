@@ -14,9 +14,9 @@ import { BookIcon, ChartIcon, HeadphonesIcon, PaperIcon } from "./icons";
 import styles from "./Sidebar.module.css";
 
 const EXAM_OPTIONS: readonly GlassTabOption<ExamId>[] = [
-  { value: "ielts", label: copy.examIelts },
   { value: "cet4", label: copy.examCet4 },
   { value: "cet6", label: copy.examCet6 },
+  { value: "ielts", label: copy.examIelts },
 ];
 
 function richLabel(): ReactNode {
