@@ -79,9 +79,9 @@ export const PRACTICE_HISTORY_LIMIT = 4;
 
 /**
  * 真题选题方式、筛选和页码。与听写进度分键，避免把样例状态写进学习记录。
- * 换格式时递增版本，读不到就回到按题型。
+ * 换默认方式或格式时递增版本，读不到就回到按考次/按套卷。
  */
-export const PAPER_BROWSE_STORAGE_KEY = "dicta-paper-browse-v1";
+export const PAPER_BROWSE_STORAGE_KEY = "dicta-paper-browse-v2";
 
 /** 右栏只留最近几条交卷；更早的从「全部」里看，避免侧栏把整页撑出滚动。 */
 export const PAPER_HISTORY_PREVIEW = 3;
@@ -117,7 +117,7 @@ export const ASSISTANT_CHARACTER_ASSETS = {
 } as const;
 
 /** 四六级真题选题偏好的分键前缀，避免覆盖剑雅默认偏好。 */
-export const PAPER_BROWSE_EXAM_KEY_PREFIX = "dicta-paper-browse-v1:";
+export const PAPER_BROWSE_EXAM_KEY_PREFIX = "dicta-paper-browse-v2:";
 
 /** 已登录账号在 localStorage 中的隔离前缀。 */
 export const ACCOUNT_STORAGE_PREFIX = "dicta-acct:";
