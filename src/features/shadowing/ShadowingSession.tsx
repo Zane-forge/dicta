@@ -228,7 +228,7 @@ export function ShadowingSession({
                   audio.toggle();
                 }}
               />
-              <SentenceWave peaks={audio.peaks} progress={audio.progress} />
+              <SentenceWave peaks={audio.peaks} progress={audio.progress} playing={playing} />
               <Button
                 variant="local"
                 className={styles.rate}

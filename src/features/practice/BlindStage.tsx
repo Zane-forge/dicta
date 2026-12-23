@@ -61,16 +61,18 @@ export function BlindStage({
         </div>
       ) : null}
       <div className={styles.transport}>
-        <Button
-          variant="local"
-          className={styles.round}
-          aria-label={transportLabel}
-          aria-pressed={playing}
-          disabled={phase === "error"}
-          icon={playing ? <PauseIcon /> : <PlayIcon />}
-          onClick={onToggle}
-        />
-        <SentenceWave peaks={peaks} progress={progress} />
+        <span className={playing ? `${styles.roundWrap} ${styles.roundPlaying}` : styles.roundWrap}>
+          <Button
+            variant="local"
+            className={styles.round}
+            aria-label={transportLabel}
+            aria-pressed={playing}
+            disabled={phase === "error"}
+            icon={playing ? <PauseIcon /> : <PlayIcon />}
+            onClick={onToggle}
+          />
+        </span>
+        <SentenceWave peaks={peaks} progress={progress} playing={playing} />
         <Button
           variant="local"
           className={styles.rate}

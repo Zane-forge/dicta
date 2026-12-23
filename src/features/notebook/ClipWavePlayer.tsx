@@ -44,7 +44,7 @@ export function ClipWavePlayer({
           if (clip) player.play(clip.id);
         }}
       />
-      <SentenceWave dense peaks={key ? (player.peaks[key] ?? []) : []} progress={isActive ? player.progress : 0} />
+      <SentenceWave dense peaks={key ? (player.peaks[key] ?? []) : []} progress={isActive ? player.progress : 0} playing={isPlaying} />
       <span className={styles.time}>{formatClock(seconds)}</span>
     </div>
   );

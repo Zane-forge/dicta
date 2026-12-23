@@ -1,4 +1,5 @@
 .wave {
+  --wave-unplayed: color-mix(in srgb, var(--wave-ink) 28%, transparent);
   flex: 1 1 auto;
   min-width: 0;
   height: var(--wave-height);
@@ -16,4 +17,35 @@
   min-width: 0;
   min-height: var(--wave-bar-min);
   border-radius: var(--radius-pill);
+  transform-origin: center;
+  transform: scaleY(var(--bar-crest, 1));
+  transition: transform 160ms cubic-bezier(0.22, 1, 0.36, 1), filter 160ms ease;
+  will-change: transform;
+}
+
+.playing .bar {
+  animation: wavePulse var(--bar-dur, 780ms) ease-in-out var(--bar-delay, 0ms) infinite alternate;
+}
+
+.barActive {
+  filter: drop-shadow(0 0 4px color-mix(in srgb, var(--wave-ink) 35%, transparent));
+}
+
+@keyframes wavePulse {
+  0% {
+    scale: 1 0.86;
+  }
+  100% {
+    scale: 1 1.14;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .playing .bar {
+    animation: none;
+  }
+  .bar {
+    transform: none;
+    transition: none;
+  }
 }
