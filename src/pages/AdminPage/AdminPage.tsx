@@ -14,6 +14,7 @@ import {
   type AdminFeedbackSummary,
 } from "../../lib/admin/api";
 import { ApiError, type FeedbackCategory } from "../../lib/auth/types";
+import { AiCostPanel } from "./AiCostPanel";
 import { DailyReviewPanel } from "./DailyReviewPanel";
 import { ReviewAiEvalPanel } from "./ReviewAiEvalPanel";
 import styles from "./AdminPage.module.css";
@@ -77,20 +78,6 @@ function formatTime(isoString: string): string {
   return `${date.getFullYear()}-${pad(date.getMonth() + 1)}-${pad(date.getDate())} ${pad(date.getHours())}:${pad(date.getMinutes())}`;
 }
 
-function formatNumber(n: number): string {
-  return n.toLocaleString("zh-CN");
-}
-
-function formatCny(n: number): string {
-  return `¥${n.toFixed(4)}`;
-}
-
-function formatBytes(bytes: number): string {
-  if (bytes <= 0) return "0 KB";
-  if (bytes < 1024 * 1024) return `${(bytes / 1024).toFixed(1)} KB`;
-  return `${(bytes / (1024 * 1024)).toFixed(2)} MB`;
-}
-
 function getAuthErrorMessage(err: unknown): string {
   if (err instanceof ApiError) {
     if (err.status === 401) return "管理口令不正确，请重新输入";
@@ -125,6 +112,7 @@ export function AdminPage() {
   const listSeqRef = useRef(0);
 
   const [dailyCost, setDailyCost] = useState<AdminDailyCostResponse | null>(null);
+  const [costRangeDays, setCostRangeDays] = useState<7 | 30 | 90>(30);
   const [costLoading, setCostLoading] = useState(false);
   const [costError, setCostError] = useState<string | null>(null);
   const costAbortRef = useRef<AbortController | null>(null);
@@ -153,7 +141,7 @@ export function AdminPage() {
   }, []);
 
   const loadDailyCost = useCallback(
-    async (activeToken: string) => {
+    async (activeToken: string, days: number = costRangeDays) => {
       costAbortRef.current?.abort();
       const controller = new AbortController();
       costAbortRef.current = controller;
@@ -162,7 +150,7 @@ export function AdminPage() {
       setCostLoading(true);
       setCostError(null);
       try {
-        const res = await fetchAdminDailyCost(activeToken, 30, controller.signal);
+        const res = await fetchAdminDailyCost(activeToken, days, controller.signal);
         if (reqSeq !== costSeqRef.current) return;
         setDailyCost(res);
       } catch (err) {
@@ -179,7 +167,7 @@ export function AdminPage() {
         }
       }
     },
-    [logout],
+    [costRangeDays, logout],
   );
 
   const loadList = useCallback(
@@ -243,11 +231,11 @@ export function AdminPage() {
 
   useEffect(() => {
     if (!token || activeModule !== "daily-cost") return;
-    void loadDailyCost(token);
+    void loadDailyCost(token, costRangeDays);
     return () => {
       costAbortRef.current?.abort();
     };
-  }, [token, activeModule, loadDailyCost]);
+  }, [token, activeModule, costRangeDays, loadDailyCost]);
 
   useEffect(() => {
     if (!previewId || !token) return;
@@ -510,289 +498,13 @@ export function AdminPage() {
             onUnauthorized={(msg) => logout(msg)}
           />
         ) : activeModule === "daily-cost" ? (
-          <>
-            <section className={styles.summaryGrid} aria-label="每日精选成本概览">
-              <div className={styles.summaryCard}>
-                <span className={styles.summaryLabel}>
-                  累计预估花费{dailyCost?.totals.hasUnpriced ? "（已定价部分）" : ""}
-                </span>
-                <span className={styles.summaryValue}>
-                  {dailyCost ? formatCny(dailyCost.totals.pricedOffPeakCny) : "—"}
-                </span>
-                <span className={styles.summarySub}>
-                  {dailyCost
-                    ? `空闲半价 · 高峰 ${formatCny(dailyCost.totals.pricedPeakCny)}`
-                    : "最近 30 天"}
-                </span>
-              </div>
-              <div className={styles.summaryCard}>
-                <span className={styles.summaryLabel}>累计调用次数</span>
-                <span className={styles.summaryValue}>
-                  {dailyCost ? formatNumber(dailyCost.totals.calls) : "—"}
-                </span>
-                <span className={styles.summarySub}>
-                  {dailyCost ? `覆盖 ${dailyCost.totals.days} 天` : "按北京时间统计"}
-                </span>
-              </div>
-              <div className={styles.summaryCard}>
-                <span className={styles.summaryLabel}>缓存命中率</span>
-                <span className={`${styles.summaryValue} ${styles.summaryAdopted}`}>
-                  {dailyCost ? `${dailyCost.totals.cacheHitRate.toFixed(1)}%` : "—"}
-                </span>
-                <span className={styles.summarySub}>
-                  {dailyCost
-                    ? `命中 ${formatNumber(dailyCost.totals.cacheHitTokens)} / ${formatNumber(dailyCost.totals.inputTokens)}`
-                    : "DeepSeek 自动前缀缓存"}
-                </span>
-              </div>
-              <div className={styles.summaryCard}>
-                <span className={styles.summaryLabel}>总输出 Token</span>
-                <span className={styles.summaryValue}>
-                  {dailyCost ? formatNumber(dailyCost.totals.outputTokens) : "—"}
-                </span>
-                <span className={styles.summarySub}>
-                  {dailyCost ? `总输入 ${formatNumber(dailyCost.totals.inputTokens)}` : "写稿 + 出题 + 审稿"}
-                </span>
-              </div>
-            </section>
-
-            {costError ? (
-              <p className={styles.errorBanner} role="alert">
-                {costError}
-              </p>
-            ) : null}
-
-            {dailyCost?.totals.skippedLines ? (
-              <p className={styles.costNotice}>
-                注：累计跳过 {dailyCost.totals.skippedLines} 条残缺或格式异常的调用日志记录。
-              </p>
-            ) : null}
-
-            {dailyCost?.configuredServices && dailyCost.configuredServices.length > 0 ? (
-              <section className={styles.costTableWrap} aria-label="全站计费服务配置状态">
-                <table className={styles.costTable}>
-                  <thead>
-                    <tr>
-                      <th>计费模块</th>
-                      <th>环境变量</th>
-                      <th>当前模型 / 通道</th>
-                      <th>状态</th>
-                      <th>计费说明</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    {dailyCost.configuredServices.map((svc) => (
-                      <tr key={svc.id}>
-                        <td><strong>{svc.title}</strong></td>
-                        <td className={styles.monoCell}>{svc.envKey}</td>
-                        <td className={styles.monoCell}>
-                          <span className={styles.contextTag}>{svc.model}</span>
-                        </td>
-                        <td>
-                          <span
-                            className={`${styles.badge} ${
-                              svc.configured ? styles.badgeAdopted : styles.badgeDismissed
-                            }`}
-                          >
-                            {svc.configured ? "已配置" : "未配置"}
-                          </span>
-                        </td>
-                        <td className={styles.cellSub}>{svc.pricingNote}</td>
-                      </tr>
-                    ))}
-                  </tbody>
-                </table>
-              </section>
-            ) : null}
-
-            {dailyCost?.realtimeModules && dailyCost.realtimeModules.length > 0 ? (
-              <section className={styles.costTableWrap} aria-label="实时用户消耗统计">
-                <table className={styles.costTable}>
-                  <thead>
-                    <tr>
-                      <th>实时消耗模块（近 30 天）</th>
-                      <th>有效调用 / 拦截省下</th>
-                      <th>用量明细</th>
-                      <th>预估花费（参考）</th>
-                      <th>模型</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    {dailyCost.realtimeModules.map((mod) => (
-                      <tr key={mod.module}>
-                        <td>
-                          <strong>{mod.title}</strong>
-                          <div className={styles.cellSub}>{mod.unitLabel}</div>
-                        </td>
-                        <td className={styles.monoCell}>
-                          {formatNumber(mod.calls)} 次
-                          {mod.blocked > 0 ? (
-                            <span className={styles.cellSub}>（拦截 {formatNumber(mod.blocked)} 次）</span>
-                          ) : null}
-                        </td>
-                        <td className={styles.monoCell}>
-                          {mod.inputTokens > 0 || mod.outputTokens > 0 ? (
-                            <>
-                              入 {formatNumber(mod.inputTokens)}（{mod.cacheHitRate.toFixed(1)}%） / 出 {formatNumber(mod.outputTokens)}
-                            </>
-                          ) : mod.audioBytes > 0 ? (
-                            `音频 ${formatBytes(mod.audioBytes)}`
-                          ) : mod.images > 0 ? (
-                            `图片 ${formatNumber(mod.images)} 张`
-                          ) : mod.smsCount > 0 ? (
-                            `短信 ${formatNumber(mod.smsCount)} 条`
-                          ) : (
-                            "—"
-                          )}
-                        </td>
-                        <td className={styles.monoCell}>
-                          {mod.pricedOffPeakCny > 0 ? (
-                            <>
-                              <strong>{formatCny(mod.pricedOffPeakCny)}</strong>
-                              {mod.hasUnpriced ? <span className={styles.cellSub}>（部分未定价）</span> : null}
-                            </>
-                          ) : mod.calls > 0 ? (
-                            <span className={styles.cellSub}>按云账单结算</span>
-                          ) : (
-                            "—"
-                          )}
-                        </td>
-                        <td>
-                          <div className={styles.modelList}>
-                            {mod.models.length > 0 ? (
-                              mod.models.map((m) => (
-                                <span key={m} className={styles.contextTag}>
-                                  {m}
-                                </span>
-                              ))
-                            ) : (
-                              <span className={styles.cellSub}>暂无调用</span>
-                            )}
-                          </div>
-                        </td>
-                      </tr>
-                    ))}
-                  </tbody>
-                </table>
-              </section>
-            ) : null}
-
-            {dailyCost?.batches && dailyCost.batches.length > 0 ? (
-              <section className={styles.costTableWrap} aria-label="专项批量生产成本">
-                <table className={styles.costTable}>
-                  <thead>
-                    <tr>
-                      <th>专项生产项目</th>
-                      <th>日期</th>
-                      <th>产出规模</th>
-                      <th>模型 / 调用</th>
-                      <th>输入 Token（命中率）</th>
-                      <th>输出 Token</th>
-                      <th>预估花费（空闲 / 高峰）</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    {dailyCost.batches.map((b) => (
-                      <tr key={b.id}>
-                        <td>
-                          <strong>{b.title}</strong>
-                          {b.note ? <div className={styles.cellSub}>{b.note}</div> : null}
-                        </td>
-                        <td className={styles.monoCell}>{b.date}</td>
-                        <td>{b.scope}</td>
-                        <td className={styles.monoCell}>
-                          <span className={styles.contextTag}>
-                            {b.model} · {formatNumber(b.calls)}次
-                          </span>
-                        </td>
-                        <td className={styles.monoCell}>
-                          {formatNumber(b.inputTokens)}
-                          <span className={styles.cellSub}>（{b.cacheHitRate.toFixed(1)}%）</span>
-                        </td>
-                        <td className={styles.monoCell}>{formatNumber(b.outputTokens)}</td>
-                        <td className={styles.monoCell}>
-                          {b.actualCny !== null ? (
-                            <>
-                              <strong>{formatCny(b.actualCny)}</strong>
-                              <span className={styles.cellSub}>（实付）</span>
-                            </>
-                          ) : b.offPeakCny !== null && b.peakCny !== null ? (
-                            <>
-                              <strong>{formatCny(b.offPeakCny)}</strong>
-                              <span className={styles.cellSub}> / {formatCny(b.peakCny)}</span>
-                            </>
-                          ) : (
-                            "—"
-                          )}
-                        </td>
-                      </tr>
-                    ))}
-                  </tbody>
-                </table>
-              </section>
-            ) : null}
-
-            {costLoading && !dailyCost ? (
-              <div className={styles.empty}>正在加载每日精选成本…</div>
-            ) : !dailyCost || dailyCost.days.length === 0 ? (
-              <div className={styles.empty}>暂无每日精选调用记录（运行每日生成脚本后会自动统计在这里）</div>
-            ) : (
-              <section className={styles.costTableWrap} aria-label="按日成本明细">
-                <table className={styles.costTable}>
-                  <thead>
-                    <tr>
-                      <th>日期</th>
-                      <th>完成 / 通过</th>
-                      <th>调用次数</th>
-                      <th>输入 Token（命中率）</th>
-                      <th>输出 Token</th>
-                      <th>预估花费（空闲 / 高峰）</th>
-                      <th>模型明细</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    {dailyCost.days.map((row) => (
-                      <tr key={row.day}>
-                        <td className={styles.monoCell}>{row.day}</td>
-                        <td className={styles.monoCell}>
-                          {row.completedSlots} / {row.approvedSlots}
-                        </td>
-                        <td className={styles.monoCell}>{formatNumber(row.calls)}</td>
-                        <td className={styles.monoCell}>
-                          {formatNumber(row.inputTokens)}
-                          <span className={styles.cellSub}>（{row.cacheHitRate.toFixed(1)}%）</span>
-                        </td>
-                        <td className={styles.monoCell}>{formatNumber(row.outputTokens)}</td>
-                        <td className={styles.monoCell}>
-                          {row.offPeakCny !== null && row.peakCny !== null ? (
-                            <>
-                              <strong>{formatCny(row.offPeakCny)}</strong>
-                              <span className={styles.cellSub}> / {formatCny(row.peakCny)}</span>
-                            </>
-                          ) : (
-                            <>
-                              <strong>{formatCny(row.pricedOffPeakCny)}</strong>
-                              <span className={styles.cellSub}>（含未定价模型）</span>
-                            </>
-                          )}
-                        </td>
-                        <td>
-                          <div className={styles.modelList}>
-                            {row.models.map((m) => (
-                              <span key={m.key} className={styles.contextTag}>
-                                {m.key} · {m.calls}次
-                                {m.offPeakCny === null ? " · 未定价" : ""}
-                              </span>
-                            ))}
-                          </div>
-                        </td>
-                      </tr>
-                    ))}
-                  </tbody>
-                </table>
-              </section>
-            )}
-          </>
+          <AiCostPanel
+            data={dailyCost}
+            loading={costLoading}
+            error={costError}
+            rangeDays={costRangeDays}
+            onChangeRangeDays={(nextDays) => setCostRangeDays(nextDays)}
+          />
         ) : (
           <>
         <section className={styles.summaryGrid} aria-label="核心统计">

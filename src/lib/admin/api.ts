@@ -164,6 +164,54 @@ export interface AdminRealtimeCostTotals {
   hasUnpriced: boolean;
 }
 
+export interface AdminCostApiBreakdownItem {
+  id: string;
+  title: string;
+  envKey: string;
+  purpose: string;
+  unitLabel: string;
+  configured?: boolean;
+  calls: number;
+  blocked: number;
+  inputTokens: number;
+  cacheHitTokens: number;
+  outputTokens: number;
+  audioBytes: number;
+  images: number;
+  smsCount: number;
+  pricedOffPeakCny: number;
+  pricedPeakCny: number;
+  hasUnpriced: boolean;
+  models: string[];
+}
+
+export interface AdminCostTimelineDayItem {
+  day: string;
+  calls: number;
+  inputTokens: number;
+  cacheHitTokens: number;
+  outputTokens: number;
+  pricedOffPeakCny: number;
+  pricedPeakCny: number;
+  cumulativeOffPeakCny: number;
+  cumulativePeakCny: number;
+  hasUnpriced: boolean;
+  apis: AdminCostApiBreakdownItem[];
+}
+
+export interface AdminCostGrandTotals {
+  days: number;
+  calls: number;
+  blocked: number;
+  inputTokens: number;
+  cacheHitTokens: number;
+  outputTokens: number;
+  cacheHitRate: number;
+  pricedOffPeakCny: number;
+  pricedPeakCny: number;
+  hasUnpriced: boolean;
+}
+
 export interface AdminDailyCostResponse {
   totals: {
     days: number;
@@ -186,6 +234,9 @@ export interface AdminDailyCostResponse {
   configuredServices?: AdminConfiguredCostServiceItem[];
   realtimeModules?: AdminRealtimeCostModuleItem[];
   realtimeTotals?: AdminRealtimeCostTotals;
+  timeline?: AdminCostTimelineDayItem[];
+  apiTotals?: AdminCostApiBreakdownItem[];
+  grandTotals?: AdminCostGrandTotals;
 }
 
 export interface AdminDailyApprovalMeta {

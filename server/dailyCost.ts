@@ -15,13 +15,112 @@ const MODEL_PRICING_CNY_PER_M: Record<string, readonly [number, number, number, 
   "deepseek-chat": [0.2, 2.0, 3.0, 0.2, 2.0, 3.0],
 };
 
-const REALTIME_MODULE_META: ReadonlyArray<{ id: UsageLogModule; title: string; unitLabel: string }> = [
-  { id: "review_ai", title: "四六级复盘 AI 追问", unitLabel: "Token（DeepSeek）" },
-  { id: "shadowing_asr", title: "轻量跟读语音转文字", unitLabel: "音频识别（百炼 ASR）" },
-  { id: "import_ocr", title: "用户导入素材识图", unitLabel: "图片 OCR（百炼 VL）" },
-  { id: "dialogue_ai", title: "AI 错词对话与语音", unitLabel: "文本 / TTS" },
-  { id: "sms_auth", title: "登录短信验证码", unitLabel: "短信条数（阿里云 PNVS）" },
+const REALTIME_MODULE_META: ReadonlyArray<{ id: UsageLogModule; title: string; envKey: string; purpose: string; unitLabel: string }> = [
+  {
+    id: "review_ai",
+    title: "四六级复盘 AI 追问",
+    envKey: "REVIEW_AI_API_KEY",
+    purpose: "用户做完四六级真题后，针对错题和听力原句进行 AI 逐句追问与解析",
+    unitLabel: "Token（DeepSeek）",
+  },
+  {
+    id: "shadowing_asr",
+    title: "轻量跟读语音转文字",
+    envKey: "DASHSCOPE_API_KEY",
+    purpose: "将用户跟读录音转为文字，用于跟读打分与发音核对",
+    unitLabel: "音频识别（百炼 ASR）",
+  },
+  {
+    id: "import_ocr",
+    title: "用户导入素材识图",
+    envKey: "IMPORT_OCR_API_KEY",
+    purpose: "识别用户拍照或截图上传的英文听力题目与原文",
+    unitLabel: "图片 OCR（百炼 VL）",
+  },
+  {
+    id: "dialogue_ai",
+    title: "AI 错词对话与语音",
+    envKey: "DEEPSEEK_API_KEY",
+    purpose: "把用户错题本里的生词编成真实情景对话并合成配套录音",
+    unitLabel: "文本 / TTS",
+  },
+  {
+    id: "sms_auth",
+    title: "登录短信验证码",
+    envKey: "ALIYUN_ACCESS_KEY_ID",
+    purpose: "发送手机号注册与登录验证码短信",
+    unitLabel: "短信条数（阿里云 PNVS）",
+  },
 ];
+
+const ALL_API_META: Record<string, { title: string; envKey: string; purpose: string; unitLabel: string }> = {
+  daily_llm: {
+    title: "每日精选生成与审稿",
+    envKey: "DAILY_LLM_API_KEY",
+    purpose: "每晚 19:00 自动生成次日四六级/雅思 12 篇泛听原文与题目，以及 23:30 AI 自动复核与补救",
+    unitLabel: "Token（DeepSeek）",
+  },
+  copilot_batch: {
+    title: "真题解析批量生产",
+    envKey: "COPILOT_CONTENT_API_KEY",
+    purpose: "离线批量生成剑雅/四六级真题库解析与精听挖空数据",
+    unitLabel: "离线批量 Token",
+  },
+  ...Object.fromEntries(
+    REALTIME_MODULE_META.map((m) => [
+      m.id,
+      { title: m.title, envKey: m.envKey, purpose: m.purpose, unitLabel: m.unitLabel },
+    ]),
+  ),
+};
+
+export interface CostApiBreakdownItem {
+  id: string;
+  title: string;
+  envKey: string;
+  purpose: string;
+  unitLabel: string;
+  configured?: boolean;
+  calls: number;
+  blocked: number;
+  inputTokens: number;
+  cacheHitTokens: number;
+  outputTokens: number;
+  audioBytes: number;
+  images: number;
+  smsCount: number;
+  pricedOffPeakCny: number;
+  pricedPeakCny: number;
+  hasUnpriced: boolean;
+  models: string[];
+}
+
+export interface CostTimelineDayItem {
+  day: string;
+  calls: number;
+  inputTokens: number;
+  cacheHitTokens: number;
+  outputTokens: number;
+  pricedOffPeakCny: number;
+  pricedPeakCny: number;
+  cumulativeOffPeakCny: number;
+  cumulativePeakCny: number;
+  hasUnpriced: boolean;
+  apis: CostApiBreakdownItem[];
+}
+
+export interface CostGrandTotals {
+  days: number;
+  calls: number;
+  blocked: number;
+  inputTokens: number;
+  cacheHitTokens: number;
+  outputTokens: number;
+  cacheHitRate: number;
+  pricedOffPeakCny: number;
+  pricedPeakCny: number;
+  hasUnpriced: boolean;
+}
 
 export interface ConfiguredCostServiceItem {
   id: string;
@@ -153,6 +252,9 @@ export interface DailyCostSummaryResponse {
   configuredServices?: ConfiguredCostServiceItem[];
   realtimeModules?: RealtimeCostModuleItem[];
   realtimeTotals?: RealtimeCostTotals;
+  timeline: CostTimelineDayItem[];
+  apiTotals: CostApiBreakdownItem[];
+  grandTotals: CostGrandTotals;
 }
 
 function round4(n: number): number {
@@ -518,40 +620,46 @@ function buildConfiguredServices(config?: Config): ConfiguredCostServiceItem[] |
 function summarizeRealtimeCosts(
   usageLogsDir: string | undefined,
   limit: number,
-): { realtimeModules: RealtimeCostModuleItem[]; realtimeTotals: RealtimeCostTotals } {
-  const buckets = new Map<
-    UsageLogModule,
-    {
-      calls: number;
-      blocked: number;
-      hit: number;
-      miss: number;
-      out: number;
-      audioBytes: number;
-      images: number;
-      smsCount: number;
-      pricedOffPeak: number;
-      pricedPeak: number;
-      hasUnpriced: boolean;
-      models: Set<string>;
-    }
-  >();
+): {
+  realtimeModules: RealtimeCostModuleItem[];
+  realtimeTotals: RealtimeCostTotals;
+  realtimeByDay: Map<string, Map<UsageLogModule, CostApiBreakdownItem>>;
+} {
+  type Bucket = {
+    calls: number;
+    blocked: number;
+    hit: number;
+    miss: number;
+    out: number;
+    audioBytes: number;
+    images: number;
+    smsCount: number;
+    pricedOffPeak: number;
+    pricedPeak: number;
+    hasUnpriced: boolean;
+    models: Set<string>;
+  };
+
+  const makeEmptyBucket = (): Bucket => ({
+    calls: 0,
+    blocked: 0,
+    hit: 0,
+    miss: 0,
+    out: 0,
+    audioBytes: 0,
+    images: 0,
+    smsCount: 0,
+    pricedOffPeak: 0,
+    pricedPeak: 0,
+    hasUnpriced: false,
+    models: new Set(),
+  });
+
+  const buckets = new Map<UsageLogModule, Bucket>();
+  const dayBuckets = new Map<string, Map<UsageLogModule, Bucket>>();
 
   for (const meta of REALTIME_MODULE_META) {
-    buckets.set(meta.id, {
-      calls: 0,
-      blocked: 0,
-      hit: 0,
-      miss: 0,
-      out: 0,
-      audioBytes: 0,
-      images: 0,
-      smsCount: 0,
-      pricedOffPeak: 0,
-      pricedPeak: 0,
-      hasUnpriced: false,
-      models: new Set(),
-    });
+    buckets.set(meta.id, makeEmptyBucket());
   }
 
   let dayFiles: string[] = [];
@@ -568,6 +676,9 @@ function summarizeRealtimeCosts(
 
   let activeDays = 0;
   for (const file of dayFiles) {
+    const match = DAY_JSONL_RE.exec(file);
+    if (!match) continue;
+    const dayKey = match[1]!;
     let rawText = "";
     try {
       rawText = readFileSync(join(usageLogsDir!, file), "utf8");
@@ -590,6 +701,17 @@ function summarizeRealtimeCosts(
       if (!bucket) continue;
       hasRow = true;
 
+      let perDayMap = dayBuckets.get(dayKey);
+      if (!perDayMap) {
+        perDayMap = new Map();
+        dayBuckets.set(dayKey, perDayMap);
+      }
+      let dayBucket = perDayMap.get(mod);
+      if (!dayBucket) {
+        dayBucket = makeEmptyBucket();
+        perDayMap.set(mod, dayBucket);
+      }
+
       const rowCalls = parseNonNegInt(rec.calls) ?? 0;
       const rowBlocked = parseNonNegInt(rec.blocked) ?? 0;
       const hit = parseNonNegInt(rec.cacheHitTokens) ?? 0;
@@ -607,27 +729,57 @@ function summarizeRealtimeCosts(
       const baseUrl = String(rec.baseUrl || OFFICIAL_DEEPSEEK_BASE_URL).replace(/\/+$/, "");
       const official = baseUrl === OFFICIAL_DEEPSEEK_BASE_URL;
 
-      bucket.calls += rowCalls;
-      bucket.blocked += rowBlocked;
-      bucket.hit += hit;
-      bucket.miss += miss;
-      bucket.out += out;
-      bucket.audioBytes += audioBytes;
-      bucket.images += images;
-      bucket.smsCount += smsCount;
-      if (model) bucket.models.add(model);
+      for (const target of [bucket, dayBucket]) {
+        target.calls += rowCalls;
+        target.blocked += rowBlocked;
+        target.hit += hit;
+        target.miss += miss;
+        target.out += out;
+        target.audioBytes += audioBytes;
+        target.images += images;
+        target.smsCount += smsCount;
+        if (model) target.models.add(model);
 
-      if (rowCalls > 0) {
-        const rates = official && model ? MODEL_PRICING_CNY_PER_M[model] : undefined;
-        if (rates && hit + miss + out > 0) {
-          bucket.pricedOffPeak += (hit * rates[0] + miss * rates[1] + out * rates[2]) / 1_000_000;
-          bucket.pricedPeak += (hit * rates[3] + miss * rates[4] + out * rates[5]) / 1_000_000;
-        } else {
-          bucket.hasUnpriced = true;
+        if (rowCalls > 0) {
+          const rates = official && model ? MODEL_PRICING_CNY_PER_M[model] : undefined;
+          if (rates && hit + miss + out > 0) {
+            target.pricedOffPeak += (hit * rates[0] + miss * rates[1] + out * rates[2]) / 1_000_000;
+            target.pricedPeak += (hit * rates[3] + miss * rates[4] + out * rates[5]) / 1_000_000;
+          } else {
+            target.hasUnpriced = true;
+          }
         }
       }
     }
     if (hasRow) activeDays += 1;
+  }
+
+  const realtimeByDay = new Map<string, Map<UsageLogModule, CostApiBreakdownItem>>();
+  for (const [dayKey, perDayMap] of dayBuckets.entries()) {
+    const outMap = new Map<UsageLogModule, CostApiBreakdownItem>();
+    for (const [mod, b] of perDayMap.entries()) {
+      const meta = ALL_API_META[mod]!;
+      outMap.set(mod, {
+        id: mod,
+        title: meta.title,
+        envKey: meta.envKey,
+        purpose: meta.purpose,
+        unitLabel: meta.unitLabel,
+        calls: b.calls,
+        blocked: b.blocked,
+        inputTokens: b.hit + b.miss,
+        cacheHitTokens: b.hit,
+        outputTokens: b.out,
+        audioBytes: b.audioBytes,
+        images: b.images,
+        smsCount: b.smsCount,
+        pricedOffPeakCny: round4(b.pricedOffPeak),
+        pricedPeakCny: round4(b.pricedPeak),
+        hasUnpriced: b.hasUnpriced,
+        models: [...b.models],
+      });
+    }
+    realtimeByDay.set(dayKey, outMap);
   }
 
   let totalCalls = 0;
@@ -688,6 +840,7 @@ function summarizeRealtimeCosts(
       pricedPeakCny: round4(totalPeak),
       hasUnpriced: totalHasUnpriced,
     },
+    realtimeByDay,
   };
 }
 
@@ -741,7 +894,261 @@ export function summarizeDailyCosts(
   const cacheHitRate = inputTokens > 0 ? round1((cacheHitTokens / inputTokens) * 100) : 0;
   const { batches, batchTotals } = summarizeBatchCosts(options.batchCostsPath);
   const configuredServices = buildConfiguredServices(options.config);
-  const { realtimeModules, realtimeTotals } = summarizeRealtimeCosts(options.usageLogsDir, limit);
+  const { realtimeModules, realtimeTotals, realtimeByDay } = summarizeRealtimeCosts(options.usageLogsDir, limit);
+
+  const configuredById = new Map((configuredServices ?? []).map((s) => [s.id, s.configured]));
+  const dailyByDay = new Map(days.map((d) => [d.day, d]));
+  const batchByDay = new Map<string, BatchCostItem[]>();
+  for (const b of batches) {
+    if (!DAY_DIR_RE.test(b.date)) continue;
+    const list = batchByDay.get(b.date) ?? [];
+    list.push(b);
+    batchByDay.set(b.date, list);
+  }
+
+  const allDayKeys = [...new Set([...dailyByDay.keys(), ...realtimeByDay.keys(), ...batchByDay.keys()])]
+    .sort((a, b) => a.localeCompare(b))
+    .slice(-limit);
+
+  let cumulativeOffPeak = 0;
+  let cumulativePeak = 0;
+  const timeline: CostTimelineDayItem[] = allDayKeys.map((dayKey) => {
+    const apis: CostApiBreakdownItem[] = [];
+    const dailyRow = dailyByDay.get(dayKey);
+    if (dailyRow && (dailyRow.calls > 0 || dailyRow.completedSlots > 0)) {
+      const meta = ALL_API_META.daily_llm!;
+      apis.push({
+        id: "daily_llm",
+        title: meta.title,
+        envKey: meta.envKey,
+        purpose: meta.purpose,
+        unitLabel: meta.unitLabel,
+        configured: configuredById.get("daily_llm"),
+        calls: dailyRow.calls,
+        blocked: 0,
+        inputTokens: dailyRow.inputTokens,
+        cacheHitTokens: dailyRow.cacheHitTokens,
+        outputTokens: dailyRow.outputTokens,
+        audioBytes: 0,
+        images: 0,
+        smsCount: 0,
+        pricedOffPeakCny: dailyRow.pricedOffPeakCny,
+        pricedPeakCny: dailyRow.pricedPeakCny,
+        hasUnpriced: dailyRow.hasUnpriced,
+        models: dailyRow.models.map((m) => m.model),
+      });
+    }
+
+    const rtMap = realtimeByDay.get(dayKey);
+    if (rtMap) {
+      for (const item of rtMap.values()) {
+        apis.push({
+          ...item,
+          configured: configuredById.get(item.id),
+        });
+      }
+    }
+
+    const dayBatches = batchByDay.get(dayKey);
+    if (dayBatches && dayBatches.length > 0) {
+      const meta = ALL_API_META.copilot_batch!;
+      let bCalls = 0;
+      let bInput = 0;
+      let bHit = 0;
+      let bOut = 0;
+      let bOff = 0;
+      let bPeak = 0;
+      let bUnpriced = false;
+      const bModels = new Set<string>();
+      for (const b of dayBatches) {
+        bCalls += b.calls;
+        bInput += b.inputTokens;
+        bHit += b.cacheHitTokens;
+        bOut += b.outputTokens;
+        if (b.actualCny !== null) {
+          bOff += b.actualCny;
+          bPeak += b.actualCny;
+        } else if (b.offPeakCny !== null && b.peakCny !== null) {
+          bOff += b.offPeakCny;
+          bPeak += b.peakCny;
+        } else {
+          bUnpriced = true;
+        }
+        if (b.model) bModels.add(b.model);
+      }
+      apis.push({
+        id: "copilot_batch",
+        title: meta.title,
+        envKey: meta.envKey,
+        purpose: meta.purpose,
+        unitLabel: meta.unitLabel,
+        configured: configuredById.get("copilot_batch"),
+        calls: bCalls,
+        blocked: 0,
+        inputTokens: bInput,
+        cacheHitTokens: bHit,
+        outputTokens: bOut,
+        audioBytes: 0,
+        images: 0,
+        smsCount: 0,
+        pricedOffPeakCny: round4(bOff),
+        pricedPeakCny: round4(bPeak),
+        hasUnpriced: bUnpriced,
+        models: [...bModels],
+      });
+    }
+
+    apis.sort((a, b) => b.pricedOffPeakCny - a.pricedOffPeakCny || b.calls - a.calls);
+
+    let dayCalls = 0;
+    let dayInput = 0;
+    let dayHit = 0;
+    let dayOut = 0;
+    let dayOff = 0;
+    let dayPeak = 0;
+    let dayUnpriced = false;
+    for (const a of apis) {
+      dayCalls += a.calls;
+      dayInput += a.inputTokens;
+      dayHit += a.cacheHitTokens;
+      dayOut += a.outputTokens;
+      dayOff += a.pricedOffPeakCny;
+      dayPeak += a.pricedPeakCny;
+      if (a.hasUnpriced) dayUnpriced = true;
+    }
+    cumulativeOffPeak += dayOff;
+    cumulativePeak += dayPeak;
+
+    return {
+      day: dayKey,
+      calls: dayCalls,
+      inputTokens: dayInput,
+      cacheHitTokens: dayHit,
+      outputTokens: dayOut,
+      pricedOffPeakCny: round4(dayOff),
+      pricedPeakCny: round4(dayPeak),
+      cumulativeOffPeakCny: round4(cumulativeOffPeak),
+      cumulativePeakCny: round4(cumulativePeak),
+      hasUnpriced: dayUnpriced,
+      apis,
+    };
+  });
+
+  // 全周期各 API 累计汇总（包含所有 7 个已定义 API，方便管理员一眼看清每个 API 的作用与消耗）
+  const apiOrder = [
+    "daily_llm",
+    "review_ai",
+    "shadowing_asr",
+    "import_ocr",
+    "dialogue_ai",
+    "sms_auth",
+    "copilot_batch",
+  ] as const;
+
+  const dailyModels = [...new Set(days.flatMap((d) => d.models.map((m) => m.model)))];
+  const batchModels = [...new Set(batches.map((b) => b.model).filter(Boolean))];
+  const rtById = new Map(realtimeModules.map((m) => [m.module, m]));
+
+  const apiTotals: CostApiBreakdownItem[] = apiOrder.map((id) => {
+    const meta = ALL_API_META[id]!;
+    const configured = configuredById.get(id);
+    if (id === "daily_llm") {
+      return {
+        id,
+        title: meta.title,
+        envKey: meta.envKey,
+        purpose: meta.purpose,
+        unitLabel: meta.unitLabel,
+        configured,
+        calls,
+        blocked: 0,
+        inputTokens,
+        cacheHitTokens,
+        outputTokens,
+        audioBytes: 0,
+        images: 0,
+        smsCount: 0,
+        pricedOffPeakCny: round4(pricedOffPeak),
+        pricedPeakCny: round4(pricedPeak),
+        hasUnpriced,
+        models: dailyModels,
+      };
+    }
+    if (id === "copilot_batch") {
+      let actualOrOff = 0;
+      let actualOrPeak = 0;
+      let batchUnpriced = false;
+      for (const b of batches) {
+        if (b.actualCny !== null) {
+          actualOrOff += b.actualCny;
+          actualOrPeak += b.actualCny;
+        } else if (b.offPeakCny !== null && b.peakCny !== null) {
+          actualOrOff += b.offPeakCny;
+          actualOrPeak += b.peakCny;
+        } else {
+          batchUnpriced = true;
+        }
+      }
+      return {
+        id,
+        title: meta.title,
+        envKey: meta.envKey,
+        purpose: meta.purpose,
+        unitLabel: meta.unitLabel,
+        configured,
+        calls: batchTotals.calls,
+        blocked: 0,
+        inputTokens: batchTotals.inputTokens,
+        cacheHitTokens: batchTotals.cacheHitTokens,
+        outputTokens: batchTotals.outputTokens,
+        audioBytes: 0,
+        images: 0,
+        smsCount: 0,
+        pricedOffPeakCny: round4(actualOrOff),
+        pricedPeakCny: round4(actualOrPeak),
+        hasUnpriced: batchUnpriced,
+        models: batchModels,
+      };
+    }
+    const rt = rtById.get(id);
+    return {
+      id,
+      title: meta.title,
+      envKey: meta.envKey,
+      purpose: meta.purpose,
+      unitLabel: meta.unitLabel,
+      configured,
+      calls: rt?.calls ?? 0,
+      blocked: rt?.blocked ?? 0,
+      inputTokens: rt?.inputTokens ?? 0,
+      cacheHitTokens: rt?.cacheHitTokens ?? 0,
+      outputTokens: rt?.outputTokens ?? 0,
+      audioBytes: rt?.audioBytes ?? 0,
+      images: rt?.images ?? 0,
+      smsCount: rt?.smsCount ?? 0,
+      pricedOffPeakCny: rt?.pricedOffPeakCny ?? 0,
+      pricedPeakCny: rt?.pricedPeakCny ?? 0,
+      hasUnpriced: rt?.hasUnpriced ?? false,
+      models: rt?.models ?? [],
+    };
+  });
+
+  apiTotals.sort((a, b) => b.pricedOffPeakCny - a.pricedOffPeakCny || b.calls - a.calls);
+
+  const grandInput = apiTotals.reduce((acc, item) => acc + item.inputTokens, 0);
+  const grandHit = apiTotals.reduce((acc, item) => acc + item.cacheHitTokens, 0);
+  const grandTotals: CostGrandTotals = {
+    days: timeline.length,
+    calls: apiTotals.reduce((acc, item) => acc + item.calls, 0),
+    blocked: apiTotals.reduce((acc, item) => acc + item.blocked, 0),
+    inputTokens: grandInput,
+    cacheHitTokens: grandHit,
+    outputTokens: apiTotals.reduce((acc, item) => acc + item.outputTokens, 0),
+    cacheHitRate: grandInput > 0 ? round1((grandHit / grandInput) * 100) : 0,
+    pricedOffPeakCny: round4(apiTotals.reduce((acc, item) => acc + item.pricedOffPeakCny, 0)),
+    pricedPeakCny: round4(apiTotals.reduce((acc, item) => acc + item.pricedPeakCny, 0)),
+    hasUnpriced: apiTotals.some((item) => item.hasUnpriced),
+  };
 
   return {
     totals: {
@@ -765,5 +1172,8 @@ export function summarizeDailyCosts(
     ...(configuredServices ? { configuredServices } : {}),
     realtimeModules,
     realtimeTotals,
+    timeline,
+    apiTotals,
+    grandTotals,
   };
 }

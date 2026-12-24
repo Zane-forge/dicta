@@ -179,6 +179,14 @@ describe("summarizeDailyCosts", () => {
       expect(res.realtimeModules?.find((m) => m.module === "sms_auth")?.smsCount).toBe(1);
       expect(res.realtimeTotals?.calls).toBe(4);
       expect(res.realtimeTotals?.blocked).toBe(1);
+
+      expect(res.timeline).toHaveLength(1);
+      expect(res.timeline[0]?.pricedOffPeakCny).toBeCloseTo(1.5, 4);
+      expect(res.timeline[0]?.cumulativeOffPeakCny).toBeCloseTo(1.5, 4);
+      expect(res.timeline[0]?.apis.find((a) => a.id === "review_ai")?.purpose).toContain("AI 逐句追问");
+      expect(res.apiTotals).toHaveLength(7);
+      expect(res.grandTotals.pricedOffPeakCny).toBeCloseTo(1.5, 4);
+      expect(res.grandTotals.calls).toBe(4);
     } finally {
       rmSync(root, { recursive: true, force: true });
     }
