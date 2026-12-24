@@ -209,6 +209,8 @@ export interface AdminDailyAiReviewReport {
   model: string;
   overallVerdict: "pass" | "fail";
   autoApproved: boolean;
+  repairAttempted?: boolean;
+  repairedSlots?: string[];
   summary: string;
   items: AdminDailyAiReviewItem[];
 }

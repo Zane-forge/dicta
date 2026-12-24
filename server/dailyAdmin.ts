@@ -36,6 +36,8 @@ export interface DailyAiReviewReport {
   model: string;
   overallVerdict: "pass" | "fail";
   autoApproved: boolean;
+  repairAttempted?: boolean;
+  repairedSlots?: string[];
   summary: string;
   items: DailyAiReviewItemResult[];
 }
@@ -145,6 +147,8 @@ export function readDailyAiReview(dayDir: string): DailyAiReviewReport | null {
     model: typeof raw.model === "string" ? raw.model : "deepseek-flash",
     overallVerdict: raw.overallVerdict === "fail" ? "fail" : "pass",
     autoApproved: Boolean(raw.autoApproved),
+    repairAttempted: Boolean(raw.repairAttempted),
+    repairedSlots: Array.isArray(raw.repairedSlots) ? raw.repairedSlots.map((s) => String(s)) : [],
     summary: typeof raw.summary === "string" ? raw.summary : "",
     items,
   };

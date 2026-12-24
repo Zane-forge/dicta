@@ -3,6 +3,7 @@ import {
   approveAdminDailyEdition,
   fetchAdminDailyEditionDetail,
   fetchAdminDailyEditions,
+  type AdminDailyAiReviewItem,
   type AdminDailyEditionDetail,
   type AdminDailyEditionSummary,
   type AdminDailyMaterialDetail,
@@ -15,6 +16,12 @@ const EXAM_TABS: readonly { id: "cet4" | "cet6" | "ielts"; label: string }[] = [
   { id: "cet6", label: "六级 CET-6" },
   { id: "ielts", label: "雅思 IELTS" },
 ];
+
+const EXAM_LABELS: Record<"cet4" | "cet6" | "ielts", string> = {
+  cet4: "四级",
+  cet6: "六级",
+  ielts: "雅思",
+};
 
 const TOPIC_LABELS: Record<AdminDailyMaterialDetail["topic"], string> = {
   campus: "Campus & Life",
@@ -132,12 +139,17 @@ export function DailyReviewPanel({
   };
 
   const aiByKey = useMemo(() => {
-    const map = new Map<string, AdminDailyEditionDetail["aiReview"] extends null ? never : NonNullable<AdminDailyEditionDetail["aiReview"]>["items"][number]>();
+    const map = new Map<string, AdminDailyAiReviewItem>();
     for (const item of detail?.aiReview?.items ?? []) {
       map.set(`${item.exam}-${item.topic}`, item);
     }
     return map;
   }, [detail]);
+
+  const failedAiItems = useMemo(
+    () => (detail?.aiReview?.items ?? []).filter((item) => item.verdict === "fail"),
+    [detail],
+  );
 
   const visibleItems = useMemo(
     () => (detail?.items ?? []).filter((item) => item.exam === activeExam),
@@ -175,7 +187,9 @@ export function DailyReviewPanel({
                   ? ed.approval?.approvedBy === "deepseek"
                     ? "AI 复核通过"
                     : "已人工通过"
-                  : "待审核"}
+                  : ed.aiReview?.overallVerdict === "fail"
+                    ? `AI 拦截 ${ed.aiReview.failCount} 篇`
+                    : "待审核"}
                 ）
               </option>
             ))}
@@ -217,17 +231,50 @@ export function DailyReviewPanel({
             detail.aiReview.overallVerdict === "pass" ? styles.aiBannerPass : styles.aiBannerFail
           }`}
         >
-          <strong>
-            23:30 DeepSeek 复核结论：
-            {detail.aiReview.overallVerdict === "pass" ? "通过" : "发现严重问题（已拦截）"}
-          </strong>
-          {detail.aiReview.summary ? <p>{detail.aiReview.summary}</p> : null}
+          <div className={styles.aiBannerHead}>
+            <strong>
+              23:30 DeepSeek 复核结论：
+              {detail.aiReview.overallVerdict === "pass" ? "通过" : `发现 ${failedAiItems.length} 篇未通过（已拦截）`}
+            </strong>
+            <span className={styles.aiBannerMeta}>
+              模型：{detail.aiReview.model}
+              {detail.aiReview.repairAttempted
+                ? ` · 已自动补救 1 轮（${detail.aiReview.repairedSlots?.length ?? 0} 篇）`
+                : ""}
+            </span>
+          </div>
+          {detail.aiReview.summary ? <p className={styles.aiBannerSummary}>{detail.aiReview.summary}</p> : null}
+
+          {failedAiItems.length > 0 ? (
+            <ul className={styles.aiFailList}>
+              {failedAiItems.map((fi) => {
+                const key = `${fi.exam}-${fi.topic}`;
+                const reasonText = [fi.note, ...fi.issues].filter(Boolean).join("；") || "未提供具体原因";
+                return (
+                  <li key={key} className={styles.aiFailRow}>
+                    <button
+                      type="button"
+                      className={styles.aiFailJump}
+                      onClick={() => {
+                        setActiveExam(fi.exam);
+                        setExpandedKey(key);
+                      }}
+                    >
+                      [{EXAM_LABELS[fi.exam]} · {TOPIC_LABELS[fi.topic]}] {fi.title}
+                    </button>
+                    <span className={styles.aiFailReason}>：{reasonText}</span>
+                  </li>
+                );
+              })}
+            </ul>
+          ) : null}
         </div>
       ) : null}
 
       <div className={styles.examTabs} role="tablist" aria-label="考种筛选">
         {EXAM_TABS.map((tab) => {
           const count = (detail?.items ?? []).filter((i) => i.exam === tab.id).length;
+          const failCount = failedAiItems.filter((i) => i.exam === tab.id).length;
           return (
             <button
               key={tab.id}
@@ -237,7 +284,8 @@ export function DailyReviewPanel({
               className={`${styles.examTab} ${activeExam === tab.id ? styles.examTabActive : ""}`}
               onClick={() => setActiveExam(tab.id)}
             >
-              {tab.label}（{count}）
+              {tab.label}（{count}
+              {failCount > 0 ? ` · ${failCount} 未通过` : ""}）
             </button>
           );
         })}
@@ -283,13 +331,35 @@ export function DailyReviewPanel({
                 </div>
               </div>
 
-              <audio className={styles.audio} controls preload="none" src={item.audioUrl} />
-
-              {aiItem && (aiItem.issues.length > 0 || aiItem.note) ? (
-                <p className={styles.aiItemNote}>
-                  AI 意见：{aiItem.issues.join("；") || aiItem.note}
-                </p>
+              {aiItem && (aiItem.verdict !== "pass" || aiItem.issues.length > 0 || aiItem.note) ? (
+                <div
+                  className={`${styles.aiReasonBox} ${
+                    aiItem.verdict === "fail"
+                      ? styles.aiReasonFail
+                      : aiItem.verdict === "warn"
+                        ? styles.aiReasonWarn
+                        : styles.aiReasonPass
+                  }`}
+                >
+                  <div className={styles.aiReasonTitle}>
+                    {aiItem.verdict === "fail"
+                      ? "不通过原因"
+                      : aiItem.verdict === "warn"
+                        ? "AI 提示"
+                        : "AI 复核说明"}
+                    {aiItem.note ? `：${aiItem.note}` : ""}
+                  </div>
+                  {aiItem.issues.length > 0 ? (
+                    <ul className={styles.aiReasonIssues}>
+                      {aiItem.issues.map((issue, idx) => (
+                        <li key={idx}>{issue}</li>
+                      ))}
+                    </ul>
+                  ) : null}
+                </div>
               ) : null}
+
+              <audio className={styles.audio} controls preload="none" src={item.audioUrl} />
 
               {expanded ? (
                 <div className={styles.expanded}>

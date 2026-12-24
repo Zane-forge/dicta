@@ -89,13 +89,59 @@
 }
 
 .aiBanner {
-  padding: 0.85rem 1rem;
+  padding: 0.9rem 1.05rem;
   border-radius: 0.75rem;
   font-size: 0.875rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
 }
 
-.aiBanner p {
-  margin: 0.35rem 0 0;
+.aiBannerHead {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.4rem;
+}
+
+.aiBannerMeta {
+  font-size: 0.78rem;
+  opacity: 0.85;
+}
+
+.aiBannerSummary {
+  margin: 0;
+}
+
+.aiFailList {
+  margin: 0.25rem 0 0;
+  padding-left: 1.15rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.aiFailRow {
+  font-size: 0.84rem;
+  line-height: 1.45;
+}
+
+.aiFailJump {
+  font: inherit;
+  font-weight: 600;
+  color: inherit;
+  background: none;
+  border: 0;
+  padding: 0;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  cursor: pointer;
+  text-align: left;
+}
+
+.aiFailReason {
+  opacity: 0.92;
 }
 
 .aiBannerPass {
@@ -226,10 +272,41 @@
   color: var(--status-wrong);
 }
 
-.aiItemNote {
-  margin: 0;
+.aiReasonBox {
+  padding: 0.65rem 0.85rem;
+  border-radius: 0.65rem;
   font-size: 0.84rem;
-  color: var(--text-secondary);
+  line-height: 1.5;
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.aiReasonFail {
+  background: var(--status-wrong-soft);
+  color: var(--status-wrong);
+}
+
+.aiReasonWarn {
+  background: var(--status-warn-soft);
+  color: var(--status-warn);
+}
+
+.aiReasonPass {
+  background: var(--status-correct-soft);
+  color: var(--status-correct);
+}
+
+.aiReasonTitle {
+  font-weight: 600;
+}
+
+.aiReasonIssues {
+  margin: 0;
+  padding-left: 1.15rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
 }
 
 .expanded {
