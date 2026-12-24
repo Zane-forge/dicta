@@ -69,6 +69,17 @@ export function extractEligibleWrongWords(snapshot: LearningSnapshot, sourceInde
         merge(pool,entry.answer,source,entry.createdAt,sourceIndex?.get(entry.id)?.originalSentence);
   return [...pool.values()];
 }
+/** Returns exams in which the user has recorded at least one wrong word (ordered deterministically). */
+export function detectActiveExamsForSnapshot(snapshot: LearningSnapshot): ExamId[] {
+  const active = new Set<ExamId>();
+  for (const entry of snapshot.notebook.entries) {
+    if (entry.kind === "wrong") active.add(examOfBookId(entry.bookId));
+  }
+  for (const entry of snapshot.notebookLinks.words) {
+    if (entry.kind === "wrong") active.add(examOfBookId(entry.bookId));
+  }
+  return (["ielts", "cet4", "cet6"] as const).filter((exam) => active.has(exam));
+}
 export function loadFixturePoolFromDisk(contentDir: string, exam: ExamId): WrongWordCandidate[] {
   const pool = new Map<string,WrongWordCandidate>();
   for (const dir of readdirSync(contentDir,{withFileTypes:true}).sort((a,b)=>a.name.localeCompare(b.name))) {

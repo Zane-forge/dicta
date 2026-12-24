@@ -1,7 +1,8 @@
 import { randomUUID } from "node:crypto";
-import { existsSync } from "node:fs";
-import { join } from "node:path";
+import { existsSync, rmSync } from "node:fs";
+import { join, resolve, sep } from "node:path";
 import type { DatabaseSync } from "node:sqlite";
+import { sanitizeLearningSnapshot, type LearningSnapshot } from "../../src/lib/sync/snapshot.ts";
 import { immediate } from "../db.ts";
 import {
   generateDialoguePart,
@@ -9,7 +10,8 @@ import {
   type DialoguePlanGroup,
   type Metric,
 } from "./generator.ts";
-import { completeDialogueJob } from "./selection.ts";
+import { buildSourceIndexForSnapshot, detectActiveExamsForSnapshot, extractEligibleWrongWords } from "./pool.ts";
+import { completeDialogueJob, enqueueDialoguePrefetch, releaseDialogueJob } from "./selection.ts";
 import { pickVoiceCast, type TtsProvider } from "./tts.ts";
 import type {
   ExamId,
@@ -34,8 +36,132 @@ export interface ClaimedDialogueJob {
   cycle: number;
   version: number;
   lane: "fast_cloud" | "bg_local";
+  isPrefetch: boolean;
+  claimedAt: number | null;
   words: WrongWordCandidate[];
   plan: DialoguePlanGroup[] | null;
+}
+
+const SAFE_JOB_ID_RE = /^[A-Za-z0-9_-]{8,128}$/;
+
+/**
+ * Safely deletes `<audioDir>/<jobId>` only when `jobId` is a strict single-segment identifier
+ * and the resolved path stays strictly inside `audioDir`.
+ */
+export function safeRemoveJobAudioDir(audioDir: string, jobId: string): boolean {
+  if (!SAFE_JOB_ID_RE.test(jobId)) return false;
+  const base = resolve(audioDir);
+  const target = resolve(base, jobId);
+  if (target === base || !target.startsWith(base + sep)) return false;
+  if (!existsSync(target)) return false;
+  rmSync(target, { recursive: true, force: true });
+  return true;
+}
+
+export interface PrefetchCleanupResult {
+  cleanedJobIds: string[];
+  releasedWordsCount: number;
+  removedAudioDirs: number;
+}
+
+/**
+ * Cleans up unclaimed background prefetch jobs belonging to users who have not been active
+ * for at least `ttlDays` (based on `MAX(sessions.last_seen_at)`, falling back to `users.updated_at` / `created_at`).
+ * Never touches user-claimed or manually created jobs.
+ */
+export function cleanupInactivePrefetchJobs(
+  db: DatabaseSync,
+  params: { audioDir: string; ttlDays?: number; now?: number },
+): PrefetchCleanupResult {
+  const now = params.now ?? Date.now();
+  const ttlDays = params.ttlDays ?? 30;
+  const cutoff = now - ttlDays * 86_400_000;
+
+  const candidates = db
+    .prepare(
+      `SELECT j.id
+       FROM dialogue_jobs j
+       JOIN users u ON u.id = j.user_id
+       WHERE j.is_prefetch = 1
+         AND j.claimed_at IS NULL
+         AND j.status IN ('reserved', 'generating', 'completed', 'partial', 'failed')
+         AND COALESCE(
+           (SELECT MAX(s.last_seen_at) FROM sessions s WHERE s.user_id = j.user_id),
+           u.updated_at,
+           u.created_at
+         ) <= ?`,
+    )
+    .all(cutoff);
+
+  const cleanedJobIds: string[] = [];
+  let releasedWordsCount = 0;
+  let removedAudioDirs = 0;
+
+  for (const row of candidates) {
+    const jobId = String(row.id);
+    const result = immediate(db, () => {
+      const target = db
+        .prepare("SELECT id FROM dialogue_jobs WHERE id=? AND is_prefetch=1 AND claimed_at IS NULL AND status != 'released'")
+        .get(jobId);
+      if (!target) return { cleaned: false, released: 0 };
+      const wordRes = db
+        .prepare("UPDATE dialogue_words SET reserved_job_id=NULL, updated_at=? WHERE reserved_job_id=?")
+        .run(now, jobId);
+      const jobRes = db
+        .prepare(
+          `UPDATE dialogue_jobs
+           SET status='released', lease_owner=NULL, lease_expires_at=NULL,
+               failure_reason='prefetch_expired_inactive', updated_at=?
+           WHERE id=? AND is_prefetch=1 AND claimed_at IS NULL AND status != 'released'`,
+        )
+        .run(now, jobId);
+      return { cleaned: Number(jobRes.changes) > 0, released: Number(wordRes.changes) };
+    });
+    if (result.cleaned) {
+      cleanedJobIds.push(jobId);
+      releasedWordsCount += result.released;
+      if (safeRemoveJobAudioDir(params.audioDir, jobId)) {
+        removedAudioDirs++;
+      }
+    }
+  }
+
+  return { cleanedJobIds, releasedWordsCount, removedAudioDirs };
+}
+
+/**
+ * Quietly checks eligible exams for a user's snapshot and enqueues at most 1 background
+ * prefetch set per eligible exam (0 -> 1 replenishment). Never throws on malformed snapshots.
+ */
+export function maybeEnqueuePrefetchForSnapshot(
+  db: DatabaseSync,
+  params: {
+    userId: string;
+    snapshot: LearningSnapshot;
+    contentDir: string;
+    now?: number;
+    exams?: readonly ExamId[];
+    worker?: Pick<DialogueWorker, "wake">;
+  },
+): string[] {
+  const sourceIndex = buildSourceIndexForSnapshot(params.contentDir, params.snapshot);
+  const eligibleWords = extractEligibleWrongWords(params.snapshot, sourceIndex);
+  if (eligibleWords.length < 10) return [];
+  const targetExams = params.exams && params.exams.length > 0 ? params.exams : detectActiveExamsForSnapshot(params.snapshot);
+  const enqueuedIds: string[] = [];
+  for (const exam of targetExams) {
+    const res = enqueueDialoguePrefetch(db, {
+      userId: params.userId,
+      exam,
+      eligibleWords,
+      now: params.now,
+    });
+    if (res.ok) enqueuedIds.push(res.jobId);
+  }
+  if (enqueuedIds.length > 0) {
+    params.worker?.wake();
+  }
+  return enqueuedIds;
 }
 
 /**
@@ -52,7 +178,11 @@ export function chooseDialogueLane(
   if (params.priority === "fast") return "fast_cloud";
   const completedCount = Number(
     db
-      .prepare("SELECT count(*) AS n FROM dialogue_jobs WHERE user_id=? AND exam=? AND status IN ('completed','partial')")
+      .prepare(
+        `SELECT count(*) AS n FROM dialogue_jobs
+         WHERE user_id=? AND exam=? AND status IN ('completed','partial')
+           AND (is_prefetch = 0 OR claimed_at IS NOT NULL)`,
+      )
       .get(params.userId, params.exam)?.n ?? 0,
   );
   if (completedCount === 0) return "fast_cloud";
@@ -85,6 +215,10 @@ export interface DialogueWorkerOptions {
   audioDir: string;
   apiKey: string;
   tts: TtsProvider;
+  contentDir?: string;
+  prefetchEnabled?: boolean;
+  prefetchTtlDays?: number;
+  cleanupIntervalMs?: number;
   workerId?: string;
   leaseMs?: number;
   pollMs?: number;
@@ -161,6 +295,10 @@ export class DialogueWorker {
   private readonly audioDir: string;
   private readonly apiKey: string;
   private readonly tts: TtsProvider;
+  private readonly contentDir?: string;
+  private readonly prefetchEnabled: boolean;
+  private readonly prefetchTtlDays: number;
+  private readonly cleanupIntervalMs: number;
   private readonly workerId: string;
   private readonly leaseMs: number;
   private readonly pollMs: number;
@@ -170,6 +308,7 @@ export class DialogueWorker {
   private readonly onPartReady?: (event: PartReadyEvent) => void;
   private readonly onJobDone?: (event: { jobId: string; status: string; elapsedMs: number }) => void;
   private timer: NodeJS.Timeout | null = null;
+  private cleanupTimer: NodeJS.Timeout | null = null;
   private running = false;
   private stopped = false;
   private drainPromise: Promise<void> | null = null;
@@ -179,6 +318,10 @@ export class DialogueWorker {
     this.audioDir = opts.audioDir;
     this.apiKey = opts.apiKey;
     this.tts = opts.tts;
+    this.contentDir = opts.contentDir;
+    this.prefetchEnabled = opts.prefetchEnabled ?? true;
+    this.prefetchTtlDays = opts.prefetchTtlDays ?? 30;
+    this.cleanupIntervalMs = opts.cleanupIntervalMs ?? 3_600_000;
     this.workerId = opts.workerId ?? `worker-${randomUUID().slice(0, 8)}`;
     this.leaseMs = opts.leaseMs ?? 120_000;
     this.pollMs = opts.pollMs ?? 2_000;
@@ -189,9 +332,30 @@ export class DialogueWorker {
     this.onJobDone = opts.onJobDone;
   }
 
+  runCleanup(): PrefetchCleanupResult {
+    return cleanupInactivePrefetchJobs(this.db, {
+      audioDir: this.audioDir,
+      ttlDays: this.prefetchTtlDays,
+      now: this.clock(),
+    });
+  }
+
   start(): void {
     if (this.timer) return;
     this.stopped = false;
+    try {
+      this.runCleanup();
+    } catch {
+      /* never fail worker startup on cleanup error */
+    }
+    this.cleanupTimer = setInterval(() => {
+      try {
+        this.runCleanup();
+      } catch {
+        /* periodic cleanup errors are non-fatal */
+      }
+    }, this.cleanupIntervalMs);
+    this.cleanupTimer.unref?.();
     this.timer = setInterval(() => {
       this.wake();
     }, this.pollMs);
@@ -211,6 +375,10 @@ export class DialogueWorker {
     if (this.timer) {
       clearInterval(this.timer);
       this.timer = null;
+    }
+    if (this.cleanupTimer) {
+      clearInterval(this.cleanupTimer);
+      this.cleanupTimer = null;
     }
     if (this.drainPromise) {
       await this.drainPromise.catch(() => {});
@@ -236,11 +404,13 @@ export class DialogueWorker {
     return immediate(this.db, () => {
       const row = this.db
         .prepare(
-          `SELECT id, user_id, exam, cycle, version, words_json, plan_json
+          `SELECT id, user_id, exam, cycle, version, words_json, plan_json, is_prefetch, claimed_at
            FROM dialogue_jobs
            WHERE status='reserved'
               OR (status='generating' AND (lease_expires_at IS NULL OR lease_expires_at <= ?))
-           ORDER BY created_at ASC
+           ORDER BY
+             CASE WHEN is_prefetch = 1 AND claimed_at IS NULL THEN 1 ELSE 0 END ASC,
+             created_at ASC
            LIMIT 1`,
         )
         .get(now);
@@ -266,10 +436,60 @@ export class DialogueWorker {
         cycle: Number(row.cycle),
         version,
         lane,
+        isPrefetch: Number(row.is_prefetch) === 1,
+        claimedAt: row.claimed_at == null ? null : Number(row.claimed_at),
         words,
         plan,
       };
     });
+  }
+
+  private getLiveJobLane(jobId: string, fallback: "fast_cloud" | "bg_local"): "fast_cloud" | "bg_local" {
+    const row = this.db.prepare("SELECT words_json FROM dialogue_jobs WHERE id=?").get(jobId);
+    if (!row?.words_json) return fallback;
+    try {
+      const parsed = JSON.parse(String(row.words_json)) as { lane?: "fast_cloud" | "bg_local" };
+      return parsed.lane === "fast_cloud" || parsed.lane === "bg_local" ? parsed.lane : fallback;
+    } catch {
+      return fallback;
+    }
+  }
+
+  private isStillUnclaimedPrefetch(jobId: string): boolean {
+    const row = this.db.prepare("SELECT is_prefetch, claimed_at FROM dialogue_jobs WHERE id=?").get(jobId);
+    return Boolean(row && Number(row.is_prefetch) === 1 && row.claimed_at == null);
+  }
+
+  private discardFailedUnclaimedPrefetch(jobId: string, version: number, reason: string): void {
+    const now = this.clock();
+    releaseDialogueJob(this.db, { jobId, deliveredWordKeys: [], now });
+    this.db
+      .prepare(
+        `UPDATE dialogue_jobs
+         SET failure_reason=?, lease_owner=NULL, lease_expires_at=NULL, updated_at=?
+         WHERE id=? AND version=?`,
+      )
+      .run(reason, now, jobId, version);
+    safeRemoveJobAudioDir(this.audioDir, jobId);
+  }
+
+  private replenishPrefetchAfterManualCompletion(userId: string, exam: ExamId): void {
+    if (!this.prefetchEnabled || !this.contentDir) return;
+    const row = this.db.prepare("SELECT payload_json FROM user_learning_data WHERE user_id=?").get(userId);
+    if (!row?.payload_json) return;
+    try {
+      const parsed = sanitizeLearningSnapshot(JSON.parse(String(row.payload_json)) as unknown);
+      if (!parsed) return;
+      maybeEnqueuePrefetchForSnapshot(this.db, {
+        userId,
+        snapshot: parsed,
+        contentDir: this.contentDir,
+        now: this.clock(),
+        exams: [exam],
+      });
+    } catch {
+      /* replenishment is best-effort */
+    }
   }
 
   private touchLease(jobId: string, version: number): void {
@@ -302,6 +522,11 @@ export class DialogueWorker {
         });
         if (planned.plan.length !== 3) {
           const reason = planned.planErrors.at(-1) || "Plan generation failed";
+          if (this.isStillUnclaimedPrefetch(job.id)) {
+            this.discardFailedUnclaimedPrefetch(job.id, job.version, reason);
+            this.onJobDone?.({ jobId: job.id, status: "released", elapsedMs: performance.now() - jobStart });
+            return true;
+          }
           immediate(this.db, () => {
             this.touchLease(job.id, job.version);
             this.db
@@ -464,11 +689,12 @@ export class DialogueWorker {
                 .run(this.clock(), job.id, capturedPartNo);
             });
             const validation = finalScript.validation!;
+            const liveLane = this.getLiveJobLane(job.id, job.lane);
             const ttsRes = await this.tts.synthesize({
               outDir: jobAudioDir,
               partNo: capturedPartNo,
               voice: capturedVoice,
-              lane: job.lane,
+              lane: liveLane,
               sentences: validation.sentenceItems,
             });
             if (ttsRes.sentences.length !== validation.sentenceItems.length) {
@@ -538,6 +764,7 @@ export class DialogueWorker {
       if (ttsLeaseError) throw ttsLeaseError;
 
       // 3. Final settlement based on how many parts are ready.
+      const unclaimedPrefetch = this.isStillUnclaimedPrefetch(job.id);
       const finalStatus = immediate(this.db, () => {
         this.touchLease(job.id, job.version);
         const rows = this.db
@@ -549,6 +776,9 @@ export class DialogueWorker {
             .prepare("UPDATE dialogue_jobs SET lease_owner=NULL, lease_expires_at=NULL, failure_reason=NULL WHERE id=?")
             .run(job.id);
           return "completed" as const;
+        }
+        if (unclaimedPrefetch) {
+          return "prefetch_discard" as const;
         }
         const status = readyCount > 0 ? ("partial" as const) : ("failed" as const);
         const reason = readyCount > 0 ? "partial_parts_failed" : "all_parts_failed";
@@ -562,14 +792,27 @@ export class DialogueWorker {
         return status;
       });
 
+      if (finalStatus === "prefetch_discard") {
+        this.discardFailedUnclaimedPrefetch(job.id, job.version, "prefetch_incomplete_parts");
+        this.onJobDone?.({ jobId: job.id, status: "released", elapsedMs: performance.now() - jobStart });
+        return true;
+      }
+
       if (finalStatus === "completed") {
         completeDialogueJob(this.db, { jobId: job.id, expectedVersion: job.version, now: this.clock() });
+        if (!this.isStillUnclaimedPrefetch(job.id)) {
+          this.replenishPrefetchAfterManualCompletion(job.userId, job.exam);
+        }
       }
       this.onJobDone?.({ jobId: job.id, status: finalStatus, elapsedMs: performance.now() - jobStart });
       return true;
     } catch (err) {
       if (err instanceof LeaseLostError) return true;
       try {
+        if (this.isStillUnclaimedPrefetch(job.id)) {
+          this.discardFailedUnclaimedPrefetch(job.id, job.version, String(err));
+          return true;
+        }
         immediate(this.db, () => {
           this.touchLease(job.id, job.version);
           this.db

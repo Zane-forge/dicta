@@ -169,6 +169,13 @@ export function runMigrations(db: DatabaseSync, policy: PointPolicy = DEFAULT_PO
       CREATE INDEX review_ai_feedback_turn_idx ON review_ai_feedback(turn_key, action);
       INSERT INTO schema_migrations VALUES(8);
     `);
+    if (!db.prepare("SELECT 1 FROM schema_migrations WHERE version=9").get()) db.exec(`
+      ALTER TABLE dialogue_jobs ADD COLUMN is_prefetch INTEGER NOT NULL DEFAULT 0;
+      ALTER TABLE dialogue_jobs ADD COLUMN claimed_at INTEGER;
+      CREATE INDEX dialogue_jobs_prefetch_idx ON dialogue_jobs(user_id, exam, is_prefetch, claimed_at, status);
+      CREATE INDEX dialogue_jobs_priority_idx ON dialogue_jobs(status, is_prefetch, claimed_at, created_at);
+      INSERT INTO schema_migrations VALUES(9);
+    `);
   });
 }
 if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1])).href) {

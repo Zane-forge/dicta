@@ -20,7 +20,7 @@ import {
 } from "./notify/feishuApp.ts";
 import { getPointsOverview, recordCheckInAndAwardPoints } from "./points.ts";
 import { handleDialogueRoute } from "./dialogue/routes.ts";
-import type { DialogueWorker } from "./dialogue/queue.ts";
+import { maybeEnqueuePrefetchForSnapshot, type DialogueWorker } from "./dialogue/queue.ts";
 import { createDashScopeAsrProvider, type ShadowingAsrProvider } from "./shadowing/asr.ts";
 import { ShadowingRateLimiter } from "./shadowing/rateLimit.ts";
 import { getShadowingStatus, handleShadowingRoute } from "./shadowing/routes.ts";
@@ -467,7 +467,7 @@ export function createApp(
           const clean = sanitizeLearningSnapshot(rawSnapshot);
           if (!clean) throw new HttpError(400,"INVALID_SNAPSHOT","学习快照无效");
           if (!Number.isSafeInteger(body.baseRevision) || Number(body.baseRevision)<0) throw new HttpError(400,"INVALID_REVISION","版本号无效");
-          return immediate(db, () => {
+          const synced = immediate(db, () => {
             const current = snapshot(db,userId);
             if (body.baseRevision !== current.revision) throw new HttpError(409,"SYNC_REVISION_CONFLICT","学习数据版本冲突",{},
               { revision: current.revision, snapshot: current.snapshot });
@@ -499,6 +499,20 @@ export function createApp(
               .run(userId,revision,JSON.stringify(nextSnapshot),now);
             return { userId, revision, snapshot: nextSnapshot, updatedAt: iso(now) };
           });
+          if (config.dialoguePrefetchEnabled) {
+            try {
+              maybeEnqueuePrefetchForSnapshot(db, {
+                userId,
+                snapshot: synced.snapshot,
+                contentDir: config.dialogueContentDir,
+                now,
+                worker: dialogueWorker,
+              });
+            } catch {
+              /* background prefetch must never break learning sync */
+            }
+          }
+          return synced;
         }
         default: {
           const pathname = req.url?.split("?")[0] ?? "";

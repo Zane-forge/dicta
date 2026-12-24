@@ -7,8 +7,8 @@ import { HttpError } from "../errors.ts";
 import type { Config } from "../config.ts";
 import { gradeDialogueSentence } from "./grade.ts";
 import { buildSourceIndexForSnapshot, extractEligibleWrongWords } from "./pool.ts";
-import { chooseDialogueLane, retryDialogueJob, type DialogueWorker } from "./queue.ts";
-import { reserveDialogueWords, restartDialogueCycle } from "./selection.ts";
+import { chooseDialogueLane, maybeEnqueuePrefetchForSnapshot, retryDialogueJob, type DialogueWorker } from "./queue.ts";
+import { claimOrReserveDialogueWords, restartDialogueCycle } from "./selection.ts";
 import type { ExamId, PartAudioManifest, RawPartDraft, SentenceBlank, VoiceCast } from "./types.ts";
 
 const VALID_EXAMS = new Set<ExamId>(["ielts", "cet4", "cet6"]);
@@ -205,7 +205,7 @@ export async function handleDialogueRoute(
   const method = req.method ?? "GET";
   if (!pathname.startsWith("/api/ai-dialogues")) return undefined;
 
-  // 0. GET /api/ai-dialogues?exam=ielts — List non-released dialogue jobs for current user & exam (newest first)
+  // 0. GET /api/ai-dialogues?exam=ielts — List non-released, claimed/manual dialogue jobs (hides unclaimed prefetch)
   if (method === "GET" && pathname === "/api/ai-dialogues") {
     const query = new URL(req.url ?? "/api/ai-dialogues", "http://localhost").searchParams;
     const exam = parseExam(query.get("exam"));
@@ -213,14 +213,15 @@ export async function handleDialogueRoute(
       .prepare(
         `SELECT * FROM dialogue_jobs
          WHERE user_id=? AND exam=? AND status != 'released'
-         ORDER BY created_at DESC, rowid DESC
+           AND (is_prefetch = 0 OR claimed_at IS NOT NULL)
+         ORDER BY COALESCE(claimed_at, created_at) DESC, rowid DESC
          LIMIT 30`,
       )
       .all(ctx.userId, exam);
     return { jobs: rows.map((row) => buildJobView(ctx.db, row as Record<string, unknown>)) };
   }
 
-  // 1. POST /api/ai-dialogues — Create or idempotently reuse a generation job
+  // 1. POST /api/ai-dialogues — Claim ready/in-flight prefetch or create/idempotently reuse a generation job
   if (method === "POST" && pathname === "/api/ai-dialogues") {
     const exam = parseExam(body.exam);
     const requestId = typeof body.requestId === "string" ? body.requestId.trim() : "";
@@ -233,7 +234,7 @@ export async function handleDialogueRoute(
     const sourceIndex = buildSourceIndexForSnapshot(ctx.config.dialogueContentDir, ctx.snapshot);
     const eligibleWords = extractEligibleWrongWords(ctx.snapshot, sourceIndex);
 
-    const reserved = reserveDialogueWords(ctx.db, {
+    const reserved = claimOrReserveDialogueWords(ctx.db, {
       userId: ctx.userId,
       exam,
       requestId,
@@ -261,7 +262,23 @@ export async function handleDialogueRoute(
 
     const row = ctx.db.prepare("SELECT * FROM dialogue_jobs WHERE id=? AND user_id=?").get(reserved.jobId, ctx.userId);
     if (!row) throw new HttpError(500, "JOB_LOOKUP_FAILED", "任务创建后查询失败");
-    if (!reserved.reusedExisting || String(row.status) === "reserved") {
+    const stagedReveal = reserved.stagedReveal === true;
+    if (stagedReveal) {
+      if (ctx.config.dialoguePrefetchEnabled) {
+        try {
+          maybeEnqueuePrefetchForSnapshot(ctx.db, {
+            userId: ctx.userId,
+            snapshot: ctx.snapshot,
+            contentDir: ctx.config.dialogueContentDir,
+            now: ctx.now,
+            exams: [exam],
+            worker: ctx.worker,
+          });
+        } catch {
+          /* background replenishment must not fail user claim */
+        }
+      }
+    } else if (!reserved.reusedExisting || String(row.status) === "reserved") {
       ctx.worker?.wake();
     }
     res.statusCode = 202;
@@ -270,6 +287,8 @@ export async function handleDialogueRoute(
       reusedExisting: reserved.reusedExisting,
       freshCount: reserved.freshCount,
       reusedOldCount: reserved.reusedOldCount,
+      stagedReveal,
+      ...(stagedReveal ? { revealDurationMs: ctx.config.dialogueStagedRevealMs } : {}),
       ...buildJobView(ctx.db, row as Record<string, unknown>),
     };
   }
@@ -295,7 +314,9 @@ export async function handleDialogueRoute(
   const jobMatch = /^\/api\/ai-dialogues\/([A-Za-z0-9-]+)$/.exec(pathname);
   if (method === "GET" && jobMatch) {
     const jobId = jobMatch[1]!;
-    const row = ctx.db.prepare("SELECT * FROM dialogue_jobs WHERE id=? AND user_id=?").get(jobId, ctx.userId);
+    const row = ctx.db
+      .prepare("SELECT * FROM dialogue_jobs WHERE id=? AND user_id=? AND (is_prefetch = 0 OR claimed_at IS NOT NULL)")
+      .get(jobId, ctx.userId);
     if (!row) throw new HttpError(404, "JOB_NOT_FOUND", "练习任务不存在");
     return buildJobView(ctx.db, row as Record<string, unknown>);
   }
@@ -304,6 +325,10 @@ export async function handleDialogueRoute(
   const retryMatch = /^\/api\/ai-dialogues\/([A-Za-z0-9-]+)\/retry$/.exec(pathname);
   if (method === "POST" && retryMatch) {
     const jobId = retryMatch[1]!;
+    const visible = ctx.db
+      .prepare("SELECT id FROM dialogue_jobs WHERE id=? AND user_id=? AND (is_prefetch = 0 OR claimed_at IS NOT NULL)")
+      .get(jobId, ctx.userId);
+    if (!visible) throw new HttpError(404, "JOB_NOT_FOUND", "练习任务不存在");
     const retried = retryDialogueJob(ctx.db, { userId: ctx.userId, jobId, now: ctx.now });
     if (!retried.ok) {
       if (retried.reason === "not_found") throw new HttpError(404, "JOB_NOT_FOUND", "练习任务不存在");
@@ -321,7 +346,9 @@ export async function handleDialogueRoute(
   if (method === "GET" && partMatch) {
     const jobId = partMatch[1]!;
     const partNo = Number(partMatch[2]!);
-    const job = ctx.db.prepare("SELECT id, exam, status FROM dialogue_jobs WHERE id=? AND user_id=?").get(jobId, ctx.userId);
+    const job = ctx.db
+      .prepare("SELECT id, exam, status FROM dialogue_jobs WHERE id=? AND user_id=? AND (is_prefetch = 0 OR claimed_at IS NOT NULL)")
+      .get(jobId, ctx.userId);
     if (!job) throw new HttpError(404, "JOB_NOT_FOUND", "练习任务不存在");
     const part = ctx.db
       .prepare("SELECT status, script_json, voice_json, audio_json, failure_reason FROM dialogue_parts WHERE job_id=? AND part_no=?")
@@ -374,7 +401,9 @@ export async function handleDialogueRoute(
     if (!Number.isSafeInteger(sentenceIndex) || sentenceIndex > 200) {
       throw new HttpError(404, "SENTENCE_NOT_FOUND", "这一句不存在");
     }
-    const job = ctx.db.prepare("SELECT id FROM dialogue_jobs WHERE id=? AND user_id=?").get(jobId, ctx.userId);
+    const job = ctx.db
+      .prepare("SELECT id FROM dialogue_jobs WHERE id=? AND user_id=? AND (is_prefetch = 0 OR claimed_at IS NOT NULL)")
+      .get(jobId, ctx.userId);
     if (!job) throw new HttpError(404, "JOB_NOT_FOUND", "练习任务不存在");
     const part = ctx.db
       .prepare("SELECT status, audio_json FROM dialogue_parts WHERE job_id=? AND part_no=?")
@@ -397,7 +426,9 @@ export async function handleDialogueRoute(
     if (!AUDIO_REL_RE.test(relPath)) {
       throw new HttpError(404, "AUDIO_NOT_FOUND", "音频文件不存在");
     }
-    const job = ctx.db.prepare("SELECT id FROM dialogue_jobs WHERE id=? AND user_id=?").get(jobId, ctx.userId);
+    const job = ctx.db
+      .prepare("SELECT id FROM dialogue_jobs WHERE id=? AND user_id=? AND (is_prefetch = 0 OR claimed_at IS NOT NULL)")
+      .get(jobId, ctx.userId);
     if (!job) throw new HttpError(404, "AUDIO_NOT_FOUND", "音频文件不存在");
     serveAudioFile(req, res, join(ctx.config.dialogueAudioDir, jobId, relPath));
     return null;

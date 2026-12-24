@@ -11,6 +11,11 @@ import {
   retryDialogueJob,
 } from "../../lib/dialogue/api";
 import { readActiveDialogueJob, writeActiveDialogueJob } from "../../lib/dialogue/progress";
+import {
+  evaluateStagedReveal,
+  projectStagedRevealJob,
+  type StagedRevealCue,
+} from "../../lib/dialogue/stagedReveal";
 import type { DialogueBlockReason, DialogueJobView } from "../../lib/dialogue/types";
 import type { ExamId } from "../../lib/exam";
 
@@ -54,6 +59,10 @@ export function useDialogueOffer() {
   const [feedback, setFeedback] = useState<DialogueFeedback | null>(null);
   const [inlineError, setInlineError] = useState<string | null>(null);
   const [prompt, setPrompt] = useState<DialoguePrompt | null>(null);
+  // In-memory only: refreshing, switching sets, or navigating away into Test 1 and returning
+  // drops stagedReveal so the real ready state is displayed immediately without replaying 15s.
+  const [stagedReveal, setStagedReveal] = useState<{ jobId: string; startedAt: number; durationMs: number } | null>(null);
+  const [revealElapsedMs, setRevealElapsedMs] = useState(0);
 
   const busyRef = useRef(false);
   const examRef = useRef(exam);
@@ -73,6 +82,8 @@ export function useDialogueOffer() {
     setPrompt(null);
     setFeedback(null);
     setRetrying(false);
+    setStagedReveal(null);
+    setRevealElapsedMs(0);
     wasActiveJobIdRef.current = null;
     if (!user) {
       setJobId(null);
@@ -136,12 +147,39 @@ export function useDialogueOffer() {
     };
   }, [exam, jobId, user?.id]);
 
-  const settled = job ? jobSettled(job) : false;
-  const generating = busy || (jobId !== null && !settled);
+  const revealFrame =
+    stagedReveal && job && stagedReveal.jobId === job.jobId
+      ? evaluateStagedReveal(revealElapsedMs, stagedReveal.durationMs)
+      : null;
+  const revealActive = Boolean(revealFrame?.active);
+  const backendSettled = job ? jobSettled(job) : false;
+  const settled = backendSettled && !revealActive;
+  const generating = busy || revealActive || (jobId !== null && !backendSettled);
+
+  // Staged 15-second progressive reveal ticker when claiming a pre-generated ready set
+  useEffect(() => {
+    if (!stagedReveal || stagedReveal.jobId !== jobId) return;
+    const tick = () => {
+      const elapsed = Date.now() - stagedReveal.startedAt;
+      if (elapsed >= stagedReveal.durationMs) {
+        setStagedReveal(null);
+        setRevealElapsedMs(0);
+        setFeedback({ kind: "completed" });
+        return true;
+      }
+      setRevealElapsedMs(elapsed);
+      return false;
+    };
+    if (tick()) return;
+    const timer = window.setInterval(() => {
+      if (tick()) window.clearInterval(timer);
+    }, 100);
+    return () => window.clearInterval(timer);
+  }, [stagedReveal, jobId]);
 
   // Elapsed timer while generating so long pending phases step smoothly from planning -> writing
   useEffect(() => {
-    if (!generating) {
+    if (!generating || revealActive) {
       setElapsedSec(0);
       return;
     }
@@ -150,11 +188,11 @@ export function useDialogueOffer() {
       setElapsedSec(Math.floor((Date.now() - startedAt) / 1000));
     }, 1000);
     return () => window.clearInterval(timer);
-  }, [generating, jobId]);
+  }, [generating, revealActive, jobId]);
 
   // Poll active unsettled job every 2s and emit clear completion feedback once settled
   useEffect(() => {
-    if (!user || !jobId || settled) return;
+    if (!user || !jobId || backendSettled) return;
     wasActiveJobIdRef.current = jobId;
     let cancelled = false;
     let timer = 0;
@@ -193,13 +231,15 @@ export function useDialogueOffer() {
       cancelled = true;
       window.clearTimeout(timer);
     };
-  }, [jobId, settled, user?.id]);
+  }, [jobId, backendSettled, user?.id]);
 
   function selectJob(nextJobId: string) {
     if (!nextJobId || nextJobId === jobId) return;
     setFeedback(null);
     setInlineError(null);
     setRetrying(false);
+    setStagedReveal(null);
+    setRevealElapsedMs(0);
     writeActiveDialogueJob(exam, nextJobId);
     setJobId(nextJobId);
     const existing = jobs.find((item) => item.jobId === nextJobId) ?? null;
@@ -236,7 +276,19 @@ export function useDialogueOffer() {
         rememberBlock(result.reason, result, id);
         return;
       }
-      wasActiveJobIdRef.current = result.job.jobId;
+      if (result.stagedReveal && jobSettled(result.job)) {
+        wasActiveJobIdRef.current = null;
+        setStagedReveal({
+          jobId: result.job.jobId,
+          startedAt: Date.now(),
+          durationMs: result.revealDurationMs,
+        });
+        setRevealElapsedMs(0);
+      } else {
+        setStagedReveal(null);
+        setRevealElapsedMs(0);
+        wasActiveJobIdRef.current = result.job.jobId;
+      }
       writeActiveDialogueJob(examAtStart, result.job.jobId);
       setJobId(result.job.jobId);
       setJob(result.job);
@@ -330,15 +382,22 @@ export function useDialogueOffer() {
     }
   }
 
+  const displayJob = job ? projectStagedRevealJob(job, revealFrame) : null;
+  const displayJobs = revealActive && stagedReveal
+    ? jobs.map((item) => (item.jobId === stagedReveal.jobId ? projectStagedRevealJob(item, revealFrame) : item))
+    : jobs;
+  const stagedCue: StagedRevealCue | null = revealActive && revealFrame ? revealFrame.cue : null;
+
   return {
     exam,
-    jobs,
+    jobs: displayJobs,
     jobId,
-    job,
+    job: displayJob,
     busy,
     retrying,
     settled,
     generating,
+    stagedCue,
     elapsedSec,
     feedback,
     inlineError,

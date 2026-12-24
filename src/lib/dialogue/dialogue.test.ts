@@ -1,11 +1,12 @@
 import { describe, expect, it } from "vitest";
 import type { KeyValueStorage } from "../storage";
-import { dialoguePartLabel } from "../../copy";
+import { copy, dialoguePartLabel } from "../../copy";
 import { listeningKindEnabled, listeningKindsForExam } from "./kinds";
-import { parseDialogueJob, parseDialogueJobList, parseDialoguePart } from "./parse";
+import { parseCreateDialogue, parseDialogueJob, parseDialogueJobList, parseDialoguePart } from "./parse";
 import { readActiveDialogueJob, readDialoguePart, writeActiveDialogueJob, writeDialoguePart } from "./progress";
 import { buildDialogueSection, sentenceFromMasked } from "./sentence";
-import type { DialoguePartPayload } from "./types";
+import { evaluateStagedReveal, projectStagedRevealJob } from "./stagedReveal";
+import type { DialogueJobView, DialoguePartPayload } from "./types";
 
 function memoryStorage(): KeyValueStorage & { raw: Map<string, string> } {
   const raw = new Map<string, string>();
@@ -192,5 +193,106 @@ describe("dialogue practice adapters", () => {
     expect(list?.[0]?.jobId).toBe("job-2");
     expect(JSON.stringify(list)).not.toContain("Secret");
     expect([dialoguePartLabel(1), dialoguePartLabel(2), dialoguePartLabel(3)]).toEqual(["Test 1", "Test 2", "Test 3"]);
+  });
+
+  it("parses stagedReveal metadata without leaking title or answer fields", () => {
+    const parsed = parseCreateDialogue({
+      ok: true,
+      jobId: "job-pref-1",
+      exam: "ielts",
+      status: "completed",
+      uiState: "ready",
+      playableParts: [1, 2, 3],
+      failedParts: [],
+      canRetry: false,
+      stagedReveal: true,
+      revealDurationMs: 15000,
+      parts: [
+        { partNo: 1, status: "ready", title: "Hidden Scene 1", answer: "secret", failureReason: null },
+        { partNo: 2, status: "ready", title: "Hidden Scene 2", failureReason: null },
+        { partNo: 3, status: "ready", title: "Hidden Scene 3", failureReason: null },
+      ],
+    });
+    expect(parsed).not.toBeNull();
+    expect(parsed?.ok).toBe(true);
+    if (!parsed || !parsed.ok) return;
+    expect(parsed.stagedReveal).toBe(true);
+    expect(parsed.revealDurationMs).toBe(15000);
+    expect(JSON.stringify(parsed)).not.toContain("Hidden Scene");
+    expect(JSON.stringify(parsed)).not.toContain("secret");
+  });
+
+  it("steps through all fixed 15s staged reveal milestones and shows real ready state when inactive", () => {
+    const readyJob: DialogueJobView = {
+      jobId: "job-pref-2",
+      exam: "cet4",
+      status: "completed",
+      uiState: "ready",
+      playableParts: [1, 2, 3],
+      failedParts: [],
+      canRetry: false,
+      createdAt: "2026-12-24T08:00:00.000Z",
+      parts: [
+        { partNo: 1, status: "ready", failureReason: null },
+        { partNo: 2, status: "ready", failureReason: null },
+        { partNo: 3, status: "ready", failureReason: null },
+      ],
+    };
+
+    // 0.0s - 2.5s: thinking, all pending
+    const f0 = evaluateStagedReveal(0, 15000);
+    expect(f0).toEqual({
+      active: true,
+      done: false,
+      cue: { state: "thinking", label: copy.dialogueOrbThinking },
+      partStatuses: ["pending", "pending", "pending"],
+    });
+    expect(projectStagedRevealJob(readyJob, f0).playableParts).toEqual([]);
+
+    // 2.5s - 5.5s: planning, all pending
+    const f1 = evaluateStagedReveal(2500, 15000);
+    expect(f1.cue).toEqual({ state: "planning", label: copy.dialogueOrbPlanning });
+    expect(f1.partStatuses).toEqual(["pending", "pending", "pending"]);
+
+    // 5.5s - 8.5s: writing, all pending
+    const f2 = evaluateStagedReveal(5500, 15000);
+    expect(f2.cue).toEqual({ state: "writing", label: copy.dialogueOrbWriting });
+    expect(f2.partStatuses).toEqual(["pending", "pending", "pending"]);
+
+    // 8.5s - 11.5s: working Test 1
+    const f3 = evaluateStagedReveal(8500, 15000);
+    expect(f3.cue).toEqual({ state: "working", label: copy.dialogueOrbWorkingFirst });
+    expect(f3.partStatuses).toEqual(["synthesizing", "pending", "pending"]);
+
+    // 11.5s - 13.5s: Test 1 ready & clickable, Test 2 synthesizing
+    const f4 = evaluateStagedReveal(11500, 15000);
+    expect(f4.cue).toEqual({ state: "working", label: copy.dialogueOrbWorkingSecond });
+    expect(f4.partStatuses).toEqual(["ready", "synthesizing", "pending"]);
+    const proj4 = projectStagedRevealJob(readyJob, f4);
+    expect(proj4.playableParts).toEqual([1]);
+    expect(proj4.uiState).toBe("ready");
+
+    // 13.5s - 15.0s: Test 1 & 2 ready, Test 3 synthesizing
+    const f5 = evaluateStagedReveal(13500, 15000);
+    expect(f5.cue).toEqual({ state: "working", label: copy.dialogueOrbWorkingThird });
+    expect(f5.partStatuses).toEqual(["ready", "ready", "synthesizing"]);
+    expect(projectStagedRevealJob(readyJob, f5).playableParts).toEqual([1, 2]);
+
+    // >= 15.0s: done, real ready job returned unchanged
+    const fDone = evaluateStagedReveal(15000, 15000);
+    expect(fDone).toEqual({
+      active: false,
+      done: true,
+      cue: null,
+      partStatuses: ["ready", "ready", "ready"],
+    });
+    expect(projectStagedRevealJob(readyJob, fDone)).toBe(readyJob);
+
+    // Refresh / switch set / return from Test 1 (frame=null) -> immediate real ready state without replaying
+    expect(projectStagedRevealJob(readyJob, null)).toBe(readyJob);
+
+    // Custom revealDurationMs scales proportionally (e.g. 3000ms -> 2300ms maps to 11500ms)
+    const scaled = evaluateStagedReveal(2300, 3000);
+    expect(scaled.partStatuses).toEqual(["ready", "synthesizing", "pending"]);
   });
 });

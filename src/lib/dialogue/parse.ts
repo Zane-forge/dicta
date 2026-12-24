@@ -85,7 +85,12 @@ export function parseCreateDialogue(data: unknown): CreateDialogueResult | null 
   }
   if (data.ok !== true) return null;
   const job = parseDialogueJob(data);
-  return job ? { ok: true, job } : null;
+  if (!job) return null;
+  const stagedReveal = data.stagedReveal === true;
+  const rawDuration = typeof data.revealDurationMs === "number" && Number.isFinite(data.revealDurationMs) && data.revealDurationMs > 0
+    ? data.revealDurationMs
+    : 15_000;
+  return { ok: true, job, stagedReveal, revealDurationMs: rawDuration };
 }
 
 function parseBlank(data: unknown): DialogueBlankPayload | null {

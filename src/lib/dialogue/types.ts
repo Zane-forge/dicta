@@ -24,7 +24,7 @@ export interface DialogueJobView {
 export type DialogueBlockReason = "too_few_words" | "needs_top_up" | "cycle_complete" | "pending_jobs";
 
 export type CreateDialogueResult =
-  | { ok: true; job: DialogueJobView }
+  | { ok: true; job: DialogueJobView; stagedReveal: boolean; revealDurationMs: number }
   | {
       ok: false;
       reason: DialogueBlockReason;

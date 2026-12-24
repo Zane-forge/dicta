@@ -49,8 +49,11 @@ const dialogueWorker = config.deepseekApiKey
   ? new DialogueWorker({
       db,
       audioDir: config.dialogueAudioDir,
+      contentDir: config.dialogueContentDir,
       apiKey: config.deepseekApiKey,
       leaseMs: config.dialogueLeaseMs,
+      prefetchEnabled: config.dialoguePrefetchEnabled,
+      prefetchTtlDays: config.dialoguePrefetchTtlDays,
       tts: createDialogueTts(),
     })
   : undefined;

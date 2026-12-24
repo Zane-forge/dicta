@@ -115,7 +115,7 @@ export function DialoguePracticeCard() {
   }));
 
   const showParts = offer.job !== null;
-  const cue = offer.generating ? generationCue(offer.job, offer.retrying, offer.elapsedSec) : null;
+  const cue = offer.generating ? (offer.stagedCue ?? generationCue(offer.job, offer.retrying, offer.elapsedSec)) : null;
   const feedbackBanner = offer.generating ? null : resolveFeedback(offer.job, offer.settled, offer.feedback);
 
   const setMenuItems = useMemo<GlassMenuEntry[]>(() => {

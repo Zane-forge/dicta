@@ -58,6 +58,15 @@ export interface ValidationResult {
 }
 export type ReserveResult =
   | { ok: true; jobId: string; cycle: number; version: number; reusedExisting: boolean;
-      words: WrongWordCandidate[]; freshCount: number; reusedOldCount: number }
+      words: WrongWordCandidate[]; freshCount: number; reusedOldCount: number;
+      claimedPrefetch?: boolean; stagedReveal?: boolean; lane?: "fast_cloud" | "bg_local" }
   | { ok: false; reason: "too_few_words"|"pending_jobs"|"needs_top_up"|"cycle_complete"|"released_request";
       totalEligible: number; freshAvailable: number; needed: number; pendingJobIds?: string[] };
+
+export type PrefetchEnqueueResult =
+  | { ok: true; jobId: string; cycle: number; words: WrongWordCandidate[]; freshCount: number; reusedOldCount: number }
+  | {
+      ok: false;
+      reason: "already_has_prefetch" | "active_manual_job" | "too_few_words" | "pending_jobs" | "cycle_complete";
+      existingJobId?: string;
+    };
