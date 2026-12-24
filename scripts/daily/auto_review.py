@@ -1,7 +1,8 @@
-"""23:30 automated DeepSeek review fallback when tomorrow's edition has not been human-approved."""
+"""23:30 automated DeepSeek review fallback with at most 1 repair round when not human-approved."""
 import argparse
 import json
 import os
+import shutil
 import sys
 from datetime import date, datetime, timedelta
 from pathlib import Path
@@ -9,11 +10,14 @@ from urllib.request import Request, urlopen
 from zoneinfo import ZoneInfo
 
 from content import EXAMS, OPTION_COUNT, TOPICS, call
-from produce import atomic_json, locked, slots
+from produce import atomic_json, locked, produce, slots
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "scripts/build_content"))
 from common import read_json
+
+# 严格限制自动补救上限为 1 轮，绝不无限重试。
+MAX_AUTO_REPAIR_ROUNDS = 1
 
 REVIEW_SYSTEM_PROMPT = """You are a strict quality auditor for English listening comprehension materials (CET-4, CET-6, and IELTS).
 Review ONE passage and its 3 multiple-choice questions.
@@ -137,6 +141,21 @@ def review_slot(folder: Path, exam: str, topic: str) -> dict:
     }
 
 
+def regenerate_slot(root: Path, day_obj: date, exam: str, topic: str) -> None:
+    folder = root / day_obj.isoformat()
+    key = f"{exam}-{topic}"
+    slot_dir = folder / key
+    checkpoint = folder / f".{key}.checkpoint.json"
+    manuscript = folder / f".{key}.manuscript.json"
+    stage_dir = folder / f".{key}.tmp"
+    with locked(folder / f".{topic}.lock"):
+        shutil.rmtree(slot_dir, ignore_errors=True)
+        shutil.rmtree(stage_dir, ignore_errors=True)
+        checkpoint.unlink(missing_ok=True)
+        manuscript.unlink(missing_ok=True)
+        produce(root, day_obj, exam, topic)
+
+
 def run_auto_review(root: Path, day_str: str) -> dict:
     folder = root / day_str
     if not folder.is_dir():
@@ -157,11 +176,47 @@ def run_auto_review(root: Path, day_str: str) -> dict:
         raise SystemExit(f"{day_str}: incomplete edition, missing {len(missing)} slots: {', '.join(missing[:4])}")
 
     model = os.getenv("DAILY_REVIEW_MODEL") or os.getenv("DAILY_MODEL") or "deepseek-flash"
-    items: list[dict] = []
-    for exam, topic in all_slots:
-        print(f"[auto-review] {day_str} {exam}-{topic}", flush=True)
-        items.append(review_slot(folder, exam, topic))
+    day_obj = date.fromisoformat(day_str)
 
+    # 第 1 轮：全量 12 篇复核
+    results_by_key: dict[str, dict] = {}
+    for exam, topic in all_slots:
+        key = f"{exam}-{topic}"
+        print(f"[auto-review] round 1: {day_str} {key}", flush=True)
+        results_by_key[key] = review_slot(folder, exam, topic)
+
+    initial_failed_keys = [k for k, v in results_by_key.items() if v["verdict"] == "fail"]
+    repair_attempted = False
+    repaired_slots: list[str] = []
+
+    # 若有不合格篇目，仅定向补救重生成 1 轮（绝不无限循环）
+    if initial_failed_keys and MAX_AUTO_REPAIR_ROUNDS >= 1:
+        repair_attempted = True
+        print(
+            f"[auto-review] {len(initial_failed_keys)} failed slots, running 1 repair round: {', '.join(initial_failed_keys)}",
+            flush=True,
+        )
+        for key in initial_failed_keys:
+            exam, topic = key.split("-", 1)
+            repaired_slots.append(key)
+            try:
+                regenerate_slot(root, day_obj, exam, topic)
+                results_by_key[key] = review_slot(folder, exam, topic)
+            except Exception as exc:
+                prev = results_by_key[key]
+                err_text = str(exc)
+                print(f"[auto-review] repair failed for {key}: {err_text}", file=sys.stderr, flush=True)
+                results_by_key[key] = {
+                    **prev,
+                    "verdict": "fail",
+                    "issues": [*prev.get("issues", []), f"自动补救重生成失败：{err_text}"],
+                    "note": "自动补救失败，已停止重试",
+                }
+                # 遇到余额不足等全局 API 错误，立刻停止本轮剩余补救，避免无效报错
+                if "402" in err_text or "Payment Required" in err_text:
+                    break
+
+    items = [results_by_key[f"{exam}-{topic}"] for exam, topic in all_slots]
     fail_count = sum(1 for i in items if i["verdict"] == "fail")
     warn_count = sum(1 for i in items if i["verdict"] == "warn")
     overall_verdict = "fail" if fail_count > 0 else "pass"
@@ -174,15 +229,25 @@ def run_auto_review(root: Path, day_str: str) -> dict:
         )
         auto_approved = bool(api_res and api_res.get("approved"))
 
-    summary = (
-        f"12 篇全部复核通过（{warn_count} 篇轻微提示），已自动审批发布。"
-        if overall_verdict == "pass" and auto_approved
-        else (
-            f"12 篇全部复核通过（{warn_count} 篇轻微提示）。"
-            if overall_verdict == "pass"
-            else f"共 {fail_count} 篇存在严重问题，已拦截发布，请在管理后台查看处理。"
+    if overall_verdict == "pass":
+        if repair_attempted:
+            summary = (
+                f"初审发现 {len(initial_failed_keys)} 篇不合格，已自动定向重生成 1 轮并全部复核通过"
+                f"（{warn_count} 篇轻微提示），已自动审批发布。"
+                if auto_approved
+                else f"初审发现 {len(initial_failed_keys)} 篇不合格，已自动定向重生成 1 轮并全部复核通过。"
+            )
+        else:
+            summary = (
+                f"12 篇全部复核通过（{warn_count} 篇轻微提示），已自动审批发布。"
+                if auto_approved
+                else f"12 篇全部复核通过（{warn_count} 篇轻微提示）。"
+            )
+    else:
+        summary = (
+            f"已自动补救重生成 1 轮，仍有 {fail_count} 篇不合格，已拦截发布并停止重试；"
+            "次日网站将自动沿用上一天已过审的合格内容兜底。"
         )
-    )
 
     report = {
         "day": day_str,
@@ -190,6 +255,8 @@ def run_auto_review(root: Path, day_str: str) -> dict:
         "model": model,
         "overallVerdict": overall_verdict,
         "autoApproved": auto_approved,
+        "repairAttempted": repair_attempted,
+        "repairedSlots": repaired_slots,
         "summary": summary,
         "items": items,
     }

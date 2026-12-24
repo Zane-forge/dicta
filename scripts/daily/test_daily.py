@@ -159,6 +159,90 @@ class DailyTests(unittest.TestCase):
             self.assertFalse((folder / ".ielts-campus.passage.json").exists())
             self.assertEqual(llm.call_count, 1)
 
+    def test_auto_review_repairs_once_and_approves(self):
+        import json
+        import auto_review
+
+        with TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            day_str = DAY.isoformat()
+            folder = root / day_str
+            for exam, topic in produce.slots():
+                slot = folder / f"{exam}-{topic}"
+                slot.mkdir(parents=True, exist_ok=True)
+                (slot / "material.json").write_text(json.dumps({"title": f"{exam}-{topic}"}), encoding="utf-8")
+                (slot / "audio.mp3").write_bytes(b"mp3")
+
+            repaired = set()
+
+            def fake_review(_folder, exam, topic):
+                key = f"{exam}-{topic}"
+                if key == "cet4-campus" and key not in repaired:
+                    return {"exam": exam, "topic": topic, "title": key, "verdict": "fail", "issues": ["选项数量不对"], "note": ""}
+                return {"exam": exam, "topic": topic, "title": key, "verdict": "pass", "issues": [], "note": "ok"}
+
+            def fake_regen(_root, _day, exam, topic):
+                repaired.add(f"{exam}-{topic}")
+
+            api_calls = []
+
+            def fake_api(path, payload):
+                api_calls.append((path, payload))
+                return {"approved": True} if path.endswith("/approve") else {"sent": True}
+
+            with patch.object(auto_review, "review_slot", side_effect=fake_review), \
+                    patch.object(auto_review, "regenerate_slot", side_effect=fake_regen) as regen_mock, \
+                    patch.object(auto_review, "post_admin_api", side_effect=fake_api):
+                report = auto_review.run_auto_review(root, day_str)
+
+            self.assertEqual(report["overallVerdict"], "pass")
+            self.assertTrue(report["autoApproved"])
+            self.assertTrue(report["repairAttempted"])
+            self.assertEqual(report["repairedSlots"], ["cet4-campus"])
+            self.assertEqual(regen_mock.call_count, 1)
+            self.assertEqual([p for p, _ in api_calls], [
+                f"/api/admin/daily/{day_str}/approve",
+                f"/api/admin/daily/{day_str}/notify-ai-review",
+            ])
+
+    def test_auto_review_stops_after_one_repair_round_on_persistent_fail(self):
+        import json
+        import auto_review
+
+        with TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            day_str = DAY.isoformat()
+            folder = root / day_str
+            for exam, topic in produce.slots():
+                slot = folder / f"{exam}-{topic}"
+                slot.mkdir(parents=True, exist_ok=True)
+                (slot / "material.json").write_text(json.dumps({"title": f"{exam}-{topic}"}), encoding="utf-8")
+                (slot / "audio.mp3").write_bytes(b"mp3")
+
+            def fake_review(_folder, exam, topic):
+                key = f"{exam}-{topic}"
+                if key == "cet6-tech":
+                    return {"exam": exam, "topic": topic, "title": key, "verdict": "fail", "issues": ["答案矛盾"], "note": ""}
+                return {"exam": exam, "topic": topic, "title": key, "verdict": "pass", "issues": [], "note": "ok"}
+
+            api_calls = []
+
+            def fake_api(path, payload):
+                api_calls.append((path, payload))
+                return {"sent": True}
+
+            with patch.object(auto_review, "review_slot", side_effect=fake_review), \
+                    patch.object(auto_review, "regenerate_slot") as regen_mock, \
+                    patch.object(auto_review, "post_admin_api", side_effect=fake_api):
+                report = auto_review.run_auto_review(root, day_str)
+
+            self.assertEqual(report["overallVerdict"], "fail")
+            self.assertFalse(report["autoApproved"])
+            self.assertTrue(report["repairAttempted"])
+            self.assertEqual(regen_mock.call_count, 1)
+            self.assertIn("沿用上一天已过审", report["summary"])
+            self.assertEqual([p for p, _ in api_calls], [f"/api/admin/daily/{day_str}/notify-ai-review"])
+
 
 if __name__ == "__main__":
     unittest.main()
