@@ -99,7 +99,7 @@ export class KokoroLocalTtsProvider implements TtsProvider {
       scriptPath: opts.scriptPath ?? resolve("server/dialogue/kokoro_worker.py"),
       threads: opts.threads ?? 2,
       startupTimeoutMs: opts.startupTimeoutMs ?? 45_000,
-      requestTimeoutMs: opts.requestTimeoutMs ?? 120_000,
+      requestTimeoutMs: opts.requestTimeoutMs ?? 300_000,
     };
   }
 
