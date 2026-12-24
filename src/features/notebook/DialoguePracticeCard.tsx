@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { Button } from "../../components/Button";
+import { useExam } from "../../components/ExamProvider";
 import { GlassDropdownMenu, type GlassMenuEntry } from "../../components/GlassDropdownMenu";
 import { GlassPopover } from "../../components/GlassPopover";
 import { GlassTabs, type GlassTabOption } from "../../components/GlassTabs";
@@ -14,7 +15,12 @@ import {
   dialogueTopUpMessage,
 } from "../../copy";
 import { listeningKindEnabled, listeningKindsForExam, type ListeningKind } from "../../lib/dialogue/kinds";
-import { readDialoguePart } from "../../lib/dialogue/progress";
+import {
+  readDialoguePart,
+  readLastListeningKind,
+  writeLastListeningKind,
+} from "../../lib/dialogue/progress";
+import { dialoguePlanningCopy, dialogueWorkingFirstCopy } from "../../lib/dialogue/stagedReveal";
 import type { DialogueJobView } from "../../lib/dialogue/types";
 import styles from "./DialoguePracticeCard.module.css";
 import { useDialogueOffer, type DialogueFeedback } from "./useDialogueOffer";
@@ -30,6 +36,7 @@ function generationCue(
   job: DialogueJobView | null,
   retrying: boolean,
   elapsedSec: number,
+  kind: ListeningKind,
 ): { state: ThinkingOrbState; label: string } {
   if (retrying) {
     return { state: "working", label: copy.dialogueOrbRetrying };
@@ -46,12 +53,12 @@ function generationCue(
     return { state: "working", label: copy.dialogueOrbWorkingSecond };
   }
   if (parts.some((part) => part.status === "synthesizing")) {
-    return { state: "working", label: copy.dialogueOrbWorkingFirst };
+    return { state: "working", label: dialogueWorkingFirstCopy(kind) };
   }
   if (parts.some((part) => part.status === "text_ready") || elapsedSec >= 5) {
     return { state: "writing", label: copy.dialogueOrbWriting };
   }
-  return { state: "planning", label: copy.dialogueOrbPlanning };
+  return { state: "planning", label: dialoguePlanningCopy(kind) };
 }
 
 function partPracticeState(jobId: string, partNo: number): "done" | "in_progress" | "new" {
@@ -101,12 +108,18 @@ function resolveFeedback(
 
 export function DialoguePracticeCard() {
   const navigate = useNavigate();
-  const offer = useDialogueOffer();
-  const [kind, setKind] = useState<ListeningKind>("dialogue");
+  const { exam } = useExam();
+  const [kind, setKind] = useState<ListeningKind>(() => readLastListeningKind(exam));
+  const offer = useDialogueOffer(kind);
 
   useEffect(() => {
-    setKind("dialogue");
-  }, [offer.exam]);
+    setKind(readLastListeningKind(exam));
+  }, [exam]);
+
+  function handleKindChange(nextKind: ListeningKind) {
+    setKind(nextKind);
+    writeLastListeningKind(exam, nextKind);
+  }
 
   const options: GlassTabOption<ListeningKind>[] = listeningKindsForExam(offer.exam).map((item) => ({
     value: item,
@@ -115,7 +128,7 @@ export function DialoguePracticeCard() {
   }));
 
   const showParts = offer.job !== null;
-  const cue = offer.generating ? (offer.stagedCue ?? generationCue(offer.job, offer.retrying, offer.elapsedSec)) : null;
+  const cue = offer.generating ? (offer.stagedCue ?? generationCue(offer.job, offer.retrying, offer.elapsedSec, kind)) : null;
   const feedbackBanner = offer.generating ? null : resolveFeedback(offer.job, offer.settled, offer.feedback);
 
   const setMenuItems = useMemo<GlassMenuEntry[]>(() => {
@@ -160,7 +173,7 @@ export function DialoguePracticeCard() {
                 label={copy.dialogueTypeLabel}
                 value={kind}
                 options={options}
-                onChange={setKind}
+                onChange={handleKindChange}
                 size="sm"
                 fullWidth
               />

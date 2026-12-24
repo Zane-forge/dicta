@@ -3,7 +3,14 @@ import type { KeyValueStorage } from "../storage";
 import { copy, dialoguePartLabel } from "../../copy";
 import { listeningKindEnabled, listeningKindsForExam } from "./kinds";
 import { parseCreateDialogue, parseDialogueJob, parseDialogueJobList, parseDialoguePart } from "./parse";
-import { readActiveDialogueJob, readDialoguePart, writeActiveDialogueJob, writeDialoguePart } from "./progress";
+import {
+  readActiveDialogueJob,
+  readDialoguePart,
+  readLastListeningKind,
+  writeActiveDialogueJob,
+  writeDialoguePart,
+  writeLastListeningKind,
+} from "./progress";
 import { buildDialogueSection, sentenceFromMasked } from "./sentence";
 import { evaluateStagedReveal, projectStagedRevealJob } from "./stagedReveal";
 import type { DialogueJobView, DialoguePartPayload } from "./types";
@@ -20,14 +27,14 @@ function memoryStorage(): KeyValueStorage & { raw: Map<string, string> } {
 }
 
 describe("dialogue practice adapters", () => {
-  it("offers the exam's listening types and only enables dialogue", () => {
+  it("offers the exam's listening types and enables dialogue, news, passage, and lecture", () => {
     expect(listeningKindsForExam("ielts")).toEqual(["dialogue", "passage"]);
     expect(listeningKindsForExam("cet4")).toEqual(["news", "dialogue", "passage"]);
     expect(listeningKindsForExam("cet6")).toEqual(["dialogue", "passage", "lecture"]);
     expect(listeningKindEnabled("dialogue")).toBe(true);
-    expect(listeningKindEnabled("news")).toBe(false);
-    expect(listeningKindEnabled("passage")).toBe(false);
-    expect(listeningKindEnabled("lecture")).toBe(false);
+    expect(listeningKindEnabled("news")).toBe(true);
+    expect(listeningKindEnabled("passage")).toBe(true);
+    expect(listeningKindEnabled("lecture")).toBe(true);
   });
 
   it("places blanks on the mask in order and does not keep the answer", () => {
@@ -226,6 +233,7 @@ describe("dialogue practice adapters", () => {
     const readyJob: DialogueJobView = {
       jobId: "job-pref-2",
       exam: "cet4",
+      kind: "dialogue",
       status: "completed",
       uiState: "ready",
       playableParts: [1, 2, 3],
@@ -294,5 +302,29 @@ describe("dialogue practice adapters", () => {
     // Custom revealDurationMs scales proportionally (e.g. 3000ms -> 2300ms maps to 11500ms)
     const scaled = evaluateStagedReveal(2300, 3000);
     expect(scaled.partStatuses).toEqual(["ready", "synthesizing", "pending"]);
+
+    // Single-speaker kinds use matching announcer/narrator/lecturer copy instead of dual-speaker copy
+    expect(evaluateStagedReveal(3000, 15000, "news").cue?.label).toBe(copy.dialogueOrbPlanningMonologue);
+    expect(evaluateStagedReveal(9000, 15000, "news").cue?.label).toBe(copy.dialogueOrbWorkingFirstNews);
+    expect(evaluateStagedReveal(9000, 15000, "passage").cue?.label).toBe(copy.dialogueOrbWorkingFirstPassage);
+    expect(evaluateStagedReveal(9000, 15000, "lecture").cue?.label).toBe(copy.dialogueOrbWorkingFirstLecture);
+  });
+
+  it("keeps active jobs and last-selected listening kind isolated per (exam, kind)", () => {
+    const storage = memoryStorage();
+    writeActiveDialogueJob("cet4", "job-cet4-dlg", storage, "dialogue");
+    writeActiveDialogueJob("cet4", "job-cet4-news", storage, "news");
+    expect(readActiveDialogueJob("cet4", storage, "dialogue")).toBe("job-cet4-dlg");
+    expect(readActiveDialogueJob("cet4", storage, "news")).toBe("job-cet4-news");
+    expect(readActiveDialogueJob("cet4", storage, "passage")).toBeNull();
+
+    expect(readLastListeningKind("cet4", storage)).toBe("dialogue");
+    writeLastListeningKind("cet4", "news", storage);
+    expect(readLastListeningKind("cet4", storage)).toBe("news");
+    // Ignores invalid kind for exam (ielts does not have news)
+    writeLastListeningKind("ielts", "news", storage);
+    expect(readLastListeningKind("ielts", storage)).toBe("dialogue");
+    writeLastListeningKind("ielts", "passage", storage);
+    expect(readLastListeningKind("ielts", storage)).toBe("passage");
   });
 });

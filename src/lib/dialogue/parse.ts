@@ -1,5 +1,6 @@
 import type { ExamId } from "../exam";
 import type { ErrorType } from "../judge";
+import type { ListeningKind } from "./kinds";
 import type {
   CreateDialogueResult,
   DialogueBlankPayload,
@@ -14,6 +15,7 @@ import type {
 } from "./types";
 
 const EXAMS = new Set<ExamId>(["ielts", "cet4", "cet6"]);
+const KINDS = new Set<ListeningKind>(["news", "dialogue", "passage", "lecture"]);
 const PART_STATUSES = new Set<DialoguePartStatus>(["pending", "text_ready", "synthesizing", "ready", "failed"]);
 const BLOCKS = new Set<DialogueBlockReason>(["too_few_words", "needs_top_up", "cycle_complete", "pending_jobs"]);
 const ERRORS = new Set<ErrorType>(["empty", "plural", "spelling", "wordCount", "misheard"]);
@@ -45,9 +47,11 @@ export function parseDialogueJob(data: unknown): DialogueJobView | null {
   }
   const uiState = data.uiState;
   if (uiState !== "preparing" && uiState !== "ready" && uiState !== "partial_failed" && uiState !== "failed") return null;
+  const kind: ListeningKind = KINDS.has(data.kind as ListeningKind) ? (data.kind as ListeningKind) : "dialogue";
   return {
     jobId: data.jobId,
     exam: data.exam as ExamId,
+    kind,
     status: typeof data.status === "string" ? data.status : "",
     uiState,
     playableParts: Array.isArray(data.playableParts) ? data.playableParts.filter((item) => typeof item === "number") : [],

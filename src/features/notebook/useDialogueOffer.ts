@@ -10,6 +10,7 @@ import {
   restartDialogueCycle,
   retryDialogueJob,
 } from "../../lib/dialogue/api";
+import type { ListeningKind } from "../../lib/dialogue/kinds";
 import { readActiveDialogueJob, writeActiveDialogueJob } from "../../lib/dialogue/progress";
 import {
   evaluateStagedReveal,
@@ -47,7 +48,7 @@ function upsertJob(list: readonly DialogueJobView[], next: DialogueJobView): Dia
   return copyList;
 }
 
-export function useDialogueOffer() {
+export function useDialogueOffer(kind: ListeningKind = "dialogue") {
   const { exam } = useExam();
   const { user, openAuthModal, syncNow } = useAuthSync();
   const [jobs, setJobs] = useState<DialogueJobView[]>([]);
@@ -67,6 +68,8 @@ export function useDialogueOffer() {
   const busyRef = useRef(false);
   const examRef = useRef(exam);
   examRef.current = exam;
+  const kindRef = useRef(kind);
+  kindRef.current = kind;
   const wasActiveJobIdRef = useRef<string | null>(null);
 
   function setBusy(value: boolean) {
@@ -74,7 +77,7 @@ export function useDialogueOffer() {
     setBusyState(value);
   }
 
-  // Load history list for current user & exam (restoring active job or newest set)
+  // Load history list for current user, exam & listening kind (restoring active job or newest set)
   useEffect(() => {
     setJobs([]);
     setJob(null);
@@ -89,10 +92,10 @@ export function useDialogueOffer() {
       setJobId(null);
       return;
     }
-    const stored = readActiveDialogueJob(exam);
+    const stored = readActiveDialogueJob(exam, undefined, kind);
     setJobId(stored);
     let cancelled = false;
-    fetchDialogueJobs(exam, user.id)
+    fetchDialogueJobs(exam, user.id, kind)
       .then((list) => {
         if (cancelled) return;
         setJobs(list);
@@ -100,14 +103,14 @@ export function useDialogueOffer() {
         if (preferred) {
           setJobId(preferred.jobId);
           setJob(preferred);
-          writeActiveDialogueJob(exam, preferred.jobId);
+          writeActiveDialogueJob(exam, preferred.jobId, undefined, kind);
           if (!jobSettled(preferred)) {
             wasActiveJobIdRef.current = preferred.jobId;
           }
         } else {
           setJobId(null);
           setJob(null);
-          writeActiveDialogueJob(exam, null);
+          writeActiveDialogueJob(exam, null, undefined, kind);
         }
       })
       .catch(() => {
@@ -116,7 +119,7 @@ export function useDialogueOffer() {
     return () => {
       cancelled = true;
     };
-  }, [exam, user?.id]);
+  }, [exam, kind, user?.id]);
 
   // Fetch single selected job if not already loaded
   useEffect(() => {
@@ -129,13 +132,14 @@ export function useDialogueOffer() {
     fetchDialogueJob(jobId, user.id)
       .then((next) => {
         if (cancelled) return;
+        if (next.exam !== examRef.current || next.kind !== kindRef.current) return;
         setJob(next);
         setJobs((prev) => upsertJob(prev, next));
       })
       .catch((error: unknown) => {
         if (cancelled) return;
         if (error instanceof ApiError && error.status === 404) {
-          writeActiveDialogueJob(exam, null);
+          writeActiveDialogueJob(exam, null, undefined, kind);
           setJobId(null);
           setJob(null);
           return;
@@ -145,11 +149,11 @@ export function useDialogueOffer() {
     return () => {
       cancelled = true;
     };
-  }, [exam, jobId, user?.id]);
+  }, [exam, kind, jobId, user?.id]);
 
   const revealFrame =
     stagedReveal && job && stagedReveal.jobId === job.jobId
-      ? evaluateStagedReveal(revealElapsedMs, stagedReveal.durationMs)
+      ? evaluateStagedReveal(revealElapsedMs, stagedReveal.durationMs, kind)
       : null;
   const revealActive = Boolean(revealFrame?.active);
   const backendSettled = job ? jobSettled(job) : false;
@@ -240,7 +244,7 @@ export function useDialogueOffer() {
     setRetrying(false);
     setStagedReveal(null);
     setRevealElapsedMs(0);
-    writeActiveDialogueJob(exam, nextJobId);
+    writeActiveDialogueJob(exam, nextJobId, undefined, kind);
     setJobId(nextJobId);
     const existing = jobs.find((item) => item.jobId === nextJobId) ?? null;
     setJob(existing);
@@ -251,7 +255,7 @@ export function useDialogueOffer() {
     }
   }
 
-  async function generate(examAtStart: ExamId, allowReuse: boolean, existingRequestId?: string) {
+  async function generate(examAtStart: ExamId, kindAtStart: ListeningKind, allowReuse: boolean, existingRequestId?: string) {
     if (!user) {
       openAuthModal();
       return;
@@ -263,15 +267,16 @@ export function useDialogueOffer() {
     setInlineError(null);
     try {
       await syncNow().catch(() => false);
-      if (examAtStart !== examRef.current) return;
+      if (examAtStart !== examRef.current || kindAtStart !== kindRef.current) return;
       const id = existingRequestId ?? requestId();
       const result = await createDialogueJob({
         exam: examAtStart,
+        kind: kindAtStart,
         requestId: id,
         allowReuse,
         expectedUserId: user.id,
       });
-      if (examAtStart !== examRef.current) return;
+      if (examAtStart !== examRef.current || kindAtStart !== kindRef.current) return;
       if (!result.ok) {
         rememberBlock(result.reason, result, id);
         return;
@@ -289,7 +294,7 @@ export function useDialogueOffer() {
         setRevealElapsedMs(0);
         wasActiveJobIdRef.current = result.job.jobId;
       }
-      writeActiveDialogueJob(examAtStart, result.job.jobId);
+      writeActiveDialogueJob(examAtStart, result.job.jobId, undefined, kindAtStart);
       setJobId(result.job.jobId);
       setJob(result.job);
       setJobs((prev) => upsertJob(prev, result.job));
@@ -334,7 +339,7 @@ export function useDialogueOffer() {
     if (prompt.kind === "top_up") {
       const id = prompt.requestId;
       setPrompt(null);
-      await generate(exam, true, id);
+      await generate(exam, kind, true, id);
       return;
     }
     if (prompt.kind === "cycle") {
@@ -343,7 +348,7 @@ export function useDialogueOffer() {
       try {
         await restartDialogueCycle(exam, user.id);
         setBusy(false);
-        await generate(exam, true);
+        await generate(exam, kind, true);
       } catch (error) {
         setBusy(false);
         if (error instanceof ApiError && error.status === 401) openAuthModal();
@@ -407,6 +412,6 @@ export function useDialogueOffer() {
     dismissPrompt: () => setPrompt(null),
     confirmPrompt,
     retry,
-    generate: () => generate(exam, true),
+    generate: () => generate(exam, kind, true),
   };
 }

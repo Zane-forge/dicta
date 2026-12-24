@@ -1,4 +1,19 @@
 export type { ExamId } from "../../src/lib/exam.ts";
+export type { ListeningKind } from "../../src/lib/dialogue/kinds.ts";
+
+export const ALLOWED_KINDS_BY_EXAM: Record<"ielts" | "cet4" | "cet6", readonly ("news" | "dialogue" | "passage" | "lecture")[]> = {
+  ielts: ["dialogue", "passage"],
+  cet4: ["news", "dialogue", "passage"],
+  cet6: ["dialogue", "passage", "lecture"],
+};
+
+export function isKindAllowedForExam(exam: "ielts" | "cet4" | "cet6", kind: string): kind is "news" | "dialogue" | "passage" | "lecture" {
+  return (ALLOWED_KINDS_BY_EXAM[exam] as readonly string[]).includes(kind);
+}
+
+export function isSingleSpeakerKind(kind: "news" | "dialogue" | "passage" | "lecture"): boolean {
+  return kind !== "dialogue";
+}
 export interface WrongWordCandidate {
   wordKey: string;
   answer: string;
@@ -58,13 +73,16 @@ export interface ValidationResult {
 }
 export type ReserveResult =
   | { ok: true; jobId: string; cycle: number; version: number; reusedExisting: boolean;
+      kind?: "news" | "dialogue" | "passage" | "lecture";
       words: WrongWordCandidate[]; freshCount: number; reusedOldCount: number;
-      claimedPrefetch?: boolean; stagedReveal?: boolean; lane?: "fast_cloud" | "bg_local" }
+      claimedPrefetch?: boolean; stagedReveal?: boolean; lane?: "fast_cloud" | "bg_local";
+      supersededPrefetchIds?: string[] }
   | { ok: false; reason: "too_few_words"|"pending_jobs"|"needs_top_up"|"cycle_complete"|"released_request";
       totalEligible: number; freshAvailable: number; needed: number; pendingJobIds?: string[] };
 
 export type PrefetchEnqueueResult =
-  | { ok: true; jobId: string; cycle: number; words: WrongWordCandidate[]; freshCount: number; reusedOldCount: number }
+  | { ok: true; jobId: string; exam: "ielts" | "cet4" | "cet6"; kind: "news" | "dialogue" | "passage" | "lecture";
+      cycle: number; words: WrongWordCandidate[]; freshCount: number; reusedOldCount: number }
   | {
       ok: false;
       reason: "already_has_prefetch" | "active_manual_job" | "too_few_words" | "pending_jobs" | "cycle_complete";

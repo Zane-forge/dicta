@@ -1,9 +1,39 @@
 import { randomUUID } from "node:crypto";
 import type { DatabaseSync } from "node:sqlite";
 import { immediate } from "../db.ts";
-import type { ExamId, PrefetchEnqueueResult, ReserveResult, WrongWordCandidate } from "./types.ts";
+import {
+  isKindAllowedForExam,
+  type ExamId,
+  type ListeningKind,
+  type PrefetchEnqueueResult,
+  type ReserveResult,
+  type WrongWordCandidate,
+} from "./types.ts";
 
-interface Scope { userId:string; exam:ExamId; eligibleWords:readonly WrongWordCandidate[]; now?:number }
+interface Scope { userId:string; exam:ExamId; kind?:ListeningKind; eligibleWords:readonly WrongWordCandidate[]; now?:number }
+
+export function recordDialogueUserPref(
+  db:DatabaseSync,
+  p:{userId:string; exam:ExamId; kind:ListeningKind; now?:number},
+) {
+  const now=p.now ?? Date.now();
+  db.prepare(
+    `INSERT INTO dialogue_user_prefs(user_id, last_exam, last_kind, updated_at)
+     VALUES(?,?,?,?)
+     ON CONFLICT(user_id) DO UPDATE SET last_exam=excluded.last_exam, last_kind=excluded.last_kind, updated_at=excluded.updated_at`,
+  ).run(p.userId,p.exam,p.kind,now);
+}
+
+export function getDialogueUserPref(db:DatabaseSync,userId:string):{exam:ExamId; kind:ListeningKind}|null {
+  const row=db.prepare("SELECT last_exam, last_kind FROM dialogue_user_prefs WHERE user_id=?").get(userId);
+  if (!row) return null;
+  const exam=String(row.last_exam) as ExamId;
+  if (exam!=="ielts" && exam!=="cet4" && exam!=="cet6") return null;
+  const rawKind=String(row.last_kind);
+  const kind:ListeningKind=isKindAllowedForExam(exam,rawKind) ? rawKind : "dialogue";
+  return {exam,kind};
+}
+
 function inspect(db:DatabaseSync,p:Scope) {
   const scope = [p.userId,p.exam];
   db.prepare("INSERT OR IGNORE INTO dialogue_cycles(user_id,exam,updated_at) VALUES(?,?,?)").run(...scope,p.now ?? Date.now());
@@ -39,22 +69,23 @@ function settleWordsOnly(db:DatabaseSync,id:string,now:number) {
 }
 function insertReservedJob(
   db:DatabaseSync,
-  p:{userId:string; exam:ExamId; cycle:number; requestId:string; words:WrongWordCandidate[]; freshCount:number; lane?:"fast_cloud"|"bg_local"; isPrefetch:boolean; now:number},
+  p:{userId:string; exam:ExamId; kind:ListeningKind; cycle:number; requestId:string; words:WrongWordCandidate[]; freshCount:number; lane?:"fast_cloud"|"bg_local"; isPrefetch:boolean; now:number},
 ) {
   const draw={words:p.words,freshCount:p.freshCount,reusedOldCount:10-p.freshCount,...(p.lane?{lane:p.lane}:{})};
   const jobId=randomUUID();
   const reqId=p.requestId || `prefetch:${jobId}`;
-  db.prepare("INSERT INTO dialogue_jobs(id,user_id,exam,cycle,request_id,status,words_json,is_prefetch,claimed_at,created_at,updated_at) VALUES(?,?,?,?,?,'reserved',?,?,NULL,?,?)")
-    .run(jobId,p.userId,p.exam,p.cycle,reqId,JSON.stringify(draw),p.isPrefetch ? 1 : 0,p.now,p.now);
+  db.prepare("INSERT INTO dialogue_jobs(id,user_id,exam,kind,cycle,request_id,status,words_json,is_prefetch,claimed_at,created_at,updated_at) VALUES(?,?,?,?,?,?,'reserved',?,?,NULL,?,?)")
+    .run(jobId,p.userId,p.exam,p.kind,p.cycle,reqId,JSON.stringify(draw),p.isPrefetch ? 1 : 0,p.now,p.now);
   const reserve=db.prepare(`INSERT INTO dialogue_words(user_id,exam,cycle,word_key,reserved_job_id,updated_at) VALUES(?,?,?,?,?,?)
     ON CONFLICT(user_id,exam,cycle,word_key) DO UPDATE SET reserved_job_id=excluded.reserved_job_id,updated_at=excluded.updated_at`);
   for (const word of p.words) reserve.run(p.userId,p.exam,p.cycle,word.wordKey,jobId,p.now);
   return {jobId,draw};
 }
 function reserveCore(db:DatabaseSync,p:Scope & {requestId:string; allowReuse?:boolean; lane?:"fast_cloud"|"bg_local"; random?:()=>number}):ReserveResult {
+  const kind:ListeningKind=p.kind ?? "dialogue";
   const previous=db.prepare("SELECT * FROM dialogue_jobs WHERE user_id=? AND request_id=?").get(p.userId,p.requestId);
   if (previous && !["released","failed"].includes(String(previous.status))) {
-    return {ok:true,jobId:String(previous.id),cycle:Number(previous.cycle),version:Number(previous.version),reusedExisting:true,claimedPrefetch:false,stagedReveal:false,...JSON.parse(String(previous.words_json))};
+    return {ok:true,jobId:String(previous.id),cycle:Number(previous.cycle),version:Number(previous.version),kind:String(previous.kind ?? "dialogue") as ListeningKind,reusedExisting:true,claimedPrefetch:false,stagedReveal:false,...JSON.parse(String(previous.words_json))};
   }
   const {cycle,history,pool,fresh,pending}=inspect(db,p);
   const counts={totalEligible:pool.length,freshAvailable:fresh.length,needed:Math.max(0,10-fresh.length)};
@@ -74,19 +105,17 @@ function reserveCore(db:DatabaseSync,p:Scope & {requestId:string; allowReuse?:bo
   }
   const now=p.now ?? Date.now();
   const {jobId,draw}=insertReservedJob(db,{
-    userId:p.userId,exam:p.exam,cycle,requestId:p.requestId,words,freshCount,lane:p.lane,isPrefetch:false,now,
+    userId:p.userId,exam:p.exam,kind,cycle,requestId:p.requestId,words,freshCount,lane:p.lane,isPrefetch:false,now,
   });
-  return {ok:true,jobId,cycle,version:1,reusedExisting:false,claimedPrefetch:false,stagedReveal:false,...draw};
+  return {ok:true,jobId,cycle,version:1,kind,reusedExisting:false,claimedPrefetch:false,stagedReveal:false,...draw};
 }
 export function reserveDialogueWords(db:DatabaseSync,p:Scope & {requestId:string; allowReuse?:boolean; lane?:"fast_cloud"|"bg_local"; random?:()=>number}):ReserveResult {
   return immediate(db,()=>reserveCore(db,p));
 }
 /**
- * Atomically claims an unclaimed background prefetch job (if available) or falls back
- * to standard manual reservation.
- * - Ready (completed & 3/3 ready parts) prefetch -> claimed atomically, words settled, stagedReveal=true.
- * - In-flight (reserved/generating) prefetch -> promoted to claimed, lane upgraded to fast_cloud if TTS hasn't started.
- * - Duplicate requestId -> idempotently reuses the already-claimed/created job.
+ * Atomically claims an unclaimed background prefetch job matching (userId, exam, kind)
+ * or falls back to standard manual reservation (releasing any stale unclaimed prefetch
+ * of a different exam/kind so the shared word pool is freed and per-user cap stays <= 1).
  */
 export function claimOrReserveDialogueWords(
   db:DatabaseSync,
@@ -94,9 +123,10 @@ export function claimOrReserveDialogueWords(
 ):ReserveResult {
   return immediate(db,()=>{
     const now=p.now ?? Date.now();
+    const kind:ListeningKind=p.kind ?? "dialogue";
     const previous=db.prepare("SELECT * FROM dialogue_jobs WHERE user_id=? AND request_id=?").get(p.userId,p.requestId);
     if (previous && !["released","failed"].includes(String(previous.status))) {
-      return {ok:true,jobId:String(previous.id),cycle:Number(previous.cycle),version:Number(previous.version),reusedExisting:true,claimedPrefetch:false,stagedReveal:false,...JSON.parse(String(previous.words_json))};
+      return {ok:true,jobId:String(previous.id),cycle:Number(previous.cycle),version:Number(previous.version),kind:String(previous.kind ?? "dialogue") as ListeningKind,reusedExisting:true,claimedPrefetch:false,stagedReveal:false,...JSON.parse(String(previous.words_json))};
     }
     if (previous) {
       const {pool,fresh}=inspect(db,p);
@@ -105,11 +135,11 @@ export function claimOrReserveDialogueWords(
 
     const pref=db.prepare(
       `SELECT * FROM dialogue_jobs
-       WHERE user_id=? AND exam=? AND is_prefetch=1 AND claimed_at IS NULL
+       WHERE user_id=? AND exam=? AND kind=? AND is_prefetch=1 AND claimed_at IS NULL
          AND status IN ('completed','generating','reserved')
        ORDER BY CASE status WHEN 'completed' THEN 0 WHEN 'generating' THEN 1 ELSE 2 END, created_at ASC
        LIMIT 1`,
-    ).get(p.userId,p.exam);
+    ).get(p.userId,p.exam,kind);
 
     if (pref) {
       const prefId=String(pref.id);
@@ -118,7 +148,9 @@ export function claimOrReserveDialogueWords(
         words:WrongWordCandidate[]; freshCount:number; reusedOldCount:number; lane?:"fast_cloud"|"bg_local";
       };
       if (p.allowReuse===false && parsedWords.reusedOldCount>0) {
-        return reserveCore(db,p);
+        const res=reserveCore(db,{...p,kind});
+        if (res.ok) recordDialogueUserPref(db,{userId:p.userId,exam:p.exam,kind,now});
+        return res;
       }
 
       if (prefStatus==="completed") {
@@ -131,11 +163,13 @@ export function claimOrReserveDialogueWords(
           ).run(now,p.requestId,now,prefId);
           if (updated.changes) {
             settleWordsOnly(db,prefId,now);
+            recordDialogueUserPref(db,{userId:p.userId,exam:p.exam,kind,now});
             return {
               ok:true,
               jobId:prefId,
               cycle:Number(pref.cycle),
               version:Number(pref.version),
+              kind,
               reusedExisting:false,
               claimedPrefetch:true,
               stagedReveal:true,
@@ -156,11 +190,13 @@ export function claimOrReserveDialogueWords(
           "UPDATE dialogue_jobs SET claimed_at=?, request_id=?, words_json=?, updated_at=? WHERE id=? AND is_prefetch=1 AND claimed_at IS NULL",
         ).run(now,p.requestId,JSON.stringify(nextWords),now,prefId);
         if (updated.changes) {
+          recordDialogueUserPref(db,{userId:p.userId,exam:p.exam,kind,now});
           return {
             ok:true,
             jobId:prefId,
             cycle:Number(pref.cycle),
             version:Number(pref.version),
+            kind,
             reusedExisting:false,
             claimedPrefetch:true,
             stagedReveal:false,
@@ -170,25 +206,54 @@ export function claimOrReserveDialogueWords(
       }
     }
 
-    return reserveCore(db,p);
+    // No unclaimed prefetch matched (exam, kind). Release any stale unclaimed prefetch for another
+    // exam/kind inside a SAVEPOINT so if manual reservation fails (e.g. too_few_words / pending_jobs),
+    // the existing prefetch and its audio stay untouched.
+    db.exec("SAVEPOINT before_supersede");
+    const stalePrefetches=db.prepare(
+      `SELECT id FROM dialogue_jobs
+       WHERE user_id=? AND is_prefetch=1 AND claimed_at IS NULL
+         AND status IN ('reserved','generating','completed')
+         AND (exam != ? OR kind != ?)`,
+    ).all(p.userId,p.exam,kind);
+    const supersededPrefetchIds:string[]=[];
+    for (const row of stalePrefetches) {
+      const staleId=String(row.id);
+      settle(db,staleId,now,[]);
+      db.prepare("UPDATE dialogue_jobs SET failure_reason='superseded_by_kind_switch', lease_owner=NULL, lease_expires_at=NULL WHERE id=?").run(staleId);
+      supersededPrefetchIds.push(staleId);
+    }
+
+    const res=reserveCore(db,{...p,kind});
+    if (!res.ok) {
+      db.exec("ROLLBACK TO before_supersede; RELEASE before_supersede");
+      return res;
+    }
+    db.exec("RELEASE before_supersede");
+    recordDialogueUserPref(db,{userId:p.userId,exam:p.exam,kind,now});
+    if (supersededPrefetchIds.length) {
+      return {...res,supersededPrefetchIds};
+    }
+    return res;
   });
 }
 /**
- * Quietly enqueues at most 1 low-cost (lane="bg_local") background prefetch set per (userId, exam)
- * when the user has >= 10 eligible wrong words, no unclaimed prefetch, no active manual job, and
- * at least 1 fresh word remaining in the current cycle (never silently crosses cycles).
+ * Quietly enqueues at most 1 low-cost (lane="bg_local") background prefetch set PER USER GLOBALLY
+ * (for their latest active exam + kind) when the user has >= 10 eligible wrong words, no unclaimed
+ * prefetch anywhere, no active manual job in that exam, and at least 1 fresh word remaining.
  */
 export function enqueueDialoguePrefetch(
   db:DatabaseSync,
   p:Scope & {random?:()=>number},
 ):PrefetchEnqueueResult {
   return immediate(db,()=>{
+    const kind:ListeningKind=p.kind ?? "dialogue";
     const existingPrefetch=db.prepare(
       `SELECT id FROM dialogue_jobs
-       WHERE user_id=? AND exam=? AND is_prefetch=1 AND claimed_at IS NULL
+       WHERE user_id=? AND is_prefetch=1 AND claimed_at IS NULL
          AND status IN ('reserved','generating','completed')
        LIMIT 1`,
-    ).get(p.userId,p.exam);
+    ).get(p.userId);
     if (existingPrefetch) {
       return {ok:false,reason:"already_has_prefetch",existingJobId:String(existingPrefetch.id)};
     }
@@ -218,9 +283,9 @@ export function enqueueDialoguePrefetch(
     }
     const now=p.now ?? Date.now();
     const {jobId,draw}=insertReservedJob(db,{
-      userId:p.userId,exam:p.exam,cycle,requestId:"",words,freshCount,lane:"bg_local",isPrefetch:true,now,
+      userId:p.userId,exam:p.exam,kind,cycle,requestId:"",words,freshCount,lane:"bg_local",isPrefetch:true,now,
     });
-    return {ok:true,jobId,cycle,words:draw.words,freshCount:draw.freshCount,reusedOldCount:draw.reusedOldCount};
+    return {ok:true,jobId,exam:p.exam,kind,cycle,words:draw.words,freshCount:draw.freshCount,reusedOldCount:draw.reusedOldCount};
   });
 }
 function settle(db:DatabaseSync,id:string,now:number, delivered?:readonly string[]) {

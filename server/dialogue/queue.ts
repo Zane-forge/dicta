@@ -10,11 +10,12 @@ import {
   type DialoguePlanGroup,
   type Metric,
 } from "./generator.ts";
-import { buildSourceIndexForSnapshot, detectActiveExamsForSnapshot, extractEligibleWrongWords } from "./pool.ts";
-import { completeDialogueJob, enqueueDialoguePrefetch, releaseDialogueJob } from "./selection.ts";
+import { buildSourceIndexForSnapshot, detectLatestExamForSnapshot, extractEligibleWrongWords } from "./pool.ts";
+import { completeDialogueJob, enqueueDialoguePrefetch, getDialogueUserPref, releaseDialogueJob } from "./selection.ts";
 import { pickVoiceCast, type TtsProvider } from "./tts.ts";
 import type {
   ExamId,
+  ListeningKind,
   PartAudioManifest,
   RawPartDraft,
   TimedDialogueSentence,
@@ -33,6 +34,7 @@ export interface ClaimedDialogueJob {
   id: string;
   userId: string;
   exam: ExamId;
+  kind: ListeningKind;
   cycle: number;
   version: number;
   lane: "fast_cloud" | "bg_local";
@@ -130,8 +132,10 @@ export function cleanupInactivePrefetchJobs(
 }
 
 /**
- * Quietly checks eligible exams for a user's snapshot and enqueues at most 1 background
- * prefetch set per eligible exam (0 -> 1 replenishment). Never throws on malformed snapshots.
+ * Quietly enqueues at most 1 background prefetch set PER USER GLOBALLY:
+ * - If `target` is given (after claiming or completing a set), prefetches for `(target.exam, target.kind)`.
+ * - Otherwise (e.g. after learning sync), uses the user's remembered `(last_exam, last_kind)` from
+ *   `dialogue_user_prefs`, or for brand-new users infers their most recent exam with `kind = "dialogue"`.
  */
 export function maybeEnqueuePrefetchForSnapshot(
   db: DatabaseSync,
@@ -140,50 +144,59 @@ export function maybeEnqueuePrefetchForSnapshot(
     snapshot: LearningSnapshot;
     contentDir: string;
     now?: number;
-    exams?: readonly ExamId[];
+    target?: { exam: ExamId; kind: ListeningKind };
     worker?: Pick<DialogueWorker, "wake">;
   },
 ): string[] {
   const sourceIndex = buildSourceIndexForSnapshot(params.contentDir, params.snapshot);
   const eligibleWords = extractEligibleWrongWords(params.snapshot, sourceIndex);
   if (eligibleWords.length < 10) return [];
-  const targetExams = params.exams && params.exams.length > 0 ? params.exams : detectActiveExamsForSnapshot(params.snapshot);
-  const enqueuedIds: string[] = [];
-  for (const exam of targetExams) {
-    const res = enqueueDialoguePrefetch(db, {
-      userId: params.userId,
-      exam,
-      eligibleWords,
-      now: params.now,
-    });
-    if (res.ok) enqueuedIds.push(res.jobId);
+
+  let target = params.target ?? null;
+  if (!target) {
+    const remembered = getDialogueUserPref(db, params.userId);
+    if (remembered) {
+      target = remembered;
+    } else {
+      const latestExam = detectLatestExamForSnapshot(params.snapshot);
+      if (latestExam) target = { exam: latestExam, kind: "dialogue" };
+    }
   }
-  if (enqueuedIds.length > 0) {
-    params.worker?.wake();
-  }
-  return enqueuedIds;
+  if (!target) return [];
+
+  const res = enqueueDialoguePrefetch(db, {
+    userId: params.userId,
+    exam: target.exam,
+    kind: target.kind,
+    eligibleWords,
+    now: params.now,
+  });
+  if (!res.ok) return [];
+  params.worker?.wake();
+  return [res.jobId];
 }
 
 /**
  * Decides fast cloud TTS vs free background local Kokoro lane:
- * - First set for a user in this exam -> fast_cloud (best first impression)
+ * - First set for a user in this (exam, kind) -> fast_cloud (best first impression)
  * - Explicit fast priority -> fast_cloud
  * - Local slow-lane backlog >= threshold -> fast_cloud fallback
  * - Otherwise -> bg_local (¥0 voice API cost)
  */
 export function chooseDialogueLane(
   db: DatabaseSync,
-  params: { userId: string; exam: ExamId; priority?: "fast" | "background"; maxLocalBacklog?: number },
+  params: { userId: string; exam: ExamId; kind?: ListeningKind; priority?: "fast" | "background"; maxLocalBacklog?: number },
 ): "fast_cloud" | "bg_local" {
   if (params.priority === "fast") return "fast_cloud";
+  const kind = params.kind ?? "dialogue";
   const completedCount = Number(
     db
       .prepare(
         `SELECT count(*) AS n FROM dialogue_jobs
-         WHERE user_id=? AND exam=? AND status IN ('completed','partial')
+         WHERE user_id=? AND exam=? AND kind=? AND status IN ('completed','partial')
            AND (is_prefetch = 0 OR claimed_at IS NOT NULL)`,
       )
-      .get(params.userId, params.exam)?.n ?? 0,
+      .get(params.userId, params.exam, kind)?.n ?? 0,
   );
   if (completedCount === 0) return "fast_cloud";
   const backlogLimit = params.maxLocalBacklog ?? 5;
@@ -404,7 +417,7 @@ export class DialogueWorker {
     return immediate(this.db, () => {
       const row = this.db
         .prepare(
-          `SELECT id, user_id, exam, cycle, version, words_json, plan_json, is_prefetch, claimed_at
+          `SELECT id, user_id, exam, kind, cycle, version, words_json, plan_json, is_prefetch, claimed_at
            FROM dialogue_jobs
            WHERE status='reserved'
               OR (status='generating' AND (lease_expires_at IS NULL OR lease_expires_at <= ?))
@@ -433,6 +446,7 @@ export class DialogueWorker {
         id,
         userId: String(row.user_id),
         exam: String(row.exam) as ExamId,
+        kind: String(row.kind ?? "dialogue") as ListeningKind,
         cycle: Number(row.cycle),
         version,
         lane,
@@ -473,7 +487,7 @@ export class DialogueWorker {
     safeRemoveJobAudioDir(this.audioDir, jobId);
   }
 
-  private replenishPrefetchAfterManualCompletion(userId: string, exam: ExamId): void {
+  private replenishPrefetchAfterManualCompletion(userId: string, exam: ExamId, kind: ListeningKind): void {
     if (!this.prefetchEnabled || !this.contentDir) return;
     const row = this.db.prepare("SELECT payload_json FROM user_learning_data WHERE user_id=?").get(userId);
     if (!row?.payload_json) return;
@@ -485,7 +499,7 @@ export class DialogueWorker {
         snapshot: parsed,
         contentDir: this.contentDir,
         now: this.clock(),
-        exams: [exam],
+        target: { exam, kind },
       });
     } catch {
       /* replenishment is best-effort */
@@ -518,6 +532,7 @@ export class DialogueWorker {
           apiKey: this.apiKey,
           fetchImpl: this.fetchImpl,
           exam: job.exam,
+          kind: job.kind,
           words: job.words,
         });
         if (planned.plan.length !== 3) {
@@ -611,6 +626,7 @@ export class DialogueWorker {
             apiKey: this.apiKey,
             fetchImpl: this.fetchImpl,
             exam: job.exam,
+            kind: job.kind,
             group,
             allPool: job.words,
           });
@@ -801,7 +817,7 @@ export class DialogueWorker {
       if (finalStatus === "completed") {
         completeDialogueJob(this.db, { jobId: job.id, expectedVersion: job.version, now: this.clock() });
         if (!this.isStillUnclaimedPrefetch(job.id)) {
-          this.replenishPrefetchAfterManualCompletion(job.userId, job.exam);
+          this.replenishPrefetchAfterManualCompletion(job.userId, job.exam, job.kind);
         }
       }
       this.onJobDone?.({ jobId: job.id, status: finalStatus, elapsedMs: performance.now() - jobStart });

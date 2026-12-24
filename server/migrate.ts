@@ -176,6 +176,17 @@ export function runMigrations(db: DatabaseSync, policy: PointPolicy = DEFAULT_PO
       CREATE INDEX dialogue_jobs_priority_idx ON dialogue_jobs(status, is_prefetch, claimed_at, created_at);
       INSERT INTO schema_migrations VALUES(9);
     `);
+    if (!db.prepare("SELECT 1 FROM schema_migrations WHERE version=10").get()) db.exec(`
+      ALTER TABLE dialogue_jobs ADD COLUMN kind TEXT NOT NULL DEFAULT 'dialogue';
+      CREATE INDEX dialogue_jobs_exam_kind_idx ON dialogue_jobs(user_id, exam, kind, status, created_at DESC);
+      CREATE TABLE dialogue_user_prefs(
+        user_id TEXT PRIMARY KEY REFERENCES users(id),
+        last_exam TEXT NOT NULL DEFAULT 'ielts',
+        last_kind TEXT NOT NULL DEFAULT 'dialogue',
+        updated_at INTEGER NOT NULL
+      );
+      INSERT INTO schema_migrations VALUES(10);
+    `);
   });
 }
 if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1])).href) {

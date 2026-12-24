@@ -17,6 +17,7 @@ import {
   enqueueDialoguePrefetch,
   reserveDialogueWords,
   safeRemoveJobAudioDir,
+  validateDialoguePart,
   type RawPartDraft,
   type TtsProvider,
   type TtsSynthesizeRequest,
@@ -26,23 +27,23 @@ import {
 
 const WORDS = "apple bench candle daisy elbow forest glove hotel inlet jacket kettle lemon mango nectar".split(" ");
 
-function makeDraft(targets: string[]): RawPartDraft {
+function makeDraft(targets: string[], singleSpeaker = false): RawPartDraft {
   return {
     title: "Booking arrangements",
     cues: Object.fromEntries(targets.map((w, i) => [w, `Detail item ${i + 1}`])),
     turns: Array.from({ length: 8 }, (_, i) => ({
-      speaker: (i % 2 ? "B" : "A") as "A" | "B",
+      speaker: (singleSpeaker ? "A" : i % 2 ? "B" : "A") as "A" | "B",
       text: `We can confirm this arrangement together after the afternoon meeting because everyone stays available until Friday${targets[i] ? ` for ${targets[i]}` : ""}.`,
     })),
   };
 }
 
-function makeMockFetch(words: readonly WrongWordCandidate[]) {
+function makeMockFetch(words: readonly WrongWordCandidate[], singleSpeaker = false) {
   const groups = [words.slice(0, 4), words.slice(4, 7), words.slice(7, 10)];
   return vi.fn(async (_url: string | URL | Request, init?: RequestInit) => {
     const body = JSON.parse(String(init?.body ?? "{}")) as { messages: { role: string; content: string }[] };
     const sys = body.messages[0]?.content ?? "";
-    const user = JSON.parse(body.messages[1]?.content ?? "{}") as { targets?: { answer: string }[] };
+    const user = JSON.parse(body.messages[1]?.content ?? "{}") as { targets?: { answer: string }[]; kind?: string };
     let content: unknown;
     if (sys.startsWith("Group related targets")) {
       content = {
@@ -54,7 +55,8 @@ function makeMockFetch(words: readonly WrongWordCandidate[]) {
     } else if (sys.startsWith("Check:")) {
       content = { pass: true, issues: [] };
     } else {
-      content = makeDraft((user.targets ?? []).map((t) => t.answer));
+      const mono = singleSpeaker || (user.kind !== undefined && user.kind !== "dialogue");
+      content = makeDraft((user.targets ?? []).map((t) => t.answer), mono);
     }
     return Response.json({
       usage: { prompt_tokens: 100, prompt_cache_hit_tokens: 20, completion_tokens: 80 },
@@ -517,5 +519,83 @@ describe("Dialogue background prefetch, promotion, staged reveal, and 30-day cle
     expect(existsSync(join(config.dialogueAudioDir, claimedManual.jobId, "part-1.mp3"))).toBe(true);
     expect(db.prepare("SELECT status FROM dialogue_jobs WHERE id=?").get(prefC.jobId)?.status).toBe("completed");
     expect(existsSync(join(config.dialogueAudioDir, prefC.jobId, "part-1.mp3"))).toBe(true);
+  });
+
+  it("supports news/passage/lecture single-speaker generation, shares exam word pool, enforces global 1-per-user prefetch, and switches replenishment kind", async () => {
+    // 1. Single-speaker validator accepts all-A monologue and rejects B speaker
+    const pool = WORDS.slice(0, 10).map((w) => ({ wordKey: w, answer: w }));
+    const assigned = pool.slice(0, 4);
+    expect(validateDialoguePart({ draft: makeDraft(assigned.map((w) => w.answer), true), assigned, allPool: pool, kind: "news" }).ok).toBe(true);
+    expect(validateDialoguePart({ draft: makeDraft(assigned.map((w) => w.answer), false), assigned, allPool: pool, kind: "lecture" }).ok).toBe(false);
+
+    // 2. User syncs 14 CET-4 wrong words -> prefetches exactly 1 global set: (cet4, dialogue)
+    const user = await login("13811110009");
+    await syncWrongWords(user.cookie, WORDS.slice(0, 14), 0, "cet4y202606");
+    const initialPrefetches = db.prepare("SELECT id, exam, kind, status FROM dialogue_jobs WHERE user_id=? AND is_prefetch=1 AND claimed_at IS NULL").all(user.userId);
+    expect(initialPrefetches).toHaveLength(1);
+    expect(initialPrefetches[0]).toMatchObject({ exam: "cet4", kind: "dialogue", status: "reserved" });
+    const oldPrefId = String(initialPrefetches[0]!.id);
+
+    // Invalid (exam, kind) combinations are rejected with 400
+    const badCombo1 = await call("POST", "ai-dialogues", { exam: "ielts", kind: "news", requestId: "bad-1" }, { cookie: user.cookie });
+    expect(badCombo1.status).toBe(400);
+    const badCombo2 = await call("POST", "ai-dialogues", { exam: "cet4", kind: "lecture", requestId: "bad-2" }, { cookie: user.cookie });
+    expect(badCombo2.status).toBe(400);
+
+    // 3. First time user clicks Generate on CET-4 News -> supersedes stale (cet4, dialogue) prefetch,
+    //    uses shared word pool cleanly (zero pending_jobs), and runs on fast_cloud!
+    const newsRes = await call(
+      "POST",
+      "ai-dialogues",
+      { exam: "cet4", kind: "news", requestId: "cet4-news-1" },
+      { cookie: user.cookie },
+    );
+    expect(newsRes.status).toBe(202);
+    expect(newsRes.data.ok).toBe(true);
+    expect(newsRes.data.kind).toBe("news");
+    expect(newsRes.data.stagedReveal).toBe(false);
+
+    const oldPrefAfter = db.prepare("SELECT status, failure_reason FROM dialogue_jobs WHERE id=?").get(oldPrefId)!;
+    expect(oldPrefAfter.status).toBe("released");
+    expect(oldPrefAfter.failure_reason).toBe("superseded_by_kind_switch");
+
+    const newsJobId = String(newsRes.data.jobId);
+    const newsRow = db.prepare("SELECT words_json FROM dialogue_jobs WHERE id=?").get(newsJobId)!;
+    const newsDraw = JSON.parse(String(newsRow.words_json)) as { words: WrongWordCandidate[]; lane: string };
+    expect(newsDraw.lane).toBe("fast_cloud");
+
+    // 4. Worker generates the single-speaker news set -> all TTS sentences have speaker "A",
+    //    and upon completion automatically replenishes 1 global prefetch for (cet4, news) using remaining 4 fresh + 6 old!
+    const tts = makeFakeTts();
+    const worker = new DialogueWorker({
+      db,
+      audioDir: config.dialogueAudioDir,
+      contentDir: config.dialogueContentDir,
+      apiKey: "mock",
+      tts,
+      fetchImpl: makeMockFetch(newsDraw.words, true),
+      clock: () => now,
+    });
+    await worker.runOnce();
+    expect(tts.calls).toHaveLength(3);
+    expect(tts.calls.every((c) => c.lane === "fast_cloud")).toBe(true);
+    expect(tts.calls.every((c) => c.sentences.every((s) => s.speaker === "A"))).toBe(true);
+
+    // Replenished prefetch is now (cet4, news) with shared pool (4 fresh + 6 old), global count = 1
+    const nextPrefs = db
+      .prepare("SELECT id, exam, kind, words_json FROM dialogue_jobs WHERE user_id=? AND is_prefetch=1 AND claimed_at IS NULL AND status='reserved'")
+      .all(user.userId);
+    expect(nextPrefs).toHaveLength(1);
+    expect(nextPrefs[0]).toMatchObject({ exam: "cet4", kind: "news" });
+    const nextDraw = JSON.parse(String(nextPrefs[0]!.words_json)) as { freshCount: number; reusedOldCount: number; lane: string };
+    expect(nextDraw.freshCount).toBe(4);
+    expect(nextDraw.reusedOldCount).toBe(6);
+    expect(nextDraw.lane).toBe("bg_local");
+
+    // 5. History listing filters cleanly by kind
+    const newsList = await call("GET", "ai-dialogues?exam=cet4&kind=news", undefined, { cookie: user.cookie });
+    expect(newsList.data.jobs.map((j: { jobId: string }) => j.jobId)).toEqual([newsJobId]);
+    const dlgList = await call("GET", "ai-dialogues?exam=cet4&kind=dialogue", undefined, { cookie: user.cookie });
+    expect(dlgList.data.jobs).toEqual([]);
   });
 });

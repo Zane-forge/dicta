@@ -3,6 +3,7 @@ import type { ExamId } from "../exam";
 import type { ErrorType } from "../judge";
 import { emptySectionProgress, type KeyValueStorage, type SectionProgress } from "../storage";
 import { getLearningStorage } from "../sync/scopedStorage";
+import { listeningKindsForExam, type ListeningKind } from "./kinds";
 import type { RevealedBlank, RevealedSentence } from "./sentence";
 
 type DialoguePracticeMode = "normal" | "retry";
@@ -17,13 +18,20 @@ export interface DialoguePartRecord {
 interface DialoguePracticeStore {
   version: 1;
   activeJobByExam: Partial<Record<ExamId, string>>;
+  activeJobByKey?: Record<string, string>;
+  lastKindByExam?: Partial<Record<ExamId, ListeningKind>>;
   parts: Record<string, DialoguePartRecord>;
 }
 
 const ERRORS = new Set<ErrorType>(["empty", "plural", "spelling", "wordCount", "misheard"]);
+const KINDS = new Set<ListeningKind>(["news", "dialogue", "passage", "lecture"]);
 
 function emptyStore(): DialoguePracticeStore {
-  return { version: 1, activeJobByExam: {}, parts: {} };
+  return { version: 1, activeJobByExam: {}, activeJobByKey: {}, lastKindByExam: {}, parts: {} };
+}
+
+function activeKey(exam: ExamId, kind: ListeningKind): string {
+  return `${exam}:${kind}`;
 }
 
 function isRecord(value: unknown): value is Record<string, unknown> {
@@ -130,6 +138,21 @@ function readStore(storage: KeyValueStorage = getLearningStorage()): DialoguePra
         if (typeof jobId === "string" && jobId.length > 0) activeJobByExam[exam] = jobId;
       }
     }
+    const activeJobByKey: Record<string, string> = {};
+    if (isRecord(parsed.activeJobByKey)) {
+      for (const [key, jobId] of Object.entries(parsed.activeJobByKey)) {
+        if (typeof jobId === "string" && jobId.length > 0) activeJobByKey[key] = jobId;
+      }
+    }
+    const lastKindByExam: Partial<Record<ExamId, ListeningKind>> = {};
+    if (isRecord(parsed.lastKindByExam)) {
+      for (const exam of ["cet4", "cet6", "ielts"] as const) {
+        const kind = parsed.lastKindByExam[exam];
+        if (typeof kind === "string" && KINDS.has(kind as ListeningKind) && listeningKindsForExam(exam).includes(kind as ListeningKind)) {
+          lastKindByExam[exam] = kind as ListeningKind;
+        }
+      }
+    }
     const parts: DialoguePracticeStore["parts"] = {};
     if (isRecord(parsed.parts)) {
       for (const [key, value] of Object.entries(parsed.parts)) {
@@ -137,7 +160,7 @@ function readStore(storage: KeyValueStorage = getLearningStorage()): DialoguePra
         if (part) parts[key] = part;
       }
     }
-    return { version: 1, activeJobByExam, parts };
+    return { version: 1, activeJobByExam, activeJobByKey, lastKindByExam, parts };
   } catch {
     return emptyStore();
   }
@@ -147,14 +170,46 @@ function writeStore(store: DialoguePracticeStore, storage: KeyValueStorage = get
   storage.setItem(DIALOGUE_PRACTICE_STORAGE_KEY, JSON.stringify(store));
 }
 
-export function readActiveDialogueJob(exam: ExamId, storage?: KeyValueStorage): string | null {
-  return readStore(storage).activeJobByExam[exam] ?? null;
+export function readActiveDialogueJob(
+  exam: ExamId,
+  storage?: KeyValueStorage,
+  kind: ListeningKind = "dialogue",
+): string | null {
+  const store = readStore(storage);
+  const byKey = store.activeJobByKey?.[activeKey(exam, kind)];
+  if (byKey) return byKey;
+  if (kind === "dialogue") return store.activeJobByExam[exam] ?? null;
+  return null;
 }
 
-export function writeActiveDialogueJob(exam: ExamId, jobId: string | null, storage?: KeyValueStorage): void {
+export function writeActiveDialogueJob(
+  exam: ExamId,
+  jobId: string | null,
+  storage?: KeyValueStorage,
+  kind: ListeningKind = "dialogue",
+): void {
   const store = readStore(storage);
-  if (jobId) store.activeJobByExam[exam] = jobId;
-  else delete store.activeJobByExam[exam];
+  const byKey = { ...(store.activeJobByKey ?? {}) };
+  if (jobId) byKey[activeKey(exam, kind)] = jobId;
+  else delete byKey[activeKey(exam, kind)];
+  store.activeJobByKey = byKey;
+  if (kind === "dialogue") {
+    if (jobId) store.activeJobByExam[exam] = jobId;
+    else delete store.activeJobByExam[exam];
+  }
+  writeStore(store, storage);
+}
+
+export function readLastListeningKind(exam: ExamId, storage?: KeyValueStorage): ListeningKind {
+  const saved = readStore(storage).lastKindByExam?.[exam];
+  if (saved && listeningKindsForExam(exam).includes(saved)) return saved;
+  return "dialogue";
+}
+
+export function writeLastListeningKind(exam: ExamId, kind: ListeningKind, storage?: KeyValueStorage): void {
+  if (!listeningKindsForExam(exam).includes(kind)) return;
+  const store = readStore(storage);
+  store.lastKindByExam = { ...(store.lastKindByExam ?? {}), [exam]: kind };
   writeStore(store, storage);
 }
 

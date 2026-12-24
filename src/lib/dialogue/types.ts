@@ -1,5 +1,6 @@
 import type { ExamId } from "../exam";
 import type { ErrorType } from "../judge";
+import type { ListeningKind } from "./kinds";
 
 export type DialoguePartStatus = "pending" | "text_ready" | "synthesizing" | "ready" | "failed";
 
@@ -12,6 +13,7 @@ export interface DialoguePartState {
 export interface DialogueJobView {
   jobId: string;
   exam: ExamId;
+  kind: ListeningKind;
   status: string;
   uiState: "preparing" | "ready" | "partial_failed" | "failed";
   playableParts: number[];

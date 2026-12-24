@@ -12,18 +12,21 @@ export const VOICE_POOLS = {
 export function pickVoiceCast(previous?: VoiceCast, random: () => number = Math.random): VoiceCast {
   const langs = Object.keys(VOICE_POOLS) as (keyof typeof VOICE_POOLS)[];
   const pick = <T,>(arr: readonly T[]) => arr[Math.floor(random() * arr.length) % arr.length]!;
-  for (let attempt = 0; attempt < 12; attempt++) {
+  for (let attempt = 0; attempt < 16; attempt++) {
     const lang = pick(langs);
     const female = pick(VOICE_POOLS[lang].female);
     const male = pick(VOICE_POOLS[lang].male);
     const flip = random() < 0.5;
     const cast: VoiceCast = { lang, A: flip ? female : male, B: flip ? male : female };
-    if (!previous || cast.lang !== previous.lang || cast.A !== previous.A || cast.B !== previous.B) {
+    if (!previous || cast.A !== previous.A) {
       return cast;
     }
   }
   const altLang = previous?.lang === "en-gb" ? "en-us" : "en-gb";
-  return { lang: altLang, A: VOICE_POOLS[altLang].female[0], B: VOICE_POOLS[altLang].male[0] };
+  const flipFallback = previous ? /^[ab]f_/i.test(previous.A) : false;
+  return flipFallback
+    ? { lang: altLang, A: VOICE_POOLS[altLang].male[0], B: VOICE_POOLS[altLang].female[0] }
+    : { lang: altLang, A: VOICE_POOLS[altLang].female[0], B: VOICE_POOLS[altLang].male[0] };
 }
 
 export interface TtsSynthesizeRequest {

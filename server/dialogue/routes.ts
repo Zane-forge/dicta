@@ -7,9 +7,23 @@ import { HttpError } from "../errors.ts";
 import type { Config } from "../config.ts";
 import { gradeDialogueSentence } from "./grade.ts";
 import { buildSourceIndexForSnapshot, extractEligibleWrongWords } from "./pool.ts";
-import { chooseDialogueLane, maybeEnqueuePrefetchForSnapshot, retryDialogueJob, type DialogueWorker } from "./queue.ts";
+import {
+  chooseDialogueLane,
+  maybeEnqueuePrefetchForSnapshot,
+  retryDialogueJob,
+  safeRemoveJobAudioDir,
+  type DialogueWorker,
+} from "./queue.ts";
 import { claimOrReserveDialogueWords, restartDialogueCycle } from "./selection.ts";
-import type { ExamId, PartAudioManifest, RawPartDraft, SentenceBlank, VoiceCast } from "./types.ts";
+import {
+  isKindAllowedForExam,
+  type ExamId,
+  type ListeningKind,
+  type PartAudioManifest,
+  type RawPartDraft,
+  type SentenceBlank,
+  type VoiceCast,
+} from "./types.ts";
 
 const VALID_EXAMS = new Set<ExamId>(["ielts", "cet4", "cet6"]);
 const AUDIO_REL_RE = /^(?:part-[123]\.mp3|clips\/part-[123]-\d{2}\.mp3)$/;
@@ -26,6 +40,12 @@ export interface DialogueRouteContext {
 function parseExam(value: unknown): ExamId {
   if (typeof value === "string" && VALID_EXAMS.has(value as ExamId)) return value as ExamId;
   throw new HttpError(400, "INVALID_EXAM", "考试类型无效，仅支持 ielts、cet4、cet6");
+}
+
+function parseKind(exam: ExamId, value: unknown): ListeningKind {
+  if (value === undefined || value === null || value === "") return "dialogue";
+  if (typeof value === "string" && isKindAllowedForExam(exam, value)) return value;
+  throw new HttpError(400, "INVALID_KIND", "当前考试不支持该听力类型");
 }
 
 function isoTime(ms: unknown): string {
@@ -127,6 +147,7 @@ function buildJobView(db: DatabaseSync, jobRow: Record<string, unknown>) {
   return {
     jobId,
     exam: String(jobRow.exam),
+    kind: String(jobRow.kind ?? "dialogue"),
     cycle: Number(jobRow.cycle),
     version: Number(jobRow.version),
     status,
@@ -205,38 +226,51 @@ export async function handleDialogueRoute(
   const method = req.method ?? "GET";
   if (!pathname.startsWith("/api/ai-dialogues")) return undefined;
 
-  // 0. GET /api/ai-dialogues?exam=ielts — List non-released, claimed/manual dialogue jobs (hides unclaimed prefetch)
+  // 0. GET /api/ai-dialogues?exam=ielts[&kind=dialogue] — List non-released, claimed/manual jobs (hides unclaimed prefetch)
   if (method === "GET" && pathname === "/api/ai-dialogues") {
     const query = new URL(req.url ?? "/api/ai-dialogues", "http://localhost").searchParams;
     const exam = parseExam(query.get("exam"));
-    const rows = ctx.db
-      .prepare(
-        `SELECT * FROM dialogue_jobs
-         WHERE user_id=? AND exam=? AND status != 'released'
-           AND (is_prefetch = 0 OR claimed_at IS NOT NULL)
-         ORDER BY COALESCE(claimed_at, created_at) DESC, rowid DESC
-         LIMIT 30`,
-      )
-      .all(ctx.userId, exam);
+    const rawKind = query.get("kind");
+    const rows = rawKind
+      ? ctx.db
+          .prepare(
+            `SELECT * FROM dialogue_jobs
+             WHERE user_id=? AND exam=? AND kind=? AND status != 'released'
+               AND (is_prefetch = 0 OR claimed_at IS NOT NULL)
+             ORDER BY COALESCE(claimed_at, created_at) DESC, rowid DESC
+             LIMIT 30`,
+          )
+          .all(ctx.userId, exam, parseKind(exam, rawKind))
+      : ctx.db
+          .prepare(
+            `SELECT * FROM dialogue_jobs
+             WHERE user_id=? AND exam=? AND status != 'released'
+               AND (is_prefetch = 0 OR claimed_at IS NOT NULL)
+             ORDER BY COALESCE(claimed_at, created_at) DESC, rowid DESC
+             LIMIT 30`,
+          )
+          .all(ctx.userId, exam);
     return { jobs: rows.map((row) => buildJobView(ctx.db, row as Record<string, unknown>)) };
   }
 
   // 1. POST /api/ai-dialogues — Claim ready/in-flight prefetch or create/idempotently reuse a generation job
   if (method === "POST" && pathname === "/api/ai-dialogues") {
     const exam = parseExam(body.exam);
+    const kind = parseKind(exam, body.kind);
     const requestId = typeof body.requestId === "string" ? body.requestId.trim() : "";
     if (!requestId || requestId.length > 128) {
       throw new HttpError(400, "INVALID_REQUEST_ID", "缺少有效的请求标识 requestId");
     }
     const allowReuse = body.allowReuse !== false;
     const priority = body.priority === "fast" || body.priority === "background" ? body.priority : undefined;
-    const lane = chooseDialogueLane(ctx.db, { userId: ctx.userId, exam, priority });
+    const lane = chooseDialogueLane(ctx.db, { userId: ctx.userId, exam, kind, priority });
     const sourceIndex = buildSourceIndexForSnapshot(ctx.config.dialogueContentDir, ctx.snapshot);
     const eligibleWords = extractEligibleWrongWords(ctx.snapshot, sourceIndex);
 
     const reserved = claimOrReserveDialogueWords(ctx.db, {
       userId: ctx.userId,
       exam,
+      kind,
       requestId,
       allowReuse,
       lane,
@@ -260,6 +294,16 @@ export async function handleDialogueRoute(
       };
     }
 
+    if (reserved.supersededPrefetchIds?.length) {
+      for (const staleId of reserved.supersededPrefetchIds) {
+        try {
+          safeRemoveJobAudioDir(ctx.config.dialogueAudioDir, staleId);
+        } catch {
+          /* best-effort temp cleanup */
+        }
+      }
+    }
+
     const row = ctx.db.prepare("SELECT * FROM dialogue_jobs WHERE id=? AND user_id=?").get(reserved.jobId, ctx.userId);
     if (!row) throw new HttpError(500, "JOB_LOOKUP_FAILED", "任务创建后查询失败");
     const stagedReveal = reserved.stagedReveal === true;
@@ -271,7 +315,7 @@ export async function handleDialogueRoute(
             snapshot: ctx.snapshot,
             contentDir: ctx.config.dialogueContentDir,
             now: ctx.now,
-            exams: [exam],
+            target: { exam, kind },
             worker: ctx.worker,
           });
         } catch {

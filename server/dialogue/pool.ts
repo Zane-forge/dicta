@@ -80,6 +80,31 @@ export function detectActiveExamsForSnapshot(snapshot: LearningSnapshot): ExamId
   }
   return (["ielts", "cet4", "cet6"] as const).filter((exam) => active.has(exam));
 }
+/** Infers the user's most recently active exam from learning sync timestamps, falling back to active wrong-word exams. */
+export function detectLatestExamForSnapshot(snapshot: LearningSnapshot): ExamId | null {
+  let latestExam: ExamId | null = null;
+  let latestTs = -1;
+  const consider = (exam: ExamId, iso?: string) => {
+    const ts = iso ? Date.parse(iso) : Number.NaN;
+    if (!Number.isNaN(ts) && ts >= latestTs) {
+      latestTs = ts;
+      latestExam = exam;
+    } else if (latestExam === null) {
+      latestExam = exam;
+    }
+  };
+  for (const entry of snapshot.notebook.entries) {
+    if (entry.kind === "wrong") consider(examOfBookId(entry.bookId), entry.createdAt);
+  }
+  for (const entry of snapshot.notebookLinks.words) {
+    if (entry.kind === "wrong") consider(examOfBookId(entry.bookId), entry.createdAt);
+  }
+  for (const [key, meta] of Object.entries(snapshot.meta.sections ?? {})) {
+    const bookId = key.split(":")[0] ?? "";
+    if (bookId) consider(examOfBookId(bookId), meta?.updatedAt);
+  }
+  return latestExam;
+}
 export function loadFixturePoolFromDisk(contentDir: string, exam: ExamId): WrongWordCandidate[] {
   const pool = new Map<string,WrongWordCandidate>();
   for (const dir of readdirSync(contentDir,{withFileTypes:true}).sort((a,b)=>a.name.localeCompare(b.name))) {

@@ -1,4 +1,5 @@
 import { copy } from "../../copy";
+import type { ListeningKind } from "./kinds";
 import type { DialogueJobView, DialoguePartStatus } from "./types";
 
 export const DEFAULT_STAGED_REVEAL_MS = 15_000;
@@ -17,6 +18,17 @@ export interface StagedRevealFrame {
   partStatuses: [DialoguePartStatus, DialoguePartStatus, DialoguePartStatus];
 }
 
+export function dialoguePlanningCopy(kind: ListeningKind = "dialogue"): string {
+  return kind === "dialogue" ? copy.dialogueOrbPlanning : copy.dialogueOrbPlanningMonologue;
+}
+
+export function dialogueWorkingFirstCopy(kind: ListeningKind = "dialogue"): string {
+  if (kind === "news") return copy.dialogueOrbWorkingFirstNews;
+  if (kind === "passage") return copy.dialogueOrbWorkingFirstPassage;
+  if (kind === "lecture") return copy.dialogueOrbWorkingFirstLecture;
+  return copy.dialogueOrbWorkingFirst;
+}
+
 const BASE_MS = 15_000;
 
 /**
@@ -27,6 +39,7 @@ const BASE_MS = 15_000;
 export function evaluateStagedReveal(
   elapsedMs: number,
   durationMs: number = DEFAULT_STAGED_REVEAL_MS,
+  kind: ListeningKind = "dialogue",
 ): StagedRevealFrame {
   const safeDuration = Number.isFinite(durationMs) && durationMs > 0 ? durationMs : DEFAULT_STAGED_REVEAL_MS;
   const elapsed = Math.max(0, Number.isFinite(elapsedMs) ? elapsedMs : 0);
@@ -54,7 +67,7 @@ export function evaluateStagedReveal(
     return {
       active: true,
       done: false,
-      cue: { state: "planning", label: copy.dialogueOrbPlanning },
+      cue: { state: "planning", label: dialoguePlanningCopy(kind) },
       partStatuses: ["pending", "pending", "pending"],
     };
   }
@@ -70,7 +83,7 @@ export function evaluateStagedReveal(
     return {
       active: true,
       done: false,
-      cue: { state: "working", label: copy.dialogueOrbWorkingFirst },
+      cue: { state: "working", label: dialogueWorkingFirstCopy(kind) },
       partStatuses: ["synthesizing", "pending", "pending"],
     };
   }

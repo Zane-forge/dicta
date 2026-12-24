@@ -1,6 +1,7 @@
 import { ApiError } from "../auth/types";
 import { requestJson } from "../auth/api";
 import type { ExamId } from "../exam";
+import type { ListeningKind } from "./kinds";
 import { parseCreateDialogue, parseDialogueGrade, parseDialogueJob, parseDialogueJobList, parseDialoguePart } from "./parse";
 import type { CreateDialogueResult, DialogueGrade, DialogueJobView, DialoguePartPayload } from "./types";
 
@@ -8,8 +9,14 @@ function badResponse(): never {
   throw new ApiError(0, { code: "BAD_RESPONSE", message: "练习状态暂时读不出来" });
 }
 
-export function fetchDialogueJobs(exam: ExamId, expectedUserId?: string): Promise<DialogueJobView[]> {
-  return requestJson<unknown>(`/api/ai-dialogues?exam=${encodeURIComponent(exam)}`, {
+export function fetchDialogueJobs(
+  exam: ExamId,
+  expectedUserId?: string,
+  kind?: ListeningKind,
+): Promise<DialogueJobView[]> {
+  const query = new URLSearchParams({ exam });
+  if (kind) query.set("kind", kind);
+  return requestJson<unknown>(`/api/ai-dialogues?${query.toString()}`, {
     method: "GET",
     expectedUserId,
   }).then((data) => parseDialogueJobList(data) ?? badResponse());
@@ -17,6 +24,7 @@ export function fetchDialogueJobs(exam: ExamId, expectedUserId?: string): Promis
 
 export function createDialogueJob(input: {
   exam: ExamId;
+  kind?: ListeningKind;
   requestId: string;
   allowReuse?: boolean;
   expectedUserId?: string;
@@ -25,6 +33,7 @@ export function createDialogueJob(input: {
     method: "POST",
     body: {
       exam: input.exam,
+      kind: input.kind ?? "dialogue",
       requestId: input.requestId,
       allowReuse: input.allowReuse === true,
     },

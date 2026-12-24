@@ -1,11 +1,23 @@
-import type { Blank, DialogueSentence, RawPartDraft, ValidationError, ValidationResult, WrongWordCandidate } from "./types.ts";
+import {
+  isSingleSpeakerKind,
+  type Blank,
+  type DialogueSentence,
+  type ListeningKind,
+  type RawPartDraft,
+  type ValidationError,
+  type ValidationResult,
+  type WrongWordCandidate,
+} from "./types.ts";
 const tokens=(s:string)=>s.match(/[A-Za-z0-9]+(?:['’-][A-Za-z0-9]+)*/g) ?? [];
 const normalized=(s:string)=>s.toLowerCase().replace(/[^\p{L}\p{N}\s]/gu,"").replace(/\s+/g," ").trim();
 function matches(text:string,answer:string) {
   const escaped=answer.replace(/[.*+?^\x24{}()|[\]\\]/g,"\\$&");
   return [...text.matchAll(new RegExp("(?<![\\w'’-])"+escaped+"(?![\\w'’-])","gi"))];
 }
-export function validateDialoguePart({draft,assigned,allPool}:{draft:RawPartDraft;assigned:readonly WrongWordCandidate[];allPool:readonly WrongWordCandidate[]}):ValidationResult {
+export function validateDialoguePart({draft,assigned,allPool,kind="dialogue"}:{
+  draft:RawPartDraft;assigned:readonly WrongWordCandidate[];allPool:readonly WrongWordCandidate[];kind?:ListeningKind;
+}):ValidationResult {
+  const singleSpeaker=isSingleSpeakerKind(kind);
   const errors:ValidationError[]=[], sentences:string[]=[], blanks:Blank[]=[];
   const sentenceSpans:{item:DialogueSentence;start:number;end:number}[]=[];
   const error=(code:string,message:string,detail="")=>errors.push({code,message,detail});
@@ -14,8 +26,10 @@ export function validateDialoguePart({draft,assigned,allPool}:{draft:RawPartDraf
   if (![3,4].includes(assigned.length)) error("group_size","Assign three or four distinct targets");
   let textOffset=0;
   const lines=turns.map((turn,i)=>{
-    const expectedSpeaker:( "A" | "B" )=i%2?"B":"A";
-    if (turn?.speaker!==expectedSpeaker) error("speaker","Alternate A and B",String(i+1));
+    const expectedSpeaker:("A"|"B")=singleSpeaker ? "A" : (i%2 ? "B" : "A");
+    if (turn?.speaker!==expectedSpeaker) {
+      error("speaker",singleSpeaker ? "Use single speaker A throughout" : "Alternate A and B",String(i+1));
+    }
     const line=typeof turn?.text==="string"?turn.text.trim().replace(/^(?:speaker\s+)?[AB]\s*:\s*/i,""):"";
     const parts=line ? line.split(/(?<=[.!?]["”’']?)\s+(?=["“‘']?[A-Z])/).map(s=>s.trim()).filter(Boolean) : [];
     if (!parts.length || parts.some(s=>!/^["“‘']?[A-Z]/.test(s))) error("sentence","Start every sentence with a capital letter",line);
@@ -33,7 +47,8 @@ export function validateDialoguePart({draft,assigned,allPool}:{draft:RawPartDraf
     return line;
   });
   const text=lines.join("\n"), wordCount=tokens(text).length;
-  if (wordCount<110 || wordCount>150) error("word_count","Use 110–150 words",String(wordCount));
+  const maxWords=singleSpeaker ? 155 : 150;
+  if (wordCount<110 || wordCount>maxWords) error("word_count",`Use 110–${maxWords} words`,String(wordCount));
   if (/\[\s*\d+\s*\]|_{2,}/.test(JSON.stringify(draft) ?? "")) error("placeholder","Remove placeholders");
   const title=typeof draft?.title==="string"?draft.title.trim():"";
   if (!title) error("title","Supply a title");
