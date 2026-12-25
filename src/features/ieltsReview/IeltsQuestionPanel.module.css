@@ -1,0 +1,136 @@
+.kindBadge {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  background: color-mix(in srgb, var(--surface-elevated, #f3f4f6) 80%, transparent);
+  border: 1px solid var(--home-divider);
+  margin-bottom: 8px;
+}
+
+.blankSentence {
+  margin: 0 0 8px;
+  font-size: 1.08rem;
+  line-height: 1.65;
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+.blankSlotCorrect,
+.blankSlotWrong {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 6px;
+  padding: 1px 8px;
+  margin: 0 3px;
+  border-radius: 6px;
+  font-weight: 700;
+  border-bottom: 2px solid currentColor;
+}
+
+.blankSlotCorrect {
+  color: var(--cr-correct, #16794f);
+  background: color-mix(in srgb, var(--cr-correct, #16794f) 11%, transparent);
+}
+
+.blankSlotWrong {
+  color: var(--cr-wrong, #c0392b);
+  background: color-mix(in srgb, var(--cr-wrong, #c0392b) 10%, transparent);
+}
+
+.blankUserStrike {
+  text-decoration: line-through;
+  opacity: 0.72;
+  font-weight: 500;
+}
+
+.infoBox {
+  margin: 12px 0;
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: color-mix(in srgb, var(--surface-elevated, #f5f6f8) 72%, transparent);
+  border: 1px solid var(--home-divider);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 0.9rem;
+  line-height: 1.55;
+  color: var(--text-primary);
+}
+
+.infoRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: baseline;
+}
+
+.infoLabel {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  flex: none;
+}
+
+.routeBox {
+  margin: 12px 0;
+  padding: 12px 14px;
+  border-radius: 10px;
+  background: color-mix(in srgb, var(--cr-correct, #16794f) 7%, transparent);
+  border: 1px solid color-mix(in srgb, var(--cr-correct, #16794f) 24%, transparent);
+}
+
+.routeBox h3 {
+  margin: 0 0 6px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--cr-correct, #16794f);
+}
+
+.routeBox p {
+  margin: 0;
+  font-size: 0.92rem;
+  line-height: 1.65;
+  color: var(--text-primary);
+}
+
+.mapWrap {
+  margin: 10px 0 12px;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid var(--home-divider);
+  background: var(--surface-elevated, #fff);
+}
+
+.poolList {
+  list-style: none;
+  margin: 8px 0 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.poolItem {
+  display: flex;
+  gap: 8px;
+  align-items: baseline;
+  font-size: 0.88rem;
+  line-height: 1.5;
+  padding: 4px 6px;
+  border-radius: 6px;
+}
+
+.poolItemCorrect {
+  background: color-mix(in srgb, var(--cr-correct, #16794f) 10%, transparent);
+  font-weight: 600;
+}
+
+.leadPrompt {
+  margin: 0 0 6px;
+  font-size: 0.86rem;
+  color: var(--text-secondary);
+}

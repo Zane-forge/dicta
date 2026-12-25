@@ -210,19 +210,19 @@
             28
           ],
           "selectCount": 1,
-          "prompt": "What do the students say about their questionnaire results?",
+          "prompt": "Why do the students decide to start their presentation with an example from their own experience?",
           "options": [
             {
               "key": "A",
-              "text": "The sample size was too small."
+              "text": "to explain how difficult loneliness can be"
             },
             {
               "key": "B",
-              "text": "Some participants might have been dishonest."
+              "text": "to highlight a situation that most students will recognise"
             },
             {
               "key": "C",
-              "text": "The questions were misinterpreted."
+              "text": "to emphasise that feeling lonely is more common for men than women"
             }
           ],
           "answers": [
@@ -231,7 +231,7 @@
           "clipStart": 364.24,
           "clipEnd": 372.54,
           "transcript": "a lot of students were probably too embarrassed to admit to it",
-          "trapDetail": "'too embarrassed to admit to it' means participants might have hidden the truth / been dishonest.",
+          "trapDetail": "They agree everyone will be able to relate to starting university away from home, even though many students might be too embarrassed to admit it.",
           "distractors": []
         },
         {
@@ -239,19 +239,19 @@
             29
           ],
           "selectCount": 1,
-          "prompt": "What do the students think about communal gardens?",
+          "prompt": "The students agree that talking to strangers is a good strategy for dealing with loneliness because",
           "options": [
             {
               "key": "A",
-              "text": "They help strengthen social bonds."
+              "text": "it creates a sense of belonging."
             },
             {
               "key": "B",
-              "text": "They are difficult to maintain."
+              "text": "it builds self-confidence."
             },
             {
               "key": "C",
-              "text": "They appeal mainly to older residents."
+              "text": "it makes people feel more positive."
             }
           ],
           "answers": [
@@ -260,7 +260,7 @@
           "clipStart": 390.28,
           "clipEnd": 396.58,
           "transcript": "it must make people feel more connected with their community",
-          "trapDetail": "'feel more connected with community' = 'help strengthen social bonds'.",
+          "trapDetail": "The woman doubts it necessarily makes people feel more optimistic (C), but both agree it makes people feel more connected with their community (A).",
           "distractors": []
         },
         {

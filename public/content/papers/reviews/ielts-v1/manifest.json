@@ -1,0 +1,1735 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-25T05:18:07.648Z",
+  "groups": {
+    "cam16-t1-p1-q1-10": {
+      "id": "cam16-t1-p1-q1-10",
+      "blockKinds": [
+        "completion"
+      ],
+      "questionNumbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    "cam16-t1-p2-q11-14": {
+      "id": "cam16-t1-p2-q11-14",
+      "blockKinds": [
+        "choice"
+      ],
+      "questionNumbers": [
+        11,
+        12,
+        13,
+        14
+      ]
+    },
+    "cam16-t1-p2-q15-20": {
+      "id": "cam16-t1-p2-q15-20",
+      "blockKinds": [
+        "map"
+      ],
+      "questionNumbers": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ]
+    },
+    "cam16-t1-p3-q21-24": {
+      "id": "cam16-t1-p3-q21-24",
+      "blockKinds": [
+        "choice"
+      ],
+      "questionNumbers": [
+        21,
+        22,
+        23,
+        24
+      ]
+    },
+    "cam16-t1-p3-q25-30": {
+      "id": "cam16-t1-p3-q25-30",
+      "blockKinds": [
+        "matching"
+      ],
+      "questionNumbers": [
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ]
+    },
+    "cam16-t1-p4-q31-40": {
+      "id": "cam16-t1-p4-q31-40",
+      "blockKinds": [
+        "completion"
+      ],
+      "questionNumbers": [
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40
+      ]
+    },
+    "cam16-t2-p1-q1-10": {
+      "id": "cam16-t2-p1-q1-10",
+      "blockKinds": [
+        "completion"
+      ],
+      "questionNumbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    "cam16-t2-p2-q11-15": {
+      "id": "cam16-t2-p2-q11-15",
+      "blockKinds": [
+        "choice"
+      ],
+      "questionNumbers": [
+        11,
+        12,
+        13,
+        14,
+        15
+      ]
+    },
+    "cam16-t2-p2-q16-18": {
+      "id": "cam16-t2-p2-q16-18",
+      "blockKinds": [
+        "matching"
+      ],
+      "questionNumbers": [
+        16,
+        17,
+        18
+      ]
+    },
+    "cam16-t2-p2-q19-20": {
+      "id": "cam16-t2-p2-q19-20",
+      "blockKinds": [
+        "choice"
+      ],
+      "questionNumbers": [
+        19,
+        20
+      ]
+    },
+    "cam16-t2-p3-q21-30": {
+      "id": "cam16-t2-p3-q21-30",
+      "blockKinds": [
+        "choice",
+        "completion"
+      ],
+      "questionNumbers": [
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ]
+    },
+    "cam16-t2-p4-q31-40": {
+      "id": "cam16-t2-p4-q31-40",
+      "blockKinds": [
+        "completion"
+      ],
+      "questionNumbers": [
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40
+      ]
+    },
+    "cam16-t3-p1-q1-10": {
+      "id": "cam16-t3-p1-q1-10",
+      "blockKinds": [
+        "completion"
+      ],
+      "questionNumbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    "cam16-t3-p2-q11-14": {
+      "id": "cam16-t3-p2-q11-14",
+      "blockKinds": [
+        "choice"
+      ],
+      "questionNumbers": [
+        11,
+        12,
+        13,
+        14
+      ]
+    },
+    "cam16-t3-p2-q15-20": {
+      "id": "cam16-t3-p2-q15-20",
+      "blockKinds": [
+        "matching"
+      ],
+      "questionNumbers": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ]
+    },
+    "cam16-t3-p3-q21-30": {
+      "id": "cam16-t3-p3-q21-30",
+      "blockKinds": [
+        "choice"
+      ],
+      "questionNumbers": [
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ]
+    },
+    "cam16-t3-p4-q31-40": {
+      "id": "cam16-t3-p4-q31-40",
+      "blockKinds": [
+        "completion"
+      ],
+      "questionNumbers": [
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40
+      ]
+    },
+    "cam16-t4-p1-q1-10": {
+      "id": "cam16-t4-p1-q1-10",
+      "blockKinds": [
+        "completion"
+      ],
+      "questionNumbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    "cam16-t4-p2-q11-14": {
+      "id": "cam16-t4-p2-q11-14",
+      "blockKinds": [
+        "choice"
+      ],
+      "questionNumbers": [
+        11,
+        12,
+        13,
+        14
+      ]
+    },
+    "cam16-t4-p2-q15-20": {
+      "id": "cam16-t4-p2-q15-20",
+      "blockKinds": [
+        "map"
+      ],
+      "questionNumbers": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ]
+    },
+    "cam16-t4-p3-q21-24": {
+      "id": "cam16-t4-p3-q21-24",
+      "blockKinds": [
+        "choice"
+      ],
+      "questionNumbers": [
+        21,
+        22,
+        23,
+        24
+      ]
+    },
+    "cam16-t4-p3-q25-30": {
+      "id": "cam16-t4-p3-q25-30",
+      "blockKinds": [
+        "matching"
+      ],
+      "questionNumbers": [
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ]
+    },
+    "cam16-t4-p4-q31-40": {
+      "id": "cam16-t4-p4-q31-40",
+      "blockKinds": [
+        "completion"
+      ],
+      "questionNumbers": [
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40
+      ]
+    },
+    "cam17-t1-p1-q1-10": {
+      "id": "cam17-t1-p1-q1-10",
+      "blockKinds": [
+        "completion"
+      ],
+      "questionNumbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    "cam17-t1-p2-q11-20": {
+      "id": "cam17-t1-p2-q11-20",
+      "blockKinds": [
+        "choice"
+      ],
+      "questionNumbers": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ]
+    },
+    "cam17-t1-p3-q21-26": {
+      "id": "cam17-t1-p3-q21-26",
+      "blockKinds": [
+        "choice"
+      ],
+      "questionNumbers": [
+        21,
+        22,
+        23,
+        24,
+        25,
+        26
+      ]
+    },
+    "cam17-t1-p3-q27-30": {
+      "id": "cam17-t1-p3-q27-30",
+      "blockKinds": [
+        "matching"
+      ],
+      "questionNumbers": [
+        27,
+        28,
+        29,
+        30
+      ]
+    },
+    "cam17-t1-p4-q31-40": {
+      "id": "cam17-t1-p4-q31-40",
+      "blockKinds": [
+        "completion"
+      ],
+      "questionNumbers": [
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40
+      ]
+    },
+    "cam17-t2-p1-q1-10": {
+      "id": "cam17-t2-p1-q1-10",
+      "blockKinds": [
+        "completion"
+      ],
+      "questionNumbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    "cam17-t2-p2-q11-14": {
+      "id": "cam17-t2-p2-q11-14",
+      "blockKinds": [
+        "choice"
+      ],
+      "questionNumbers": [
+        11,
+        12,
+        13,
+        14
+      ]
+    },
+    "cam17-t2-p2-q15-20": {
+      "id": "cam17-t2-p2-q15-20",
+      "blockKinds": [
+        "matching"
+      ],
+      "questionNumbers": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ]
+    },
+    "cam17-t2-p3-q21-22": {
+      "id": "cam17-t2-p3-q21-22",
+      "blockKinds": [
+        "choice"
+      ],
+      "questionNumbers": [
+        21,
+        22
+      ]
+    },
+    "cam17-t2-p3-q23-27": {
+      "id": "cam17-t2-p3-q23-27",
+      "blockKinds": [
+        "matching"
+      ],
+      "questionNumbers": [
+        23,
+        24,
+        25,
+        26,
+        27
+      ]
+    },
+    "cam17-t2-p3-q28-30": {
+      "id": "cam17-t2-p3-q28-30",
+      "blockKinds": [
+        "choice"
+      ],
+      "questionNumbers": [
+        28,
+        29,
+        30
+      ]
+    },
+    "cam17-t2-p4-q31-40": {
+      "id": "cam17-t2-p4-q31-40",
+      "blockKinds": [
+        "completion"
+      ],
+      "questionNumbers": [
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40
+      ]
+    },
+    "cam17-t3-p1-q1-10": {
+      "id": "cam17-t3-p1-q1-10",
+      "blockKinds": [
+        "completion"
+      ],
+      "questionNumbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    "cam17-t3-p2-q11-15": {
+      "id": "cam17-t3-p2-q11-15",
+      "blockKinds": [
+        "choice"
+      ],
+      "questionNumbers": [
+        11,
+        12,
+        13,
+        14,
+        15
+      ]
+    },
+    "cam17-t3-p2-q16-20": {
+      "id": "cam17-t3-p2-q16-20",
+      "blockKinds": [
+        "matching"
+      ],
+      "questionNumbers": [
+        16,
+        17,
+        18,
+        19,
+        20
+      ]
+    },
+    "cam17-t3-p3-q21-24": {
+      "id": "cam17-t3-p3-q21-24",
+      "blockKinds": [
+        "choice"
+      ],
+      "questionNumbers": [
+        21,
+        22,
+        23,
+        24
+      ]
+    },
+    "cam17-t3-p3-q25-30": {
+      "id": "cam17-t3-p3-q25-30",
+      "blockKinds": [
+        "matching"
+      ],
+      "questionNumbers": [
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ]
+    },
+    "cam17-t3-p4-q31-40": {
+      "id": "cam17-t3-p4-q31-40",
+      "blockKinds": [
+        "completion"
+      ],
+      "questionNumbers": [
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40
+      ]
+    },
+    "cam17-t4-p1-q1-10": {
+      "id": "cam17-t4-p1-q1-10",
+      "blockKinds": [
+        "completion"
+      ],
+      "questionNumbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    "cam17-t4-p2-q11-14": {
+      "id": "cam17-t4-p2-q11-14",
+      "blockKinds": [
+        "choice"
+      ],
+      "questionNumbers": [
+        11,
+        12,
+        13,
+        14
+      ]
+    },
+    "cam17-t4-p2-q15-20": {
+      "id": "cam17-t4-p2-q15-20",
+      "blockKinds": [
+        "matching"
+      ],
+      "questionNumbers": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ]
+    },
+    "cam17-t4-p3-q21-24": {
+      "id": "cam17-t4-p3-q21-24",
+      "blockKinds": [
+        "choice"
+      ],
+      "questionNumbers": [
+        21,
+        22,
+        23,
+        24
+      ]
+    },
+    "cam17-t4-p3-q25-30": {
+      "id": "cam17-t4-p3-q25-30",
+      "blockKinds": [
+        "matching"
+      ],
+      "questionNumbers": [
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ]
+    },
+    "cam17-t4-p4-q31-40": {
+      "id": "cam17-t4-p4-q31-40",
+      "blockKinds": [
+        "completion"
+      ],
+      "questionNumbers": [
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40
+      ]
+    },
+    "cam18-t1-p1-q1-10": {
+      "id": "cam18-t1-p1-q1-10",
+      "blockKinds": [
+        "completion"
+      ],
+      "questionNumbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    "cam18-t1-p2-q11-15": {
+      "id": "cam18-t1-p2-q11-15",
+      "blockKinds": [
+        "choice"
+      ],
+      "questionNumbers": [
+        11,
+        12,
+        13,
+        14,
+        15
+      ]
+    },
+    "cam18-t1-p2-q16-20": {
+      "id": "cam18-t1-p2-q16-20",
+      "blockKinds": [
+        "matching"
+      ],
+      "questionNumbers": [
+        16,
+        17,
+        18,
+        19,
+        20
+      ]
+    },
+    "cam18-t1-p3-q21-30": {
+      "id": "cam18-t1-p3-q21-30",
+      "blockKinds": [
+        "choice"
+      ],
+      "questionNumbers": [
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ]
+    },
+    "cam18-t1-p4-q31-40": {
+      "id": "cam18-t1-p4-q31-40",
+      "blockKinds": [
+        "completion"
+      ],
+      "questionNumbers": [
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40
+      ]
+    },
+    "cam18-t2-p1-q1-10": {
+      "id": "cam18-t2-p1-q1-10",
+      "blockKinds": [
+        "completion"
+      ],
+      "questionNumbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    "cam18-t2-p2-q11-14": {
+      "id": "cam18-t2-p2-q11-14",
+      "blockKinds": [
+        "choice"
+      ],
+      "questionNumbers": [
+        11,
+        12,
+        13,
+        14
+      ]
+    },
+    "cam18-t2-p2-q15-20": {
+      "id": "cam18-t2-p2-q15-20",
+      "blockKinds": [
+        "map"
+      ],
+      "questionNumbers": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ]
+    },
+    "cam18-t2-p3-q21-26": {
+      "id": "cam18-t2-p3-q21-26",
+      "blockKinds": [
+        "choice"
+      ],
+      "questionNumbers": [
+        21,
+        22,
+        23,
+        24,
+        25,
+        26
+      ]
+    },
+    "cam18-t2-p3-q27-30": {
+      "id": "cam18-t2-p3-q27-30",
+      "blockKinds": [
+        "matching"
+      ],
+      "questionNumbers": [
+        27,
+        28,
+        29,
+        30
+      ]
+    },
+    "cam18-t2-p4-q31-40": {
+      "id": "cam18-t2-p4-q31-40",
+      "blockKinds": [
+        "completion"
+      ],
+      "questionNumbers": [
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40
+      ]
+    },
+    "cam18-t3-p1-q1-10": {
+      "id": "cam18-t3-p1-q1-10",
+      "blockKinds": [
+        "completion"
+      ],
+      "questionNumbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    "cam18-t3-p2-q11-20": {
+      "id": "cam18-t3-p2-q11-20",
+      "blockKinds": [
+        "choice"
+      ],
+      "questionNumbers": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ]
+    },
+    "cam18-t3-p3-q21-24": {
+      "id": "cam18-t3-p3-q21-24",
+      "blockKinds": [
+        "choice"
+      ],
+      "questionNumbers": [
+        21,
+        22,
+        23,
+        24
+      ]
+    },
+    "cam18-t3-p3-q25-30": {
+      "id": "cam18-t3-p3-q25-30",
+      "blockKinds": [
+        "matching"
+      ],
+      "questionNumbers": [
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ]
+    },
+    "cam18-t3-p4-q31-40": {
+      "id": "cam18-t3-p4-q31-40",
+      "blockKinds": [
+        "completion"
+      ],
+      "questionNumbers": [
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40
+      ]
+    },
+    "cam18-t4-p1-q1-10": {
+      "id": "cam18-t4-p1-q1-10",
+      "blockKinds": [
+        "completion"
+      ],
+      "questionNumbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    "cam18-t4-p2-q11-14": {
+      "id": "cam18-t4-p2-q11-14",
+      "blockKinds": [
+        "choice"
+      ],
+      "questionNumbers": [
+        11,
+        12,
+        13,
+        14
+      ]
+    },
+    "cam18-t4-p2-q15-20": {
+      "id": "cam18-t4-p2-q15-20",
+      "blockKinds": [
+        "matching"
+      ],
+      "questionNumbers": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ]
+    },
+    "cam18-t4-p3-q21-22": {
+      "id": "cam18-t4-p3-q21-22",
+      "blockKinds": [
+        "choice"
+      ],
+      "questionNumbers": [
+        21,
+        22
+      ]
+    },
+    "cam18-t4-p3-q23-27": {
+      "id": "cam18-t4-p3-q23-27",
+      "blockKinds": [
+        "matching"
+      ],
+      "questionNumbers": [
+        23,
+        24,
+        25,
+        26,
+        27
+      ]
+    },
+    "cam18-t4-p3-q28-30": {
+      "id": "cam18-t4-p3-q28-30",
+      "blockKinds": [
+        "choice"
+      ],
+      "questionNumbers": [
+        28,
+        29,
+        30
+      ]
+    },
+    "cam18-t4-p4-q31-40": {
+      "id": "cam18-t4-p4-q31-40",
+      "blockKinds": [
+        "completion"
+      ],
+      "questionNumbers": [
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40
+      ]
+    },
+    "cam19-t1-p1-q1-10": {
+      "id": "cam19-t1-p1-q1-10",
+      "blockKinds": [
+        "completion"
+      ],
+      "questionNumbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    "cam19-t1-p2-q11-15": {
+      "id": "cam19-t1-p2-q11-15",
+      "blockKinds": [
+        "choice"
+      ],
+      "questionNumbers": [
+        11,
+        12,
+        13,
+        14,
+        15
+      ]
+    },
+    "cam19-t1-p2-q16-20": {
+      "id": "cam19-t1-p2-q16-20",
+      "blockKinds": [
+        "map"
+      ],
+      "questionNumbers": [
+        16,
+        17,
+        18,
+        19,
+        20
+      ]
+    },
+    "cam19-t1-p3-q21-24": {
+      "id": "cam19-t1-p3-q21-24",
+      "blockKinds": [
+        "choice"
+      ],
+      "questionNumbers": [
+        21,
+        22,
+        23,
+        24
+      ]
+    },
+    "cam19-t1-p3-q25-30": {
+      "id": "cam19-t1-p3-q25-30",
+      "blockKinds": [
+        "matching"
+      ],
+      "questionNumbers": [
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ]
+    },
+    "cam19-t1-p4-q31-40": {
+      "id": "cam19-t1-p4-q31-40",
+      "blockKinds": [
+        "completion"
+      ],
+      "questionNumbers": [
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40
+      ]
+    },
+    "cam19-t2-p1-q1-10": {
+      "id": "cam19-t2-p1-q1-10",
+      "blockKinds": [
+        "completion"
+      ],
+      "questionNumbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    "cam19-t2-p2-q11-20": {
+      "id": "cam19-t2-p2-q11-20",
+      "blockKinds": [
+        "choice"
+      ],
+      "questionNumbers": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ]
+    },
+    "cam19-t2-p3-q21-24": {
+      "id": "cam19-t2-p3-q21-24",
+      "blockKinds": [
+        "choice"
+      ],
+      "questionNumbers": [
+        21,
+        22,
+        23,
+        24
+      ]
+    },
+    "cam19-t2-p3-q25-28": {
+      "id": "cam19-t2-p3-q25-28",
+      "blockKinds": [
+        "matching"
+      ],
+      "questionNumbers": [
+        25,
+        26,
+        27,
+        28
+      ]
+    },
+    "cam19-t2-p3-q29-30": {
+      "id": "cam19-t2-p3-q29-30",
+      "blockKinds": [
+        "choice"
+      ],
+      "questionNumbers": [
+        29,
+        30
+      ]
+    },
+    "cam19-t2-p4-q31-40": {
+      "id": "cam19-t2-p4-q31-40",
+      "blockKinds": [
+        "completion"
+      ],
+      "questionNumbers": [
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40
+      ]
+    },
+    "cam19-t3-p1-q1-10": {
+      "id": "cam19-t3-p1-q1-10",
+      "blockKinds": [
+        "completion"
+      ],
+      "questionNumbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    "cam19-t3-p2-q11-16": {
+      "id": "cam19-t3-p2-q11-16",
+      "blockKinds": [
+        "matching"
+      ],
+      "questionNumbers": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ]
+    },
+    "cam19-t3-p2-q17-20": {
+      "id": "cam19-t3-p2-q17-20",
+      "blockKinds": [
+        "choice"
+      ],
+      "questionNumbers": [
+        17,
+        18,
+        19,
+        20
+      ]
+    },
+    "cam19-t3-p3-q21-25": {
+      "id": "cam19-t3-p3-q21-25",
+      "blockKinds": [
+        "choice"
+      ],
+      "questionNumbers": [
+        21,
+        22,
+        23,
+        24,
+        25
+      ]
+    },
+    "cam19-t3-p3-q26-30": {
+      "id": "cam19-t3-p3-q26-30",
+      "blockKinds": [
+        "matching"
+      ],
+      "questionNumbers": [
+        26,
+        27,
+        28,
+        29,
+        30
+      ]
+    },
+    "cam19-t3-p4-q31-40": {
+      "id": "cam19-t3-p4-q31-40",
+      "blockKinds": [
+        "completion"
+      ],
+      "questionNumbers": [
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40
+      ]
+    },
+    "cam19-t4-p1-q1-10": {
+      "id": "cam19-t4-p1-q1-10",
+      "blockKinds": [
+        "completion"
+      ],
+      "questionNumbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    "cam19-t4-p2-q11-14": {
+      "id": "cam19-t4-p2-q11-14",
+      "blockKinds": [
+        "choice"
+      ],
+      "questionNumbers": [
+        11,
+        12,
+        13,
+        14
+      ]
+    },
+    "cam19-t4-p2-q15-18": {
+      "id": "cam19-t4-p2-q15-18",
+      "blockKinds": [
+        "matching"
+      ],
+      "questionNumbers": [
+        15,
+        16,
+        17,
+        18
+      ]
+    },
+    "cam19-t4-p2-q19-20": {
+      "id": "cam19-t4-p2-q19-20",
+      "blockKinds": [
+        "choice"
+      ],
+      "questionNumbers": [
+        19,
+        20
+      ]
+    },
+    "cam19-t4-p3-q21-25": {
+      "id": "cam19-t4-p3-q21-25",
+      "blockKinds": [
+        "choice"
+      ],
+      "questionNumbers": [
+        21,
+        22,
+        23,
+        24,
+        25
+      ]
+    },
+    "cam19-t4-p3-q26-30": {
+      "id": "cam19-t4-p3-q26-30",
+      "blockKinds": [
+        "matching"
+      ],
+      "questionNumbers": [
+        26,
+        27,
+        28,
+        29,
+        30
+      ]
+    },
+    "cam19-t4-p4-q31-40": {
+      "id": "cam19-t4-p4-q31-40",
+      "blockKinds": [
+        "completion"
+      ],
+      "questionNumbers": [
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40
+      ]
+    },
+    "cam20-t1-p1-q1-10": {
+      "id": "cam20-t1-p1-q1-10",
+      "blockKinds": [
+        "completion"
+      ],
+      "questionNumbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    "cam20-t1-p2-q11-20": {
+      "id": "cam20-t1-p2-q11-20",
+      "blockKinds": [
+        "choice"
+      ],
+      "questionNumbers": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ]
+    },
+    "cam20-t1-p3-q21-30": {
+      "id": "cam20-t1-p3-q21-30",
+      "blockKinds": [
+        "choice"
+      ],
+      "questionNumbers": [
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ]
+    },
+    "cam20-t1-p4-q31-40": {
+      "id": "cam20-t1-p4-q31-40",
+      "blockKinds": [
+        "completion"
+      ],
+      "questionNumbers": [
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40
+      ]
+    },
+    "cam20-t2-p1-q1-10": {
+      "id": "cam20-t2-p1-q1-10",
+      "blockKinds": [
+        "completion"
+      ],
+      "questionNumbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    "cam20-t2-p2-q11-16": {
+      "id": "cam20-t2-p2-q11-16",
+      "blockKinds": [
+        "matching"
+      ],
+      "questionNumbers": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ]
+    },
+    "cam20-t2-p2-q17-20": {
+      "id": "cam20-t2-p2-q17-20",
+      "blockKinds": [
+        "choice"
+      ],
+      "questionNumbers": [
+        17,
+        18,
+        19,
+        20
+      ]
+    },
+    "cam20-t2-p3-q21-25": {
+      "id": "cam20-t2-p3-q21-25",
+      "blockKinds": [
+        "matching"
+      ],
+      "questionNumbers": [
+        21,
+        22,
+        23,
+        24,
+        25
+      ]
+    },
+    "cam20-t2-p3-q26-30": {
+      "id": "cam20-t2-p3-q26-30",
+      "blockKinds": [
+        "choice"
+      ],
+      "questionNumbers": [
+        26,
+        27,
+        28,
+        29,
+        30
+      ]
+    },
+    "cam20-t2-p4-q31-40": {
+      "id": "cam20-t2-p4-q31-40",
+      "blockKinds": [
+        "completion"
+      ],
+      "questionNumbers": [
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40
+      ]
+    },
+    "cam20-t3-p1-q1-10": {
+      "id": "cam20-t3-p1-q1-10",
+      "blockKinds": [
+        "completion"
+      ],
+      "questionNumbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    "cam20-t3-p2-q11-16": {
+      "id": "cam20-t3-p2-q11-16",
+      "blockKinds": [
+        "choice"
+      ],
+      "questionNumbers": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ]
+    },
+    "cam20-t3-p2-q17-20": {
+      "id": "cam20-t3-p2-q17-20",
+      "blockKinds": [
+        "map"
+      ],
+      "questionNumbers": [
+        17,
+        18,
+        19,
+        20
+      ]
+    },
+    "cam20-t3-p3-q21-26": {
+      "id": "cam20-t3-p3-q21-26",
+      "blockKinds": [
+        "choice"
+      ],
+      "questionNumbers": [
+        21,
+        22,
+        23,
+        24,
+        25,
+        26
+      ]
+    },
+    "cam20-t3-p3-q27-30": {
+      "id": "cam20-t3-p3-q27-30",
+      "blockKinds": [
+        "matching"
+      ],
+      "questionNumbers": [
+        27,
+        28,
+        29,
+        30
+      ]
+    },
+    "cam20-t3-p4-q31-40": {
+      "id": "cam20-t3-p4-q31-40",
+      "blockKinds": [
+        "completion"
+      ],
+      "questionNumbers": [
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40
+      ]
+    },
+    "cam20-t4-p1-q1-10": {
+      "id": "cam20-t4-p1-q1-10",
+      "blockKinds": [
+        "completion"
+      ],
+      "questionNumbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    "cam20-t4-p2-q11-14": {
+      "id": "cam20-t4-p2-q11-14",
+      "blockKinds": [
+        "choice"
+      ],
+      "questionNumbers": [
+        11,
+        12,
+        13,
+        14
+      ]
+    },
+    "cam20-t4-p2-q15-20": {
+      "id": "cam20-t4-p2-q15-20",
+      "blockKinds": [
+        "matching"
+      ],
+      "questionNumbers": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ]
+    },
+    "cam20-t4-p3-q21-30": {
+      "id": "cam20-t4-p3-q21-30",
+      "blockKinds": [
+        "choice"
+      ],
+      "questionNumbers": [
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ]
+    },
+    "cam20-t4-p4-q31-40": {
+      "id": "cam20-t4-p4-q31-40",
+      "blockKinds": [
+        "completion"
+      ],
+      "questionNumbers": [
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40
+      ]
+    }
+  }
+}

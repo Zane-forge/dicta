@@ -13,13 +13,24 @@ import {
   setSavedPaperQuestion,
   type NotebookLinksStore,
 } from "../../lib/notebook";
+import { examOfBookId } from "../../lib/exam";
 import { paperAudioUrl, type PaperGroupDetail } from "../../lib/papers/content";
+import {
+  buildIeltsSentenceMap,
+  clearIeltsReviewContentCache,
+  findIeltsQuestionByNumber,
+  loadIeltsReviewLesson,
+  toCompatReviewPair,
+  type IeltsReviewLesson,
+  type IeltsReviewQuestion,
+} from "../../lib/papers/ieltsReviewContent";
 import {
   clearReviewContentCache,
   resolveReview,
   ReviewLoadError,
   type ReviewContext,
 } from "../../lib/papers/reviewContent";
+import { IeltsQuestionPanel } from "../ieltsReview/IeltsQuestionPanel";
 import { formatLocalIso, type PaperAttemptRecord } from "../../lib/papers/storage";
 import { getLearningStorage } from "../../lib/sync/scopedStorage";
 import { useLearningSettings } from "../settings/LearningSettingsProvider";
@@ -41,7 +52,11 @@ import s from "./CetReview.module.css";
 
 type LoadState =
   | { status: "loading" }
-  | { status: "ready"; context: ReviewContext }
+  | {
+      status: "ready";
+      context: ReviewContext;
+      ielts?: { lesson: IeltsReviewLesson; question: IeltsReviewQuestion };
+    }
   | { status: "not_found" }
   | { status: "error"; code: "corrupt" | "network"; message: string };
 
@@ -110,29 +125,72 @@ export function CetReviewWorkspace({
     setQuestionNumber(initialQuestionNumber);
   }, [initialQuestionNumber]);
 
+  const isIelts = useMemo(
+    () => examOfBookId(detail.bookId, detail.exam) === "ielts",
+    [detail.bookId, detail.exam],
+  );
+
   // 按需加载并解析当前 groupId + questionNumber，带竞态保护
   useEffect(() => {
     const controller = new AbortController();
     let active = true;
-    setLoadState((prev) =>
-      prev.status === "ready" &&
-      prev.context.lesson.groupId === detail.id &&
-      prev.context.lesson.questions.some((q) => q.number === questionNumber)
+    setLoadState((prev) => {
+      if (prev.status !== "ready" || prev.context.lesson.groupId !== detail.id) {
+        return { status: "loading" };
+      }
+      if (prev.ielts) {
+        const hit = findIeltsQuestionByNumber(prev.ielts.lesson, questionNumber);
+        if (hit) {
+          const { compatLesson, compatQuestion } = toCompatReviewPair(prev.ielts.lesson, hit);
+          return {
+            status: "ready",
+            context: {
+              ...prev.context,
+              lesson: compatLesson,
+              question: compatQuestion,
+            },
+            ielts: { lesson: prev.ielts.lesson, question: hit },
+          };
+        }
+        return { status: "loading" };
+      }
+      return prev.context.lesson.questions.some((q) => q.number === questionNumber)
         ? prev
-        : { status: "loading" },
-    );
+        : { status: "loading" };
+    });
 
-    void resolveReview(detail.id, questionNumber, controller.signal)
-      .then((ctx) => {
+    const loader = isIelts
+      ? loadIeltsReviewLesson(detail.id, controller.signal).then((ieltsLesson) => {
+          const ieltsQuestion =
+            findIeltsQuestionByNumber(ieltsLesson, questionNumber) ?? ieltsLesson.questions[0];
+          if (!ieltsQuestion) return null;
+          const { compatLesson, compatQuestion } = toCompatReviewPair(ieltsLesson, ieltsQuestion);
+          const allNumbers = ieltsLesson.questions.flatMap((q) => q.numbers);
+          const ctx: ReviewContext = {
+            lesson: compatLesson,
+            question: compatQuestion,
+            sentenceByIndex: buildIeltsSentenceMap(ieltsLesson),
+            lessonsInGroup: [{ id: ieltsLesson.id, questionNumbers: allNumbers }],
+          };
+          return { context: ctx, ielts: { lesson: ieltsLesson, question: ieltsQuestion } };
+        })
+      : resolveReview(detail.id, questionNumber, controller.signal).then((ctx) =>
+          ctx ? { context: ctx, ielts: undefined } : null,
+        );
+
+    void loader
+      .then((res) => {
         if (!active) return;
-        if (!ctx) {
+        if (!res) {
           setLoadState({ status: "not_found" });
           return;
         }
-        setLoadState({ status: "ready", context: ctx });
-        const firstEvidence = ctx.question.evidence.find((idx) => ctx.sentenceByIndex.has(idx));
+        setLoadState({ status: "ready", context: res.context, ielts: res.ielts });
+        const firstEvidence = res.context.question.evidence.find((idx) =>
+          res.context.sentenceByIndex.has(idx),
+        );
         if (firstEvidence !== undefined) {
-          setTarget({ lessonId: ctx.lesson.id, index: firstEvidence, token: Date.now() });
+          setTarget({ lessonId: res.context.lesson.id, index: firstEvidence, token: Date.now() });
         }
       })
       .catch((err: unknown) => {
@@ -154,7 +212,7 @@ export function CetReviewWorkspace({
       active = false;
       controller.abort();
     };
-  }, [detail.id, questionNumber, reloadToken]);
+  }, [detail.id, isIelts, questionNumber, reloadToken]);
 
   const readyContext = loadState.status === "ready" ? loadState.context : null;
   const audioSrc = readyContext ? paperAudioUrl(readyContext.lesson.audio) : "";
@@ -576,13 +634,16 @@ export function CetReviewWorkspace({
 
   const handleRetry = useCallback(() => {
     clearReviewContentCache(true);
+    clearIeltsReviewContentCache();
     setReloadToken((n) => n + 1);
   }, []);
+
+  const readyIelts = loadState.status === "ready" ? loadState.ielts : undefined;
 
   const notebookCallbacks = useMemo(() => {
     if (!readyContext) return undefined;
     const { lesson, question, sentenceByIndex } = readyContext;
-    const numbers = [question.number];
+    const numbers = readyIelts ? readyIelts.question.numbers : [question.number];
     const questionSaved = hasSavedPaperQuestion(links, detail.id, numbers);
     const firstEvidence = question.evidence.find((idx) => sentenceByIndex.has(idx));
 
@@ -764,21 +825,39 @@ export function CetReviewWorkspace({
           <div className={s.workspace} data-panel={drawerMode !== null}>
             <section className={s.pane} data-hidden={mobileTab !== "question"}>
               <GlassPopover padding="none" fill>
-                <CetQuestionPanel
-                  lesson={loadState.context.lesson}
-                  question={loadState.context.question}
-                  lessonsInGroup={loadState.context.lessonsInGroup}
-                  sentenceByIndex={loadState.context.sentenceByIndex}
-                  attemptByNumber={attemptByNumber}
-                  wrongOnly={wrongOnly}
-                  bilingual={bilingual}
-                  player={player}
-                  assistant={assistant}
-                  notebook={notebookCallbacks}
-                  onSelectQuestion={handleSelectQuestion}
-                  onJumpSentence={handleJumpSentence}
-                  onAskAssistant={() => openDrawer("chat")}
-                />
+                {loadState.ielts ? (
+                  <IeltsQuestionPanel
+                    lesson={loadState.ielts.lesson}
+                    question={loadState.ielts.question}
+                    compatQuestion={loadState.context.question}
+                    sentenceByIndex={loadState.context.sentenceByIndex}
+                    attemptByNumber={attemptByNumber}
+                    wrongOnly={wrongOnly}
+                    bilingual={bilingual}
+                    player={player}
+                    assistant={assistant}
+                    notebook={notebookCallbacks}
+                    onSelectQuestion={handleSelectQuestion}
+                    onJumpSentence={handleJumpSentence}
+                    onAskAssistant={() => openDrawer("chat")}
+                  />
+                ) : (
+                  <CetQuestionPanel
+                    lesson={loadState.context.lesson}
+                    question={loadState.context.question}
+                    lessonsInGroup={loadState.context.lessonsInGroup}
+                    sentenceByIndex={loadState.context.sentenceByIndex}
+                    attemptByNumber={attemptByNumber}
+                    wrongOnly={wrongOnly}
+                    bilingual={bilingual}
+                    player={player}
+                    assistant={assistant}
+                    notebook={notebookCallbacks}
+                    onSelectQuestion={handleSelectQuestion}
+                    onJumpSentence={handleJumpSentence}
+                    onAskAssistant={() => openDrawer("chat")}
+                  />
+                )}
               </GlassPopover>
             </section>
 

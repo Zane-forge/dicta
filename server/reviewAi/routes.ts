@@ -1,7 +1,19 @@
 import { readFile } from "node:fs/promises";
 import { join } from "node:path";
 import type { IncomingMessage, ServerResponse } from "node:http";
-import { buildSentenceMap, isReviewLesson } from "../../src/lib/papers/reviewContent.ts";
+import {
+  buildIeltsSentenceMap,
+  findIeltsQuestionByNumber,
+  isIeltsReviewLesson,
+  type IeltsReviewLesson,
+  type IeltsReviewQuestion,
+} from "../../src/lib/papers/ieltsReviewContent.ts";
+import {
+  buildSentenceMap,
+  isReviewLesson,
+  type ReviewLesson,
+  type ReviewQuestion,
+} from "../../src/lib/papers/reviewContent.ts";
 import type { Config } from "../config.ts";
 import { HttpError } from "../errors.ts";
 import { appendUsageLog } from "../usageLog.ts";
@@ -46,17 +58,29 @@ function missingLesson() {
   return new HttpError(404, "REVIEW_LESSON_NOT_FOUND", "未找到对应的听力解析");
 }
 
-async function loadLesson(dir: string, id: string) {
+async function loadLesson(
+  dir: string,
+  id: string,
+): Promise<{ kind: "cet"; lesson: ReviewLesson } | { kind: "ielts"; lesson: IeltsReviewLesson }> {
+  try {
+    const file = await readFile(join(dir, "papers/reviews/v1", id + ".json"), "utf8");
+    const lesson: unknown = JSON.parse(file);
+    if (!isReviewLesson(lesson) || lesson.id !== id) throw missingLesson();
+    return { kind: "cet", lesson };
+  } catch (error) {
+    if ((error as NodeJS.ErrnoException).code !== "ENOENT") throw error;
+  }
+
   let file: string;
   try {
-    file = await readFile(join(dir, "papers/reviews/v1", id + ".json"), "utf8");
+    file = await readFile(join(dir, "papers/reviews/ielts-v1", id + ".json"), "utf8");
   } catch (error) {
     if ((error as NodeJS.ErrnoException).code === "ENOENT") throw missingLesson();
     throw error;
   }
   const lesson: unknown = JSON.parse(file);
-  if (!isReviewLesson(lesson) || lesson.id !== id) throw missingLesson();
-  return lesson;
+  if (!isIeltsReviewLesson(lesson) || lesson.id !== id) throw missingLesson();
+  return { kind: "ielts", lesson };
 }
 
 export async function handleReviewAiAsk(req: IncomingMessage, res: ServerResponse, body: Record<string, unknown>,
@@ -64,10 +88,14 @@ export async function handleReviewAiAsk(req: IncomingMessage, res: ServerRespons
     config: Config; userId: string; now: number; client: ReviewAiClient; limiter: ReviewAiRateLimiter;
   }) {
   const { lessonId, questionNumber, assistant, query, quote, history } = parseAsk(body);
-  const lesson = await loadLesson(config.dialogueContentDir, lessonId);
-  const question = lesson.questions.find(q => q.number === questionNumber);
+  const loaded = await loadLesson(config.dialogueContentDir, lessonId);
+  const lesson = loaded.lesson;
+  const question: ReviewQuestion | IeltsReviewQuestion | undefined =
+    loaded.kind === "cet"
+      ? loaded.lesson.questions.find(q => q.number === questionNumber)
+      : findIeltsQuestionByNumber(loaded.lesson, questionNumber);
   if (!question) throw missingLesson();
-  const sentences = buildSentenceMap(lesson);
+  const sentences = loaded.kind === "cet" ? buildSentenceMap(loaded.lesson) : buildIeltsSentenceMap(loaded.lesson);
   const quotedSentence = quote && sentences.get(quote.sentenceIndex);
   if (quote && !quotedSentence) throw new HttpError(400, "INVALID_QUOTE_SENTENCE", "引用的句子不存在");
 

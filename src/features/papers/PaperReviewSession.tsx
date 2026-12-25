@@ -31,6 +31,7 @@ import {
   type PaperMapBlock,
   type PaperQuestion,
 } from "../../lib/papers/content";
+import { resolveIeltsGroupReview } from "../../lib/papers/ieltsReviewContent";
 import { resolveGroupReviewEntries, type ReviewIndexEntry } from "../../lib/papers/reviewContent";
 import { CetReviewWorkspace } from "../cetReview/CetReviewWorkspace";
 import { bookLabel, calendarLabel, testPartLabel } from "../../lib/papers/labels";
@@ -110,13 +111,13 @@ export function PaperReviewSession({
 
   const examKind = useMemo(() => examOfBookId(detail.bookId, detail.exam), [detail.bookId, detail.exam]);
   const isCetGroup = examKind === "cet4" || examKind === "cet6";
-  const showIeltsReviewPlaceholder = showNextGroup && examKind === "ielts";
+  const isIeltsPaperGroup = showNextGroup && examKind === "ielts";
   const cetPaperSetKey = useMemo(() => buildCetPaperSetKey(detail.bookId, detail.test), [detail.bookId, detail.test]);
 
   const requestOpenDetailReview = useCallback(
     (questionNum: number) => {
-      if (!isCetGroup) return;
-      if (membership) {
+      if (!isCetGroup && !isIeltsPaperGroup) return;
+      if (isCetGroup && membership) {
         const decision = evaluateCetReviewAccess(membership.state, cetPaperSetKey, examKind);
         if (!decision.allowed && decision.kind === "paywall_free_limit") {
           membership.openPaywall({
@@ -134,7 +135,7 @@ export function PaperReviewSession({
       player.stop();
       setDetailQuestion(questionNum);
     },
-    [cetPaperSetKey, examKind, isCetGroup, membership, player],
+    [cetPaperSetKey, examKind, isCetGroup, isIeltsPaperGroup, membership, player],
   );
 
   const coveredQuestionSet = useMemo(() => {
@@ -147,14 +148,19 @@ export function PaperReviewSession({
   }, [reviewEntries]);
 
   useEffect(() => {
-    if (!isCetGroup) {
+    if (!isCetGroup && !isIeltsPaperGroup) {
       setReviewEntries(null);
       setDetailQuestion(null);
       return;
     }
     const controller = new AbortController();
     let live = true;
-    void resolveGroupReviewEntries(detail.id, controller.signal)
+    const req = isCetGroup
+      ? resolveGroupReviewEntries(detail.id, controller.signal)
+      : resolveIeltsGroupReview(detail.id, controller.signal).then((entry) =>
+          entry ? [{ id: entry.id, questionNumbers: entry.questionNumbers }] : null,
+        );
+    void req
       .then((entries) => {
         if (!live) return;
         setReviewEntries(entries && entries.length > 0 ? entries : null);
@@ -166,7 +172,7 @@ export function PaperReviewSession({
       live = false;
       controller.abort();
     };
-  }, [detail.id, isCetGroup]);
+  }, [detail.id, isCetGroup, isIeltsPaperGroup]);
 
   // 错题本带 ?q=题号 直达时，已收录四六级题组统一走精讲权限判定入口
   useEffect(() => {
@@ -431,10 +437,6 @@ export function PaperReviewSession({
                     onClick={() => requestOpenDetailReview(firstCoveredQuestion)}
                   >
                     进入逐题精讲 ›
-                  </Button>
-                ) : showIeltsReviewPlaceholder ? (
-                  <Button variant="local" size="compact" disabled>
-                    逐题精讲 · 敬请期待
                   </Button>
                 ) : null}
                 {mapBlock ? (

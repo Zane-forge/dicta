@@ -1,3 +1,4 @@
+import type { IeltsReviewLesson } from "../../src/lib/papers/ieltsReviewContent.ts";
 import type { ReviewLesson } from "../../src/lib/papers/reviewContent.ts";
 import type { Assistant } from "./prompt.ts";
 
@@ -13,7 +14,7 @@ export const blockedMessage: Record<Assistant, string> = {
   bobo: "咱们先回到这篇听力吧～🌸 圈个卡住你的词，或者挑个纠结的选项，一起听听看呀 🐱🎧",
 };
 
-export function shouldBlock(query: string, lesson: ReviewLesson, hasQuote: boolean) {
+export function shouldBlock(query: string, lesson: ReviewLesson | IeltsReviewLesson, hasQuote: boolean) {
   if (jailbreak.test(query)) return true;
   if (!development.test(query) && !writing.test(query) && !advice.test(query)) return false;
   if (learning.test(query)) return false;
